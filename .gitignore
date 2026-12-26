@@ -1,0 +1,7 @@
+node_modules/
+dist/
+vite-cache/
+__pycache__/
+tests/*.jpg
+tests/*.png
+*.log

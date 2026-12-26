@@ -1,0 +1,13 @@
+{
+  "area": 10951,
+  "old": 188,
+  "corridors": 4979,
+  "vertices": 114474,
+  "edges": 132763,
+  "components": 96,
+  "largest": 113596,
+  "entriesAwayFromMainComponent": 0,
+  "entriesBlockedAtDeclaredPoint": 0,
+  "blocked": [],
+  "outside": []
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "corridorId": "jn-r2-road-1106aa6825334251",
+    "town": "青阳街道",
+    "roadId": "osm-road-jn-8c5041d7b8646053",
+    "name": "未命名服务道路段·b8646053",
+    "lengthM": 107.05,
+    "reason": "jn-r2-road-1106aa6825334251 has no dry in-bound landing within the mapped road width",
+    "buildingIdsPreserved": [],
+    "reviewStatus": "not exported as a landing until safe surface is verified"
+  },
+  {
+    "corridorId": "jn-r2-road-82a9202d81fee810",
+    "town": "青阳街道",
+    "roadId": "osm-road-jn-19d27aad55aacf7e",
+    "name": "未命名道路段·55aacf7e",
+    "lengthM": 341.18,
+    "reason": "jn-r2-road-82a9202d81fee810 has no dry in-bound landing within the mapped road width",
+    "buildingIdsPreserved": [],
+    "reviewStatus": "not exported as a landing until safe surface is verified"
+  },
+  {
+    "corridorId": "jn-r2-road-70c7941157e130ef",
+    "town": "青阳街道",
+    "roadId": "osm-road-jn-7a59c34f780247b8",
+    "name": "未命名道路段·780247b8",
+    "lengthM": 391.53,
+    "reason": "jn-r2-road-70c7941157e130ef has no dry in-bound landing within the mapped road width",
+    "buildingIdsPreserved": [
+      "jn-r2-building-osm-way-204232351-p01-jn"
+    ],
+    "reviewStatus": "not exported as a landing until safe surface is verified",
+    "reassignedBuildingIds": [
+      "jn-r2-building-osm-way-204232351-p01-jn"
+    ]
+  }
+]

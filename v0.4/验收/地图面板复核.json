@@ -1,0 +1,390 @@
+{
+  "sha256": "6219b2d92f6c63e9c050713be9a36c954dcb9198f793e9e5499b1cab03607110",
+  "towns": 28,
+  "rows": 4979,
+  "checks": [
+    {
+      "town": "东湖街道",
+      "street": "东岳前街",
+      "id": "fz-r2-a7d6ccddfc805a",
+      "blocks": 16,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "丰泽街道",
+      "street": "未命名道路段 b1fb94",
+      "id": "fz-r2-d0bd36a5b1fb94",
+      "blocks": 18,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "临海街道",
+      "street": "后亭路",
+      "id": "fz-r2-a3ab0e1beb2ff8",
+      "blocks": 23,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "北峰街道",
+      "street": "霞美街",
+      "id": "fz-r2-92eff7185583a2",
+      "blocks": 20,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "华大街道",
+      "street": "毓兴街",
+      "id": "fz-r2-955a5be7cbd503",
+      "blocks": 13,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "城东街道",
+      "street": "通源街",
+      "id": "fz-r2-de192b820bb704",
+      "blocks": 6,
+      "missing": 0,
+      "sources": 2,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "泉秀街道",
+      "street": "灯福街",
+      "id": "fz-r2-26f2ea42a22b03",
+      "blocks": 21,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "常泰街道",
+      "street": "未标名街段 25924c20",
+      "id": "lc-r2-osm-road-lc-e7d6ca8425924c20",
+      "blocks": 18,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "浮桥街道",
+      "street": "繁荣大道",
+      "id": "lc-r2-osm-road-lc-2224ce1d892a4dfe",
+      "blocks": 6,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "海滨街道",
+      "street": "打锡街",
+      "id": "lc-r2-osm-road-lc-264ba16c88a9ad07",
+      "blocks": 6,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "江南街道",
+      "street": "未标名街段 f9551c98",
+      "id": "lc-r2-osm-road-lc-aef11c7af9551c98",
+      "blocks": 7,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "金龙街道",
+      "street": "池峰路",
+      "id": "lc-r2-osm-road-lc-45cdb20cc2d5c7d6",
+      "blocks": 6,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "开元街道",
+      "street": "西街",
+      "id": "lc-r2-osm-road-lc-0bc4a611091a815f",
+      "blocks": 6,
+      "missing": 0,
+      "sources": 3,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "鲤中街道",
+      "street": "涂门街",
+      "id": "lc-r2-osm-road-lc-85750f303ee70d76",
+      "blocks": 6,
+      "missing": 0,
+      "sources": 1,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "青阳街道",
+      "street": "未命名住宅道路段·fc458b2d",
+      "id": "jn-r2-road-83a9559219eab149",
+      "blocks": 6,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "西园街道",
+      "street": "未命名住宅道路段·66d041f9",
+      "id": "jn-r2-road-a07e8978ec0afb02",
+      "blocks": 11,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "罗山街道",
+      "street": "未命名生活街道段·42f60cd9",
+      "id": "jn-r2-road-a3eb21f8c9b6f648",
+      "blocks": 5,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "新塘街道",
+      "street": "未命名步道段·f6fc6f28",
+      "id": "jn-r2-road-d1c3a560306ae42a",
+      "blocks": 12,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "灵源街道",
+      "street": "未命名生活街道段·350934cb",
+      "id": "jn-r2-road-0dec230688dd5453",
+      "blocks": 5,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "池店镇",
+      "street": "乐园路",
+      "id": "jn-r2-road-c8689dd343bdc0e4",
+      "blocks": 5,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "西滨镇",
+      "street": "未命名住宅道路段·63b83a33",
+      "id": "jn-r2-road-773b3125f0b75b2e",
+      "blocks": 5,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "紫帽镇",
+      "street": "未命名住宅道路段·60679b66",
+      "id": "jn-r2-road-aac539098233a4fd",
+      "blocks": 12,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "东石镇",
+      "street": "东福路",
+      "id": "js-r2-ee1551b312f4db",
+      "blocks": 26,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "内坑镇",
+      "street": "未命名道路段 e85b25",
+      "id": "js-r2-e7b8b4d6e85b25",
+      "blocks": 25,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "永和镇",
+      "street": "未命名道路段 1b4f7f",
+      "id": "js-r2-ab5072d71b4f7f",
+      "blocks": 24,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "磁灶镇",
+      "street": "未命名道路段 b8d92d",
+      "id": "js-r2-030a7a5ab8d92d",
+      "blocks": 26,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "英林镇",
+      "street": "东埔村内道路参考（无名源路）",
+      "id": "js-r2-d482e044b93e98",
+      "blocks": 2,
+      "missing": 0,
+      "sources": 4,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "龙湖镇",
+      "street": "福林村附近无名生活路（村级推估）",
+      "id": "js-r2-a5f6bbe3e5e185",
+      "blocks": 1,
+      "missing": 0,
+      "sources": 3,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "东石镇",
+      "street": "白沙村西侧滨水路段（港区道路未核）",
+      "id": "js-r2-9fbf32c16c3c80",
+      "blocks": 0,
+      "missing": 0,
+      "sources": 0,
+      "absent": [],
+      "overflow": 0
+    },
+    {
+      "town": "英林镇",
+      "street": "东埔村内道路参考（无名源路）",
+      "id": "js-r2-d482e044b93e98",
+      "blocks": 2,
+      "missing": 0,
+      "sources": 4,
+      "absent": [],
+      "overflow": 0
+    }
+  ],
+  "results": {
+    "catalog": {
+      "towns": 28,
+      "rows": 42,
+      "frame": 37,
+      "preview": 5,
+      "unbound": 28,
+      "missing": []
+    },
+    "firstCount": 60,
+    "renderedCount": {
+      "input": 3908,
+      "retained": 2885,
+      "rejected": 1023
+    },
+    "nextCount": 120,
+    "linked": {
+      "expected": 9,
+      "firstPage": 9,
+      "summary": "9/9 条已显示 · 共 4979 段 · 有楼 850 条 · 有实拍 6 条 · 可渲染保留 2885/3908 栋 · 避让 1023 栋 · 覆盖 28/28 个目标镇街 · 28 个目标镇街均有记录"
+    },
+    "frame": {
+      "expected": 6,
+      "firstPage": 6,
+      "summary": "6/6 条已显示 · 共 4979 段 · 有楼 850 条 · 有实拍 6 条 · 可渲染保留 2885/3908 栋 · 避让 1023 栋 · 覆盖 28/28 个目标镇街 · 28 个目标镇街均有记录"
+    },
+    "scope": {
+      "coast": [],
+      "village": [
+        "jn-longhu-20231124-0100",
+        "jn-longhu-20231124-0120",
+        "jn-longhu-20231124-0140"
+      ],
+      "manor": [
+        "jn-longhu-20231124-0100"
+      ]
+    },
+    "桌面Card": {
+      "width": 397,
+      "height": 209,
+      "cardHeight": 209,
+      "visible": true
+    },
+    "手机Card": {
+      "width": 316,
+      "height": 181,
+      "cardHeight": 209,
+      "visible": true
+    },
+    "mobile": [
+      {
+        "sel": "body",
+        "left": 0,
+        "right": 390,
+        "overflow": 0
+      },
+      {
+        "sel": "#streetPane",
+        "left": 27,
+        "right": 363,
+        "overflow": 0
+      },
+      {
+        "sel": "#streetDetails",
+        "left": 27,
+        "right": 363,
+        "overflow": 0
+      },
+      {
+        "sel": ".streetBuilding",
+        "left": 37,
+        "right": 353,
+        "overflow": 0
+      }
+    ]
+  },
+  "errors": [],
+  "requests": [],
+  "absentCatalogs": [],
+  "readyMs": 4536,
+  "sameBuild": true,
+  "passed": true,
+  "durationMs": 10944
+}

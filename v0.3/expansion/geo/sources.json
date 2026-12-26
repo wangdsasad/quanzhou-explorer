@@ -1,0 +1,105 @@
+{
+  "generatedBy": "build_base.py",
+  "dataLicense": "Open Database License 1.0 (ODbL-1.0)",
+  "attribution": "© OpenStreetMap contributors",
+  "sources": [
+    {
+      "id": "geofabrik-fujian-pbf",
+      "publisher": "Geofabrik GmbH / OpenStreetMap contributors",
+      "url": "https://download.geofabrik.de/asia/china/fujian-latest.osm.pbf",
+      "format": "OSM PBF",
+      "sizeBytes": 42993150,
+      "sha256": "ee576f8ffe80cbc9d81b842bd42d73ec2462c17c2cacd76d548d1a0d7e4ff607",
+      "httpLastModified": "2026-12-24T00:12:00Z (HTTP Last-Modified)",
+      "license": "ODbL-1.0",
+      "usedFor": [
+        "roads",
+        "waterway lines",
+        "coastline ways",
+        "water areas",
+        "parks/green landuse",
+        "building footprints",
+        "natural=tree nodes"
+      ]
+    },
+    {
+      "id": "osm-administrative-relations",
+      "publisher": "OpenStreetMap contributors",
+      "urlTemplate": "https://api.openstreetmap.org/api/0.6/relation/{}/full",
+      "relationIds": [
+        4078786,
+        4430443,
+        4430445
+      ],
+      "townBoundaryRelationIds": {
+        "丰泽街道": 12119804,
+        "泉秀街道": 12119805,
+        "东湖街道": 12119803,
+        "清源街道": 17994740,
+        "北峰街道": 17994739,
+        "华大街道": 17994741,
+        "城东街道": 17994742,
+        "东海街道": 12119806,
+        "临海街道": 21464189,
+        "开元街道": 17663822,
+        "鲤中街道": 12120023,
+        "海滨街道": 12120022,
+        "临江街道": 12120024,
+        "江南街道": 12120021,
+        "浮桥街道": 12120019,
+        "金龙街道": 12120020,
+        "常泰街道": 12120018,
+        "青阳街道": 20247005,
+        "梅岭街道": 20247006,
+        "西园街道": 20247007,
+        "罗山街道": 20247003,
+        "新塘街道": 20247004,
+        "灵源街道": 12119006,
+        "池店镇": 20247001,
+        "陈埭镇": 20247000,
+        "西滨镇": 20246999,
+        "紫帽镇": 20247002,
+        "磁灶镇": 20246998,
+        "内坑镇": 20246997,
+        "安海镇": 20246996,
+        "东石镇": 20246995,
+        "永和镇": 20246990,
+        "英林镇": 20246994,
+        "龙湖镇": 20246991,
+        "深沪镇": 20246992,
+        "金井镇": 20246993
+      },
+      "separatelyRecordedDevelopmentZoneRelationIds": {
+        "清濛经济开发区": 12120025,
+        "安平开发区": 12119004
+      },
+      "license": "ODbL-1.0",
+      "usedFor": [
+        "three district outer boundaries",
+        "36 target admin_level=8 boundaries",
+        "two separately recorded development-zone boundaries"
+      ],
+      "privacyHandling": "API XML is parsed in memory. Raw responses and OSM contributor names/user IDs are not written to project files."
+    }
+  ],
+  "featureDerivations": {
+    "roads": "OSM highway ways clipped to the expansion area; line node coordinates preserved. Width uses OSM width/lanes tags when present, then highway-class estimates. bridge flag follows OSM bridge/man_made tags.",
+    "water": "OSM water multipolygons and narrow buffered OSM waterway lines. River/stream widths are estimates when width tags are absent. Open sea is intentionally left unfilled.",
+    "shorelines": "OSM natural=coastline lines. Segments are exposed separately as an additional base field.",
+    "parks": "OSM mapped park, garden, recreation, grass, forest and natural green polygons.",
+    "lots": "OSM building footprints converted to minimum rotated rectangles for the existing Area format. Width/depth/rotation are measured from the OSM footprint. Heights use height or building:levels tags when available, otherwise a building-use estimate.",
+    "trees": "Only mapped OSM natural=tree points are included. No tree grid is synthesized.",
+    "boundaries": "Outlines from current OSM administrative relations. The one unnamed Fengze admin_level=8 child is assigned to Donghu Street by roster residual."
+  },
+  "coordinate": {
+    "crs": "WGS84 source; local project coordinates per v0.3 agreement",
+    "origin": [
+      118.5865803,
+      24.9153194
+    ],
+    "xFormula": "(lon - 118.5865803) * 101020",
+    "zFormula": "(24.9153194 - lat) * 110770",
+    "approximationNote": "local equirectangular approximation; distortion grows with distance from origin"
+  },
+  "coverageNote": "coverage.json contains per-town mapped OSM road-way length and legacy baseline contribution. A nonzero road length is a mapped-network presence check, not proof of complete ground truth."
+}

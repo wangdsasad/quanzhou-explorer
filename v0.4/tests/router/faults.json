@@ -1,0 +1,2618 @@
+[
+ {
+  "id": "fz-r2-0fcb917a4de66a",
+  "name": "未命名道路段 4de66a",
+  "town": "华大街道",
+  "entry": [
+   5089.69,
+   -2492.49
+  ],
+  "target": [
+   5089.69,
+   -2492.49
+  ],
+  "routeMs": 64,
+  "baselineFaults": 1,
+  "changed": false,
+  "original": {
+   "samples": 457,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 457,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8371.796393014236,
+   "steps": 27128
+  }
+ },
+ {
+  "id": "fz-r2-5693460d04c032",
+  "name": "未命名道路段 04c032",
+  "town": "华大街道",
+  "entry": [
+   5260.42,
+   -2550.6
+  ],
+  "target": [
+   5260.42,
+   -2550.6
+  ],
+  "routeMs": 40,
+  "baselineFaults": 26,
+  "changed": false,
+  "original": {
+   "samples": 301,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 301,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8296.105753241805,
+   "steps": 26882
+  }
+ },
+ {
+  "id": "fz-r2-5b31659a63e2fe",
+  "name": "未命名道路段 63e2fe",
+  "town": "北峰街道",
+  "entry": [
+   -124.49008496657659,
+   -2669.3010274182443
+  ],
+  "target": [
+   -124.49008496657659,
+   -2669.3010274182443
+  ],
+  "routeMs": 65,
+  "baselineFaults": 133,
+  "changed": true,
+  "reason": "闽台缘博物馆环路按场景内侧园路外缘和南广场铺装纠偏，绕过四角绿地、石栏及南台阶，和东侧支路共用新路口。原线穿过花坛和台阶，保留待核。",
+  "original": {
+   "samples": 627,
+   "blocked": 133
+  },
+  "current": {
+   "samples": 668,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 3024.6849944623364,
+   "steps": 10128
+  }
+ },
+ {
+  "id": "fz-r2-8b9739462e03f0",
+  "name": "段湖路",
+  "town": "北峰街道",
+  "entry": [
+   -1818.16,
+   -2088.25
+  ],
+  "target": [
+   -1818.16,
+   -2088.25
+  ],
+  "routeMs": 28,
+  "baselineFaults": 24,
+  "changed": false,
+  "original": {
+   "samples": 738,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 738,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 3095.7103301569487,
+   "steps": 10065
+  }
+ },
+ {
+  "id": "fz-r2-981575f21e7f72",
+  "name": "未命名道路段 1e7f72",
+  "town": "北峰街道",
+  "entry": [
+   -128.15,
+   -2406.54
+  ],
+  "target": [
+   -128.15,
+   -2406.54
+  ],
+  "routeMs": 10,
+  "baselineFaults": 9,
+  "changed": true,
+  "reason": "东侧支路原终点在闽台缘博物馆东南花坛内，沿两段院墙之间通道到达花坛外环路新路口，南端仍接原路。",
+  "original": {
+   "samples": 117,
+   "blocked": 9
+  },
+  "current": {
+   "samples": 110,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 2649.1914863037923,
+   "steps": 8864
+  }
+ },
+ {
+  "id": "fz-r2-a6616973aaafef",
+  "name": "未命名道路段 aaafef",
+  "town": "北峰街道",
+  "entry": [
+   -164.55,
+   -2351.47
+  ],
+  "target": [
+   -164.55,
+   -2351.47
+  ],
+  "routeMs": 2,
+  "baselineFaults": 1,
+  "changed": false,
+  "original": {
+   "samples": 78,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 78,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 2582.48254364892,
+   "steps": 8648
+  }
+ },
+ {
+  "id": "fz-r2-c8e595fb0100e1",
+  "name": "未命名道路段 0100e1",
+  "town": "泉秀街道",
+  "entry": [
+   866.58,
+   3427.68
+  ],
+  "target": [
+   866.58,
+   3427.68
+  ],
+  "routeMs": 41,
+  "baselineFaults": 98,
+  "changed": false,
+  "original": {
+   "samples": 439,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 439,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4281.381499397379,
+   "steps": 13878
+  }
+ },
+ {
+  "id": "fz-r2-c9e6d097d0ad96",
+  "name": "未命名道路段 d0ad96",
+  "town": "北峰街道",
+  "entry": [
+   -570.79,
+   -2507.56
+  ],
+  "target": [
+   -570.79,
+   -2507.56
+  ],
+  "routeMs": 51,
+  "baselineFaults": 10,
+  "changed": true,
+  "reason": "泉州博物馆前院西侧沿现有花圃南侧铺装绕至西侧园路，保留园门、花圃和两端连接。",
+  "original": {
+   "samples": 136,
+   "blocked": 10
+  },
+  "current": {
+   "samples": 143,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 3066.2895510276157,
+   "steps": 10235
+  }
+ },
+ {
+  "id": "fz-r2-ecf87b7174247a",
+  "name": "未命名道路段 74247a",
+  "town": "东湖街道",
+  "entry": [
+   1339.69,
+   142.32
+  ],
+  "target": [
+   1339.69,
+   142.32
+  ],
+  "routeMs": 21,
+  "baselineFaults": 15,
+  "changed": false,
+  "original": {
+   "samples": 435,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 435,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 1537.849907378037,
+   "steps": 5020
+  }
+ },
+ {
+  "id": "jn-r2-road-007239151722e6e4",
+  "name": "未命名住宅道路段·99fd085c",
+  "town": "西园街道",
+  "entry": [
+   -4405.703,
+   9216.92
+  ],
+  "target": [
+   -4405.703,
+   9216.92
+  ],
+  "routeMs": 136,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 482,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 482,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 11749.789276811589,
+   "steps": 38038
+  }
+ },
+ {
+  "id": "jn-r2-road-024024ac993285d4",
+  "name": "未命名住宅道路段·8d56b5e7",
+  "town": "池店镇",
+  "entry": [
+   -5170.497,
+   6877.919
+  ],
+  "target": [
+   -5170.497,
+   6877.919
+  ],
+  "routeMs": 209,
+  "baselineFaults": 46,
+  "changed": false,
+  "original": {
+   "samples": 667,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 667,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 10375.39143347599,
+   "steps": 33595
+  }
+ },
+ {
+  "id": "jn-r2-road-17139f123b3bd5f3",
+  "name": "池峰路",
+  "town": "池店镇",
+  "entry": [
+   -1947.752,
+   3860.865
+  ],
+  "target": [
+   -1947.752,
+   3860.865
+  ],
+  "routeMs": 60,
+  "baselineFaults": 46,
+  "changed": false,
+  "original": {
+   "samples": 1630,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1630,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5402.410500344774,
+   "steps": 17516
+  }
+ },
+ {
+  "id": "jn-r2-road-17adef58bf548598",
+  "name": "未命名住宅道路段·9e828541",
+  "town": "池店镇",
+  "entry": [
+   -49.637,
+   7178.73
+  ],
+  "target": [
+   -49.637,
+   7178.73
+  ],
+  "routeMs": 191,
+  "baselineFaults": 3,
+  "changed": false,
+  "original": {
+   "samples": 638,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 638,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8670.318855850332,
+   "steps": 28069
+  }
+ },
+ {
+  "id": "jn-r2-road-186cb40e940b41f3",
+  "name": "未命名道路段·ca49af7b",
+  "town": "池店镇",
+  "entry": [
+   -637.186,
+   3696.591
+  ],
+  "target": [
+   -637.186,
+   3696.591
+  ],
+  "routeMs": 5,
+  "baselineFaults": 18,
+  "changed": false,
+  "original": {
+   "samples": 2199,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 2199,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4367.874226093078,
+   "steps": 14160
+  }
+ },
+ {
+  "id": "jn-r2-road-18e23470d9cee192",
+  "name": "未命名道路段·b0e6862c",
+  "town": "紫帽镇",
+  "entry": [
+   -6414.033,
+   5012.635
+  ],
+  "target": [
+   -6414.033,
+   5012.635
+  ],
+  "routeMs": 56,
+  "baselineFaults": 1,
+  "changed": false,
+  "original": {
+   "samples": 701,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 701,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 9475.16387889722,
+   "steps": 30691
+  }
+ },
+ {
+  "id": "jn-r2-road-23d0015935b8390a",
+  "name": "未命名住宅道路段·c46fa903",
+  "town": "西滨镇",
+  "entry": [
+   4869.388,
+   14123.552
+  ],
+  "target": [
+   4869.388,
+   14123.552
+  ],
+  "routeMs": 177,
+  "baselineFaults": 19,
+  "changed": false,
+  "original": {
+   "samples": 728,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 728,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 17417.312608716507,
+   "steps": 56382
+  }
+ },
+ {
+  "id": "jn-r2-road-251742018378d77f",
+  "name": "未命名住宅道路段·11e3731c",
+  "town": "池店镇",
+  "entry": [
+   -193.976,
+   7526.145
+  ],
+  "target": [
+   -193.976,
+   7526.145
+  ],
+  "routeMs": 13,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 494,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 494,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8250.09346746231,
+   "steps": 26712
+  }
+ },
+ {
+  "id": "jn-r2-road-2b1f422b9ab5276d",
+  "name": "未命名住宅道路段·bb3f36c2",
+  "town": "池店镇",
+  "entry": [
+   -1863.241,
+   3481.174
+  ],
+  "target": [
+   -1863.241,
+   3481.174
+  ],
+  "routeMs": 9,
+  "baselineFaults": 30,
+  "changed": false,
+  "original": {
+   "samples": 642,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 642,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4915.739177694687,
+   "steps": 15936
+  }
+ },
+ {
+  "id": "jn-r2-road-35ec09edb730485c",
+  "name": "绿洲路",
+  "town": "池店镇",
+  "entry": [
+   -245.738,
+   7520.317
+  ],
+  "target": [
+   -245.738,
+   7520.317
+  ],
+  "routeMs": 175,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 1856,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1856,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8229.488989681839,
+   "steps": 26661
+  }
+ },
+ {
+  "id": "jn-r2-road-3844b67138499e3b",
+  "name": "池峰路",
+  "town": "池店镇",
+  "entry": [
+   -1775.671,
+   3909.681
+  ],
+  "target": [
+   -1775.671,
+   3909.681
+  ],
+  "routeMs": 28,
+  "baselineFaults": 18,
+  "changed": false,
+  "original": {
+   "samples": 2035,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 2035,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5624.302987785593,
+   "steps": 18224
+  }
+ },
+ {
+  "id": "jn-r2-road-38b17fcd27eca25f",
+  "name": "未命名三级道路段·9b4c4bee",
+  "town": "池店镇",
+  "entry": [
+   -1186.966,
+   3862.438
+  ],
+  "target": [
+   -1186.966,
+   3862.438
+  ],
+  "routeMs": 53,
+  "baselineFaults": 1,
+  "changed": false,
+  "original": {
+   "samples": 1442,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1442,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5061.71478830217,
+   "steps": 16418
+  }
+ },
+ {
+  "id": "jn-r2-road-409733d1e280a467",
+  "name": "未命名住宅道路段·63eb28e2",
+  "town": "池店镇",
+  "entry": [
+   -4138.823,
+   6820.165
+  ],
+  "target": [
+   -4138.823,
+   6820.165
+  ],
+  "routeMs": 14,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 243,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 243,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 9431.032354266008,
+   "steps": 30544
+  }
+ },
+ {
+  "id": "jn-r2-road-409819ecdd926229",
+  "name": "未命名住宅道路段·3e39ce19",
+  "town": "池店镇",
+  "entry": [
+   -269.958,
+   7411.794
+  ],
+  "target": [
+   -269.958,
+   7411.794
+  ],
+  "routeMs": 10,
+  "baselineFaults": 3,
+  "changed": false,
+  "original": {
+   "samples": 1171,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1171,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8309.096662508438,
+   "steps": 26918
+  }
+ },
+ {
+  "id": "jn-r2-road-55d8fbf1355b2430",
+  "name": "未命名三级道路段·66b93f2b",
+  "town": "池店镇",
+  "entry": [
+   758.261,
+   7402.661
+  ],
+  "target": [
+   758.261,
+   7402.661
+  ],
+  "routeMs": 72,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 283,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 283,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 9038.63668848834,
+   "steps": 29256
+  }
+ },
+ {
+  "id": "jn-r2-road-5640b784618413cb",
+  "name": "未命名住宅道路段·7ae59755",
+  "town": "池店镇",
+  "entry": [
+   227.442,
+   7601.584
+  ],
+  "target": [
+   227.442,
+   7601.584
+  ],
+  "routeMs": 22,
+  "baselineFaults": 7,
+  "changed": false,
+  "original": {
+   "samples": 639,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 639,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8747.605807132832,
+   "steps": 28318
+  }
+ },
+ {
+  "id": "jn-r2-road-5c2fcf12e04e1f4c",
+  "name": "未命名住宅道路段·66bd9a22",
+  "town": "新塘街道",
+  "entry": [
+   618.879,
+   13645.767
+  ],
+  "target": [
+   618.879,
+   13645.767
+  ],
+  "routeMs": 1462,
+  "baselineFaults": 5,
+  "changed": false,
+  "original": {
+   "samples": 544,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 544,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 19929.133359158146,
+   "steps": 64491
+  }
+ },
+ {
+  "id": "jn-r2-road-612dce473bf29de2",
+  "name": "未命名三级道路段·bb92c6db",
+  "town": "池店镇",
+  "entry": [
+   -1137.732,
+   3795.347
+  ],
+  "target": [
+   -1137.732,
+   3795.347
+  ],
+  "routeMs": 51,
+  "baselineFaults": 18,
+  "changed": false,
+  "original": {
+   "samples": 1560,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1560,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4996.5530475984215,
+   "steps": 16203
+  }
+ },
+ {
+  "id": "jn-r2-road-63112508454ddd45",
+  "name": "未命名服务道路段·b76648d0",
+  "town": "青阳街道",
+  "entry": [
+   -394.395,
+   13732.486
+  ],
+  "target": [
+   -394.395,
+   13732.486
+  ],
+  "routeMs": 50,
+  "baselineFaults": 10,
+  "changed": false,
+  "original": {
+   "samples": 232,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 232,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 16036.596963848606,
+   "steps": 51901
+  }
+ },
+ {
+  "id": "jn-r2-road-64a7d395232d8e8c",
+  "name": "未命名住宅道路段·e1253b33",
+  "town": "池店镇",
+  "entry": [
+   -71.825,
+   7772.57
+  ],
+  "target": [
+   -71.825,
+   7772.57
+  ],
+  "routeMs": 25,
+  "baselineFaults": 3,
+  "changed": false,
+  "original": {
+   "samples": 245,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 245,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8617.475408400658,
+   "steps": 27896
+  }
+ },
+ {
+  "id": "jn-r2-road-65f3ca2e719c76ba",
+  "name": "未命名住宅道路段·704b1305",
+  "town": "新塘街道",
+  "entry": [
+   1869.557,
+   15093.92
+  ],
+  "target": [
+   1869.557,
+   15093.92
+  ],
+  "routeMs": 325,
+  "baselineFaults": 5,
+  "changed": false,
+  "original": {
+   "samples": 2458,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 2458,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 19594.78909297278,
+   "steps": 63414
+  }
+ },
+ {
+  "id": "jn-r2-road-66c788c26732f808",
+  "name": "南英路",
+  "town": "罗山街道",
+  "entry": [
+   -3099.708,
+   18619.351
+  ],
+  "target": [
+   -3099.708,
+   18619.351
+  ],
+  "routeMs": 106,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 1441,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1441,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 21228.21238942667,
+   "steps": 68697
+  }
+ },
+ {
+  "id": "jn-r2-road-6841e5165d365052",
+  "name": "未命名道路段·76850133",
+  "town": "青阳街道",
+  "entry": [
+   -807.086,
+   12594.386
+  ],
+  "target": [
+   -807.086,
+   12594.386
+  ],
+  "routeMs": 66,
+  "baselineFaults": 8,
+  "changed": false,
+  "original": {
+   "samples": 1132,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1132,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 14369.148564142548,
+   "steps": 46505
+  }
+ },
+ {
+  "id": "jn-r2-road-6f2e861a336fe81d",
+  "name": "未命名服务道路段·c5bd14cb",
+  "town": "罗山街道",
+  "entry": [
+   -1248.552,
+   14389.015
+  ],
+  "target": [
+   -1248.552,
+   14389.015
+  ],
+  "routeMs": 143,
+  "baselineFaults": 3,
+  "changed": false,
+  "original": {
+   "samples": 179,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 179,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 16566.061321488414,
+   "steps": 53608
+  }
+ },
+ {
+  "id": "jn-r2-road-7a0c463ca9d7f80f",
+  "name": "未命名三级道路段·acc85374",
+  "town": "青阳街道",
+  "entry": [
+   -284.842,
+   10437.17
+  ],
+  "target": [
+   -284.842,
+   10437.17
+  ],
+  "routeMs": 51,
+  "baselineFaults": 8,
+  "changed": false,
+  "original": {
+   "samples": 614,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 614,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 12156.771635533727,
+   "steps": 39355
+  }
+ },
+ {
+  "id": "jn-r2-road-82b2ddb65c397a41",
+  "name": "未命名三级道路段·25a7050d",
+  "town": "池店镇",
+  "entry": [
+   -1716.494,
+   3559.121
+  ],
+  "target": [
+   -1716.494,
+   3559.121
+  ],
+  "routeMs": 36,
+  "baselineFaults": 22,
+  "changed": false,
+  "original": {
+   "samples": 776,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 776,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5032.784111780827,
+   "steps": 16318
+  }
+ },
+ {
+  "id": "jn-r2-road-874bda3c40d90255",
+  "name": "未命名住宅道路段·8ff943b7",
+  "town": "池店镇",
+  "entry": [
+   -1752.067,
+   3374.899
+  ],
+  "target": [
+   -1752.067,
+   3374.899
+  ],
+  "routeMs": 15,
+  "baselineFaults": 18,
+  "changed": false,
+  "original": {
+   "samples": 633,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 633,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4757.4483896043075,
+   "steps": 15425
+  }
+ },
+ {
+  "id": "jn-r2-road-8a69216a4a204286",
+  "name": "未命名未分类道路段·00bdf3cd",
+  "town": "池店镇",
+  "entry": [
+   -3759.756,
+   7308.993
+  ],
+  "target": [
+   -3759.756,
+   7308.993
+  ],
+  "routeMs": 146,
+  "baselineFaults": 97,
+  "changed": false,
+  "original": {
+   "samples": 306,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 306,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 9808.807343108712,
+   "steps": 31762
+  }
+ },
+ {
+  "id": "jn-r2-road-97c8998326d30d34",
+  "name": "未命名三级道路段·2e90cbd4",
+  "town": "池店镇",
+  "entry": [
+   903.749,
+   7355.718
+  ],
+  "target": [
+   903.749,
+   7355.718
+  ],
+  "routeMs": 32,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 142,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 142,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8968.938533327737,
+   "steps": 29032
+  }
+ },
+ {
+  "id": "jn-r2-road-9aeb4168d7633cc8",
+  "name": "未命名住宅道路段·d13e20e5",
+  "town": "池店镇",
+  "entry": [
+   654.806,
+   7309.272
+  ],
+  "target": [
+   654.806,
+   7309.272
+  ],
+  "routeMs": 74,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 448,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 448,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 9217.701252427818,
+   "steps": 29840
+  }
+ },
+ {
+  "id": "jn-r2-road-9b43f67fb1ce1531",
+  "name": "未命名服务道路段·6b77d32f",
+  "town": "池店镇",
+  "entry": [
+   -2214.257,
+   2987.034
+  ],
+  "target": [
+   -2214.257,
+   2987.034
+  ],
+  "routeMs": 81,
+  "baselineFaults": 9,
+  "changed": true,
+  "reason": "湖面 1569167894 没有桥标，沿西侧现有园路绕湖，原有两岸道路和入口保留。",
+  "original": {
+   "samples": 159,
+   "blocked": 9
+  },
+  "current": {
+   "samples": 601,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4710.710910662845,
+   "steps": 15286
+  }
+ },
+ {
+  "id": "jn-r2-road-a786dd14f8c08b7d",
+  "name": "未命名住宅道路段·768c26b8",
+  "town": "青阳街道",
+  "entry": [
+   -377.496,
+   10248.69
+  ],
+  "target": [
+   -377.496,
+   10248.69
+  ],
+  "routeMs": 48,
+  "baselineFaults": 8,
+  "changed": false,
+  "original": {
+   "samples": 480,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 480,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 11874.411605687848,
+   "steps": 38439
+  }
+ },
+ {
+  "id": "jn-r2-road-b2d36b76228ca15d",
+  "name": "绿洲路",
+  "town": "池店镇",
+  "entry": [
+   -236.034,
+   7493.818
+  ],
+  "target": [
+   -236.034,
+   7493.818
+  ],
+  "routeMs": 16,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 1867,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1867,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8199.766397075336,
+   "steps": 26565
+  }
+ },
+ {
+  "id": "jn-r2-road-b9897fc46bc5b9c0",
+  "name": "迎宾路",
+  "town": "青阳街道",
+  "entry": [
+   -813.402,
+   12603.035
+  ],
+  "target": [
+   -813.402,
+   12603.035
+  ],
+  "routeMs": 52,
+  "baselineFaults": 8,
+  "changed": false,
+  "original": {
+   "samples": 1134,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1134,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 14376.235580012028,
+   "steps": 46529
+  }
+ },
+ {
+  "id": "jn-r2-road-be90e360db6849ea",
+  "name": "泉安北路",
+  "town": "池店镇",
+  "entry": [
+   -1154.327,
+   3750.924
+  ],
+  "target": [
+   -1154.327,
+   3750.924
+  ],
+  "routeMs": 42,
+  "baselineFaults": 18,
+  "changed": false,
+  "original": {
+   "samples": 1653,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1653,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4935.592845903044,
+   "steps": 16004
+  }
+ },
+ {
+  "id": "jn-r2-road-bea0ccfd6e902519",
+  "name": "未命名三级道路段·1d015490",
+  "town": "新塘街道",
+  "entry": [
+   -165.125,
+   16167.866
+  ],
+  "target": [
+   -165.125,
+   16167.866
+  ],
+  "routeMs": 116,
+  "baselineFaults": 5,
+  "changed": false,
+  "original": {
+   "samples": 853,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 853,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 19396.513767560948,
+   "steps": 62774
+  }
+ },
+ {
+  "id": "jn-r2-road-c1a4d1595f876bbc",
+  "name": "未命名三级道路段·c9cd2ad9",
+  "town": "池店镇",
+  "entry": [
+   93.962,
+   6679.458
+  ],
+  "target": [
+   93.962,
+   6679.458
+  ],
+  "routeMs": 18,
+  "baselineFaults": 2,
+  "changed": false,
+  "original": {
+   "samples": 2235,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 2235,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 7787.114864008824,
+   "steps": 25213
+  }
+ },
+ {
+  "id": "jn-r2-road-c49840c8731d3d7d",
+  "name": "未命名三级道路段·b9235ed5",
+  "town": "灵源街道",
+  "entry": [
+   -4430.145,
+   18567.02
+  ],
+  "target": [
+   -4430.145,
+   18567.02
+  ],
+  "routeMs": 210,
+  "baselineFaults": 3,
+  "changed": false,
+  "original": {
+   "samples": 166,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 166,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 23113.208431652347,
+   "steps": 74787
+  }
+ },
+ {
+  "id": "jn-r2-road-ca4aca8e905d5bf7",
+  "name": "未命名道路段·f90c3e1b",
+  "town": "池店镇",
+  "entry": [
+   -980.534,
+   3121.685
+  ],
+  "target": [
+   -980.534,
+   3121.685
+  ],
+  "routeMs": 34,
+  "baselineFaults": 24,
+  "changed": false,
+  "original": {
+   "samples": 319,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 319,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4273.758479313651,
+   "steps": 13863
+  }
+ },
+ {
+  "id": "jn-r2-road-cad3d81898493f16",
+  "name": "未命名住宅道路段·f10242f6",
+  "town": "青阳街道",
+  "entry": [
+   -246.081,
+   10697.019
+  ],
+  "target": [
+   -246.081,
+   10697.019
+  ],
+  "routeMs": 58,
+  "baselineFaults": 8,
+  "changed": false,
+  "original": {
+   "samples": 312,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 312,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 12393.896929345221,
+   "steps": 40122
+  }
+ },
+ {
+  "id": "jn-r2-road-cae70387e10fb815",
+  "name": "南英路",
+  "town": "罗山街道",
+  "entry": [
+   -3080.981,
+   18616.371
+  ],
+  "target": [
+   -3080.981,
+   18616.371
+  ],
+  "routeMs": 85,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 1433,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1433,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 21234.450110393842,
+   "steps": 68718
+  }
+ },
+ {
+  "id": "jn-r2-road-cb059a8beea99db4",
+  "name": "未命名三级道路段·147e3253",
+  "town": "池店镇",
+  "entry": [
+   -1712.576,
+   3573.356
+  ],
+  "target": [
+   -1712.576,
+   3573.356
+  ],
+  "routeMs": 26,
+  "baselineFaults": 44,
+  "changed": false,
+  "original": {
+   "samples": 797,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 797,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5050.437278944076,
+   "steps": 16374
+  }
+ },
+ {
+  "id": "jn-r2-road-cfd3285f50e794f7",
+  "name": "未命名住宅道路段·3d0d166f",
+  "town": "池店镇",
+  "entry": [
+   -923.37,
+   7704.995
+  ],
+  "target": [
+   -923.37,
+   7704.995
+  ],
+  "routeMs": 104,
+  "baselineFaults": 3,
+  "changed": false,
+  "original": {
+   "samples": 138,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 138,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8939.023667896827,
+   "steps": 28945
+  }
+ },
+ {
+  "id": "jn-r2-road-d388b8978e3ee3d4",
+  "name": "未命名住宅道路段·295967a4",
+  "town": "池店镇",
+  "entry": [
+   95.6,
+   8103.524
+  ],
+  "target": [
+   95.6,
+   8103.524
+  ],
+  "routeMs": 56,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 376,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 376,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 9228.669088467692,
+   "steps": 29874
+  }
+ },
+ {
+  "id": "jn-r2-road-d41ff1869ba2b37d",
+  "name": "未命名道路段·dd3d76e3",
+  "town": "新塘街道",
+  "entry": [
+   3442.993,
+   14224.95
+  ],
+  "target": [
+   3442.993,
+   14224.95
+  ],
+  "routeMs": 140,
+  "baselineFaults": 18,
+  "changed": false,
+  "original": {
+   "samples": 1046,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1046,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 17942.595595110208,
+   "steps": 58073
+  }
+ },
+ {
+  "id": "jn-r2-road-dc222dd63642a12a",
+  "name": "未命名住宅道路段·e0185f8d",
+  "town": "池店镇",
+  "entry": [
+   16.186,
+   7966.131
+  ],
+  "target": [
+   16.186,
+   7966.131
+  ],
+  "routeMs": 22,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 426,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 426,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8930.826859924144,
+   "steps": 28910
+  }
+ },
+ {
+  "id": "jn-r2-road-de41dcc1fd04be80",
+  "name": "未命名住宅道路段·dc68e089",
+  "town": "罗山街道",
+  "entry": [
+   -1076.145,
+   14393.488
+  ],
+  "target": [
+   -1076.145,
+   14393.488
+  ],
+  "routeMs": 63,
+  "baselineFaults": 9,
+  "changed": false,
+  "original": {
+   "samples": 622,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 622,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 16881.156512758633,
+   "steps": 54629
+  }
+ },
+ {
+  "id": "jn-r2-road-df423c5c3dd250a0",
+  "name": "未命名住宅道路段·1a22b16f",
+  "town": "青阳街道",
+  "entry": [
+   -1039.073,
+   12683.711
+  ],
+  "target": [
+   -1039.073,
+   12683.711
+  ],
+  "routeMs": 42,
+  "baselineFaults": 8,
+  "changed": false,
+  "original": {
+   "samples": 358,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 358,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 14421.819230109319,
+   "steps": 46675
+  }
+ },
+ {
+  "id": "jn-r2-road-e0adf01eedbff800",
+  "name": "JJN Perimeter Rd",
+  "town": "青阳街道",
+  "entry": [
+   268.952,
+   13531.832
+  ],
+  "target": [
+   268.952,
+   13531.832
+  ],
+  "routeMs": 118,
+  "baselineFaults": 18,
+  "changed": false,
+  "original": {
+   "samples": 5595,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 5595,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 18459.555891209286,
+   "steps": 59733
+  }
+ },
+ {
+  "id": "jn-r2-road-e4e01b0e75b12d2d",
+  "name": "泉安北路",
+  "town": "池店镇",
+  "entry": [
+   -1181.293,
+   3599.246
+  ],
+  "target": [
+   -1181.293,
+   3599.246
+  ],
+  "routeMs": 29,
+  "baselineFaults": 19,
+  "changed": false,
+  "original": {
+   "samples": 1959,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1959,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4798.322469213727,
+   "steps": 15564
+  }
+ },
+ {
+  "id": "jn-r2-road-e6750a39107f808c",
+  "name": "鞋都路",
+  "town": "新塘街道",
+  "entry": [
+   3452.105,
+   14219.741
+  ],
+  "target": [
+   3452.105,
+   14219.741
+  ],
+  "routeMs": 125,
+  "baselineFaults": 19,
+  "changed": false,
+  "original": {
+   "samples": 1007,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1007,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 17926.01929449074,
+   "steps": 58019
+  }
+ },
+ {
+  "id": "jn-r2-road-e8797e53abb6134e",
+  "name": "未命名三级道路段·14edb036",
+  "town": "新塘街道",
+  "entry": [
+   -160.216,
+   16157.936
+  ],
+  "target": [
+   -160.216,
+   16157.936
+  ],
+  "routeMs": 89,
+  "baselineFaults": 5,
+  "changed": false,
+  "original": {
+   "samples": 851,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 851,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 19384.860968462788,
+   "steps": 62735
+  }
+ },
+ {
+  "id": "jn-r2-road-e9089c47adeb5827",
+  "name": "未命名住宅道路段·8b0cf794",
+  "town": "青阳街道",
+  "entry": [
+   -147.42,
+   11179.495
+  ],
+  "target": [
+   -147.42,
+   11179.495
+  ],
+  "routeMs": 61,
+  "baselineFaults": 8,
+  "changed": false,
+  "original": {
+   "samples": 213,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 213,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 12858.26981584746,
+   "steps": 41621
+  }
+ },
+ {
+  "id": "jn-r2-road-e9ef6c2df5a14a02",
+  "name": "未命名三级道路段·5701d59d",
+  "town": "新塘街道",
+  "entry": [
+   2871.568,
+   17091.202
+  ],
+  "target": [
+   2871.568,
+   17091.202
+  ],
+  "routeMs": 406,
+  "baselineFaults": 8,
+  "changed": false,
+  "original": {
+   "samples": 939,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 939,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 22036.299209841658,
+   "steps": 71325
+  }
+ },
+ {
+  "id": "jn-r2-road-e9f883083f574b9a",
+  "name": "未命名道路段·609d1e1c",
+  "town": "池店镇",
+  "entry": [
+   -2938.715,
+   3284.314
+  ],
+  "target": [
+   -2938.715,
+   3284.314
+  ],
+  "routeMs": 43,
+  "baselineFaults": 3,
+  "changed": false,
+  "original": {
+   "samples": 1092,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1092,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5171.27197403487,
+   "steps": 16780
+  }
+ },
+ {
+  "id": "jn-r2-road-ec19fbbe6d508d5b",
+  "name": "未命名三级道路段·695770f9",
+  "town": "青阳街道",
+  "entry": [
+   -751.249,
+   13184.643
+  ],
+  "target": [
+   -751.249,
+   13184.643
+  ],
+  "routeMs": 35,
+  "baselineFaults": 1,
+  "changed": true,
+  "reason": "涵沟前止于现有公共次干道交点，沟内的末端通向私人支路。",
+  "original": {
+   "samples": 1045,
+   "blocked": 1
+  },
+  "current": {
+   "samples": 1040,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 15143.525649355039,
+   "steps": 49011
+  }
+ },
+ {
+  "id": "jn-r2-road-f2fcbfaf5a18190e",
+  "name": "未命名三级道路段·3a6f6cc0",
+  "town": "新塘街道",
+  "entry": [
+   2860.505,
+   17083.593
+  ],
+  "target": [
+   2860.505,
+   17083.593
+  ],
+  "routeMs": 90,
+  "baselineFaults": 8,
+  "changed": false,
+  "original": {
+   "samples": 921,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 921,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 22040.87371664594,
+   "steps": 71340
+  }
+ },
+ {
+  "id": "jn-r2-road-f6c419a7ed6aa7a3",
+  "name": "未命名道路段·df957405",
+  "town": "池店镇",
+  "entry": [
+   -617.475,
+   3682.074
+  ],
+  "target": [
+   -617.475,
+   3682.074
+  ],
+  "routeMs": 43,
+  "baselineFaults": 18,
+  "changed": false,
+  "original": {
+   "samples": 2181,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 2181,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4861.5687058150625,
+   "steps": 15767
+  }
+ },
+ {
+  "id": "jn-r2-road-f714f7050d9623cd",
+  "name": "未命名道路段·6ba9ffa2",
+  "town": "池店镇",
+  "entry": [
+   -1173.353,
+   3329.087
+  ],
+  "target": [
+   -1173.353,
+   3329.087
+  ],
+  "routeMs": 9,
+  "baselineFaults": 38,
+  "changed": false,
+  "original": {
+   "samples": 2512,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 2512,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4517.916383090227,
+   "steps": 14656
+  }
+ },
+ {
+  "id": "jn-r2-road-ffa02b0c8eb08683",
+  "name": "未命名住宅道路段·4378aaf8",
+  "town": "池店镇",
+  "entry": [
+   494.904,
+   7788.08
+  ],
+  "target": [
+   494.904,
+   7788.08
+  ],
+  "routeMs": 42,
+  "baselineFaults": 3,
+  "changed": false,
+  "original": {
+   "samples": 666,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 666,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 9446.884959484032,
+   "steps": 30579
+  }
+ },
+ {
+  "id": "js-r2-241af86f9d3126",
+  "name": "未命名道路段 9d3126",
+  "town": "内坑镇",
+  "entry": [
+   -13706.08,
+   11316.45
+  ],
+  "target": [
+   -13706.08,
+   11316.45
+  ],
+  "routeMs": 285,
+  "baselineFaults": 1,
+  "changed": true,
+  "reason": "疏解公路交点移至同岸两条现有路面重叠处。",
+  "original": {
+   "samples": 67,
+   "blocked": 1
+  },
+  "current": {
+   "samples": 63,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 21599.195314823733,
+   "steps": 69885
+  }
+ },
+ {
+  "id": "js-r2-a2a4d422007133",
+  "name": "未命名道路段 007133",
+  "town": "龙湖镇",
+  "entry": [
+   3807.69,
+   26408.83
+  ],
+  "target": [
+   3807.69,
+   26408.83
+  ],
+  "routeMs": 233,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 201,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 201,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 36225.5354701844,
+   "steps": 117193
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-095fb722e79d6377",
+  "name": "新门街",
+  "town": "海滨街道",
+  "entry": [
+   -647.13,
+   560.76
+  ],
+  "target": [
+   -647.13,
+   560.76
+  ],
+  "routeMs": 11,
+  "baselineFaults": 33,
+  "changed": false,
+  "original": {
+   "samples": 1283,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1283,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 1209.7163967185754,
+   "steps": 3933
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-10794e8162edfc28",
+  "name": "南环路",
+  "town": "常泰街道",
+  "entry": [
+   -7231.31,
+   550.56
+  ],
+  "target": [
+   -7231.31,
+   550.56
+  ],
+  "routeMs": 123,
+  "baselineFaults": 10,
+  "changed": false,
+  "original": {
+   "samples": 3163,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 3163,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 7922.65754149314,
+   "steps": 25672
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-1ba15c837c5437e1",
+  "name": "江滨北路",
+  "town": "海滨街道",
+  "entry": [
+   -1714.96,
+   40.37
+  ],
+  "target": [
+   -1714.96,
+   40.37
+  ],
+  "routeMs": 9,
+  "baselineFaults": 5,
+  "changed": false,
+  "original": {
+   "samples": 2186,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 2186,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 2065.645140050842,
+   "steps": 6722
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-2cbfb2d65d3564a0",
+  "name": "林荫大道",
+  "town": "金龙街道",
+  "entry": [
+   -3538.62,
+   161.54
+  ],
+  "target": [
+   -3538.62,
+   161.54
+  ],
+  "routeMs": 33,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 975,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 975,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4170.318356906058,
+   "steps": 13537
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-4c5a23ba5b3aba83",
+  "name": "繁荣大道",
+  "town": "金龙街道",
+  "entry": [
+   -3536.49,
+   61.38
+  ],
+  "target": [
+   -3536.49,
+   61.38
+  ],
+  "routeMs": 23,
+  "baselineFaults": 7,
+  "changed": false,
+  "original": {
+   "samples": 1214,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1214,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4213.013206027819,
+   "steps": 13675
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-5cf85a8dd187cc67",
+  "name": "南环路",
+  "town": "金龙街道",
+  "entry": [
+   -3869.82,
+   1228.46
+  ],
+  "target": [
+   -3869.82,
+   1228.46
+  ],
+  "routeMs": 100,
+  "baselineFaults": 2,
+  "changed": false,
+  "original": {
+   "samples": 1415,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1415,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5102.345990454285,
+   "steps": 16552
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-607e2f6f1c0bf521",
+  "name": "笋江路",
+  "town": "金龙街道",
+  "entry": [
+   -3626.87,
+   600.67
+  ],
+  "target": [
+   -3626.87,
+   600.67
+  ],
+  "routeMs": 13,
+  "baselineFaults": 2,
+  "changed": false,
+  "original": {
+   "samples": 866,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 866,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4198.086267328928,
+   "steps": 13627
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-6e7a56f0aa2d83dc",
+  "name": "温陵路",
+  "town": "鲤中街道",
+  "entry": [
+   1000.21,
+   498.58
+  ],
+  "target": [
+   1000.21,
+   498.58
+  ],
+  "routeMs": 14,
+  "baselineFaults": 1,
+  "changed": false,
+  "original": {
+   "samples": 1319,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1319,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 1326.0868509889785,
+   "steps": 4310
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-712ff5e83c875efc",
+  "name": "笋江路",
+  "town": "金龙街道",
+  "entry": [
+   -3584.17,
+   592.46
+  ],
+  "target": [
+   -3584.17,
+   592.46
+  ],
+  "routeMs": 5,
+  "baselineFaults": 2,
+  "changed": false,
+  "original": {
+   "samples": 840,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 840,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4151.811298255192,
+   "steps": 13475
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-77c29bb465ca0de3",
+  "name": "七星路",
+  "town": "开元街道",
+  "entry": [
+   -754.08,
+   -1072.43
+  ],
+  "target": [
+   -754.08,
+   -1072.43
+  ],
+  "routeMs": 16,
+  "baselineFaults": 3,
+  "changed": false,
+  "original": {
+   "samples": 240,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 240,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 1742.1552581532508,
+   "steps": 5663
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-78334728758d9aa6",
+  "name": "池峰路",
+  "town": "金龙街道",
+  "entry": [
+   -4165.54,
+   1484.32
+  ],
+  "target": [
+   -4165.54,
+   1484.32
+  ],
+  "routeMs": 32,
+  "baselineFaults": 2,
+  "changed": false,
+  "original": {
+   "samples": 1158,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1158,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5605.1124762740965,
+   "steps": 18174
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-84b80317ed17a2f1",
+  "name": "南环路",
+  "town": "金龙街道",
+  "entry": [
+   -3867.1,
+   1245.04
+  ],
+  "target": [
+   -3867.1,
+   1245.04
+  ],
+  "routeMs": 19,
+  "baselineFaults": 2,
+  "changed": false,
+  "original": {
+   "samples": 1405,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1405,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5108.617934680376,
+   "steps": 16572
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-884580011d94f2b0",
+  "name": "未标名街段 1d94f2b0",
+  "town": "常泰街道",
+  "entry": [
+   -7644.28,
+   -261.73
+  ],
+  "target": [
+   -7644.28,
+   -261.73
+  ],
+  "routeMs": 52,
+  "baselineFaults": 17,
+  "changed": false,
+  "original": {
+   "samples": 802,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 802,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 9017.121871939064,
+   "steps": 29214
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-913baf9f2aac8fd8",
+  "name": "兴贤路",
+  "town": "江南街道",
+  "entry": [
+   -2426.02,
+   1762.86
+  ],
+  "target": [
+   -2426.02,
+   1762.86
+  ],
+  "routeMs": 46,
+  "baselineFaults": 8,
+  "changed": false,
+  "original": {
+   "samples": 2187,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 2187,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4882.878835202882,
+   "steps": 15830
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-a93391f795348954",
+  "name": "江滨南路",
+  "town": "浮桥街道",
+  "entry": [
+   -3664.04,
+   -2732.71
+  ],
+  "target": [
+   -3664.04,
+   -2732.71
+  ],
+  "routeMs": 91,
+  "baselineFaults": 4,
+  "changed": false,
+  "original": {
+   "samples": 6522,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 6522,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 6347.056784553345,
+   "steps": 20576
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-b44d2e871eff76ef",
+  "name": "池峰路",
+  "town": "金龙街道",
+  "entry": [
+   -4156.77,
+   1426.17
+  ],
+  "target": [
+   -4156.77,
+   1426.17
+  ],
+  "routeMs": 55,
+  "baselineFaults": 2,
+  "changed": false,
+  "original": {
+   "samples": 1162,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1162,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5494.103849128498,
+   "steps": 17818
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-ce4e659f2f21a71a",
+  "name": "南环路",
+  "town": "常泰街道",
+  "entry": [
+   -7219.3,
+   567.79
+  ],
+  "target": [
+   -7219.3,
+   567.79
+  ],
+  "routeMs": 94,
+  "baselineFaults": 10,
+  "changed": false,
+  "original": {
+   "samples": 3173,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 3173,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 7909.109507377651,
+   "steps": 25628
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-eb12d9f282ce70cf",
+  "name": "繁荣大道",
+  "town": "金龙街道",
+  "entry": [
+   -3527.66,
+   161.77
+  ],
+  "target": [
+   -3527.66,
+   161.77
+  ],
+  "routeMs": 3,
+  "baselineFaults": 2,
+  "changed": false,
+  "original": {
+   "samples": 1421,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1421,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4161.7319787562465,
+   "steps": 13509
+  }
+ },
+ {
+  "id": "lc-r2-osm-road-lc-f6360b1909e8f5a6",
+  "name": "江滨南路",
+  "town": "浮桥街道",
+  "entry": [
+   -5477.81,
+   -2798.97
+  ],
+  "target": [
+   -5477.81,
+   -2798.97
+  ],
+  "routeMs": 51,
+  "baselineFaults": 3,
+  "changed": false,
+  "original": {
+   "samples": 3301,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 3301,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8177.514936746913,
+   "steps": 26497
+  }
+ }
+]

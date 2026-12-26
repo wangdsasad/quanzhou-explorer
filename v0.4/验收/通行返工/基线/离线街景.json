@@ -1,0 +1,924 @@
+{
+  "sha256": "6219b2d92f6c63e9c050713be9a36c954dcb9198f793e9e5499b1cab03607110",
+  "mode": "standard",
+  "count": 4979,
+  "issues": [],
+  "requests": [],
+  "errors": [],
+  "windows": [
+    {
+      "town": "东湖街道",
+      "id": "fz-r2-a7d6ccddfc805a",
+      "road": "东岳前街",
+      "distance": 0,
+      "triangles": 120288,
+      "draw": 133,
+      "hud": "丰泽 · 东湖\n东岳前街",
+      "groundScreen": "fz-东湖街道-步行.jpg",
+      "aerialScreen": "fz-东湖街道-航拍.jpg",
+      "ms": 827,
+      "problems": []
+    },
+    {
+      "town": "东湖街道",
+      "id": "fz-r2-875d2f8ff1e14a",
+      "road": "齐云山公路",
+      "distance": 0,
+      "triangles": 100843,
+      "draw": 101,
+      "hud": "丰泽 · 东湖\n齐云山公路",
+      "ms": 81,
+      "problems": []
+    },
+    {
+      "town": "丰泽街道",
+      "id": "fz-r2-f26f74e49339d2",
+      "road": "未命名道路段 9339d2",
+      "distance": 0,
+      "triangles": 385818,
+      "draw": 99,
+      "hud": "丰泽 · 丰泽\n未命名道路段 9339d2",
+      "groundScreen": "fz-丰泽街道-步行.jpg",
+      "ms": 849,
+      "problems": []
+    },
+    {
+      "town": "丰泽街道",
+      "id": "fz-r2-d0bd36a5b1fb94",
+      "road": "未命名道路段 b1fb94",
+      "distance": 0,
+      "triangles": 440240,
+      "draw": 131,
+      "hud": "丰泽 · 丰泽\n未命名道路段 b1fb94",
+      "ms": 483,
+      "problems": []
+    },
+    {
+      "town": "临海街道",
+      "id": "fz-r2-a3ab0e1beb2ff8",
+      "road": "后亭路",
+      "distance": 0,
+      "triangles": 83918,
+      "draw": 75,
+      "hud": "丰泽 · 临海\n后亭路",
+      "groundScreen": "fz-临海街道-步行.jpg",
+      "ms": 433,
+      "problems": []
+    },
+    {
+      "town": "临海街道",
+      "id": "fz-r2-110a20a22cf74e",
+      "road": "石头街",
+      "distance": 0,
+      "triangles": 159960,
+      "draw": 85,
+      "hud": "丰泽 · 临海\n石头街",
+      "ms": 265,
+      "problems": []
+    },
+    {
+      "town": "北峰街道",
+      "id": "fz-r2-92eff7185583a2",
+      "road": "霞美街",
+      "distance": 0,
+      "triangles": 93107,
+      "draw": 87,
+      "hud": "丰泽 · 北峰\n霞美街",
+      "groundScreen": "fz-北峰街道-步行.jpg",
+      "ms": 552,
+      "problems": []
+    },
+    {
+      "town": "北峰街道",
+      "id": "fz-r2-7152d7803b6a2c",
+      "road": "霞东路",
+      "distance": 0,
+      "triangles": 85873,
+      "draw": 74,
+      "hud": "丰泽 · 北峰\n霞东路",
+      "ms": 138,
+      "problems": []
+    },
+    {
+      "town": "华大街道",
+      "id": "fz-r2-955a5be7cbd503",
+      "road": "毓兴街",
+      "distance": 0,
+      "triangles": 121349,
+      "draw": 128,
+      "hud": "丰泽 · 华大\n毓兴街",
+      "groundScreen": "fz-华大街道-步行.jpg",
+      "ms": 483,
+      "problems": []
+    },
+    {
+      "town": "华大街道",
+      "id": "fz-r2-d39cc4bc435cfa",
+      "road": "环山西路",
+      "distance": 0,
+      "triangles": 103631,
+      "draw": 109,
+      "hud": "丰泽 · 华大\n环山西路",
+      "ms": 62,
+      "problems": []
+    },
+    {
+      "town": "城东街道",
+      "id": "fz-r2-de192b820bb704",
+      "road": "通源街",
+      "distance": 0,
+      "triangles": 104206,
+      "draw": 163,
+      "hud": "丰泽 · 城东\n通源街",
+      "groundScreen": "fz-城东街道-步行.jpg",
+      "ms": 542,
+      "problems": []
+    },
+    {
+      "town": "城东街道",
+      "id": "fz-r2-1ca947f24b05c7",
+      "road": "浔江路",
+      "distance": 0,
+      "triangles": 183561,
+      "draw": 152,
+      "hud": "丰泽 · 城东\n浔江路",
+      "ms": 137,
+      "problems": []
+    },
+    {
+      "town": "泉秀街道",
+      "id": "fz-r2-26f2ea42a22b03",
+      "road": "灯福街",
+      "distance": 0,
+      "triangles": 526143,
+      "draw": 94,
+      "hud": "丰泽 · 泉秀\n灯福街",
+      "groundScreen": "fz-泉秀街道-步行.jpg",
+      "ms": 811,
+      "problems": []
+    },
+    {
+      "town": "泉秀街道",
+      "id": "fz-r2-b4b14e336490cb",
+      "road": "浦西路",
+      "distance": 0,
+      "triangles": 148479,
+      "draw": 102,
+      "hud": "丰泽 · 泉秀\n浦西路",
+      "ms": 177,
+      "problems": []
+    },
+    {
+      "town": "常泰街道",
+      "id": "lc-r2-osm-road-lc-e7d6ca8425924c20",
+      "road": "未标名街段 25924c20",
+      "distance": 0,
+      "triangles": 93893,
+      "draw": 64,
+      "hud": "鲤城 · 常泰\n未标名街段 25924c20",
+      "groundScreen": "lc-常泰街道-步行.jpg",
+      "aerialScreen": "lc-常泰街道-航拍.jpg",
+      "ms": 509,
+      "problems": []
+    },
+    {
+      "town": "常泰街道",
+      "id": "lc-r2-osm-road-lc-d5e8c2176d710401",
+      "road": "未标名街段 6d710401",
+      "distance": 0,
+      "triangles": 101563,
+      "draw": 65,
+      "hud": "鲤城 · 常泰\n未标名街段 6d710401",
+      "ms": 60,
+      "problems": []
+    },
+    {
+      "town": "浮桥街道",
+      "id": "lc-r2-osm-road-lc-2224ce1d892a4dfe",
+      "road": "繁荣大道",
+      "distance": 0,
+      "triangles": 114097,
+      "draw": 67,
+      "hud": "鲤城 · 浮桥\n繁荣大道",
+      "groundScreen": "lc-浮桥街道-步行.jpg",
+      "ms": 431,
+      "problems": []
+    },
+    {
+      "town": "浮桥街道",
+      "id": "lc-r2-osm-road-lc-a93391f795348954",
+      "road": "江滨南路",
+      "distance": 0,
+      "triangles": 96421,
+      "draw": 101,
+      "hud": "鲤城 · 浮桥\n江滨南路",
+      "ms": 146,
+      "problems": []
+    },
+    {
+      "town": "海滨街道",
+      "id": "lc-r2-osm-road-lc-1ba15c837c5437e1",
+      "road": "江滨北路",
+      "distance": 0,
+      "triangles": 133296,
+      "draw": 166,
+      "hud": "鲤城 · 海滨\n江滨北路",
+      "groundScreen": "lc-海滨街道-步行.jpg",
+      "ms": 501,
+      "problems": []
+    },
+    {
+      "town": "海滨街道",
+      "id": "lc-r2-osm-road-lc-85494bc9f39b42da",
+      "road": "金洲街",
+      "distance": 0,
+      "triangles": 250944,
+      "draw": 144,
+      "hud": "鲤城 · 海滨\n金洲街",
+      "ms": 124,
+      "problems": []
+    },
+    {
+      "town": "江南街道",
+      "id": "lc-r2-osm-road-lc-7062607dfa21b383",
+      "road": "常兴路",
+      "distance": 0,
+      "triangles": 118700,
+      "draw": 94,
+      "hud": "鲤城 · 江南\n常兴路",
+      "groundScreen": "lc-江南街道-步行.jpg",
+      "ms": 544,
+      "problems": []
+    },
+    {
+      "town": "江南街道",
+      "id": "lc-r2-osm-road-lc-aef11c7af9551c98",
+      "road": "未标名街段 f9551c98",
+      "distance": 0,
+      "triangles": 115661,
+      "draw": 109,
+      "hud": "鲤城 · 江南\n未标名街段 f9551c98",
+      "ms": 68,
+      "problems": []
+    },
+    {
+      "town": "金龙街道",
+      "id": "lc-r2-osm-road-lc-45cdb20cc2d5c7d6",
+      "road": "池峰路",
+      "distance": 0,
+      "triangles": 166234,
+      "draw": 238,
+      "hud": "鲤城 · 金龙\n池峰路",
+      "groundScreen": "lc-金龙街道-步行.jpg",
+      "ms": 528,
+      "problems": []
+    },
+    {
+      "town": "金龙街道",
+      "id": "lc-r2-osm-road-lc-febaa2e9de9658e1",
+      "road": "鼎盛路",
+      "distance": 0,
+      "triangles": 119432,
+      "draw": 79,
+      "hud": "鲤城 · 金龙\n鼎盛路",
+      "ms": 65,
+      "problems": []
+    },
+    {
+      "town": "开元街道",
+      "id": "lc-r2-osm-road-lc-0bc4a611091a815f",
+      "road": "西街",
+      "distance": 0,
+      "triangles": 1515472,
+      "draw": 333,
+      "hud": "鲤城 · 开元\n西街",
+      "groundScreen": "lc-开元街道-步行.jpg",
+      "ms": 923,
+      "problems": []
+    },
+    {
+      "town": "开元街道",
+      "id": "lc-r2-osm-road-lc-fdc599c77e1dc7dc",
+      "road": "学府街",
+      "distance": 0,
+      "triangles": 699884,
+      "draw": 279,
+      "hud": "鲤城 · 开元\n学府街",
+      "ms": 350,
+      "problems": []
+    },
+    {
+      "town": "鲤中街道",
+      "id": "lc-r2-osm-road-lc-85750f303ee70d76",
+      "road": "涂门街",
+      "distance": 0,
+      "triangles": 379310,
+      "draw": 186,
+      "hud": "鲤城 · 鲤中\n涂门街",
+      "groundScreen": "lc-鲤中街道-步行.jpg",
+      "ms": 665,
+      "problems": []
+    },
+    {
+      "town": "鲤中街道",
+      "id": "lc-r2-osm-road-lc-69dd769349915b49",
+      "road": "广灵路",
+      "distance": 0,
+      "triangles": 457372,
+      "draw": 175,
+      "hud": "鲤城 · 鲤中\n广灵路",
+      "ms": 201,
+      "problems": []
+    },
+    {
+      "town": "青阳街道",
+      "id": "jn-r2-road-962dc5c082572e10",
+      "road": "世纪大道",
+      "distance": 0,
+      "triangles": 88630,
+      "draw": 72,
+      "hud": "晋江 · 青阳\n世纪大道",
+      "groundScreen": "jn-青阳街道-步行.jpg",
+      "aerialScreen": "jn-青阳街道-航拍.jpg",
+      "ms": 551,
+      "problems": []
+    },
+    {
+      "town": "青阳街道",
+      "id": "jn-r2-road-83a9559219eab149",
+      "road": "未命名住宅道路段·fc458b2d",
+      "distance": 0,
+      "triangles": 152639,
+      "draw": 78,
+      "hud": "晋江 · 青阳\n未命名住宅道路段·fc458b2d",
+      "ms": 205,
+      "problems": []
+    },
+    {
+      "town": "西园街道",
+      "id": "jn-r2-road-a07e8978ec0afb02",
+      "road": "未命名住宅道路段·66d041f9",
+      "distance": 0,
+      "triangles": 132593,
+      "draw": 66,
+      "hud": "晋江 · 西园\n未命名住宅道路段·66d041f9",
+      "groundScreen": "jn-西园街道-步行.jpg",
+      "ms": 444,
+      "problems": []
+    },
+    {
+      "town": "西园街道",
+      "id": "jn-r2-road-d43fe6c55aa307b7",
+      "road": "未命名住宅道路段·25ad7575",
+      "distance": 0,
+      "triangles": 122020,
+      "draw": 63,
+      "hud": "晋江 · 西园\n未命名住宅道路段·25ad7575",
+      "ms": 86,
+      "problems": []
+    },
+    {
+      "town": "罗山街道",
+      "id": "jn-r2-road-722aef8a537efee6",
+      "road": "世纪大道",
+      "distance": 0,
+      "triangles": 90289,
+      "draw": 73,
+      "hud": "晋江 · 罗山\n世纪大道",
+      "groundScreen": "jn-罗山街道-步行.jpg",
+      "ms": 488,
+      "problems": []
+    },
+    {
+      "town": "罗山街道",
+      "id": "jn-r2-road-a523430a1ccb006f",
+      "road": "未命名生活街道段·cb5f310a",
+      "distance": 0,
+      "triangles": 97127,
+      "draw": 66,
+      "hud": "晋江 · 罗山\n未命名生活街道段·cb5f310a",
+      "ms": 65,
+      "problems": []
+    },
+    {
+      "town": "新塘街道",
+      "id": "jn-r2-road-bfc9d0c30e5b9cae",
+      "road": "未命名住宅道路段·e28e8b56",
+      "distance": 0,
+      "triangles": 85640,
+      "draw": 61,
+      "hud": "晋江 · 新塘\n未命名住宅道路段·e28e8b56",
+      "groundScreen": "jn-新塘街道-步行.jpg",
+      "ms": 495,
+      "problems": []
+    },
+    {
+      "town": "新塘街道",
+      "id": "jn-r2-road-d1c3a560306ae42a",
+      "road": "未命名步道段·f6fc6f28",
+      "distance": 0,
+      "triangles": 128351,
+      "draw": 69,
+      "hud": "晋江 · 新塘\n未命名步道段·f6fc6f28",
+      "ms": 118,
+      "problems": []
+    },
+    {
+      "town": "灵源街道",
+      "id": "jn-r2-road-0dec230688dd5453",
+      "road": "未命名生活街道段·350934cb",
+      "distance": 0,
+      "triangles": 94117,
+      "draw": 60,
+      "hud": "晋江 · 灵源\n未命名生活街道段·350934cb",
+      "groundScreen": "jn-灵源街道-步行.jpg",
+      "ms": 432,
+      "problems": []
+    },
+    {
+      "town": "灵源街道",
+      "id": "jn-r2-road-a8166ca272462c10",
+      "road": "未命名生活街道段·c2ef4c24",
+      "distance": 0,
+      "triangles": 99923,
+      "draw": 64,
+      "hud": "晋江 · 灵源\n未命名生活街道段·c2ef4c24",
+      "ms": 150,
+      "problems": []
+    },
+    {
+      "town": "池店镇",
+      "id": "jn-r2-road-38b17fcd27eca25f",
+      "road": "未命名三级道路段·9b4c4bee",
+      "distance": 0,
+      "triangles": 115215,
+      "draw": 72,
+      "hud": "晋江 · 池店\n未命名三级道路段·9b4c4bee",
+      "groundScreen": "jn-池店镇-步行.jpg",
+      "ms": 523,
+      "problems": []
+    },
+    {
+      "town": "池店镇",
+      "id": "jn-r2-road-c8689dd343bdc0e4",
+      "road": "乐园路",
+      "distance": 0,
+      "triangles": 115707,
+      "draw": 98,
+      "hud": "晋江 · 池店\n乐园路",
+      "ms": 70,
+      "problems": []
+    },
+    {
+      "town": "西滨镇",
+      "id": "jn-r2-road-773b3125f0b75b2e",
+      "road": "未命名住宅道路段·63b83a33",
+      "distance": 0,
+      "triangles": 79006,
+      "draw": 67,
+      "hud": "晋江 · 西滨\n未命名住宅道路段·63b83a33",
+      "groundScreen": "jn-西滨镇-步行.jpg",
+      "ms": 440,
+      "problems": []
+    },
+    {
+      "town": "西滨镇",
+      "id": "jn-r2-road-b9298c8835ff2b73",
+      "road": "未命名住宅道路段·c5590f88",
+      "distance": 0,
+      "triangles": 76250,
+      "draw": 57,
+      "hud": "晋江 · 西滨\n未命名住宅道路段·c5590f88",
+      "ms": 66,
+      "problems": []
+    },
+    {
+      "town": "紫帽镇",
+      "id": "jn-r2-road-36b5f48c6420791a",
+      "road": "303县道",
+      "distance": 0,
+      "triangles": 78585,
+      "draw": 60,
+      "hud": "晋江 · 紫帽\n303县道",
+      "groundScreen": "jn-紫帽镇-步行.jpg",
+      "ms": 417,
+      "problems": []
+    },
+    {
+      "town": "紫帽镇",
+      "id": "jn-r2-road-aac539098233a4fd",
+      "road": "未命名住宅道路段·60679b66",
+      "distance": 0,
+      "triangles": 132814,
+      "draw": 71,
+      "hud": "晋江 · 紫帽\n未命名住宅道路段·60679b66",
+      "ms": 101,
+      "problems": []
+    },
+    {
+      "town": "东石镇",
+      "id": "js-r2-ee1551b312f4db",
+      "road": "东福路",
+      "distance": 0,
+      "triangles": 75974,
+      "draw": 60,
+      "hud": "晋江 · 东石\n东福路",
+      "groundScreen": "js-东石镇-步行.jpg",
+      "aerialScreen": "js-东石镇-航拍.jpg",
+      "ms": 449,
+      "problems": []
+    },
+    {
+      "town": "东石镇",
+      "id": "js-r2-aec55cdff854cc",
+      "road": "东华路",
+      "distance": 0,
+      "triangles": 91189,
+      "draw": 66,
+      "hud": "晋江 · 东石\n东华路",
+      "ms": 88,
+      "problems": []
+    },
+    {
+      "town": "内坑镇",
+      "id": "js-r2-e7b8b4d6e85b25",
+      "road": "未命名道路段 e85b25",
+      "distance": 0,
+      "triangles": 88944,
+      "draw": 57,
+      "hud": "晋江 · 内坑\n未命名道路段 e85b25",
+      "groundScreen": "js-内坑镇-步行.jpg",
+      "ms": 396,
+      "problems": []
+    },
+    {
+      "town": "内坑镇",
+      "id": "js-r2-e496768afe4b78",
+      "road": "未命名道路段 fe4b78",
+      "distance": 0,
+      "triangles": 95763,
+      "draw": 56,
+      "hud": "晋江 · 内坑\n未命名道路段 fe4b78",
+      "ms": 102,
+      "problems": []
+    },
+    {
+      "town": "永和镇",
+      "id": "js-r2-ab5072d71b4f7f",
+      "road": "未命名道路段 1b4f7f",
+      "distance": 0,
+      "triangles": 75578,
+      "draw": 52,
+      "hud": "晋江 · 永和\n未命名道路段 1b4f7f",
+      "groundScreen": "js-永和镇-步行.jpg",
+      "ms": 398,
+      "problems": []
+    },
+    {
+      "town": "永和镇",
+      "id": "js-r2-4a9479f4a70590",
+      "road": "国际企业大道",
+      "distance": 0,
+      "triangles": 95591,
+      "draw": 65,
+      "hud": "晋江 · 永和\n国际企业大道",
+      "ms": 122,
+      "problems": []
+    },
+    {
+      "town": "磁灶镇",
+      "id": "js-r2-030a7a5ab8d92d",
+      "road": "未命名道路段 b8d92d",
+      "distance": 0,
+      "triangles": 107209,
+      "draw": 63,
+      "hud": "晋江 · 磁灶\n未命名道路段 b8d92d",
+      "groundScreen": "js-磁灶镇-步行.jpg",
+      "ms": 444,
+      "problems": []
+    },
+    {
+      "town": "磁灶镇",
+      "id": "js-r2-f37e3bb435b36a",
+      "road": "未命名道路段 35b36a",
+      "distance": 0,
+      "triangles": 101297,
+      "draw": 66,
+      "hud": "晋江 · 磁灶\n未命名道路段 35b36a",
+      "ms": 117,
+      "problems": []
+    },
+    {
+      "town": "英林镇",
+      "id": "js-r2-7a8d6d97f84ddc",
+      "road": "龙西村校址附近无名主路（地址级推估）",
+      "distance": 0,
+      "triangles": 71350,
+      "draw": 61,
+      "hud": "晋江 · 英林\n龙西村校址附近无名主路（地址级推估）",
+      "groundScreen": "js-英林镇-步行.jpg",
+      "ms": 400,
+      "problems": []
+    },
+    {
+      "town": "英林镇",
+      "id": "js-r2-2dffb00c434008",
+      "road": "未命名道路段 434008",
+      "distance": 0,
+      "triangles": 90090,
+      "draw": 101,
+      "hud": "晋江 · 英林\n未命名道路段 434008",
+      "ms": 79,
+      "problems": []
+    },
+    {
+      "town": "龙湖镇",
+      "id": "js-r2-a5f6bbe3e5e185",
+      "road": "福林村附近无名生活路（村级推估）",
+      "distance": 0,
+      "triangles": 92386,
+      "draw": 60,
+      "hud": "晋江 · 龙湖\n福林村附近无名生活路（村级推估）",
+      "groundScreen": "js-龙湖镇-步行.jpg",
+      "ms": 421,
+      "problems": []
+    },
+    {
+      "town": "龙湖镇",
+      "id": "js-r2-3557e5691bcc8f",
+      "road": "未命名道路段 1bcc8f",
+      "distance": 0,
+      "triangles": 69333,
+      "draw": 58,
+      "hud": "晋江 · 龙湖\n未命名道路段 1bcc8f",
+      "ms": 73,
+      "problems": []
+    }
+  ],
+  "previousPreserved": true,
+  "readyMs": 4423,
+  "api": [
+    "pois",
+    "state",
+    "streetIds",
+    "spawn",
+    "flyTo",
+    "landAt",
+    "flyPlace",
+    "walkPlace",
+    "landingPlace",
+    "placeSurface",
+    "isWalkable",
+    "probePoint",
+    "streetLanding",
+    "streetDeclaredLanding",
+    "flyStreet",
+    "walkStreet",
+    "getStreet",
+    "evidenceForStreet",
+    "streetEvidence",
+    "streetRenderStats",
+    "getStreetRenderStatus"
+  ],
+  "inAppCount": 4979,
+  "landingProbes": {
+    "count": 4979,
+    "invalid": 0,
+    "invalidExamples": [],
+    "moved": 2,
+    "movedExamples": [
+      {
+        "id": "fz-r2-c8e595fb0100e1",
+        "x": 881.0465828859477,
+        "z": 3430.5575822497376,
+        "rawError": 14.75,
+        "invalid": false,
+        "stops": 1,
+        "samples": 5,
+        "faults": [
+          {
+            "index": 3,
+            "x": 866.5783341795645,
+            "z": 3427.6770081114337,
+            "noFloor": true,
+            "wall": true
+          }
+        ]
+      },
+      {
+        "id": "lc-r2-osm-road-lc-095fb722e79d6377",
+        "x": -647.13,
+        "z": 557.76,
+        "rawError": 3,
+        "invalid": false,
+        "stops": 0,
+        "samples": 5,
+        "faults": []
+      }
+    ]
+  },
+  "centerline": {
+    "probes": 24895,
+    "blocked": 11,
+    "problemSegments": 10,
+    "examples": [
+      {
+        "id": "fz-r2-5b31659a63e2fe",
+        "x": -122.32,
+        "z": -2665.9,
+        "rawError": 0,
+        "invalid": false,
+        "stops": 1,
+        "samples": 5,
+        "faults": [
+          {
+            "index": 5,
+            "x": -144.66500363871805,
+            "z": -2488.525406913686,
+            "noFloor": true,
+            "wall": false
+          }
+        ]
+      },
+      {
+        "id": "fz-r2-8b9739462e03f0",
+        "x": -1818.16,
+        "z": -2088.25,
+        "rawError": 0,
+        "invalid": false,
+        "stops": 1,
+        "samples": 5,
+        "faults": [
+          {
+            "index": 5,
+            "x": -1605.9999860509042,
+            "z": -1895.3198482391979,
+            "noFloor": false,
+            "wall": true
+          }
+        ]
+      },
+      {
+        "id": "fz-r2-c8e595fb0100e1",
+        "x": 881.0465828859477,
+        "z": 3430.5575822497376,
+        "rawError": 14.75,
+        "invalid": false,
+        "stops": 1,
+        "samples": 5,
+        "faults": [
+          {
+            "index": 3,
+            "x": 866.5783341795645,
+            "z": 3427.6770081114337,
+            "noFloor": true,
+            "wall": true
+          }
+        ]
+      },
+      {
+        "id": "jn-r2-road-df423c5c3dd250a0",
+        "x": -1039.073,
+        "z": 12683.711,
+        "rawError": 0,
+        "invalid": false,
+        "stops": 1,
+        "samples": 5,
+        "faults": [
+          {
+            "index": 2,
+            "x": -985.4099782187399,
+            "z": 12730.365502620552,
+            "noFloor": true,
+            "wall": false
+          }
+        ]
+      },
+      {
+        "id": "jn-r2-road-a786dd14f8c08b7d",
+        "x": -377.496,
+        "z": 10248.69,
+        "rawError": 0,
+        "invalid": false,
+        "stops": 1,
+        "samples": 5,
+        "faults": [
+          {
+            "index": 3,
+            "x": -383.3559879032212,
+            "z": 10250.110648679729,
+            "noFloor": true,
+            "wall": false
+          }
+        ]
+      },
+      {
+        "id": "jn-r2-road-c49840c8731d3d7d",
+        "x": -4430.145,
+        "z": 18567.02,
+        "rawError": 0,
+        "invalid": false,
+        "stops": 1,
+        "samples": 5,
+        "faults": [
+          {
+            "index": 5,
+            "x": -4405.941000000001,
+            "z": 18505.932,
+            "noFloor": true,
+            "wall": false
+          }
+        ]
+      },
+      {
+        "id": "jn-r2-road-cfd3285f50e794f7",
+        "x": -923.37,
+        "z": 7704.995,
+        "rawError": 0,
+        "invalid": false,
+        "stops": 1,
+        "samples": 5,
+        "faults": [
+          {
+            "index": 2,
+            "x": -922.838,
+            "z": 7732.381,
+            "noFloor": true,
+            "wall": false
+          }
+        ]
+      },
+      {
+        "id": "jn-r2-road-9aeb4168d7633cc8",
+        "x": 654.806,
+        "z": 7309.272,
+        "rawError": 0,
+        "invalid": false,
+        "stops": 1,
+        "samples": 5,
+        "faults": [
+          {
+            "index": 3,
+            "x": 654.4843048955169,
+            "z": 7303.0760014749185,
+            "noFloor": true,
+            "wall": false
+          }
+        ]
+      },
+      {
+        "id": "jn-r2-road-9b43f67fb1ce1531",
+        "x": -2214.257,
+        "z": 2987.034,
+        "rawError": 0,
+        "invalid": false,
+        "stops": 1,
+        "samples": 5,
+        "faults": [
+          {
+            "index": 5,
+            "x": -2241.3200195463287,
+            "z": 2937.002277857478,
+            "noFloor": true,
+            "wall": false
+          }
+        ]
+      },
+      {
+        "id": "jn-r2-road-8a69216a4a204286",
+        "x": -3759.756,
+        "z": 7308.993,
+        "rawError": 0,
+        "invalid": false,
+        "stops": 2,
+        "samples": 5,
+        "faults": [
+          {
+            "index": 2,
+            "x": -3785.905685701589,
+            "z": 7363.445615308429,
+            "noFloor": true,
+            "wall": false
+          },
+          {
+            "index": 5,
+            "x": -3678.7595769595614,
+            "z": 7220.396962508537,
+            "noFloor": true,
+            "wall": false
+          }
+        ]
+      }
+    ]
+  },
+  "streetTowns": 28,
+  "legacy": {
+    "count": 43,
+    "problems": []
+  },
+  "ride": true,
+  "backToOldTown": true,
+  "sameBuild": true,
+  "passed": true,
+  "durationMs": 26982
+}

@@ -1,0 +1,16 @@
+{
+  "testedPathPoints": 1526,
+  "testedWallPoints": 86,
+  "skippedOverlays": [
+    {
+      "id": "lc-inferred-osm-road-lc-2c0352f6f0647b4d-01",
+      "reason": "overlaps existing mapped building"
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-2c0352f6f0647b4d-02",
+      "reason": "overlaps existing mapped building"
+    }
+  ],
+  "blocked": [],
+  "missing": []
+}

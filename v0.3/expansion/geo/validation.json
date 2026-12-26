@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "checks": {
+    "requiredTopLevelKeys": true,
+    "wgs84OriginMatchesAgreement": true,
+    "boundsAreOrdered": true,
+    "all36TownBoundariesPresent": true,
+    "allBoundaryRingsClosedAndNonempty": true,
+    "boundaryRingsUseSameLocalFrameAsBounds": true,
+    "waterPolygonsValidAtSerializedPrecision": true,
+    "parksValidAtSerializedPrecision": true,
+    "noCollapsedWaterRings": true,
+    "mappedWaterAreaPreservedWithin1Percent": true,
+    "legacyAndNewWaterFeaturesValid": true,
+    "legacyPlusNewWaterUnionValid": true,
+    "baseHasRoads": true,
+    "baseHasWaterAndShoreline": true,
+    "baseHasMappedBuildings": true,
+    "numericFeatureValuesFinite": true,
+    "all36HaveMergedMappedRoadGeometry": true,
+    "allAvailablePlaceAnchorsInsideBounds": true,
+    "noSyntheticOpenSeaFill": true,
+    "oldRegionWasReadOnly": true
+  },
+  "baseBytes": 2851325,
+  "counts": {
+    "targetTownBoundaries": 36,
+    "boundaryRows": 41,
+    "roads": 8983,
+    "roadWaysIntersectingBase": 8924,
+    "bridgedRoadWays": 1198,
+    "waterPolygons": 182,
+    "parkPolygons": 218,
+    "buildingFootprints": 2031,
+    "naturalTreeNodes": 15,
+    "shorelineFragments": 181,
+    "shorelineLengthKm": 179.27,
+    "newMappedRoadLengthKm": 4335.08
+  },
+  "waterGeometryAtSerializedPrecision": {
+    "valid": true,
+    "invalidIndices": [],
+    "shortOrCollapsedRingIndices": [],
+    "precision": "0.001 local metre with GEOS buffer(0) repair after quantisation",
+    "repairStats": {
+      "inputPolygonComponents": 182,
+      "buffer0Repairs": 16,
+      "collapsedInteriorRingsDropped": 6,
+      "outputPolygonComponents": 182
+    },
+    "areaBeforeM2": 17894731.496,
+    "areaAfterM2": 17894731.769,
+    "areaDeltaPercent": 2e-06
+  },
+  "roadwaySampleStats": {
+    "all36MergedMappedRoadLengthKmMin": 20.09,
+    "all36MergedMappedRoadLengthKmMax": 271.92,
+    "townsWithNewOsmRoads": 34
+  },
+  "placeAnchorStats": {
+    "filesFound": 4,
+    "places": 42,
+    "insideTownBoundary": 40,
+    "within100mOfTownBoundary": 40,
+    "withinMapBounds": 42,
+    "inMappedWater": 0,
+    "doorLandingsInMappedWater": 1,
+    "nearestRoadDistanceMMax": 240.6
+  },
+  "roadWaterOverlapStats": {
+    "fragmentsOver4m": 652,
+    "bridgeTagged": 474,
+    "notTaggedBridge": 178,
+    "notTaggedMajorClass2": 38,
+    "notTaggedBridgeTotalOverlapKm": 3.127
+  },
+  "combinedWaterGeometry": {
+    "legacyWaterFeatures": 35,
+    "newWaterFeatures": 182,
+    "legacyInvalidIndividualIndices": [],
+    "newInvalidIndividualIndices": [],
+    "unionIsValid": true,
+    "unionAreaKm2": 60.796
+  }
+}

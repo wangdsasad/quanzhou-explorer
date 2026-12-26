@@ -1,0 +1,137 @@
+{
+  "sha": "6219b2d92f6c63e9c050713be9a36c954dcb9198f793e9e5499b1cab03607110",
+  "checks": 15,
+  "errors": [],
+  "issues": [],
+  "shots": [
+    {
+      "name": "上帝飞行",
+      "god": true,
+      "explorer": false,
+      "cam": [
+        16.7,
+        46,
+        8.06
+      ],
+      "x": 16.7,
+      "z": 8.06,
+      "ride": true,
+      "cycling": true,
+      "air": false,
+      "visible": false,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "tris": 1523773
+    },
+    {
+      "name": "飞行中开图",
+      "god": true,
+      "explorer": true,
+      "cam": [
+        -603.3070755868392,
+        47.335999999999984,
+        -689.5177595703685
+      ],
+      "x": 16.7,
+      "z": 8.06,
+      "ride": true,
+      "cycling": true,
+      "air": false,
+      "visible": false,
+      "levels": [
+        -1,
+        -1,
+        2,
+        -1
+      ],
+      "tris": 632874
+    },
+    {
+      "name": "泉博自由飞行",
+      "god": true,
+      "explorer": false,
+      "cam": [
+        -549.7140367698149,
+        46,
+        -2436.2447145088386
+      ],
+      "x": 16.7,
+      "z": 8.06,
+      "ride": true,
+      "cycling": false,
+      "air": false,
+      "visible": false,
+      "levels": [
+        1,
+        0,
+        2,
+        -1
+      ],
+      "tris": 602883
+    },
+    {
+      "name": "安全降落",
+      "god": false,
+      "explorer": false,
+      "cam": [
+        24.71239922436818,
+        2.45,
+        9.248048260528236
+      ],
+      "x": 16.7,
+      "z": 8.06,
+      "ride": false,
+      "cycling": false,
+      "air": false,
+      "visible": true,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "tris": 1110750
+    }
+  ],
+  "requests": [],
+  "slow": 0.16640000000000008,
+  "fast": 933.1199999999998,
+  "land": {
+    "god": false,
+    "explorer": false,
+    "cam": [
+      24.71239922436818,
+      2.45,
+      9.248048260528236
+    ],
+    "x": 16.7,
+    "z": 8.06,
+    "ride": false,
+    "cycling": false,
+    "air": false,
+    "visible": true,
+    "levels": [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "tris": 1110750
+  },
+  "poi": {
+    "total": 135,
+    "counts": {
+      "old": 76,
+      "place": 43,
+      "site": 4,
+      "facade": 12,
+      "street": 0
+    },
+    "missing": [],
+    "unsafe": []
+  }
+}

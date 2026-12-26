@@ -1,0 +1,50 @@
+[
+ {
+  "id": "base-lot:1542",
+  "target": [
+   -34.41043,
+   1743.49711
+  ],
+  "routeMs": 104,
+  "walk": {
+   "ok": true,
+   "metres": 2087.3956946433846,
+   "steps": 6776
+  },
+  "access": {
+   "ok": true,
+   "metres": 20.685962600055156,
+   "steps": 68
+  },
+  "roadId": "base:571",
+  "roadTarget": [
+   -37.19945,
+   1762.70624
+  ],
+  "roadMetres": 2066.7097320433295
+ },
+ {
+  "id": "base-lot:1543",
+  "target": [
+   -26.80665,
+   1748.44446
+  ],
+  "routeMs": 3,
+  "walk": {
+   "ok": true,
+   "metres": 2087.2703578872574,
+   "steps": 6777
+  },
+  "access": {
+   "ok": true,
+   "metres": 25.759581259710117,
+   "steps": 85
+  },
+  "roadId": "base:571",
+  "roadTarget": [
+   -42.39809,
+   1762.76339
+  ],
+  "roadMetres": 2061.5107766275473
+ }
+]

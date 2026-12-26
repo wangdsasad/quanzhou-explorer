@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>街景设计清单 · 网上泉州</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#243832;--green:#185446;--muted:#61706a;--paper:#f6f5ef;--white:#fffefa;--rule:#dcded5;--rust:#a5452e;--soft:#e9eee6;--serif:"Songti SC","STSong","SimSun",serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.72 "Microsoft YaHei UI","PingFang SC",sans-serif}
+button,input,textarea,select{font:inherit;color:inherit}
+button,a{touch-action:manipulation}
+button{background:none;cursor:pointer;border:0;border-radius:6px;padding:8px 14px;line-height:1.45;font-size:14px;transition:background .15s}
+button:disabled{opacity:.48;cursor:default}
+button:hover:not(:disabled){background:#e5e9df}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #c27a42;outline-offset:2px}
+a{color:var(--green);text-underline-offset:4px}
+.primary,.primary:hover:not(:disabled){background:var(--green);color:white}
+.primary:hover:not(:disabled){background:#236957}
+.outline{border:1px solid #c8cfc5}
+.wrap{width:min(1240px,93%);margin:auto}
+.top{background:var(--white);border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:4}
+#inventory{scroll-margin-top:74px}
+.top .wrap,.row{display:flex;align-items:center;gap:12px}
+.top .wrap{min-height:72px}
+.brand{display:flex;align-items:center;gap:11px;margin-right:auto;font:bold 22px var(--serif);letter-spacing:3px;white-space:nowrap}
+.seal{width:36px;height:36px;color:#fff5e9;background:var(--rust);border-radius:9px 4px;display:grid;place-items:center;font:25px var(--serif);letter-spacing:0;outline:1px solid #f5ded1;outline-offset:-4px}
+.version{font:12px Arial;letter-spacing:1px;color:#6d786f;border-left:1px solid #d6dace;padding-left:13px}
+#count{font:600 13px Arial;color:var(--green);border-radius:13px;background:#dfece4;padding:3px 7px;margin-left:6px}
+.hero{display:grid;grid-template-columns:1fr 1.04fr;gap:5%;align-items:center;padding:32px 0}
+.kicker{font-size:12px;color:var(--rust);font-weight:600;letter-spacing:2.5px;display:flex;align-items:center;gap:10px}
+.kicker:before{content:"";width:27px;height:2px;background:var(--rust)}
+h1,h2,h3,p,figure{margin:0}
+h1{font:700 clamp(32px,3.35vw,49px)/1.24 var(--serif);letter-spacing:.03em;margin:10px 0 12px}
+.intro{color:#53625c;max-width:36em}
+.stats{display:flex;justify-content:space-between;gap:8px;margin-top:22px;padding-top:15px;border-top:1px solid #d5d9ce}
+.stats b{font:600 25px/1.2 Georgia,serif;font-variant-numeric:tabular-nums;color:var(--green)}
+.stats span{font-size:12px;display:block;color:var(--muted);margin-top:5px}
+.cover{position:relative;overflow:hidden;padding:0;border-radius:12px;background:var(--green);isolation:isolate;width:100%;height:262px}
+.cover img{width:100%;height:100%;object-fit:cover;object-position:center 47%;transition:transform .3s}
+.cover:hover img{transform:scale(1.02)}
+.cover div{position:absolute;inset:auto 0 0;color:white;display:flex;align-items:center;justify-content:space-between;padding:36px 18px 15px;background:linear-gradient(transparent,#0b211fcf)}
+.cover span{font-size:13px}.cover strong{font-size:14px;letter-spacing:.6px}
+.content{display:grid;grid-template-columns:216px minmax(0,1fr);gap:30px;padding:25px 0 80px;border-top:1px solid #d3d8cd;align-items:start}
+aside{position:sticky;top:89px}
+nav{display:grid;gap:5px}
+nav button{display:flex;align-items:center;text-align:left;padding:11px 13px;border-radius:6px;gap:11px}
+nav button.current,nav button.current:hover:not(:disabled){background:var(--green);color:white}
+nav small{font:13px Georgia,serif;opacity:.77}
+nav b{font:12px Arial;margin-left:auto;opacity:.83}
+nav button[data-cat=ideas]{color:var(--rust);background:#f1e7db;margin-top:6px}
+nav button[data-cat=ideas].current{background:#92432c;color:white}
+.aside-note{font-size:12px;color:var(--muted);border-top:1px solid var(--rule);padding:16px 3px 0;margin-top:18px;line-height:1.8}
+.aside-note a{display:inline-block;margin:10px 9px 0 0}
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.search{flex:1;position:relative;min-width:200px}
+.search svg{position:absolute;left:14px;top:13px;pointer-events:none;color:var(--muted)}
+input:not([type=checkbox],[type=range]),select,textarea{width:100%;padding:9px 13px;background:var(--white);border:1px solid #cfd5cb;border-radius:7px;font-size:14px}
+input#query{padding-left:43px}
+.controls select{width:135px;height:44px}.controls button{height:44px}
+#summary{font-size:13px;color:var(--muted);margin:14px 0 8px;display:flex;justify-content:space-between;align-items:center;gap:7px}
+#summary button{padding:3px 0;color:var(--green);font-size:13px}
+section{margin-bottom:22px;border:1px solid var(--rule);background:var(--white);border-radius:10px;overflow:hidden}
+.lead{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:17px 20px;background:#eff1e9}
+h2{font:700 23px/1.4 var(--serif)}
+h2 em{font:italic 21px Georgia;color:var(--rust);margin-right:10px}
+.lead p{font-size:13px;color:#54675e;margin-top:5px}
+.thumb{flex:0 0 auto;padding:0;display:block;overflow:hidden;width:136px;height:77px}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.entry{padding:16px 19px 17px;border-top:1px solid #e6e7df;display:grid;grid-template-columns:21px minmax(0,1fr);gap:12px}
+.entry.active{background:#f2f8f1}
+.entry:hover{box-shadow:inset 3px 0 0 #91ad96}
+input[type=checkbox]{accent-color:var(--green);width:18px;height:18px;margin:5px 0 0;cursor:pointer}
+.title{display:flex;align-items:center;flex-wrap:wrap;gap:10px;line-height:1.65}
+.title label{font-size:16px;font-weight:650;cursor:pointer}
+.tag{font-size:12px;color:#256754;background:#e6f0e7;border-radius:4px;padding:1px 7px}
+.tag[data-type=样板]{color:#3d536f;background:#e3ebf3}
+.tag[data-type=局部]{color:#6c5939;background:#f2ecdf}
+.tag[data-type=本轮],.tag[data-type=待补]{color:#9a412e;background:#f8e6db}
+.desc{font-size:14px;line-height:1.78;color:#58645d;margin-top:4px;overflow-wrap:anywhere}
+.detail-btn{color:var(--green);font-size:13px;text-decoration:underline;text-underline-offset:3px;padding:2px 0}
+.memo{display:grid;gap:10px;align-items:start;margin-top:10px;grid-template-columns:115px auto}
+textarea{resize:vertical;min-height:48px;display:block}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:12px 0 2px}
+.grid figure{border-radius:6px;overflow:hidden;background:#f1f0e9}
+.tile{width:100%;aspect-ratio:1.5;background-repeat:no-repeat}
+.modelthumbs{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.entry.illustrated{grid-template-columns:21px minmax(0,1fr) auto;align-items:start}
+.modelthumbs button,.modelcard{padding:0;overflow:hidden;border:1px solid #e9e7dc;background:#f5f1e7;position:relative}
+.modelthumbs button{width:130px}
+.modelthumbs img,.modelcard img{display:block;width:100%;height:auto;aspect-ratio:1.6;object-fit:cover}
+.modelthumbs span,.modelcard span{position:absolute;top:4px;left:4px;font-size:11px;background:#2a4c49e0;color:white;padding:2px 5px;border-radius:4px}
+.modelthumbs button:hover,.modelcard:hover{border-color:#889887}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:16px}
+.modelcard{display:flex;flex-direction:column;background:var(--white);text-align:left}
+.modelcard strong{display:block;font-weight:500;line-height:1.65;padding:9px 12px;width:100%;margin:auto 0}
+#screen.model{aspect-ratio:1.6}
+#screen.model img{object-fit:contain}
+#viewer:has(.model){max-width:min(94vw,1060px,124vh)}
+#viewer .row h2{font-size:clamp(16px,2.2vw,23px)}
+#close{flex-shrink:0}
+@media(min-width:901px){aside{max-height:calc(100dvh - 102px);overflow:auto;scrollbar-width:thin}}
+@media(max-width:1080px){.modelthumbs button{width:112px}}
+figcaption{font-size:13px;color:#495750;padding:4px 9px}
+dialog{background:var(--white);border:0;border-radius:14px;padding:20px;color:var(--ink);max-width:min(94vw,520px);width:100%;max-height:95dvh}
+dialog::backdrop{background:#132420b3}
+dialog h2{margin-right:auto}
+dialog label{display:block;font-size:14px;margin:15px 0 4px}
+dialog .row{justify-content:flex-end}
+dialog form .row{margin-top:20px}
+#viewer{max-width:min(94vw,1280px,144vh)}
+#screen{position:relative;margin-top:13px;overflow:hidden;aspect-ratio:1500/844;--cut:47%;border-radius:6px;background:#243832}
+#screen img{position:absolute;display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+#past{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#screen i{position:absolute;top:0;bottom:0;left:var(--cut);width:2px;background:white;box-shadow:0 0 4px #0005}
+#screen i:after{content:"↔";position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:white;display:grid;place-items:center;font:21px Arial}
+#screen input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+#screen:focus-within{outline:2px solid #bd6b3e}
+#screen span{position:absolute;top:12px;left:12px;padding:4px 10px;font-size:12px;background:#132820cf;color:white;border-radius:5px}
+#screen span+span{left:auto;right:12px}
+#screen.single :is(span,i,input,#past){display:none}
+#picnote{font-size:14px;color:var(--muted);margin-top:9px}
+#pager{display:flex;gap:5px;flex-wrap:wrap;margin-top:9px}
+#pager .current{background:var(--green);color:white}
+#pager button{font-size:13px;padding:5px 9px}
+.empty{padding:50px 20px;text-align:center;color:var(--muted)}
+#storage{font-size:12px;color:var(--muted)}
+#notice{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#17392f;color:white;max-width:90vw;padding:10px 18px;border-radius:7px;z-index:10}
+[hidden]{display:none!important}
+@media(max-width:900px){
+ .wrap{width:94%}.hero{grid-template-columns:1fr 1fr;gap:22px}.stats span{font-size:11px}
+ .content{grid-template-columns:minmax(0,1fr);gap:15px;padding-top:14px}aside{position:static}nav{display:flex;overflow-x:auto;gap:6px;padding:2px 0 7px}
+ nav button{white-space:nowrap;border:1px solid var(--rule);padding:8px 11px;gap:6px}nav button[data-cat=ideas]{margin-top:0}nav small,.aside-note{display:none}
+}
+@media(max-width:680px){
+ body{font-size:14px}.wrap{width:92%}.hero{grid-template-columns:1fr;gap:18px;padding:22px 0 15px}.hero h1{margin:6px 0 10px}.cover{height:184px}
+ .top .wrap{min-height:60px;gap:4px}.version,.top #look,.kicker,.thumb{display:none}.brand{font-size:17px;gap:6px;letter-spacing:1px}.seal{height:28px;width:28px;font-size:19px}
+ .top button{padding:8px;font-size:12px}#count{font-size:11px;padding:2px 5px;margin-left:0}.stats{margin-top:12px;padding-top:12px}.stats b{font-size:21px}
+ .controls{gap:6px}.search{flex-basis:100%}.controls select,.controls button{height:39px;flex:auto}.entry{padding:13px 12px;gap:7px}.title label{font-size:15px}
+ .lead{padding:15px 14px}h2{font-size:20px}.grid{grid-template-columns:repeat(2,1fr);gap:6px}.memo{grid-template-columns:1fr}.memo select{width:108px}
+ .entry.illustrated{grid-template-columns:21px minmax(0,1fr)}.modelthumbs{grid-column:2;justify-content:flex-start}
+ .modelthumbs button{width:calc(50% - 4px)}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px}.modelcard strong{font-size:12px;padding:7px}
+ dialog{padding:13px}#screen i:after{width:28px;height:28px}.cover div{padding:25px 11px 10px}.cover div span{font-size:12px}#summary{flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<div class="brand"><span class="seal">泉</span>网上泉州<span class="version">V 0.4</span></div>
+<button id="look">实机对比</button><button id="mine">已选 <span id="count">0</span></button><button id="save" class="primary">导出补充单</button>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<div><div class="kicker">城市场景档案</div><h1>街景设计清单</h1>
+<p class="intro">按类别查看建筑、绿化和街道设施。勾选想改的项目，写下具体位置和想法，也可以直接<a href="#ideas" id="suggest">查看补充建议</a>。</p>
+<div class="stats" id="stats"></div></div>
+<button class="cover" id="cover" aria-label="查看八组实机对比图"><img src="tests/design/after/garden.png" alt="西街街树、花池和骑楼"><div><strong>西街 · 临街树池与花台</strong><span>查看 8 组实机对比 ↗</span></div></button>
+</div>
+<div class="content" id="inventory">
+<aside><nav id="menu" aria-label="清单分类"></nav>
+<div class="aside-note">通用设计在使用同一套规则的区域联动。局部设计只在指定地点使用。样板指西街 100 米样板版的专门设计。<br><a href="街景设计清单.md">文字清单</a><a href="../网上泉州·逐街漫游.html">进入漫游 ↗</a><br><span id="storage">选择和备注保存在当前浏览器里。</span></div></aside>
+<div>
+<div class="controls">
+<div class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="10" cy="10" r="7.5"/><path d="m15.6 15.6 6 6"/></svg>
+<input type="search" id="query" aria-label="搜索整个清单" placeholder="搜索整个清单，如榕树、阳台、N06"></div>
+<select id="scope" aria-label="按适用范围筛选"><option value="">全部范围</option><option>通用</option><option>局部</option><option>样板</option><option value="本轮">本轮升级</option><option value="待补">建议补充</option></select>
+<button class="outline" id="new">＋ 自己补充</button>
+</div>
+<div id="summary"></div>
+<div id="items"></div>
+<details class="desc"><summary>统计口径与资料说明</summary><p id="sources"></p><p>场景资料来自本项目的地图、模型与街道配置。地图数据 © OpenStreetMap contributors · ODbL 1.0。街景中含推断的店名、立面和植物搭配。</p></details>
+</div></div>
+</main>
+<dialog id="viewer">
+<div class="row"><h2 id="picname"></h2><button id="close" class="outline">关闭</button></div>
+<div id="screen"><img alt="本轮效果" id="now"><img alt="原有效果" id="past"><span>改造前</span><span>改造后</span><i></i><input type="range" min="0" max="100" value="47" id="split" aria-label="左右拖动对比同一机位"></div>
+<p id="picnote"></p><div id="pager"></div>
+</dialog>
+<dialog id="editor">
+<h2>补充一项设计</h2><form id="custom">
+<label for="topic">所属类别</label><select id="topic"></select>
+<label for="label">想增加什么</label><input id="label" required maxlength="80" autocomplete="off" placeholder="例如，西街巷口的修车摊">
+<label for="note">位置与细节</label><textarea rows="4" id="note" maxlength="1200" placeholder="位置、外观、数量或参考街道"></textarea>
+<div class="row"><button type="button" id="cancel">取消</button><button class="primary" type="submit">加入补充单</button></div></form>
+</dialog>
+<div role="status" id="notice" hidden></div>
+<script>
+const data={"sections":[{"id":"base","title":"基础建筑","desc":"先看房子怎样生成。老城的普通街屋、沿线专门设计的楼和扩展街道各有自己的规则。","img":"tests/design/after/brick.png","caption":"西街 · 普通街屋"},{"id":"elements","title":"屋顶与立面构件","desc":"同一种楼型可以组合多套墙面、窗、栏杆和屋顶。以下按能看到的构件分组。","img":"tests/junction/facades/after/south.png","caption":"钟楼 · 南侧骑楼"},{"id":"fronts","title":"钟楼与西街逐段","desc":"共 31 段，含警务亭与百货大楼各翼。其中 24 段带柱廊，共 86 个柱廊开间。高度和退距采用场景配置。","img":"tests/junction/facades/after/passage.png","caption":"钟楼 · 沿柱廊步行"},{"id":"shop","title":"店铺与招牌","desc":"背景图、招牌和实际铺位分开统计。同一张背景图可匹配几块招牌，商号按场景记录列出。","img":"tests/junction/facades/after/south-door.png","caption":"钟楼 · 店面近景"},{"id":"green","title":"绿化与景观","desc":"按树形、种植方式和使用范围区分。树位数量是放置记录，树种数量由模型和配置决定。","img":"tests/west100/after/garden.png","caption":"西街样板 · 花池与街树"},{"id":"roads","title":"道路与街道设施","desc":"路面、路缘、标线、街具和通行判断分开处理。优先核对走路和骑车时的视角。","img":"tests/west-road/regular/approach.png","caption":"西街 · 车道和步道的分界"},{"id":"sites","title":"地标与专项场景","desc":"老城、北行沿线、原有四处地标和扩展场景分列。名称来自项目配置，部分是街段或建筑群，细节中有推估内容。","img":"tests/west100/after/tower.png","caption":"西街样板 · 回望钟楼"},{"id":"life","title":"人物与环境","desc":"决定街景氛围的动态内容也列在这里，便于区分可以操作的对象和固定装饰。","img":"tests/junction/facades/after/lamps.png","caption":"钟楼 · 灯火初上"},{"id":"ideas","title":"建议补充","desc":"下面是下一步候选项。优先级按日常漫游中出现的频率和画面影响排列，可按你的判断调整。","img":"tests/junction/facades/after/east.png","caption":"东街 · 观察骑楼转角与店铺衔接"}],"rows":[{"id":"base-传统街屋","category":"base","type":"通用","name":"传统街屋","detail":"一至三层，红砖墙、坡瓦顶、翘脊、木色店框和遮阳棚。老城源数据有 161 条。","source":"src/city.ts","models":["kind-1"]},{"id":"base-沿街骑楼","category":"base","type":"通用","name":"沿街骑楼","detail":"两至三层，首层退入 1.35 米，立柱、斜托、通廊和栏杆。老城源数据有 243 条。","source":"src/city.ts","models":["kind-2"]},{"id":"base-普通商住楼","category":"base","type":"通用","name":"普通商住楼","detail":"两至四层，底层商铺、招牌，部分两层采用传统坡屋顶。老城源数据有 888 条。","source":"src/city.ts","models":["kind-3"]},{"id":"base-普通住宅","category":"base","type":"通用","name":"普通住宅","detail":"两至四层，首层用民居门面，墙色、窗格与屋顶有变化。老城源数据有 1,937 条。","source":"src/city.ts","models":["kind-4"]},{"id":"base-混合层数民居","category":"base","type":"通用","name":"混合层数民居","detail":"一至四层，住宅门面、平顶或坡顶，作为街坊内部和沿街背景。老城源数据有 2,113 条。","source":"src/city.ts","models":["kind-5"]},{"id":"base-共用楼上窗与窗台","category":"base","type":"本轮","name":"共用楼上窗与窗台","detail":"普通街屋使用木窗、窗台、百叶或竹帘，骑楼复用钟楼拱窗。部分扩展区商住楼的窗型与老城共用。保留铺位、层高和原位置。","source":"src/streetscape/facade.ts","shot":"brick"},{"id":"base-中山北路与北门街","category":"base","type":"局部","name":"中山北路与北门街","detail":"沿路分段的骑楼、南段街屋、北段街屋，另有医院、校门、别墅、城门、邮局和公园围墙。","source":"src/rideOldArt.ts"},{"id":"base-朝天门以北","category":"base","type":"局部","name":"朝天门以北","detail":"沿线 91 个地块。诊所、交警队、商超、古地、办公主楼与后楼、酒店、酒楼、水疗酒店、社区、街屋、塔楼、别墅。","source":"src/rideNorthPlan.ts"},{"id":"base-区域底图建筑","category":"base","type":"通用","name":"区域底图建筑","detail":"11,365 条地块记录。小体量坡屋顶，大体量平屋顶、楼层分隔、屋面机房。部分地块按道路边界裁切。","source":"src/county.ts"},{"id":"base-沿街建筑","category":"base","type":"通用","name":"沿街建筑","detail":"按朝向、楼层和开间绘制。包括商住、住宅、公寓、办公、商业、仓储及工业门面，建筑用途标签可能共用同一种外观。","source":"src/county.ts"},{"id":"base-建筑轮廓","category":"base","type":"通用","name":"建筑轮廓","detail":"从多边形拉起体量，沿长边排窗并选择临街边。部分仅有轮廓和高度，缺少逐户立面资料。","source":"src/county.ts"},{"id":"base-背景补景","category":"base","type":"通用","name":"背景补景","detail":"现代楼、闽南坡顶、普通住区、工业厂房四类。按空余地块填充，受道路和保护范围限制。","source":"src/county.ts"},{"id":"base-五种有资料的专项立面","category":"base","type":"局部","name":"五种有资料的专项立面","detail":"东埔村弧形文化楼、龙西小学教学楼、东埔村红瓦民居、福林村红砖洋楼、通源街夜市店面。还有独立记录的招牌、木门与圆木装饰。","source":"expansion/world/streets.ts"},{"id":"elements-墙体与基座","category":"elements","type":"通用","name":"墙体与基座","detail":"红砖、米白灰泥、土黄和灰色墙面、石质勒脚、腰线、山墙、转角墙和女儿墙。","source":"src/city.ts"},{"id":"elements-屋顶与檐口","category":"elements","type":"通用","name":"屋顶与檐口","detail":"平屋顶、双坡瓦顶、屋脊、翘尾、挑檐、压顶、檐下齿饰和层间横带。","source":"src/city.ts"},{"id":"elements-门窗与阳台","category":"elements","type":"通用","name":"门窗与阳台","detail":"横竖格窗、侧窗、窗楣、窗台、悬挑阳台、铁栏杆、玻璃橱窗和住宅门面。","source":"src/city.ts"},{"id":"elements-店铺外构件","category":"elements","type":"通用","name":"店铺外构件","detail":"横匾、竖挂招牌、灯箱、木框、条纹或单色遮阳篷、雨檐、外摆木柜、果篮及开门或闭店图。","source":"src/city.ts"},{"id":"elements-生活设施","category":"elements","type":"通用","name":"生活设施","detail":"空调外机及支架、落水管和管箍、架空线缆、门灯、挂灯笼。","source":"src/city.ts"},{"id":"elements-钟楼骑楼细部","category":"elements","type":"局部","name":"钟楼骑楼细部","detail":"方柱、圆柱、石柱脚、柱头、转角斜接、门厅退进、半圆拱、扇形气窗、开合百叶、栏板、山花和浮雕。","source":"src/junction/upper.ts"},{"id":"elements-店内外衔接","category":"elements","type":"局部","name":"店内外衔接","detail":"立体门套、门槛、柱面与侧面饰材、顶棚、吊灯、店内背景和部分柜台陈设。背景图只提供视觉纵深。","source":"src/junction/shops.ts"},{"id":"elements-钟楼材质图集","category":"elements","type":"局部","name":"钟楼材质图集","detail":"红砖、花岗石、花砖、牡丹石雕、青绿和胡桃木窗、木格窗、百叶、青花砖、竹帘、木板、玻璃、茶店、门厅、礼品店、小吃店。","source":"src/junction/arcades.webp"},{"id":"elements-闽南大型建筑","category":"elements","type":"局部","name":"闽南大型建筑","detail":"燕尾脊、歇山屋面、瓦垄、斗栱、彩梁、石柱、匾额、石栏、塔檐、宝顶、石狮、香炉。","source":"src/landmarks.ts"},{"id":"elements-现代与产业构件","category":"elements","type":"局部","name":"现代与产业构件","detail":"玻璃窗带、圆角立面、连廊、女儿墙、金属门、厂房大门、装卸棚、鞋服陈列和石材堆场。","source":"expansion/js/models.ts"},{"id":"elements-西街 · 红砖瓦屋","category":"elements","type":"样板","name":"西街 · 红砖瓦屋","detail":"浅石带、青绿百叶、筒瓦。样板配置 8 个上层单元。","source":"src/west100/houses.ts"},{"id":"elements-西街 · 弧顶拱廊","category":"elements","type":"样板","name":"西街 · 弧顶拱廊","detail":"曲线女儿墙、拱口、铁栏、吊灯、垂花。样板配置 2 个上层单元。","source":"src/west100/houses.ts"},{"id":"elements-西街 · 内退廊屋","category":"elements","type":"样板","name":"西街 · 内退廊屋","detail":"挑檐、内退阳台、石栏或铁栏。样板配置 6 个上层单元。","source":"src/west100/houses.ts"},{"id":"elements-西街 · 木楼","category":"elements","type":"样板","name":"西街 · 木楼","detail":"低檐、木格窗、板墙。样板配置 3 个上层单元。","source":"src/west100/houses.ts"},{"id":"elements-西街 · 平顶楼","category":"elements","type":"样板","name":"西街 · 平顶楼","detail":"花砖通风口、多层窗。样板配置 4 个上层单元。","source":"src/west100/houses.ts"},{"id":"elements-西街 · 抹灰街屋","category":"elements","type":"样板","name":"西街 · 抹灰街屋","detail":"外挑小阳台、盆栽。样板配置 4 个上层单元。","source":"src/west100/houses.ts"},{"id":"elements-西街 · 出砖入石街屋","category":"elements","type":"样板","name":"西街 · 出砖入石街屋","detail":"混砌墙面、石窗框。样板配置 3 个上层单元。","source":"src/west100/houses.ts"},{"id":"fronts-N01","category":"fronts","type":"局部","name":"N01 · 旺巴蜀门面","detail":"1 个开间 · 高 8.96 米 · 柱廊退入 2.4 米","source":"public/west.json","code":"N01","models":["N01"]},{"id":"fronts-N02","category":"fronts","type":"局部","name":"N02 · 串串香门面","detail":"1 个开间 · 高 8.96 米 · 柱廊退入 2.4 米","source":"public/west.json","code":"N02","models":["N02"]},{"id":"fronts-N03","category":"fronts","type":"局部","name":"N03 · 乐桐家茶空间","detail":"2 个开间 · 高 8.73 米 · 柱廊退入 2.15 米","source":"public/west.json","code":"N03","models":["N03"]},{"id":"fronts-N04","category":"fronts","type":"局部","name":"N04 · 钟楼西北角骑楼","detail":"1 个开间 · 高 8.65 米 · 柱廊退入 2.15 米","source":"public/west.json","code":"N04","models":["N04"]},{"id":"fronts-N05","category":"fronts","type":"局部","name":"N05 · 中山北路露台骑楼","detail":"3 个开间 · 高 8.07 米 · 柱廊退入 2.1 米","source":"public/west.json","code":"N05","models":["N05"]},{"id":"fronts-N06","category":"fronts","type":"局部","name":"N06 · 西街北侧露台骑楼","detail":"4 个开间 · 高 8.08 米 · 柱廊退入 2.23 米 · 样板有独立上层设计","source":"public/west.json","code":"N06","models":["N06","pilot-N06"]},{"id":"fronts-N07","category":"fronts","type":"局部","name":"N07 · 西街窗罩骑楼","detail":"2 个开间 · 高 8.32 米 · 柱廊退入 2.1 米 · 样板有独立上层设计","source":"public/west.json","code":"N07","models":["N07","pilot-N07"]},{"id":"fronts-N08","category":"fronts","type":"局部","name":"N08 · 西街铁艺阳台骑楼","detail":"3 个开间 · 高 8.17 米 · 柱廊退入 2.1 米 · 样板有独立上层设计","source":"public/west.json","code":"N08","models":["N08","pilot-N08"]},{"id":"fronts-N09","category":"fronts","type":"局部","name":"N09 · 85°C 烘焙店","detail":"1 个开间 · 高 7.62 米 · 门面退入 0.25 米 · 样板有独立上层设计","source":"public/west.json","code":"N09","models":["N09","pilot-N09"]},{"id":"fronts-N10","category":"fronts","type":"局部","name":"N10 · 西街北侧院落","detail":"5 个开间 · 高 9.85 米 · 柱廊退入 1.7 米 · 样板有独立上层设计","source":"public/west.json","code":"N10","models":["N10","pilot-N10"]},{"id":"fronts-N11","category":"fronts","type":"局部","name":"N11 · 西街北侧商廊东段","detail":"5 个开间 · 高 7.84 米 · 柱廊退入 1.86 米 · 样板有独立上层设计","source":"public/west.json","code":"N11","models":["N11","pilot-N11"]},{"id":"fronts-N12","category":"fronts","type":"局部","name":"N12 · 西街北侧商廊西段","detail":"6 个开间 · 高 7.59 米 · 柱廊退入 1.9 米","source":"public/west.json","code":"N12","models":["N12"]},{"id":"fronts-S00","category":"fronts","type":"局部","name":"S00 · 糖业烟酒公司钟楼商店","detail":"3 个开间 · 高 8.28 米 · 柱廊退入 2.1 米","source":"public/west.json","code":"S00","models":["S00"]},{"id":"fronts-S01","category":"fronts","type":"局部","name":"S01 · 绝味鸭脖门面","detail":"1 个开间 · 高 8.44 米 · 柱廊退入 2.3 米","source":"public/west.json","code":"S01","models":["S01"]},{"id":"fronts-S02","category":"fronts","type":"局部","name":"S02 · 安香炸鸡腿门面","detail":"1 个开间 · 高 8.44 米 · 柱廊退入 2.3 米","source":"public/west.json","code":"S02","models":["S02"]},{"id":"fronts-S03","category":"fronts","type":"局部","name":"S03 · 钟楼扇窗骑楼","detail":"1 个开间 · 高 8.44 米 · 柱廊退入 2.3 米","source":"public/west.json","code":"S03","models":["S03"]},{"id":"fronts-S04","category":"fronts","type":"局部","name":"S04 · 钟楼西南角骑楼","detail":"1 个开间 · 高 8.44 米 · 柱廊退入 2.3 米","source":"public/west.json","code":"S04","models":["S04"]},{"id":"fronts-S05","category":"fronts","type":"局部","name":"S05 · 西街南侧骑楼东段","detail":"5 个开间 · 高 8.18 米 · 柱廊退入 2.12 米 · 样板有独立上层设计","source":"public/west.json","code":"S05","models":["S05","pilot-S05"]},{"id":"fronts-S06","category":"fronts","type":"局部","name":"S06 · 西街南侧骑楼西段","detail":"5 个开间 · 高 8.01 米 · 柱廊退入 2.12 米 · 样板有独立上层设计","source":"public/west.json","code":"S06","models":["S06","pilot-S06"]},{"id":"fronts-S07","category":"fronts","type":"局部","name":"S07 · 西街尖顶街屋","detail":"3 个开间 · 高 8.76 米 · 门面退入 0.31 米 · 样板有独立上层设计","source":"public/west.json","code":"S07","models":["S07","pilot-S07"]},{"id":"fronts-S08","category":"fronts","type":"局部","name":"S08 · 西街凹阳台街屋","detail":"2 个开间 · 高 8.9 米 · 门面退入 0.48 米 · 样板有独立上层设计","source":"public/west.json","code":"S08","models":["S08","pilot-S08"]},{"id":"fronts-S09","category":"fronts","type":"局部","name":"S09 · D COFFEE 门面","detail":"3 个开间 · 高 8.51 米 · 门面退入 0.59 米 · 样板有独立上层设计","source":"public/west.json","code":"S09","models":["S09","pilot-S09"]},{"id":"fronts-S10","category":"fronts","type":"局部","name":"S10 · 西街南侧商廊中段","detail":"3 个开间 · 高 7.84 米 · 门面退入 0.4 米 · 样板有独立上层设计","source":"public/west.json","code":"S10","models":["S10","pilot-S10"]},{"id":"fronts-S11","category":"fronts","type":"局部","name":"S11 · 西街南侧商廊西段","detail":"5 个开间 · 高 7.54 米 · 门面退入 0.36 米","source":"public/west.json","code":"S11","models":["S11"]},{"id":"fronts-E01","category":"fronts","type":"局部","name":"E01 · 钟楼百货大楼西翼","detail":"6 个开间 · 高 15.44 米 · 柱廊退入 2.8 米","source":"public/west.json","code":"E01","models":["E01"]},{"id":"fronts-E02","category":"fronts","type":"局部","name":"E02 · 泉州钟楼百货大楼","detail":"3 个开间 · 高 19.24 米 · 柱廊退入 2.6 米","source":"public/west.json","code":"E02","models":["E02"]},{"id":"fronts-E03","category":"fronts","type":"局部","name":"E03 · 七栩 · 钟楼百货大楼东翼","detail":"9 个开间 · 高 19.04 米 · 柱廊退入 2.95 米","source":"public/west.json","code":"E03","models":["E03"]},{"id":"fronts-E04","category":"fronts","type":"局部","name":"E04 · 东街南侧骑楼","detail":"6 个开间 · 高 9.29 米 · 柱廊退入 2.46 米","source":"public/west.json","code":"E04","models":["E04"]},{"id":"fronts-E05","category":"fronts","type":"局部","name":"E05 · 东街转角骑楼","detail":"7 个开间 · 高 9.29 米 · 柱廊退入 2.46 米","source":"public/west.json","code":"E05","models":["E05"]},{"id":"fronts-E06","category":"fronts","type":"局部","name":"E06 · 中山中路东侧骑楼","detail":"5 个开间 · 高 9.29 米 · 柱廊退入 2.46 米","source":"public/west.json","code":"E06","models":["E06"]},{"id":"fronts-P01","category":"fronts","type":"局部","name":"P01 · 钟楼警务亭","detail":"1 个开间 · 高 3.12 米 · 门面退入 0 米","source":"public/west.json","code":"P01","models":["P01"]},{"id":"shop-老城招牌 · 32 种","category":"shop","type":"通用","name":"老城招牌 · 32 种","detail":"西街茶铺、古早味、面线糊、润饼菜、刺桐花事、泉州好礼、元妙书局、老巷咖啡、四果汤、土笋冻、闽南茶庄、春生药房、海丝绸缎、阿嬷的店、花生汤、红砖小馆、钟楼肉粽、小城故事、山海陶坊、桐花客栈、簪花围、炸醋肉、沙茶面、芋头饼、手作花灯、清源茶室、巷口冰室、小西埕、南音阁、承天香铺、水丸汤、旧时光","source":"src/shopPlan.ts"},{"id":"shop-社区服务招牌 · 8 种","category":"shop","type":"通用","name":"社区服务招牌 · 8 种","detail":"理发店、五金水暖、单车修理、眼镜行、裁缝铺、洗衣店、文具店、日用百货","source":"src/shopPlan.ts"},{"id":"shop-钟楼专用牌面 · 15 张","category":"shop","type":"局部","name":"钟楼专用牌面 · 15 张","detail":"古茗、旺巴蜀、串串香、便利店、咖啡、85°C Bakery Café、茶饮、绝味鸭脖、安香炸鸡腿、D COFFEE、公安 POLICE、乐桐家茶空间、糖業煙酒公司鐘樓商店、七栩 KAIPUU、肯德基","source":"src/streetArt.ts"},{"id":"shop-中山北路和北门街 · 26 种业态字样","category":"shop","type":"局部","name":"中山北路和北门街 · 26 种业态字样","detail":"茶叶、面线糊、手工花灯、装裱、茶具、五金、木雕、旧书、水丸、洗衣、小吃、陶瓷、面包、鲜果、润饼皮、裁缝、花艺、食杂、茶点、干货、香铺、肉粽、米粉、糕点、布艺、日用百货","source":"src/rideOldArt.ts"},{"id":"shop-朝天门以北 · 20 种业态字样","category":"shop","type":"局部","name":"朝天门以北 · 20 种业态字样","detail":"面线糊、泉州肉粽、文具、香茶、理发、便利店、五金、水果、修车、牛肉羹、眼镜、鞋服、茶具、花店、糕饼、药房、米粉、洗衣店、日用杂货、沙茶面","source":"src/rideNorthArt.ts"},{"id":"shop-食品 · 9 张背景图","category":"shop","type":"通用","name":"食品 · 9 张背景图","detail":"润饼、冰品、肉粽、糕点、面食、卤烤、干货、茶饮、热炒","source":"src/fronts/food.webp","tiles":["润饼","冰品","肉粽","糕点","面食","卤烤","干货","茶饮","热炒"],"cols":3},{"id":"shop-手艺与老店 · 9 张背景图","category":"shop","type":"通用","name":"手艺与老店 · 9 张背景图","detail":"古玩、花店、陶瓷、花灯、书店、药铺、丝绸、香铺、茶叶","source":"src/fronts/craft.webp","tiles":["古玩","花店","陶瓷","花灯","书店","药铺","丝绸","香铺","茶叶"],"cols":3},{"id":"shop-街坊与文旅 · 9 张背景图","category":"shop","type":"通用","name":"街坊与文旅 · 9 张背景图","detail":"咖啡吧、水果、客栈、伴手礼、咖啡馆、簪花、茶室、便利店、南音","source":"src/fronts/neighborhood.webp","tiles":["咖啡吧","水果","客栈","伴手礼","咖啡馆","簪花","茶室","便利店","南音"],"cols":3},{"id":"shop-日常服务 · 9 张背景图","category":"shop","type":"通用","name":"日常服务 · 9 张背景图","detail":"理发、五金、修车、眼镜、裁缝、洗衣、文具、日杂、装裱","source":"src/fronts/services.webp","tiles":["理发","五金","修车","眼镜","裁缝","洗衣","文具","日杂","装裱"],"cols":3},{"id":"shop-住宅入口 · 9 张背景图","category":"shop","type":"通用","name":"住宅入口 · 9 张背景图","detail":"红砖门、蓝门、车库、红门、百叶门、院门、铁门、绿门、拱门","source":"src/fronts/homes.webp","tiles":["红砖门","蓝门","车库","红门","百叶门","院门","铁门","绿门","拱门"],"cols":3},{"id":"shop-原有混合门面 · 8 张背景图","category":"shop","type":"通用","name":"原有混合门面 · 8 张背景图","detail":"厨房、茶铺、杂货、闭店、面包房、宅门、百货、小吃店","source":"src/front.png","tiles":["厨房","茶铺","杂货","闭店","面包房","宅门","百货","小吃店"],"cols":2},{"id":"green-普通乔木与树荫","category":"green","type":"通用","name":"普通乔木与树荫","detail":"分枝树干、板根、层叠叶簇和树下阴影。老城底图含 528 个树位，另有沿街指定树位。","source":"src/city.ts","models":["tree"]},{"id":"green-区域乔木与补景树","category":"green","type":"通用","name":"区域乔木与补景树","detail":"区域底图含 40,770 个树位，树干、斜枝和交错叶面随距离简化，补景树另行布置。","source":"src/county.ts"},{"id":"green-灌木与树池","category":"green","type":"通用","name":"灌木与树池","detail":"低矮叶团、地被、土面、圆形围边、树下绿植、散植和行道树列。","source":"src/city.ts","models":["shrub"]},{"id":"green-店前盆栽和花箱","category":"green","type":"通用","name":"店前盆栽和花箱","detail":"门侧花盆、绿叶、小花、长条种植箱和花池边框。","source":"src/city.ts"},{"id":"green-阳台三角梅","category":"green","type":"通用","name":"阳台三角梅","detail":"垂花、枝条和栏杆花盆，应用于钟楼骑楼及部分普通街屋阳台。","source":"src/streetscape/gardens.ts","models":["cascade"]},{"id":"green-公园、寺院与山地","category":"green","type":"局部","name":"公园、寺院与山地","detail":"中山公园树列和园路、寺院古树和庭院、清源山林缘、东湖和西湖岸线、博物馆绿地及局部棕榈。","source":"src/rideOldArt.ts"},{"id":"green-河口与海岸","category":"green","type":"局部","name":"河口与海岸","detail":"洛阳桥一带红树林、露根、成片树冠、湿滩、岛岸植被。河岸、渔港和沙堤另有各自布置。","source":"src/mangrove.ts"},{"id":"green-老榕树","category":"green","type":"样板","name":"老榕树","detail":"曲干、板根、气生根和伸向街面的横枝，配宽石围。树幅较大，需单独选位。","source":"src/west100/index.ts","models":["banyan"]},{"id":"green-小叶榄仁","category":"green","type":"通用","name":"小叶榄仁","detail":"细干、分层冠幅、黄绿色叶簇、石围和地被。老城部分行道树与样板共用。","source":"src/streetscape/trees.ts","models":["almond"]},{"id":"green-鸡蛋花","category":"green","type":"通用","name":"鸡蛋花","detail":"低矮分叉、宽叶和白色花簇。老城部分行道树与样板共用。","source":"src/streetscape/trees.ts","models":["plumeria"]},{"id":"green-蕨类盆栽","category":"green","type":"通用","name":"蕨类盆栽","detail":"陶盆与向外弯曲的绿叶，多用于街屋门前和阳台。","source":"src/streetscape/gardens.ts","models":["fern"]},{"id":"green-虎尾兰","category":"green","type":"通用","name":"虎尾兰","detail":"青灰釉盆和竖向叶片，占地较小。","source":"src/streetscape/gardens.ts","models":["sansevieria"]},{"id":"green-开花盆栽","category":"green","type":"通用","name":"开花盆栽","detail":"白色花簇和三角梅混植，配红陶盆。","source":"src/streetscape/gardens.ts","models":["blossom"]},{"id":"green-长条花池","category":"green","type":"通用","name":"长条花池","detail":"浅色石材压顶，蕨叶间穿插红花与白花，沿街口布置。","source":"src/streetscape/gardens.ts","models":["bed"]},{"id":"green-芭蕉花池","category":"green","type":"样板","name":"芭蕉花池","detail":"西街样板院落前的双株芭蕉和混植花池。","source":"src/west100/index.ts","models":["banana"]},{"id":"green-普通街道种植","category":"green","type":"本轮","name":"普通街道种植","detail":"普通版在已有行道树点位使用分层树冠和开花树。门前增加不同盆型与叶形，街角花池按原边界布置。","source":"src/streetscape/gardens.ts","shot":"garden"},{"id":"roads-车道与步行道","category":"roads","type":"通用","name":"车道与步行道","detail":"灰色沥青、石铺路、窄巷、石板人行道、路缘条、排水沟和雨水箅。老城 171 条道路记录。","source":"src/westPaving.ts"},{"id":"roads-区域路网与桥面","category":"roads","type":"通用","name":"区域路网与桥面","detail":"区域底图 1,968 条道路记录。支路、主路、步道、路边人行带、桥板、栏杆与跨水路面。","source":"src/county.ts"},{"id":"roads-钟楼路口","category":"roads","type":"局部","name":"钟楼路口","detail":"分段斑马线、石球路障、入口护栏、禁停与限速牌、路名牌、城市题牌、路灯、树池和花箱。","source":"src/city.ts"},{"id":"roads-北行道路","category":"roads","type":"局部","name":"北行道路","detail":"双向分幅道路、转向车道、环岛、导流岛、中心线、边线、箭头、停止线、过街线和交叉口开口。","source":"src/rideStreet.ts"},{"id":"roads-照明与导向","category":"roads","type":"局部","name":"照明与导向","detail":"双头仿古灯、单臂路灯、悬挂灯笼、过街灯串、交通信号灯、双语路牌、路名牌和指路牌。","source":"src/rideStreetCraft.ts"},{"id":"roads-公交站牌","category":"roads","type":"局部","name":"公交站牌","detail":"医大二院鲤城院区、华侨新村、北门街、普明村、清源街道办事处，各有两个方向的站牌。","source":"src/rideStops.ts"},{"id":"roads-沿街小设施","category":"roads","type":"局部","name":"沿街小设施","detail":"邮筒、停放电动车、院墙、栏杆、停车区、社区门楼、公园入口题名石和局部垃圾桶。","source":"src/rideNorth.ts"},{"id":"roads-水岸与公园","category":"roads","type":"局部","name":"水岸与公园","detail":"区域底图 49 条公园记录、35 条水域记录。湖边护栏、滨水步道、石阶、岛屿、桥墩、栈桥、渔船及码头。","source":"src/luoyang.ts"},{"id":"sites-钟楼本体","category":"sites","type":"局部","name":"钟楼本体","detail":"四面钟盘、指针、台座、檐口和塔顶，路口另有独立的相机避让。","source":"src/belfry.ts","models":["clock"]},{"id":"sites-开元寺","category":"sites","type":"局部","name":"开元寺","detail":"山门、东西双塔、大雄宝殿、甘露戒坛、庭院、香炉和附属殿堂。","source":"src/landmarks.ts","models":["temple"]},{"id":"sites-北行历史街区","category":"sites","type":"局部","name":"北行历史街区","detail":"威远楼、惠世楼、泉山门、泉山土地公宫、华侨新村、中山公园、朝天门、普明古地。","source":"src/poiCatalogOld.ts"},{"id":"sites-北行学校、医院与生活街区","category":"sites","type":"局部","name":"北行学校、医院与生活街区","detail":"医大二院鲤城院区、新村小学、实验小学西门、中国邮政、清源街道社区卫生服务中心、交警鲤城大队一中队、清源街道办事处、永相逢、维也纳酒店、万鸿大酒楼、缘泉美食水疗酒店、西湖豪庭和西湖公园入口。","source":"src/poiCatalogOld.ts"},{"id":"sites-中国闽台缘博物馆","category":"sites","type":"局部","name":"中国闽台缘博物馆","detail":"博物馆主体、广场、台阶和入口。","source":"src/mintai.ts","models":["mintai"]},{"id":"sites-泉州博物馆","category":"sites","type":"局部","name":"泉州博物馆","detail":"展馆建筑、院落、入口与外墙细节。","source":"src/quanzhouMuseum.ts","models":["quanzhouMuseum"]},{"id":"sites-西湖公园 · 刺桐阁","category":"sites","type":"局部","name":"西湖公园 · 刺桐阁","detail":"层塔、屋檐、栏杆、台地和楼梯。","source":"src/lakePavilion.ts","models":["lakePavilion"]},{"id":"sites-洛阳桥","category":"sites","type":"局部","name":"洛阳桥","detail":"石板桥、桥墩、石塔、碑亭、祠宇和中洲。","source":"src/luoyang.ts","models":["luoyang"]},{"id":"sites-fz-qingyuan","category":"sites","type":"局部","name":"清源山南麓石刻与山门步道","detail":"丰泽区 · 清源街道。花岗岩巨石与坐像一体的轮廓、南方山地常绿乔木、石阶和小尺度入口构筑物、另一段约2.2米宽灰色硬化步道、棕红双侧栏杆与灰色方形垃圾桶（视频机位未定位）","source":"expansion/fz/places.json","code":"fz-qingyuan","models":["fz-qingyuan"]},{"id":"sites-fz-beifeng","category":"sites","type":"局部","name":"泉州站站前交通枢纽（街道归属待核）","detail":"丰泽区 · 北峰街道。横向展开的现代铁路站房、玻璃幕墙与深色雨棚、站前广场、落客道路和绿化带","source":"expansion/fz/places.json","code":"fz-beifeng","models":["fz-beifeng"]},{"id":"sites-fz-beifeng-core","category":"sites","type":"局部","name":"北峰街道中心与北峰工业区生活街坊","detail":"丰泽区 · 北峰街道。北峰街道办与社区服务街面、多层轻工业厂房和小型沿街门面、现代社区住宅与旧村并置、低矮路侧树阵和宽窄相间的街巷","source":"expansion/fz/places.json","code":"fz-beifeng-core","models":["fz-beifeng-core"]},{"id":"sites-fz-donghu","category":"sites","type":"局部","name":"东湖公园二公亭与岸边步道","detail":"丰泽区 · 东湖街道。湖岸二公亭与开敞柱廊、连续滨水步道和小尺度铺装节点、两侧水面与常绿乔木、低矮石栏和湖边植被","source":"expansion/fz/places.json","code":"fz-donghu","models":["fz-donghu"]},{"id":"sites-fz-fengze","category":"sites","type":"局部","name":"丰泽街道中心商住街坊","detail":"丰泽区 · 丰泽街道。中高层商住塔楼、连续的沿街商业裙房、道路绿化与较宽人行界面","source":"expansion/fz/places.json","code":"fz-fengze","models":["fz-fengze"]},{"id":"sites-fz-quanxiu","category":"sites","type":"局部","name":"浦西商业与沿街住区","detail":"丰泽区 · 泉秀街道。大体量商业裙房、住宅塔楼与低层铺面、宽路口、树池和人行铺装","source":"expansion/fz/places.json","code":"fz-quanxiu","models":["fz-quanxiu"]},{"id":"sites-fz-huada","category":"sites","type":"局部","name":"华侨大学泉州校区入口与教学楼","detail":"丰泽区 · 华大街道。有门岗的校园入口、对称林荫步道、浅色多层教学楼与连续窗带","source":"expansion/fz/places.json","code":"fz-huada","models":["fz-huada"]},{"id":"sites-fz-chengdong","category":"sites","type":"局部","name":"中骏世界城与城东商业街区","detail":"丰泽区 · 城东街道。大型商业体量、多栋高层住宅、多车道道路与商业步行入口、沿街树阵","source":"expansion/fz/places.json","code":"fz-chengdong","models":["fz-chengdong"]},{"id":"sites-fz-donghai","category":"sites","type":"局部","name":"蟳埔顺济宫与蚵壳厝街巷","detail":"丰泽区 · 东海街道。灰白蚵壳片密集错叠成鳞片墙面、红褐色小门窗与红砖圈框、花岗岩墙基和浅色压顶、深灰硬山瓦顶、屋檐与装饰屋脊","source":"expansion/fz/places.json","code":"fz-donghai","models":["fz-donghai"]},{"id":"sites-fz-donghai-wharf","category":"sites","type":"局部","name":"蟳埔渔人码头高桩泊位与岸边场景","detail":"丰泽区 · 东海街道。混凝土高桩泊位及其桩柱侧缘、灰色硬化岸面与低护栏、35号和36号泊位牌、岸边车辆与棕榈","source":"expansion/fz/places.json","code":"fz-donghai-wharf","models":["fz-donghai-wharf"]},{"id":"sites-fz-linhai","category":"sites","type":"局部","name":"法石—临海街道办公区街坊","detail":"丰泽区 · 临海街道。法石旧街与石材铺地线索、低层闽南住宅和小型庙宇、现代安置住宅塔楼、沿街便民商业","source":"expansion/fz/places.json","code":"fz-linhai","models":["fz-linhai"]},{"id":"sites-lc-kaiyuan-xihu","category":"sites","type":"局部","name":"开元街道西湖社区边缘街坊","detail":"鲤城区 · 开元街道。错开的屋顶高度、外挑小阳台、深色窗洞、临街树荫","source":"expansion/lc/places.json","code":"lc-kaiyuan-xihu","models":["lc-kaiyuan-xihu"]},{"id":"sites-lc-lizhong-yuanhe","category":"sites","type":"局部","name":"源和1916创意产业园","detail":"鲤城区 · 鲤中街道。旧厂房围合、烟囱/筒仓式竖向构筑物、高窗与密窗格、入口庭院","source":"expansion/lc/places.json","code":"lc-lizhong-yuanhe","models":["lc-lizhong-yuanhe"]},{"id":"sites-lc-haibin-xinmen","category":"sites","type":"局部","name":"新门街海滨街道生活商街","detail":"鲤城区 · 海滨街道。较连续的临街店面、不同年代楼层带、侧巷开口、空调机位与遮雨棚","source":"expansion/lc/places.json","code":"lc-haibin-xinmen","models":["lc-haibin-xinmen"]},{"id":"sites-lc-linjiang-tianhou","category":"sites","type":"局部","name":"泉州天后宫","detail":"鲤城区 · 临江街道。中軸院落、重檐主殿與層疊屋脊、幾何可辨的門扇、窗格和天后殿匾、深色檐底與圓形紅燈籠","source":"expansion/lc/places.json","code":"lc-linjiang-tianhou","models":["lc-linjiang-tianhou"]},{"id":"sites-lc-linjiang-deji","category":"sites","type":"局部","name":"德济门遗址","detail":"鲤城区 · 临江街道。残存墙基、内外濠沟、瓮城折线、石板桥道","source":"expansion/lc/places.json","code":"lc-linjiang-deji","models":["lc-linjiang-deji"]},{"id":"sites-lc-jiangnan-south","category":"sites","type":"局部","name":"江南街道南部生活街坊","detail":"鲤城区 · 江南街道。院墙与门洞、红砖转角、坡屋顶与平屋面并存、道路两侧的树带","source":"expansion/lc/places.json","code":"lc-jiangnan-south","models":["lc-jiangnan-south"]},{"id":"sites-lc-fuqiao-community","category":"sites","type":"局部","name":"浮桥街道桥头生活街坊","detail":"鲤城区 · 浮桥街道。较宽道路的绿化边带、低层商铺、住宅楼梯间凸窗、街坊内小院","source":"expansion/lc/places.json","code":"lc-fuqiao-community","models":["lc-fuqiao-community"]},{"id":"sites-lc-jinlong-industry","category":"sites","type":"局部","name":"金龙街道产业—居住过渡街坊","detail":"鲤城区 · 金龙街道。厂房长跨、街面小铺、高窗与遮雨棚、住宅—作业空间并置","source":"expansion/lc/places.json","code":"lc-jinlong-industry","models":["lc-jinlong-industry"]},{"id":"sites-lc-changtai-xiantang","category":"sites","type":"局部","name":"仙塘社区城乡产业边缘","detail":"鲤城区 · 常泰街道。村居院门、小型机修棚、不齐的屋顶线、道路边带与空地","source":"expansion/lc/places.json","code":"lc-changtai-xiantang","models":["lc-changtai-xiantang"]},{"id":"sites-lc-hightech-nanhuan","category":"sites","type":"局部","name":"鲤城高新技术产业园区南环路片区","detail":"鲤城区 · 金龙街道。标准化厂房体量、规则窗带、研发/服务前场、分散的树池和步行绿地","source":"expansion/lc/places.json","code":"lc-hightech-nanhuan","models":["lc-hightech-nanhuan"]},{"id":"sites-jn-wudian","category":"sites","type":"局部","name":"五店市红砖古厝群与巷口","detail":"晋江市 · 梅岭街道。红砖墙、青石基座与红瓦燕尾脊、进深约四至五米的遮阴门廊及重复柱列、红色竖向板饰和中央雕花木格屏风、低矮铺地前场、沿廊盆栽和临街树冠","source":"expansion/jn/places.json","code":"jn-wudian","models":["jn-wudian"]},{"id":"sites-jn-qingyang","category":"sites","type":"局部","name":"青阳街道中心商贸街口与旧社区","detail":"晋江市 · 青阳街道。沿街底商和连续遮阳檐、三至六层住商楼与背街小巷、社区店面、路口树池与人行带、新旧街屋并置的城区肌理","source":"expansion/jn/places.json","code":"jn-qingyang","models":["jn-qingyang"]},{"id":"sites-jn-meiling","category":"sites","type":"局部","name":"梅岭街道中心商住街坊","detail":"晋江市 · 梅岭街道。商业裙房与上部住宅塔楼组合、多层窗带和转角店面、遮阳檐、街树、路灯与人行道、背街中低层住商建筑","source":"expansion/jn/places.json","code":"jn-meiling","models":["jn-meiling"]},{"id":"sites-jn-xiyuan","category":"sites","type":"局部","name":"西园街道社区巷与仓储街面","detail":"晋江市 · 西园街道。窄街两侧不齐的住商立面、外露楼梯、阳台和小尺度遮棚、后排低层仓储与装卸门、街角榕树、线缆和排水沟","source":"expansion/jn/places.json","code":"jn-xiyuan","models":["jn-xiyuan"]},{"id":"sites-jn-luoshan","category":"sites","type":"局部","name":"罗山街道社区与工贸街廓","detail":"晋江市 · 罗山街道。社区底商与中层住宅、一组低层工贸厂房、装卸口、遮棚和屋面设备、沿街人行树与小型空地","source":"expansion/jn/places.json","code":"jn-luoshan","models":["jn-luoshan"]},{"id":"sites-jn-xintang","category":"sites","type":"局部","name":"新塘街道产业社区道路","detail":"晋江市 · 新塘街道。大跨低层厂房与办公前厅、沿街生活配套和中层宿舍、货车装卸院与绿化隔离带、电杆、路灯和宽路口","source":"expansion/jn/places.json","code":"jn-xintang","models":["jn-xintang"]},{"id":"sites-jn-lingyuan","category":"sites","type":"局部","name":"灵水聚落巷口与闽南古厝","detail":"晋江市 · 灵源街道。红砖与石材拼接的传统民居、院墙和窄巷转角、灰瓦坡屋面与挑檐、大树下的小型开敞节点","source":"expansion/jn/places.json","code":"jn-lingyuan","models":["jn-lingyuan"]},{"id":"sites-jn-chidian","category":"sites","type":"局部","name":"池店镇中心街巷与社区店面","detail":"晋江市 · 池店镇。连续底商与三至五层住商楼、小院墙、窄巷和村镇道路、临街雨棚、空调位和招牌带、背街成组屋顶与树冠","source":"expansion/jn/places.json","code":"jn-chidian","models":["jn-chidian"]},{"id":"sites-jn-qiaonan","category":"sites","type":"局部","name":"池店桥南片区住商街面","detail":"晋江市 · 池店镇。较高住宅楼与商业裙房、临街店面和社区出入口、较宽的片区道路与人行退界、新旧住商体量并置","source":"expansion/jn/places.json","code":"jn-qiaonan","models":["jn-qiaonan"]},{"id":"sites-jn-chendai","category":"sites","type":"局部","name":"陈埭鞋纺产业街与装卸厂房","detail":"晋江市 · 陈埭镇。大跨度生产厂房与高侧窗、临街材料商店和连续遮雨棚、卷帘装卸门、货车回转空地、展示窗格和小型办公前厅","source":"expansion/jn/places.json","code":"jn-chendai","models":["jn-chendai"]},{"id":"sites-jn-xibin","category":"sites","type":"局部","name":"西滨镇排洪渠与厂居边缘","detail":"晋江市 · 西滨镇。低岸排洪渠与混凝土渠壁、两孔小型水闸和检修栏杆、低层住宅、厂房与开敞装卸面、岸边草地和桥涵道路","source":"expansion/jn/places.json","code":"jn-xibin","models":["jn-xibin"]},{"id":"sites-jn-zimao","category":"sites","type":"局部","name":"紫帽镇区道路与乡镇服务街面","detail":"晋江市 · 紫帽镇。低层镇区店面与住商楼、闽南砖石墙面和院墙节点、村镇道路、遮雨檐和小型公共空间、店屋后排与零散树冠","source":"expansion/jn/places.json","code":"jn-zimao","models":["jn-zimao"]},{"id":"sites-js-cizao-kiln","category":"sites","type":"局部","name":"磁灶窑（金交椅山窑址）","detail":"晋江市 · 磁灶镇。顺坡布置的龙窑遗址、红瓦保护廊道、作坊台地与低矮植被","source":"expansion/js/places.json","code":"js-cizao-kiln","models":["js-cizao-kiln"]},{"id":"sites-js-neikeng-station","category":"sites","type":"局部","name":"晋江站与内坑站前街区","detail":"晋江市 · 内坑镇。大跨站房入口、多跨站台雨棚、铁路与接驳车道、低层工贸沿街面","source":"expansion/js/places.json","code":"js-neikeng-station","models":["js-neikeng-station"]},{"id":"sites-js-anhai-anping-bridge","category":"sites","type":"局部","name":"安平桥东段与水岸步道","detail":"晋江市 · 安海镇。开放式连续石桥面、纵向长石板及错缝横接、叠砌石墩与开放跨间、方柱单横栏","source":"expansion/js/places.json","code":"js-anhai-anping-bridge","models":["js-anhai-anping-bridge"]},{"id":"sites-js-dongshi-old-street","category":"sites","type":"局部","name":"东石古寨与侨乡街巷","detail":"晋江市 · 东石镇。红砖与石构民居、祠堂式高屋脊、窄巷街廓、侨乡商铺界面","source":"expansion/js/places.json","code":"js-dongshi-old-street","models":["js-dongshi-old-street"]},{"id":"sites-js-yonghe-stoneworks","category":"sites","type":"局部","name":"永和石材加工街区","detail":"晋江市 · 永和镇。大跨度切割棚、竖向板材架、抛光石材样板墙、装卸车道","source":"expansion/js/places.json","code":"js-yonghe-stoneworks","models":["js-yonghe-stoneworks"]},{"id":"sites-js-yinglin-apparel","category":"sites","type":"局部","name":"英林服装织造街区","detail":"晋江市 · 英林镇。服装加工厂房、临街成衣门店、外置雨棚、小型装卸院落","source":"expansion/js/places.json","code":"js-yinglin-apparel","models":["js-yinglin-apparel"]},{"id":"sites-js-longhu-weaving","category":"sites","type":"局部","name":"龙湖织造镇区","detail":"晋江市 · 龙湖镇。多跨轻型厂房、织造车间采光带、服装辅料门店、工住混合街面","source":"expansion/js/places.json","code":"js-longhu-weaving","models":["js-longhu-weaving"]},{"id":"sites-js-shenhu-port","category":"sites","type":"局部","name":"深沪中心渔港","detail":"晋江市 · 深沪镇。长直块石防波堤、浅灰宽作业面与白色纵标、内侧蓝色渔船列、蓝白舱室、桅杆与缆绳","source":"expansion/js/places.json","code":"js-shenhu-port","models":["js-shenhu-port"]},{"id":"sites-js-jingjing-tangdong","category":"sites","type":"局部","name":"塘东古厝与触角沙堤","detail":"晋江市 · 金井镇。高屋脊红砖古厝、局部不规则石块与红褐砖石拼墙、深色门洞、浅色开敞铺地","source":"expansion/js/places.json","code":"js-jingjing-tangdong","models":["js-jingjing-tangdong"]},{"id":"sites-js-dev-wuli","category":"sites","type":"局部","name":"晋江经济开发区五里园厂区街坊","detail":"晋江市 · 晋江经济开发区（五里园，跨镇片区）。规则厂房街坊、大跨度工业屋面、货运主路、行道树与雨水绿带","source":"expansion/js/places.json","code":"js-dev-wuli","models":["js-dev-wuli"]},{"id":"life-可选角色","category":"life","type":"通用","name":"可选角色","detail":"阿远（西街信使）、阿蕊（簪花师）、小屿（街拍青年）、阿晴（骑行爱好者）、泉叔（茶铺掌柜）","source":"src/costumes.ts"},{"id":"life-街上人物与交通","category":"life","type":"局部","name":"街上人物与交通","detail":"西街步行人群、骑行者、停放电动车、路人反应。部分产业街区有工作车，水边有渔船。","source":"src/actors.ts"},{"id":"life-光照与天气","category":"life","type":"通用","name":"光照与天气","detail":"晨光、午后、日落、灯火初上，晴雨切换、雨丝、湿路反光、天空、雾和阴影。","source":"src/sky.ts"},{"id":"life-行走与观察","category":"life","type":"通用","name":"行走与观察","detail":"步行、奔跑、跳跃、电动车、巡航、地图导航、拍照、空中漫游和安全落地。","source":"src/main.ts"},{"id":"life-互动道具","category":"life","type":"通用","name":"互动道具","detail":"四果汤发射器、手持仙女棒、升空烟花，可选择模式或花型。","source":"src/props"},{"id":"ideas-街角与侧墙","category":"ideas","type":"待补","name":"街角与侧墙","detail":"给裸露侧墙补山墙、侧窗、巷口小门和转角店面。先检查钟楼四个方向和骑楼尽头，避免穿插和悬空。","source":"","level":"优先"},{"id":"ideas-路面交接与路口","category":"ideas","type":"待补","name":"路面交接与路口","detail":"增加沥青、石板、巷道、车道过渡处的自动检查。重点查铺装侵入车道、斑马线越界、花箱和骑行线冲突。","source":"","level":"优先"},{"id":"ideas-树下与店前的空间","category":"ideas","type":"待补","name":"树下与店前的空间","detail":"按人行道宽度选择树冠、树池或平齐树篦，保留出入口、骑楼净宽和视线。窄巷优先用壁挂或窗台花。","source":"","level":"优先"},{"id":"ideas-门面营业状态","category":"ideas","type":"待补","name":"门面营业状态","detail":"为同一店铺准备营业、半开、打烊三种状态，加入卷闸、折叠玻璃门、布帘和夜间局部灯光。","source":"","level":"优先"},{"id":"ideas-普通住宅的年代感","category":"ideas","type":"待补","name":"普通住宅的年代感","detail":"区分老式自建房、瓷砖外墙、九十年代单元楼、新小区和沿街出租屋，增加防盗网、晾衣架、纱窗和旧雨棚。","source":"","level":"其次"},{"id":"ideas-按街区搭配树种","category":"ideas","type":"待补","name":"按街区搭配树种","detail":"老城补古榕与三角梅，宽路成列布置小叶榄仁、香樟，滨水试用凤凰木或木棉。先确认希望呈现的季节。","source":"","level":"其次"},{"id":"ideas-街道小设施","category":"ideas","type":"待补","name":"街道小设施","detail":"扩充井盖、盲道、坡道、坐凳、垃圾分类桶、配电箱、消防栓、自行车架和候车亭，按路段选择密度。","source":"","level":"其次"},{"id":"ideas-居民日常与小摊","category":"ideas","type":"待补","name":"居民日常与小摊","detail":"增加早餐摊、菜摊、鱼摊、修理摊、摊主与顾客，根据时间调整陈列，保留通道。","source":"","level":"其次"},{"id":"ideas-公共建筑通用外观","category":"ideas","type":"待补","name":"公共建筑通用外观","detail":"把校门、社区诊所、菜市场、银行和办公入口做成可复用构件，保留已有的专门模型。","source":"","level":"可选"},{"id":"ideas-渔村与产业细节","category":"ideas","type":"待补","name":"渔村与产业细节","detail":"按地段扩展蚵壳墙、渔网、晾晒架、石材作坊、鞋服货架和装卸场，避免沿街统一套用。","source":"","level":"可选"},{"id":"ideas-节庆和季节","category":"ideas","type":"待补","name":"节庆和季节","detail":"增加花期、落叶、台风雨后、元宵花灯、节日门联等可开关的环境变化。","source":"","level":"可选"}],"models":[{"id":"kind-1","title":"传统街屋","image":"tests/design/models/kind-1.jpg","parent":"base-传统街屋","category":"base"},{"id":"kind-2","title":"沿街骑楼","image":"tests/design/models/kind-2.jpg","parent":"base-沿街骑楼","category":"base"},{"id":"kind-3","title":"普通商住楼","image":"tests/design/models/kind-3.jpg","parent":"base-普通商住楼","category":"base"},{"id":"kind-4","title":"普通住宅","image":"tests/design/models/kind-4.jpg","parent":"base-普通住宅","category":"base"},{"id":"kind-5","title":"混合层数民居","image":"tests/design/models/kind-5.jpg","parent":"base-混合层数民居","category":"base"},{"id":"N01","title":"N01 · 旺巴蜀门面","image":"tests/design/models/N01.jpg","parent":"fronts-N01","category":"fronts"},{"id":"N02","title":"N02 · 串串香门面","image":"tests/design/models/N02.jpg","parent":"fronts-N02","category":"fronts"},{"id":"N03","title":"N03 · 乐桐家茶空间","image":"tests/design/models/N03.jpg","parent":"fronts-N03","category":"fronts"},{"id":"N04","title":"N04 · 钟楼西北角骑楼","image":"tests/design/models/N04.jpg","parent":"fronts-N04","category":"fronts"},{"id":"N05","title":"N05 · 中山北路露台骑楼","image":"tests/design/models/N05.jpg","parent":"fronts-N05","category":"fronts"},{"id":"N06","title":"N06 · 西街北侧露台骑楼","image":"tests/design/models/N06.jpg","parent":"fronts-N06","category":"fronts"},{"id":"pilot-N06","title":"N06 · 西街北侧露台骑楼 · 西街样板","image":"tests/design/models/pilot-N06.jpg","parent":"fronts-N06","category":"fronts"},{"id":"N07","title":"N07 · 西街窗罩骑楼","image":"tests/design/models/N07.jpg","parent":"fronts-N07","category":"fronts"},{"id":"pilot-N07","title":"N07 · 西街窗罩骑楼 · 西街样板","image":"tests/design/models/pilot-N07.jpg","parent":"fronts-N07","category":"fronts"},{"id":"N08","title":"N08 · 西街铁艺阳台骑楼","image":"tests/design/models/N08.jpg","parent":"fronts-N08","category":"fronts"},{"id":"pilot-N08","title":"N08 · 西街铁艺阳台骑楼 · 西街样板","image":"tests/design/models/pilot-N08.jpg","parent":"fronts-N08","category":"fronts"},{"id":"N09","title":"N09 · 85°C 烘焙店","image":"tests/design/models/N09.jpg","parent":"fronts-N09","category":"fronts"},{"id":"pilot-N09","title":"N09 · 85°C 烘焙店 · 西街样板","image":"tests/design/models/pilot-N09.jpg","parent":"fronts-N09","category":"fronts"},{"id":"N10","title":"N10 · 西街北侧院落","image":"tests/design/models/N10.jpg","parent":"fronts-N10","category":"fronts"},{"id":"pilot-N10","title":"N10 · 西街北侧院落 · 西街样板","image":"tests/design/models/pilot-N10.jpg","parent":"fronts-N10","category":"fronts"},{"id":"N11","title":"N11 · 西街北侧商廊东段","image":"tests/design/models/N11.jpg","parent":"fronts-N11","category":"fronts"},{"id":"pilot-N11","title":"N11 · 西街北侧商廊东段 · 西街样板","image":"tests/design/models/pilot-N11.jpg","parent":"fronts-N11","category":"fronts"},{"id":"N12","title":"N12 · 西街北侧商廊西段","image":"tests/design/models/N12.jpg","parent":"fronts-N12","category":"fronts"},{"id":"S00","title":"S00 · 糖业烟酒公司钟楼商店","image":"tests/design/models/S00.jpg","parent":"fronts-S00","category":"fronts"},{"id":"S01","title":"S01 · 绝味鸭脖门面","image":"tests/design/models/S01.jpg","parent":"fronts-S01","category":"fronts"},{"id":"S02","title":"S02 · 安香炸鸡腿门面","image":"tests/design/models/S02.jpg","parent":"fronts-S02","category":"fronts"},{"id":"S03","title":"S03 · 钟楼扇窗骑楼","image":"tests/design/models/S03.jpg","parent":"fronts-S03","category":"fronts"},{"id":"S04","title":"S04 · 钟楼西南角骑楼","image":"tests/design/models/S04.jpg","parent":"fronts-S04","category":"fronts"},{"id":"S05","title":"S05 · 西街南侧骑楼东段","image":"tests/design/models/S05.jpg","parent":"fronts-S05","category":"fronts"},{"id":"pilot-S05","title":"S05 · 西街南侧骑楼东段 · 西街样板","image":"tests/design/models/pilot-S05.jpg","parent":"fronts-S05","category":"fronts"},{"id":"S06","title":"S06 · 西街南侧骑楼西段","image":"tests/design/models/S06.jpg","parent":"fronts-S06","category":"fronts"},{"id":"pilot-S06","title":"S06 · 西街南侧骑楼西段 · 西街样板","image":"tests/design/models/pilot-S06.jpg","parent":"fronts-S06","category":"fronts"},{"id":"S07","title":"S07 · 西街尖顶街屋","image":"tests/design/models/S07.jpg","parent":"fronts-S07","category":"fronts"},{"id":"pilot-S07","title":"S07 · 西街尖顶街屋 · 西街样板","image":"tests/design/models/pilot-S07.jpg","parent":"fronts-S07","category":"fronts"},{"id":"S08","title":"S08 · 西街凹阳台街屋","image":"tests/design/models/S08.jpg","parent":"fronts-S08","category":"fronts"},{"id":"pilot-S08","title":"S08 · 西街凹阳台街屋 · 西街样板","image":"tests/design/models/pilot-S08.jpg","parent":"fronts-S08","category":"fronts"},{"id":"S09","title":"S09 · D COFFEE 门面","image":"tests/design/models/S09.jpg","parent":"fronts-S09","category":"fronts"},{"id":"pilot-S09","title":"S09 · D COFFEE 门面 · 西街样板","image":"tests/design/models/pilot-S09.jpg","parent":"fronts-S09","category":"fronts"},{"id":"S10","title":"S10 · 西街南侧商廊中段","image":"tests/design/models/S10.jpg","parent":"fronts-S10","category":"fronts"},{"id":"pilot-S10","title":"S10 · 西街南侧商廊中段 · 西街样板","image":"tests/design/models/pilot-S10.jpg","parent":"fronts-S10","category":"fronts"},{"id":"S11","title":"S11 · 西街南侧商廊西段","image":"tests/design/models/S11.jpg","parent":"fronts-S11","category":"fronts"},{"id":"E01","title":"E01 · 钟楼百货大楼西翼","image":"tests/design/models/E01.jpg","parent":"fronts-E01","category":"fronts"},{"id":"E02","title":"E02 · 泉州钟楼百货大楼","image":"tests/design/models/E02.jpg","parent":"fronts-E02","category":"fronts"},{"id":"E03","title":"E03 · 七栩 · 钟楼百货大楼东翼","image":"tests/design/models/E03.jpg","parent":"fronts-E03","category":"fronts"},{"id":"E04","title":"E04 · 东街南侧骑楼","image":"tests/design/models/E04.jpg","parent":"fronts-E04","category":"fronts"},{"id":"E05","title":"E05 · 东街转角骑楼","image":"tests/design/models/E05.jpg","parent":"fronts-E05","category":"fronts"},{"id":"E06","title":"E06 · 中山中路东侧骑楼","image":"tests/design/models/E06.jpg","parent":"fronts-E06","category":"fronts"},{"id":"P01","title":"P01 · 钟楼警务亭","image":"tests/design/models/P01.jpg","parent":"fronts-P01","category":"fronts"},{"id":"tree","title":"普通乔木与树荫","image":"tests/design/models/tree.jpg","parent":"green-普通乔木与树荫","category":"green"},{"id":"shrub","title":"灌木与树池","image":"tests/design/models/shrub.jpg","parent":"green-灌木与树池","category":"green"},{"id":"cascade","title":"阳台三角梅","image":"tests/design/models/cascade.jpg","parent":"green-阳台三角梅","category":"green"},{"id":"banyan","title":"老榕树","image":"tests/design/models/banyan.jpg","parent":"green-老榕树","category":"green"},{"id":"almond","title":"小叶榄仁","image":"tests/design/models/almond.jpg","parent":"green-小叶榄仁","category":"green"},{"id":"plumeria","title":"鸡蛋花","image":"tests/design/models/plumeria.jpg","parent":"green-鸡蛋花","category":"green"},{"id":"fern","title":"蕨类盆栽","image":"tests/design/models/fern.jpg","parent":"green-蕨类盆栽","category":"green"},{"id":"sansevieria","title":"虎尾兰","image":"tests/design/models/sansevieria.jpg","parent":"green-虎尾兰","category":"green"},{"id":"blossom","title":"开花盆栽","image":"tests/design/models/blossom.jpg","parent":"green-开花盆栽","category":"green"},{"id":"bed","title":"长条花池","image":"tests/design/models/bed.jpg","parent":"green-长条花池","category":"green"},{"id":"banana","title":"芭蕉花池","image":"tests/design/models/banana.jpg","parent":"green-芭蕉花池","category":"green"},{"id":"clock","title":"钟楼本体","image":"tests/design/models/clock.jpg","parent":"sites-钟楼本体","category":"sites"},{"id":"temple","title":"开元寺","image":"tests/design/models/temple.jpg","parent":"sites-开元寺","category":"sites"},{"id":"mintai","title":"中国闽台缘博物馆","image":"tests/design/models/mintai.jpg","parent":"sites-中国闽台缘博物馆","category":"sites"},{"id":"quanzhouMuseum","title":"泉州博物馆","image":"tests/design/models/quanzhouMuseum.jpg","parent":"sites-泉州博物馆","category":"sites"},{"id":"lakePavilion","title":"西湖公园 · 刺桐阁","image":"tests/design/models/lakePavilion.jpg","parent":"sites-西湖公园 · 刺桐阁","category":"sites"},{"id":"luoyang","title":"洛阳桥","image":"tests/design/models/luoyang.jpg","parent":"sites-洛阳桥","category":"sites"},{"id":"fz-qingyuan","title":"清源山南麓石刻与山门步道","image":"tests/design/models/fz-qingyuan.jpg","parent":"sites-fz-qingyuan","category":"sites"},{"id":"fz-beifeng","title":"泉州站站前交通枢纽（街道归属待核）","image":"tests/design/models/fz-beifeng.jpg","parent":"sites-fz-beifeng","category":"sites"},{"id":"fz-beifeng-core","title":"北峰街道中心与北峰工业区生活街坊","image":"tests/design/models/fz-beifeng-core.jpg","parent":"sites-fz-beifeng-core","category":"sites"},{"id":"fz-donghu","title":"东湖公园二公亭与岸边步道","image":"tests/design/models/fz-donghu.jpg","parent":"sites-fz-donghu","category":"sites"},{"id":"fz-fengze","title":"丰泽街道中心商住街坊","image":"tests/design/models/fz-fengze.jpg","parent":"sites-fz-fengze","category":"sites"},{"id":"fz-quanxiu","title":"浦西商业与沿街住区","image":"tests/design/models/fz-quanxiu.jpg","parent":"sites-fz-quanxiu","category":"sites"},{"id":"fz-huada","title":"华侨大学泉州校区入口与教学楼","image":"tests/design/models/fz-huada.jpg","parent":"sites-fz-huada","category":"sites"},{"id":"fz-chengdong","title":"中骏世界城与城东商业街区","image":"tests/design/models/fz-chengdong.jpg","parent":"sites-fz-chengdong","category":"sites"},{"id":"fz-donghai","title":"蟳埔顺济宫与蚵壳厝街巷","image":"tests/design/models/fz-donghai.jpg","parent":"sites-fz-donghai","category":"sites"},{"id":"fz-donghai-wharf","title":"蟳埔渔人码头高桩泊位与岸边场景","image":"tests/design/models/fz-donghai-wharf.jpg","parent":"sites-fz-donghai-wharf","category":"sites"},{"id":"fz-linhai","title":"法石—临海街道办公区街坊","image":"tests/design/models/fz-linhai.jpg","parent":"sites-fz-linhai","category":"sites"},{"id":"lc-kaiyuan-xihu","title":"开元街道西湖社区边缘街坊","image":"tests/design/models/lc-kaiyuan-xihu.jpg","parent":"sites-lc-kaiyuan-xihu","category":"sites"},{"id":"lc-lizhong-yuanhe","title":"源和1916创意产业园","image":"tests/design/models/lc-lizhong-yuanhe.jpg","parent":"sites-lc-lizhong-yuanhe","category":"sites"},{"id":"lc-haibin-xinmen","title":"新门街海滨街道生活商街","image":"tests/design/models/lc-haibin-xinmen.jpg","parent":"sites-lc-haibin-xinmen","category":"sites"},{"id":"lc-linjiang-tianhou","title":"泉州天后宫","image":"tests/design/models/lc-linjiang-tianhou.jpg","parent":"sites-lc-linjiang-tianhou","category":"sites"},{"id":"lc-linjiang-deji","title":"德济门遗址","image":"tests/design/models/lc-linjiang-deji.jpg","parent":"sites-lc-linjiang-deji","category":"sites"},{"id":"lc-jiangnan-south","title":"江南街道南部生活街坊","image":"tests/design/models/lc-jiangnan-south.jpg","parent":"sites-lc-jiangnan-south","category":"sites"},{"id":"lc-fuqiao-community","title":"浮桥街道桥头生活街坊","image":"tests/design/models/lc-fuqiao-community.jpg","parent":"sites-lc-fuqiao-community","category":"sites"},{"id":"lc-jinlong-industry","title":"金龙街道产业—居住过渡街坊","image":"tests/design/models/lc-jinlong-industry.jpg","parent":"sites-lc-jinlong-industry","category":"sites"},{"id":"lc-changtai-xiantang","title":"仙塘社区城乡产业边缘","image":"tests/design/models/lc-changtai-xiantang.jpg","parent":"sites-lc-changtai-xiantang","category":"sites"},{"id":"lc-hightech-nanhuan","title":"鲤城高新技术产业园区南环路片区","image":"tests/design/models/lc-hightech-nanhuan.jpg","parent":"sites-lc-hightech-nanhuan","category":"sites"},{"id":"jn-wudian","title":"五店市红砖古厝群与巷口","image":"tests/design/models/jn-wudian.jpg","parent":"sites-jn-wudian","category":"sites"},{"id":"jn-qingyang","title":"青阳街道中心商贸街口与旧社区","image":"tests/design/models/jn-qingyang.jpg","parent":"sites-jn-qingyang","category":"sites"},{"id":"jn-meiling","title":"梅岭街道中心商住街坊","image":"tests/design/models/jn-meiling.jpg","parent":"sites-jn-meiling","category":"sites"},{"id":"jn-xiyuan","title":"西园街道社区巷与仓储街面","image":"tests/design/models/jn-xiyuan.jpg","parent":"sites-jn-xiyuan","category":"sites"},{"id":"jn-luoshan","title":"罗山街道社区与工贸街廓","image":"tests/design/models/jn-luoshan.jpg","parent":"sites-jn-luoshan","category":"sites"},{"id":"jn-xintang","title":"新塘街道产业社区道路","image":"tests/design/models/jn-xintang.jpg","parent":"sites-jn-xintang","category":"sites"},{"id":"jn-lingyuan","title":"灵水聚落巷口与闽南古厝","image":"tests/design/models/jn-lingyuan.jpg","parent":"sites-jn-lingyuan","category":"sites"},{"id":"jn-chidian","title":"池店镇中心街巷与社区店面","image":"tests/design/models/jn-chidian.jpg","parent":"sites-jn-chidian","category":"sites"},{"id":"jn-qiaonan","title":"池店桥南片区住商街面","image":"tests/design/models/jn-qiaonan.jpg","parent":"sites-jn-qiaonan","category":"sites"},{"id":"jn-chendai","title":"陈埭鞋纺产业街与装卸厂房","image":"tests/design/models/jn-chendai.jpg","parent":"sites-jn-chendai","category":"sites"},{"id":"jn-xibin","title":"西滨镇排洪渠与厂居边缘","image":"tests/design/models/jn-xibin.jpg","parent":"sites-jn-xibin","category":"sites"},{"id":"jn-zimao","title":"紫帽镇区道路与乡镇服务街面","image":"tests/design/models/jn-zimao.jpg","parent":"sites-jn-zimao","category":"sites"},{"id":"js-cizao-kiln","title":"磁灶窑（金交椅山窑址）","image":"tests/design/models/js-cizao-kiln.jpg","parent":"sites-js-cizao-kiln","category":"sites"},{"id":"js-neikeng-station","title":"晋江站与内坑站前街区","image":"tests/design/models/js-neikeng-station.jpg","parent":"sites-js-neikeng-station","category":"sites"},{"id":"js-anhai-anping-bridge","title":"安平桥东段与水岸步道","image":"tests/design/models/js-anhai-anping-bridge.jpg","parent":"sites-js-anhai-anping-bridge","category":"sites"},{"id":"js-dongshi-old-street","title":"东石古寨与侨乡街巷","image":"tests/design/models/js-dongshi-old-street.jpg","parent":"sites-js-dongshi-old-street","category":"sites"},{"id":"js-yonghe-stoneworks","title":"永和石材加工街区","image":"tests/design/models/js-yonghe-stoneworks.jpg","parent":"sites-js-yonghe-stoneworks","category":"sites"},{"id":"js-yinglin-apparel","title":"英林服装织造街区","image":"tests/design/models/js-yinglin-apparel.jpg","parent":"sites-js-yinglin-apparel","category":"sites"},{"id":"js-longhu-weaving","title":"龙湖织造镇区","image":"tests/design/models/js-longhu-weaving.jpg","parent":"sites-js-longhu-weaving","category":"sites"},{"id":"js-shenhu-port","title":"深沪中心渔港","image":"tests/design/models/js-shenhu-port.jpg","parent":"sites-js-shenhu-port","category":"sites"},{"id":"js-jingjing-tangdong","title":"塘东古厝与触角沙堤","image":"tests/design/models/js-jingjing-tangdong.jpg","parent":"sites-js-jingjing-tangdong","category":"sites"},{"id":"js-dev-wuli","title":"晋江经济开发区五里园厂区街坊","image":"tests/design/models/js-dev-wuli.jpg","parent":"sites-js-dev-wuli","category":"sites"}],"stats":[["5,342","普通房屋记录"],[31,"专用立面段"],[53,"店面与住宅背景图"],[43,"扩展场景"]],"photos":[["brick","西街 · 木窗与百叶","看二楼的窗框、百叶和阳台垂花，也可以对比门口的花盆。"],["row","西街 · 连排街屋","沿街看树冠、店招与二层街屋的关系。"],["garden","西街 · 树池与花台","原来的圆形树池换成分块石围，树干、枝条、花叶和树下地被分层呈现。"],["grove","西街 · 林荫与骑行视线","对比远近树冠的层次、下方净空和临街商铺的可见程度。"],["homes","中山中路 · 骑楼","对比扇形气窗、石拱、窗台和木框，原有门洞与柱列保持原位。"],["trees","钟楼街口 · 行道树","街口树形、树池和骑楼阳台的垂花。"],["upper","新华路 · 商住楼","普通推断楼的上层窗户接入共用规则，不同窗户会配上竹帘。"],["district","新华路 · 沿街商铺","首层店名、店面与开间延续原配置。"]],"summary":"老城有 5,342 条普通房屋和 31 段专用立面记录。西街百米样板覆盖其中 12 段、41 个开间，组合成 30 个上层建筑单元。扩展区有 4,979 条街段记录和 43 处专项场景。","scope":"模型预览采用独立布光和自动取景，图中各建筑的比例尺不同。普通房屋按生成规则选样，实机对比图来自漫游版。数字来自项目配置。不同图层有重叠，加载时会避让道路、裁切地块和过滤重复内容。记录数不能相加当作实机可见建筑数。通用项仅在采用同一规则的街区联动，局部项由指定地点单独控制。"}
+const el=id=>document.getElementById(id)
+const esc=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const key='quanzhou-streetscape-04'
+let picks={},custom=[],filter='',view='all',timer
+try{
+ const stored=JSON.parse(localStorage.getItem(key)||'{}')
+ picks=stored.picks||{}
+ custom=stored.custom||[]
+}catch{el('storage').textContent='当前浏览器未开启本地保存，请在关闭前导出。'}
+const all=()=>data.rows.concat(custom)
+const selected=()=>all().filter(v=>picks[v.id]?.checked)
+const pad=i=>String(i).padStart(2,'0')
+const getModel=id=>data.models.find(m=>m.id===id)
+const category=id=>data.sections.find(s=>s.id===id)
+function toast(message){
+ clearTimeout(timer)
+ el('notice').hidden=false
+ el('notice').textContent=message
+ timer=setTimeout(()=>el('notice').hidden=true,2700)
+}
+function counts(){
+ const size=selected().length
+ el('count').textContent=size
+ el('save').disabled=!size
+ el('mine').setAttribute('aria-pressed',view==='mine')
+}
+function persist(){
+ counts()
+ try{localStorage.setItem(key,JSON.stringify({picks,custom}))}
+ catch{toast('浏览器未允许保存，关闭清单前请导出。')}
+}
+el('stats').innerHTML=data.stats.map(([n,k])=>`<div><b>${n}</b><span>${k}</span></div>`).join('')
+el('sources').textContent=data.summary+data.scope
+el('topic').innerHTML=data.sections.filter(s=>s.id!=='ideas').map(s=>`<option value="${s.id}">${s.title}</option>`).join('')
+function renderNav(){
+ const items=[['all','全部现有设计',data.rows.filter(v=>v.type!=='待补').length],['models','模型图册',data.models.length],...data.sections.map(s=>[s.id,s.title,all().filter(v=>v.category===s.id).length])]
+ el('menu').innerHTML=items.map(([id,title,n],i)=>`<button data-cat="${id}" class="${view===id?'current':''}" aria-pressed="${view===id}"><small>${i>1?pad(i-1):i?'▦':'◎'}</small>${title}<b>${n}</b></button>`).join('')
+}
+function details(v){
+ const p=picks[v.id]
+ if(!p?.checked)return ''
+ return `<div class="memo"><select class="priority" aria-label="补充优先级">${['优先','其次','可选'].map(s=>`<option ${s===p.priority?'selected':''}>${s}</option>`).join('')}</select>
+ <textarea class="notes" aria-label="想补充的细节" rows="2" maxlength="1200" placeholder="写下位置、要改的地方或想参考的样式…">${esc(p.note||'')}</textarea></div>`
+}
+function cards(v){
+ if(!v.tiles)return ''
+ const rows=v.tiles.length/v.cols
+ return '<div class="grid">'+v.tiles.map((name,i)=>{
+  const x=i%v.cols/(v.cols-1)*100,y=Math.floor(i/v.cols)/(rows-1)*100
+  return `<figure><div class="tile" role="img" aria-label="${name}" style="background-image:url('${v.source}');background-position:${x}% ${y}%;background-size:${v.cols*100}% ${rows*100}%"></div><figcaption>${name}</figcaption></figure>`
+ }).join('')+'</div>'
+}
+function miniature(m,large=false){
+ return '<button class="'+(large?'modelcard':'')+'" data-model="'+m.id+'" aria-label="放大查看'+esc(m.title)+'"><img width="960" height="600" loading="lazy" alt="'+esc(m.title)+'" src="'+m.image+'">'+(m.id.startsWith('pilot-')?'<span>样板</span>':'')+(large?'<strong>'+esc(m.title)+'</strong>':'')+'</button>'
+}
+function entry(v){
+ const checked=!!picks[v.id]?.checked,uid='item-'+all().findIndex(row=>row.id===v.id)
+ const title=v.level?'建议 · '+v.level:v.type==='本轮'?'本轮升级':v.type
+ return `<article data-id="${esc(v.id)}" class="entry ${v.models?'illustrated':''} ${checked?'active':''}">
+ <input type="checkbox" id="${uid}" ${checked?'checked':''}>
+ <div><div class="title"><label for="${uid}">${esc(v.name)}</label><span class="tag" data-type="${v.type}">${title}</span>
+ ${v.shot?`<button class="detail-btn" data-shot="${v.shot}">实机对比</button>`:''}
+ ${v.type==='自填'?'<button class="detail-btn" data-remove>删除自填项</button>':''}
+ </div><p class="desc">${esc(v.detail)}</p>${cards(v)}<div class="edit">${details(v)}</div></div>${v.models?'<div class="modelthumbs">'+v.models.map(id=>miniature(getModel(id))).join('')+'</div>':''}</article>`
+}
+function render(){
+ counts()
+ renderNav()
+ if(view==='models'){
+  el('summary').innerHTML='<span>模型图册 · '+data.models.length+' 张　独立取景，比例尺不同。点击可放大。</span><button id="clear">返回清单</button>'
+  el('items').innerHTML=data.sections.map(s=>{
+   const illustrated=data.models.filter(m=>m.category===s.id)
+   return illustrated.length?'<section><div class="lead"><h2>'+s.title+'</h2><span>'+illustrated.length+' 张</span></div><div class="gallery-grid">'+illustrated.map(m=>miniature(m,true)).join('')+'</div></section>':''
+  }).join('')
+  return
+ }
+ const search=el('query').value.trim().toLowerCase()
+ const visible=all().filter(v=>{
+  if(view==='mine'&&!picks[v.id]?.checked)return false
+  if(view==='all'&&['待补','自填'].includes(v.type)&&!search&&!filter)return false
+  if(!['all','mine'].includes(view)&&v.category!==view)return false
+  if(filter&&v.type!==filter)return false
+  return [v.name,v.detail,v.type,v.level,category(v.category).title,picks[v.id]?.note].join(' ').toLowerCase().includes(search)
+ })
+ const title=search?'搜索结果':view==='mine'?'我的补充单':filter||category(view)?.title||'全部现有设计'
+ el('summary').innerHTML=`<span>${title} · ${visible.length} 项　${view==='mine'?'可修改优先级和备注':'勾选后可写备注'}</span>${view!=='all'||search||filter?'<button id="clear">查看全部现有设计</button>':''}`
+ el('items').innerHTML=data.sections.map((s,i)=>{
+  const subset=visible.filter(v=>v.category===s.id)
+  if(!subset.length)return ''
+  return `<section><div class="lead"><div><h2><em>${pad(i+1)}</em>${s.title}</h2><p>${s.desc}</p></div>
+  <button class="thumb" data-image="${s.id}" aria-label="查看${s.title}配图"><img loading="lazy" src="${s.img}" alt="${s.caption}"></button></div>${subset.map(entry).join('')}</section>`
+ }).join('')||`<section class="empty">${view==='mine'?'还没选择项目。勾选想调整的设计，或点「自己补充」写下新想法。':'未找到匹配项。换个关键词或选择其他范围试试。'}</section>`
+}
+function choose(dest,scroll=true){
+ view=dest
+ filter=el('scope').value=''
+ el('query').value=''
+ render()
+ if(scroll)el('inventory').scrollIntoView({block:'start'})
+}
+el('menu').onclick=e=>{
+ const button=e.target.closest('[data-cat]')
+ if(button)choose(button.dataset.cat)
+}
+el('summary').onclick=e=>{if(e.target.id==='clear')choose('all')}
+el('mine').onclick=()=>choose(view==='mine'?'all':'mine')
+el('suggest').onclick=e=>{e.preventDefault();choose('ideas')}
+el('query').oninput=()=>{view='all';filter=el('scope').value='';render()}
+el('scope').onchange=e=>{
+ filter=e.target.value
+ view='all'
+ el('query').value=''
+ render()
+}
+el('items').onchange=e=>{
+ const control=e.target,row=control.closest('article')
+ if(!row)return
+ const v=all().find(v=>v.id===row.dataset.id)
+ const p=picks[v.id]??={priority:v.level||'其次',note:''}
+ if(control.type==='checkbox'){
+  p.checked=control.checked
+  row.classList.toggle('active',p.checked)
+  row.querySelector('.edit').innerHTML=details(v)
+  if(view==='mine'&&!p.checked)render()
+ }
+ if(control.matches('.priority'))p.priority=control.value
+ persist()
+}
+el('items').oninput=e=>{
+ if(!e.target.matches('.notes'))return
+ picks[e.target.closest('article').dataset.id].note=e.target.value
+ persist()
+}
+el('items').onclick=e=>{
+ const b=e.target.closest('button')
+ if(!b)return
+ if(b.dataset.model)openModel(b.dataset.model)
+ if(b.dataset.shot)showPhoto(data.photos.findIndex(v=>v[0]===b.dataset.shot))
+ if(b.dataset.image){
+  const s=category(b.dataset.image)
+  el('screen').className='single'
+  el('picname').textContent=s.caption
+  el('now').src=s.img
+  el('picnote').textContent=s.desc
+  el('pager').innerHTML=''
+  el('viewer').showModal()
+ }
+ if(b.hasAttribute('data-remove')&&confirm('删除这条自填项目和备注？')){
+  const id=b.closest('article').dataset.id
+  custom=custom.filter(v=>v.id!==id)
+  delete picks[id]
+  persist();render()
+ }
+}
+el('new').onclick=()=>{
+ el('custom').reset()
+ el('topic').value=category(view)&&view!=='ideas'?view:'base'
+ el('editor').showModal()
+ el('label').focus()
+}
+el('cancel').onclick=()=>el('editor').close()
+el('custom').onsubmit=e=>{
+ e.preventDefault()
+ const name=el('label').value.trim(),id='custom-'+Date.now()
+ if(!name){el('label').focus();return}
+ custom.push({id,name,category:el('topic').value,detail:'自行添加的设计需求',type:'自填'})
+ picks[id]={checked:true,priority:'其次',note:el('note').value.trim()}
+ persist()
+ el('editor').close()
+ choose('mine')
+ el('items').querySelector('[data-id="'+id+'"]').scrollIntoView({block:'center'})
+}
+el('save').onclick=()=>{
+ const lines=['# 网上泉州 · 街景补充单','']
+ for(const priority of ['优先','其次','可选']){
+  const group=selected().filter(v=>picks[v.id].priority===priority)
+  if(!group.length)continue
+  lines.push('## '+priority,'')
+  for(const v of group){
+   lines.push('- [ ] '+category(v.category).title+' / '+v.name+'（'+v.type+'）')
+   if(v.type!=='自填')lines.push('  '+(v.type==='待补'?'建议':'现有设计')+'　'+v.detail)
+   if(picks[v.id].note)lines.push('  补充　'+picks[v.id].note.replaceAll('\n','\n  '))
+   lines.push('')
+  }
+ }
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob(['\ufeff',lines.join('\r\n')],{type:'text/markdown;charset=utf-8'}))
+ a.download='网上泉州·街景补充单.md'
+ document.body.append(a)
+ a.click()
+ a.remove()
+ setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+ toast('已导出 '+selected().length+' 项，选择和备注已保留。')
+}
+let modelIndex=0
+function openModel(id){
+ const m=getModel(id),v=data.rows.find(v=>v.id===m.parent)
+ modelIndex=data.models.indexOf(m)
+ el('screen').className='single model'
+ el('picname').textContent=m.title
+ el('now').src=m.image
+ el('picnote').textContent=v.detail
+ el('pager').innerHTML='<button class="outline" data-step="-1">上一张</button><button class="outline" data-step="1">下一张</button><button class="primary" data-parent>查看清单并补充</button>'
+ if(!el('viewer').open)el('viewer').showModal()
+}
+function moveModel(step){
+ const m=data.models[(modelIndex+step+data.models.length)%data.models.length]
+ openModel(m.id)
+}
+let photoIndex=0
+function showPhoto(n){
+ photoIndex=(n+data.photos.length)%data.photos.length
+ const [file,title,caption]=data.photos[photoIndex]
+ el('picname').textContent=pad(photoIndex+1)+'　'+title
+ el('screen').className=''
+ el('now').src='tests/design/after/'+file+'.png'
+ el('past').src='tests/design/before/'+file+'.png'
+ el('picnote').textContent='左右拖动分隔线。'+caption
+ el('pager').innerHTML=data.photos.map(([file,name],i)=>`<button data-index="${i}" class="${photoIndex===i?'current':''}">${pad(i+1)} ${name.split(' · ')[1]}</button>`).join('')
+ if(!el('viewer').open)el('viewer').showModal()
+}
+el('pager').onclick=e=>{
+ const b=e.target
+ if(b.matches('[data-index]'))showPhoto(+b.dataset.index)
+ if(b.matches('[data-step]'))moveModel(+b.dataset.step)
+ if(b.matches('[data-parent]')){
+  const m=data.models[modelIndex]
+  el('viewer').close()
+  choose(m.category,false)
+  el('items').querySelector('[data-id="'+m.parent+'"]').scrollIntoView({block:'center'})
+ }
+}
+el('look').onclick=()=>showPhoto(0)
+el('cover').onclick=()=>showPhoto(2)
+el('close').onclick=()=>el('viewer').close()
+el('split').oninput=e=>el('screen').style.setProperty('--cut',e.target.value+'%')
+el('viewer').onkeydown=e=>{
+ if(el('screen').classList.contains('model')){
+  if(e.key==='ArrowRight')moveModel(1)
+  if(e.key==='ArrowLeft')moveModel(-1)
+  return
+ }
+ if(e.target===el('split')||el('screen').classList.contains('single'))return
+ if(e.key==='ArrowRight')showPhoto(photoIndex+1)
+ if(e.key==='ArrowLeft')showPhoto(photoIndex-1)
+}
+const start=location.hash.slice(1)
+if(category(start)||start==='models')choose(start)
+else{render();if(start==='compare')showPhoto(0)}
+
+</script>
+</body>
+</html>

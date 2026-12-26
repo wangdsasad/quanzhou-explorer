@@ -1,0 +1,79 @@
+import * as T from 'three'
+import {Region,Bounds} from './src/geometry'
+import {city} from './src/city'
+import {clockTower} from './src/landmarks'
+import {traveler,scooter,streetLife} from './src/actors'
+import {prepareArt} from './src/art'
+import {sky} from './src/sky'
+import {drawMaps} from './src/map'
+import {viewPass} from './src/grade'
+const $=(s:string)=>document.getElementById(s)!
+let street=true,ride=false,wide=true
+const data:Region=JSON.parse($('district').textContent!)
+const map=drawMaps(data)
+const rot=(n:number)=>n*Math.PI/180
+const pane=$('stage')
+const controls=[...document.querySelectorAll<HTMLButtonElement>('button[data-mode]')]
+const shot=()=>({x:street?-92:16.7,z:street?-12.53:8.06,yaw:street?-1.7184:-1.718})
+const license=$('download') as HTMLAnchorElement
+license.href=URL.createObjectURL(new Blob([$('district').textContent!],{type:'application/json'}))
+const defaultSet=()=>{const d=street?5.85:5.18;const p=ride?-.027:street?-.105:.085,r=d+(ride?.23:0)
+ return [r*Math.cos(p),(ride?1.96:Math.min(1.9,1.08+d*.166))-(Math.sin(p)-.085)*r*.70,p]}
+function setup(){
+ const {x,z,yaw}=shot()
+ const [back,h,p]=wide?(street?(ride?[9.2,3.48,rot(-12)]:[7.5,2.83,rot(-12)]):(ride?[9.52,2.62,rot(.9)]:[8.1,2.45,rot(1.3)])):defaultSet()
+ const cam=new T.PerspectiveCamera(60,16/9,.075,550)
+ cam.position.set(x-Math.sin(yaw)*back,h,z-Math.cos(yaw)*back)
+ cam.lookAt(x,h+Math.tan(p)*back,z);cam.updateMatrixWorld()
+ const sy=(height:number,offset=0)=>(1-new T.Vector3(x+Math.sin(yaw)*offset,height,z+Math.cos(yaw)*offset).project(cam).y)/2
+ const top=sy(ride?1.672:1.777,ride?-.06:0),bottom=sy(.014,ride?-.564:0)
+ pane.style.setProperty('--yt',100*top+'%');pane.style.setProperty('--yb',100*bottom+'%')
+ const ratio=Math.round((bottom-top)*100)+'%'
+ $('mark').textContent=ratio
+ $('pct').textContent=ratio;$('foot').textContent=Math.round(bottom*100)+'%'
+ $('back').textContent=back.toFixed(1)+' m';$('ht').textContent=h.toFixed(1)+' m'
+ $('mode').textContent=ride?'车轮落点':'脚底落点'
+ $('size').textContent=ride?'人车占高':'人物占高'
+ $('pitch').textContent=(p<0?'俯视 ':'仰视 ')+Math.abs(p*180/Math.PI).toFixed(1)+'°'
+ $('where').textContent=street?'西街':'钟楼'
+ $('streetName').textContent=street?'鲤城  /  西街':'鲤城  /  钟楼'
+ $('how').textContent=wide?(street?'看清前方两侧店面，也能看到脚下的转弯。':'接近钟楼时降低俯角，让塔顶完整入画。'):'原样板机位，观察角色在画面底部占了多少空间。'
+ $('taskM').textContent=Math.round(Math.hypot(x+138,z+22.56))+' m'
+ map(x,z,yaw,0)
+ for(const b of controls)b.setAttribute('aria-pressed',String([street?'street':'tower',ride?'ride':'foot',wide?'new':'old'].includes(b.dataset.mode!)))
+ return {cam,x,z,yaw}
+}
+async function start(){
+ const world=$('world') as HTMLCanvasElement
+ const renderer=new T.WebGLRenderer({canvas:world,powerPreference:'high-performance',preserveDrawingBuffer:true,antialias:true})
+ renderer.setSize(1440,810,false)
+ renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap
+ await prepareArt()
+ const scene=new T.Scene(),walls=new Bounds(),stream=city(scene,data,walls),clock=clockTower(scene,walls),life=streetLife(scene,data)
+ const subject=traveler(),bike=scooter(),cam=new T.PerspectiveCamera(60,16/9,.075,550)
+ const daylight=sky(scene,cam),draw=viewPass(renderer,scene,cam)
+ scene.add(subject.root,bike)
+ function update(){
+  const s=setup(),{x,z,yaw}=s
+  cam.copy(s.cam);cam.updateMatrixWorld()
+  subject.root.position.set(x,.005,z);subject.root.rotation.y=yaw;subject.pose(0,0,0,ride)
+  bike.visible=ride||!street
+  bike.position.set(x-(ride?0:Math.cos(yaw)*1.47),0,z+(ride?0:Math.sin(yaw)*1.47));bike.rotation.y=yaw+(ride?0:.88)
+  stream(x,z);life(x,z,11.22);clock(15.64);daylight(15.64,3.44);draw()
+ }
+ update()
+ for(const b of controls)b.addEventListener('click',()=>{
+  const v=b.dataset.mode
+  if(v==='street'||v==='tower')street=v==='street'
+  if(v==='foot'||v==='ride')ride=v==='ride'
+  if(v==='new'||v==='old')wide=v==='new'
+  update()
+ })
+ $('status').hidden=true
+ renderer.domElement.addEventListener('webglcontextrestored',()=>location.reload())
+}
+for(const id of ['ruler','overlay'])$(id).addEventListener('change',()=>pane.classList.toggle(id+'-off',!($(id) as HTMLInputElement).checked))
+start().catch(e=>{
+ console.error(e)
+ $('lab').hidden=true;$('backup').hidden=false
+})

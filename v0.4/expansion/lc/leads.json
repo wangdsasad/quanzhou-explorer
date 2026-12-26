@@ -1,0 +1,165 @@
+[
+  {
+    "id": "lc-lead-youtube-xuefujie-2025",
+    "town": "开元街道",
+    "street": "学府街及模范巷、希夷路、泉山路周边",
+    "platform": "YouTube",
+    "title": "逛福建省泉州市模范巷 希夷路泉山路学府街 泉州一中附近 好吃的海蛎饼只需3元 餐馆坐满了学生 感受古城氛围 Explore Quanzhou City Ancient Street Of China",
+    "author": "周队长",
+    "url": "https://www.youtube.com/watch?v=KzTHfwfFXrI",
+    "status": "search-result lead only; playback and frames were not inspected",
+    "note": "标题列出具体路名，可用于后续定位实拍时码。当前不得计入学府街立面观察，也不据此推断楼栋细节。"
+  },
+  {
+    "id": "lc-lead-fjdaily-floating-bridge-roads-2024",
+    "town": "浮桥街道、鲤中街道、金龙街道",
+    "street": "浮桥街道道路、鲤中街道道路、金龙街道高山片区道路",
+    "platform": "福建日报",
+    "title": "泉州市鲤城区人民政府关于浮桥街道2条道路、鲤中街道2条道路以及金龙街道高山片区1条道路命名的批复",
+    "url": "https://www.fjdaily.com/app/content/2024-11/02/content_2893668.html",
+    "status": "public article text inspected; no video frame available",
+    "note": "可用于道路命名核对，不作建筑立面证据。"
+  },
+  {
+    "id": "lc-lead-qzlc-southern-drainage-2026",
+    "town": "江南街道、浮桥街道、金龙街道、常泰街道",
+    "street": "兴贤路、常兴路、池峰路、南环路、古龙路等",
+    "platform": "鲤城区人民政府",
+    "title": "鲤城区江南新区重要污水节点改造工程初步设计及概算的复函",
+    "url": "https://qzlc.gov.cn/zwgk/bm/fgj/lcqzfxxgkml/09zdjsxm/202608/t20260807_3317367.htm",
+    "status": "public article text inspected; no video frame available",
+    "note": "关联具体道路，但工程文字不支持门窗、层数、材质等实景参数。"
+  },
+  {
+    "id": "lc-lead-vjshi-licensed-aerial-2024",
+    "town": "浮桥街道",
+    "street": "浮桥南环路、江南大街周边",
+    "platform": "VJshi",
+    "title": "泉州鲤城工业区大景航拍浮桥南环路江南大街",
+    "url": "https://www.vjshi.com/watch/27963499.html",
+    "author": "甜甜泉",
+    "status": "licensed stock asset page; no public playback frame inspected and not used",
+    "note": "不下载、不绕过购买或播放限制，保留为排除记录。"
+  },
+  {
+    "id": "lc-lead-qzlc-civic-coverage-2023",
+    "town": "江南街道、浮桥街道",
+    "street": "锦美街、浮桥街",
+    "platform": "泉州文明网",
+    "title": "6月考评红黑榜 泉州中心城区主次干道再回访",
+    "url": "https://qz.wenming.cn/wmcb/202207/t20220707_7700057.shtml",
+    "status": "public article text inspected; no video frame available",
+    "note": "文字明确道路与管理巡查场景，可作为后续寻找公开影像的线索。"
+  },
+  {
+    "id": "lc-lead-youtube-lizhong-lanes-2025",
+    "town": "鲤中街道",
+    "street": "敷仁巷、南俊路、桂坛巷、凤池巷、承天寺周边",
+    "platform": "YouTube",
+    "title": "实拍福建省泉州市鲤城区敷仁巷 南俊路 承天寺 桂坛巷 凤池巷 感受古城氛围",
+    "author": "周队长",
+    "url": "https://www.youtube.com/watch?v=_zk3085HgMQ",
+    "status": "公开搜索结果可见，原视频页本轮无法打开，未检查时码画面",
+    "note": "标题列出具体路名，可供后续正常访问时定位。当前不作为走廊或楼栋的立面证据。"
+  },
+  {
+    "id": "lc-lead-jiangnan-wanggong-renewal-2025",
+    "town": "江南街道",
+    "street": "王宫华侨历史文化街区、西宅路、浯兴路",
+    "platform": "鲤城区人民政府",
+    "title": "泉州“塔楼”新地标，或将成为新的网红打卡点",
+    "url": "https://www.qzlc.gov.cn/zwgk/qzbm/wtly/gzdt/202509/t20250930_3215703.htm",
+    "status": "官方文字已检查，文章图片链接无法由当前网页工具打开，未形成可用视频帧",
+    "note": "文字描述王宫街区约2.7公里街巷改造、红砖与仿古条石立面、南洋风格屋顶及西宅路七层塔楼。缺少可定位楼栋的影像，未将文字直接替代实拍参数。"
+  },
+  {
+    "id": "lc-lead-qzlc-jiangnan-office-video-2023",
+    "town": "江南街道",
+    "street": "江南片区建设指挥部合署办公区",
+    "platform": "鲤城区人民政府",
+    "title": "〖视频〗正式落成！就在鲤城江南新区！",
+    "url": "https://www.qzlc.gov.cn/xxgk/gzdt/lcxw/202312/t20231229_2987639.htm",
+    "status": "官方页面标题标为视频，正文可读但未提供可见时码帧",
+    "note": "报道给出四栋办公区和约1.66万平方米总建筑面积。内容针对新区办公区落成仪式，不可用作江南街道其他街区的立面证据。"
+  },
+  {
+    "id": "lc-lead-changtai-topcuo-renewal-2026",
+    "town": "常泰街道",
+    "street": "树兜社区顶厝片区、顶厝街、顶厝大潭",
+    "platform": "泉州网／东南早报",
+    "title": "鲤城顶厝片区：告别脏乱积水 家门口变身滨水小公园",
+    "url": "https://www.qzwb.com/gb/content/2026-06/04/content_9234333.htm",
+    "status": "公开报道正文可读，未打开配图或取得视频时码",
+    "note": "正文可核对顶厝街、顶厝大潭及沿街改造背景。未用于模型材质、门窗或单栋外观参数。"
+  },
+  {
+    "id": "lc-lead-changtai-official-xintang-2026",
+    "town": "常泰街道",
+    "street": "新塘社区",
+    "platform": "鲤城区人民政府",
+    "title": "新塘社区概况",
+    "url": "https://www.qzlc.gov.cn/zjlc/gxqy/sqgk/ctjd/201202/t20120210_1279221.htm",
+    "status": "政府文字已公开浏览；页面未提供可用街景帧",
+    "note": "办公室地址为泰明街319号，文字标出县路301、明新中学和仙塘社区等相邻关系，并记载汽车零配件及工矿机械配件企业。只用于社区和道路线索，不作为立面观察。"
+  },
+  {
+    "id": "lc-lead-changtai-official-huaxing-2026",
+    "town": "常泰街道",
+    "street": "华星社区",
+    "platform": "鲤城区人民政府",
+    "title": "华星社区概况",
+    "url": "https://www.qzlc.gov.cn/zjlc/gxqy/sqgk/ctjd/201202/t20120210_1279202.htm",
+    "status": "政府文字已公开浏览；页面未提供可用街景帧",
+    "note": "办公室地址为华星路7号，文字给出华星社区与岐山、树兜、锦田、金柄社区的邻接关系，并提及村落和企业混合。社区边界与单条街的归属尚未落到现有路网。"
+  },
+  {
+    "id": "lc-lead-changtai-official-shudou-2026",
+    "town": "常泰街道",
+    "street": "树兜社区、顶厝片区",
+    "platform": "鲤城区人民政府",
+    "title": "树兜社区概况",
+    "url": "https://www.qzlc.gov.cn/zjlc/gxqy/sqgk/ctjd/201202/t20120210_1279204.htm",
+    "status": "政府文字已公开浏览；页面未提供可用街景帧",
+    "note": "办公室地址为奇树路38号，文字列出顶厝等自然村及县道、水渠关系。具体社区边界没有对应到本组道路数据。"
+  },
+  {
+    "id": "lc-lead-changtai-official-xiadian-2026",
+    "town": "常泰街道",
+    "street": "下店社区",
+    "platform": "鲤城区人民政府",
+    "title": "下店社区概况",
+    "url": "https://www.qzlc.gov.cn/zjlc/gxqy/sqgk/ctjd/201202/t20120210_1279207.htm",
+    "status": "政府文字已公开浏览；页面未提供可用街景帧",
+    "note": "办公室地址为下部路27号，文字记载辖区北麓位置、村落组成和企业分布。地址用于检索线索，不作精确门点。"
+  },
+  {
+    "id": "lc-lead-changtai-official-shangcun-2026",
+    "town": "常泰街道",
+    "street": "上村社区",
+    "platform": "鲤城区人民政府",
+    "title": "上村社区概况",
+    "url": "https://www.qzlc.gov.cn/zjlc/gxqy/sqgk/ctjd/201202/t20120210_1279209.htm",
+    "status": "政府文字已公开浏览；页面未提供可用街景帧",
+    "note": "办公室地址为兴学路46号，文字标出东至常泰路、西与南安交界、南靠紫帽山、北接新塘社区。当前 geo 清册未能将这些社区界线与本组街段逐一对应。"
+  },
+  {
+    "id": "lc-lead-changtai-road-naming-taiming-2026",
+    "town": "常泰街道",
+    "street": "泰明街",
+    "platform": "鲤城区人民政府",
+    "title": "泉州市鲤城区人民政府关于常泰街道泰明街命名的批复",
+    "url": "https://www.qzlc.gov.cn/xxgk/zfxxgk/lcqzfxxgkml/13cxjsgl/202607/t20260702_3305829.htm",
+    "status": "政府道路命名批复正文已浏览；无视频画面",
+    "note": "正文描述泰明街东西走向，东起黄龙南大道、西止常泰北路，长约1800米。现有 geo 道路清册没有同名路线，未把任一未标名 ID 擅自改名。"
+  },
+  {
+    "id": "lc-lead-peoples-changtai-old-houses-2020",
+    "town": "常泰街道",
+    "street": "树兜社区、五星社区及旧301省道周边",
+    "platform": "人民网福建频道",
+    "title": "泉州鲤城：探寻常泰古韵 聆听对山厝叙",
+    "url": "https://fj.people.com.cn/n2/2020/0527/c181466-34046119.html",
+    "status": "搜索结果摘要可读；原网页当前不可访问，未检查任何照片或视频帧",
+    "note": "摘要提到树兜蒋氏家庙、番客厝及五星社区中西合璧建筑群。仅作为寻找合规影像的线索，未用作模型实拍参数。"
+  }
+]

@@ -1,0 +1,74 @@
+{
+ "outside": {
+  "count": 38,
+  "passed": 38,
+  "failed": [],
+  "metres": 545813,
+  "steps": 1767804,
+  "baseline": 0,
+  "originalBlocked": 0,
+  "currentBlocked": 0,
+  "detours": [],
+  "movedForRouting": []
+ },
+ "faults": {
+  "count": 90,
+  "passed": 90,
+  "failed": [],
+  "metres": 864217,
+  "steps": 2799705,
+  "baseline": 1193,
+  "originalBlocked": 163,
+  "currentBlocked": 0,
+  "detours": [
+   "fz-r2-5b31659a63e2fe",
+   "fz-r2-981575f21e7f72",
+   "fz-r2-c9e6d097d0ad96",
+   "jn-r2-road-9b43f67fb1ce1531",
+   "jn-r2-road-ec19fbbe6d508d5b",
+   "js-r2-241af86f9d3126"
+  ],
+  "movedForRouting": []
+ },
+ "poi": {
+  "count": 135,
+  "passed": 135,
+  "failed": [],
+  "metres": 979711,
+  "steps": 3177099
+ },
+ "links": {
+  "count": 19,
+  "passed": 19,
+  "failed": [],
+  "metres": 271723,
+  "steps": 879864,
+  "bothEnds": 19,
+  "pavementMetres": 2036.94,
+  "inferredGround": 16
+ },
+ "buildings": {
+  "count": 556,
+  "passed": 554,
+  "failed": [
+   "base-lot:1542",
+   "base-lot:1543"
+  ],
+  "metres": 2605478,
+  "steps": 8508687,
+  "withApproaches": 554
+ },
+ "network": {
+  "area": 10951,
+  "old": 188,
+  "corridors": 4979,
+  "vertices": 114474,
+  "edges": 132763,
+  "components": 96,
+  "largest": 113596,
+  "entriesAwayFromMainComponent": 0,
+  "entriesBlockedAtDeclaredPoint": 0,
+  "blocked": [],
+  "outside": []
+ }
+}

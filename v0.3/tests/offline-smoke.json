@@ -1,0 +1,22 @@
+{
+  "file": "C:\\Users\\Administrator\\Desktop\\网上泉州\\网上泉州·三地漫游.html",
+  "bytes": 9892800,
+  "startupMs": 6427,
+  "oldRegionEmbedded": true,
+  "expansionExport": {
+    "attribution": "© OpenStreetMap contributors · ODbL 1.0",
+    "incrementCredit": "© OpenStreetMap contributors · ODbL 1.0",
+    "incrementRoads": 8983,
+    "incrementWater": 182,
+    "placeCount": 43
+  },
+  "fzSearch": true,
+  "freeAerial": true,
+  "groundedAt": {
+    "x": 819.3732199999531,
+    "z": -3565.3996259996866
+  },
+  "gReturnErrorM": 4.687428401686771e-13,
+  "networkRequests": [],
+  "errors": []
+}

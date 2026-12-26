@@ -1,0 +1,169 @@
+{
+  "area": 10951,
+  "old": 188,
+  "corridors": 4979,
+  "vertices": 108175,
+  "edges": 121329,
+  "components": 134,
+  "largest": 106676,
+  "entriesAwayFromMainComponent": 38,
+  "entriesBlockedAtDeclaredPoint": 2,
+  "blocked": [
+    "fz-r2-c8e595fb0100e1",
+    "lc-r2-osm-road-lc-095fb722e79d6377"
+  ],
+  "outside": [
+    {
+      "id": "fz-r2-30cbe1cdad6e93",
+      "nearest": 129
+    },
+    {
+      "id": "fz-r2-34307126bf34ff",
+      "nearest": 88
+    },
+    {
+      "id": "fz-r2-3a12c7be02029d",
+      "nearest": 40
+    },
+    {
+      "id": "fz-r2-3d68c0587f171b",
+      "nearest": 8
+    },
+    {
+      "id": "fz-r2-4439114de35b9c",
+      "nearest": 19
+    },
+    {
+      "id": "fz-r2-4e35b43a77bae6",
+      "nearest": 71
+    },
+    {
+      "id": "fz-r2-67c061a8fcc7b2",
+      "nearest": 14
+    },
+    {
+      "id": "fz-r2-76d3a8e446189b",
+      "nearest": 28
+    },
+    {
+      "id": "fz-r2-91cdd2d650ea52",
+      "nearest": 20
+    },
+    {
+      "id": "fz-r2-a41c0419622f83",
+      "nearest": 149
+    },
+    {
+      "id": "fz-r2-aa918d81d02f97",
+      "nearest": 15
+    },
+    {
+      "id": "fz-r2-b43f8df1183fdc",
+      "nearest": 150
+    },
+    {
+      "id": "fz-r2-c195a65ab7b361",
+      "nearest": 12
+    },
+    {
+      "id": "fz-r2-c35ec321fab988",
+      "nearest": 28
+    },
+    {
+      "id": "fz-r2-c75c2832f8c9aa",
+      "nearest": 37
+    },
+    {
+      "id": "fz-r2-c9659bf900edbe",
+      "nearest": 37
+    },
+    {
+      "id": "fz-r2-d1c2f1bb802df9",
+      "nearest": 10
+    },
+    {
+      "id": "fz-r2-e1c07167f0824a",
+      "nearest": 89
+    },
+    {
+      "id": "fz-r2-ebb9487dadb17b",
+      "nearest": 138
+    },
+    {
+      "id": "fz-r2-f3e1b476fab0b1",
+      "nearest": 29
+    },
+    {
+      "id": "fz-r2-fab11e5622edc4",
+      "nearest": 48
+    },
+    {
+      "id": "jn-r2-road-18f865855493a797",
+      "nearest": 224
+    },
+    {
+      "id": "jn-r2-road-2590f920c33bff9c",
+      "nearest": null
+    },
+    {
+      "id": "jn-r2-road-2cf55c6d8332f85e",
+      "nearest": 213
+    },
+    {
+      "id": "jn-r2-road-377d75e987ba48c3",
+      "nearest": 28
+    },
+    {
+      "id": "jn-r2-road-684668c0f2bd2a30",
+      "nearest": null
+    },
+    {
+      "id": "jn-r2-road-8b07ecf3365dbe4a",
+      "nearest": 106
+    },
+    {
+      "id": "jn-r2-road-9cb05f5bf2abba24",
+      "nearest": 104
+    },
+    {
+      "id": "jn-r2-road-a0952c3cf5a721a3",
+      "nearest": null
+    },
+    {
+      "id": "jn-r2-road-aaf04fc5ff402978",
+      "nearest": null
+    },
+    {
+      "id": "jn-r2-road-b442f587b015af19",
+      "nearest": 129
+    },
+    {
+      "id": "jn-r2-road-f7d22059fffc51bb",
+      "nearest": 250
+    },
+    {
+      "id": "js-r2-37517d0f4f9b6e",
+      "nearest": 73
+    },
+    {
+      "id": "js-r2-585e7960dcc62c",
+      "nearest": 9
+    },
+    {
+      "id": "js-r2-7bb75257fcd2d5",
+      "nearest": null
+    },
+    {
+      "id": "js-r2-8e59434d5ba202",
+      "nearest": 41
+    },
+    {
+      "id": "js-r2-99b4cb91288936",
+      "nearest": 140
+    },
+    {
+      "id": "js-r2-e8b3dd29a1c969",
+      "nearest": null
+    }
+  ]
+}

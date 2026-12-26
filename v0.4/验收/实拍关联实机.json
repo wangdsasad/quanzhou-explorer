@@ -1,0 +1,364 @@
+{
+  "sha256": "6219b2d92f6c63e9c050713be9a36c954dcb9198f793e9e5499b1cab03607110",
+  "checks": [
+    {
+      "id": "fz-r2-8743295cd4c8e8",
+      "town": "城东街道",
+      "name": "通源街",
+      "sourceIds": [
+        "fz-chengdong-20261117-0615",
+        "fz-chengdong-20261117-0630"
+      ],
+      "missingSource": [],
+      "requested": 2,
+      "accepted": 2,
+      "entry": {
+        "x": 6591.5,
+        "z": -789.03
+      },
+      "sight": [
+        {
+          "id": "fz-r2-i-73c907187503f175",
+          "distance": 12.101603199576527,
+          "frontSide": true,
+          "obstacles": []
+        }
+      ],
+      "linkedBuildings": [],
+      "snapshot": {
+        "x": 6591.5,
+        "z": -789.03,
+        "air": false,
+        "floor": 0,
+        "tris": 91339,
+        "blocked": false,
+        "infill": "无补景控制"
+      },
+      "landingError": 0,
+      "screen": "城东街道-fz-r2-8743295cd4c8e8.jpg"
+    },
+    {
+      "id": "fz-r2-bba9c1507f2ce1",
+      "town": "城东街道",
+      "name": "通源街",
+      "sourceIds": [
+        "fz-chengdong-20261117-0615",
+        "fz-chengdong-20261117-0630"
+      ],
+      "missingSource": [],
+      "requested": 2,
+      "accepted": 2,
+      "entry": {
+        "x": 6379.33,
+        "z": -975.16
+      },
+      "sight": [
+        {
+          "id": "fz-r2-i-6fb0ef60585d0352",
+          "distance": 7.606161975661581,
+          "frontSide": true,
+          "obstacles": []
+        }
+      ],
+      "linkedBuildings": [],
+      "snapshot": {
+        "x": 6379.33,
+        "z": -975.16,
+        "air": false,
+        "floor": 0,
+        "tris": 134713,
+        "blocked": false,
+        "infill": "无补景控制"
+      },
+      "landingError": 0,
+      "screen": "城东街道-fz-r2-bba9c1507f2ce1.jpg"
+    },
+    {
+      "id": "fz-r2-de192b820bb704",
+      "town": "城东街道",
+      "name": "通源街",
+      "sourceIds": [
+        "fz-chengdong-20261117-0615",
+        "fz-chengdong-20261117-0630"
+      ],
+      "missingSource": [],
+      "requested": 6,
+      "accepted": 6,
+      "entry": {
+        "x": 6635.72,
+        "z": -808.76
+      },
+      "sight": [
+        {
+          "id": "fz-r2-i-1d63282d3f334f07",
+          "distance": 6.62402445647666,
+          "frontSide": true,
+          "obstacles": []
+        }
+      ],
+      "linkedBuildings": [],
+      "snapshot": {
+        "x": 6635.72,
+        "z": -808.76,
+        "air": false,
+        "floor": 0,
+        "tris": 104182,
+        "blocked": false,
+        "infill": "无补景控制"
+      },
+      "landingError": 0,
+      "screen": "城东街道-fz-r2-de192b820bb704.jpg"
+    },
+    {
+      "id": "js-r2-7a8d6d97f84ddc",
+      "town": "英林镇",
+      "name": "龙西村校址附近无名主路（地址级推估）",
+      "sourceIds": [
+        "jn-yinglin-20250917-0080"
+      ],
+      "missingSource": [],
+      "requested": 1,
+      "accepted": 1,
+      "entry": {
+        "x": -2499.98,
+        "z": 32505.37
+      },
+      "sight": [
+        {
+          "id": "js-r2-e-b350671daab1b30e",
+          "distance": 36.04566132005423,
+          "frontSide": true,
+          "obstacles": []
+        }
+      ],
+      "linkedBuildings": [
+        {
+          "id": "js-r2-e-b350671daab1b30e",
+          "basis": "inferred",
+          "reason": null,
+          "distance": 36
+        }
+      ],
+      "snapshot": {
+        "x": -2499.98,
+        "z": 32505.37,
+        "air": false,
+        "floor": 0,
+        "tris": 71350,
+        "blocked": false,
+        "infill": "无补景控制"
+      },
+      "landingError": 0,
+      "screen": "英林镇-js-r2-7a8d6d97f84ddc.jpg"
+    },
+    {
+      "id": "js-r2-a5f6bbe3e5e185",
+      "town": "龙湖镇",
+      "name": "福林村附近无名生活路（村级推估）",
+      "sourceIds": [
+        "jn-longhu-20231124-0100",
+        "jn-longhu-20231124-0120",
+        "jn-longhu-20231124-0140"
+      ],
+      "missingSource": [],
+      "requested": 1,
+      "accepted": 1,
+      "entry": {
+        "x": 849.74,
+        "z": 24802.49
+      },
+      "sight": [
+        {
+          "id": "js-r2-e-5aa03c6f391de373",
+          "distance": 21.510102277765018,
+          "frontSide": true,
+          "obstacles": []
+        }
+      ],
+      "linkedBuildings": [
+        {
+          "id": "js-r2-e-5aa03c6f391de373",
+          "basis": "inferred",
+          "reason": null,
+          "distance": 22
+        }
+      ],
+      "snapshot": {
+        "x": 849.74,
+        "z": 24802.49,
+        "air": false,
+        "floor": 0,
+        "tris": 92369,
+        "blocked": false,
+        "infill": "无补景控制"
+      },
+      "landingError": 0,
+      "screen": "龙湖镇-js-r2-a5f6bbe3e5e185.jpg"
+    },
+    {
+      "id": "js-r2-d482e044b93e98",
+      "town": "英林镇",
+      "name": "东埔村内道路参考（无名源路）",
+      "sourceIds": [
+        "jn-yinglin-20250830-0080",
+        "jn-yinglin-20250830-0120",
+        "jn-yinglin-20250830-0140",
+        "jn-yinglin-20250830-0160"
+      ],
+      "missingSource": [],
+      "requested": 2,
+      "accepted": 2,
+      "entry": {
+        "x": -4180.28,
+        "z": 32226.8
+      },
+      "sight": [
+        {
+          "id": "js-r2-e-0c18e90b0f112c28",
+          "distance": 34.83531541410208,
+          "frontSide": true,
+          "obstacles": []
+        },
+        {
+          "id": "js-r2-e-12f518082f371ec7",
+          "distance": 28.125683991682216,
+          "frontSide": true,
+          "obstacles": []
+        }
+      ],
+      "linkedBuildings": [
+        {
+          "id": "js-r2-e-0c18e90b0f112c28",
+          "basis": "inferred",
+          "reason": null,
+          "distance": 35
+        },
+        {
+          "id": "js-r2-e-12f518082f371ec7",
+          "basis": "inferred",
+          "reason": null,
+          "distance": 28
+        }
+      ],
+      "snapshot": {
+        "x": -4180.28,
+        "z": 32226.8,
+        "air": false,
+        "floor": 0,
+        "tris": 82842,
+        "blocked": false,
+        "infill": "无补景控制"
+      },
+      "landingError": 0,
+      "screen": "英林镇-js-r2-d482e044b93e98.jpg"
+    },
+    {
+      "id": "lc-r2-osm-road-lc-0bc4a611091a815f",
+      "town": "开元街道",
+      "name": "西街",
+      "sourceIds": [
+        "media-kaiyuan-west-cctv-0001",
+        "media-kaiyuan-west-cctv-0002",
+        "media-kaiyuan-west-cctv-0003"
+      ],
+      "missingSource": [],
+      "requested": 6,
+      "accepted": 6,
+      "entry": {
+        "x": -450.43,
+        "z": -70.15
+      },
+      "sight": [],
+      "linkedBuildings": [],
+      "snapshot": {
+        "x": -450.43,
+        "z": -70.15,
+        "air": false,
+        "floor": 0,
+        "tris": 1509216,
+        "blocked": false,
+        "infill": "无补景控制"
+      },
+      "landingError": 0,
+      "screen": "开元街道-lc-r2-osm-road-lc-0bc4a611091a815f.jpg"
+    },
+    {
+      "id": "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "town": "开元街道",
+      "name": "西街",
+      "sourceIds": [
+        "media-kaiyuan-west-cctv-0001",
+        "media-kaiyuan-west-cctv-0002",
+        "media-kaiyuan-west-cctv-0003"
+      ],
+      "missingSource": [],
+      "requested": 3,
+      "accepted": 2,
+      "entry": {
+        "x": -84.7,
+        "z": -11.55
+      },
+      "sight": [],
+      "linkedBuildings": [],
+      "snapshot": {
+        "x": -84.7,
+        "z": -11.55,
+        "air": false,
+        "floor": 0,
+        "tris": 1391238,
+        "blocked": false,
+        "infill": "无补景控制"
+      },
+      "landingError": 0,
+      "screen": "开元街道-lc-r2-osm-road-lc-2c0352f6f0647b4d.jpg"
+    },
+    {
+      "id": "lc-r2-osm-road-lc-85750f303ee70d76",
+      "town": "鲤中街道",
+      "name": "涂门街",
+      "sourceIds": [
+        "media-lizhong-tumen-xilan-cctv-0001"
+      ],
+      "missingSource": [],
+      "requested": 6,
+      "accepted": 2,
+      "entry": {
+        "x": 103.89,
+        "z": 1162.56
+      },
+      "sight": [],
+      "linkedBuildings": [
+        {
+          "id": "lc-bld-osm-way-1315123272-p01-lc",
+          "basis": "footprint",
+          "reason": null,
+          "distance": 40
+        }
+      ],
+      "snapshot": {
+        "x": 103.89,
+        "z": 1162.56,
+        "air": false,
+        "floor": 0,
+        "tris": 376454,
+        "blocked": false,
+        "infill": "无补景控制"
+      },
+      "landingError": 0,
+      "screen": "鲤中街道-lc-r2-osm-road-lc-85750f303ee70d76.jpg"
+    }
+  ],
+  "errors": [],
+  "sameBuild": true,
+  "summary": {
+    "streets": 9,
+    "towns": 5,
+    "linked": 5,
+    "rejected": 0,
+    "sightTests": 7,
+    "unbound": 0,
+    "noVisibleBuildings": [],
+    "errors": 0,
+    "sameBuild": true
+  }
+}

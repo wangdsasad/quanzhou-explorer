@@ -1,0 +1,250 @@
+[
+  {
+    "id": "jn-site-qingyang-20250412-0140",
+    "town": "青阳街道",
+    "label": "青阳街道河岸环境参考",
+    "featureType": "riverbank",
+    "sourceIds": [
+      "jn-qingyang-20250412-0140"
+    ],
+    "visibleObservation": "河道岸线外景，浅褐色水面占据画面下半部，近岸为深色砌筑/混凝土边缘，岸上有白色横杆栏栅和连续树冠，后方是浓密绿荫。",
+    "visibleParameters": {
+      "view": "从水面一侧斜向对岸取景，岸线基本横贯画面",
+      "river_edge": "水面与低矮硬质岸边相接，岸顶设白色横杆栏栅",
+      "vegetation": "高树沿岸连续成带，树冠形成较密遮阴",
+      "scale_estimate": "栏杆约为成年人腰胸高度的常见范围，画面未提供尺度标定",
+      "confidence_limits": "报道列出普照溪、机场沟和内沟河多个监控点，本帧无地名牌，具体河段不确定；只作河岸环境样式参考"
+    },
+    "locationEvidence": "官方报道主题明确为青阳街道巡河，报道列有普照溪莲屿段等点位；该时点无独立地名字幕，故不把画面归到某一具体河段。",
+    "confidence": "low",
+    "geometryStatus": "no verified corridor or individual building footprint association",
+    "usableForCorridorExterior": false,
+    "usableForSingleBuildingExterior": false,
+    "reviewNote": "河岸与栏杆/树荫可见，但报道点位含多条河道，帧内没有独立地名。"
+  },
+  {
+    "id": "jn-site-qingyang-20250412-0150",
+    "town": "青阳街道",
+    "label": "普照溪流域介绍牌",
+    "featureType": "watershed-sign",
+    "sourceIds": [
+      "jn-qingyang-20250412-0150"
+    ],
+    "visibleObservation": "镜头近拍一块蓝白色河道介绍展板，板面标题清晰可辨为“普照溪流域概况”，下方为河道/区域示意图和文字说明。",
+    "visibleParameters": {
+      "object": "户外固定介绍展板，蓝色边框、白底版面，标题为蓝绿色字",
+      "graphic": "板面包含河道流域示意图和说明文字，适合作为河岸导视牌样式参考",
+      "scale_estimate": "该帧只见展板局部，未出现可靠标尺，不推算尺寸",
+      "confidence_limits": "仅能确认展板标题和版面类型，不把示意图当作实测地图"
+    },
+    "locationEvidence": "展板画面明确标注“普照溪流域概况”；该内容与青阳街道智能巡河报道对应。",
+    "confidence": "high",
+    "geometryStatus": "no verified corridor or individual building footprint association",
+    "usableForCorridorExterior": false,
+    "usableForSingleBuildingExterior": false,
+    "reviewNote": "牌名可确认普照溪流域，帧没有可核验的具体河段、牌位坐标或可对应的道路建筑。"
+  },
+  {
+    "id": "jn-site-lingyuan-20250906-0200",
+    "town": "灵源街道",
+    "label": "灵源街道传统红瓦屋面参考",
+    "featureType": "traditional-roof-area",
+    "sourceIds": [
+      "jn-lingyuan-20250906-0200"
+    ],
+    "visibleObservation": "高位俯瞰一组传统红瓦建筑与院落，近景可见多组红褐色瓦屋顶和上翘屋脊，屋顶之间夹着灰白墙面、树木及狭窄院落/巷道；画面不足以确认其是民居或其它建筑。",
+    "visibleParameters": {
+      "view": "高位斜俯视，屋面从近景向村落深处层叠",
+      "roof_form": "红褐色坡屋顶，局部屋脊两端上翘，屋面为小片瓦状纹理",
+      "street_pattern": "屋顶间可见狭窄步行通道和院落空间，未见宽车行路",
+      "building_scale": "画面内建筑较低，部分为1至2层的外观估计；不同屋顶互相遮挡",
+      "confidence_limits": "不能确认建筑用途、每栋边界、确切层高或材料年代，不定位单栋"
+    },
+    "locationEvidence": "节目页面介绍灵源街道文旅场景，但此帧没有独立村名或建筑名字幕，不锁定为灵水古街或吴氏家庙。",
+    "confidence": "low",
+    "geometryStatus": "no verified corridor or individual building footprint association",
+    "usableForCorridorExterior": false,
+    "usableForSingleBuildingExterior": false,
+    "reviewNote": "村名和单栋均未确认，不能连到灵水古街或其它具体建筑。"
+  },
+  {
+    "id": "jn-site-lingyuan-20250906-0220",
+    "town": "灵源街道",
+    "label": "灵源乡村展示墙参考",
+    "featureType": "village-wall-feature",
+    "sourceIds": [
+      "jn-lingyuan-20250906-0220"
+    ],
+    "visibleObservation": "展示墙近景，棕褐色砖面墙上可读红色字样“美丽新农村”，并有红色风车形图案；墙前是浅色铺地和窄路，后方露出浅色多层住宅立面。",
+    "visibleParameters": {
+      "wall": "棕褐色砖面或砖纹饰面，红色“美丽新农村”题字和红色风车图形，墙面高度约接近一名成人身高",
+      "paving": "墙前为浅灰色硬质铺地，和窄路相接",
+      "background": "墙后可见现代浅色住宅外墙和规整窗洞，传统村落界面与较新楼房并置",
+      "confidence_limits": "该墙没有可辨村名，不用于定位灵水社区或具体楼栋"
+    },
+    "locationEvidence": "画面属灵源街道报道中的乡村风貌展示墙；画面只读到“美丽新农村”，未能确认具体村名。",
+    "confidence": "low",
+    "geometryStatus": "no verified corridor or individual building footprint association",
+    "usableForCorridorExterior": false,
+    "usableForSingleBuildingExterior": false,
+    "reviewNote": "画面只有展示墙及远处楼房，村名、道路、建筑号均未确认。"
+  },
+  {
+    "id": "jn-site-lingyuan-20250906-0240",
+    "town": "灵源街道",
+    "label": "大山后社区片区形态参考",
+    "featureType": "aerial-area",
+    "sourceIds": [
+      "jn-lingyuan-20250906-0240"
+    ],
+    "visibleObservation": "无人机俯瞰村镇与城市边缘，近中景为密集低层屋顶和一条笔直主路，路两侧有较新的中层住宅/公共建筑，远处有低山和连续建成区；画面字幕指向灵源街道大山后社区。",
+    "visibleParameters": {
+      "view": "高位顺主路方向俯视，主路从前景延伸至远处",
+      "urban_form": "传统低层屋面与新建中层楼房混合，路网与地块呈较规整的线性延伸",
+      "building_height_estimate": "前景村屋多估计1至3层，沿路新楼约4至6层；远景不作为精确层数依据",
+      "landscape": "远处有连续低山，村镇建成区边缘绿地与道路可见",
+      "confidence_limits": "航拍透视与画面压缩造成尺寸误差，不能关联某栋或据此定坐标"
+    },
+    "locationEvidence": "画面下方字幕写“灵源街道大山后社区党委书记”，故按大山后片区登记。航拍中的具体道路和建筑尚未核实，不与灵水古街或单栋建筑关联。",
+    "confidence": "medium",
+    "geometryStatus": "no verified corridor or individual building footprint association",
+    "usableForCorridorExterior": false,
+    "usableForSingleBuildingExterior": false,
+    "reviewNote": "字幕能确认社区，航拍道路和建筑位置仍未核实。"
+  },
+  {
+    "id": "jn-site-xintang-20260207-0100",
+    "town": "新塘街道",
+    "label": "新塘产业园区样式参考",
+    "featureType": "industrial-park-style",
+    "sourceIds": [
+      "jn-xintang-20260207-0100"
+    ],
+    "visibleObservation": "无人机广角显示一组大型园区建筑，主楼为浅灰白立面，多个楼层有连续竖向深色窗带；建筑围绕内院布置，右侧临一条较宽城市道路和路口，周边可见更高住宅楼。",
+    "visibleParameters": {
+      "view": "高位斜俯视园区和道路，主楼占画面左侧主体",
+      "building_type": "现代产业园/研发办公类大体量建筑，内院式组合",
+      "facade": "浅灰白色外墙，深色竖向连续窗带，重复节奏明显",
+      "height_estimate": "主楼可见约3至4层，按立面水平分层估算",
+      "site_context": "临宽路和十字路口，路侧有绿化带和新建住宅",
+      "confidence_limits": "报道列出多个调研点，画面没有园区名称牌；按新塘街道调研片段作中等置信度片区样式，不关联单栋"
+    },
+    "locationEvidence": "该官方报道将岁金智谷·晋江新智造产业园列为新塘街道调研点；画面内未见可读园区名，具体片区边界仍需后续核实。",
+    "confidence": "medium",
+    "geometryStatus": "no verified corridor or individual building footprint association",
+    "usableForCorridorExterior": false,
+    "usableForSingleBuildingExterior": false,
+    "reviewNote": "画面为园区级航拍且未见园区名牌，不能确定具体地块或单栋。"
+  },
+  {
+    "id": "jn-site-chidian-20241229-0040",
+    "town": "池店镇",
+    "label": "池店村祖荫农贸市场内部使用参考",
+    "featureType": "market-interior",
+    "sourceIds": [
+      "jn-chidian-20241229-0040"
+    ],
+    "visibleObservation": "市场内景中主播站在摊位通道前，后方是成排蔬果台面、开放式摊位和金属屋架顶棚，顶棚下挂有照明灯与绿色竖向导视牌。",
+    "visibleParameters": {
+      "view": "从市场过道斜向摊位取景，摊台成排并延伸至画面后方",
+      "structure": "室内大跨棚架空间，金属屋架和线性照明可见",
+      "stall_layout": "低矮连续摊台，蔬果分类陈列，通道留在摊位之间",
+      "signage": "绿色竖向导视牌与红色小型摊位标识",
+      "confidence_limits": "该帧为市场内部，不提供市场外立面和建筑总层数；具体摊位不关联单栋"
+    },
+    "locationEvidence": "官方报道文字说明主播探访池店镇池店村祖荫农贸市场；该帧为报道开始后的市场采访场景，画面未见唯一门牌，按报道顺序定位到市场内部。",
+    "confidence": "medium",
+    "geometryStatus": "no verified corridor or individual building footprint association",
+    "usableForCorridorExterior": false,
+    "usableForSingleBuildingExterior": false,
+    "reviewNote": "片段对应具名市场且可见室内摊位，不提供外立面、楼层或建筑轮廓。"
+  },
+  {
+    "id": "jn-site-xiyuan-20260801-0040",
+    "town": "西园街道",
+    "label": "砌田社区金刚救援训练基地设施参考",
+    "featureType": "fire-training-module",
+    "sourceIds": [
+      "jn-xiyuan-20260801-0040"
+    ],
+    "visibleObservation": "训练场景近景，一名穿白色上衣的人从绿色金属训练舱门口探身，舱体有白色竖向边框和顶部横向通风格栅，门内可见训练人员。 该训练舱是专业训练设施，不代表普通街屋立面。",
+    "visibleParameters": {
+      "object": "绿色箱式训练舱，白色门框，顶部深色横向通风口",
+      "scale_estimate": "舱门约与成年人身高相当，画面只见局部箱体，不估算整舱尺寸",
+      "material_appearance": "喷涂金属板，绿色表面略有使用痕迹",
+      "confidence_limits": "训练设施而非普通街屋立面；未见基地外部或街道全景"
+    },
+    "locationEvidence": "页面报道明确该培训在砌田社区金刚救援训练基地；画面未出现设施名称牌或可定位门牌。",
+    "confidence": "medium",
+    "geometryStatus": "no verified corridor or individual building footprint association",
+    "usableForCorridorExterior": false,
+    "usableForSingleBuildingExterior": false,
+    "reviewNote": "仅训练舱门局部，不代表普通街屋或基地外立面，尚无可定位的 footprint。"
+  },
+  {
+    "id": "jn-site-zimao-20240705-0080",
+    "town": "紫帽镇",
+    "label": "园板村消防主题微公园环境参考",
+    "featureType": "micropark",
+    "sourceIds": [
+      "jn-zimao-20240705-0080"
+    ],
+    "visibleObservation": "记者在树荫下的微公园内出镜，背景有成片成熟乔木、红色消防主题造型或展示设施、铺装活动空间及休憩设施；下方节目字幕与页面主题指向园板村消防主题微公园。 此帧含主持人出镜，记录的是公园环境和消防装置样式，不作为沿街建筑立面依据。",
+    "visibleParameters": {
+      "public_space": "小尺度街旁公园，树冠覆盖活动空间，红色消防主题装置形成视觉焦点",
+      "ground": "可见硬质铺装和边缘绿化，空间尺度适于步行停留",
+      "planting": "一株大树树冠横向展开，乔木提供明显遮阴",
+      "confidence_limits": "没有完整边界或全景，不推算公园面积；页面题名写园板村，字幕字形较小"
+    },
+    "locationEvidence": "公开报道标题及画面下方地点字幕指向紫帽镇园板村消防主题微公园；该帧仅作公共空间样式参考，不定位具体建筑。",
+    "confidence": "medium",
+    "geometryStatus": "no verified corridor or individual building footprint association",
+    "usableForCorridorExterior": false,
+    "usableForSingleBuildingExterior": false,
+    "reviewNote": "报道和字幕指向公园，帧不显示建筑外立面或精确公园范围。"
+  },
+  {
+    "id": "jn-site-xibin-20261013-0040",
+    "town": "西滨镇",
+    "label": "西滨诚信综合市场内部使用参考",
+    "featureType": "market-interior",
+    "sourceIds": [
+      "jn-xibin-20261013-0040"
+    ],
+    "visibleObservation": "市场内部采访画面，前景为带蔬菜的摊台，后方有玻璃隔断、明亮顶灯、柜台和其他摊位；镜头没有拍到市场外立面。",
+    "visibleParameters": {
+      "interior": "明亮的室内市场，摊台沿通道排列，后部可见玻璃隔断及连续柜台",
+      "stall": "低矮台面摆放蔬菜，局部有红色或浅色塑料筐",
+      "lighting": "顶棚下均匀布置白色灯具，画面曝光明亮",
+      "confidence_limits": "取样处于报道开头的西滨市场段落，市场外部和结构尺寸未呈现"
+    },
+    "locationEvidence": "该报道首段介绍西滨镇诚信综合市场，00:00:40为对应市场采访内景；画面未见独立市场名牌，按报道顺序定位到市场内部。",
+    "confidence": "medium",
+    "geometryStatus": "no verified corridor or individual building footprint association",
+    "usableForCorridorExterior": false,
+    "usableForSingleBuildingExterior": false,
+    "reviewNote": "片段对应具名市场内部，未拍外立面，不能确定其楼栋轮廓。"
+  },
+  {
+    "id": "jn-site-luoshan-20261125-0100",
+    "town": "罗山街道",
+    "label": "兰峰城市花园小区立面类型参考",
+    "featureType": "neighborhood-facade-style",
+    "sourceIds": [
+      "jn-luoshan-20261125-0100"
+    ],
+    "visibleObservation": "从楼前仰拍一栋公寓式住宅，白色与浅棕色立面分带，连续阳台和窗户逐层叠置，底部局部可见深色入口或店面；右侧树冠遮挡一部分立面。",
+    "visibleParameters": {
+      "building_type": "城市花园住宅楼，外观估计约7层，仰视角度可能遮蔽底层或屋顶边界",
+      "facade": "白色及浅棕色横向分带，阳台外挑，栏板以浅色为主，窗间墙有深浅变化",
+      "ground_edge": "楼前有树木和绿化遮挡，底层入口细节不完整",
+      "confidence_limits": "不以被遮挡的局部推断整栋准确层数、开间或楼栋编号"
+    },
+    "locationEvidence": "官方报道将该段落定位到罗山街道兰峰社区兰峰城市花园；画面无可读楼栋号，记录为小区立面类型而非单栋坐标。",
+    "confidence": "medium",
+    "geometryStatus": "no verified corridor or individual building footprint association",
+    "usableForCorridorExterior": false,
+    "usableForSingleBuildingExterior": false,
+    "reviewNote": "官方报道定位到小区，楼栋号与拍摄坐标均缺失，不落到任何一栋。"
+  }
+]

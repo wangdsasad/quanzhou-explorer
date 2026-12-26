@@ -1,0 +1,35 @@
+{
+  "protocol": "file:",
+  "css": {
+    "--paper": 1,
+    "--ex-gold": 1,
+    "--gf-glass": 1
+  },
+  "corridors": 4979,
+  "requested": 3908,
+  "kept": 2885,
+  "skipped": 1023,
+  "total": 135,
+  "unique": 135,
+  "landmarks": 92,
+  "fronts": 43,
+  "kinds": {
+    "site": 4,
+    "place": 43,
+    "old": 76,
+    "facade": 12,
+    "street": 0
+  },
+  "unwalkable": [],
+  "clearance": [],
+  "errors": [],
+  "tests": [
+    "ride",
+    "flight",
+    "map",
+    "route",
+    "walk",
+    "legacy",
+    "mobile"
+  ]
+}

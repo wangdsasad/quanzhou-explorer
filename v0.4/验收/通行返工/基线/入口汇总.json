@@ -1,0 +1,38 @@
+{
+ "street": {
+  "count": 2885,
+  "direct": 2700,
+  "reachable": 2774,
+  "unknown": 111
+ },
+ "footprints": {
+  "count": 466,
+  "direct": 344,
+  "reachable": 425,
+  "unknown": 41
+ },
+ "newBuildings": {
+  "count": 3351,
+  "direct": 3044,
+  "reachable": 3199,
+  "unknown": 152
+ },
+ "mapPois": {
+  "count": 135,
+  "direct": 112,
+  "reachable": 135,
+  "unknown": 0
+ },
+ "baseLots": {
+  "count": 11484,
+  "direct": 11080,
+  "reachable": 11080,
+  "unknown": 404
+ },
+ "evidence": {
+  "count": 5,
+  "direct": 5,
+  "reachable": 5,
+  "unknown": 0
+ }
+}

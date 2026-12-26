@@ -1,0 +1,1676 @@
+import './style.css'
+import {createExplorer} from './explorer'
+import {createGodFlight} from './godFlight'
+import {createRoadRouter} from './roadRouter'
+import {buildPOIs} from './poiCatalog'
+import type {POI,PathResult,Live} from './explorerTypes'
+import {rain} from './rain'
+import {planner,directions,along} from './navigation'
+import {FollowCamera} from './follow'
+import {Locomotion,gaitSpeeds,lowObstacle} from './locomotion'
+import {makeFootsteps} from './footsteps'
+import {createProps} from './props'
+import {viewPass} from './grade'
+import * as T from 'three'
+import {Region,Bounds,Pair,clamp,min,max,abs,hypot,atan2,PI,sin,cos} from './geometry'
+import {prepareArt} from './art'
+import {city} from './city'
+import {arcadeLots} from './arcadePlan'
+import {monastery,clockTower} from './landmarks'
+import {protagonist,scooter,traveler,streetLife,letterBox} from './actors'
+import {wardrobe} from './wardrobe'
+import {cast} from './costumes'
+import {sky} from './sky'
+import {drawMaps,places,stops,destinations} from './map'
+import type {Area} from './area'
+import {sites,views,regionWorld} from './views'
+import {atlas} from './atlas'
+import {alignmentQA,buildingLink,type BuildingLink,sceneGeometry,streetChanges} from './streets'
+import {corridors,streetEvidence,streetById,evidenceByIdForStreet,streetIds,streetLanding as declaredStreetLanding,streetDataProblems,type StreetCorridor,type StreetBuilding} from './streets'
+import {rideStreet} from './rideStreet'
+import {rideOld} from './rideOld'
+import {rideNorth} from './rideNorth'
+import {Cycling,metres} from './ridePath'
+import {rideGuide,trail} from './rideGuide'
+import {busStops} from './rideStops'
+import {expansionPlaces,landingFor,mergeExpansionBase,expansionBase,placeSurface,legacySources,type ExpansionPlace,type Evidence,type LegacySourceRecord} from './expansion'
+import {installSceneLinks} from './sceneLinks'
+import {inferredCrossings} from '../expansion/world/crossings'
+const $=<A extends HTMLElement=HTMLElement>(id:string)=>document.getElementById(id) as A
+const world=$<HTMLCanvasElement>('world'),panel=$<HTMLDialogElement>('panel')
+const angle=(a:number)=>atan2(sin(a),cos(a))
+const mixAngle=(a:number,b:number,t:number)=>a+angle(b-a)*t
+const keys=new Set<string>()
+const held=(...names:string[])=>Number(names.some(n=>keys.has(n)))
+const set=(id:string,text:string)=>{if($(id).textContent!==text)$(id).textContent=text}
+let noticeTimer=0
+function notify(msg:string){
+ set('notice',msg);$('notice').style.opacity='1'
+ clearTimeout(noticeTimer);noticeTimer=window.setTimeout(()=>$('notice').style.opacity='0',2300)
+}
+function shortcuts(items:string[][]){return items.map(([k,v])=>'<span><kbd>'+k+'</kbd>'+v+'</span>').join('')}
+const info=[['W A S D','移动'],['Shift','奔跑'],['空格','跳跃'],['E','骑车 / 下车'],['拖动','环顾'],['滚轮','拉近 / 拉远'],['W / S','加速 / 刹车倒车'],['A / D','转向'],['F','沿西街巡航'],['空格','手刹'],['M','地图 / 快速前往'],['N','切换时段'],['P','拍照 / 退出拍照'],['R','复位到钟楼'],['H','打开操作指南'],['V','上帝飞行 / 返回原位'],['Enter','飞行时安全落地'],['空格','飞行时慢速精检'],['U','隐藏 / 恢复界面'],['B','切换晴雨'],['Esc','关闭面板'],['Q / E','拍照时升降'],['Enter','拍照时保存'],['双击','镜头回正'],['C','选择角色']]
+$('keys').innerHTML=shortcuts([...info,['G','航拍 / 落地'],['1 / 2 / 3','航拍近、中、远景'],['Z / Q','按住缓步 / 慢跑'],['T','切换跟随距离'],['K','脚步与道具音效开关'],
+ ['1','步行 · 四果汤发射器'],['2','步行 · 手持仙女棒'],['3','步行 · 升空烟花'],['J','使用 / 按住蓄力后松开'],['L','切换发射模式或烟花花型'],['X','收起道具'],['P → J','装备烟花后取景燃放'],['C','持道具拍照时显隐人物']])
+function hints(ride:boolean){
+ const tips=$('tips')
+ tips.innerHTML=shortcuts(ride?[['W S','加减速'],['A D','转向'],['空格','手刹']]:[info[0],info[1],info[2]])
+ for(const animation of tips.getAnimations()){animation.currentTime=0;animation.play()}
+}
+async function start(){
+ const embedded=document.getElementById('district')?.textContent
+ const data:Region=embedded?JSON.parse(embedded):await (await fetch('/west.json')).json()
+ const payload=document.getElementById('area')?.textContent
+ const baseArea:Area=payload?JSON.parse(payload):await (await fetch('/region.json')).json()
+ const area=mergeExpansionBase(baseArea)
+ const mapExport={original:baseArea,increment:expansionBase??null,places:expansionPlaces,corridors,streetChanges:streetChanges(),evidence:streetEvidence,attribution:expansionBase?.credit||'© OpenStreetMap contributors · ODbL 1.0'}
+ const regionLink=$<HTMLAnchorElement>('regionLink');regionLink.href=URL.createObjectURL(new Blob([JSON.stringify(mapExport)],{type:'application/json'}))
+ const incrementLink=$<HTMLAnchorElement>('incrementLink')
+ if(expansionBase)incrementLink.href=URL.createObjectURL(new Blob([JSON.stringify(expansionBase)],{type:'application/json'}))
+ else incrementLink.hidden=true
+ if(embedded)$<HTMLAnchorElement>('dataLink').href=URL.createObjectURL(new Blob([embedded],{type:'application/json'}))
+ const renderer=new T.WebGLRenderer({canvas:world,antialias:true,powerPreference:'high-performance',preserveDrawingBuffer:false})
+ const scene=new T.Scene(),cam=new T.PerspectiveCamera(60,1,.075,550)
+ renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap
+ function resize(){
+  cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()
+  renderer.setPixelRatio(min(devicePixelRatio,1.5,Math.sqrt(3000000/(innerWidth*innerHeight))))
+  renderer.setSize(innerWidth,innerHeight,false)
+ }
+ const weather=rain(scene,data),draw=viewPass(renderer,scene,cam,weather)
+ resize();addEventListener('resize',resize)
+ const sample=import.meta.env.VITE_WEST100
+ const west100=sample==='on'||(sample!=='off'&&location.hash==='#west100')?await import('./west100/index'):undefined
+ await prepareArt()
+ const quarter=new T.Scene()
+ scene.add(quarter)
+ const walls=new Bounds(),stream=city(quarter,data,walls,west100),clock=clockTower(quarter,walls),temple=monastery(quarter,data,walls)
+ const daylight=sky(scene,cam,west100?.sunPatch)
+ let townMap:ReturnType<typeof drawMaps>|undefined
+ const region=regionWorld(scene,walls,baseArea,arcadeLots(data)),air=views(cam,world,baseArea)
+ const god=createGodFlight(cam,world,region.bounds,{exit:()=>exitFlight(),land:landFlight,map:openExplorer,shoot})
+ const flightFocus=new T.Vector3()
+ let parkedBike=false,lastPointer=0
+ let waypoint:POI|undefined,navRoute:PathResult|undefined,aerialPoint:POI|undefined
+ const sections=[rideStreet(data,area,walls,scene),rideOld(data,area,walls,scene),rideNorth(data,area,walls,scene),busStops(scene,walls)]
+ // A single installation, outside per-frame streaming and map redraws.
+ const sceneLinkRoots=new WeakSet<T.Object3D>()
+ {
+  const existing=new Set(scene.children)
+  installSceneLinks(scene)
+  for(const root of scene.children)if(!existing.has(root)){
+   sceneLinkRoots.add(root)
+   if(!root.name)root.name='sceneLinks'
+   root.traverse(obj=>{if(obj instanceof T.Mesh&&!obj.name)obj.name='sceneLinks · 楼前接路'})
+  }
+ }
+ const trip=new Cycling(area.sites[0],walls,region.floor)
+ const travelMap=rideGuide(trip,area,data),paintRoute=trail(scene,trip,region.floor)
+ const follow=new FollowCamera(cam,walls,region.cameraWall)
+ let selectedPlace:ExpansionPlace|undefined
+ let selectedStreetId:string|undefined
+ let plans:ReturnType<typeof atlas>|undefined
+ const prepareAtlas=()=>plans??=atlas(area,data,i=>{
+  if(i<4)flyTo(i)
+  else if(i===4)toTown(0)
+  else if(i===5)toTown(3)
+  else {const place=expansionPlaces[i-6];if(place)flyPlace(place)}
+ },expansionPlaces,expansionBase?.boundaries?.filter(boundary=>['丰泽区','鲤城区','晋江市'].includes(boundary.name)),expansionBase?.shorelines,corridors)
+ let look=0,player=protagonist()
+ const players=[player]
+ const bike=scooter(0x68a89e),recipient=traveler(0xb95539,false,0xecc17a,2)
+ letterBox(quarter,walls)
+ const life=streetLife(quarter,data,walls,bike)
+ recipient.root.position.set(-560.1,0,-97);recipient.root.rotation.y=-.48
+ scene.add(player.root,bike,recipient.root)
+ const uplight=new T.PointLight(0xffbf64,0,17,1.7)
+ uplight.position.set(6.1,6.5,3.2);scene.add(uplight)
+ walls.add(-560.1,-97,.43,.38,-.48,1.73)
+ const arrows=directions(scene)
+ const [left,north,right,south]=data.limits
+ const pos={x:0,z:0},free=new T.Vector3(),dir=new T.Vector3()
+ const inTown=()=>pos.x>=left&&pos.x<=right&&pos.z>=north&&pos.z<=south
+ let floor=0
+ let yaw=0,pitch=.065,heading=0,stage=0,hour=15.64,time=0,jump=0,ride=false,speed=0,drag=false,photo=false,cruise=0,lastDrag=-100
+ let oldYaw=0,borderTime=-5,lean=0,turnOff=Infinity
+ const west=data.roads.find(v=>v.id==='166164157')!.p
+ const track:[[number,number],...[number,number][]]=[[24,8.4],[15,6.9],[6,5.1],[1,4.3],[-3,3.24],[-6,1.82],...west]
+ const plan=planner(data,walls,track)
+ let manual=-1,tracking=true,route:{path:Pair[],distance:number}={path:[],distance:0}
+ let hudTime=-1,wet=false
+ const steps=makeFootsteps(scene,data,area)
+ const props=createProps(scene,cam,world,{walls,floor:region.floor,structure:region.cameraWall,
+  bike,people:life.neighbors,splash:life.splash},steps,notify)
+ const wharf=expansionPlaces.find(p=>p.id==='fz-donghai-wharf')
+ const motion=new Locomotion(region.floor,(x,y,z,strength,side)=>{
+  const deck=wharf!==undefined&&abs(y-.06)<.001&&hypot(x-wharf.x,z-wharf.z)<36
+  steps.contact(x,y,z,strength,side,wet,deck)
+ })
+ type SeatChange={x:number,z:number,y:number,a:number,bx:number,bz:number,by:number,ba:number,progress:number}
+ let transfer:SeatChange|undefined,brakeToPark=false
+ let crowd=0
+ let tapTime=0,tapForward=0,tapSide=0
+ let refreshLandingHUD:(()=>void)|undefined
+ const target=()=>waypoint||trip.active||!inTown()?undefined:manual>=0?destinations[manual]:tracking?stops[stage]:undefined
+ const label=()=>manual>=0?places[manual][0]:stage?'开元寺山门':'西街茶铺'
+ const navigate=()=>{route=inTown()?plan([pos.x,pos.z],target()):{path:[],distance:0}}
+ function routeZ(x:number){
+  const j=max(1,track.findIndex(([u])=>u<=x))
+  if(x<track.at(-1)![0])return track.at(-1)![1]
+  const [a,b]=track[j-1],[c,d]=track[j]
+  return b+(x-a)*(d-b)/(c-a)
+ }
+ function clearBike(x:number,z:number,a:number){
+  return [-.56,0,.56].every(d=>!walls.obstructed(x+d*sin(a),z+d*cos(a),0,.34)&&region.floor(x+d*sin(a),z+d*cos(a))!==null)
+ }
+ function spawn(i=0,landmark=-1,landing?:{x:number,z:number,a:number}){
+  props.reset();life.clear()
+  const [,u,v,b]=places[i]
+  const {x,z,a}=landing??(landmark<0?{x:u,z:v,a:b}:region.spawn(landmark))
+  floor=region.floor(x,z)??0
+  pos.x=x;pos.z=z;yaw=heading=a;follow.reset()
+  speed=jump=cruise=lean=crowd=tapTime=0;ride=false;lastDrag=-100;hints(false)
+  brakeToPark=false;transfer=undefined;motion.reset(x,z,floor,a)
+  hudTime=-1;drag=false;$('notice').style.opacity='0'
+  bike.visible=false
+  for(const offset of [1.47,-1.47,2.1,-2.1]){
+   const u=x-cos(a)*offset,v=z+sin(a)*offset
+   if(clearBike(u,v,a+.88)){
+    bike.position.set(u,(region.floor(u,v)??floor)+.009,v);bike.rotation.set(0,a+.88,0,'YXZ');bike.visible=true
+    break
+   }
+  }
+  keys.clear()
+  if(waypoint)recalculate()
+  refreshLandingHUD?.()
+ }
+ const previewCast=location.hash==='#characters'||document.body.hasAttribute('data-cast')
+ const clockStart=location.hash==='#clock'
+ if(clockStart&&!previewCast){
+  spawn(0,-1,{x:-8.87,z:-.224,a:-Math.PI/2-.15})
+  follow.streetLift=.194
+  tracking=false
+ }else if(west100&&!previewCast){
+  spawn(0,-1,west100.start)
+  follow.streetLift=.239
+  follow.wheel(365)
+  tracking=false
+ }else spawn(previewCast?1:0)
+ let rideHintTime=-8,blockedTime=0
+ function setRidingUI(){
+  $('hud').classList.toggle('cycling',trip.active)
+  $('rideNav').hidden=$('rideConsole').hidden=!trip.active
+  $('fromClock').hidden=true
+  $('locate').title='查看全城地图 (M)'
+  $('locate').setAttribute('aria-label','打开全城地图')
+  $('guide').hidden=true;arrows([],0,false);hudTime=-1
+  if(trip.active)$('tips').innerHTML=shortcuts([['W','前进'],['A D','转向'],['空格','刹车']])
+  else hints(ride)
+ }
+ function endRide(){
+  if(cruise===2){cruise=0;speed=0}
+  trip.clear();setRidingUI()
+ }
+ function beginRide(initial=false){
+  if(panel.open)panel.close()
+  if(waypoint)clearNavigation()
+  keys.clear();drag=false;manual=-1;cruise=0
+  trip.start(pos.x,pos.z)
+  if(!ride){
+   if(initial&&clearBike(pos.x,pos.z,yaw)){
+    heading=yaw;ride=true;bike.visible=true;motion.seat=motion.park=1
+   }else toggleRide()
+  }
+  setRidingUI()
+ }
+ function action(){
+  if(trip.arrived){endRide();return}
+  auto()
+ }
+ $('rideAction').onclick=action
+ $('mount').onclick=toggleRide
+ $('fromClock').onclick=()=>beginRide()
+ $('rideStop').onclick=endRide
+ $('rideCancel').onclick=()=>{panel.close();endRide()}
+ $('rideGo').onclick=()=>{
+  if(trip.active){panel.close();action();return}
+  beginRide()
+ }
+ $('rideOverview').onclick=()=>open('route')
+ function cleanup(){
+  props.reset();life.clear()
+  if(explorer.isOpen())closeExplorer()
+  if(god.active)exitFlight(false)
+  aerialPoint=undefined
+  if(panel.open)panel.close()
+  if(photo)togglePhoto()
+  if(trip.active)endRide()
+  keys.clear();drag=false;manual=-1;cruise=speed=0
+  document.body.classList.remove('clean')
+  $('notice').style.opacity='0'
+ }
+ function flyTo(i:number){
+  cleanup();selectedPlace=undefined;selectedStreetId=undefined;plans?.highlightStreet();air.open(i)
+  player.root.visible=bike.visible=false;recipient.root.visible=false
+  if(hour<7||hour>17.5)hour=14
+ }
+ function toTown(i=0){
+  cleanup();selectedPlace=undefined;selectedStreetId=undefined;plans?.highlightStreet();air.close();spawn(i);recipient.root.visible=true
+ }
+ function landAt(i:number){
+  cleanup();selectedPlace=undefined;selectedStreetId=undefined;plans?.highlightStreet();air.close();spawn(0,i);recipient.root.visible=true
+  notify('已到达 · '+sites[i].short+'　按 G 返回航拍')
+ }
+ function flyPlace(place:ExpansionPlace){
+  cleanup();selectedPlace=place;selectedStreetId=undefined;plans?.highlightStreet();air.openFree(place.x,place.z,place.name,`${place.district} · ${place.town}`,place.radius,place.yaw)
+  player.root.visible=bike.visible=false;recipient.root.visible=false
+  if(hour<7||hour>17.5)hour=14
+ }
+ function walkToPlace(place:ExpansionPlace){
+  const preferred=landingFor(place.id)
+  if(!preferred){notify('这个地点还没有可验证的落地点');return}
+  const candidates=[preferred]
+  for(let radius=3;radius<=96;radius+=3)for(let j=0;j<16;j++){
+   const a=j*PI/8;candidates.push({x:preferred.x+radius*sin(a),z:preferred.z+radius*cos(a),a:preferred.a})
+  }
+  const landing=candidates.find(p=>region.floor(p.x,p.z)!==null&&!walls.obstructed(p.x,p.z,0,.65))
+  if(!landing){notify('附近没有可落脚的地面，请先查看航拍');return}
+  cleanup();selectedPlace=place;selectedStreetId=undefined;plans?.highlightStreet();air.close();spawn(0,-1,landing);recipient.root.visible=false
+  notify('已到达 · '+place.name)
+ }
+ function crossingAt(x:number,z:number){
+  return inferredCrossings.find(span=>span.parts.some(({a,b,start,end})=>{
+   const dx=b[0]-a[0],dz=b[1]-a[1],n=hypot(dx,dz)
+   if(!n)return false
+   const along=((x-a[0])*dx+(z-a[1])*dz)/n
+   return along>=start&&along<=end&&abs((x-a[0])*dz-(z-a[1])*dx)<=span.width*n/2
+  }))
+ }
+ const areaLabel=(x:number,z:number,oldTown:boolean)=>{
+  const street=selectedStreetId??crossingAt(x,z)?.streets[0]
+  const selected=street?streetById(street):undefined
+  if(selected&&streetDistanceAt(selected,x,z)<streetSelectionRadius(selected)){
+   const district=selected.district.replace(/区$/,'').replace(/市$/,'')
+   const town=selected.town==='晋江经济开发区（五里园，跨镇片区）'?'五里园':selected.town.replace(/(?:街道|镇|乡)$/,'')
+   return `${district} · ${town}`
+  }
+  if(oldTown)return '鲤城'
+  let closest:ExpansionPlace|undefined,distance=Infinity
+  for(const place of expansionPlaces){const d=hypot(x-place.x,z-place.z);if(d<distance){distance=d;closest=place}}
+  if(closest&&distance<Math.max(160,closest.radius*3)){
+   const district=closest.district.replace(/区$/,'').replace(/市$/,'')
+   const town=closest.town==='晋江经济开发区（五里园，跨镇片区）'?'五里园':closest.town.replace(/(?:街道|镇|乡)$/,'')
+   return `${district} · ${town}`
+  }
+  let nearest:StreetCorridor|undefined,streetDistance=Infinity
+  for(const corridor of corridors){const d=streetDistanceAt(corridor,x,z);if(d<streetDistance){streetDistance=d;nearest=corridor}}
+  if(nearest&&streetDistance<Math.max(90,nearest.width*8))return `${nearest.district.replace(/区$/,'').replace(/市$/,'')} · ${nearest.town.replace(/(?:街道|镇|乡)$/,'')}`
+  const [bridgeX,bridgeZ]=area.sites[3]
+  if(hypot(x-bridgeX,z-bridgeZ)<900)return '洛阳江'
+  return '泉州'
+ }
+ const streetDistanceAt=(corridor:StreetCorridor,x:number,z:number)=>{
+  let best=Infinity
+  for(let i=1;i<corridor.points.length;i++){
+   const [ax,az]=corridor.points[i-1],[bx,bz]=corridor.points[i],dx=bx-ax,dz=bz-az,den=dx*dx+dz*dz
+   const t=den?clamp(((x-ax)*dx+(z-az)*dz)/den,0,1):0
+   best=Math.min(best,hypot(x-ax-t*dx,z-az-t*dz))
+  }
+  return best
+ }
+ const streetRadius=(corridor:StreetCorridor)=>{
+  let length=0
+  for(let i=1;i<corridor.points.length;i++)length+=hypot(corridor.points[i][0]-corridor.points[i-1][0],corridor.points[i][1]-corridor.points[i-1][1])
+  return clamp(length*.56+24,55,900)
+ }
+ const streetSelectionRadius=(corridor:StreetCorridor)=>Math.max(45,Number(corridor.width||0)*3+18)
+  const resolvedStreetLandings=new Map<string,{x:number,z:number,a:number}>()
+  function safeStreetLanding(id:string){
+   const cached=resolvedStreetLandings.get(id)
+   if(cached)return cached
+   const corridor=streetById(id),preferred=declaredStreetLanding(id)
+   if(!corridor||!preferred)return undefined
+   const safe=(point:{x:number,z:number})=>passable(point.x,point.z,.65)&&streetDistanceAt(corridor,point.x,point.z)<=Math.max(6,Number(corridor.width||0)*.75+3)
+   if(safe(preferred)){resolvedStreetLandings.set(id,preferred);return preferred}
+   for(let radius=.25;radius<=18;radius+=.25){
+    let landing:{x:number,z:number,a:number}|undefined
+    for(let spoke=0;spoke<32;spoke++){
+     const a=spoke*PI/16,point={x:preferred.x+radius*sin(a),z:preferred.z+radius*cos(a),a:preferred.a}
+     if(safe(point)){landing=point;break}
+    }
+    if(landing){resolvedStreetLandings.set(id,landing);return landing}
+   }
+   const routeCandidates:{x:number,z:number,a:number,distance:number}[]=[]
+   const lateralLimit=clamp(Number(corridor.width||0)*.5+3,3,16),sampleStep=.5
+   for(let i=1;i<corridor.points.length;i++){
+    const [ax,az]=corridor.points[i-1],[bx,bz]=corridor.points[i],dx=bx-ax,dz=bz-az,length=hypot(dx,dz)
+    if(length<.01)continue
+    const samples=Math.max(1,Math.ceil(length/sampleStep)),nx=-dz/length,nz=dx/length,heading=atan2(dx,dz),offsetSteps=Math.ceil(lateralLimit/sampleStep)
+    for(let sample=0;sample<=samples;sample++){
+     const t=sample/samples,cx=ax+dx*t,cz=az+dz*t
+     for(let offsetIndex=-offsetSteps;offsetIndex<=offsetSteps;offsetIndex++){
+      const offset=offsetIndex*sampleStep,x=cx+nx*offset,z=cz+nz*offset
+      routeCandidates.push({x,z,a:heading,distance:hypot(x-preferred.x,z-preferred.z)})
+     }
+    }
+   }
+   routeCandidates.sort((a,b)=>a.distance-b.distance)
+   for(const candidate of routeCandidates){
+    if(safe(candidate)){const landing={x:candidate.x,z:candidate.z,a:candidate.a};resolvedStreetLandings.set(id,landing);return landing}
+   }
+   return undefined
+  }
+ function flyStreet(id:string){
+   const corridor=streetById(id),landing=safeStreetLanding(id)
+  if(!corridor||!landing){notify('这段街景尚无有效落点');return}
+  cleanup();selectedPlace=undefined;selectedStreetId=id;plans?.focusStreet(id)
+  air.openFree(landing.x,landing.z,corridor.name,`${corridor.district} · ${corridor.town}`,streetRadius(corridor),corridor.heading)
+  player.root.visible=bike.visible=recipient.root.visible=false
+  if(hour<7||hour>17.5)hour=14
+ }
+ function walkStreet(id:string){
+   const corridor=streetById(id),landing=safeStreetLanding(id)
+   if(!corridor||!landing){notify('这段街景门口及邻近街面都没有安全落点');return}
+  cleanup();selectedPlace=undefined;selectedStreetId=id;plans?.focusStreet(id);air.close()
+  spawn(0,-1,landing);player.root.visible=true;recipient.root.visible=false
+  notify('已到达 · '+corridor.name+'　W 沿街前进')
+ }
+ function landCamera(){
+  if(aerialPoint&&hypot(air.target.x-aerialPoint.x,air.target.z-aerialPoint.z)<64){visitPoint(aerialPoint,'walk');return}
+  if(!air.city){landAt(air.current);return}
+  const p=air.target
+  if(selectedPlace&&hypot(p.x-selectedPlace.x,p.z-selectedPlace.z)<=Math.max(180,selectedPlace.radius*7)){
+   walkToPlace(selectedPlace);return
+  }
+  if(selectedStreetId){
+   const corridor=streetById(selectedStreetId)
+   if(corridor&&streetDistanceAt(corridor,p.x,p.z)<=Math.max(120,streetRadius(corridor)*1.5)){walkStreet(selectedStreetId);return}
+  }
+  const a=atan2(p.x-cam.position.x,p.z-cam.position.z)
+  for(let r=0;r<90;r+=2)for(let j=0;j<16;j++){
+   const x=p.x+r*sin(j*PI/8),z=p.z+r*cos(j*PI/8)
+   if(region.floor(x,z)===null||walls.obstructed(x,z,0,.65))continue
+   cleanup();air.close();spawn(0,-1,{x,z,a});recipient.root.visible=true
+   notify('已落地　按 G 返回航拍');return
+  }
+  notify('此处没有可落脚的地面，请移至附近街道')
+ }
+ const flyNearby=()=>{
+  if(selectedStreetId){
+   const corridor=streetById(selectedStreetId)
+   if(corridor&&streetDistanceAt(corridor,pos.x,pos.z)<=Math.max(180,streetRadius(corridor)*1.5)){
+    cleanup();air.openFree(pos.x,pos.z,corridor.name,`${corridor.district} · ${corridor.town}`,streetRadius(corridor),corridor.heading)
+    player.root.visible=bike.visible=recipient.root.visible=false;return
+   }
+  }
+  if(inTown()){flyTo(0);return}
+  let closest:ExpansionPlace|undefined,distance=Infinity
+  for(const place of expansionPlaces){const d=hypot(pos.x-place.x,pos.z-place.z);if(d<distance){distance=d;closest=place}}
+  const place=selectedPlace&&hypot(pos.x-selectedPlace.x,pos.z-selectedPlace.z)<Math.max(200,selectedPlace.radius*8)?selectedPlace:
+    closest&&distance<1800?closest:undefined
+  cleanup()
+  air.openFree(pos.x,pos.z,place?.name??locationName(),place?`${place.district} · ${place.town}`:'自由航拍',place?.radius??100,place?.yaw??yaw)
+  player.root.visible=bike.visible=recipient.root.visible=false
+ }
+ $('skyView').onclick=flyNearby
+ $('allPlaces').onclick=openExplorer
+ $('land').onclick=landCamera
+ $('toStreet').onclick=()=>toTown()
+ $('airPhoto').onclick=shoot
+ document.querySelectorAll<HTMLButtonElement>('#stops [data-site]').forEach(b=>b.onclick=()=>flyTo(Number(b.dataset.site)))
+ if(matchMedia('(pointer:coarse)').matches)set('airTips','单指旋转　双指缩放或平移　双击复位')
+ const hashes=['#mintai','#museum','#pavilion','#luoyang']
+ const initial=hashes.indexOf(location.hash)
+ const closet=wardrobe(id=>{
+  if(id===look)return
+  scene.remove(player.root)
+  player=players[id]??=protagonist(id)
+  scene.add(player.root);look=id;motion.setStyle(id)
+  notify('现在是'+cast[id].name+' · '+cast[id].role)
+ })
+ function choosePlayer(){
+  pauseInput()
+  closet.open(look)
+ }
+ $('cast').onclick=choosePlayer
+ const locationName=()=>{
+  const {x,z}=pos
+  if(trip.active&&trip.away<49)return trip.street
+  const span=crossingAt(x,z)
+  if(span?.water===6967611)return '九十九溪 · 跨水路面'
+  const selectedStreet=selectedStreetId?streetById(selectedStreetId):undefined
+  if(selectedStreet&&streetDistanceAt(selectedStreet,x,z)<streetSelectionRadius(selectedStreet))return selectedStreet.name
+  if(z< -23&&z> -2480&&x> -300&&x<310){
+   const p=trip.way.nearest(x,z)
+   if(p.d<24)return p.at<trip.cues[1].at?'中山北路':p.at<trip.cues[2].at?'北门街':p.at<trip.cues[3].at?'朝天门环岛':p.at<trip.cues[5].at?'泉山路':p.at<trip.cues[6].at?'北清东路':'馆前广场'
+  }
+  if(!inTown()){
+   let closest:ExpansionPlace|undefined,distance=Infinity
+   for(const place of expansionPlaces){const d=hypot(x-place.x,z-place.z);if(d<distance){distance=d;closest=place}}
+   if(closest&&distance<Math.max(90,closest.radius*5))return closest.name
+   if(closest&&distance<1500)return closest.town
+   let street:StreetCorridor|undefined,streetDistance=Infinity
+   for(const corridor of corridors){const d=streetDistanceAt(corridor,x,z);if(d<streetDistance){streetDistance=d;street=corridor}}
+   if(street&&streetDistance<Math.max(70,street.width*4))return street.name
+   const i=region.nearest(x,z)
+   if(region.distance(i,x,z)<(i===3?540:223))return sites[i].short
+   if(x> -1180&&x<140&&z< -1360&&z> -2460)return '西湖公园'
+   const [bridgeX,bridgeZ]=area.sites[3]
+   return hypot(x-bridgeX,z-bridgeZ)<900?'洛阳江畔':'泉州街巷'
+  }
+  if(hypot(x+562,z+94)<17)return '开元寺 · 山门'
+  if(hypot(x,z)<29)return '泉州钟楼'
+  if(z<routeZ(x)-10&&hypot(x+471,z+125)<64)return '镇国塔 · 东塔'
+  if(z<routeZ(x)-10&&hypot(x+679,z+157)<66)return '仁寿塔 · 西塔'
+  if(hypot(x+229,z+102)<20)return '小西埕'
+  if(x<-426&&x>-704&&z<routeZ(x)-6&&z>-310)return '开元寺'
+  if(x<0&&abs(z-routeZ(x))<9)return '西街'
+  let nearest=13,name='鲤城古巷'
+  for(const r of data.roads)if(r.n)for(let j=1;j<r.p.length;j++){
+   const [u,v]=r.p[j-1],[a,b]=r.p[j]
+   const dot=clamp(((x-u)*(a-u)+(z-v)*(b-v))/((a-u)**2+(b-v)**2),0,1)
+   const d=hypot(x-u-dot*(a-u),z-v-dot*(b-v))
+   if(d<nearest){nearest=d;name=r.n}
+  }
+  return name
+ }
+ // Check the entire crossing, not just the seat or the dismount endpoint.
+ function seatPath(x:number,z:number){
+  const n=Math.ceil(hypot(x-pos.x,z-pos.z)/.115)
+  let y=floor
+  for(let i=1;i<=n;i++){
+   const u=pos.x+(x-pos.x)*i/n,v=pos.z+(z-pos.z)*i/n
+   const h=region.floor(u,v)
+   if(h===null||abs(h-y)>.21||abs(h-floor)>.29||!passable(u,v,.326))return
+   y=h
+  }
+  return y
+ }
+ function toggleRide(){
+  if(motion.jumping||god.active||air.active||photo)return
+  if(transfer){ride=!ride;cruise=0;hints(ride);return}
+  if(ride&&abs(speed)>.5){
+   brakeToPark=!brakeToPark;cruise=0
+   notify(brakeToPark?'正在刹车，停稳后下车':'继续骑行')
+   return
+  }
+  let change:SeatChange|undefined
+  if(!ride){
+   const candidates:number[][]=[]
+   if(bike.visible&&hypot(pos.x-bike.position.x,pos.z-bike.position.z)<1.85)
+    candidates.push([bike.position.x,bike.position.z,bike.rotation.y])
+   for(const side of [.83,-.83,.63,-.63,0])candidates.push([pos.x+cos(yaw)*side,pos.z-sin(yaw)*side,yaw])
+   for(const [bx,bz,ba] of candidates){
+    const by=seatPath(bx,bz)
+    if(by===undefined||!clearBike(bx,bz,ba))continue
+    change={...pos,a:heading,y:floor,bx,bz,by,ba,progress:0};break
+   }
+   if(!change){notify('这里太窄，往路中间走两步再骑车');return}
+  }else{
+   for(const a of [-PI/2,PI/2,-2.25,2.25,PI,0]){
+    const r=a===PI||!a?1.42:.91
+    const x=pos.x+sin(heading+a)*r,z=pos.z+cos(heading+a)*r
+    const y=seatPath(x,z)
+    if(y===undefined||!passable(x,z,.36))continue
+    change={x,z,y,a:heading,bx:pos.x,bz:pos.z,by:floor,ba:heading,progress:1};break
+   }
+   if(!change){notify('请在宽一点的地方下车');return}
+  }
+  props.enable(false)
+  transfer=change;lean=cruise=speed=tapTime=0;ride=!ride;brakeToPark=false
+  const {x,z,y,a,bx,bz,by,ba,progress}=change
+  motion.reset(x,z,y,a)
+  motion.mountSide=Math.sign((x-bx)*cos(ba)-(z-bz)*sin(ba))||1
+  motion.seat=progress;motion.park=progress
+  bike.visible=true;bike.position.set(bx,by+.009,bz);bike.rotation.set(0,ba,0,'YXZ')
+  hints(ride)
+ }
+ function changeSeat(dt:number,moving:boolean){
+  const t=transfer!
+  t.progress=clamp(t.progress+(ride?1:-1)*dt*(moving?2.85:1.56),0,1)
+  const w=T.MathUtils.smoothstep(t.progress,0,1)
+  pos.x=T.MathUtils.lerp(t.x,t.bx,w);pos.z=T.MathUtils.lerp(t.z,t.bz,w)
+  floor=T.MathUtils.lerp(t.y,t.by,w);heading=mixAngle(t.a,t.ba,T.MathUtils.smoothstep(t.progress,0,.7))
+  motion.seat=T.MathUtils.smoothstep(t.progress,.19,1)
+  motion.park=T.MathUtils.smoothstep(t.progress,.66,1)
+  motion.handleX=(t.bx-pos.x)*cos(heading)-(t.bz-pos.z)*sin(heading)
+  motion.handleZ=(t.bx-pos.x)*sin(heading)+(t.bz-pos.z)*cos(heading)
+  if(t.progress===(ride?1:0)){
+   transfer=undefined
+   if(!ride){
+    motion.reset(pos.x,pos.z,floor,heading)
+    steps.contact(pos.x,floor,pos.z,.56,motion.mountSide,wet)
+   }
+  }
+ }
+ const atGate=()=>hypot(pos.x+562,pos.z+96.5)<12&&abs(pos.x+562)<7
+ const canCruise=()=>pos.x<=24&&pos.x>=-719&&(abs(pos.z-routeZ(pos.x))<=5.2||atGate())
+ function auto(){
+  if(cruise){cruise=0;notify('已退出巡航');return}
+  if(trip.active){
+   if(trip.arrived){notify('已抵达闽台缘博物馆');return}
+   trip.locate(pos.x,pos.z,true)
+   if(!trip.join&&trip.away>5.5){notify('请先靠近地图上的骑行路线');return}
+   if(!ride)toggleRide()
+   if(!ride)return
+   cruise=2;blockedTime=0;keys.clear();lastDrag=-100;notify('开始巡航　转向或刹车可接管')
+   return
+  }
+  if(waypoint){notify('自选路线请手动骑行，按 M 查看路线');return}
+  if(!canCruise()){notify('回到西街主路上即可巡航');return}
+  turnOff=Infinity
+  if(manual===2||manual>=4){
+   navigate()
+   const off=route.path.findIndex(([x,z])=>abs(z-routeZ(x))>4.6)
+   if(off<1||abs(route.path[off-1][0]-pos.x)<3){
+    notify('请沿路标前往，西街巡航只走主街');return
+   }
+   turnOff=route.path[off-1][0]
+  }
+  if(!ride)toggleRide()
+  if(!ride)return
+  cruise=sin(heading)>0||stage===2&&abs(pos.x+562)<14&&abs(sin(heading))<.3?1:-1
+  if(pos.x<-708)cruise=1
+  if(pos.x>10)cruise=-1
+  if(atGate()&&stage===2)cruise=1
+  if(manual>=0)cruise=(Number.isFinite(turnOff)?turnOff:destinations[manual][0])>pos.x?1:-1
+  if(manual===-1&&tracking&&stage===0&&pos.x< -142)cruise=1
+  notify(cruise===1?'沿西街返回钟楼':'沿西街向西骑行')
+ }
+ function open(kind:string){
+  const help=kind==='help',cycling=kind==='route'||trip.active&&['map','mission','locate'].includes(kind)
+  const regional=!cycling&&(kind==='city'||!help&&kind!=='town'&&(air.active||!inTown()))
+  pauseInput()
+  $('instructions').hidden=!help;$('atlas').hidden=help||regional||cycling;$('cityAtlas').hidden=!regional
+  $('cyclingPlan').hidden=!cycling
+  $('rideTab').setAttribute('aria-pressed',String(cycling))
+  $('helpTab').setAttribute('aria-pressed',String(help))
+  $('atlasTab').setAttribute('aria-pressed',String(!help&&!regional&&!cycling))
+  $('cityTab').setAttribute('aria-pressed',String(regional&&!streetMode))
+  $('streetTab').setAttribute('aria-pressed',String(regional&&streetMode))
+  if(cycling){
+   travelMap.overview(pos.x,pos.z,yaw)
+   const close=trip.way.nearest(pos.x,pos.z).d<95&&!air.active&&!god.active
+   $('rideCancel').hidden=!trip.active||trip.arrived
+   $('rideGo').hidden=god.active||!trip.active&&!close
+   set('rideGo',trip.arrived?'完成骑行':trip.active?cruise===2?'暂停巡航':'沿线自动巡航':'从当前位置导航')
+   set('rideExplanation',trip.arrived?'已到馆前广场。可以下车步行，或按 G 航拍博物馆。':trip.active||close?
+    '沿绿色箭头骑行，按 F 开关巡航。转向和刹车可随时接管。':'到钟楼或沿线道路后即可从当前位置开始骑行。')
+  }else if(regional){
+   const p=position()
+   const i=god.active?-1:selectedPlace?6+expansionPlaces.indexOf(selectedPlace):air.active?air.current:inTown()?4:region.nearest(pos.x,pos.z)
+   if(!plans&&streetMode)prepareAtlas().highlightStreet(selectedStreetId)
+   prepareAtlas().draw(p.x,p.z,p.yaw,i)
+   Array.from($('cityGo').children).forEach(r=>{
+    const index=Number((r as HTMLElement).dataset.mapIndex)
+    r.firstElementChild?.setAttribute('aria-pressed',String(index===i))
+   })
+  }else if(!help){
+   navigate()
+   const away=air.active||god.active||!inTown()||trip.active
+   townMap??=drawMaps(data)
+   townMap(away?0:pos.x,away?0:pos.z,yaw,stage,true,away?[]:route.path,away?null:target()||null)
+   $('track').hidden=away
+   $('legend').hidden=away
+   set('routeName',target()?label()+(route.distance?' · '+Math.round(route.distance)+' m':''):stage===2?'西街信使 · 已送达':'自由漫游')
+   set('track',manual>=0?'结束地点导航':stage===2?'再送一封家书':tracking?'隐藏送信路线':'继续跟随家书路线')
+   if(away)set('routeName','点地名返回古城后可沿街导航')
+   Array.from($('go').children).forEach((r,i)=>{
+    r.lastElementChild!.setAttribute('aria-pressed',String(manual===i))
+    ;(r.lastElementChild as HTMLElement).hidden=away
+   })
+  }
+  if(!panel.open)panel.showModal()
+ }
+ places.forEach(([title],i)=>{
+  const row=document.createElement('div'),b=document.createElement('button'),n=document.createElement('button')
+  b.textContent=title;b.setAttribute('aria-label',title);b.dataset.order='0'+(i+1);b.title='快速前往'+title
+  b.onclick=()=>{toTown(i);notify('已到达 · '+title)}
+  n.innerHTML='<svg><use href="#i-route"/></svg>';n.title='导航至'+title;n.setAttribute('aria-label',n.title)
+  n.onclick=()=>{
+   if(waypoint)clearNavigation()
+   panel.close();manual=i;cruise=speed=0;hudTime=-1;notify('沿路前往 · '+title)
+  }
+  row.append(b,n);$('go').append(row)
+ })
+ $('track').onclick=()=>{
+  if(waypoint)clearNavigation()
+  if(manual>=0)manual=-1
+  else if(stage===2){stage=0;tracking=true}
+  else tracking=!tracking
+  hudTime=-1;open('map')
+ }
+ $('close').onclick=()=>panel.close()
+ const cityGo=$('cityGo'),placeSearch=$<HTMLInputElement>('placeSearch'),placeDetails=$('placeDetails')
+ const evidenceNames={frame:'已看正片',preview:'已看预览',photo:'照片',map:'地图',text:'文字资料',lead:'线索'}
+ function showSources(records:Array<{name:string,summary:string,sources:Evidence[]}>){
+  $('placeSummary').textContent=records.length?records.map(record=>`${record.name} · ${record.summary}`).join('　'):'西街与中山路来源资料尚未载入'
+  placeDetails.replaceChildren();placeDetails.hidden=false
+  if(!records.length){const empty=document.createElement('span');empty.textContent='尚未登记可复核来源';placeDetails.append(empty);return}
+  for(const record of records){
+   const heading=document.createElement('strong');heading.className='placeDetailTitle';heading.textContent=record.name;placeDetails.append(heading)
+   if(record.summary){const summary=document.createElement('div');summary.textContent=record.summary;placeDetails.append(summary)}
+   if(!record.sources?.length){const empty=document.createElement('div');empty.textContent='尚未登记可复核来源';placeDetails.append(empty);continue}
+   for(const source of record.sources){
+    const line=document.createElement('div'),kind=document.createElement('span')
+    kind.className='evidenceKind';kind.textContent=`${evidenceNames[source.kind]??source.kind} · ${source.title}${source.time?` · ${source.time}`:''}`
+    line.append(kind)
+    if(source.note){const note=document.createElement('div');note.textContent=source.note;line.append(note)}
+    if(source.url){const link=document.createElement('a');link.href=source.url;link.target='_blank';link.rel='noopener';link.textContent='打开来源';line.append(link)}
+    placeDetails.append(line)
+   }
+  }
+ }
+ function showPlaceSources(place:ExpansionPlace){showSources([{name:`${place.name} · ${place.district} · ${place.town}`,summary:place.summary||'',sources:place.sources||[]}])}
+ function cityRow(title:string,index:number,view:()=>void,walk:(()=>void)|undefined,place?:ExpansionPlace,legacy?:LegacySourceRecord[]){
+  const row=document.createElement('div'),button=document.createElement('button')
+  row.dataset.mapIndex=String(index);row.dataset.search=[title,place?.district,place?.town,place?.summary,...(legacy??[]).flatMap(record=>[record.name,record.summary,...record.sources.map(source=>source.title)])].join(' ').toLowerCase()
+  button.textContent=title;button.title=(place?'航拍 · ':'前往 · ')+title;button.dataset.mapIndex=String(index)
+  button.onclick=view
+  row.append(button)
+  if(walk){const foot=document.createElement('button');foot.textContent='步行';foot.title='步行到'+title;foot.setAttribute('aria-label','步行 · '+title);foot.onclick=()=>{if(place)showPlaceSources(place);walk()};row.append(foot)}
+  if(place){const evidence=document.createElement('button');evidence.textContent='来源';evidence.title='查看来源 · '+title;evidence.onclick=()=>showPlaceSources(place);row.append(evidence)}
+  else if(legacy!==undefined){const evidence=document.createElement('button');evidence.textContent='来源';evidence.title='查看西街与中山路来源';evidence.onclick=()=>showSources(legacy);row.append(evidence)}
+  else if(!walk){const inactive=document.createElement('button');inactive.textContent='—';inactive.disabled=true;row.append(inactive)}
+  cityGo.append(row)
+ }
+ for(const [i,title] of [...sites.map(s=>s.short),'泉州钟楼 · 西街','开元寺'].entries()){
+  cityRow(title,i,()=>i<4?flyTo(i):toTown(i===4?0:3),i<4?()=>landAt(i):undefined,undefined,i===4?legacySources:undefined)
+ }
+ expansionPlaces.forEach((place,i)=>cityRow(place.name,6+i,()=>flyPlace(place),()=>walkToPlace(place),place))
+ $('placeSummary').textContent=expansionPlaces.length?`已载入 ${expansionPlaces.length} 处新增地点，选择“来源”查看复核记录。`:'扩建地点文件尚未到达，当前显示旧版地标。'
+ placeSearch.oninput=()=>{
+  const query=placeSearch.value.trim().toLowerCase(),rows=Array.from(cityGo.children) as HTMLElement[]
+  let shown=0
+  for(const row of rows){const match=!query||row.dataset.search?.includes(query);row.hidden=!match;if(match)shown++}
+  if(query)$('placeSummary').textContent=`找到 ${shown} 个匹配地点`
+  else $('placeSummary').textContent=expansionPlaces.length?`已载入 ${expansionPlaces.length} 处新增地点，选择“来源”查看复核记录。`:'扩建地点文件尚未到达，当前显示旧版地标。'
+ }
+ const streetDistrict=$<HTMLSelectElement>('streetDistrict'),streetTown=$<HTMLSelectElement>('streetTown'),streetSearch=$<HTMLInputElement>('streetSearch'),streetEvidenceFilter=$<HTMLSelectElement>('streetEvidenceFilter')
+ const streetRows=$('streetRows'),streetDetails=$('streetDetails'),streetPane=$('streetPane')
+ const streetMore=$<HTMLButtonElement>('streetMore')
+ const shortTown=(town:string)=>town==='晋江经济开发区（五里园，跨镇片区）'?'五里园':town.replace(/(?:街道|镇|乡)$/,'')
+ const streetValue=(value:unknown)=>typeof value==='string'?value:value===undefined||value===null?'':JSON.stringify(value)
+ const expectedStreetTowns=['丰泽街道','泉秀街道','东湖街道','北峰街道','华大街道','城东街道','临海街道','开元街道','鲤中街道','海滨街道','江南街道','浮桥街道','金龙街道','常泰街道','青阳街道','西园街道','罗山街道','新塘街道','灵源街道','池店镇','西滨镇','紫帽镇','磁灶镇','内坑镇','东石镇','永和镇','英林镇','龙湖镇']
+ type CorridorRenderStatus={corridorId:string,requested:number,rendered?:number,retained?:number,skipped:number,skipReasons?:Record<string,number>,skippedItems?:Array<{id:string,reason:string}>}
+ type CountyStreetStats={corridors:number,requestedBuildings:number,buildings:number,skippedBuildings:number,walks:number,footprints:number,skippedCount:number,byCorridor?:CorridorRenderStatus[]}
+ const countyStreetStats=region.streetStats() as unknown as CountyStreetStats
+ const streetRenderById=new Map((countyStreetStats.byCorridor??[]).map(status=>[status.corridorId,status]))
+ const retainedCount=(status:CorridorRenderStatus|undefined)=>{
+  const count=status?.rendered??status?.retained
+  return Number.isFinite(count)?Number(count):undefined
+ }
+ // Use the same world bounds, ground masks and body clearance as walking.
+ const sources={area,old:data,corridors}
+ const accepted=new Set<string>()
+ for(const corridor of corridors){
+  const status=streetRenderById.get(corridor.id)
+  if(!status||!retainedCount(status))continue
+  const skipped=new Set(status.skippedItems?.map(row=>row.id))
+  for(const building of corridor.buildings??[])if(!skipped.has(building.id))accepted.add(building.id)
+ }
+ const pois=buildPOIs(sources,accepted)
+ const museum={...pois.find(p=>p.kind==='site'&&p.index===0)!,door:trip.end}
+ const guide=$('guide'),guideIcon=guide.querySelector('svg')!,projected=new T.Vector3()
+ const radar=$<HTMLCanvasElement>('radar')
+ const [minX,minZ,maxX,maxZ]=region.bounds
+ function passable(x:number,z:number,r=.31){
+  if(!(x>=minX&&x<=maxX&&z>=minZ&&z<=maxZ)||walls.obstructed(x,z,0,r))return false
+  const h=region.floor(x,z)
+  if(h===null||!Number.isFinite(h))return false
+  return h===0&&placeSurface(x,z)===undefined||!touchesBlockedPlaceSurface(x,z,r)
+ }
+ // Validate the whole approach against the actual world, including the same
+ // maximum floor change enforced by the walking loop. Never smooth across a bend.
+ function inspectPath(path:Pair[],spacing=.2){
+  let samples=0,distance=0,previous:number|undefined
+  const result=(reason:string,point?:Pair)=>({ok:!reason,reason,point,samples,distance})
+  if(!Array.isArray(path)||path.length<2||path.some(p=>!Array.isArray(p)||p.length!==2||!p.every(Number.isFinite)))return result('路径无效')
+  const step=Number.isFinite(spacing)?clamp(spacing,.05,1):.2
+  for(let i=1;i<path.length;i++){
+   const [x,z]=path[i-1],[u,v]=path[i],length=hypot(u-x,v-z)
+   const count=max(1,Math.ceil(length/step))
+   for(let j=i===1?0:1;j<=count;j++){
+    const a=x+(u-x)*j/count,b=z+(v-z)*j/count
+    if(j)distance+=length/count
+    samples++
+    if(!passable(a,b))return result('地面或墙体受阻',[a,b])
+    const h=region.floor(a,b)!
+    if(previous!==undefined&&abs(previous-h)>.54)return result('地面高差超出步行范围',[a,b])
+    previous=h
+   }
+  }
+  return result('')
+ }
+ // Inspect only meshes currently attached to the visible scene. This function
+ // never advances a stream, changes LOD, or creates geometry.
+ function inspectGround(x:number,z:number){
+  if(!Number.isFinite(x)||!Number.isFinite(z))return []
+  const ray=new T.Raycaster(new T.Vector3(x,2048,z),new T.Vector3(0,-1,0),0,2304)
+  const hits:T.Intersection<T.Mesh>[]=[]
+  scene.traverseVisible(obj=>{
+   if(!(obj instanceof T.Mesh)||!obj.layers.test(cam.layers))return
+   if(obj.renderOrder===-100&&obj.material instanceof T.ShaderMaterial)return // sky dome
+   obj.raycast(ray,hits) // sort once after traversal, including instanced meshes
+  })
+  hits.sort((a,b)=>a.distance-b.distance)
+  const seen=new Set<string>(),surfaces=[]
+  const footprintIds=new Set<string>()
+  // Merged city meshes have no per-house object name. Record the footprint
+  // under the ray, without claiming a specific face is a surveyed roof.
+  for(const {ring,id} of sceneGeometry().buildings){
+   let inside=false
+   for(let i=0,j=ring.length-1;i<ring.length;j=i++){
+    const a=ring[i],b=ring[j]
+    if((a[1]>z)!==(b[1]>z)&&x<a[0]+(z-a[1])*(b[0]-a[0])/(b[1]-a[1]))inside=!inside
+   }
+   if(inside)footprintIds.add(id)
+  }
+  for(const hit of hits){
+   const mesh=hit.object,face=hit.face
+   const mat=(Array.isArray(mesh.material)?mesh.material[face?.materialIndex??0]:mesh.material) as T.Material&{color?:T.Color,map?:T.Texture}
+   if(!mat?.visible||mat.opacity===0)continue
+   const y=hit.point.y,parents:string[]=[],flags:Record<string,unknown>={}
+   let link=false
+   for(let node:T.Object3D|null=mesh;node;node=node.parent){
+    if(node!==mesh&&node.name)parents.push(node.name)
+    if(sceneLinkRoots.has(node))link=true
+    for(const [key,value] of Object.entries(node.userData)){
+     if(typeof value==='boolean'||typeof value==='number'||typeof value==='string')flags[key]??=value
+    }
+   }
+   const tint=mesh.geometry.getAttribute('color')
+   const hex=face&&tint?new T.Color().fromBufferAttribute(tint,face.a).getHexString():mat.color?.getHexString()
+   const key=[mesh.id,hit.instanceId,mat.uuid,hex,y.toFixed(5)].join('/')
+   if(seen.has(key))continue
+   seen.add(key)
+   // The inferred crossing top has its own finish and elevation in county.ts.
+   if((hex==='c7bda8'||hex==='929697')&&abs(y-.065)<.0001)flags.inferredCrossing=true
+   const kind=link?'sceneLink':flags.inferredCrossing||['d4c9b2','a7a398','7e8485'].includes(hex??'')?'road':
+    ['99a77b','8cab65'].includes(hex??'')?'grass':hex==='a79f8f'?'sidewalk':
+    mesh.parent===quarter&&mat.map&&abs(y)<.08?'oldPaving':'mesh'
+   const roofCandidate=kind==='mesh'&&footprintIds.size>0&&y>2
+   surfaces.push({name:mesh.name||mesh.geometry.name||mat.name||kind,y,kind,link,parents,flags,
+    roofCandidate,footprintIds:roofCandidate?[...footprintIds]:undefined,
+    tileLinkIds:link&&Array.isArray(mesh.userData.linkIds)?mesh.userData.linkIds.slice():undefined,
+    meshId:mesh.id,instanceId:hit.instanceId,faceIndex:hit.faceIndex,material:mat.name||mat.type,color:hex?'#'+hex:null})
+  }
+  if(surfaces.length<=32)return surfaces
+  const ground=region.floor(x,z)??0
+  return surfaces.filter((hit,i)=>i<12||hit.link||abs(hit.y-ground)<.5).slice(0,32)
+ }
+ function probeSurface(x:number,z:number){
+  return {floor:region.floor(x,z),placeFloor:placeSurface(x,z),wall:walls.obstructed(x,z,0,.31),
+   clearanceWall:walls.obstructed(x,z,0,.65),walkable:passable(x,z),inBounds:x>=minX&&x<=maxX&&z>=minZ&&z<=maxZ}
+ }
+ function approachFor(point:POI){
+  // Ordinary footprints have the map's building: prefix. Keep dedicated
+  // landmark doors intact even when a model with the same ID has a link.
+  return point.id.startsWith('building:')?buildingLink(point.id.slice(9)):undefined
+ }
+ const failure=(reason:string):PathResult=>({ok:false,path:[],distance:0,reason})
+ function approachRoute(from:Pair,link:BuildingLink):PathResult{
+  const {path}=link,check=inspectPath(path)
+  if(!check.ok)return failure('楼前接路未确认 · '+check.reason)
+  // Already on the approach? Join at the nearest valid projection so the
+  // player does not have to return to the road before reaching the same door.
+  let best=1.1,joining:Pair[]|undefined
+  for(let i=1;i<path.length;i++){
+   const [a,b]=path[i-1],[x,z]=path[i],dx=x-a,dz=z-b
+   const t=clamp(((from[0]-a)*dx+(from[1]-b)*dz)/(dx*dx+dz*dz||1),0,1)
+   const p:Pair=[a+dx*t,b+dz*t],d=hypot(from[0]-p[0],from[1]-p[1])
+   if(d<best&&inspectPath([from,p]).ok){
+    joining=[from,p,...path.slice(0,i).reverse()]
+    best=d
+   }
+  }
+  if(joining){
+   const verified=inspectPath(joining)
+   if(verified.ok)return {ok:true,path:joining,distance:verified.distance}
+  }
+  const road=router!.route(from,path.at(-1)!)
+  if(!road.ok)return road
+  const end=road.path.at(-1)
+  if(!end||hypot(end[0]-path.at(-1)![0],end[1]-path.at(-1)![1])>.01)return failure('路网未能接到楼前步道')
+  return {ok:true,path:road.path.concat(path.slice(0,-1).reverse()),distance:road.distance+check.distance}
+ }
+ function landingNear([x,z]:Pair,limit:number){
+  if(passable(x,z,.65))return [x,z] as Pair
+  for(let d=.5;d<=limit;d+=d<6?.5:d<24?1:2){
+   for(let j=0;j<32;j++){
+    const a=j*PI/16,u=x+d*sin(a),v=z+d*cos(a)
+    if(passable(u,v,.65))return [u,v] as Pair
+   }
+  }
+ }
+ let router:ReturnType<typeof createRoadRouter>|undefined
+ let lastOrigin:Pair=[Infinity,Infinity],lastPlan=-Infinity
+ function position(){
+  if(god.active)return {x:cam.position.x,z:cam.position.z,yaw:god.yaw,air:true}
+  if(air.active){
+   cam.getWorldDirection(dir)
+   return {x:cam.position.x,z:cam.position.z,yaw:atan2(dir.x,dir.z),air:true}
+  }
+  return {...pos,yaw,air:false}
+ }
+ function rideRoute():PathResult{
+  const {way,join,joinAt,joinEnd,at,arrived,distance}=trip
+  if(arrived)return {ok:true,path:[],distance:0}
+  const start=join?joinEnd:at
+  const path:Pair[]=join?[join.sample(joinAt),...join.points.filter((_,i)=>join.distance[i]>joinAt)]:[way.sample(start)]
+  path.push(...way.points.filter((_,i)=>way.distance[i]>start))
+  return {ok:true,path,distance}
+ }
+ function live():Live{
+  const p=position()
+  if(trip.active&&!p.air)return {...p,waypoint:museum,route:rideRoute()}
+  if(waypoint)return {...p,waypoint,route:navRoute}
+  if(!p.air&&target()&&route.path.length){
+   const legacy=manual>=0?pois.find(point=>point.kind==='old'&&point.index===manual):undefined
+   return {...p,waypoint:legacy,route:{...route,ok:true}}
+  }
+  return p
+ }
+ function recalculate(){
+  if(!waypoint)return
+  const {x,z}=position()
+  lastOrigin=[x,z];lastPlan=time
+  router??=createRoadRouter(sources,passable)
+  const approach=approachFor(waypoint)
+  navRoute=approach?approachRoute(lastOrigin,approach):router.route(lastOrigin,waypoint.door)
+  hudTime=-1
+ }
+ function clearNavigation(){
+  if(trip.active)endRide()
+  tracking=false
+  waypoint=undefined;navRoute=undefined
+  manual=-1;cruise=speed=0;hudTime=-1
+  guide.hidden=true;arrows([],0,false)
+  $('clearNav').hidden=true
+ }
+ function selectPoint(point:POI){
+  clearNavigation()
+  const link=approachFor(point)
+  if(point.id.startsWith('building:')&&!link)return failure('入口待核，暂不提供楼前导航')
+  const street=!link&&point.kind==='street'&&point.streetId?safeStreetLanding(point.streetId):undefined
+  const door=link?link.path[0]:street?[street.x,street.z] as Pair:
+   passable(...point.door)?point.door:landingNear(point.door,point.kind==='street'?24:12)
+  waypoint=door?{...point,door}:point
+  if(door)recalculate()
+  else{
+   const {x,z}=position()
+   lastPlan=time;lastOrigin=[x,z]
+   navRoute={ok:false,path:[],distance:0,reason:'落点附近没有可通行的地面'}
+  }
+  return navRoute!
+ }
+ // RoadRouter reuses verified route segments after the first metre.
+ // Limit expensive retry searches when a destination cannot be reached.
+ function progressNavigation(){
+  if(!waypoint||!navRoute)return
+  const {x,z}=pos,[tx,tz]=waypoint.door,drift=hypot(x-lastOrigin[0],z-lastOrigin[1])
+  if(navRoute.ok&&hypot(tx-x,tz-z)<(approachFor(waypoint)?.path.length ? .55 : 2.2)&&navRoute.distance<5){
+   const name=waypoint.name
+   clearNavigation();notify('已到达 · '+name);return
+  }
+  if(navRoute.ok?drift>=1.05&&time-lastPlan>=.2:drift>=6&&time-lastPlan>=3)recalculate()
+ }
+ function pauseInput(){
+  props.cancel()
+  keys.clear();drag=false;god.pause()
+  motion.halt();tapTime=0
+  if(world.hasPointerCapture(lastPointer)){
+   if(air.active)world.dispatchEvent(new PointerEvent('pointercancel',{pointerId:lastPointer}))
+   if(world.hasPointerCapture(lastPointer))world.releasePointerCapture(lastPointer)
+  }
+ }
+ function openExplorer(){
+  if(panel.open)panel.close()
+  pauseInput()
+  if(waypoint&&(air.active||god.active))recalculate()
+  else if(waypoint)progressNavigation()
+  else if(!waypoint&&!trip.active)navigate()
+  explorer.open()
+ }
+ function closeExplorer(){
+  explorer.hide();pauseInput();hudTime=-1
+ }
+ function visitPoint(point:POI,mode:'walk'|'fly'){
+  closeExplorer()
+  const {x,z,name,index,kind}=point
+  if(mode==='walk'){
+   const link=approachFor(point)
+   if(point.id.startsWith('building:')&&!link){notify('入口待核，请先查看航拍');return}
+   const street=!link&&kind==='street'&&point.streetId?safeStreetLanding(point.streetId):undefined
+   // A house visit must use its own approach, never the parent street entrance.
+   const door=link?link.path[0]:street?[street.x,street.z] as Pair:landingNear(point.door,kind==='street'?32:18)
+   if(link&&(!inspectPath(link.path).ok||!door||!passable(...door,.65))){
+    notify('楼前入口暂无足够净空，请先查看航拍');return
+   }
+   if(!door){notify('附近没有安全落点，请移至街面或选择航拍');return}
+   clearNavigation();cleanup();air.close()
+   selectedStreetId=point.streetId;plans?.highlightStreet(selectedStreetId)
+   selectedPlace=kind==='place'&&index!==undefined?expansionPlaces[index]:undefined
+   const a=street?.a??(hypot(x-door[0],z-door[1])>.1?atan2(x-door[0],z-door[1]):yaw)
+   spawn(0,-1,{x:door[0],z:door[1],a})
+   recipient.root.visible=player.root.visible=true
+   notify('已到达 · '+name);return
+  }
+  if(kind==='site'&&index!==undefined){flyTo(index);return}
+  if(kind==='place'&&index!==undefined){flyPlace(expansionPlaces[index]);return}
+  cleanup();selectedPlace=undefined;selectedStreetId=point.streetId;plans?.highlightStreet(selectedStreetId)
+  aerialPoint=point
+  air.openFree(x,z,name,[point.district,point.town].filter(Boolean).join(' · ')||'自由航拍',kind==='facade'?19:38,atan2(point.door[0]-x,point.door[1]-z))
+  player.root.visible=bike.visible=recipient.root.visible=false
+ }
+ let resumeOrbit:(()=>void)|undefined
+ function suspendOrbit(){
+  const eye=cam.position.clone(),target=air.target.clone(),fov=cam.fov,site=air.current
+  const free=air.city||!!selectedPlace||!!aerialPoint
+  const name=$('landmarkName').textContent!,district=$('locality').textContent!,spinning=air.spinning
+  const radius=selectedPlace?.radius??eye.distanceTo(target)/2.95
+  const bearing=atan2(eye.x-target.x,eye.z-target.z)
+  air.close()
+  return ()=>{
+   if(free)air.openFree(target.x,target.z,name,district,radius,bearing)
+   else air.open(site)
+   air.target.copy(target);cam.position.copy(eye);cam.lookAt(target)
+   cam.fov=fov;cam.updateProjectionMatrix();cam.updateMatrixWorld()
+   air.rotate(spinning)
+  }
+ }
+ function startFlight(point?:POI){
+  const here=position()
+  closeExplorer()
+  if(!god.active){
+   props.reset();life.clear()
+   if(photo)togglePhoto()
+   resumeOrbit=air.active?suspendOrbit():undefined
+   parkedBike=bike.visible||ride;cruise=speed=0
+   $('hud').hidden=true;document.body.classList.remove('clean')
+   player.root.visible=bike.visible=recipient.root.visible=false
+   god.start(here.x,here.z,here.yaw)
+  }
+  if(point)god.flyTo(point.x,point.z,point.name)
+ }
+ function exitFlight(resume=true){
+  if(!god.active)return
+  pauseInput();god.stop();$('hud').hidden=false;document.body.classList.remove('clean')
+  const restore=resumeOrbit
+  resumeOrbit=undefined
+  if(resume&&restore)restore()
+  else{
+   player.root.visible=recipient.root.visible=true;bike.visible=parkedBike
+   follow.reset()
+  }
+  hudTime=-1
+  if(resume&&waypoint)recalculate()
+ }
+ function landFlight(){
+  const door=landingNear([cam.position.x,cam.position.z],90)
+  if(!door){notify('此处附近没有安全落点，请飞到街道上方');return}
+  const a=god.yaw
+  if(trip.active)endRide()
+  resumeOrbit=undefined;aerialPoint=undefined
+  god.stop();pauseInput();$('hud').hidden=false;document.body.classList.remove('clean')
+  manual=-1;cruise=speed=0
+  selectedPlace=undefined;selectedStreetId=undefined;plans?.highlightStreet()
+  spawn(0,-1,{x:door[0],z:door[1],a});player.root.visible=recipient.root.visible=true
+  notify('已安全落地')
+ }
+ const explorer=createExplorer({...sources,pois,accepted,live,select:selectPoint,clear:clearNavigation,visit:visitPoint,god:startFlight,close:closeExplorer})
+ $('godView').onclick=()=>startFlight()
+ $('airGod').onclick=()=>startFlight()
+ $('clearNav').onclick=clearNavigation
+ const streetSearchIndex=new Map<string,string>()
+ const streetEvidenceIndex=new Map<string,{count:number,frames:number}>()
+ const normalizeStreetSearch=(value:string)=>value.normalize('NFKC').toLocaleLowerCase()
+ for(const corridor of corridors){
+  const sources=evidenceByIdForStreet(corridor.id)
+  const renderStatus=streetRenderById.get(corridor.id),kept=retainedCount(renderStatus)
+  const buildingText=(corridor.buildings??[]).map(building=>[
+   building.id,building.kind,building.style,building.basis,building.wall,building.roof,building.roofType,
+   building.bays,building.floors,building.w,building.d,building.h,building.yaw,building.footprintId,
+   ...(building.sourceIds??[])
+  ].join(' ')).join(' ')
+  const sourceText=sources.map(source=>[
+   source.id,source.platform,source.title,source.url,source.time,source.note,streetValue(source.params),
+   streetValue(source.locate),streetValue(source.confidence)
+  ].join(' ')).join(' ')
+  streetSearchIndex.set(corridor.id,normalizeStreetSearch([
+   corridor.id,corridor.district,corridor.town,corridor.name,corridor.roadId,corridor.summary,
+   ...(corridor.sourceIds??[]),buildingText,sourceText,renderStatus?.requested,kept,renderStatus?.skipped,
+   ...Object.keys(renderStatus?.skipReasons??{})
+  ].join(' ')))
+  streetEvidenceIndex.set(corridor.id,{count:sources.length,frames:sources.filter(source=>source.kind==='frame').length})
+ }
+ const streetBatchSize=60
+ let filteredStreetRows:StreetCorridor[]=[]
+ let visibleStreetRows=0
+ function hideStreetDetails(){streetDetails.hidden=true;streetDetails.replaceChildren();streetPane.dataset.view='list'}
+ function renderStreetDetails(corridor:StreetCorridor){
+  streetDetails.replaceChildren();streetDetails.hidden=false;streetPane.dataset.view=matchMedia('(max-width:800px)').matches?'details':'list'
+  const detailNav=document.createElement('div');detailNav.className='streetDetailNav'
+  const back=document.createElement('button');back.className='streetBackButton';back.type='button';back.textContent='返回街段列表';back.onclick=()=>hideStreetDetails()
+  detailNav.append(back);streetDetails.append(detailNav)
+  const title=document.createElement('h4');title.textContent=`${corridor.town} · ${corridor.name}`;streetDetails.append(title)
+  const summary=document.createElement('p');summary.className='streetSummary';summary.textContent=corridor.summary||'暂无街段说明';summary.title=summary.textContent;streetDetails.append(summary)
+  let length=0;for(let i=1;i<corridor.points.length;i++)length+=hypot(corridor.points[i][0]-corridor.points[i-1][0],corridor.points[i][1]-corridor.points[i-1][1])
+  const routeInfo=document.createElement('p');routeInfo.textContent=`${corridor.district} · ${corridor.town}　${length.toFixed(0)} m　路宽参考 ${Number(corridor.width).toFixed(1)} m　路源 ${corridor.roadId}`;streetDetails.append(routeInfo)
+  const buildings=corridor.buildings??[],renderStatus=streetRenderById.get(corridor.id),retained=retainedCount(renderStatus)
+  const renderSummary=document.createElement('p');renderSummary.className='streetRenderSummary'
+  if(renderStatus&&retained!==undefined)renderSummary.textContent=`逐栋模型筛选 · 参数 ${buildings.length} 栋 · 请求 ${renderStatus.requested} 栋 · 可渲染保留 ${retained} 栋 · 避让 ${renderStatus.skipped} 栋`
+  else if(renderStatus)renderSummary.textContent=`逐栋模型筛选 · 参数 ${buildings.length} 栋 · 请求 ${renderStatus.requested} 栋 · 避让 ${renderStatus.skipped} 栋 · 保留数待县级统计接口补齐`
+  else renderSummary.textContent=`逐栋参数 ${buildings.length} 栋 · 当前构建没有逐街渲染保留/避让统计，参数数量不代表实际场景中可见数量。`
+  streetDetails.append(renderSummary)
+  const reasonEntries=Object.entries(renderStatus?.skipReasons??{}).filter(([,count])=>count>0).sort((a,b)=>b[1]-a[1])
+  if(reasonEntries.length){const reasons=document.createElement('p');reasons.className='streetRenderReasons';reasons.textContent=`避让原因 · ${reasonEntries.slice(0,5).map(([reason,count])=>`${reason} ${count}`).join('；')}`;streetDetails.append(reasons)}
+  if(!buildings.length){const empty=document.createElement('p');empty.className='streetEmpty';empty.textContent='此街段没有登记逐栋建筑参数。沿街底图或周边补景不等于本街实拍建筑覆盖。';streetDetails.append(empty)}
+  else if(retained===0){const empty=document.createElement('p');empty.className='streetEmpty';empty.textContent='这条街的登记模型均未通过场景避让筛选，当前没有可渲染的逐栋模型。';streetDetails.append(empty)}
+  const actions=document.createElement('div');actions.className='streetActions'
+  const aerial=document.createElement('button');aerial.textContent='航拍';aerial.onclick=()=>flyStreet(corridor.id)
+  const walk=document.createElement('button');walk.textContent='落地步行';walk.onclick=()=>walkStreet(corridor.id)
+  actions.append(aerial,walk);streetDetails.append(actions)
+  const sources=evidenceByIdForStreet(corridor.id),sourceDetails=document.createDocumentFragment()
+  const evidenceTitle=document.createElement('h4');evidenceTitle.textContent=`影像出处 ${sources.length}`;sourceDetails.append(evidenceTitle)
+  if(!sources.length){const missing=document.createElement('p');missing.textContent='当前街段没有可关联的视频画面，建筑推估不会标成实拍。';sourceDetails.append(missing)}
+  for(const source of sources){
+   const block=document.createElement('div');block.className='streetEvidence'
+   const heading=document.createElement('strong');heading.textContent=`${source.kind==='frame'?'实拍帧':'预览'} · ${source.platform} · ${source.title}${source.time?` · ${source.time}`:''}`;block.append(heading)
+   for(const [label,value] of [['画面定位',source.locate],['参数记录',source.params],['核验说明',source.note],['置信说明',source.confidence]] as const){
+    const text=streetValue(value);if(!text)continue;const line=document.createElement('p');line.textContent=`${label} · ${text}`;block.append(line)
+   }
+   if(/^https?:\/\//i.test(source.url)){const link=document.createElement('a');link.href=source.url;link.target='_blank';link.rel='noopener';link.textContent='打开公开来源';block.append(link)}
+   sourceDetails.append(block)
+  }
+  const buildingTitle=document.createElement('h4');buildingTitle.textContent=`沿街建筑参数 ${buildings.length} 栋`;streetDetails.append(buildingTitle)
+  if(!buildings.length){const missing=document.createElement('p');missing.textContent='暂无逐栋建筑参数';streetDetails.append(missing)}
+  const basisName={observed:'画面可定位',footprint:'OSM 轮廓',inferred:'参数推估'}
+  const skippedById=new Map((renderStatus?.skippedItems??[]).map(item=>[item.id,item.reason]))
+  for(const building of buildings){
+   const block=document.createElement('div');block.className='streetBuilding'
+   const headline=document.createElement('strong');headline.textContent=`${building.id} · ${building.kind} · ${building.floors} 层 · ${Number(building.h).toFixed(1)} m`;block.append(headline)
+   const basis=document.createElement('span');basis.className=`basisTag basis-${building.basis}`;basis.textContent=basisName[building.basis]??building.basis;block.append(' ',basis)
+   const skipped=skippedById.get(building.id)
+   const outcome=document.createElement('span');outcome.className=`streetOutcome ${skipped?'streetOutcomeSkipped':'streetOutcomeKept'}`
+   outcome.textContent=skipped?`已避让 · ${skipped}`:retained!==undefined?'通过筛选 · 可渲染保留':'渲染状态待核对';block.append(' ',outcome)
+   const dimensions=document.createElement('p');dimensions.textContent=`平面 ${Number(building.w).toFixed(1)} × ${Number(building.d).toFixed(1)} m　檐墙 ${building.wall}　屋面 ${building.roof} · ${building.roofType}　开间 ${building.bays}　方位 ${Number(building.yaw).toFixed(2)} rad`;block.append(dimensions)
+   if(building.style){const style=document.createElement('p');style.textContent=`样式 ${building.style}`;block.append(style)}
+   if(building.footprintId){const id=document.createElement('p');id.textContent=`轮廓 ID ${building.footprintId}`;block.append(id)}
+   const linked=[...new Set(building.sourceIds??[])].map(id=>streetEvidence.find(item=>item.id===id)).filter(Boolean)
+   const proof=document.createElement('p');proof.textContent=linked.length?`证据 ${linked.map(item=>`${item!.title}${item!.time?` ${item!.time}`:''}`).join('；')}`:'未关联影像证据';block.append(proof)
+   streetDetails.append(block)
+  }
+  streetDetails.append(sourceDetails)
+  const townFrames=streetEvidence.filter(source=>source.kind==='frame'&&source.town===corridor.town).slice().sort((a,b)=>a.time.localeCompare(b.time,'en'))
+  const townPreviews=streetEvidence.filter(source=>source.kind==='preview'&&source.town===corridor.town).slice().sort((a,b)=>a.time.localeCompare(b.time,'en'))
+  const appendTownEvidenceIndex=(kind:'frame'|'preview',items:typeof townFrames)=>{
+   const townIndex=document.createElement('details');townIndex.className=`townEvidenceIndex townEvidenceIndex-${kind}`;townIndex.dataset.kind=kind
+   const label=kind==='frame'?'本镇街实拍资料':'本镇街视频预览'
+   const entryType=kind==='frame'?'实拍帧':'已看预览'
+   const townIndexSummary=document.createElement('summary');townIndexSummary.textContent=`${label} ${items.length} 条 · 含未绑定资料`;townIndex.append(townIndexSummary)
+   townIndex.ontoggle=()=>{
+    if(!townIndex.open||townIndex.dataset.loaded)return
+    townIndex.dataset.loaded='true'
+    if(!items.length){const empty=document.createElement('p');empty.textContent=kind==='frame'?'当前没有登记到可查阅的本镇街实拍帧。':'当前没有登记到可查阅的本镇街视频预览。';townIndex.append(empty);return}
+    for(const source of items){
+     const routeRefs=corridors.filter(item=>item.sourceIds?.includes(source.id)||item.buildings?.some(building=>building.sourceIds?.includes(source.id)))
+     const modelRefs=routeRefs.flatMap(item=>{
+      const buildings=(item.buildings??[]).filter(building=>building.sourceIds?.includes(source.id))
+      const refs=buildings.map(building=>`${item.name} · ${building.id}（${basisName[building.basis]??building.basis}）`)
+      if(item.sourceIds?.includes(source.id))refs.unshift(`${item.name} · 街段来源`)
+      return refs
+     })
+     const record=document.createElement('details');record.className='townEvidenceRecord';record.dataset.kind=source.kind
+     const recordSummary=document.createElement('summary');recordSummary.textContent=`${source.time||'时码未登记'} · ${source.title} · ${modelRefs.length?'已关联模型':'待定位'}`;record.append(recordSummary)
+     const metadata=document.createElement('p');metadata.textContent=`资料类型 ${entryType} · 平台 ${source.platform} · 资料街段 ${source.street||'未登记'} · 时码 ${source.time||'未登记'} · 置信 ${streetValue(source.confidence)||'未登记'}`;record.append(metadata)
+     const location=document.createElement('p');location.textContent=`定位依据 · ${streetValue(source.locate)||'未登记'}`;record.append(location)
+     const appearance=document.createElement('p');appearance.textContent=`可见外观参数（片段级） · ${streetValue(source.params)||'未登记'}`;record.append(appearance)
+     const note=document.createElement('p');note.textContent=`核验说明 · ${source.note||'未登记'}`;record.append(note)
+     const refs=document.createElement('p');refs.textContent=modelRefs.length?`模型引用 · ${modelRefs.join('；')}`:'模型引用 · 待定位，未绑定具体街段或楼栋，不计入逐栋实测覆盖';record.append(refs)
+     if(/^https?:\/\//i.test(source.url)){const link=document.createElement('a');link.href=source.url;link.target='_blank';link.rel='noopener';link.textContent='打开真实节目页';record.append(link)}
+     townIndex.append(record)
+    }
+   }
+   streetDetails.append(townIndex)
+  }
+  appendTownEvidenceIndex('frame',townFrames)
+  appendTownEvidenceIndex('preview',townPreviews)
+ }
+ function refreshStreetTowns(){
+  const current=streetTown.value,district=streetDistrict.value
+  const towns=[...new Set(corridors.filter(c=>!district||c.district===district).map(c=>c.town))].sort((a,b)=>a.localeCompare(b,'zh-CN'))
+  streetTown.replaceChildren(new Option('全部镇街',''))
+  for(const town of towns)streetTown.add(new Option(town,town))
+  if(towns.includes(current))streetTown.value=current
+ }
+ function appendStreetRows(){
+  const end=Math.min(visibleStreetRows+streetBatchSize,filteredStreetRows.length),fragment=document.createDocumentFragment()
+  for(const corridor of filteredStreetRows.slice(visibleStreetRows,end)){
+   const row=document.createElement('div');row.className='streetRow';row.dataset.streetId=corridor.id
+   const select=document.createElement('button');select.textContent=`${shortTown(corridor.town)} · ${corridor.name}`;select.setAttribute('aria-pressed',String(selectedStreetId===corridor.id));select.onclick=()=>{
+    selectedStreetId=corridor.id;plans?.focusStreet(corridor.id);renderStreetDetails(corridor);streetDetails.scrollIntoView({block:'nearest',behavior:'smooth'})
+    for(const button of streetRows.querySelectorAll<HTMLButtonElement>('.streetRow button:first-child'))button.setAttribute('aria-pressed',String(button.closest('.streetRow')?.getAttribute('data-street-id')===corridor.id))
+   }
+   const go=document.createElement('button');go.textContent='查看';go.title='在地图中高亮街段';go.setAttribute('aria-label',`查看${corridor.town}${corridor.name}`);go.onclick=select.onclick
+   const evidence=streetEvidenceIndex.get(corridor.id)??{count:0,frames:0}
+   const renderStatus=streetRenderById.get(corridor.id),rendered=retainedCount(renderStatus),buildingCount=(corridor.buildings??[]).length
+   row.dataset.evidenceCount=String(evidence.count);row.dataset.frameCount=String(evidence.frames);row.dataset.buildingCount=String(buildingCount)
+   row.dataset.renderedCount=rendered===undefined?'':String(rendered);row.dataset.skippedCount=renderStatus?String(renderStatus.skipped):''
+   const buildingLabel=renderStatus&&rendered!==undefined?`楼 ${rendered}/${renderStatus.requested} 保留 · 避让 ${renderStatus.skipped}`:`楼参数 ${buildingCount} · 渲染筛选待核对`
+   const evidenceLabel=evidence.frames?`实拍帧 ${evidence.frames}`:evidence.count?`影像 ${evidence.count}`:'无影像'
+   const meta=document.createElement('span');meta.className='streetMeta';meta.textContent=`${corridor.district} · ${corridor.town} · ${buildingLabel} · ${evidenceLabel}`
+   row.append(select,go,meta);fragment.append(row)
+  }
+  streetRows.append(fragment);visibleStreetRows=end
+  streetMore.hidden=visibleStreetRows>=filteredStreetRows.length
+  streetMore.textContent=`加载更多街段 · 已显示 ${visibleStreetRows}/${filteredStreetRows.length}`
+ }
+ function renderStreetRows(reset=true){
+  if(reset){
+   const district=streetDistrict.value,town=streetTown.value,query=normalizeStreetSearch(streetSearch.value.trim()),evidenceFilter=streetEvidenceFilter.value
+   filteredStreetRows=corridors.filter(c=>{
+    if(district&&c.district!==district||town&&c.town!==town)return false
+    const evidence=streetEvidenceIndex.get(c.id)??{count:0,frames:0}
+    const renderStatus=streetRenderById.get(c.id),rendered=retainedCount(renderStatus),buildingCount=(c.buildings??[]).length
+    if(evidenceFilter==='buildings'&&!buildingCount||evidenceFilter==='rendered'&&!(rendered&&rendered>0)||evidenceFilter==='linked'&&!evidence.count||evidenceFilter==='frame'&&!evidence.frames||evidenceFilter==='rendered-frame'&&!(rendered&&rendered>0&&evidence.frames>0))return false
+    return !query||(streetSearchIndex.get(c.id)??'').includes(query)
+   })
+   streetRows.replaceChildren();visibleStreetRows=0
+   const selectedVisible=selectedStreetId&&filteredStreetRows.slice(0,streetBatchSize).some(c=>c.id===selectedStreetId)
+   if(filteredStreetRows.length&&!selectedVisible){selectedStreetId=filteredStreetRows[0].id;plans?.highlightStreet(selectedStreetId);hideStreetDetails()}
+   else if(!filteredStreetRows.length){if(selectedStreetId)plans?.highlightStreet();selectedStreetId=undefined;hideStreetDetails()}
+  }
+  appendStreetRows()
+  const covered=new Set(corridors.map(c=>c.town)),missing=expectedStreetTowns.filter(value=>!covered.has(value))
+  const matched=filteredStreetRows.length,shown=Math.min(visibleStreetRows,matched)
+  const withBuildings=corridors.filter(c=>(c.buildings??[]).length>0).length,withFrames=corridors.filter(c=>(streetEvidenceIndex.get(c.id)?.frames??0)>0).length
+  const renderSummary=countyStreetStats.byCorridor?` · 可渲染保留 ${countyStreetStats.buildings}/${countyStreetStats.requestedBuildings} 栋 · 避让 ${countyStreetStats.skippedBuildings} 栋`:''
+  $('streetSummary').textContent=corridors.length?`${shown}/${matched} 条已显示 · 共 ${corridors.length} 段 · 有楼 ${withBuildings} 条 · 有实拍 ${withFrames} 条${renderSummary} · 覆盖 ${covered.size}/28 个目标镇街${missing.length?` · 尚缺 ${missing.length} 个镇街`:' · 28 个目标镇街均有记录'}`:
+   `街段数据尚未到达，预期覆盖 ${expectedStreetTowns.length} 个镇街。${streetDataProblems.length?` 数据问题 ${streetDataProblems.length} 项。`:''}`
+ }
+ streetMore.onclick=()=>renderStreetRows(false)
+ let streetMode=false
+ function setStreetMode(enabled:boolean){
+  streetMode=enabled;$('streetPane').hidden=!enabled;$('placePane').hidden=enabled
+  $('streetMode').setAttribute('aria-pressed',String(enabled));$('placeMode').setAttribute('aria-pressed',String(!enabled))
+  $('streetTab').setAttribute('aria-pressed',String(enabled));$('cityTab').setAttribute('aria-pressed',String(!enabled))
+  if(enabled)renderStreetRows()
+ }
+ streetDistrict.onchange=()=>{refreshStreetTowns();renderStreetRows()}
+ streetTown.onchange=()=>renderStreetRows();streetSearch.oninput=()=>renderStreetRows();streetEvidenceFilter.onchange=()=>renderStreetRows()
+ $('streetMode').onclick=()=>setStreetMode(true);$('placeMode').onclick=()=>setStreetMode(false)
+ refreshStreetTowns()
+ $('cityTab').onclick=()=>{setStreetMode(false);open('city')}
+ $('streetTab').onclick=()=>{setStreetMode(true);open('city')}
+ $('rideTab').onclick=()=>open('route')
+ $('atlasTab').onclick=()=>open('town')
+ $('helpTab').onclick=()=>open('help')
+ panel.onclick=e=>{
+  const r=panel.getBoundingClientRect()
+  if(e.target===panel&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))panel.close()
+ }
+ $('help').onclick=()=>open('help')
+ for(const id of ['locate','map','mission'])$(id).onclick=openExplorer
+ $('prompt').onclick=e=>{
+  const btn=(e.target as Element).closest('button')
+  if(btn?.dataset.action==='ride')toggleRide()
+  if(btn?.dataset.action==='auto')auto()
+ }
+ const changeWeather=()=>{
+  wet=!wet;$('weather').setAttribute('aria-pressed',String(wet));notify(wet?'古城小雨':'雨过天晴')
+ }
+ $('weather').onclick=changeWeather
+ function changeTime(){
+  hour=hour>=19||hour<6?8:hour<14?15.5:hour<17.75?18:20
+  notify(hour===8?'晨光':hour===18?'日落':hour===20?'灯火初上':'午后')
+ }
+ $('time').onclick=changeTime
+ function showPhotographer(show:boolean){
+  player.root.visible=show
+  set('photoPerson',show?'隐藏人物　C':'显示人物　C')
+ }
+ $('photoPerson').onclick=()=>showPhotographer(!player.root.visible)
+ function togglePhoto(){
+  photo=!photo;pauseInput()
+  if(photo){
+   oldYaw=yaw;pitch=Math.asin(clamp(cam.getWorldDirection(dir).y,-1,1));yaw=atan2(dir.x,dir.z);free.copy(cam.position)
+  }else{
+   yaw=oldYaw;cam.fov=60;cam.updateProjectionMatrix()
+  }
+  $('hud').hidden=photo;$('photo').hidden=!photo
+  $('photoPerson').hidden=!props.id;$('photoFire').hidden=props.id!==3
+  showPhotographer(!photo||!!props.id)
+  if(ride)bike.visible=!photo
+  $('notice').style.opacity='0'
+ }
+ $('camera').onclick=togglePhoto;$('quit').onclick=togglePhoto
+ function shoot(){
+  draw()
+  const out=document.createElement('canvas');out.width=world.width;out.height=world.height
+  const ctx=out.getContext('2d')!
+  ctx.drawImage(world,0,0);ctx.font='14px Arial';ctx.fillStyle='#0008';ctx.fillRect(0,out.height-26,274,26)
+  ctx.fillStyle='white';ctx.fillText('© OpenStreetMap contributors · ODbL 1.0',8,out.height-8)
+  const a=document.createElement('a');a.href=out.toDataURL('image/png');a.download='网上泉州-'+(god.active?'自由飞行':air.active?$('landmarkName').textContent:locationName())+'-'+Date.now()+'.png';a.click()
+  notify('照片已保存')
+ }
+ $('shoot').onclick=shoot
+ world.addEventListener('pointerdown',e=>{
+  steps.unlock()
+  lastPointer=e.pointerId
+  if(!air.active&&!god.active&&!explorer.isOpen()){world.setPointerCapture(e.pointerId);drag=true}
+ })
+ world.addEventListener('lostpointercapture',()=>drag=false)
+ world.addEventListener('pointermove',e=>{
+  if(drag){yaw-=e.movementX*.0041;if(photo)pitch=clamp(pitch-e.movementY*.0034,-1.55,1.55);else follow.tilt(-e.movementY*.0034);lastDrag=time}
+ })
+ world.ondblclick=()=>{if(god.active||explorer.isOpen())return;if(air.active)air.preset(0);else if(!photo){follow.reset();yaw=heading;lastDrag=-100}}
+ world.oncontextmenu=e=>e.preventDefault()
+ world.onwheel=e=>{
+  if(air.active||god.active||explorer.isOpen())return
+  if(photo){cam.fov=clamp(cam.fov+e.deltaY*.036,24,94);cam.updateProjectionMatrix()}
+  else follow.wheel(e.deltaY)
+ }
+ addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return
+  const k=e.code
+  if(e.defaultPrevented||explorer.isOpen()||closet.active)return
+  if(e.target instanceof Element&&e.target.closest('dialog:not(#panel)'))return
+  if(panel.open){
+   if(e.target instanceof HTMLInputElement||e.target instanceof HTMLSelectElement)return
+   if(!e.repeat&&k==='KeyM')openExplorer()
+   if(!e.repeat&&k==='KeyH'){
+    if($('instructions').hidden)open('help')
+    else panel.close()
+   }
+   return
+  }
+  if(e.repeat&&!keys.has(k))return
+  if(['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Enter'].includes(k))e.preventDefault()
+  keys.add(k)
+  if(e.repeat)return
+  if(!god.active&&!air.active&&!photo){
+   if(k==='KeyK'){notify(steps.toggle()?'脚步与道具音效已开启':'脚步与道具音效已关闭');return}
+   if(k==='KeyT'){notify('跟随镜头 · '+follow.cycle());return}
+   const direction=['KeyW','KeyA','KeyS','KeyD','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(k)
+   if(!ride&&(direction||k==='Space')||k==='KeyE')steps.unlock()
+   // An entire key tap may happen between two browser frames. Preserve one
+   // short first step, but never append a delay to release while running.
+   if(direction&&!ride&&!transfer&&motion.speed<.08){
+    tapForward=held('KeyW','ArrowUp')-held('KeyS','ArrowDown')
+    tapSide=held('KeyD','ArrowRight')-held('KeyA','ArrowLeft')
+    tapTime=.082
+   }
+  }
+  if(k==='KeyM'&&!photo){openExplorer();return}
+  if(k==='KeyU'){document.body.classList.toggle('clean');return}
+  if(k==='KeyV'&&!photo){if(god.active)exitFlight();else startFlight();return}
+  if(god.active){
+   if(k==='Escape')exitFlight()
+   if(k==='Enter')landFlight()
+   if(k==='KeyP')shoot()
+   return
+  }
+  if(air.active){
+   if(k==='KeyG')landCamera()
+   if(k==='KeyH')open('help')
+   if(k==='KeyP')shoot()
+   if(k==='Escape'&&document.body.classList.contains('clean'))document.body.classList.toggle('clean')
+   if(k==='KeyN')changeTime()
+   if(k==='KeyR')air.preset(0)
+   if(k==='Space')air.rotate(!air.spinning)
+   if(['Digit1','Digit2','Digit3','Digit4'].includes(k))air.preset(Number(k.slice(-1))-1)
+   return
+  }
+  if(k==='KeyP'||(k==='Escape'&&photo)){togglePhoto();return}
+  if(k==='KeyN'){changeTime();return}
+  if(k==='KeyB'){changeWeather();return}
+  if(photo){
+   if(k==='Enter')shoot()
+   if(k==='KeyC'&&props.id)showPhotographer(!player.root.visible)
+   props.key(k,true)
+   return
+  }
+  props.key(k,false)
+  if(k==='KeyG'){flyNearby();return}
+  if(k==='KeyC'){choosePlayer();return}
+  if(k==='KeyR'){
+   if(trip.active){
+    cruise=speed=0;follow.reset();yaw=heading;lastDrag=-100;notify('镜头已回正')
+   }else{manual=-1;spawn();notify('已回到钟楼')}
+  }
+  if(k==='KeyH'||k==='Escape')open('help')
+  if(k==='KeyE')toggleRide()
+  if(k==='KeyF')auto()
+  if(k==='Space'&&!ride&&!transfer){
+   const forward=held('KeyW','ArrowUp')-held('KeyS','ArrowDown'),right=held('KeyD','ArrowRight')-held('KeyA','ArrowLeft')
+   const facing=forward*cos(yaw-heading)+right*sin(yaw-heading)
+   const hurdle=facing>.8*hypot(forward,right)&&!motion.jumping?lowObstacle(heading,d=>{
+    const x=pos.x+sin(heading)*d,z=pos.z+cos(heading)*d,h=region.floor(x,z)
+    if(h===null||abs(h-floor)>.04||x<minX||z<minZ||x>maxX||z>maxZ||
+     touchesBlockedPlaceSurface(x,z,.31)||walls.obstructed(x,z,.92,.32)||
+     bike.visible&&hypot(x-bike.position.x,z-bike.position.z)<1.16)return 'blocked'
+    return walls.obstructed(x,z,0,.32)?'low':'free'
+   }):undefined
+   motion.requestJump(hurdle)
+  }
+ })
+ addEventListener('keyup',e=>{
+  if(e.code==='KeyJ'&&keys.has(e.code))props.release()
+  keys.delete(e.code)
+ })
+ addEventListener('blur',()=>{pauseInput();cruise=0;speed=0})
+ function touchesBlockedPlaceSurface(x:number,z:number,radius:number){
+  const samples:[[number,number],...[number,number][]]=[[0,0],...[0,1,2,3,4,5,6,7].map(i=>[cos(i*PI/4)*radius,sin(i*PI/4)*radius] as [number,number])]
+  return samples.some(([dx,dz])=>placeSurface(x+dx,z+dz)===null)
+ }
+ function update(dt:number){
+  let f=held('KeyW','ArrowUp')-held('KeyS','ArrowDown'),s=held('KeyD','ArrowRight')-held('KeyA','ArrowLeft')
+  if(tapTime>0){
+   tapTime=max(0,tapTime-dt)
+   if(!f&&!s&&!ride&&!photo){f=tapForward;s=tapSide}
+  }
+  const run=held('ShiftLeft','ShiftRight')
+  if(photo){
+   const k=dt*(run?21:6)
+   free.x+=k*(f*sin(yaw)-s*cos(yaw));free.z+=k*(f*cos(yaw)+s*sin(yaw));free.y+=k*(held('KeyE')-held('KeyQ'))
+   free.y=clamp(free.y,.32,82);free.x=clamp(free.x,pos.x-75,pos.x+75);free.z=clamp(free.z,pos.z-75,pos.z+75)
+   return
+  }
+  if(transfer){changeSeat(dt,!!(f||s||cruise));return}
+  const oldX=pos.x,oldZ=pos.z
+  if(trip.active&&!trip.arrived)trip.locate(pos.x,pos.z)
+  if(ride){
+   const priorHeading=heading
+   if(f||s||held('Space'))cruise=0
+   if(brakeToPark){
+    speed=Math.sign(speed)*max(0,abs(speed)-18*dt)
+    if(abs(speed)<.5){brakeToPark=false;speed=0;toggleRide();return}
+   }else if(trip.active&&!trip.arrived&&(cruise===2||f===1&&!s&&!held('Space'))){
+    const v=trip.drive(pos.x,pos.z,heading,speed,dt,cruise===2)
+    heading=v.heading;speed=v.speed
+   }else if(cruise){
+    const gate=(manual===3||manual<0&&stage===1)&&abs(pos.x+562)<6.5
+    if(abs(pos.x-turnOff)<1.2){
+     cruise=speed=0;notify('已到路口，请沿路标前往'+label())
+    }else if(cruise===1&&pos.x>=16||cruise===-1&&pos.x<=-714){
+     cruise=speed=0;heading+=PI;notify('已到达，按 F 反向巡航')
+    }else{
+     const targetX=gate?-562:pos.x+cruise*(atGate()?6.8:3.7)
+     const targetZ=gate?-96.5:routeZ(targetX)
+     const desired=atan2(targetX-pos.x,targetZ-pos.z)
+     heading=mixAngle(heading,desired,min(1,dt*12))
+     const limit=gate?3.6:abs(pos.x-turnOff)<13?4:hypot(pos.x,pos.z)<18?6.8:stage===1&&abs(pos.x+562)<18?5:stage===0&&abs(pos.x+138)<13?6:11.5
+     speed=clamp(limit,speed-dt*9,speed+dt*6)
+    }
+   }else{
+    speed=clamp(speed+f*dt*(speed*f<0?11:6),-4,12.5)
+    if(!f||held('Space'))speed=Math.sign(speed)*max(0,abs(speed)-(held('Space')?22:3.95)*dt)
+    heading-=s*dt*(abs(speed)>7?1.44:2.12)*(speed<-.01?-1:1)
+   }
+   if(!waypoint&&!trip.active&&f===1&&!s&&!cruise&&(pos.x<10||sin(heading)<0)&&pos.x<21&&pos.x>-714&&abs(pos.z-routeZ(pos.x))<3.42){
+    // Light steering assistance along the curved main street. Steering always overrides it.
+    const ahead=pos.x+Math.sign(sin(heading))*5.8
+    const bearing=atan2(ahead-pos.x,routeZ(ahead)-pos.z)
+    if(abs(angle(bearing-heading))<.6)heading=mixAngle(heading,bearing,min(1,dt*4.5))
+   }
+   const rate=angle(heading-priorHeading)/dt
+   lean=T.MathUtils.damp(lean,clamp(-rate*speed*.012,-.125,.125),8,dt)
+   motion.park=T.MathUtils.damp(motion.park,abs(speed)<.27?1:0,12,dt)
+   motion.seat=1
+   if(!drag&&time-lastDrag>.78)yaw=mixAngle(yaw,heading,min(1,dt*6))
+   pos.x+=sin(heading)*speed*dt;pos.z+=cos(heading)*speed*dt
+  }else{
+   // When leaving the spawn, follow the bend around the planted roundabout.
+   // Manual camera input, strafing or reversing restores fully free movement.
+   if(lastDrag<0&&f===1&&!s&&!drag&&pos.x<22&&pos.x>-715&&sin(yaw)<-.8&&abs(pos.z-routeZ(pos.x))<3.3){
+    const along=atan2(-4.1,routeZ(pos.x-4.1)-pos.z)
+    yaw=mixAngle(yaw,along,min(1,dt*3))
+   }
+   const top=held('KeyZ')?gaitSpeeds.careful:run?gaitSpeeds.run:held('KeyQ')?gaitSpeeds.jog:gaitSpeeds.walk
+   motion.plan(dt,heading,sin(yaw)*f-cos(yaw)*s,cos(yaw)*f+sin(yaw)*s,top,floor)
+   heading=motion.heading;jump=motion.height
+   pos.x+=motion.vx*dt;pos.z+=motion.vz*dt
+  }
+  if(ride){
+   // Two tyre contact points and the floorboard form a capsule along the bike.
+   for(const d of [0,-.55,.55]){
+    const dx=sin(heading)*d,dz=cos(heading)*d
+    pos.x+=dx;pos.z+=dz;walls.solve(pos,.336,0);pos.x-=dx;pos.z-=dz
+   }
+  }else{
+   if(bike.visible&&jump<.89){
+    const a=bike.rotation.y,dx=pos.x-bike.position.x,dz=pos.z-bike.position.z
+    const k=clamp(dx*sin(a)+dz*cos(a),-.55,.55)
+    const u=dx-k*sin(a),v=dz-k*cos(a),r=hypot(u,v)
+    if(r>0&&r<.595){pos.x+=u*(.595/r-1);pos.z+=v*(.595/r-1)}
+   }
+   // Elevated model edges can return an explicit null for water or a railing.
+   // Reject those steps before the broader wall solver searches for a distant
+   // free point, which could otherwise slide the player down the bridge axis.
+   if(touchesBlockedPlaceSurface(pos.x,pos.z,.31)){pos.x=oldX;pos.z=oldZ}
+   else walls.solve(pos,.31,jump)
+  }
+  const [minX,minZ,maxX,maxZ]=region.bounds
+  if(pos.x<minX||pos.x>maxX||pos.z<minZ||pos.z>maxZ){
+   if(time-borderTime>3){notify('已到漫游边界，按 M 前往其他地标');borderTime=time}
+   pos.x=clamp(pos.x,minX,maxX);pos.z=clamp(pos.z,minZ,maxZ)
+  }
+  if(pos.x!==oldX||pos.z!==oldZ){
+   // Use the same collision surface for all three render levels. Try sliding along
+   // an edge if the full movement would cross a pool, wall or landing parapet.
+   const valid=(x:number,z:number)=>{
+    const h=region.floor(x,z)
+    if(h===null||abs(h-floor)>.54)return false
+    if(ride&&!clearBike(x,z,heading))return false
+    floor=h;return true
+   }
+   if(!valid(pos.x,pos.z)){
+    if(valid(pos.x,oldZ))pos.z=oldZ
+    else if(valid(oldX,pos.z))pos.x=oldX
+    else{pos.x=oldX;pos.z=oldZ}
+   }
+  }
+  if(!ride){
+   motion.commit(dt,pos.x,pos.z,floor,pos.x-oldX,pos.z-oldZ)
+   jump=motion.height
+   const low=motion.brace>.01&&!walls.obstructed(pos.x+sin(heading)*.28,pos.z+cos(heading)*.28,1,.22)
+   motion.lowBrace=T.MathUtils.damp(motion.lowBrace,low?1:0,16,dt)
+   const rightX=.42*cos(heading),rightZ=-.42*sin(heading)
+   const side=walls.obstructed(pos.x+rightX,pos.z+rightZ,.8,.12)?1:walls.obstructed(pos.x-rightX,pos.z-rightZ,.8,.12)?-1:0
+   motion.avoid=T.MathUtils.damp(motion.avoid,side||crowd,11,dt)
+  }
+  if(ride&&hypot(pos.x-oldX,pos.z-oldZ)<abs(speed*dt)*.17){
+   if(cruise===2){cruise=0;notify('前方受阻，请接管方向后再开启巡航')}
+   speed=0;cruise=0
+  }
+  if(trip.active){
+   if(!trip.arrived&&hypot(pos.x-trip.end[0],pos.z-trip.end[1])<1.23){
+    trip.arrived=true;trip.at=trip.way.size;speed=cruise=0;hudTime=-1
+    notify('已到达中国闽台缘博物馆　按 E 下车参观')
+   }else if(!trip.arrived&&trip.away>8&&time-rideHintTime>8){
+    rideHintTime=time;notify(trip.join?'已重新规划回到主路的路线':'已偏离路线，按 M 查看位置')
+   }
+   if(trip.arrived&&hypot(pos.x-trip.end[0],pos.z-trip.end[1])>20)endRide()
+   return
+  }
+  if(waypoint)return
+  if(manual>=0&&hypot(pos.x-destinations[manual][0],pos.z-destinations[manual][1])<3){
+   notify('已到达 · '+label());manual=-1;hudTime=-1
+   if(cruise)cruise=speed=0
+  }
+  if(tracking&&stops[stage]&&hypot(pos.x-stops[stage][0],pos.z-stops[stage][1])<(stage?3:4.2)){
+   stage++;hudTime=-1
+   notify(stage===1?'收到家书，沿西街继续向西':'家书已送达 · 获得「西街信使」纪念章')
+   if(stage===2){
+    if(cruise){heading=PI;lastDrag=-100}
+    cruise=speed=0
+   }
+  }
+ }
+ function camera(dt:number){
+  if(god.active){god.step(dt,keys);return}
+  if(air.active){
+   air.step(dt,held('KeyW','ArrowUp')-held('KeyS','ArrowDown'),held('KeyD','ArrowRight')-held('KeyA','ArrowLeft'),
+    held('KeyE')-held('KeyQ'),held('ShiftLeft','ShiftRight'))
+   return
+  }
+  if(photo){
+   dir.set(sin(yaw)*cos(pitch),sin(pitch),cos(yaw)*cos(pitch))
+   cam.position.copy(free);cam.lookAt(dir.add(free));cam.updateMatrixWorld()
+  }else{
+   player.root.visible=follow.follow(pos.x,pos.z,yaw,jump,ride,dt,motion,floor,drag||time-lastDrag<.68)
+   props.camera(dt,follow.back,follow.pitch)
+   if(ride||transfer)bike.visible=player.root.visible
+  }
+ }
+ let prompt=''
+ function ui(){
+  const {x,z}=pos
+  const clean=photo||air.active||god.active||document.body.classList.contains('clean')
+  paintRoute(x,z,!clean)
+  if(clean){arrows([],0,false);return}
+  if(hudTime<0||time-hudTime>=.09){
+   hudTime=time
+   progressNavigation()
+   navigate()
+   const town=inTown(),end=target()
+   if(trip.active)travelMap.update(x,z,yaw,speed,cruise===2)
+   explorer.radar(radar)
+   $('location').querySelector('small')!.textContent=areaLabel(x,z,town)
+   set('mapCaption',trip.active?trip.street:waypoint?'地点导航':town?'西街见':'网上泉州')
+   $('fromClock').hidden=!!waypoint||trip.active||z< -2420||trip.way.nearest(x,z).d>35
+   if(trip.active){
+    set('rideActionName',trip.arrived?'完成骑行':cruise===2?'暂停巡航':'自动巡航')
+    $('rideAction').classList.toggle('on',cruise===2)
+    set('mountLabel',ride?'下车':'骑车')
+    $('rideAction').querySelector('kbd')!.hidden=trip.arrived
+    $('location').querySelector('small')!.textContent=z< -1100?'丰泽':'鲤城'
+   }
+   $('time').querySelector('strong')!.textContent=[Math.floor(hour),Math.floor(hour*60)%60].map(n=>String(n).padStart(2,'0')).join(':')
+   $('time').querySelector('use')!.setAttribute('href',hour>=6&&hour<18.5?'#i-sun':'#i-moon')
+   set('drive',ride?(cruise?'巡航　':'')+Math.round(abs(speed)*3.6)+' km/h':'')
+   set('location-name',locationName())
+   const active=manual>=0
+   set('job',active?'地点导航':stage===2?'西街信使':!tracking?'鲤城漫游':'西街来信　'+(stage+1)+' / 2')
+   set('task',active?'前往'+label():stage===2?'家书已送达':!tracking?'自由漫游':stage?'送至开元寺山门':'到西街茶铺取信')
+   set('distance',end?(route.distance?Math.round(route.distance)+' m':'请回主路'):stage===2?'✓':'')
+   $('mission').classList.toggle('roam',!end||active)
+   $('mission').querySelector('use')!.setAttribute('href',active?'#i-route':end?'#i-mail':'#i-eaves')
+   if(!town){
+    set('job','全城地标　·　M');set('task','前往其他地点');set('distance','')
+    $('mission').querySelector('use')!.setAttribute('href','#i-map')
+   }
+   $('clearNav').hidden=!waypoint
+   if(waypoint){
+    set('job',navRoute?.ok?'沿路导航 · M':'暂无可行路线 · M')
+    set('task',waypoint.name);set('distance',navRoute?.ok?metres(navRoute.distance):'')
+    $('mission').querySelector('use')!.setAttribute('href','#i-route')
+    $('mission').title=navRoute?.reason||'查看路线 · '+waypoint.name
+   }else $('mission').title='查看路线 (M)'
+   const next='<button data-action="ride"><kbd>E</kbd>'+(ride?'下车':'骑车')+'</button>'+
+    (!waypoint&&(cruise||canCruise())?'<button data-action="auto"><kbd>F</kbd>'+(cruise?'停止巡航':'西街巡航')+'</button>':'')
+   if(next!==prompt){prompt=next;$('prompt').innerHTML=prompt}
+  }
+  const {path,distance}=navRoute??route
+  const end=waypoint?(navRoute?.ok?path.at(-1):undefined):target()
+  arrows(path,distance,!!end)
+  guide.hidden=true
+  if(!end||path.length<2)return
+  const [u,v]=along(path,Math.min(10,distance))
+  const ahead=(u-x)*sin(yaw)+(v-z)*cos(yaw)
+  const side=-(u-x)*cos(yaw)+(v-z)*sin(yaw)
+  const outside=ahead<0||abs(side)>ahead*cam.aspect*.57
+  if(outside||distance<31){
+   guide.hidden=false
+   guide.classList.toggle('edge',outside)
+   guideIcon.querySelector('use')!.setAttribute('href',outside?'#i-arrow':waypoint||manual>=0?'#i-pin':'#i-mail')
+   if(outside){
+    guide.style.left=side>0?'96%':'4%';guide.style.top='50%'
+    guideIcon.style.transform=side>0?'':'rotate(180deg)'
+   }else{
+    projected.set(end[0],(region.floor(...end)??0)+2.32+.07*sin(2*time),end[1]).project(cam)
+    guide.style.left=clamp((projected.x+1)*50,8,92)+'%'
+    guide.style.top=clamp((1-projected.y)*50,23,68)+'%'
+    guideIcon.style.transform=''
+    guide.querySelector('span')!.textContent=waypoint?.name??label()
+   }
+  }
+ }
+ // The initial spawn precedes UI construction. Later landings update the HUD
+ // synchronously, so a newly streamed scene cannot show the previous location.
+ refreshLandingHUD=ui
+ let last=performance.now()
+ const lastView=new T.Matrix4()
+ let lastSun=-1,lastSize='',wasAir=false
+ function frame(now:number){
+  requestAnimationFrame(frame)
+  if(explorer.isOpen()||panel.open||closet.active){last=now;return}
+  // On a cold start the first RAF timestamp may predate the synchronous
+  // initial render. Negative simulation time delays every timed HUD update.
+  const dt=clamp((now-last)/1000,0,.125);last=now
+  time+=dt
+  const flying=air.active||god.active
+  if(!flying){
+   if(!photo)hour=(hour+dt/163)%24
+   for(let remain=dt;remain>1e-8;remain-=1/120)update(min(remain,1/120))
+   player.root.position.set(pos.x,floor,pos.z);player.root.rotation.set(0,heading,ride?lean:0,'YXZ')
+   player.letter.visible=stage===1;player.badge.visible=stage===2
+   props.enable(!ride&&!transfer)
+   player.perform(motion,props.pose(dt,time,heading,photo?oldYaw:yaw,follow.pitch,player.root))
+   bike.userData.mounted(motion.seat>.54)
+   if(ride&&!transfer){bike.position.set(pos.x,floor+.009,pos.z);bike.rotation.set(0,heading,lean,'YXZ')}
+  }
+  camera(dt)
+  steps.tick(dt,!flying&&!photo)
+  const wide=flying||trip.active||!inTown(),eye=cam.position
+  const size=world.width+'/'+world.height+'/'+cam.fov
+  if(air.active&&wasAir&&!wet&&weather.uniforms.amount.value<.001&&hour===lastSun&&size===lastSize&&lastView.equals(cam.matrixWorld))return
+  wasAir=air.active;lastSun=hour;lastView.copy(cam.matrixWorld);lastSize=size
+  const near=flying?clamp(eye.y*.007,.14,3.6):.075
+  const far=god.active?max(2580,eye.y+1400):wide?2580:550
+  if(cam.near!==near||cam.far!==far){cam.near=near;cam.far=far;cam.updateProjectionMatrix()}
+  quarter.visible=hypot(eye.x+300,eye.z+25)<1530
+  if(quarter.visible){
+   stream(flying||photo?eye.x:pos.x,flying||photo?eye.z:pos.z,flying)
+   if(flying)temple(-558,-164);else temple(eye.x,eye.z)
+   crowd=life(flying?1e5:pos.x,pos.z,time,heading);clock(hour)
+  }else crowd=0
+  region.update(eye,wide,flying)
+  if(!flying)props.tick(dt,time,player.root,photo,document.body.classList.contains('clean'))
+  for(const section of sections)section(eye.x,eye.z)
+  if(air.active)air.readout(region.levels[air.current])
+  daylight(hour,time,weather.update(wet,dt),wide,god.active?flightFocus.set(eye.x,0,eye.z):air.active?air.target:undefined)
+  weather.uniforms.skyShade.value.copy(scene.fog!.color)
+  uplight.intensity=clamp((abs(hour-12)-5.6)*1.5,0,1)*145;ui()
+  draw()
+ }
+  Object.assign(window,{quanzhou:Object.defineProperties({
+  get props(){return props.state},
+  get motion(){
+   return {mode:transfer?(ride?'mount':'dismount'):ride?'ride':motion.mode,seat:motion.seat,
+    x:pos.x,z:pos.z,y:floor,yaw,heading,look,ride,velocity:ride?speed:motion.speed,travel:motion.travel,
+    phase:motion.beat,contacts:motion.contacts,air:motion.height,compression:motion.landing,
+    lean:motion.lean,impact:motion.impact,brace:motion.brace,avoid:motion.avoid,vault:motion.vault,stumble:motion.stumble,
+    back:follow.back,fov:cam.fov,audio:steps.enabled,audioActive:steps.active,surface:steps.surface,
+    feet:motion.feet.map(({x,y,z,fixed})=>({x,y,z,fixed:!transfer&&!ride&&fixed})),...player.jointState()}
+  },
+  get pois(){return structuredClone(pois)},
+  get sceneLinksInstalled(){return scene.children.some(node=>sceneLinkRoots.has(node))},
+  get surfaceWater(){return structuredClone(area.water)},
+  probeSurface,inspectPath,inspectGround,
+  floorAt:(x:number,z:number)=>region.floor(x,z),
+  wallAt:(x:number,z:number,r=.31)=>walls.obstructed(x,z,0,r),
+  get state(){const snapshot=structuredClone(live());return {...pos,god:god.active,explorer:explorer.isOpen(),waypoint:snapshot.waypoint??null,navOk:snapshot.waypoint?snapshot.route?.ok??false:false,navDistance:snapshot.waypoint?snapshot.route?.distance??0:0,live:snapshot,look,ride,speed,stage,jump,yaw,heading,hour,photo,cruise,wet,manual,tracking,distance:snapshot.route?.distance??route.distance,path:snapshot.route?.path??structuredClone(route.path),cam:cam.position.toArray(),airTarget:air.active?[air.target.x,air.target.z]:null,back:follow.back,pitch:follow.pitch,visible:player.root.visible,draw:renderer.info.render.calls,tris:renderer.info.render.triangles,air:air.active,landmark:air.current,levels:region.levels.slice(),floor,worldBounds:region.bounds.slice(),cycling:trip.active,arrived:trip.arrived,covered:trip.at,offRoad:trip.away,street:selectedStreetId,streetIds:streetIds.slice()}},get streetIds(){return streetIds.slice()},spawn:toTown,flyTo,landAt,flyPlace:(id:string)=>{const p=expansionPlaces.find(v=>v.id===id);if(p)flyPlace(p)},walkPlace:(id:string)=>{const p=expansionPlaces.find(v=>v.id===id);if(p)walkToPlace(p)},landingPlace:landingFor,placeSurface,
+  isWalkable:(x:number,z:number)=>passable(x,z,.31),
+  probePoint:(x:number,z:number)=>({floor:region.floor(x,z),blocked:walls.obstructed(x,z,0,.65)}),streetLanding:(id:string)=>structuredClone(safeStreetLanding(id)),streetRuntimeLanding:declaredStreetLanding,flyStreet,walkStreet,getStreet:(id:string)=>structuredClone(streetById(id)),evidenceForStreet:evidenceByIdForStreet,get streetEvidence(){return streetEvidence},get streetRenderStats(){return countyStreetStats},getStreetRenderStatus:(id:string)=>streetRenderById.get(id)
+ },Object.getOwnPropertyDescriptors(alignmentQA))})
+ if(!previewCast){
+  if(initial>=0)flyTo(initial)
+  else if(location.hash==='#ride'||document.body.dataset.start==='ride'&&!west100&&!clockStart&&location.hash!=='#west')beginRide(true)
+ }
+ frame(last)
+ if(previewCast)choosePlayer()
+ $('loading').remove()
+}
+start().catch(e=>{console.error(e);$('loading').querySelector('p')!.textContent='场景载入失败，请确认浏览器已启用 WebGL 2 并刷新。'})

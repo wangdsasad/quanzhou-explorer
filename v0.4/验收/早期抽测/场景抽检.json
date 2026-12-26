@@ -1,0 +1,878 @@
+{
+  "summary": {
+    "input": 3815,
+    "corridors": 4964,
+    "activeTownCount": 28,
+    "accepted": 992,
+    "skipped": 3034,
+    "initMs": 548,
+    "visitedStreetSamples": 27,
+    "seenIds": 265,
+    "full": false,
+    "quick": false,
+    "fail": [
+      "js-r2-b528cebb525356",
+      "js-r2-4a9479f4a70590",
+      "lc-r2-osm-road-lc-e1caf9d032211796",
+      "lc-r2-osm-road-lc-02e2b8ec7504c3cc",
+      "lc-r2-osm-road-lc-2a467251be8e2f32"
+    ],
+    "causes": {
+      "overlaps mapped water": 44,
+      "overlaps another mapped footprint": 946,
+      "overlaps mapped road": 736,
+      "overlaps existing mapped building": 652,
+      "overlaps recorded tree": 268,
+      "overlaps mapped park": 136,
+      "overlaps landmark exclusion area": 2,
+      "protected legacy or ride area": 39
+    },
+    "retained": {
+      "observed": 0,
+      "footprint": 290,
+      "inferred": 702
+    },
+    "byCorridor": 4964,
+    "skippedBuildings": 2823,
+    "streetsWithAccepted": 291,
+    "timings": {
+      "surfaceAndWaterIndex": 139.2,
+      "sourceSpatialIndexAndDedup": 21.9,
+      "baseLotsAndTrees": 70.7,
+      "roadSpatialIndex": 156,
+      "facadeSetup": 10.8,
+      "corridorBuildingValidation": 99.7,
+      "corridorWalkSpatialIndex": 43.4,
+      "countyReady": 0,
+      "total": 546,
+      "lastStreamMs": 0
+    },
+    "changed": []
+  },
+  "perTown": [
+    {
+      "town": "城东街道",
+      "declared": 112,
+      "accepted": 16,
+      "streetsWithAccepted": 8,
+      "seen": 2,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 11,
+        "inferred": 5
+      }
+    },
+    {
+      "town": "东湖街道",
+      "declared": 222,
+      "accepted": 24,
+      "streetsWithAccepted": 7,
+      "seen": 2,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 4,
+        "inferred": 20
+      }
+    },
+    {
+      "town": "北峰街道",
+      "declared": 243,
+      "accepted": 54,
+      "streetsWithAccepted": 25,
+      "seen": 6,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 37,
+        "inferred": 17
+      }
+    },
+    {
+      "town": "临海街道",
+      "declared": 160,
+      "accepted": 80,
+      "streetsWithAccepted": 21,
+      "seen": 5,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 16,
+        "inferred": 64
+      }
+    },
+    {
+      "town": "泉秀街道",
+      "declared": 111,
+      "accepted": 43,
+      "streetsWithAccepted": 8,
+      "seen": 15,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 16,
+        "inferred": 27
+      }
+    },
+    {
+      "town": "华大街道",
+      "declared": 92,
+      "accepted": 18,
+      "streetsWithAccepted": 6,
+      "seen": 10,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 0,
+        "inferred": 18
+      }
+    },
+    {
+      "town": "丰泽街道",
+      "declared": 421,
+      "accepted": 25,
+      "streetsWithAccepted": 18,
+      "seen": 3,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 18,
+        "inferred": 7
+      }
+    },
+    {
+      "town": "灵源街道",
+      "declared": 4,
+      "accepted": 3,
+      "streetsWithAccepted": 2,
+      "seen": 1,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 3,
+        "inferred": 0
+      }
+    },
+    {
+      "town": "罗山街道",
+      "declared": 12,
+      "accepted": 8,
+      "streetsWithAccepted": 6,
+      "seen": 5,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 8,
+        "inferred": 0
+      }
+    },
+    {
+      "town": "西园街道",
+      "declared": 41,
+      "accepted": 33,
+      "streetsWithAccepted": 18,
+      "seen": 4,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 33,
+        "inferred": 0
+      }
+    },
+    {
+      "town": "新塘街道",
+      "declared": 36,
+      "accepted": 22,
+      "streetsWithAccepted": 11,
+      "seen": 14,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 22,
+        "inferred": 0
+      }
+    },
+    {
+      "town": "青阳街道",
+      "declared": 28,
+      "accepted": 14,
+      "streetsWithAccepted": 10,
+      "seen": 2,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 14,
+        "inferred": 0
+      }
+    },
+    {
+      "town": "池店镇",
+      "declared": 11,
+      "accepted": 5,
+      "streetsWithAccepted": 4,
+      "seen": 2,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 5,
+        "inferred": 0
+      }
+    },
+    {
+      "town": "紫帽镇",
+      "declared": 19,
+      "accepted": 7,
+      "streetsWithAccepted": 4,
+      "seen": 6,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 7,
+        "inferred": 0
+      }
+    },
+    {
+      "town": "西滨镇",
+      "declared": 0,
+      "accepted": 0,
+      "streetsWithAccepted": 0,
+      "seen": 0,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 0,
+        "inferred": 0
+      }
+    },
+    {
+      "town": "磁灶镇",
+      "declared": 113,
+      "accepted": 71,
+      "streetsWithAccepted": 17,
+      "seen": 18,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 15,
+        "inferred": 56
+      }
+    },
+    {
+      "town": "龙湖镇",
+      "declared": 130,
+      "accepted": 75,
+      "streetsWithAccepted": 8,
+      "seen": 7,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 2,
+        "inferred": 73
+      }
+    },
+    {
+      "town": "内坑镇",
+      "declared": 118,
+      "accepted": 61,
+      "streetsWithAccepted": 9,
+      "seen": 0,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 3,
+        "inferred": 58
+      }
+    },
+    {
+      "town": "东石镇",
+      "declared": 142,
+      "accepted": 105,
+      "streetsWithAccepted": 8,
+      "seen": 32,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 7,
+        "inferred": 98
+      }
+    },
+    {
+      "town": "英林镇",
+      "declared": 140,
+      "accepted": 42,
+      "streetsWithAccepted": 6,
+      "seen": 4,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 0,
+        "inferred": 42
+      }
+    },
+    {
+      "town": "永和镇",
+      "declared": 72,
+      "accepted": 24,
+      "streetsWithAccepted": 8,
+      "seen": 1,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 3,
+        "inferred": 21
+      }
+    },
+    {
+      "town": "海滨街道",
+      "declared": 237,
+      "accepted": 14,
+      "streetsWithAccepted": 8,
+      "seen": 8,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 6,
+        "inferred": 8
+      }
+    },
+    {
+      "town": "浮桥街道",
+      "declared": 149,
+      "accepted": 22,
+      "streetsWithAccepted": 7,
+      "seen": 0,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 1,
+        "inferred": 21
+      }
+    },
+    {
+      "town": "开元街道",
+      "declared": 469,
+      "accepted": 69,
+      "streetsWithAccepted": 19,
+      "seen": 47,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 22,
+        "inferred": 47
+      }
+    },
+    {
+      "town": "鲤中街道",
+      "declared": 390,
+      "accepted": 75,
+      "streetsWithAccepted": 25,
+      "seen": 49,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 24,
+        "inferred": 51
+      }
+    },
+    {
+      "town": "江南街道",
+      "declared": 163,
+      "accepted": 30,
+      "streetsWithAccepted": 11,
+      "seen": 6,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 7,
+        "inferred": 23
+      }
+    },
+    {
+      "town": "常泰街道",
+      "declared": 36,
+      "accepted": 29,
+      "streetsWithAccepted": 6,
+      "seen": 12,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 0,
+        "inferred": 29
+      }
+    },
+    {
+      "town": "金龙街道",
+      "declared": 144,
+      "accepted": 23,
+      "streetsWithAccepted": 11,
+      "seen": 4,
+      "renderedByBasis": {
+        "observed": 0,
+        "footprint": 6,
+        "inferred": 17
+      }
+    }
+  ],
+  "skippedExamples": [
+    {
+      "id": "fz-r2-b-5ea54c921b649943",
+      "reason": "overlaps mapped water"
+    },
+    {
+      "id": "fz-r2-b-ba4e7ba5918b2eeb",
+      "reason": "overlaps mapped water"
+    },
+    {
+      "id": "fz-r2-b-0c310b2ab6b3c135",
+      "reason": "overlaps another mapped footprint"
+    },
+    {
+      "id": "fz-r2-b-788bf39c73c031ca",
+      "reason": "overlaps mapped road"
+    },
+    {
+      "id": "fz-r2-b-c6995b8923b29408",
+      "reason": "overlaps another mapped footprint"
+    },
+    {
+      "id": "fz-r2-b-eb682d73b4a48792",
+      "reason": "overlaps another mapped footprint"
+    },
+    {
+      "id": "fz-r2-b-1813af492f609929",
+      "reason": "overlaps another mapped footprint"
+    },
+    {
+      "id": "fz-r2-b-01aea5cc75b09a7d",
+      "reason": "overlaps another mapped footprint"
+    },
+    {
+      "id": "fz-r2-b-fad9388246a8da70",
+      "reason": "overlaps existing mapped building"
+    },
+    {
+      "id": "fz-r2-b-393e8ad06a0068e7",
+      "reason": "overlaps existing mapped building"
+    },
+    {
+      "id": "fz-r2-b-883b05f7f5c8ce72",
+      "reason": "overlaps another mapped footprint"
+    },
+    {
+      "id": "fz-r2-b-ee4a901d6cb00909",
+      "reason": "overlaps another mapped footprint"
+    },
+    {
+      "id": "fz-r2-b-aad367acb767e08a",
+      "reason": "overlaps mapped road"
+    },
+    {
+      "id": "fz-r2-b-0da72fa8cdf60c06",
+      "reason": "overlaps another mapped footprint"
+    },
+    {
+      "id": "fz-r2-b-e4a6b16bd038e524",
+      "reason": "overlaps another mapped footprint"
+    },
+    {
+      "id": "fz-r2-b-e7ad2bcc6043bbea",
+      "reason": "overlaps another mapped footprint"
+    },
+    {
+      "id": "fz-r2-b-61abb19a6440bc69",
+      "reason": "overlaps mapped road"
+    },
+    {
+      "id": "fz-r2-b-95cf18816e361934",
+      "reason": "overlaps another mapped footprint"
+    },
+    {
+      "id": "fz-r2-i-63f3498fcf86c959",
+      "reason": "overlaps existing mapped building"
+    },
+    {
+      "id": "fz-r2-i-bc7909932f4d0f1b",
+      "reason": "overlaps recorded tree"
+    },
+    {
+      "id": "fz-r2-i-ef39c20c0c85268d",
+      "reason": "overlaps existing mapped building"
+    },
+    {
+      "id": "fz-r2-i-8bfb81594cb99049",
+      "reason": "overlaps existing mapped building"
+    },
+    {
+      "id": "fz-r2-i-12ce39a93d2b6963",
+      "reason": "overlaps recorded tree"
+    },
+    {
+      "id": "fz-r2-i-b0d3d592020e0cf2",
+      "reason": "overlaps recorded tree"
+    }
+  ],
+  "samples": [
+    {
+      "id": "fz-r2-bcca5a2dd9d5c2",
+      "town": "城东街道",
+      "name": "普济路",
+      "blocked": false,
+      "all": 15,
+      "near": 15,
+      "nearVisible": 2,
+      "visibleFromAllStreets": 2,
+      "ms": 27
+    },
+    {
+      "id": "fz-r2-65fe4cb714d7b4",
+      "town": "东湖街道",
+      "name": "湖斗街",
+      "blocked": false,
+      "all": 16,
+      "near": 16,
+      "nearVisible": 2,
+      "visibleFromAllStreets": 3,
+      "ms": 31
+    },
+    {
+      "id": "fz-r2-7152d7803b6a2c",
+      "town": "北峰街道",
+      "name": "霞东路",
+      "blocked": false,
+      "all": 17,
+      "near": 16,
+      "nearVisible": 5,
+      "visibleFromAllStreets": 6,
+      "ms": 10
+    },
+    {
+      "id": "fz-r2-59cea7e07ff65f",
+      "town": "临海街道",
+      "name": "昌盛路",
+      "blocked": false,
+      "all": 16,
+      "near": 16,
+      "nearVisible": 4,
+      "visibleFromAllStreets": 5,
+      "ms": 18
+    },
+    {
+      "id": "fz-r2-26f2ea42a22b03",
+      "town": "泉秀街道",
+      "name": "灯福街",
+      "blocked": false,
+      "all": 21,
+      "near": 19,
+      "nearVisible": 7,
+      "visibleFromAllStreets": 16,
+      "ms": 62
+    },
+    {
+      "id": "fz-r2-955a5be7cbd503",
+      "town": "华大街道",
+      "name": "毓兴街",
+      "blocked": false,
+      "all": 16,
+      "near": 16,
+      "nearVisible": 3,
+      "visibleFromAllStreets": 10,
+      "ms": 9
+    },
+    {
+      "id": "fz-r2-d0bd36a5b1fb94",
+      "town": "丰泽街道",
+      "name": "未命名道路段 b1fb94",
+      "blocked": false,
+      "all": 18,
+      "near": 18,
+      "nearVisible": 1,
+      "visibleFromAllStreets": 7,
+      "ms": 13
+    },
+    {
+      "id": "jn-r2-road-605a1fbfe2f93bb9",
+      "town": "灵源街道",
+      "name": "未命名三级道路段·fb3e25c4",
+      "blocked": false,
+      "all": 1,
+      "near": 1,
+      "nearVisible": 1,
+      "visibleFromAllStreets": 1,
+      "ms": 4
+    },
+    {
+      "id": "jn-r2-road-6e6e2bc867703fca",
+      "town": "罗山街道",
+      "name": "未命名住宅道路段·88888524",
+      "blocked": false,
+      "all": 2,
+      "near": 2,
+      "nearVisible": 2,
+      "visibleFromAllStreets": 8,
+      "ms": 10
+    },
+    {
+      "id": "jn-r2-road-2e7144757b756b34",
+      "town": "西园街道",
+      "name": "未命名住宅道路段·9972ac8a",
+      "blocked": false,
+      "all": 3,
+      "near": 3,
+      "nearVisible": 3,
+      "visibleFromAllStreets": 13,
+      "ms": 10
+    },
+    {
+      "id": "jn-r2-road-d1c3a560306ae42a",
+      "town": "新塘街道",
+      "name": "未命名步道段·f6fc6f28",
+      "blocked": false,
+      "all": 12,
+      "near": 12,
+      "nearVisible": 8,
+      "visibleFromAllStreets": 11,
+      "ms": 8
+    },
+    {
+      "id": "jn-r2-road-8129678fcf3b75e9",
+      "town": "青阳街道",
+      "name": "未命名服务道路段·a0caa1fb",
+      "blocked": false,
+      "all": 3,
+      "near": 3,
+      "nearVisible": 2,
+      "visibleFromAllStreets": 2,
+      "ms": 17
+    },
+    {
+      "id": "jn-r2-road-86fc42e740bf2c99",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·ec30446a",
+      "blocked": false,
+      "all": 2,
+      "near": 2,
+      "nearVisible": 2,
+      "visibleFromAllStreets": 2,
+      "ms": 19
+    },
+    {
+      "id": "jn-r2-road-aac539098233a4fd",
+      "town": "紫帽镇",
+      "name": "未命名住宅道路段·60679b66",
+      "blocked": false,
+      "all": 8,
+      "near": 8,
+      "nearVisible": 1,
+      "visibleFromAllStreets": 6,
+      "ms": 7
+    },
+    {
+      "id": "js-r2-030a7a5ab8d92d",
+      "town": "磁灶镇",
+      "name": "未命名道路段 b8d92d",
+      "blocked": false,
+      "all": 26,
+      "near": 8,
+      "nearVisible": 8,
+      "visibleFromAllStreets": 10,
+      "ms": 6
+    },
+    {
+      "id": "js-r2-21a2af6c55d7b9",
+      "town": "龙湖镇",
+      "name": "未命名道路段 55d7b9",
+      "blocked": false,
+      "all": 24,
+      "near": 8,
+      "nearVisible": 7,
+      "visibleFromAllStreets": 7,
+      "ms": 5
+    },
+    {
+      "id": "js-r2-b528cebb525356",
+      "town": "内坑镇",
+      "name": "未命名道路段 525356",
+      "blocked": false,
+      "all": 24,
+      "near": 8,
+      "nearVisible": 0,
+      "visibleFromAllStreets": 0,
+      "ms": 1
+    },
+    {
+      "id": "js-r2-5c1978f4d7500b",
+      "town": "东石镇",
+      "name": "东荣路",
+      "blocked": false,
+      "all": 16,
+      "near": 16,
+      "nearVisible": 16,
+      "visibleFromAllStreets": 32,
+      "ms": 6
+    },
+    {
+      "id": "js-r2-019b62937b81ac",
+      "town": "英林镇",
+      "name": "未命名道路段 7b81ac",
+      "blocked": false,
+      "all": 24,
+      "near": 8,
+      "nearVisible": 4,
+      "visibleFromAllStreets": 4,
+      "ms": 2
+    },
+    {
+      "id": "js-r2-4a9479f4a70590",
+      "town": "永和镇",
+      "name": "国际企业大道",
+      "blocked": false,
+      "all": 16,
+      "near": 16,
+      "nearVisible": 0,
+      "visibleFromAllStreets": 1,
+      "ms": 6
+    },
+    {
+      "id": "lc-r2-osm-road-lc-e1caf9d032211796",
+      "town": "海滨街道",
+      "name": "未标名街段 32211796",
+      "blocked": false,
+      "all": 10,
+      "near": 10,
+      "nearVisible": 0,
+      "visibleFromAllStreets": 5,
+      "ms": 5
+    },
+    {
+      "id": "lc-r2-osm-road-lc-02e2b8ec7504c3cc",
+      "town": "浮桥街道",
+      "name": "笋江路",
+      "blocked": false,
+      "all": 6,
+      "near": 6,
+      "nearVisible": 0,
+      "visibleFromAllStreets": 0,
+      "ms": 13
+    },
+    {
+      "id": "lc-r2-osm-road-lc-0bc4a611091a815f",
+      "town": "开元街道",
+      "name": "西街",
+      "blocked": false,
+      "all": 6,
+      "near": 6,
+      "nearVisible": 6,
+      "visibleFromAllStreets": 98,
+      "ms": 38
+    },
+    {
+      "id": "lc-r2-osm-road-lc-2a467251be8e2f32",
+      "town": "鲤中街道",
+      "name": "美食街",
+      "blocked": false,
+      "all": 17,
+      "near": 16,
+      "nearVisible": 0,
+      "visibleFromAllStreets": 2,
+      "ms": 20
+    },
+    {
+      "id": "lc-r2-osm-road-lc-aef11c7af9551c98",
+      "town": "江南街道",
+      "name": "未标名街段 f9551c98",
+      "blocked": false,
+      "all": 9,
+      "near": 9,
+      "nearVisible": 6,
+      "visibleFromAllStreets": 6,
+      "ms": 4
+    },
+    {
+      "id": "lc-r2-osm-road-lc-97e9a3c0467119e9",
+      "town": "常泰街道",
+      "name": "南环路",
+      "blocked": false,
+      "all": 6,
+      "near": 6,
+      "nearVisible": 6,
+      "visibleFromAllStreets": 12,
+      "ms": 15
+    },
+    {
+      "id": "lc-r2-osm-road-lc-1ba4213361d15407",
+      "town": "金龙街道",
+      "name": "江南学院南街",
+      "blocked": false,
+      "all": 6,
+      "near": 6,
+      "nearVisible": 2,
+      "visibleFromAllStreets": 4,
+      "ms": 9
+    }
+  ],
+  "unseenExamples": [
+    "fz-r2-b-5ea54c921b649943",
+    "fz-r2-b-3372fd860affdf5b",
+    "fz-r2-b-511cc3f3d8fe7256",
+    "fz-r2-b-1472823736e62456",
+    "fz-r2-b-ba4e7ba5918b2eeb",
+    "fz-r2-b-0c310b2ab6b3c135",
+    "fz-r2-b-627bce20546dbce5",
+    "fz-r2-b-788bf39c73c031ca",
+    "fz-r2-b-c6995b8923b29408",
+    "fz-r2-b-eb682d73b4a48792",
+    "fz-r2-b-1813af492f609929",
+    "fz-r2-b-01aea5cc75b09a7d",
+    "fz-r2-b-fad9388246a8da70",
+    "fz-r2-b-393e8ad06a0068e7",
+    "fz-r2-b-883b05f7f5c8ce72",
+    "fz-r2-b-ee4a901d6cb00909",
+    "fz-r2-b-aad367acb767e08a",
+    "fz-r2-b-0da72fa8cdf60c06",
+    "fz-r2-b-4ef8506660155e1f",
+    "fz-r2-b-7ca3784e94d16c2a",
+    "fz-r2-b-9cdc93f3047d2b0e",
+    "fz-r2-b-bbcdae05bf182e7a",
+    "fz-r2-b-e4a6b16bd038e524",
+    "fz-r2-b-e7ad2bcc6043bbea",
+    "fz-r2-b-61abb19a6440bc69",
+    "fz-r2-b-95cf18816e361934",
+    "fz-r2-b-e394a29c561b395b",
+    "fz-r2-b-c0f879ba8258b512",
+    "fz-r2-b-532621654db50b5a",
+    "fz-r2-b-8094d44982d55553",
+    "fz-r2-i-63f3498fcf86c959",
+    "fz-r2-i-bc7909932f4d0f1b",
+    "fz-r2-i-ef39c20c0c85268d",
+    "fz-r2-i-8bfb81594cb99049",
+    "fz-r2-i-12ce39a93d2b6963",
+    "fz-r2-i-b0d3d592020e0cf2",
+    "fz-r2-i-b4e3868e952a5236",
+    "fz-r2-i-81adf62997261e03",
+    "fz-r2-i-e0bcff91e5cce195",
+    "fz-r2-i-6a076962a1a1516e",
+    "fz-r2-i-4c26f7f8cc3ca5d3",
+    "fz-r2-i-f9bb4939095969bd",
+    "fz-r2-i-230782a6cb304c39",
+    "fz-r2-i-0f0515d2dbc67240",
+    "fz-r2-i-017f18f109121c5d",
+    "fz-r2-i-712f4a9bfe0e1b9a",
+    "fz-r2-i-422f030ba2850612",
+    "fz-r2-i-6914e873b9e03512",
+    "fz-r2-i-e82181485415b186",
+    "fz-r2-i-3d15184ffeb190a0",
+    "fz-r2-i-ecba621546753df7",
+    "fz-r2-i-4e72d1bd5867169d",
+    "fz-r2-i-b2a221714f413ab6",
+    "fz-r2-i-ea8ab530eea58844",
+    "fz-r2-b-9c41a7f9e2452be6",
+    "fz-r2-b-7b447320998e0043",
+    "fz-r2-b-2ef53fe0575d885a",
+    "fz-r2-b-c2919f8dee4070c2",
+    "fz-r2-b-d7af95959cde80d1",
+    "fz-r2-b-cec0977e812f31c8",
+    "fz-r2-b-ea4018049eb065eb",
+    "fz-r2-b-ab9d17deb2d33ebe",
+    "fz-r2-b-7db87776113c471d",
+    "fz-r2-b-9936462718e09fb7",
+    "fz-r2-b-0ce2276681ea9d98",
+    "fz-r2-b-27717ac20cdce8f6",
+    "fz-r2-b-c80f926a1a0673d2",
+    "fz-r2-b-82b69c747bd9f42a",
+    "fz-r2-b-48da9acbb44b2c13",
+    "fz-r2-b-b0fcb1a8a6590cb8",
+    "fz-r2-b-97fc9aad24ced03b",
+    "fz-r2-b-cb1f2e8067d0062c",
+    "fz-r2-b-b46e1990945a9aa7",
+    "fz-r2-b-68284250c81f8fd6",
+    "fz-r2-b-a9086452a8da3100",
+    "fz-r2-b-6c6e552fa01c7175",
+    "fz-r2-b-1fc32050ce5700ae",
+    "fz-r2-b-031f5c60d54a3abd",
+    "fz-r2-b-e07fd437553dab7b",
+    "fz-r2-b-3d2c637e951ba2e8"
+  ],
+  "startedWith": {
+    "src/county.ts": "6347a8d57e3df63f14fafb4979a4be18ffd27f76d54231269d973bc6e3b2b800",
+    "expansion/world/index.ts": "0d04909c24a42441b70c5ad90e30ffda5741cd5c78e102747998aaf6f3cdb574",
+    "expansion/world/streets.ts": "d5d20db155ed4fc68df6bc074872ea7adb170fe29901295ecba499c813d38549",
+    "expansion/lc/corridors.json": "9a4fd3ed644259826b3fc7b2e0d6b08cb30c04375c42435dcad33f01e55fbb0e",
+    "expansion/fz/corridors.json": "7ced8434dfe663b64f9af15e993208cebdc8ce0dcb687fa6c1cda3970fd295d1",
+    "expansion/js/corridors.json": "b45c3cff395728fc19f0bf2aaa983065d6ea19c76d99c007cdc44b67ee5c4557",
+    "expansion/jn/corridors.json": "f38d24bfa7ee7d4e87fd559ad31c9a77cbd4dafb0c00d6fbd38da498eb34c3df"
+  }
+}

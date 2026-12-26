@@ -1,0 +1,5090 @@
+[
+  {
+    "id": "lc-bld-osm-way-1509403875-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      191.814,
+      13.136
+    ],
+    "road": [
+      185.413,
+      12.035
+    ],
+    "oldDoorBlocked": false,
+    "direct": 34,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        190.089,
+        21.63206
+      ],
+      [
+        183.94429,
+        20.575
+      ]
+    ],
+    "roadId": "west:294840483",
+    "mapped": true,
+    "samples": 33,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-9d8017826f0173af-01",
+    "kind": "街景楼",
+    "door": [
+      -211.487,
+      412.87
+    ],
+    "road": [
+      -212.309,
+      415.753
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -211.48686,
+        412.87041
+      ],
+      [
+        -212.30932,
+        415.7527
+      ]
+    ],
+    "roadId": "west:294973994",
+    "mapped": true,
+    "samples": 16,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-9d8017826f0173af-02",
+    "kind": "街景楼",
+    "door": [
+      -197.801,
+      416.777
+    ],
+    "road": [
+      -198.623,
+      419.658
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -197.8015,
+        416.77738
+      ],
+      [
+        -198.62346,
+        419.65794
+      ]
+    ],
+    "roadId": "west:294973994",
+    "mapped": true,
+    "samples": 16,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-9d8017826f0173af-03",
+    "kind": "街景楼",
+    "door": [
+      -232.016,
+      407.004
+    ],
+    "road": [
+      -232.841,
+      409.894
+    ],
+    "oldDoorBlocked": false,
+    "direct": 17,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -229.13129,
+        407.82754
+      ],
+      [
+        -229.95587,
+        410.71727
+      ]
+    ],
+    "roadId": "west:294973994",
+    "mapped": true,
+    "samples": 17,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-bld-osm-way-1315123275-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      -323.326,
+      416.706
+    ],
+    "road": [
+      -315.605,
+      418.87
+    ],
+    "oldDoorBlocked": false,
+    "direct": 42,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -320.07786,
+        408.04498
+      ],
+      [
+        -313.1189,
+        409.99466
+      ]
+    ],
+    "roadId": "west:1194723515",
+    "mapped": true,
+    "samples": 38,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-5faecc6f96df0c83-06",
+    "kind": "街景楼",
+    "door": [
+      -8.774,
+      444.264
+    ],
+    "road": [
+      -9.527,
+      447.17
+    ],
+    "oldDoorBlocked": false,
+    "direct": 17,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -10.03775,
+        433.19289
+      ],
+      [
+        -9.71447,
+        431.89184
+      ],
+      [
+        73.28553,
+        452.89184
+      ],
+      [
+        80.28553,
+        464.89184
+      ],
+      [
+        83.25732,
+        473.25091
+      ]
+    ],
+    "roadId": "region:93",
+    "mapped": true,
+    "samples": 552,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-bld-osm-way-1558895246-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      -802.828,
+      -70.753
+    ],
+    "road": [
+      -807.839,
+      -68.952
+    ],
+    "oldDoorBlocked": false,
+    "direct": 28,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -806.05098,
+        -78.7726
+      ],
+      [
+        -810.76077,
+        -77.07991
+      ]
+    ],
+    "roadId": "west:1558895245",
+    "mapped": true,
+    "samples": 27,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-bld-osm-way-1558895230-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      -812.198,
+      181.941
+    ],
+    "road": [
+      -791.769,
+      186.518
+    ],
+    "oldDoorBlocked": false,
+    "direct": 106,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -811.35554,
+        178.68969
+      ],
+      [
+        -791.03549,
+        183.24263
+      ]
+    ],
+    "roadId": "west:1194723508",
+    "mapped": true,
+    "samples": 106,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-94866a100224e3d8-01",
+    "kind": "街景楼",
+    "door": [
+      -135.101,
+      -446.858
+    ],
+    "road": [
+      -137.986,
+      -447.666
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -136.04457,
+        -443.48763
+      ],
+      [
+        -138.92981,
+        -444.29573
+      ]
+    ],
+    "roadId": "west:1194723518",
+    "mapped": true,
+    "samples": 16,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-94866a100224e3d8-02",
+    "kind": "街景楼",
+    "door": [
+      -140.872,
+      -448.48
+    ],
+    "road": [
+      -137.984,
+      -447.672
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -141.77064,
+        -445.27044
+      ],
+      [
+        -138.88331,
+        -444.46175
+      ]
+    ],
+    "roadId": "west:1194723518",
+    "mapped": true,
+    "samples": 16,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-94866a100224e3d8-03",
+    "kind": "街景楼",
+    "door": [
+      -140.49,
+      -427.758
+    ],
+    "road": [
+      -143.378,
+      -428.583
+    ],
+    "oldDoorBlocked": false,
+    "direct": 17,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -140.09534,
+        -429.14021
+      ],
+      [
+        -142.98339,
+        -429.96501
+      ]
+    ],
+    "roadId": "west:1194723518",
+    "mapped": true,
+    "samples": 17,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-94866a100224e3d8-04",
+    "kind": "街景楼",
+    "door": [
+      -146.263,
+      -429.407
+    ],
+    "road": [
+      -143.378,
+      -428.583
+    ],
+    "oldDoorBlocked": false,
+    "direct": 17,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -147.6017,
+        -424.71968
+      ],
+      [
+        -144.71671,
+        -423.89575
+      ]
+    ],
+    "roadId": "west:1194723518",
+    "mapped": true,
+    "samples": 17,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-94866a100224e3d8-05",
+    "kind": "街景楼",
+    "door": [
+      -129.747,
+      -465.962
+    ],
+    "road": [
+      -132.635,
+      -466.771
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -130.52945,
+        -463.16993
+      ],
+      [
+        -133.41696,
+        -463.97867
+      ]
+    ],
+    "roadId": "west:1194723518",
+    "mapped": true,
+    "samples": 16,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-94866a100224e3d8-06",
+    "kind": "街景楼",
+    "door": [
+      -135.525,
+      -467.576
+    ],
+    "road": [
+      -132.636,
+      -466.767
+    ],
+    "oldDoorBlocked": false,
+    "direct": 17,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -135.16532,
+        -468.85964
+      ],
+      [
+        -132.2765,
+        -468.05053
+      ]
+    ],
+    "roadId": "west:1194723518",
+    "mapped": true,
+    "samples": 16,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-c05900a10c9b57a6-01",
+    "kind": "街景楼",
+    "door": [
+      -740.374,
+      395.007
+    ],
+    "road": [
+      -742.157,
+      397.414
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -725.60018,
+        390.51899
+      ],
+      [
+        -676.17159,
+        427.29041
+      ],
+      [
+        -660.17159,
+        443.29041
+      ],
+      [
+        -666.17159,
+        451.29041
+      ],
+      [
+        -686.55052,
+        438.60382
+      ]
+    ],
+    "roadId": "west:905662259",
+    "mapped": true,
+    "samples": 595,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-c05900a10c9b57a6-02",
+    "kind": "街景楼",
+    "door": [
+      -731.916,
+      408.733
+    ],
+    "road": [
+      -730.131,
+      406.322
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -728.42081,
+        411.32218
+      ],
+      [
+        -726.63521,
+        408.91161
+      ]
+    ],
+    "roadId": "west:905662259",
+    "mapped": true,
+    "samples": 16,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-3c36ed5470e8b294-01",
+    "kind": "街景楼",
+    "door": [
+      -337.399,
+      -462.198
+    ],
+    "road": [
+      -337.322,
+      -465.699
+    ],
+    "oldDoorBlocked": false,
+    "direct": 19,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -342.19813,
+        -462.30399
+      ],
+      [
+        -342.12116,
+        -465.80423
+      ]
+    ],
+    "roadId": "west:1188016982",
+    "mapped": true,
+    "samples": 19,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-3c36ed5470e8b294-02",
+    "kind": "街景楼",
+    "door": [
+      -337.248,
+      -469.201
+    ],
+    "road": [
+      -337.325,
+      -465.699
+    ],
+    "oldDoorBlocked": false,
+    "direct": 19,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -331.44892,
+        -469.07388
+      ],
+      [
+        -331.52595,
+        -465.57123
+      ]
+    ],
+    "roadId": "west:1188016982",
+    "mapped": true,
+    "samples": 19,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-3c36ed5470e8b294-03",
+    "kind": "街景楼",
+    "door": [
+      -351.703,
+      -462.518
+    ],
+    "road": [
+      -351.626,
+      -466.013
+    ],
+    "oldDoorBlocked": false,
+    "direct": 19,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -348.70363,
+        -462.45221
+      ],
+      [
+        -348.62677,
+        -465.9473
+      ]
+    ],
+    "roadId": "west:1188016982",
+    "mapped": true,
+    "samples": 19,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-d49d0f06d678f511-01",
+    "kind": "街景楼",
+    "door": [
+      -237.057,
+      -450.67
+    ],
+    "road": [
+      -239.539,
+      -450.936
+    ],
+    "oldDoorBlocked": false,
+    "direct": 14,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -237.52313,
+        -446.32022
+      ],
+      [
+        -240.00545,
+        -446.58639
+      ]
+    ],
+    "roadId": "west:1194723514",
+    "mapped": true,
+    "samples": 14,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-d49d0f06d678f511-02",
+    "kind": "街景楼",
+    "door": [
+      -242.03,
+      -451.206
+    ],
+    "road": [
+      -239.539,
+      -450.939
+    ],
+    "oldDoorBlocked": false,
+    "direct": 14,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -241.67425,
+        -454.51993
+      ],
+      [
+        -239.19548,
+        -454.26666
+      ]
+    ],
+    "roadId": "west:1194723514",
+    "mapped": true,
+    "samples": 14,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-d49d0f06d678f511-03",
+    "kind": "街景楼",
+    "door": [
+      -243.933,
+      -433.42
+    ],
+    "road": [
+      -241.446,
+      -433.153
+    ],
+    "oldDoorBlocked": false,
+    "direct": 14,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -244.25316,
+        -430.43682
+      ],
+      [
+        -241.76571,
+        -430.1701
+      ]
+    ],
+    "roadId": "west:1194723514",
+    "mapped": true,
+    "samples": 14,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-bld-osm-way-1526329781-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      -426.835,
+      -388.508
+    ],
+    "road": [
+      -422.092,
+      -393.155
+    ],
+    "oldDoorBlocked": false,
+    "direct": 35,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -426.10098,
+        -391.73046
+      ],
+      [
+        -422.92,
+        -394
+      ]
+    ],
+    "roadId": "west:1188016981",
+    "mapped": true,
+    "samples": 21,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-bld-osm-way-1526329806-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      -440.709,
+      -422.84
+    ],
+    "road": [
+      -418.702,
+      -419.326
+    ],
+    "oldDoorBlocked": false,
+    "direct": 113,
+    "originalCityHits": 51,
+    "originalSceneHits": 51,
+    "path": [
+      [
+        -441.2366,
+        -419.87555
+      ],
+      [
+        -436.12193,
+        -418.13288
+      ],
+      [
+        -434.12193,
+        -416.13288
+      ],
+      [
+        -436.12193,
+        -406.13288
+      ],
+      [
+        -434.12193,
+        -404.13288
+      ],
+      [
+        -421.39616,
+        -402.72474
+      ]
+    ],
+    "roadId": "west:1188016981",
+    "mapped": true,
+    "samples": 175,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-32058d71fe471f69-05",
+    "kind": "街景楼",
+    "door": [
+      -872.586,
+      -382.7
+    ],
+    "road": [
+      -875.032,
+      -384.335
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -874.99501,
+        -379.12355
+      ],
+      [
+        -877.4284,
+        -380.74972
+      ]
+    ],
+    "roadId": "region:109",
+    "mapped": true,
+    "samples": 16,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-32058d71fe471f69-03",
+    "kind": "街景楼",
+    "door": [
+      -810.714,
+      -390.004
+    ],
+    "road": [
+      -810.059,
+      -392.928
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -815.39787,
+        -391.05312
+      ],
+      [
+        -814.74323,
+        -393.97693
+      ]
+    ],
+    "roadId": "west:295690206",
+    "mapped": true,
+    "samples": 16,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-32058d71fe471f69-04",
+    "kind": "街景楼",
+    "door": [
+      -809.401,
+      -395.854
+    ],
+    "road": [
+      -810.056,
+      -392.927
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -809.40053,
+        -395.85362
+      ],
+      [
+        -810.05571,
+        -392.92739
+      ]
+    ],
+    "roadId": "west:295690206",
+    "mapped": true,
+    "samples": 16,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-5faecc6f96df0c83-01",
+    "kind": "街景楼",
+    "door": [
+      64.225,
+      464.779
+    ],
+    "road": [
+      63.412,
+      467.667
+    ],
+    "oldDoorBlocked": false,
+    "direct": 17,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        73.03052,
+        456.36815
+      ],
+      [
+        77.09343,
+        459.01168
+      ],
+      [
+        77.09343,
+        465.01168
+      ],
+      [
+        72.84443,
+        470.32108
+      ]
+    ],
+    "roadId": "region:93",
+    "mapped": true,
+    "samples": 91,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-5faecc6f96df0c83-02",
+    "kind": "街景楼",
+    "door": [
+      39.912,
+      457.946
+    ],
+    "road": [
+      39.102,
+      460.827
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        33.75137,
+        456.2135
+      ],
+      [
+        32.941,
+        459.09364
+      ]
+    ],
+    "roadId": "region:93",
+    "mapped": true,
+    "samples": 16,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-5faecc6f96df0c83-04",
+    "kind": "街景楼",
+    "door": [
+      15.6,
+      451.113
+    ],
+    "road": [
+      14.789,
+      453.998
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        20.65404,
+        452.53457
+      ],
+      [
+        19.84288,
+        455.41942
+      ]
+    ],
+    "roadId": "west:294973999",
+    "mapped": true,
+    "samples": 16,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-bld-osm-way-1558895229-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      -818.082,
+      213.088
+    ],
+    "road": [
+      -798.696,
+      217.432
+    ],
+    "oldDoorBlocked": false,
+    "direct": 101,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -876.91819,
+        198.78024
+      ],
+      [
+        -897.1807,
+        196.18416
+      ],
+      [
+        -903.1807,
+        182.18416
+      ],
+      [
+        -892.7,
+        125.7
+      ]
+    ],
+    "roadId": "region:838",
+    "mapped": true,
+    "samples": 469,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-d014e49ee0036b1f-02",
+    "kind": "街景楼",
+    "door": [
+      -592.681,
+      -483.847
+    ],
+    "road": [
+      -588.999,
+      -485.244
+    ],
+    "oldDoorBlocked": false,
+    "direct": 21,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -593.5938,
+        -488.10032
+      ],
+      [
+        -590.52469,
+        -489.26464
+      ]
+    ],
+    "roadId": "west:1194043299",
+    "mapped": true,
+    "samples": 18,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-bld-osm-way-1509403880-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      97.993,
+      11.84
+    ],
+    "road": [
+      95.637,
+      22.653
+    ],
+    "oldDoorBlocked": false,
+    "direct": 57,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        126.23166,
+        18.29042
+      ],
+      [
+        123.93829,
+        28.81808
+      ]
+    ],
+    "roadId": "west:548159188",
+    "mapped": true,
+    "samples": 55,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-bld-osm-way-1509435145-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      116.804,
+      125.923
+    ],
+    "road": [
+      112.873,
+      124.649
+    ],
+    "oldDoorBlocked": false,
+    "direct": 22,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        118.1392,
+        121.63344
+      ],
+      [
+        114.25909,
+        120.37518
+      ]
+    ],
+    "roadId": "west:1446174498",
+    "mapped": true,
+    "samples": 22,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-bld-osm-way-1509435151-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      123.099,
+      106.734
+    ],
+    "road": [
+      119.103,
+      105.438
+    ],
+    "oldDoorBlocked": false,
+    "direct": 23,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        134.0973,
+        102.59538
+      ],
+      [
+        136.0973,
+        98.59538
+      ],
+      [
+        134.0973,
+        96.59538
+      ],
+      [
+        124.0973,
+        94.59538
+      ],
+      [
+        122.28923,
+        95.61243
+      ]
+    ],
+    "roadId": "west:1446174498",
+    "mapped": true,
+    "samples": 101,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-bld-osm-way-1510168180-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      111.624,
+      142.583
+    ],
+    "road": [
+      107.492,
+      141.243
+    ],
+    "oldDoorBlocked": false,
+    "direct": 23,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        139.99236,
+        158.83202
+      ],
+      [
+        138.35618,
+        164.42514
+      ]
+    ],
+    "roadId": "west:1446174498",
+    "mapped": true,
+    "samples": 31,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-bld-osm-way-1509435150-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      149.93,
+      47.516
+    ],
+    "road": [
+      151.8,
+      38.782
+    ],
+    "oldDoorBlocked": false,
+    "direct": 46,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        144.27861,
+        61.29895
+      ],
+      [
+        141.66552,
+        73.04655
+      ]
+    ],
+    "roadId": "west:905026236",
+    "mapped": true,
+    "samples": 62,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-bld-osm-way-1512085427-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      188.087,
+      -77.632
+    ],
+    "road": [
+      200.472,
+      -75.502
+    ],
+    "oldDoorBlocked": false,
+    "direct": 64,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        190.19533,
+        -84.18447
+      ],
+      [
+        201.62742,
+        -82.21784
+      ]
+    ],
+    "roadId": "west:294840483",
+    "mapped": true,
+    "samples": 60,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-05c003800299dac2-03",
+    "kind": "街景楼",
+    "door": [
+      82.739,
+      363.523
+    ],
+    "road": [
+      82.451,
+      367.518
+    ],
+    "oldDoorBlocked": false,
+    "direct": 22,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        87.96207,
+        351.06708
+      ],
+      [
+        99.96207,
+        341.06708
+      ],
+      [
+        113.97,
+        342.09
+      ]
+    ],
+    "roadId": "west:1582797709",
+    "mapped": true,
+    "samples": 151,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-01",
+    "kind": "街景楼",
+    "door": [
+      64.284,
+      236.141
+    ],
+    "road": [
+      62.873,
+      239.888
+    ],
+    "oldDoorBlocked": false,
+    "direct": 22,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        75.76754,
+        225.5054
+      ],
+      [
+        81.76754,
+        213.5054
+      ],
+      [
+        89.76754,
+        169.5054
+      ],
+      [
+        103.3,
+        154.17
+      ]
+    ],
+    "roadId": "west:1446174498",
+    "mapped": true,
+    "samples": 396,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-02",
+    "kind": "街景楼",
+    "door": [
+      61.468,
+      243.627
+    ],
+    "road": [
+      62.875,
+      239.889
+    ],
+    "oldDoorBlocked": false,
+    "direct": 21,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        51.29633,
+        253.04758
+      ],
+      [
+        9.2211,
+        243.42269
+      ]
+    ],
+    "roadId": "west:1446174495",
+    "mapped": true,
+    "samples": 217,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-03",
+    "kind": "街景楼",
+    "door": [
+      84.108,
+      243.607
+    ],
+    "road": [
+      82.698,
+      247.352
+    ],
+    "oldDoorBlocked": false,
+    "direct": 22,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        85.45307,
+        244.11302
+      ],
+      [
+        84.04299,
+        247.85826
+      ]
+    ],
+    "roadId": "west:1194043362",
+    "mapped": true,
+    "samples": 22,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-04",
+    "kind": "街景楼",
+    "door": [
+      81.284,
+      251.092
+    ],
+    "road": [
+      82.693,
+      247.35
+    ],
+    "oldDoorBlocked": false,
+    "direct": 21,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        77.63376,
+        249.71779
+      ],
+      [
+        79.04267,
+        245.97564
+      ]
+    ],
+    "roadId": "west:1194043362",
+    "mapped": true,
+    "samples": 21,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-05",
+    "kind": "街景楼",
+    "door": [
+      44.456,
+      228.678
+    ],
+    "road": [
+      43.046,
+      232.423
+    ],
+    "oldDoorBlocked": false,
+    "direct": 22,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        45.80166,
+        229.18454
+      ],
+      [
+        44.39166,
+        232.92959
+      ]
+    ],
+    "roadId": "west:1194043362",
+    "mapped": true,
+    "samples": 22,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-03f116beaa9dd44d-01",
+    "kind": "街景楼",
+    "door": [
+      -680.547,
+      -328.977
+    ],
+    "road": [
+      -674.696,
+      -327.659
+    ],
+    "oldDoorBlocked": false,
+    "direct": 31,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -681.60185,
+        -324.29467
+      ],
+      [
+        -675.75075,
+        -322.97673
+      ]
+    ],
+    "roadId": "west:1194723519",
+    "mapped": true,
+    "samples": 31,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-03f116beaa9dd44d-02",
+    "kind": "街景楼",
+    "door": [
+      -686.761,
+      -301.392
+    ],
+    "road": [
+      -680.91,
+      -300.074
+    ],
+    "oldDoorBlocked": false,
+    "direct": 31,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -685.9041,
+        -305.19649
+      ],
+      [
+        -680.05257,
+        -303.87845
+      ]
+    ],
+    "roadId": "west:1194723519",
+    "mapped": true,
+    "samples": 31,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-03f116beaa9dd44d-03",
+    "kind": "街景楼",
+    "door": [
+      -674.331,
+      -356.572
+    ],
+    "road": [
+      -668.48,
+      -355.254
+    ],
+    "oldDoorBlocked": false,
+    "direct": 31,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -673.59862,
+        -359.82368
+      ],
+      [
+        -667.74456,
+        -358.58815
+      ]
+    ],
+    "roadId": "west:1194723519",
+    "mapped": true,
+    "samples": 31,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-bld-osm-way-1510172056-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      -322.068,
+      -70.586
+    ],
+    "road": [
+      -325.308,
+      -50.317
+    ],
+    "oldDoorBlocked": false,
+    "direct": 104,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -330.26281,
+        -99.46804
+      ],
+      [
+        -329.3567,
+        -106.46197
+      ],
+      [
+        -343.3567,
+        -108.46197
+      ],
+      [
+        -345.3567,
+        -106.46197
+      ],
+      [
+        -347.3567,
+        -96.46197
+      ],
+      [
+        -359.3567,
+        -96.46197
+      ],
+      [
+        -363.3567,
+        -88.46197
+      ],
+      [
+        -363.3567,
+        -80.46197
+      ],
+      [
+        -378.11103,
+        -78.04748
+      ]
+    ],
+    "roadId": "west:294840501",
+    "mapped": true,
+    "samples": 394,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-03",
+    "kind": "街景楼",
+    "door": [
+      -380.029,
+      -174.882
+    ],
+    "road": [
+      -381.779,
+      -174.781
+    ],
+    "oldDoorBlocked": false,
+    "direct": 10,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -379.62686,
+        -167.89354
+      ],
+      [
+        -381.37641,
+        -167.79276
+      ]
+    ],
+    "roadId": "west:294840501",
+    "mapped": true,
+    "samples": 10,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-cc1fffe693c924fb-03",
+    "kind": "街景楼",
+    "door": [
+      -261.692,
+      -188.989
+    ],
+    "road": [
+      -263.925,
+      -189.261
+    ],
+    "oldDoorBlocked": false,
+    "direct": 13,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -262.21355,
+        -184.7083
+      ],
+      [
+        -264.40888,
+        -184.73972
+      ]
+    ],
+    "roadId": "west:294840498",
+    "mapped": true,
+    "samples": 12,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-01",
+    "kind": "街景楼",
+    "door": [
+      -385.486,
+      -192.727
+    ],
+    "road": [
+      -383.745,
+      -192.92
+    ],
+    "oldDoorBlocked": false,
+    "direct": 10,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -385.48621,
+        -192.72686
+      ],
+      [
+        -383.7453,
+        -192.91973
+      ]
+    ],
+    "roadId": "west:294840501",
+    "mapped": true,
+    "samples": 10,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-04",
+    "kind": "街景楼",
+    "door": [
+      -383.522,
+      -174.683
+    ],
+    "road": [
+      -381.779,
+      -174.783
+    ],
+    "oldDoorBlocked": false,
+    "direct": 10,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -383.71328,
+        -178.01037
+      ],
+      [
+        -382.12429,
+        -178.1847
+      ]
+    ],
+    "roadId": "west:294840501",
+    "mapped": true,
+    "samples": 9,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-05",
+    "kind": "街景楼",
+    "door": [
+      -387.495,
+      -210.869
+    ],
+    "road": [
+      -385.755,
+      -211.061
+    ],
+    "oldDoorBlocked": false,
+    "direct": 10,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -386.79055,
+        -204.50757
+      ],
+      [
+        -385.05043,
+        -204.70035
+      ]
+    ],
+    "roadId": "west:294840501",
+    "mapped": true,
+    "samples": 10,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-d4b0258c580735d5-01",
+    "kind": "街景楼",
+    "door": [
+      -535.202,
+      -351.419
+    ],
+    "road": [
+      -535.982,
+      -349.039
+    ],
+    "oldDoorBlocked": false,
+    "direct": 14,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -538.52741,
+        -352.50956
+      ],
+      [
+        -539.30795,
+        -350.12999
+      ]
+    ],
+    "roadId": "west:294840499",
+    "mapped": true,
+    "samples": 14,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-d4b0258c580735d5-02",
+    "kind": "街景楼",
+    "door": [
+      -517.207,
+      -345.624
+    ],
+    "road": [
+      -517.895,
+      -343.22
+    ],
+    "oldDoorBlocked": false,
+    "direct": 14,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -522.78272,
+        -347.22104
+      ],
+      [
+        -523.52655,
+        -344.9534
+      ]
+    ],
+    "roadId": "west:294840499",
+    "mapped": true,
+    "samples": 13,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-175b22be5e6f4da4-01",
+    "kind": "街景楼",
+    "door": [
+      -690.817,
+      304.136
+    ],
+    "road": [
+      -690.263,
+      300.179
+    ],
+    "oldDoorBlocked": false,
+    "direct": 21,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -687.35037,
+        304.62069
+      ],
+      [
+        -686.79693,
+        300.66354
+      ]
+    ],
+    "roadId": "west:1194723516",
+    "mapped": true,
+    "samples": 21,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-175b22be5e6f4da4-02",
+    "kind": "街景楼",
+    "door": [
+      -707.627,
+      301.793
+    ],
+    "road": [
+      -707.073,
+      297.828
+    ],
+    "oldDoorBlocked": false,
+    "direct": 22,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -717.7134,
+        312.90332
+      ],
+      [
+        -786.84333,
+        308.2934
+      ],
+      [
+        -796.84333,
+        298.2934
+      ],
+      [
+        -796.84333,
+        288.2934
+      ],
+      [
+        -806.84333,
+        286.2934
+      ],
+      [
+        -814.65526,
+        285.85476
+      ]
+    ],
+    "roadId": "west:1194723508",
+    "mapped": true,
+    "samples": 560,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-175b22be5e6f4da4-03",
+    "kind": "街景楼",
+    "door": [
+      -674.007,
+      306.493
+    ],
+    "road": [
+      -673.453,
+      302.53
+    ],
+    "oldDoorBlocked": false,
+    "direct": 22,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -677.42406,
+        306.01539
+      ],
+      [
+        -676.86974,
+        302.05195
+      ]
+    ],
+    "roadId": "west:1194723516",
+    "mapped": true,
+    "samples": 22,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-c05900a10c9b57a6-03",
+    "kind": "街景楼",
+    "door": [
+      -752.574,
+      386.213
+    ],
+    "road": [
+      -754.296,
+      388.675
+    ],
+    "oldDoorBlocked": false,
+    "direct": 17,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -741.93095,
+        379.50116
+      ],
+      [
+        -725.93095,
+        371.50116
+      ],
+      [
+        -709.93095,
+        373.50116
+      ],
+      [
+        -711.93095,
+        395.50116
+      ],
+      [
+        -691.93095,
+        415.50116
+      ],
+      [
+        -673.93095,
+        429.50116
+      ],
+      [
+        -659.93095,
+        443.50116
+      ],
+      [
+        -665.93095,
+        451.50116
+      ],
+      [
+        -699.95648,
+        428.67353
+      ]
+    ],
+    "roadId": "west:905662259",
+    "mapped": true,
+    "samples": 894,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-bld-osm-way-1558895254-p01-lc",
+    "kind": "街景楼",
+    "door": [
+      -744.828,
+      -63.614
+    ],
+    "road": [
+      -735.342,
+      -61.374
+    ],
+    "oldDoorBlocked": false,
+    "direct": 50,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -745.78665,
+        -55.5181
+      ],
+      [
+        -737.20285,
+        -53.49154
+      ]
+    ],
+    "roadId": "west:1194723519",
+    "mapped": true,
+    "samples": 46,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-22ca8a6d0e92d5e1-01",
+    "kind": "街景楼",
+    "door": [
+      -619.448,
+      76.724
+    ],
+    "road": [
+      -614.516,
+      75.885
+    ],
+    "oldDoorBlocked": false,
+    "direct": 27,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -633.35309,
+        70.5203
+      ],
+      [
+        -635.72425,
+        46.07271
+      ],
+      [
+        -639.07751,
+        39.35077
+      ]
+    ],
+    "roadId": "west:1188017005",
+    "mapped": true,
+    "samples": 162,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-f12682f5789fd801-03",
+    "kind": "街景楼",
+    "door": [
+      -308.954,
+      207.504
+    ],
+    "road": [
+      -311.417,
+      207.107
+    ],
+    "oldDoorBlocked": false,
+    "direct": 14,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -309.21217,
+        209.10789
+      ],
+      [
+        -311.67572,
+        208.71131
+      ]
+    ],
+    "roadId": "west:294973990",
+    "mapped": true,
+    "samples": 14,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-d1636b2ee11b2068-04",
+    "kind": "街景楼",
+    "door": [
+      -176.087,
+      -158.917
+    ],
+    "road": [
+      -179.064,
+      -159.304
+    ],
+    "oldDoorBlocked": false,
+    "direct": 17,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -175.70104,
+        -161.89255
+      ],
+      [
+        -178.67859,
+        -162.27871
+      ]
+    ],
+    "roadId": "west:295690205",
+    "mapped": true,
+    "samples": 17,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-d1636b2ee11b2068-06",
+    "kind": "街景楼",
+    "door": [
+      -183.378,
+      -149.35
+    ],
+    "road": [
+      -180.405,
+      -148.964
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -196.63487,
+        -155.98481
+      ],
+      [
+        -209.64354,
+        -166.44552
+      ],
+      [
+        -207.64354,
+        -174.44552
+      ],
+      [
+        -201.1,
+        -178.17
+      ]
+    ],
+    "roadId": "west:295690205",
+    "mapped": true,
+    "samples": 165,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-f3f86ca0403165f1-01",
+    "kind": "街景楼",
+    "door": [
+      -161.229,
+      216.758
+    ],
+    "road": [
+      -161.039,
+      213.258
+    ],
+    "oldDoorBlocked": false,
+    "direct": 19,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -165.53503,
+        216.52443
+      ],
+      [
+        -165.36011,
+        213.03232
+      ]
+    ],
+    "roadId": "west:470674206",
+    "mapped": true,
+    "samples": 19,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-f3f86ca0403165f1-03",
+    "kind": "街景楼",
+    "door": [
+      -184.633,
+      208.393
+    ],
+    "road": [
+      -184.865,
+      211.888
+    ],
+    "oldDoorBlocked": false,
+    "direct": 19,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -177.62572,
+        196.43115
+      ],
+      [
+        -173.47337,
+        196.72375
+      ]
+    ],
+    "roadId": "west:1194043323",
+    "mapped": true,
+    "samples": 22,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-4608b465ee4dc3bf-04",
+    "kind": "街景楼",
+    "door": [
+      -426.212,
+      82.378
+    ],
+    "road": [
+      -421.735,
+      82.791
+    ],
+    "oldDoorBlocked": false,
+    "direct": 24,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -426.57053,
+        86.26151
+      ],
+      [
+        -422.09325,
+        86.67484
+      ]
+    ],
+    "roadId": "west:294973992",
+    "mapped": true,
+    "samples": 24,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-aa3da208fed9e9fa-01",
+    "kind": "街景楼",
+    "door": [
+      -392.005,
+      26.789
+    ],
+    "road": [
+      -389.045,
+      27.301
+    ],
+    "oldDoorBlocked": false,
+    "direct": 17,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -392.51625,
+        29.74475
+      ],
+      [
+        -389.55607,
+        30.25683
+      ]
+    ],
+    "roadId": "west:1194043310",
+    "mapped": true,
+    "samples": 17,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-6e80ba715bad7eb4-01",
+    "kind": "街景楼",
+    "door": [
+      -167.732,
+      42.013
+    ],
+    "road": [
+      -165.737,
+      42.141
+    ],
+    "oldDoorBlocked": false,
+    "direct": 11,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -167.9463,
+        45.33932
+      ],
+      [
+        -165.95167,
+        45.46782
+      ]
+    ],
+    "roadId": "west:1194723511",
+    "mapped": true,
+    "samples": 11,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-6e80ba715bad7eb4-02",
+    "kind": "街景楼",
+    "door": [
+      -163.739,
+      42.266
+    ],
+    "road": [
+      -165.737,
+      42.137
+    ],
+    "oldDoorBlocked": false,
+    "direct": 12,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -164.02052,
+        46.63164
+      ],
+      [
+        -166.01836,
+        46.50293
+      ]
+    ],
+    "roadId": "west:1194723511",
+    "mapped": true,
+    "samples": 12,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-6e80ba715bad7eb4-03",
+    "kind": "街景楼",
+    "door": [
+      -166.881,
+      28.764
+    ],
+    "road": [
+      -164.884,
+      28.893
+    ],
+    "oldDoorBlocked": false,
+    "direct": 12,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -177.0728,
+        25.20169
+      ],
+      [
+        -182.88635,
+        28.30769
+      ],
+      [
+        -202.88635,
+        24.30769
+      ],
+      [
+        -206.88635,
+        20.30769
+      ],
+      [
+        -214.88635,
+        18.30769
+      ],
+      [
+        -218.16,
+        20.64
+      ]
+    ],
+    "roadId": "west:470674205",
+    "mapped": true,
+    "samples": 228,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-e39a79436cdb19dd-01",
+    "kind": "街景楼",
+    "door": [
+      -101.469,
+      107.456
+    ],
+    "road": [
+      -101.396,
+      109.455
+    ],
+    "oldDoorBlocked": false,
+    "direct": 12,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -106.26583,
+        107.63078
+      ],
+      [
+        -106.19305,
+        109.63001
+      ]
+    ],
+    "roadId": "west:1194043324",
+    "mapped": true,
+    "samples": 12,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-e39a79436cdb19dd-02",
+    "kind": "街景楼",
+    "door": [
+      -101.329,
+      111.453
+    ],
+    "road": [
+      -101.402,
+      109.456
+    ],
+    "oldDoorBlocked": false,
+    "direct": 11,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -101.32917,
+        111.45344
+      ],
+      [
+        -101.40189,
+        109.4556
+      ]
+    ],
+    "roadId": "west:1194043324",
+    "mapped": true,
+    "samples": 11,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-e39a79436cdb19dd-03",
+    "kind": "街景楼",
+    "door": [
+      -115.764,
+      107.975
+    ],
+    "road": [
+      -115.691,
+      109.976
+    ],
+    "oldDoorBlocked": false,
+    "direct": 12,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -114.32698,
+        107.92268
+      ],
+      [
+        -114.25415,
+        109.92345
+      ]
+    ],
+    "roadId": "west:1194043324",
+    "mapped": true,
+    "samples": 12,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-8739e70d22bb3f29-01",
+    "kind": "街景楼",
+    "door": [
+      -419.805,
+      349.666
+    ],
+    "road": [
+      -421.007,
+      353.479
+    ],
+    "oldDoorBlocked": false,
+    "direct": 21,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -419.80463,
+        349.66612
+      ],
+      [
+        -421.00675,
+        353.47938
+      ]
+    ],
+    "roadId": "west:1194043337",
+    "mapped": true,
+    "samples": 21,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-8739e70d22bb3f29-02",
+    "kind": "街景楼",
+    "door": [
+      -436.205,
+      344.488
+    ],
+    "road": [
+      -437.409,
+      348.309
+    ],
+    "oldDoorBlocked": false,
+    "direct": 22,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -433.34384,
+        345.39034
+      ],
+      [
+        -434.54813,
+        349.21049
+      ]
+    ],
+    "roadId": "west:1194043337",
+    "mapped": true,
+    "samples": 22,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-93126e55bad1c4cc-01",
+    "kind": "街景楼",
+    "door": [
+      -548.143,
+      264.533
+    ],
+    "road": [
+      -551.079,
+      263.899
+    ],
+    "oldDoorBlocked": false,
+    "direct": 17,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -549.25057,
+        269.66477
+      ],
+      [
+        -552.1862,
+        269.03117
+      ]
+    ],
+    "roadId": "west:543830131",
+    "mapped": true,
+    "samples": 17,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-93126e55bad1c4cc-02",
+    "kind": "街景楼",
+    "door": [
+      -554.011,
+      263.264
+    ],
+    "road": [
+      -551.078,
+      263.897
+    ],
+    "oldDoorBlocked": false,
+    "direct": 17,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -566.0527,
+        264.07466
+      ],
+      [
+        -570.71653,
+        283.88388
+      ],
+      [
+        -569.34,
+        290.94
+      ]
+    ],
+    "roadId": "west:543830131",
+    "mapped": true,
+    "samples": 139,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-93126e55bad1c4cc-03",
+    "kind": "街景楼",
+    "door": [
+      -551.131,
+      249.934
+    ],
+    "road": [
+      -548.201,
+      250.566
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -550.22072,
+        245.71821
+      ],
+      [
+        -547.29101,
+        246.35053
+      ]
+    ],
+    "roadId": "west:543830131",
+    "mapped": true,
+    "samples": 16,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-ea29686788a53928-02",
+    "kind": "街景楼",
+    "door": [
+      -516.615,
+      206.671
+    ],
+    "road": [
+      -516.427,
+      203.676
+    ],
+    "oldDoorBlocked": false,
+    "direct": 17,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -512.31132,
+        206.94265
+      ],
+      [
+        -512.12259,
+        203.94721
+      ]
+    ],
+    "roadId": "west:294974000",
+    "mapped": true,
+    "samples": 17,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-ea29686788a53928-03",
+    "kind": "街景楼",
+    "door": [
+      -499.35,
+      201.746
+    ],
+    "road": [
+      -499.539,
+      204.74
+    ],
+    "oldDoorBlocked": false,
+    "direct": 16,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -497.03517,
+        187.86425
+      ],
+      [
+        -495.03517,
+        179.86425
+      ],
+      [
+        -493.03517,
+        177.86425
+      ],
+      [
+        -449.03517,
+        185.86425
+      ],
+      [
+        -445.03517,
+        189.86425
+      ],
+      [
+        -433.0624,
+        192.3096
+      ]
+    ],
+    "roadId": "west:294973992",
+    "mapped": true,
+    "samples": 373,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-98c52d9fa49d083b-01",
+    "kind": "街景楼",
+    "door": [
+      -280.154,
+      171.257
+    ],
+    "road": [
+      -282.63,
+      170.943
+    ],
+    "oldDoorBlocked": false,
+    "direct": 14,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -280.83134,
+        176.58479
+      ],
+      [
+        -283.30747,
+        176.27003
+      ]
+    ],
+    "roadId": "west:294973988",
+    "mapped": true,
+    "samples": 14,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-98c52d9fa49d083b-04",
+    "kind": "街景楼",
+    "door": [
+      -278.229,
+      156.123
+    ],
+    "road": [
+      -280.706,
+      155.808
+    ],
+    "oldDoorBlocked": false,
+    "direct": 14,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -277.6851,
+        151.84487
+      ],
+      [
+        -280.16259,
+        151.52994
+      ]
+    ],
+    "roadId": "west:294973988",
+    "mapped": true,
+    "samples": 14,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-98c52d9fa49d083b-05",
+    "kind": "街景楼",
+    "door": [
+      -283.186,
+      155.493
+    ],
+    "road": [
+      -280.706,
+      155.808
+    ],
+    "oldDoorBlocked": false,
+    "direct": 14,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -296.97166,
+        152.92127
+      ],
+      [
+        -305.50485,
+        151.88157
+      ]
+    ],
+    "roadId": "west:294973990",
+    "mapped": true,
+    "samples": 44,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-98c52d9fa49d083b-06",
+    "kind": "街景楼",
+    "door": [
+      -276.304,
+      140.989
+    ],
+    "road": [
+      -278.783,
+      140.674
+    ],
+    "oldDoorBlocked": false,
+    "direct": 14,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -275.38421,
+        133.75515
+      ],
+      [
+        -277.86305,
+        133.44005
+      ]
+    ],
+    "roadId": "west:294973988",
+    "mapped": true,
+    "samples": 14,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-bb1f821305968c0a-01",
+    "kind": "街景楼",
+    "door": [
+      -240.527,
+      162.053
+    ],
+    "road": [
+      -242.754,
+      161.703
+    ],
+    "oldDoorBlocked": false,
+    "direct": 13,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -241.65897,
+        169.25597
+      ],
+      [
+        -243.84649,
+        169.03521
+      ]
+    ],
+    "roadId": "west:470674205",
+    "mapped": true,
+    "samples": 12,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-bb1f821305968c0a-02",
+    "kind": "街景楼",
+    "door": [
+      -244.98,
+      161.36
+    ],
+    "road": [
+      -242.755,
+      161.71
+    ],
+    "oldDoorBlocked": false,
+    "direct": 13,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -244.98032,
+        161.36044
+      ],
+      [
+        -242.75468,
+        161.71021
+      ]
+    ],
+    "roadId": "west:470674205",
+    "mapped": true,
+    "samples": 13,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-bb1f821305968c0a-03",
+    "kind": "街景楼",
+    "door": [
+      -246.758,
+      175.473
+    ],
+    "road": [
+      -244.519,
+      175.699
+    ],
+    "oldDoorBlocked": false,
+    "direct": 13,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -247.40101,
+        181.84075
+      ],
+      [
+        -245.1616,
+        182.06675
+      ]
+    ],
+    "roadId": "west:470674205",
+    "mapped": true,
+    "samples": 13,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-bb1f821305968c0a-04",
+    "kind": "街景楼",
+    "door": [
+      -242.788,
+      147.414
+    ],
+    "road": [
+      -240.563,
+      147.763
+    ],
+    "oldDoorBlocked": false,
+    "direct": 13,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -243.39306,
+        151.2663
+      ],
+      [
+        -241.16833,
+        151.61592
+      ]
+    ],
+    "roadId": "west:470674205",
+    "mapped": true,
+    "samples": 13,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-f12682f5789fd801-01",
+    "kind": "街景楼",
+    "door": [
+      -310.438,
+      177.4
+    ],
+    "road": [
+      -307.946,
+      177.621
+    ],
+    "oldDoorBlocked": false,
+    "direct": 14,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -324.67772,
+        179.48025
+      ],
+      [
+        -329.42545,
+        186.64742
+      ],
+      [
+        -337.42545,
+        184.64742
+      ],
+      [
+        -355.42545,
+        184.64742
+      ],
+      [
+        -357.42545,
+        182.64742
+      ],
+      [
+        -352.58,
+        146.6
+      ]
+    ],
+    "roadId": "west:1194043311",
+    "mapped": true,
+    "samples": 373,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-02",
+    "kind": "街景楼",
+    "door": [
+      -383.014,
+      -202.183
+    ],
+    "road": [
+      -384.75,
+      -201.991
+    ],
+    "oldDoorBlocked": false,
+    "direct": 10,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -383.01379,
+        -202.18314
+      ],
+      [
+        -384.75025,
+        -201.99076
+      ]
+    ],
+    "roadId": "west:294840501",
+    "mapped": true,
+    "samples": 10,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-06",
+    "kind": "街景楼",
+    "door": [
+      -384.678,
+      -220.203
+    ],
+    "road": [
+      -386.426,
+      -220.156
+    ],
+    "oldDoorBlocked": false,
+    "direct": 10,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -384.54942,
+        -215.32935
+      ],
+      [
+        -386.20762,
+        -215.14564
+      ]
+    ],
+    "roadId": "west:294840501",
+    "mapped": true,
+    "samples": 10,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-cc1fffe693c924fb-01",
+    "kind": "街景楼",
+    "door": [
+      -258.858,
+      -212.22
+    ],
+    "road": [
+      -261.095,
+      -212.493
+    ],
+    "oldDoorBlocked": false,
+    "direct": 13,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -258.27786,
+        -216.98533
+      ],
+      [
+        -260.51555,
+        -217.25757
+      ]
+    ],
+    "roadId": "west:294840498",
+    "mapped": true,
+    "samples": 13,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-cc1fffe693c924fb-02",
+    "kind": "街景楼",
+    "door": [
+      -263.328,
+      -212.762
+    ],
+    "road": [
+      -261.096,
+      -212.49
+    ],
+    "oldDoorBlocked": false,
+    "direct": 13,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -262.80271,
+        -217.08016
+      ],
+      [
+        -260.57017,
+        -216.80855
+      ]
+    ],
+    "roadId": "west:294840498",
+    "mapped": true,
+    "samples": 13,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-d16311a23d3562d3-01",
+    "kind": "街景楼",
+    "door": [
+      -340.614,
+      -338.316
+    ],
+    "road": [
+      -341.002,
+      -336.101
+    ],
+    "oldDoorBlocked": false,
+    "direct": 13,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -331.22351,
+        -349.66603
+      ],
+      [
+        -264.77252,
+        -337.40984
+      ],
+      [
+        -266.77252,
+        -323.40984
+      ],
+      [
+        -273.62836,
+        -323.27649
+      ]
+    ],
+    "roadId": "west:294840500",
+    "mapped": true,
+    "samples": 445,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-d16311a23d3562d3-02",
+    "kind": "街景楼",
+    "door": [
+      -341.392,
+      -333.885
+    ],
+    "road": [
+      -341.004,
+      -336.101
+    ],
+    "oldDoorBlocked": false,
+    "direct": 13,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -341.39232,
+        -333.88504
+      ],
+      [
+        -341.00415,
+        -336.10121
+      ]
+    ],
+    "roadId": "west:294840500",
+    "mapped": true,
+    "samples": 13,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-eeae79be42a4bbe5-01",
+    "kind": "街景楼",
+    "door": [
+      -107.89,
+      -241.164
+    ],
+    "road": [
+      -106.943,
+      -243.745
+    ],
+    "oldDoorBlocked": false,
+    "direct": 15,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -107.89018,
+        -241.16418
+      ],
+      [
+        -106.94257,
+        -243.74467
+      ]
+    ],
+    "roadId": "west:294840504",
+    "mapped": true,
+    "samples": 15,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "lc-inferred-osm-road-lc-eeae79be42a4bbe5-02",
+    "kind": "街景楼",
+    "door": [
+      -106.003,
+      -246.329
+    ],
+    "road": [
+      -106.951,
+      -243.748
+    ],
+    "oldDoorBlocked": false,
+    "direct": 15,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -110.93121,
+        -248.13878
+      ],
+      [
+        -111.87912,
+        -245.55747
+      ]
+    ],
+    "roadId": "west:294840504",
+    "mapped": true,
+    "samples": 15,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1509403887-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      292.705,
+      -81.171
+    ],
+    "road": [
+      204.093,
+      -96.436
+    ],
+    "oldDoorBlocked": false,
+    "direct": 451,
+    "originalCityHits": 0,
+    "originalSceneHits": 54,
+    "path": [
+      [
+        316.77226,
+        -73.08408
+      ],
+      [
+        333.44846,
+        -74.81592
+      ],
+      [
+        413.44846,
+        -54.81592
+      ],
+      [
+        411.3,
+        -27.6
+      ]
+    ],
+    "roadId": "region:105",
+    "mapped": true,
+    "samples": 635,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1509432271-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      206.948,
+      -70.761
+    ],
+    "road": [
+      199.88,
+      -71.979
+    ],
+    "oldDoorBlocked": false,
+    "direct": 37,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        219.59837,
+        -73.37649
+      ],
+      [
+        231.64712,
+        -69.74961
+      ],
+      [
+        299.64712,
+        -127.74961
+      ],
+      [
+        303.64712,
+        -153.74961
+      ],
+      [
+        301.64712,
+        -155.74961
+      ],
+      [
+        239.64712,
+        -197.74961
+      ],
+      [
+        227.64712,
+        -197.74961
+      ],
+      [
+        222.27909,
+        -192.59446
+      ]
+    ],
+    "roadId": "region:66",
+    "mapped": true,
+    "samples": 1131,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1526329790-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      289.194,
+      -181.888
+    ],
+    "road": [
+      222.607,
+      -180.135
+    ],
+    "oldDoorBlocked": false,
+    "direct": 335,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        288.5271,
+        -178.58762
+      ],
+      [
+        222.69329,
+        -176.85515
+      ]
+    ],
+    "roadId": "region:66",
+    "mapped": true,
+    "samples": 331,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1558895195-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      -260.051,
+      414.642
+    ],
+    "road": [
+      -256.749,
+      403.072
+    ],
+    "oldDoorBlocked": false,
+    "direct": 62,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -269.46167,
+        411.78036
+      ],
+      [
+        -266.20663,
+        400.37315
+      ]
+    ],
+    "roadId": "west:294973994",
+    "mapped": true,
+    "samples": 61,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1558895193-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      -175.542,
+      406.263
+    ],
+    "road": [
+      -180.814,
+      424.74
+    ],
+    "oldDoorBlocked": false,
+    "direct": 98,
+    "originalCityHits": 60,
+    "originalSceneHits": 60,
+    "path": [
+      [
+        -176.84583,
+        406.01207
+      ],
+      [
+        -182.0862,
+        424.37683
+      ]
+    ],
+    "roadId": "west:294973994",
+    "mapped": true,
+    "samples": 97,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1510168192-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      169.048,
+      298.468
+    ],
+    "road": [
+      145.645,
+      290.895
+    ],
+    "oldDoorBlocked": false,
+    "direct": 124,
+    "originalCityHits": 47,
+    "originalSceneHits": 47,
+    "path": [
+      [
+        197.0013,
+        335.75072
+      ],
+      [
+        193.21862,
+        339.393
+      ],
+      [
+        187.21862,
+        357.393
+      ],
+      [
+        179.21862,
+        359.393
+      ],
+      [
+        176.13006,
+        377.70501
+      ]
+    ],
+    "roadId": "west:294973998",
+    "mapped": true,
+    "samples": 258,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1558895182-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      203.033,
+      376.75
+    ],
+    "road": [
+      202.29,
+      380.917
+    ],
+    "oldDoorBlocked": false,
+    "direct": 23,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        216.15783,
+        379.4482
+      ],
+      [
+        215.47658,
+        383.26855
+      ]
+    ],
+    "roadId": "region:92",
+    "mapped": true,
+    "samples": 21,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1526329793-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      -472.992,
+      -407.705
+    ],
+    "road": [
+      -422.079,
+      -398.812
+    ],
+    "oldDoorBlocked": false,
+    "direct": 260,
+    "originalCityHits": 53,
+    "originalSceneHits": 53,
+    "path": [
+      [
+        -472.60214,
+        -410.42574
+      ],
+      [
+        -421.60675,
+        -401.51901
+      ]
+    ],
+    "roadId": "west:1188016981",
+    "mapped": true,
+    "samples": 260,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1510178299-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      146.505,
+      -74.051
+    ],
+    "road": [
+      198.679,
+      -65.076
+    ],
+    "oldDoorBlocked": false,
+    "direct": 266,
+    "originalCityHits": 58,
+    "originalSceneHits": 58,
+    "path": [
+      [
+        129.90816,
+        -85.63611
+      ],
+      [
+        74.1056,
+        -95.24608
+      ],
+      [
+        28.60484,
+        -107.92951
+      ]
+    ],
+    "roadId": "west:294931672",
+    "mapped": true,
+    "samples": 522,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1510178307-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      142.195,
+      -56.407
+    ],
+    "road": [
+      195.607,
+      -47.218
+    ],
+    "oldDoorBlocked": false,
+    "direct": 272,
+    "originalCityHits": 135,
+    "originalSceneHits": 135,
+    "path": [
+      [
+        126.39277,
+        -67.80601
+      ],
+      [
+        125.77607,
+        -70.5823
+      ],
+      [
+        53.77607,
+        -81.5823
+      ],
+      [
+        46.77607,
+        -94.5823
+      ],
+      [
+        33.77607,
+        -97.5823
+      ],
+      [
+        25.559,
+        -95.77511
+      ]
+    ],
+    "roadId": "west:294931672",
+    "mapped": true,
+    "samples": 565,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1512085416-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      159.522,
+      -31.841
+    ],
+    "road": [
+      192,
+      -26.254
+    ],
+    "oldDoorBlocked": false,
+    "direct": 166,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        159.33242,
+        -28.94803
+      ],
+      [
+        191.51131,
+        -23.4124
+      ]
+    ],
+    "roadId": "west:294840483",
+    "mapped": true,
+    "samples": 165,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1512085417-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      121.514,
+      1.158
+    ],
+    "road": [
+      115.872,
+      27.061
+    ],
+    "oldDoorBlocked": false,
+    "direct": 134,
+    "originalCityHits": 0,
+    "originalSceneHits": 62,
+    "path": [
+      [
+        113.18513,
+        -8.34032
+      ],
+      [
+        71.99979,
+        -11.37882
+      ],
+      [
+        61.99979,
+        -2.37882
+      ],
+      [
+        58.99979,
+        8.62118
+      ],
+      [
+        60.72331,
+        15.04726
+      ]
+    ],
+    "roadId": "west:548159188",
+    "mapped": true,
+    "samples": 368,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1558895183-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      177.379,
+      354.999
+    ],
+    "road": [
+      175.355,
+      377.6
+    ],
+    "oldDoorBlocked": false,
+    "direct": 115,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        168.98358,
+        344.60758
+      ],
+      [
+        145.00029,
+        346.45695
+      ],
+      [
+        141.00029,
+        350.45695
+      ],
+      [
+        135.00029,
+        348.45695
+      ],
+      [
+        128.07,
+        342.78
+      ]
+    ],
+    "roadId": "west:1582797709",
+    "mapped": true,
+    "samples": 228,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1510172058-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      -302.182,
+      -115.445
+    ],
+    "road": [
+      -267.602,
+      -112.802
+    ],
+    "oldDoorBlocked": false,
+    "direct": 175,
+    "originalCityHits": 123,
+    "originalSceneHits": 123,
+    "path": [
+      [
+        -325.29773,
+        -110.74343
+      ],
+      [
+        -327.21776,
+        -111.15317
+      ],
+      [
+        -329.21776,
+        -109.15317
+      ],
+      [
+        -347.21776,
+        -97.15317
+      ],
+      [
+        -361.21776,
+        -95.15317
+      ],
+      [
+        -363.21776,
+        -81.15317
+      ],
+      [
+        -367.21776,
+        -79.15317
+      ],
+      [
+        -378.11996,
+        -77.88156
+      ]
+    ],
+    "roadId": "west:294840501",
+    "mapped": true,
+    "samples": 355,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1558895253-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      -751.929,
+      -35.661
+    ],
+    "road": [
+      -741.968,
+      -33.31
+    ],
+    "oldDoorBlocked": false,
+    "direct": 53,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -753.40769,
+        -26.10859
+      ],
+      [
+        -744.18198,
+        -23.93047
+      ]
+    ],
+    "roadId": "west:1194723519",
+    "mapped": true,
+    "samples": 49,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1558895233-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      -738.546,
+      92.396
+    ],
+    "road": [
+      -737.299,
+      79.299
+    ],
+    "oldDoorBlocked": false,
+    "direct": 67,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -728.16926,
+        92.03871
+      ],
+      [
+        -727.0492,
+        80.2754
+      ]
+    ],
+    "roadId": "west:1188017005",
+    "mapped": true,
+    "samples": 61,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-294840505-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      -53.776,
+      -104.347
+    ],
+    "road": [
+      -50.674,
+      -103.859
+    ],
+    "oldDoorBlocked": false,
+    "direct": 17,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -50.39549,
+        -137.73649
+      ],
+      [
+        -48.39549,
+        -137.73649
+      ],
+      [
+        -45.89,
+        -134.23
+      ]
+    ],
+    "roadId": "west:1563209191",
+    "mapped": true,
+    "samples": 33,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "osm-way-1521976989-p01-lc",
+    "kind": "独立轮廓",
+    "door": [
+      195.854,
+      -264.903
+    ],
+    "road": [
+      231.011,
+      -256.492
+    ],
+    "oldDoorBlocked": false,
+    "direct": 182,
+    "originalCityHits": 106,
+    "originalSceneHits": 106,
+    "path": [
+      [
+        191.14312,
+        -258.43356
+      ],
+      [
+        199.50226,
+        -252.89299
+      ],
+      [
+        199.50226,
+        -240.89299
+      ],
+      [
+        225.37098,
+        -232.86087
+      ]
+    ],
+    "roadId": "region:67",
+    "mapped": true,
+    "samples": 248,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:2087",
+    "kind": "底图楼",
+    "door": [
+      215.575,
+      399.841
+    ],
+    "road": [
+      218.46,
+      383.851
+    ],
+    "oldDoorBlocked": false,
+    "direct": 83,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        221.78633,
+        401.38252
+      ],
+      [
+        226.35978,
+        385.93448
+      ]
+    ],
+    "roadId": "west:294973998",
+    "mapped": true,
+    "samples": 82,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:1830",
+    "kind": "底图楼",
+    "door": [
+      198.923,
+      -143.663
+    ],
+    "road": [
+      212.911,
+      -139.942
+    ],
+    "oldDoorBlocked": false,
+    "direct": 74,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        200.93812,
+        -151.23302
+      ],
+      [
+        214.92473,
+        -147.51257
+      ]
+    ],
+    "roadId": "west:294840483",
+    "mapped": true,
+    "samples": 74,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:1831",
+    "kind": "底图楼",
+    "door": [
+      205.928,
+      -208.311
+    ],
+    "road": [
+      221.014,
+      -209.59
+    ],
+    "oldDoorBlocked": false,
+    "direct": 77,
+    "originalCityHits": 27,
+    "originalSceneHits": 27,
+    "path": [
+      [
+        206.21733,
+        -204.9034
+      ],
+      [
+        222.2,
+        -195.6
+      ]
+    ],
+    "roadId": "region:66",
+    "mapped": true,
+    "samples": 94,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:1834",
+    "kind": "底图楼",
+    "door": [
+      235.158,
+      -344.932
+    ],
+    "road": [
+      250.382,
+      -342.141
+    ],
+    "oldDoorBlocked": false,
+    "direct": 79,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        235.96311,
+        -349.32896
+      ],
+      [
+        251.18831,
+        -346.53786
+      ]
+    ],
+    "roadId": "region:67",
+    "mapped": true,
+    "samples": 79,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:193",
+    "kind": "底图楼",
+    "door": [
+      203.18,
+      -444.494
+    ],
+    "road": [
+      209.856,
+      -461.526
+    ],
+    "oldDoorBlocked": false,
+    "direct": 93,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        223.32926,
+        -434.91483
+      ],
+      [
+        235.08364,
+        -434.97412
+      ],
+      [
+        239.08364,
+        -440.97412
+      ],
+      [
+        240.5,
+        -449.5
+      ]
+    ],
+    "roadId": "region:733",
+    "mapped": true,
+    "samples": 141,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:4394",
+    "kind": "底图楼",
+    "door": [
+      -324.462,
+      474.615
+    ],
+    "road": [
+      -335.369,
+      469.775
+    ],
+    "oldDoorBlocked": false,
+    "direct": 61,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -312.90549,
+        490.98823
+      ],
+      [
+        -315.24089,
+        498.88421
+      ],
+      [
+        -329.24089,
+        498.88421
+      ],
+      [
+        -345.24089,
+        526.88421
+      ],
+      [
+        -362.48762,
+        530.88547
+      ]
+    ],
+    "roadId": "region:551",
+    "mapped": true,
+    "samples": 364,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:4395",
+    "kind": "底图楼",
+    "door": [
+      -333.799,
+      507.745
+    ],
+    "road": [
+      -349.188,
+      500.916
+    ],
+    "oldDoorBlocked": false,
+    "direct": 86,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -331.17364,
+        501.82116
+      ],
+      [
+        -346.56,
+        494.99327
+      ]
+    ],
+    "roadId": "region:551",
+    "mapped": true,
+    "samples": 86,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:417",
+    "kind": "底图楼",
+    "door": [
+      -871.099,
+      478.404
+    ],
+    "road": [
+      -857.307,
+      481.778
+    ],
+    "oldDoorBlocked": false,
+    "direct": 72,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -882.96361,
+        505.52413
+      ],
+      [
+        -882.08558,
+        517.47004
+      ],
+      [
+        -872.08558,
+        521.47004
+      ],
+      [
+        -864.71609,
+        512.06356
+      ]
+    ],
+    "roadId": "west:470674203",
+    "mapped": true,
+    "samples": 175,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:2980",
+    "kind": "底图楼",
+    "door": [
+      -849.496,
+      501.478
+    ],
+    "road": [
+      -861.411,
+      498.564
+    ],
+    "oldDoorBlocked": false,
+    "direct": 63,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -846.91724,
+        515.75145
+      ],
+      [
+        -849.83025,
+        523.52783
+      ],
+      [
+        -851.83025,
+        525.52783
+      ],
+      [
+        -859.83025,
+        523.52783
+      ],
+      [
+        -866.45986,
+        519.20712
+      ]
+    ],
+    "roadId": "region:225",
+    "mapped": true,
+    "samples": 140,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:2981",
+    "kind": "底图楼",
+    "door": [
+      -841.839,
+      468.337
+    ],
+    "road": [
+      -853.33,
+      465.526
+    ],
+    "oldDoorBlocked": false,
+    "direct": 61,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -829.2144,
+        481.61853
+      ],
+      [
+        -825.9574,
+        494.98954
+      ],
+      [
+        -831.9574,
+        518.98954
+      ],
+      [
+        -849.9574,
+        522.98954
+      ],
+      [
+        -851.9574,
+        526.98954
+      ],
+      [
+        -863.9574,
+        528.98954
+      ],
+      [
+        -869.93745,
+        533.42546
+      ]
+    ],
+    "roadId": "region:225",
+    "mapped": true,
+    "samples": 409,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:5626",
+    "kind": "底图楼",
+    "door": [
+      -774.354,
+      473.38
+    ],
+    "road": [
+      -768.627,
+      464.724
+    ],
+    "oldDoorBlocked": false,
+    "direct": 53,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -777.69938,
+        471.16404
+      ],
+      [
+        -771.97301,
+        462.5099
+      ]
+    ],
+    "roadId": "region:1232",
+    "mapped": true,
+    "samples": 53,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:426",
+    "kind": "底图楼",
+    "door": [
+      -886.072,
+      -17.28
+    ],
+    "road": [
+      -871.385,
+      -48.134
+    ],
+    "oldDoorBlocked": false,
+    "direct": 172,
+    "originalCityHits": 59,
+    "originalSceneHits": 59,
+    "path": [
+      [
+        -891.34348,
+        -23.472
+      ],
+      [
+        -893.67949,
+        -29.80296
+      ],
+      [
+        -895.67949,
+        -49.80296
+      ],
+      [
+        -891.67949,
+        -55.80296
+      ],
+      [
+        -888.89785,
+        -56.47058
+      ]
+    ],
+    "roadId": "region:516",
+    "mapped": true,
+    "samples": 188,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:429",
+    "kind": "底图楼",
+    "door": [
+      -843.477,
+      -23.413
+    ],
+    "road": [
+      -839.83,
+      -33.11
+    ],
+    "oldDoorBlocked": false,
+    "direct": 53,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -850.32719,
+        -35.04255
+      ],
+      [
+        -849.13643,
+        -37.54414
+      ]
+    ],
+    "roadId": "region:516",
+    "mapped": true,
+    "samples": 15,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:2004",
+    "kind": "底图楼",
+    "door": [
+      -860.622,
+      -188.011
+    ],
+    "road": [
+      -857.534,
+      -192.945
+    ],
+    "oldDoorBlocked": false,
+    "direct": 31,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -875.70493,
+        -182.26608
+      ],
+      [
+        -884.37575,
+        -188.0194
+      ]
+    ],
+    "roadId": "west:lc-r2-osm-road-lc-831fa50039f958f3-extension-5",
+    "mapped": true,
+    "samples": 54,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:4297",
+    "kind": "底图楼",
+    "door": [
+      -861.578,
+      -102.042
+    ],
+    "road": [
+      -868.874,
+      -105.024
+    ],
+    "oldDoorBlocked": false,
+    "direct": 41,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -847.02381,
+        -109.93522
+      ],
+      [
+        -833.494,
+        -118.2676
+      ],
+      [
+        -813.494,
+        -118.2676
+      ],
+      [
+        -807.494,
+        -116.2676
+      ],
+      [
+        -805.41679,
+        -112.63644
+      ]
+    ],
+    "roadId": "west:1194043339",
+    "mapped": true,
+    "samples": 234,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:4298",
+    "kind": "底图楼",
+    "door": [
+      -877.419,
+      -99.895
+    ],
+    "road": [
+      -871.969,
+      -97.707
+    ],
+    "oldDoorBlocked": false,
+    "direct": 31,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -893.55145,
+        -112.38006
+      ],
+      [
+        -896.41787,
+        -116.39925
+      ],
+      [
+        -892.41787,
+        -130.39925
+      ],
+      [
+        -890.95325,
+        -129.98349
+      ]
+    ],
+    "roadId": "region:517",
+    "mapped": true,
+    "samples": 107,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:5180",
+    "kind": "底图楼",
+    "door": [
+      -874.264,
+      102.846
+    ],
+    "road": [
+      -886.512,
+      99.907
+    ],
+    "oldDoorBlocked": false,
+    "direct": 64,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -872.59612,
+        95.49072
+      ],
+      [
+        -884.75234,
+        92.57416
+      ]
+    ],
+    "roadId": "region:838",
+    "mapped": true,
+    "samples": 64,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:761",
+    "kind": "底图楼",
+    "door": [
+      -716.544,
+      -582.052
+    ],
+    "road": [
+      -698.23,
+      -590.112
+    ],
+    "oldDoorBlocked": false,
+    "direct": 102,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -728.79708,
+        -588.46666
+      ],
+      [
+        -727.18708,
+        -597.51718
+      ],
+      [
+        -705.44365,
+        -606.18227
+      ]
+    ],
+    "roadId": "region:0",
+    "mapped": true,
+    "samples": 165,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:2723",
+    "kind": "底图楼",
+    "door": [
+      220.702,
+      209.967
+    ],
+    "road": [
+      227.463,
+      196.009
+    ],
+    "oldDoorBlocked": false,
+    "direct": 79,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        227.77778,
+        216.38026
+      ],
+      [
+        234.43975,
+        214.71081
+      ],
+      [
+        238.43975,
+        210.71081
+      ],
+      [
+        240.15865,
+        202.18981
+      ]
+    ],
+    "roadId": "region:179",
+    "mapped": true,
+    "samples": 109,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:2724",
+    "kind": "底图楼",
+    "door": [
+      192.777,
+      203.189
+    ],
+    "road": [
+      194.403,
+      189.205
+    ],
+    "oldDoorBlocked": false,
+    "direct": 72,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        192.77708,
+        203.18931
+      ],
+      [
+        194.40316,
+        189.20502
+      ]
+    ],
+    "roadId": "region:179",
+    "mapped": true,
+    "samples": 72,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:5627",
+    "kind": "底图楼",
+    "door": [
+      -751.353,
+      497.7
+    ],
+    "road": [
+      -741.428,
+      485.014
+    ],
+    "oldDoorBlocked": false,
+    "direct": 82,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -755.04454,
+        494.81153
+      ],
+      [
+        -745.11984,
+        482.12589
+      ]
+    ],
+    "roadId": "west:1582797701",
+    "mapped": true,
+    "samples": 82,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:3684",
+    "kind": "底图楼",
+    "door": [
+      -271.667,
+      -560.04
+    ],
+    "road": [
+      -272.273,
+      -571.326
+    ],
+    "oldDoorBlocked": false,
+    "direct": 58,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -279.40581,
+        -559.62502
+      ],
+      [
+        -280.01144,
+        -570.91019
+      ]
+    ],
+    "roadId": "region:315",
+    "mapped": true,
+    "samples": 58,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:3689",
+    "kind": "底图楼",
+    "door": [
+      -373.828,
+      -553.849
+    ],
+    "road": [
+      -374.075,
+      -566.459
+    ],
+    "oldDoorBlocked": false,
+    "direct": 65,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -365.79862,
+        -554.00609
+      ],
+      [
+        -366.04496,
+        -566.61548
+      ]
+    ],
+    "roadId": "region:315",
+    "mapped": true,
+    "samples": 65,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:3685",
+    "kind": "底图楼",
+    "door": [
+      -272.759,
+      -580.659
+    ],
+    "road": [
+      -272.26,
+      -571.334
+    ],
+    "oldDoorBlocked": false,
+    "direct": 48,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -269.64307,
+        -580.82695
+      ],
+      [
+        -269.14428,
+        -571.50102
+      ]
+    ],
+    "roadId": "west:lc-r2-osm-road-lc-c9b0cb42a9c335a3-extension-13",
+    "mapped": true,
+    "samples": 48,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:3693",
+    "kind": "底图楼",
+    "door": [
+      -476.024,
+      -579
+    ],
+    "road": [
+      -476.056,
+      -565.337
+    ],
+    "oldDoorBlocked": false,
+    "direct": 70,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -471.29937,
+        -578.9849
+      ],
+      [
+        -471.3309,
+        -565.3258
+      ]
+    ],
+    "roadId": "west:lc-r2-osm-road-lc-c9b0cb42a9c335a3-extension-10",
+    "mapped": true,
+    "samples": 70,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:3694",
+    "kind": "底图楼",
+    "door": [
+      -510.117,
+      -574.1
+    ],
+    "road": [
+      -510.137,
+      -565.415
+    ],
+    "oldDoorBlocked": false,
+    "direct": 45,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -498.8734,
+        -574.07087
+      ],
+      [
+        -498.89344,
+        -565.38942
+      ]
+    ],
+    "roadId": "west:lc-r2-osm-road-lc-c9b0cb42a9c335a3-extension-10",
+    "mapped": true,
+    "samples": 45,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:3833",
+    "kind": "底图楼",
+    "door": [
+      -854.742,
+      -208.856
+    ],
+    "road": [
+      -862.68,
+      -196.184
+    ],
+    "oldDoorBlocked": false,
+    "direct": 76,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -839.99022,
+        -219.7904
+      ],
+      [
+        -833.78698,
+        -219.67829
+      ],
+      [
+        -829.78698,
+        -249.67829
+      ],
+      [
+        -833.78698,
+        -251.67829
+      ],
+      [
+        -887.78698,
+        -259.67829
+      ],
+      [
+        -899.44102,
+        -225.58493
+      ]
+    ],
+    "roadId": "region:360",
+    "mapped": true,
+    "samples": 662,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:3835",
+    "kind": "底图楼",
+    "door": [
+      -880.484,
+      -227.129
+    ],
+    "road": [
+      -889.512,
+      -216.858
+    ],
+    "oldDoorBlocked": false,
+    "direct": 70,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -881.66239,
+        -228.16444
+      ],
+      [
+        -890.68989,
+        -217.89336
+      ]
+    ],
+    "roadId": "region:360",
+    "mapped": true,
+    "samples": 70,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:4351",
+    "kind": "底图楼",
+    "door": [
+      -6.097,
+      488.475
+    ],
+    "road": [
+      -19.304,
+      485.279
+    ],
+    "oldDoorBlocked": false,
+    "direct": 69,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        6.78528,
+        500.43407
+      ],
+      [
+        3.29292,
+        518.72066
+      ],
+      [
+        -0.176,
+        527.09017
+      ]
+    ],
+    "roadId": "region:1235",
+    "mapped": true,
+    "samples": 141,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:5108",
+    "kind": "底图楼",
+    "door": [
+      109.953,
+      487.122
+    ],
+    "road": [
+      111.611,
+      481.229
+    ],
+    "oldDoorBlocked": false,
+    "direct": 32,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        112.12469,
+        500.44354
+      ],
+      [
+        115.11106,
+        501.54688
+      ],
+      [
+        113.11106,
+        515.54688
+      ],
+      [
+        85.11106,
+        531.54688
+      ],
+      [
+        77.11106,
+        523.54688
+      ],
+      [
+        76.55717,
+        519.56567
+      ]
+    ],
+    "roadId": "west:1554532924",
+    "mapped": true,
+    "samples": 328,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:5109",
+    "kind": "底图楼",
+    "door": [
+      66.468,
+      508.159
+    ],
+    "road": [
+      80.471,
+      513.804
+    ],
+    "oldDoorBlocked": false,
+    "direct": 77,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        64.08657,
+        510.02994
+      ],
+      [
+        67.23066,
+        510.41637
+      ],
+      [
+        67.23066,
+        512.41637
+      ],
+      [
+        73.46706,
+        521.96874
+      ]
+    ],
+    "roadId": "region:750",
+    "mapped": true,
+    "samples": 86,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  },
+  {
+    "id": "region-lot:4393",
+    "kind": "底图楼",
+    "door": [
+      -856.762,
+      336.489
+    ],
+    "road": [
+      -864.496,
+      350.429
+    ],
+    "oldDoorBlocked": false,
+    "direct": 81,
+    "originalCityHits": 0,
+    "originalSceneHits": 0,
+    "path": [
+      [
+        -850.49889,
+        337.98807
+      ],
+      [
+        -848.76189,
+        342.48856
+      ],
+      [
+        -856.19557,
+        355.49408
+      ]
+    ],
+    "roadId": "region:1076",
+    "mapped": true,
+    "samples": 101,
+    "cityFaults": 0,
+    "sceneFaults": 0
+  }
+]

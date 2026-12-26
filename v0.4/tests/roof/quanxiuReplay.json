@@ -1,0 +1,122 @@
+[
+  {
+    "id": "osm-way-1561751626-p01-fz",
+    "door": {
+      "p": [
+        617.77421,
+        2489.17859
+      ],
+      "anchor": [
+        616.575,
+        2489.135
+      ],
+      "part": 0,
+      "edge": 1,
+      "t": 0.5,
+      "gap": 1.2
+    },
+    "road": "base:1534",
+    "replayed": true,
+    "checks": [
+      null,
+      null,
+      null
+    ],
+    "forward": {
+      "probes": 450
+    },
+    "reverse": {
+      "probes": 772
+    }
+  },
+  {
+    "id": "osm-way-1561752412-p01-fz",
+    "door": {
+      "p": [
+        617.01367,
+        2523.88272
+      ],
+      "anchor": [
+        615.83,
+        2524.08
+      ],
+      "part": 0,
+      "edge": 3,
+      "t": 0.5,
+      "gap": 1.2
+    },
+    "road": "base:1534",
+    "replayed": true,
+    "checks": [
+      null,
+      null,
+      null
+    ],
+    "forward": {
+      "probes": 206
+    },
+    "reverse": {
+      "probes": 352
+    }
+  },
+  {
+    "id": "osm-way-1561751625-p01-fz",
+    "door": {
+      "p": [
+        587.95811,
+        2472.66232
+      ],
+      "anchor": [
+        586.76,
+        2472.595
+      ],
+      "part": 0,
+      "edge": 1,
+      "t": 0.5,
+      "gap": 1.2
+    },
+    "road": "base:1534",
+    "replayed": true,
+    "checks": [
+      null,
+      null,
+      null
+    ],
+    "forward": {
+      "probes": 429
+    },
+    "reverse": {
+      "probes": 737
+    }
+  },
+  {
+    "id": "osm-way-1561752422-p01-fz",
+    "door": {
+      "p": [
+        587.75173,
+        2495.36853
+      ],
+      "anchor": [
+        586.555,
+        2495.28
+      ],
+      "part": 0,
+      "edge": 1,
+      "t": 0.5,
+      "gap": 1.2
+    },
+    "road": "base:1534",
+    "replayed": true,
+    "checks": [
+      null,
+      null,
+      null
+    ],
+    "forward": {
+      "probes": 357
+    },
+    "reverse": {
+      "probes": 612
+    }
+  }
+]

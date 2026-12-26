@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>西街见 · 实机验收</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:0 4vw 3em;max-width:1440px;font:15px/1.75 "Microsoft YaHei UI",sans-serif;color:#173934;background:#f5f3eb}header,nav,.row,.figures,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{padding:20px 0 16px;border-bottom:1px solid #a9b8ac}header b{font:700 27px KaiTi,serif;letter-spacing:.1em}header span{font-size:13px}i{font:bold 23px KaiTi;display:inline-grid;place-items:center;background:#a53e26;color:#fff5dc;width:34px;height:34px;transform:rotate(-4deg);border-radius:4px;outline:1px solid #e7c392;outline-offset:-3px}a{color:#215d53;text-underline-offset:4px}header a{margin-left:auto;text-decoration:none;padding:6px 19px;background:#19453e;color:#fff;border-radius:6px}
+h1{font:700 32px SimSun,serif;margin:26px 0 16px}h2{font:700 24px SimSun,serif;margin:30px 0 12px}p{margin:6px 0 14px;color:#425c55}nav{margin:21px 0 10px;gap:5px}button{font:inherit;font-size:14px;border:1px solid transparent;background:none;color:#224840;cursor:pointer;padding:5px 12px;border-radius:5px}button:hover{border-color:#abc1b5}button[aria-pressed=true]{background:#20443d;color:#fff}figure{margin:0}img{display:block;width:100%;height:auto;max-height:68vh;object-fit:contain;border-radius:9px;background:#1c3832}figcaption{display:flex;align-items:center;gap:15px;justify-content:space-between;font-size:14px;color:#435c54;padding:10px 0}figcaption a{flex-shrink:0}.figures{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid #c7ceb9;padding:14px 0}.figures div{padding:0 14px;border-left:1px solid #c7ceb9}.figures div:first-child{border:0;padding-left:0}.figures strong{display:block;font:700 24px Georgia;color:#873e2a}.figures small{font-size:13px}.row{gap:22px}footer{justify-content:space-between;font-size:12px;border-top:1px solid #c7ceb9;padding-top:13px;margin-top:28px}@media(max-width:690px){header span{display:none}h1{font-size:24px}.figures{grid-template-columns:1fr 1fr}nav button{padding:4px 7px}figcaption{align-items:start}.row{gap:10px}}
+</style></head>
+<body>
+<header><i>泉</i><b>西街见</b><span>网上泉州　/　v0.2　/　角色与漫游</span><a href="基础预览.html">打开离线试玩　↗</a></header>
+<h1>从钟楼出发，到开元寺送信</h1>
+<p>按 F 从钟楼沿西街骑行，在茶铺取信，到山门自动停车。再按 F 返回。想自己走，按 E 下车，用 WASD 移动，拖动鼠标环顾。</p>
+<nav id="choices" aria-label="切换实机截图"></nav>
+<figure><a id="full" target="_blank"><img id="shot" alt="泉州西街实机画面"></a><figcaption><span id="caption"></span><a id="original" target="_blank">看原图 ↗</a></figcaption></figure>
+<div class="figures">
+<div><small>西街步行 · 人物占高</small><strong>19.3%</strong></div>
+<div><small>步行 · 鞋底距画面顶部</small><strong>63.4%</strong></div>
+<div><small>西街骑行 · 人车占高</small><strong>16.9%</strong></div>
+<div><small>竖向视场角</small><strong>60°</strong></div>
+</div>
+<h2>如何复看</h2>
+<p>按 M 打开地图，点击「西街」即可到达对照机位。按 E 切换步行和骑行，双击回正镜头。N 切换时段，B 切换晴雨，V 收起界面，P 自由取景，回车保存照片。H 可查看所有操作。</p>
+<p>地图中点地名直接前往，点地名右侧箭头沿路导航。F 只在西街主路巡航，前往小西埕等支路目的地时会在岔路前停车。任务卡显示沿路线的剩余距离。</p>
+<h2>测试记录</h2>
+<p>本机 Chrome 离线运行。西街坐标为（−92.00，−12.53）米，步行水平跟随 7.50 米、高 2.83 米，骑行水平跟随 9.20 米、高 3.48 米，均下俯 12°。已检查 1440 × 810 和 1920 × 810 两种视口。</p>
+<p>上方比例取可见模型顶点在屏幕上的最高点与最低点。机位记录另按参考文件的头顶和落地点算法估算，鞋尖、头发和轮胎会造成小幅差异。钟楼检查范围从出发点到塔心越过人物前向平面为止。</p>
+<div class="row"><a href="角色实测.json">模型与接触点</a><a href="机位实测.json">同景机位</a><a href="钟楼转场.json">钟楼转场</a><a href="往返实测.json">任务往返</a><a href="postcard.png">导出照片样张</a></div>
+<h2>还可改进</h2>
+<p>街坊按预设路线活动，拥挤处仍可能短暂重叠。雨地倒影取自当前画面，画面外的物体无法完整反射。极窄处镜头会切近并暂时隐藏角色。任务进度只在本次打开期间保留。</p>
+<footer><span>画面均来自本地 WebGL 试玩，点击图片可查看原尺寸。</span><span>© OpenStreetMap contributors · ODbL 1.0</span></footer>
+<script>
+const shots=[
+ ['西街步行','03-西街步行','对照步行机位，路面与两侧店面同时入画。'],
+ ['西街骑行','04-西街骑行','同一坐标换为电动车，镜头平滑后移并升高。'],
+ ['骑姿近景','05-骑姿检查','从侧面查看手把、双脚、踏板和坐垫的位置。'],
+ ['钟楼出发','01-钟楼步行','钟楼东侧起点，右上角显示取信任务。'],
+ ['经过钟楼','钟楼经过-骑行','骑行接近钟楼时镜头抬起，塔顶和车轮同时留在画面内。'],
+ ['家书送达','delivery','送到开元寺山门，背包上的信封换成纪念章。'],
+ ['路口导航','新街路口','小西埕导航会在新街路口停车，右侧边缘箭头提示转向。'],
+ ['古城地图','小西埕路线','从钟楼经西街、新街到小西埕。'],
+ ['靠墙','靠墙机位','小西埕靠墙时，镜头沿视线向人物收近。'],
+ ['离墙','离墙机位','离开墙面后，镜头恢复跟随。'],
+ ['西街雨夜','西街雨夜','雨丝、积水波纹和沿街的灯光倒影。'],
+ ['钟楼夜雨','钟楼夜雨','夜间钟楼与路面反光。'],
+ ['宽屏','12-宽屏西街','宽屏保留垂直视场角，横向多看到两侧街景。'],
+ ['操作指南','11-漫游指南','按 H 查看按键与地图数据来源。']
+]
+const $=id=>document.getElementById(id)
+function select(i){
+ const [name,path,caption]=shots[i]
+ $('shot').alt=name;$('shot').src=$('full').href=$('original').href=path+'.jpg'
+ $('caption').textContent=caption
+ Array.from($('choices').children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+}
+shots.forEach(([name],i)=>{const b=document.createElement('button');b.textContent=name;b.onclick=()=>select(i);$('choices').append(b)})
+select(0)
+</script>
+</body></html>

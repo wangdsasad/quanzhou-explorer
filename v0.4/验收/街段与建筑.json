@@ -1,0 +1,2343 @@
+{
+  "summary": {
+    "geoRoadIds": 10784,
+    "geoRoadNames": 524,
+    "geoLengthM": 3372992.4,
+    "geoFootprints": 2565,
+    "segments": 4979,
+    "roadIds": 4979,
+    "roadNames": 314,
+    "entryCount": 4979,
+    "segmentLengthM": 1834954.9,
+    "noBuildings": 4129,
+    "longWithBuildings": 317,
+    "buildings": 3908,
+    "footprintIds": 1552,
+    "observed": 0,
+    "inferred": 2356,
+    "footprint": 1552,
+    "styleCombinations": 2457,
+    "shots": 42,
+    "linkedShots": 14,
+    "linkedSegments": 9,
+    "linkedEstimates": 4,
+    "linkedFootprints": 1,
+    "linkedObserved": 0,
+    "linkedBuildings": 5,
+    "buildingShots": 5,
+    "uniqueRoadNames": 375,
+    "uniqueCoveredNames": 268,
+    "townsWithSegments": 28,
+    "townsWithMultipleEntries": 28,
+    "townsWithTimedSources": 21,
+    "townsWithLinkedSources": 5,
+    "townsWithObservedBuildings": 0,
+    "uniqueShots": 42,
+    "uniqueSourcePages": 24,
+    "uniqueLinkedShots": 14,
+    "uniqueLinkedPages": 6
+  },
+  "towns": [
+    {
+      "town": "丰泽街道",
+      "district": "丰泽区",
+      "geoRoadIds": 390,
+      "geoRoadNames": 26,
+      "geoLengthM": 58485.1,
+      "geoFootprints": 443,
+      "segments": 271,
+      "roadIds": 271,
+      "roadNames": 12,
+      "entryCount": 271,
+      "segmentLengthM": 33713.0,
+      "noBuildings": 168,
+      "longWithBuildings": 19,
+      "buildings": 422,
+      "footprintIds": 399,
+      "observed": 0,
+      "inferred": 23,
+      "footprint": 399,
+      "styleCombinations": 312,
+      "shots": 0,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "泉秀街道",
+      "district": "丰泽区",
+      "geoRoadIds": 317,
+      "geoRoadNames": 23,
+      "geoLengthM": 72280.6,
+      "geoFootprints": 124,
+      "segments": 112,
+      "roadIds": 112,
+      "roadNames": 8,
+      "entryCount": 112,
+      "segmentLengthM": 24946.8,
+      "noBuildings": 94,
+      "longWithBuildings": 10,
+      "buildings": 112,
+      "footprintIds": 64,
+      "observed": 0,
+      "inferred": 48,
+      "footprint": 64,
+      "styleCombinations": 89,
+      "shots": 0,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "东湖街道",
+      "district": "丰泽区",
+      "geoRoadIds": 371,
+      "geoRoadNames": 36,
+      "geoLengthM": 69799.7,
+      "geoFootprints": 168,
+      "segments": 236,
+      "roadIds": 236,
+      "roadNames": 16,
+      "entryCount": 236,
+      "segmentLengthM": 37783.0,
+      "noBuildings": 171,
+      "longWithBuildings": 12,
+      "buildings": 198,
+      "footprintIds": 141,
+      "observed": 0,
+      "inferred": 57,
+      "footprint": 141,
+      "styleCombinations": 169,
+      "shots": 1,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "北峰街道",
+      "district": "丰泽区",
+      "geoRoadIds": 869,
+      "geoRoadNames": 43,
+      "geoLengthM": 232126.4,
+      "geoFootprints": 170,
+      "segments": 509,
+      "roadIds": 509,
+      "roadNames": 25,
+      "entryCount": 509,
+      "segmentLengthM": 123633.5,
+      "noBuildings": 444,
+      "longWithBuildings": 14,
+      "buildings": 210,
+      "footprintIds": 142,
+      "observed": 0,
+      "inferred": 68,
+      "footprint": 142,
+      "styleCombinations": 164,
+      "shots": 0,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "华大街道",
+      "district": "丰泽区",
+      "geoRoadIds": 196,
+      "geoRoadNames": 15,
+      "geoLengthM": 57065.1,
+      "geoFootprints": 6,
+      "segments": 117,
+      "roadIds": 117,
+      "roadNames": 8,
+      "entryCount": 117,
+      "segmentLengthM": 32659.9,
+      "noBuildings": 110,
+      "longWithBuildings": 5,
+      "buildings": 53,
+      "footprintIds": 2,
+      "observed": 0,
+      "inferred": 51,
+      "footprint": 2,
+      "styleCombinations": 33,
+      "shots": 6,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "城东街道",
+      "district": "丰泽区",
+      "geoRoadIds": 487,
+      "geoRoadNames": 25,
+      "geoLengthM": 155052.2,
+      "geoFootprints": 130,
+      "segments": 204,
+      "roadIds": 204,
+      "roadNames": 11,
+      "entryCount": 204,
+      "segmentLengthM": 60207.5,
+      "noBuildings": 176,
+      "longWithBuildings": 6,
+      "buildings": 90,
+      "footprintIds": 67,
+      "observed": 0,
+      "inferred": 23,
+      "footprint": 67,
+      "styleCombinations": 77,
+      "shots": 2,
+      "linkedShots": 2,
+      "linkedSegments": 3,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "临海街道",
+      "district": "丰泽区",
+      "geoRoadIds": 637,
+      "geoRoadNames": 39,
+      "geoLengthM": 183220.4,
+      "geoFootprints": 76,
+      "segments": 369,
+      "roadIds": 369,
+      "roadNames": 18,
+      "entryCount": 369,
+      "segmentLengthM": 91416.1,
+      "noBuildings": 334,
+      "longWithBuildings": 7,
+      "buildings": 167,
+      "footprintIds": 52,
+      "observed": 0,
+      "inferred": 115,
+      "footprint": 52,
+      "styleCombinations": 99,
+      "shots": 0,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "开元街道",
+      "district": "鲤城区",
+      "geoRoadIds": 351,
+      "geoRoadNames": 51,
+      "geoLengthM": 42298.2,
+      "geoFootprints": 489,
+      "segments": 83,
+      "roadIds": 83,
+      "roadNames": 37,
+      "entryCount": 83,
+      "segmentLengthM": 25156.6,
+      "noBuildings": 0,
+      "longWithBuildings": 38,
+      "buildings": 383,
+      "footprintIds": 244,
+      "observed": 0,
+      "inferred": 139,
+      "footprint": 244,
+      "styleCombinations": 173,
+      "shots": 3,
+      "linkedShots": 3,
+      "linkedSegments": 2,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "鲤中街道",
+      "district": "鲤城区",
+      "geoRoadIds": 335,
+      "geoRoadNames": 54,
+      "geoLengthM": 45686.8,
+      "geoFootprints": 330,
+      "segments": 79,
+      "roadIds": 79,
+      "roadNames": 41,
+      "entryCount": 79,
+      "segmentLengthM": 25794.0,
+      "noBuildings": 2,
+      "longWithBuildings": 36,
+      "buildings": 318,
+      "footprintIds": 135,
+      "observed": 0,
+      "inferred": 183,
+      "footprint": 135,
+      "styleCombinations": 165,
+      "shots": 1,
+      "linkedShots": 1,
+      "linkedSegments": 1,
+      "linkedEstimates": 0,
+      "linkedFootprints": 1,
+      "linkedObserved": 0,
+      "linkedBuildings": 1,
+      "buildingShots": 1
+    },
+    {
+      "town": "海滨街道",
+      "district": "鲤城区",
+      "geoRoadIds": 381,
+      "geoRoadNames": 36,
+      "geoLengthM": 56063.9,
+      "geoFootprints": 180,
+      "segments": 53,
+      "roadIds": 53,
+      "roadNames": 29,
+      "entryCount": 53,
+      "segmentLengthM": 22129.3,
+      "noBuildings": 0,
+      "longWithBuildings": 15,
+      "buildings": 183,
+      "footprintIds": 59,
+      "observed": 0,
+      "inferred": 124,
+      "footprint": 59,
+      "styleCombinations": 108,
+      "shots": 1,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "江南街道",
+      "district": "鲤城区",
+      "geoRoadIds": 428,
+      "geoRoadNames": 25,
+      "geoLengthM": 87622.1,
+      "geoFootprints": 51,
+      "segments": 35,
+      "roadIds": 35,
+      "roadNames": 19,
+      "entryCount": 35,
+      "segmentLengthM": 19495.9,
+      "noBuildings": 0,
+      "longWithBuildings": 20,
+      "buildings": 148,
+      "footprintIds": 21,
+      "observed": 0,
+      "inferred": 127,
+      "footprint": 21,
+      "styleCombinations": 132,
+      "shots": 0,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "浮桥街道",
+      "district": "鲤城区",
+      "geoRoadIds": 207,
+      "geoRoadNames": 16,
+      "geoLengthM": 74002.1,
+      "geoFootprints": 25,
+      "segments": 25,
+      "roadIds": 25,
+      "roadNames": 13,
+      "entryCount": 25,
+      "segmentLengthM": 28650.8,
+      "noBuildings": 0,
+      "longWithBuildings": 19,
+      "buildings": 121,
+      "footprintIds": 5,
+      "observed": 0,
+      "inferred": 116,
+      "footprint": 5,
+      "styleCombinations": 94,
+      "shots": 0,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "金龙街道",
+      "district": "鲤城区",
+      "geoRoadIds": 356,
+      "geoRoadNames": 13,
+      "geoLengthM": 88643.2,
+      "geoFootprints": 75,
+      "segments": 35,
+      "roadIds": 35,
+      "roadNames": 11,
+      "entryCount": 35,
+      "segmentLengthM": 25198.0,
+      "noBuildings": 0,
+      "longWithBuildings": 20,
+      "buildings": 139,
+      "footprintIds": 22,
+      "observed": 0,
+      "inferred": 117,
+      "footprint": 22,
+      "styleCombinations": 123,
+      "shots": 2,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "常泰街道",
+      "district": "鲤城区",
+      "geoRoadIds": 132,
+      "geoRoadNames": 3,
+      "geoLengthM": 59585.9,
+      "geoFootprints": 5,
+      "segments": 50,
+      "roadIds": 50,
+      "roadNames": 2,
+      "entryCount": 50,
+      "segmentLengthM": 31513.2,
+      "noBuildings": 0,
+      "longWithBuildings": 34,
+      "buildings": 322,
+      "footprintIds": 0,
+      "observed": 0,
+      "inferred": 322,
+      "footprint": 0,
+      "styleCombinations": 102,
+      "shots": 0,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "青阳街道",
+      "district": "晋江市",
+      "geoRoadIds": 351,
+      "geoRoadNames": 14,
+      "geoLengthM": 93351.3,
+      "geoFootprints": 28,
+      "segments": 173,
+      "roadIds": 173,
+      "roadNames": 14,
+      "entryCount": 173,
+      "segmentLengthM": 81644.2,
+      "noBuildings": 153,
+      "longWithBuildings": 3,
+      "buildings": 41,
+      "footprintIds": 28,
+      "observed": 0,
+      "inferred": 13,
+      "footprint": 28,
+      "styleCombinations": 30,
+      "shots": 2,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "西园街道",
+      "district": "晋江市",
+      "geoRoadIds": 193,
+      "geoRoadNames": 6,
+      "geoLengthM": 89446.1,
+      "geoFootprints": 41,
+      "segments": 105,
+      "roadIds": 105,
+      "roadNames": 4,
+      "entryCount": 105,
+      "segmentLengthM": 60453.9,
+      "noBuildings": 87,
+      "longWithBuildings": 4,
+      "buildings": 54,
+      "footprintIds": 41,
+      "observed": 0,
+      "inferred": 13,
+      "footprint": 41,
+      "styleCombinations": 28,
+      "shots": 1,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "罗山街道",
+      "district": "晋江市",
+      "geoRoadIds": 486,
+      "geoRoadNames": 12,
+      "geoLengthM": 186910.7,
+      "geoFootprints": 12,
+      "segments": 265,
+      "roadIds": 265,
+      "roadNames": 8,
+      "entryCount": 265,
+      "segmentLengthM": 145772.8,
+      "noBuildings": 253,
+      "longWithBuildings": 3,
+      "buildings": 27,
+      "footprintIds": 12,
+      "observed": 0,
+      "inferred": 15,
+      "footprint": 12,
+      "styleCombinations": 20,
+      "shots": 1,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "新塘街道",
+      "district": "晋江市",
+      "geoRoadIds": 288,
+      "geoRoadNames": 5,
+      "geoLengthM": 118148.0,
+      "geoFootprints": 36,
+      "segments": 111,
+      "roadIds": 111,
+      "roadNames": 2,
+      "entryCount": 111,
+      "segmentLengthM": 79597.3,
+      "noBuildings": 94,
+      "longWithBuildings": 4,
+      "buildings": 51,
+      "footprintIds": 36,
+      "observed": 0,
+      "inferred": 15,
+      "footprint": 36,
+      "styleCombinations": 29,
+      "shots": 1,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "灵源街道",
+      "district": "晋江市",
+      "geoRoadIds": 258,
+      "geoRoadNames": 6,
+      "geoLengthM": 76313.5,
+      "geoFootprints": 4,
+      "segments": 94,
+      "roadIds": 94,
+      "roadNames": 4,
+      "entryCount": 94,
+      "segmentLengthM": 52906.2,
+      "noBuildings": 88,
+      "longWithBuildings": 3,
+      "buildings": 18,
+      "footprintIds": 3,
+      "observed": 0,
+      "inferred": 15,
+      "footprint": 3,
+      "styleCombinations": 16,
+      "shots": 3,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "池店镇",
+      "district": "晋江市",
+      "geoRoadIds": 663,
+      "geoRoadNames": 32,
+      "geoLengthM": 216713.1,
+      "geoFootprints": 11,
+      "segments": 271,
+      "roadIds": 271,
+      "roadNames": 24,
+      "entryCount": 271,
+      "segmentLengthM": 140517.2,
+      "noBuildings": 261,
+      "longWithBuildings": 3,
+      "buildings": 25,
+      "footprintIds": 11,
+      "observed": 0,
+      "inferred": 14,
+      "footprint": 11,
+      "styleCombinations": 20,
+      "shots": 1,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "西滨镇",
+      "district": "晋江市",
+      "geoRoadIds": 53,
+      "geoRoadNames": 4,
+      "geoLengthM": 28145.2,
+      "geoFootprints": 0,
+      "segments": 20,
+      "roadIds": 20,
+      "roadNames": 0,
+      "entryCount": 20,
+      "segmentLengthM": 11753.3,
+      "noBuildings": 17,
+      "longWithBuildings": 3,
+      "buildings": 15,
+      "footprintIds": 0,
+      "observed": 0,
+      "inferred": 15,
+      "footprint": 0,
+      "styleCombinations": 14,
+      "shots": 1,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "紫帽镇",
+      "district": "晋江市",
+      "geoRoadIds": 253,
+      "geoRoadNames": 3,
+      "geoLengthM": 81607.7,
+      "geoFootprints": 19,
+      "segments": 106,
+      "roadIds": 106,
+      "roadNames": 1,
+      "entryCount": 106,
+      "segmentLengthM": 51712.1,
+      "noBuildings": 96,
+      "longWithBuildings": 3,
+      "buildings": 33,
+      "footprintIds": 19,
+      "observed": 0,
+      "inferred": 14,
+      "footprint": 19,
+      "styleCombinations": 24,
+      "shots": 1,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "磁灶镇",
+      "district": "晋江市",
+      "geoRoadIds": 702,
+      "geoRoadNames": 6,
+      "geoLengthM": 234869.6,
+      "geoFootprints": 49,
+      "segments": 476,
+      "roadIds": 476,
+      "roadNames": 0,
+      "entryCount": 476,
+      "segmentLengthM": 147647.0,
+      "noBuildings": 448,
+      "longWithBuildings": 6,
+      "buildings": 156,
+      "footprintIds": 28,
+      "observed": 0,
+      "inferred": 128,
+      "footprint": 28,
+      "styleCombinations": 87,
+      "shots": 1,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "内坑镇",
+      "district": "晋江市",
+      "geoRoadIds": 382,
+      "geoRoadNames": 3,
+      "geoLengthM": 175924.9,
+      "geoFootprints": 16,
+      "segments": 220,
+      "roadIds": 220,
+      "roadNames": 0,
+      "entryCount": 220,
+      "segmentLengthM": 93607.3,
+      "noBuildings": 210,
+      "longWithBuildings": 6,
+      "buildings": 116,
+      "footprintIds": 6,
+      "observed": 0,
+      "inferred": 110,
+      "footprint": 6,
+      "styleCombinations": 56,
+      "shots": 2,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "东石镇",
+      "district": "晋江市",
+      "geoRoadIds": 546,
+      "geoRoadNames": 13,
+      "geoLengthM": 248795.5,
+      "geoFootprints": 44,
+      "segments": 341,
+      "roadIds": 341,
+      "roadNames": 3,
+      "entryCount": 341,
+      "segmentLengthM": 123766.7,
+      "noBuildings": 331,
+      "longWithBuildings": 6,
+      "buildings": 142,
+      "footprintIds": 9,
+      "observed": 0,
+      "inferred": 133,
+      "footprint": 9,
+      "styleCombinations": 104,
+      "shots": 3,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "永和镇",
+      "district": "晋江市",
+      "geoRoadIds": 583,
+      "geoRoadNames": 9,
+      "geoLengthM": 229885.2,
+      "geoFootprints": 21,
+      "segments": 307,
+      "roadIds": 307,
+      "roadNames": 4,
+      "entryCount": 307,
+      "segmentLengthM": 111886.8,
+      "noBuildings": 297,
+      "longWithBuildings": 6,
+      "buildings": 84,
+      "footprintIds": 4,
+      "observed": 0,
+      "inferred": 80,
+      "footprint": 4,
+      "styleCombinations": 61,
+      "shots": 1,
+      "linkedShots": 0,
+      "linkedSegments": 0,
+      "linkedEstimates": 0,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 0,
+      "buildingShots": 0
+    },
+    {
+      "town": "英林镇",
+      "district": "晋江市",
+      "geoRoadIds": 152,
+      "geoRoadNames": 3,
+      "geoLengthM": 103954.1,
+      "geoFootprints": 0,
+      "segments": 92,
+      "roadIds": 92,
+      "roadNames": 0,
+      "entryCount": 92,
+      "segmentLengthM": 46945.8,
+      "noBuildings": 84,
+      "longWithBuildings": 6,
+      "buildings": 147,
+      "footprintIds": 0,
+      "observed": 0,
+      "inferred": 147,
+      "footprint": 0,
+      "styleCombinations": 65,
+      "shots": 5,
+      "linkedShots": 5,
+      "linkedSegments": 2,
+      "linkedEstimates": 3,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 3,
+      "buildingShots": 3
+    },
+    {
+      "town": "龙湖镇",
+      "district": "晋江市",
+      "geoRoadIds": 417,
+      "geoRoadNames": 3,
+      "geoLengthM": 206995.8,
+      "geoFootprints": 12,
+      "segments": 220,
+      "roadIds": 220,
+      "roadNames": 0,
+      "entryCount": 220,
+      "segmentLengthM": 104446.7,
+      "noBuildings": 211,
+      "longWithBuildings": 6,
+      "buildings": 133,
+      "footprintIds": 2,
+      "observed": 0,
+      "inferred": 131,
+      "footprint": 2,
+      "styleCombinations": 63,
+      "shots": 3,
+      "linkedShots": 3,
+      "linkedSegments": 1,
+      "linkedEstimates": 1,
+      "linkedFootprints": 0,
+      "linkedObserved": 0,
+      "linkedBuildings": 1,
+      "buildingShots": 1
+    }
+  ],
+  "issues": {
+    "短于20米的街段": 1,
+    "外接矩形重合而实轮廓未显著重合": 2,
+    "镇街没有关联实拍": 23,
+    "无直接挂接画面的建筑": 25
+  },
+  "examples": {
+    "短于20米的街段": [
+      [
+        "lc-r2-osm-road-lc-9ab0364d6f8e4429",
+        19.7
+      ]
+    ],
+    "外接矩形重合而实轮廓未显著重合": [
+      [
+        "jn-r2-building-osm-way-166256045-p01-jn",
+        [
+          "jn-r2-building-osm-way-166256035-p01-jn",
+          0.938,
+          0.0
+        ]
+      ],
+      [
+        "jn-r2-building-osm-way-166256045-p01-jn",
+        [
+          "jn-r2-building-osm-way-166256040-p01-jn",
+          0.436,
+          0.0
+        ]
+      ]
+    ],
+    "镇街没有关联实拍": [
+      [
+        "丰泽街道",
+        ""
+      ],
+      [
+        "泉秀街道",
+        ""
+      ],
+      [
+        "东湖街道",
+        ""
+      ],
+      [
+        "北峰街道",
+        ""
+      ],
+      [
+        "华大街道",
+        ""
+      ],
+      [
+        "临海街道",
+        ""
+      ],
+      [
+        "海滨街道",
+        ""
+      ],
+      [
+        "江南街道",
+        ""
+      ],
+      [
+        "浮桥街道",
+        ""
+      ],
+      [
+        "金龙街道",
+        ""
+      ],
+      [
+        "常泰街道",
+        ""
+      ],
+      [
+        "青阳街道",
+        ""
+      ],
+      [
+        "西园街道",
+        ""
+      ],
+      [
+        "罗山街道",
+        ""
+      ],
+      [
+        "新塘街道",
+        ""
+      ],
+      [
+        "灵源街道",
+        ""
+      ],
+      [
+        "池店镇",
+        ""
+      ],
+      [
+        "西滨镇",
+        ""
+      ],
+      [
+        "紫帽镇",
+        ""
+      ],
+      [
+        "磁灶镇",
+        ""
+      ],
+      [
+        "内坑镇",
+        ""
+      ],
+      [
+        "东石镇",
+        ""
+      ],
+      [
+        "永和镇",
+        ""
+      ]
+    ],
+    "无直接挂接画面的建筑": [
+      [
+        "丰泽街道",
+        ""
+      ],
+      [
+        "泉秀街道",
+        ""
+      ],
+      [
+        "东湖街道",
+        ""
+      ],
+      [
+        "北峰街道",
+        ""
+      ],
+      [
+        "华大街道",
+        ""
+      ],
+      [
+        "城东街道",
+        ""
+      ],
+      [
+        "临海街道",
+        ""
+      ],
+      [
+        "开元街道",
+        ""
+      ],
+      [
+        "海滨街道",
+        ""
+      ],
+      [
+        "江南街道",
+        ""
+      ],
+      [
+        "浮桥街道",
+        ""
+      ],
+      [
+        "金龙街道",
+        ""
+      ],
+      [
+        "常泰街道",
+        ""
+      ],
+      [
+        "青阳街道",
+        ""
+      ],
+      [
+        "西园街道",
+        ""
+      ],
+      [
+        "罗山街道",
+        ""
+      ],
+      [
+        "新塘街道",
+        ""
+      ],
+      [
+        "灵源街道",
+        ""
+      ],
+      [
+        "池店镇",
+        ""
+      ],
+      [
+        "西滨镇",
+        ""
+      ],
+      [
+        "紫帽镇",
+        ""
+      ],
+      [
+        "磁灶镇",
+        ""
+      ],
+      [
+        "内坑镇",
+        ""
+      ],
+      [
+        "东石镇",
+        ""
+      ],
+      [
+        "永和镇",
+        ""
+      ]
+    ]
+  },
+  "sourcesByNumberOfBuildings": [
+    [
+      "https://tv.cctv.com/2026/06/09/VIDEcGaVSbwK7cie4lXXO3aq260609.shtml",
+      45.0,
+      1
+    ],
+    [
+      "https://www.jinjiang.gov.cn/xxgk/jjyw/202508/t20250830_3205266.htm",
+      160.0,
+      1
+    ],
+    [
+      "https://www.jinjiang.gov.cn/xxgk/jjyw/202508/t20250830_3205266.htm",
+      120.0,
+      1
+    ],
+    [
+      "https://www.jinjiang.gov.cn/xxgk/jjyw/202509/t20250917_3210986.htm",
+      80.0,
+      1
+    ],
+    [
+      "https://www.jinjiang.gov.cn/xxgk/jjyw/202311/t20231124_2970486.htm",
+      60.0,
+      1
+    ]
+  ],
+  "streetSamples": {
+    "东湖街道": [
+      [
+        "fz-r2-a7d6ccddfc805a",
+        "东岳前街",
+        1228.3,
+        16,
+        0
+      ],
+      [
+        "fz-r2-875d2f8ff1e14a",
+        "齐云山公路",
+        851.7,
+        16,
+        0
+      ],
+      [
+        "fz-r2-2e07cbf43660ee",
+        "仁风街",
+        1075.1,
+        11,
+        0
+      ],
+      [
+        "fz-r2-65fe4cb714d7b4",
+        "湖斗街",
+        543.3,
+        9,
+        0
+      ],
+      [
+        "fz-r2-1ce371184f094b",
+        "未命名道路段 4f094b",
+        110.1,
+        8,
+        0
+      ],
+      [
+        "fz-r2-db8513805b84be",
+        "未命名道路段 5b84be",
+        167.0,
+        8,
+        0
+      ]
+    ],
+    "丰泽街道": [
+      [
+        "fz-r2-d0bd36a5b1fb94",
+        "未命名道路段 b1fb94",
+        214.8,
+        18,
+        0
+      ],
+      [
+        "fz-r2-f26f74e49339d2",
+        "未命名道路段 9339d2",
+        1249.4,
+        17,
+        0
+      ],
+      [
+        "fz-r2-c3f3e8a99cd20b",
+        "未命名道路段 9cd20b",
+        20.8,
+        15,
+        0
+      ],
+      [
+        "fz-r2-1db571f0de404d",
+        "迎津街",
+        646.2,
+        14,
+        0
+      ],
+      [
+        "fz-r2-1e712624dec8b5",
+        "前坂街",
+        379.3,
+        13,
+        0
+      ],
+      [
+        "fz-r2-8dc67aec7f0f6a",
+        "津坂路",
+        637.0,
+        13,
+        0
+      ]
+    ],
+    "临海街道": [
+      [
+        "fz-r2-a3ab0e1beb2ff8",
+        "后亭路",
+        2752.5,
+        23,
+        0
+      ],
+      [
+        "fz-r2-110a20a22cf74e",
+        "石头街",
+        1224.2,
+        23,
+        0
+      ],
+      [
+        "fz-r2-70e01f0bac537e",
+        "生态路",
+        2609.1,
+        19,
+        0
+      ],
+      [
+        "fz-r2-4fb41834a86a7a",
+        "昌盛路",
+        1808.0,
+        18,
+        0
+      ],
+      [
+        "fz-r2-80178cafbeaa82",
+        "宝珊大路",
+        960.2,
+        16,
+        0
+      ],
+      [
+        "fz-r2-59cea7e07ff65f",
+        "昌盛路",
+        978.5,
+        16,
+        0
+      ]
+    ],
+    "北峰街道": [
+      [
+        "fz-r2-92eff7185583a2",
+        "霞美街",
+        1277.8,
+        20,
+        0
+      ],
+      [
+        "fz-r2-7152d7803b6a2c",
+        "霞东路",
+        852.9,
+        17,
+        0
+      ],
+      [
+        "fz-r2-c893d55ce6a862",
+        "宏福路",
+        1099.0,
+        13,
+        0
+      ],
+      [
+        "fz-r2-d9bcfb4c41ed87",
+        "未命名道路段 41ed87",
+        109.0,
+        11,
+        0
+      ],
+      [
+        "fz-r2-2de4f3775a72c2",
+        "庄严路",
+        1062.7,
+        9,
+        0
+      ],
+      [
+        "fz-r2-628cc1d9867b40",
+        "未命名道路段 867b40",
+        387.1,
+        8,
+        0
+      ]
+    ],
+    "华大街道": [
+      [
+        "fz-r2-955a5be7cbd503",
+        "毓兴街",
+        838.4,
+        13,
+        0
+      ],
+      [
+        "fz-r2-d39cc4bc435cfa",
+        "环山西路",
+        1281.4,
+        11,
+        0
+      ],
+      [
+        "fz-r2-db14efa6162760",
+        "新铺街",
+        1389.4,
+        10,
+        0
+      ],
+      [
+        "fz-r2-cf0545f5f9dff8",
+        "西辅路",
+        490.5,
+        9,
+        0
+      ],
+      [
+        "fz-r2-898359e8b112a4",
+        "城环路",
+        441.2,
+        6,
+        0
+      ],
+      [
+        "fz-r2-b3d77bd297bf2d",
+        "浔丰路",
+        475.4,
+        3,
+        0
+      ]
+    ],
+    "城东街道": [
+      [
+        "fz-r2-de192b820bb704",
+        "通源街",
+        886.6,
+        6,
+        2
+      ],
+      [
+        "fz-r2-8743295cd4c8e8",
+        "通源街",
+        801.5,
+        2,
+        2
+      ],
+      [
+        "fz-r2-bba9c1507f2ce1",
+        "通源街",
+        808.8,
+        2,
+        2
+      ],
+      [
+        "fz-r2-1ca947f24b05c7",
+        "浔江路",
+        1527.8,
+        19,
+        0
+      ],
+      [
+        "fz-r2-c17bc5f28d3559",
+        "青莲街",
+        1414.0,
+        10,
+        0
+      ],
+      [
+        "fz-r2-f0cafea63f364c",
+        "蓬莱路",
+        1072.6,
+        6,
+        0
+      ]
+    ],
+    "泉秀街道": [
+      [
+        "fz-r2-26f2ea42a22b03",
+        "灯福街",
+        556.4,
+        21,
+        0
+      ],
+      [
+        "fz-r2-b4b14e336490cb",
+        "浦西路",
+        708.3,
+        17,
+        0
+      ],
+      [
+        "fz-r2-74e4bd700bba1c",
+        "沉洲路",
+        559.7,
+        12,
+        0
+      ],
+      [
+        "fz-r2-5b2e32ab957e9b",
+        "未命名道路段 957e9b",
+        310.9,
+        11,
+        0
+      ],
+      [
+        "fz-r2-3517d90a3ab4f1",
+        "淮福街",
+        281.4,
+        9,
+        0
+      ],
+      [
+        "fz-r2-741828e2c1cb6c",
+        "未命名道路段 c1cb6c",
+        115.0,
+        8,
+        0
+      ]
+    ],
+    "常泰街道": [
+      [
+        "lc-r2-osm-road-lc-e7d6ca8425924c20",
+        "未标名街段 25924c20",
+        1515.6,
+        18,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-d5e8c2176d710401",
+        "未标名街段 6d710401",
+        1410.3,
+        18,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-ce37034929cd542e",
+        "未标名街段 29cd542e",
+        1208.9,
+        15,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-65ecf76333784c99",
+        "未标名街段 33784c99",
+        922.7,
+        12,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-884580011d94f2b0",
+        "未标名街段 1d94f2b0",
+        795.8,
+        10,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-64c36a072c21fdee",
+        "未标名街段 2c21fdee",
+        836.9,
+        10,
+        0
+      ]
+    ],
+    "浮桥街道": [
+      [
+        "lc-r2-osm-road-lc-2224ce1d892a4dfe",
+        "繁荣大道",
+        906.9,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-54adc83c1078fad5",
+        "繁荣大道",
+        1517.7,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-f1fd2d83ce9f5ccb",
+        "繁荣大道",
+        918.4,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-1df8d05d7cc9786c",
+        "黄石东路",
+        521.0,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-a93391f795348954",
+        "江滨南路",
+        6485.8,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-f6360b1909e8f5a6",
+        "江滨南路",
+        3286.5,
+        6,
+        0
+      ]
+    ],
+    "海滨街道": [
+      [
+        "lc-r2-osm-road-lc-264ba16c88a9ad07",
+        "打锡街",
+        315.0,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-39faea8fc4a3ba19",
+        "大郎巷",
+        280.3,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-1ba15c837c5437e1",
+        "江滨北路",
+        2174.7,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-941ecdb1b8dfd360",
+        "江滨北路",
+        2106.9,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-93000e598e1bb6f6",
+        "讲武巷",
+        274.4,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-ece6464a307adf46",
+        "金鱼巷",
+        302.1,
+        6,
+        0
+      ]
+    ],
+    "江南街道": [
+      [
+        "lc-r2-osm-road-lc-aef11c7af9551c98",
+        "未标名街段 f9551c98",
+        164.7,
+        7,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-7062607dfa21b383",
+        "常兴路",
+        1894.2,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-6954ce19ed96b78c",
+        "池峰路",
+        1224.6,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-88ef4b8e7ca14807",
+        "池峰路",
+        1321.8,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-2bb18559a9c570ab",
+        "大房街",
+        815.2,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-875098c1c28e984d",
+        "繁荣大道",
+        358.1,
+        6,
+        0
+      ]
+    ],
+    "金龙街道": [
+      [
+        "lc-r2-osm-road-lc-45cdb20cc2d5c7d6",
+        "池峰路",
+        775.6,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-76c43cc01e70b433",
+        "池峰路",
+        750.4,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-78334728758d9aa6",
+        "池峰路",
+        1153.0,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-b44d2e871eff76ef",
+        "池峰路",
+        1153.1,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-febaa2e9de9658e1",
+        "鼎盛路",
+        1167.6,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-4c5a23ba5b3aba83",
+        "繁荣大道",
+        1197.9,
+        6,
+        0
+      ]
+    ],
+    "开元街道": [
+      [
+        "lc-r2-osm-road-lc-0bc4a611091a815f",
+        "西街",
+        521.7,
+        6,
+        3
+      ],
+      [
+        "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+        "西街",
+        131.0,
+        3,
+        3
+      ],
+      [
+        "lc-r2-osm-road-lc-fdc599c77e1dc7dc",
+        "学府街",
+        1228.3,
+        22,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-4ae19dfd2d084909",
+        "南俊路",
+        886.7,
+        14,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-0cf720afaf920776",
+        "未标名街段 af920776",
+        181.3,
+        11,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-28c9869c68477bde",
+        "文胜巷",
+        345.3,
+        10,
+        0
+      ]
+    ],
+    "鲤中街道": [
+      [
+        "lc-r2-osm-road-lc-85750f303ee70d76",
+        "涂门街",
+        650.3,
+        6,
+        1
+      ],
+      [
+        "lc-r2-osm-road-lc-69dd769349915b49",
+        "广灵路",
+        745.6,
+        13,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-2a467251be8e2f32",
+        "美食街",
+        562.9,
+        9,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-c1bb997d1cfb4bb7",
+        "未标名街段 1cfb4bb7",
+        150.8,
+        9,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-5faecc6f96df0c83",
+        "承天巷",
+        360.8,
+        6,
+        0
+      ],
+      [
+        "lc-r2-osm-road-lc-401505ec3dcf9e4b",
+        "城西路",
+        392.7,
+        6,
+        0
+      ]
+    ],
+    "青阳街道": [
+      [
+        "jn-r2-road-83a9559219eab149",
+        "未命名住宅道路段·fc458b2d",
+        352.3,
+        6,
+        0
+      ],
+      [
+        "jn-r2-road-e6c407c17a9afa6e",
+        "未命名住宅道路段·92f23f4c",
+        452.3,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-efd8a530cf0370f3",
+        "未命名住宅道路段·9e57678b",
+        325.3,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-8129678fcf3b75e9",
+        "未命名服务道路段·a0caa1fb",
+        275.9,
+        3,
+        0
+      ],
+      [
+        "jn-r2-road-962dc5c082572e10",
+        "世纪大道",
+        1875.9,
+        2,
+        0
+      ],
+      [
+        "jn-r2-road-9b2d9f0404a4ddea",
+        "未命名小径段·11e6a1d8",
+        109.8,
+        2,
+        0
+      ]
+    ],
+    "西园街道": [
+      [
+        "jn-r2-road-a07e8978ec0afb02",
+        "未命名住宅道路段·66d041f9",
+        505.8,
+        11,
+        0
+      ],
+      [
+        "jn-r2-road-6ab241d204e0aa16",
+        "未命名住宅道路段·161ecf14",
+        323.9,
+        6,
+        0
+      ],
+      [
+        "jn-r2-road-d43fe6c55aa307b7",
+        "未命名住宅道路段·25ad7575",
+        1180.6,
+        6,
+        0
+      ],
+      [
+        "jn-r2-road-9286b5641879c918",
+        "未命名住宅道路段·5293876a",
+        691.2,
+        6,
+        0
+      ],
+      [
+        "jn-r2-road-f4b63114aa7029d6",
+        "未命名住宅道路段·9eda703a",
+        1116.6,
+        4,
+        0
+      ],
+      [
+        "jn-r2-road-a7556b148ed3cd42",
+        "晋明路",
+        2154.4,
+        3,
+        0
+      ]
+    ],
+    "罗山街道": [
+      [
+        "jn-r2-road-a3eb21f8c9b6f648",
+        "未命名生活街道段·42f60cd9",
+        190.6,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-4c416365a7b7bb01",
+        "未命名生活街道段·4cedd6c0",
+        284.2,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-a523430a1ccb006f",
+        "未命名生活街道段·cb5f310a",
+        429.0,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-722aef8a537efee6",
+        "世纪大道",
+        4570.0,
+        2,
+        0
+      ],
+      [
+        "jn-r2-road-e63419b3f6edc295",
+        "未命名三级道路段·fc213a30",
+        1285.4,
+        2,
+        0
+      ],
+      [
+        "jn-r2-road-6e6e2bc867703fca",
+        "未命名住宅道路段·88888524",
+        312.1,
+        2,
+        0
+      ]
+    ],
+    "新塘街道": [
+      [
+        "jn-r2-road-d1c3a560306ae42a",
+        "未命名步道段·f6fc6f28",
+        232.8,
+        12,
+        0
+      ],
+      [
+        "jn-r2-road-bfc9d0c30e5b9cae",
+        "未命名住宅道路段·e28e8b56",
+        1657.5,
+        7,
+        0
+      ],
+      [
+        "jn-r2-road-6fc9e934e857ea7f",
+        "未命名住宅道路段·a321ae2b",
+        121.6,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-5b6b1a9b3b52a9eb",
+        "未命名住宅道路段·d602ce2a",
+        168.1,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-706245de6f9a5fcf",
+        "未命名步道段·4cc393d1",
+        170.0,
+        4,
+        0
+      ],
+      [
+        "jn-r2-road-bea0ccfd6e902519",
+        "未命名三级道路段·1d015490",
+        847.2,
+        3,
+        0
+      ]
+    ],
+    "灵源街道": [
+      [
+        "jn-r2-road-0dec230688dd5453",
+        "未命名生活街道段·350934cb",
+        679.0,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-0057091cfe50c984",
+        "未命名生活街道段·9e0b6dc0",
+        124.9,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-a8166ca272462c10",
+        "未命名生活街道段·c2ef4c24",
+        910.5,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-f7fd94ac481f447d",
+        "世纪大道",
+        417.6,
+        1,
+        0
+      ],
+      [
+        "jn-r2-road-605a1fbfe2f93bb9",
+        "未命名三级道路段·fb3e25c4",
+        195.3,
+        1,
+        0
+      ],
+      [
+        "jn-r2-road-b74b96f4e315ff89",
+        "未命名未分类道路段·09993120",
+        182.1,
+        1,
+        0
+      ]
+    ],
+    "池店镇": [
+      [
+        "jn-r2-road-c8689dd343bdc0e4",
+        "乐园路",
+        335.9,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-d2884c18050f6351",
+        "未命名住宅道路段·0bb9aa21",
+        179.8,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-2a485e10539f6ad6",
+        "未命名住宅道路段·77a1ecc5",
+        298.7,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-38b17fcd27eca25f",
+        "未命名三级道路段·9b4c4bee",
+        1435.2,
+        3,
+        0
+      ],
+      [
+        "jn-r2-road-86fc42e740bf2c99",
+        "未命名住宅道路段·ec30446a",
+        276.7,
+        2,
+        0
+      ],
+      [
+        "jn-r2-road-c6cee10c20e994d5",
+        "望江路",
+        1341.2,
+        1,
+        0
+      ]
+    ],
+    "西滨镇": [
+      [
+        "jn-r2-road-773b3125f0b75b2e",
+        "未命名住宅道路段·63b83a33",
+        429.0,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-b9298c8835ff2b73",
+        "未命名住宅道路段·c5590f88",
+        336.2,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-cea606f4eeb5ec1f",
+        "未命名住宅道路段·dbba0d09",
+        288.0,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-a08afad68488a901",
+        "未命名三级道路段·3d4c7145",
+        2571.4,
+        0,
+        0
+      ],
+      [
+        "jn-r2-road-196e60614919035d",
+        "未命名住宅道路段·03cd155b",
+        696.3,
+        0,
+        0
+      ],
+      [
+        "jn-r2-road-a455aa1e7d27a410",
+        "未命名住宅道路段·2f55189b",
+        390.6,
+        0,
+        0
+      ]
+    ],
+    "紫帽镇": [
+      [
+        "jn-r2-road-aac539098233a4fd",
+        "未命名住宅道路段·60679b66",
+        160.1,
+        12,
+        0
+      ],
+      [
+        "jn-r2-road-44d8057ae79ec280",
+        "未命名住宅道路段·03c63f5c",
+        169.3,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-6b8aa182acc034e2",
+        "未命名住宅道路段·8c25884c",
+        209.6,
+        5,
+        0
+      ],
+      [
+        "jn-r2-road-b8a18235efe6623f",
+        "未命名住宅道路段·859cc9dd",
+        332.1,
+        3,
+        0
+      ],
+      [
+        "jn-r2-road-97c8ca45e6e16607",
+        "未命名步道段·e9f78464",
+        117.1,
+        2,
+        0
+      ],
+      [
+        "jn-r2-road-c57719747f9b5254",
+        "未命名道路段·5c13cbdc",
+        319.3,
+        2,
+        0
+      ]
+    ],
+    "东石镇": [
+      [
+        "js-r2-ee1551b312f4db",
+        "东福路",
+        1390.8,
+        26,
+        0
+      ],
+      [
+        "js-r2-aec55cdff854cc",
+        "东华路",
+        1407.5,
+        25,
+        0
+      ],
+      [
+        "js-r2-d8fb7b1f5866bf",
+        "未命名道路段 5866bf",
+        6554.1,
+        24,
+        0
+      ],
+      [
+        "js-r2-ad60066cc90593",
+        "未命名道路段 c90593",
+        3124.2,
+        24,
+        0
+      ],
+      [
+        "js-r2-f13b552e0302da",
+        "未命名道路段 0302da",
+        2892.4,
+        22,
+        0
+      ],
+      [
+        "js-r2-5c1978f4d7500b",
+        "东荣路",
+        854.8,
+        16,
+        0
+      ]
+    ],
+    "内坑镇": [
+      [
+        "js-r2-e7b8b4d6e85b25",
+        "未命名道路段 e85b25",
+        4255.9,
+        25,
+        0
+      ],
+      [
+        "js-r2-e496768afe4b78",
+        "未命名道路段 fe4b78",
+        2874.7,
+        24,
+        0
+      ],
+      [
+        "js-r2-b2b4a63cef4b04",
+        "未命名道路段 ef4b04",
+        2581.1,
+        23,
+        0
+      ],
+      [
+        "js-r2-e8e370702dc105",
+        "未命名道路段 2dc105",
+        2844.5,
+        22,
+        0
+      ],
+      [
+        "js-r2-b528cebb525356",
+        "未命名道路段 525356",
+        2538.0,
+        10,
+        0
+      ],
+      [
+        "js-r2-d174dce7566f0a",
+        "未命名道路段 566f0a",
+        2096.0,
+        7,
+        0
+      ]
+    ],
+    "永和镇": [
+      [
+        "js-r2-ab5072d71b4f7f",
+        "未命名道路段 1b4f7f",
+        3057.7,
+        24,
+        0
+      ],
+      [
+        "js-r2-4a9479f4a70590",
+        "国际企业大道",
+        684.0,
+        16,
+        0
+      ],
+      [
+        "js-r2-8494486f596ed2",
+        "国际企业大道",
+        1589.7,
+        12,
+        0
+      ],
+      [
+        "js-r2-076f205c4176a6",
+        "未命名道路段 4176a6",
+        3119.5,
+        10,
+        0
+      ],
+      [
+        "js-r2-0b1e1e9061f360",
+        "泉源路",
+        500.2,
+        10,
+        0
+      ],
+      [
+        "js-r2-829facb3129496",
+        "泉源路",
+        676.8,
+        8,
+        0
+      ]
+    ],
+    "磁灶镇": [
+      [
+        "js-r2-030a7a5ab8d92d",
+        "未命名道路段 b8d92d",
+        2216.9,
+        26,
+        0
+      ],
+      [
+        "js-r2-f37e3bb435b36a",
+        "未命名道路段 35b36a",
+        2991.3,
+        24,
+        0
+      ],
+      [
+        "js-r2-26489a86a6de8d",
+        "未命名道路段 a6de8d",
+        2550.5,
+        24,
+        0
+      ],
+      [
+        "js-r2-7888da9240fc94",
+        "未命名道路段 40fc94",
+        3391.6,
+        19,
+        0
+      ],
+      [
+        "js-r2-c44e267babb9ac",
+        "未命名道路段 abb9ac",
+        4323.4,
+        19,
+        0
+      ],
+      [
+        "js-r2-670a640edbee11",
+        "未命名道路段 dbee11",
+        2711.3,
+        18,
+        0
+      ]
+    ],
+    "英林镇": [
+      [
+        "js-r2-d482e044b93e98",
+        "东埔村内道路参考（无名源路）",
+        339.2,
+        2,
+        4
+      ],
+      [
+        "js-r2-7a8d6d97f84ddc",
+        "龙西村校址附近无名主路（地址级推估）",
+        1488.3,
+        1,
+        1
+      ],
+      [
+        "js-r2-2dffb00c434008",
+        "未命名道路段 434008",
+        1412.0,
+        24,
+        0
+      ],
+      [
+        "js-r2-c9319cd34ccc50",
+        "未命名道路段 4ccc50",
+        1377.3,
+        24,
+        0
+      ],
+      [
+        "js-r2-32a1b08856dc2f",
+        "未命名道路段 56dc2f",
+        1723.1,
+        24,
+        0
+      ],
+      [
+        "js-r2-019b62937b81ac",
+        "未命名道路段 7b81ac",
+        2113.7,
+        24,
+        0
+      ]
+    ],
+    "龙湖镇": [
+      [
+        "js-r2-a5f6bbe3e5e185",
+        "福林村附近无名生活路（村级推估）",
+        145.5,
+        1,
+        3
+      ],
+      [
+        "js-r2-3557e5691bcc8f",
+        "未命名道路段 1bcc8f",
+        3419.2,
+        24,
+        0
+      ],
+      [
+        "js-r2-63cbcca6377dab",
+        "未命名道路段 377dab",
+        2320.7,
+        24,
+        0
+      ],
+      [
+        "js-r2-93a5934e38a726",
+        "未命名道路段 38a726",
+        2353.1,
+        24,
+        0
+      ],
+      [
+        "js-r2-21a2af6c55d7b9",
+        "未命名道路段 55d7b9",
+        2120.9,
+        24,
+        0
+      ],
+      [
+        "js-r2-1463ff4a478223",
+        "未命名道路段 478223",
+        2466.5,
+        22,
+        0
+      ]
+    ]
+  }
+}

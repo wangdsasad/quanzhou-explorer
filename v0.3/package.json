@@ -1,0 +1,27 @@
+{
+  "name": "quanzhou-three-districts-v03",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "build:web": "npm run typecheck && vite build",
+    "build:offline": "node tools/offline.mjs",
+    "build": "npm run build:web && npm run build:offline",
+    "preview": "vite preview --host 127.0.0.1",
+    "check:world": "node tools/check-completeness.mjs",
+    "check:offline": "node tools/check-offline.mjs",
+    "test": "npm run typecheck && node tools/test.mjs",
+    "acceptance": "node tools/acceptance.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.180.0",
+    "playwright": "^1.60.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.2"
+  }
+}

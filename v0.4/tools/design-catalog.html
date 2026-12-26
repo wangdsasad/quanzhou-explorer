@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>街景设计清单 · 网上泉州</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#243832;--green:#185446;--muted:#61706a;--paper:#f6f5ef;--white:#fffefa;--rule:#dcded5;--rust:#a5452e;--soft:#e9eee6;--serif:"Songti SC","STSong","SimSun",serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.72 "Microsoft YaHei UI","PingFang SC",sans-serif}
+button,input,textarea,select{font:inherit;color:inherit}
+button,a{touch-action:manipulation}
+button{background:none;cursor:pointer;border:0;border-radius:6px;padding:8px 14px;line-height:1.45;font-size:14px;transition:background .15s}
+button:disabled{opacity:.48;cursor:default}
+button:hover:not(:disabled){background:#e5e9df}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #c27a42;outline-offset:2px}
+a{color:var(--green);text-underline-offset:4px}
+.primary,.primary:hover:not(:disabled){background:var(--green);color:white}
+.primary:hover:not(:disabled){background:#236957}
+.outline{border:1px solid #c8cfc5}
+.wrap{width:min(1240px,93%);margin:auto}
+.top{background:var(--white);border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:4}
+#inventory{scroll-margin-top:74px}
+.top .wrap,.row{display:flex;align-items:center;gap:12px}
+.top .wrap{min-height:72px}
+.brand{display:flex;align-items:center;gap:11px;margin-right:auto;font:bold 22px var(--serif);letter-spacing:3px;white-space:nowrap}
+.seal{width:36px;height:36px;color:#fff5e9;background:var(--rust);border-radius:9px 4px;display:grid;place-items:center;font:25px var(--serif);letter-spacing:0;outline:1px solid #f5ded1;outline-offset:-4px}
+.version{font:12px Arial;letter-spacing:1px;color:#6d786f;border-left:1px solid #d6dace;padding-left:13px}
+#count{font:600 13px Arial;color:var(--green);border-radius:13px;background:#dfece4;padding:3px 7px;margin-left:6px}
+.hero{display:grid;grid-template-columns:1fr 1.04fr;gap:5%;align-items:center;padding:32px 0}
+.kicker{font-size:12px;color:var(--rust);font-weight:600;letter-spacing:2.5px;display:flex;align-items:center;gap:10px}
+.kicker:before{content:"";width:27px;height:2px;background:var(--rust)}
+h1,h2,h3,p,figure{margin:0}
+h1{font:700 clamp(32px,3.35vw,49px)/1.24 var(--serif);letter-spacing:.03em;margin:10px 0 12px}
+.intro{color:#53625c;max-width:36em}
+.stats{display:flex;justify-content:space-between;gap:8px;margin-top:22px;padding-top:15px;border-top:1px solid #d5d9ce}
+.stats b{font:600 25px/1.2 Georgia,serif;font-variant-numeric:tabular-nums;color:var(--green)}
+.stats span{font-size:12px;display:block;color:var(--muted);margin-top:5px}
+.cover{position:relative;overflow:hidden;padding:0;border-radius:12px;background:var(--green);isolation:isolate;width:100%;height:262px}
+.cover img{width:100%;height:100%;object-fit:cover;object-position:center 47%;transition:transform .3s}
+.cover:hover img{transform:scale(1.02)}
+.cover div{position:absolute;inset:auto 0 0;color:white;display:flex;align-items:center;justify-content:space-between;padding:36px 18px 15px;background:linear-gradient(transparent,#0b211fcf)}
+.cover span{font-size:13px}.cover strong{font-size:14px;letter-spacing:.6px}
+.content{display:grid;grid-template-columns:216px minmax(0,1fr);gap:30px;padding:25px 0 80px;border-top:1px solid #d3d8cd;align-items:start}
+aside{position:sticky;top:89px}
+nav{display:grid;gap:5px}
+nav button{display:flex;align-items:center;text-align:left;padding:11px 13px;border-radius:6px;gap:11px}
+nav button.current,nav button.current:hover:not(:disabled){background:var(--green);color:white}
+nav small{font:13px Georgia,serif;opacity:.77}
+nav b{font:12px Arial;margin-left:auto;opacity:.83}
+nav button[data-cat=ideas]{color:var(--rust);background:#f1e7db;margin-top:6px}
+nav button[data-cat=ideas].current{background:#92432c;color:white}
+.aside-note{font-size:12px;color:var(--muted);border-top:1px solid var(--rule);padding:16px 3px 0;margin-top:18px;line-height:1.8}
+.aside-note a{display:inline-block;margin:10px 9px 0 0}
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.search{flex:1;position:relative;min-width:200px}
+.search svg{position:absolute;left:14px;top:13px;pointer-events:none;color:var(--muted)}
+input:not([type=checkbox],[type=range]),select,textarea{width:100%;padding:9px 13px;background:var(--white);border:1px solid #cfd5cb;border-radius:7px;font-size:14px}
+input#query{padding-left:43px}
+.controls select{width:135px;height:44px}.controls button{height:44px}
+#summary{font-size:13px;color:var(--muted);margin:14px 0 8px;display:flex;justify-content:space-between;align-items:center;gap:7px}
+#summary button{padding:3px 0;color:var(--green);font-size:13px}
+section{margin-bottom:22px;border:1px solid var(--rule);background:var(--white);border-radius:10px;overflow:hidden}
+.lead{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:17px 20px;background:#eff1e9}
+h2{font:700 23px/1.4 var(--serif)}
+h2 em{font:italic 21px Georgia;color:var(--rust);margin-right:10px}
+.lead p{font-size:13px;color:#54675e;margin-top:5px}
+.thumb{flex:0 0 auto;padding:0;display:block;overflow:hidden;width:136px;height:77px}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.entry{padding:16px 19px 17px;border-top:1px solid #e6e7df;display:grid;grid-template-columns:21px minmax(0,1fr);gap:12px}
+.entry.active{background:#f2f8f1}
+.entry:hover{box-shadow:inset 3px 0 0 #91ad96}
+input[type=checkbox]{accent-color:var(--green);width:18px;height:18px;margin:5px 0 0;cursor:pointer}
+.title{display:flex;align-items:center;flex-wrap:wrap;gap:10px;line-height:1.65}
+.title label{font-size:16px;font-weight:650;cursor:pointer}
+.tag{font-size:12px;color:#256754;background:#e6f0e7;border-radius:4px;padding:1px 7px}
+.tag[data-type=样板]{color:#3d536f;background:#e3ebf3}
+.tag[data-type=局部]{color:#6c5939;background:#f2ecdf}
+.tag[data-type=本轮],.tag[data-type=待补]{color:#9a412e;background:#f8e6db}
+.desc{font-size:14px;line-height:1.78;color:#58645d;margin-top:4px;overflow-wrap:anywhere}
+.detail-btn{color:var(--green);font-size:13px;text-decoration:underline;text-underline-offset:3px;padding:2px 0}
+.memo{display:grid;gap:10px;align-items:start;margin-top:10px;grid-template-columns:115px auto}
+textarea{resize:vertical;min-height:48px;display:block}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:12px 0 2px}
+.grid figure{border-radius:6px;overflow:hidden;background:#f1f0e9}
+.tile{width:100%;aspect-ratio:1.5;background-repeat:no-repeat}
+.modelthumbs{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.entry.illustrated{grid-template-columns:21px minmax(0,1fr) auto;align-items:start}
+.modelthumbs button,.modelcard{padding:0;overflow:hidden;border:1px solid #e9e7dc;background:#f5f1e7;position:relative}
+.modelthumbs button{width:130px}
+.modelthumbs img,.modelcard img{display:block;width:100%;height:auto;aspect-ratio:1.6;object-fit:cover}
+.modelthumbs span,.modelcard span{position:absolute;top:4px;left:4px;font-size:11px;background:#2a4c49e0;color:white;padding:2px 5px;border-radius:4px}
+.modelthumbs button:hover,.modelcard:hover{border-color:#889887}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:16px}
+.modelcard{display:flex;flex-direction:column;background:var(--white);text-align:left}
+.modelcard strong{display:block;font-weight:500;line-height:1.65;padding:9px 12px;width:100%;margin:auto 0}
+#screen.model{aspect-ratio:1.6}
+#screen.model img{object-fit:contain}
+#viewer:has(.model){max-width:min(94vw,1060px,124vh)}
+#viewer .row h2{font-size:clamp(16px,2.2vw,23px)}
+#close{flex-shrink:0}
+@media(min-width:901px){aside{max-height:calc(100dvh - 102px);overflow:auto;scrollbar-width:thin}}
+@media(max-width:1080px){.modelthumbs button{width:112px}}
+figcaption{font-size:13px;color:#495750;padding:4px 9px}
+dialog{background:var(--white);border:0;border-radius:14px;padding:20px;color:var(--ink);max-width:min(94vw,520px);width:100%;max-height:95dvh}
+dialog::backdrop{background:#132420b3}
+dialog h2{margin-right:auto}
+dialog label{display:block;font-size:14px;margin:15px 0 4px}
+dialog .row{justify-content:flex-end}
+dialog form .row{margin-top:20px}
+#viewer{max-width:min(94vw,1280px,144vh)}
+#screen{position:relative;margin-top:13px;overflow:hidden;aspect-ratio:1500/844;--cut:47%;border-radius:6px;background:#243832}
+#screen img{position:absolute;display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+#past{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#screen i{position:absolute;top:0;bottom:0;left:var(--cut);width:2px;background:white;box-shadow:0 0 4px #0005}
+#screen i:after{content:"↔";position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:white;display:grid;place-items:center;font:21px Arial}
+#screen input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+#screen:focus-within{outline:2px solid #bd6b3e}
+#screen span{position:absolute;top:12px;left:12px;padding:4px 10px;font-size:12px;background:#132820cf;color:white;border-radius:5px}
+#screen span+span{left:auto;right:12px}
+#screen.single :is(span,i,input,#past){display:none}
+#picnote{font-size:14px;color:var(--muted);margin-top:9px}
+#pager{display:flex;gap:5px;flex-wrap:wrap;margin-top:9px}
+#pager .current{background:var(--green);color:white}
+#pager button{font-size:13px;padding:5px 9px}
+.empty{padding:50px 20px;text-align:center;color:var(--muted)}
+#storage{font-size:12px;color:var(--muted)}
+#notice{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#17392f;color:white;max-width:90vw;padding:10px 18px;border-radius:7px;z-index:10}
+[hidden]{display:none!important}
+@media(max-width:900px){
+ .wrap{width:94%}.hero{grid-template-columns:1fr 1fr;gap:22px}.stats span{font-size:11px}
+ .content{grid-template-columns:minmax(0,1fr);gap:15px;padding-top:14px}aside{position:static}nav{display:flex;overflow-x:auto;gap:6px;padding:2px 0 7px}
+ nav button{white-space:nowrap;border:1px solid var(--rule);padding:8px 11px;gap:6px}nav button[data-cat=ideas]{margin-top:0}nav small,.aside-note{display:none}
+}
+@media(max-width:680px){
+ body{font-size:14px}.wrap{width:92%}.hero{grid-template-columns:1fr;gap:18px;padding:22px 0 15px}.hero h1{margin:6px 0 10px}.cover{height:184px}
+ .top .wrap{min-height:60px;gap:4px}.version,.top #look,.kicker,.thumb{display:none}.brand{font-size:17px;gap:6px;letter-spacing:1px}.seal{height:28px;width:28px;font-size:19px}
+ .top button{padding:8px;font-size:12px}#count{font-size:11px;padding:2px 5px;margin-left:0}.stats{margin-top:12px;padding-top:12px}.stats b{font-size:21px}
+ .controls{gap:6px}.search{flex-basis:100%}.controls select,.controls button{height:39px;flex:auto}.entry{padding:13px 12px;gap:7px}.title label{font-size:15px}
+ .lead{padding:15px 14px}h2{font-size:20px}.grid{grid-template-columns:repeat(2,1fr);gap:6px}.memo{grid-template-columns:1fr}.memo select{width:108px}
+ .entry.illustrated{grid-template-columns:21px minmax(0,1fr)}.modelthumbs{grid-column:2;justify-content:flex-start}
+ .modelthumbs button{width:calc(50% - 4px)}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px}.modelcard strong{font-size:12px;padding:7px}
+ dialog{padding:13px}#screen i:after{width:28px;height:28px}.cover div{padding:25px 11px 10px}.cover div span{font-size:12px}#summary{flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<div class="brand"><span class="seal">泉</span>网上泉州<span class="version">V 0.4</span></div>
+<button id="look">实机对比</button><button id="mine">已选 <span id="count">0</span></button><button id="save" class="primary">导出补充单</button>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<div><div class="kicker">城市场景档案</div><h1>街景设计清单</h1>
+<p class="intro">按类别查看建筑、绿化和街道设施。勾选想改的项目，写下具体位置和想法，也可以直接<a href="#ideas" id="suggest">查看补充建议</a>。</p>
+<div class="stats" id="stats"></div></div>
+<button class="cover" id="cover" aria-label="查看八组实机对比图"><img src="tests/design/after/garden.png" alt="西街街树、花池和骑楼"><div><strong>西街 · 临街树池与花台</strong><span>查看 8 组实机对比 ↗</span></div></button>
+</div>
+<div class="content" id="inventory">
+<aside><nav id="menu" aria-label="清单分类"></nav>
+<div class="aside-note">通用设计在使用同一套规则的区域联动。局部设计只在指定地点使用。样板指西街 100 米样板版的专门设计。<br><a href="街景设计清单.md">文字清单</a><a href="../网上泉州·逐街漫游.html">进入漫游 ↗</a><br><span id="storage">选择和备注保存在当前浏览器里。</span></div></aside>
+<div>
+<div class="controls">
+<div class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="10" cy="10" r="7.5"/><path d="m15.6 15.6 6 6"/></svg>
+<input type="search" id="query" aria-label="搜索整个清单" placeholder="搜索整个清单，如榕树、阳台、N06"></div>
+<select id="scope" aria-label="按适用范围筛选"><option value="">全部范围</option><option>通用</option><option>局部</option><option>样板</option><option value="本轮">本轮升级</option><option value="待补">建议补充</option></select>
+<button class="outline" id="new">＋ 自己补充</button>
+</div>
+<div id="summary"></div>
+<div id="items"></div>
+<details class="desc"><summary>统计口径与资料说明</summary><p id="sources"></p><p>场景资料来自本项目的地图、模型与街道配置。地图数据 © OpenStreetMap contributors · ODbL 1.0。街景中含推断的店名、立面和植物搭配。</p></details>
+</div></div>
+</main>
+<dialog id="viewer">
+<div class="row"><h2 id="picname"></h2><button id="close" class="outline">关闭</button></div>
+<div id="screen"><img alt="本轮效果" id="now"><img alt="原有效果" id="past"><span>改造前</span><span>改造后</span><i></i><input type="range" min="0" max="100" value="47" id="split" aria-label="左右拖动对比同一机位"></div>
+<p id="picnote"></p><div id="pager"></div>
+</dialog>
+<dialog id="editor">
+<h2>补充一项设计</h2><form id="custom">
+<label for="topic">所属类别</label><select id="topic"></select>
+<label for="label">想增加什么</label><input id="label" required maxlength="80" autocomplete="off" placeholder="例如，西街巷口的修车摊">
+<label for="note">位置与细节</label><textarea rows="4" id="note" maxlength="1200" placeholder="位置、外观、数量或参考街道"></textarea>
+<div class="row"><button type="button" id="cancel">取消</button><button class="primary" type="submit">加入补充单</button></div></form>
+</dialog>
+<div role="status" id="notice" hidden></div>
+<script>
+const data=/*DATA*/
+/*APP*/
+</script>
+</body>
+</html>

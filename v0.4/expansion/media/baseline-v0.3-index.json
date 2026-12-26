@@ -1,0 +1,791 @@
+{
+  "schema_version": 1,
+  "agent_reach_version": "1.6.1",
+  "media_policy": {
+    "video_or_audio_files_saved": false,
+    "audio_playlist_requested": false,
+    "audio_decoded": false,
+    "third_party_frames_packaged": false,
+    "access_or_display_restrictions_bypassed": false
+  },
+  "channel_checks": [
+    {
+      "platform": "bilibili",
+      "state": "partially_ready",
+      "backend": "bili-cli 0.6.2 in private project-local Agent Reach home",
+      "verified_actions": [
+        "search",
+        "read",
+        "hot"
+      ],
+      "blocked_action": "subtitle returned NEED_LOGIN",
+      "login_attempted": false,
+      "note": "Public search, metadata, and hot list work. Subtitle was not retried and no login was attempted."
+    },
+    {
+      "platform": "youtube",
+      "state": "search_unverified_for_this_task",
+      "backend": "yt-dlp",
+      "health_check": "read, search, and subtitle passed the Agent Reach check",
+      "actual_search": "TIMEOUT on the attempted query",
+      "player_access": "origin access was declined by the browser gate; no alternate route was used",
+      "usable_items": 0
+    },
+    {
+      "platform": "xiaohongshu",
+      "state": "public_web_only",
+      "backend": "public-web/exa",
+      "verified_actions": [
+        "search"
+      ],
+      "usable_items": 0,
+      "note": "Two public-web searches returned irrelevant material. Search completeness was not verified and no note was used as visual evidence."
+    },
+    {
+      "platform": "cctv",
+      "state": "public_player_frames_sampled",
+      "backend": "CCTV public HLS video playlist",
+      "note": "The CCTV metadata marked the selected videos public and unprotected. Only the video playlist was used. Still frames were decoded in memory at 480x270 and discarded after inspection."
+    }
+  ],
+  "coverage_by_group": {
+    "fz": "Xunpu shell-house frames and a low-confidence Huaqiao University campus aerial. The campus footage does not identify which Huaqiao campus. Other Fengze streets remain unverified.",
+    "lc": "West Street timecoded frames. Zhongshan Road and Jiangnan still have no location-specific frame verified in this media index.",
+    "jn": "Wudian City timecoded frames and two Chen Dai shoe-industry interior previews. No factory exterior or Chen Dai street geometry is established.",
+    "js": "Anhai bridge-detail frames, two Shenhu Bay / port previews, and three Tangdong village previews. Exact harbor layout and village-wide geometry remain unverified."
+  },
+  "items": [
+    {
+      "id": "cctv-xunpu-20250414",
+      "groups": [
+        "fz"
+      ],
+      "districts": [
+        "丰泽区"
+      ],
+      "towns": [
+        "东海街道（蟳埔村）"
+      ],
+      "platform": "CCTV",
+      "video_id": "VIDESVDCOBHDZDazQGIhwPXE250414",
+      "player_pid": "1266f9d6fed2468b92baf192cd736753",
+      "title": "《地理·中国》 20250414 探访神奇古厝2",
+      "author": "央视网",
+      "duration_seconds": 1720,
+      "resolution": [
+        480,
+        270
+      ],
+      "visual_status": "sampled_timecoded_frames",
+      "sources": [
+        {
+          "url": "https://tv.cctv.com/2025/04/14/VIDESVDCOBHDZDazQGIhwPXE250414.shtml",
+          "title": "《地理·中国》 20250414 探访神奇古厝2",
+          "kind": "preview",
+          "time": "04:35.000",
+          "note": "Observed a low exterior wall made of closely packed shell fragments in pale mortar, with a dark red-brown window and door and a light coping line. The sampled frame does not establish total building height or scale."
+        },
+        {
+          "url": "https://tv.cctv.com/2025/04/14/VIDESVDCOBHDZDazQGIhwPXE250414.shtml",
+          "title": "《地理·中国》 20250414 探访神奇古厝2",
+          "kind": "preview",
+          "time": "05:20.000",
+          "note": "Wide waterway or estuary view with a curved waterfront road, moored boats, trees, and distant modern buildings. Use only for broad shoreline context."
+        },
+        {
+          "url": "https://tv.cctv.com/2025/04/14/VIDESVDCOBHDZDazQGIhwPXE250414.shtml",
+          "title": "《地理·中国》 20250414 探访神奇古厝2",
+          "kind": "preview",
+          "time": "14:55.000",
+          "note": "A yard with stacks of timber and low gabled buildings. This is within the chapter about traditional shell-lime wall work and may show repair activity, so it is not treated as a typical completed frontage."
+        },
+        {
+          "url": "https://tv.cctv.com/2025/04/14/VIDESVDCOBHDZDazQGIhwPXE250414.shtml",
+          "title": "《地理·中国》 20250414 探访神奇古厝2",
+          "kind": "preview",
+          "time": "16:40.000",
+          "note": "Close view of shell fragments embedded in a pale binder. Useful for surface texture only."
+        },
+        {
+          "url": "https://tv.cctv.com/2025/04/14/VIDESVDCOBHDZDazQGIhwPXE250414.shtml",
+          "title": "《地理·中国》 20250414 探访神奇古厝2",
+          "kind": "preview",
+          "time": "25:50.000",
+          "note": "Low-tide mudflat with scattered pools and exposed ground. No building is visible in this sampled frame."
+        }
+      ],
+      "parameter_suggestions": [
+        {
+          "topic": "蚝壳厝墙面",
+          "suggestion": "Use a gray-cream shell aggregate surface with tightly repeated shell fragments and pale binder. Keep the red-brown openings and pale coping as restrained accents.",
+          "confidence": "qualitative",
+          "basis_times": [
+            "04:35.000",
+            "16:40.000"
+          ],
+          "limits": "No measured dimensions, exact wall thickness, complete elevation, or parcel coordinates are visible."
+        },
+        {
+          "topic": "东海滨水背景",
+          "suggestion": "Represent a broad tidal water edge, curving shore access, small boats, vegetation, and distant urban massing only where the base map supports them.",
+          "confidence": "low",
+          "basis_times": [
+            "05:20.000",
+            "25:50.000"
+          ],
+          "limits": "The frames do not identify the exact camera position or shoreline dimensions."
+        }
+      ]
+    },
+    {
+      "id": "cctv-west-street-20190328",
+      "groups": [
+        "lc"
+      ],
+      "districts": [
+        "鲤城区"
+      ],
+      "towns": [
+        "开元街道（泉州西街）"
+      ],
+      "platform": "CCTV",
+      "video_id": "VIDEBkBNq9MFrZ1MDEHrWlL7190328",
+      "player_pid": "0c4567a2dc1947c7a120f5befd7f488a",
+      "title": "《记住乡愁》 第五季 20190328 第五十八集 泉州西街——海丝起点 闽南古韵",
+      "author": "央视网",
+      "duration_seconds": 1798,
+      "resolution": [
+        480,
+        270
+      ],
+      "visual_status": "sampled_timecoded_frames",
+      "sources": [
+        {
+          "url": "https://tv.cctv.com/2019/03/28/VIDEBkBNq9MFrZ1MDEHrWlL7190328.shtml",
+          "title": "《记住乡愁》 第五季 20190328 第五十八集 泉州西街——海丝起点 闽南古韵",
+          "kind": "preview",
+          "time": "02:12.000",
+          "note": "Elevated view down a long street axis, with continuous red-tile roofs and low-rise blocks on both sides, trees, and distant pagodas. No street width was measured."
+        },
+        {
+          "url": "https://tv.cctv.com/2019/03/28/VIDEBkBNq9MFrZ1MDEHrWlL7190328.shtml",
+          "title": "《记住乡愁》 第五季 20190328 第五十八集 泉州西街——海丝起点 闽南古韵",
+          "kind": "preview",
+          "time": "02:49.000",
+          "note": "The white clock tower is visible in the foreground with red-tile roofs and pagodas farther along the street. This is a useful orientation relationship, not a survey bearing."
+        },
+        {
+          "url": "https://tv.cctv.com/2019/03/28/VIDEBkBNq9MFrZ1MDEHrWlL7190328.shtml",
+          "title": "《记住乡愁》 第五季 20190328 第五十八集 泉州西街——海丝起点 闽南古韵",
+          "kind": "preview",
+          "time": "03:11.000",
+          "note": "Street-level view of a continuous two-level frontage, repeated vertical openings, red and pale wall areas, shop entries, and pedestrians. The sampled clip title anchors this to West Street, but individual shop lots are not identifiable."
+        }
+      ],
+      "parameter_suggestions": [
+        {
+          "topic": "西街沿线体量关系",
+          "suggestion": "Maintain a low-rise continuous frontage with red-tile roofs, repeated narrow bays, ground-level shop access, and occasional taller landmark massing. Keep the clock tower and pagodas as distinct orientation anchors.",
+          "confidence": "qualitative",
+          "basis_times": [
+            "02:12.000",
+            "02:49.000",
+            "03:11.000"
+          ],
+          "limits": "The low-resolution television frames provide no dependable parcel widths, floor heights, or exact azimuth."
+        }
+      ]
+    },
+    {
+      "id": "cctv-wudian-city-20190301",
+      "groups": [
+        "jn"
+      ],
+      "districts": [
+        "晋江市"
+      ],
+      "towns": [
+        "梅岭街道（五店市）"
+      ],
+      "platform": "CCTV",
+      "video_id": "VIDEu241oaSGgiS6OD0eLnsb190301",
+      "player_pid": "8284b37c3b4e46a5bcca943f1ba1fff2",
+      "title": "《记住乡愁》 第五季 20190301 第四十一集 晋江五店市——红砖古厝 贤为尊",
+      "author": "央视网",
+      "duration_seconds": 1798,
+      "resolution": [
+        480,
+        270
+      ],
+      "visual_status": "sampled_timecoded_frames",
+      "sources": [
+        {
+          "url": "https://tv.cctv.com/2019/03/01/VIDEu241oaSGgiS6OD0eLnsb190301.shtml",
+          "title": "《记住乡愁》 第五季 20190301 第四十一集 晋江五店市——红砖古厝 贤为尊",
+          "kind": "preview",
+          "time": "07:30.000",
+          "note": "Courtyard entrance with a deep shaded doorway, repeated columns, red vertical panels, planters, and a low paved forecourt. A human figure feature is visible in the foreground."
+        },
+        {
+          "url": "https://tv.cctv.com/2019/03/01/VIDEu241oaSGgiS6OD0eLnsb190301.shtml",
+          "title": "《记住乡愁》 第五季 20190301 第四十一集 晋江五店市——红砖古厝 贤为尊",
+          "kind": "preview",
+          "time": "17:10.000",
+          "note": "Close view of a carved wooden screen with dense floral and animal motifs. Useful for detail language only, with no scale."
+        },
+        {
+          "url": "https://tv.cctv.com/2019/03/01/VIDEu241oaSGgiS6OD0eLnsb190301.shtml",
+          "title": "《记住乡愁》 第五季 20190301 第四十一集 晋江五店市——红砖古厝 贤为尊",
+          "kind": "preview",
+          "time": "18:40.000",
+          "note": "Pedestrian street with a low traditional building and red tile roof, shaded tree row, and taller modern buildings behind. The frame shows the old-to-new skyline contrast."
+        }
+      ],
+      "parameter_suggestions": [
+        {
+          "topic": "五店市街巷",
+          "suggestion": "Use low-rise traditional frontage, red tile, deep shade at entrances, visible columns or timber details, paved pedestrian space, and tree canopy. Keep modern towers as distant context rather than part of the historic block.",
+          "confidence": "qualitative",
+          "basis_times": [
+            "07:30.000",
+            "18:40.000"
+          ],
+          "limits": "The selected frames do not establish facade dimensions, plot boundaries, current shop use, or precise camera orientation."
+        }
+      ],
+      "place_ids": [
+        "jn-wudian"
+      ],
+      "place_mapping_confidence": "high"
+    },
+    {
+      "id": "cctv-anhai-20170110",
+      "groups": [
+        "js"
+      ],
+      "districts": [
+        "晋江市"
+      ],
+      "towns": [
+        "安海镇"
+      ],
+      "platform": "CCTV",
+      "video_id": "VIDEoL0ypOIqeEzzZDwxMr88170110",
+      "player_pid": "65f059da3438449fab1d89755f93f19c",
+      "title": "《记住乡愁 第三季》 20170110 第六集 安海镇——闽南侨乡 善行天下",
+      "author": "央视网",
+      "duration_seconds": 1799,
+      "resolution": [
+        480,
+        270
+      ],
+      "visual_status": "sampled_timecoded_frames",
+      "sources": [
+        {
+          "url": "https://tv.cctv.com/2017/01/10/VIDEoL0ypOIqeEzzZDwxMr88170110.shtml",
+          "title": "《记住乡愁 第三季》 20170110 第六集 安海镇——闽南侨乡 善行天下",
+          "kind": "preview",
+          "time": "10:00.000",
+          "note": "Close view of a rough pale-gray stone bridge edge above water. The onscreen caption refers to continuing the Anping Bridge construction. The whole bridge span is not visible."
+        },
+        {
+          "url": "https://tv.cctv.com/2017/01/10/VIDEoL0ypOIqeEzzZDwxMr88170110.shtml",
+          "title": "《记住乡愁 第三季》 20170110 第六集 安海镇——闽南侨乡 善行天下",
+          "kind": "preview",
+          "time": "29:10.000",
+          "note": "Water, a small boat, and a low shoreline in warm evening light. No bridge structure is visible in this sample."
+        }
+      ],
+      "parameter_suggestions": [
+        {
+          "topic": "安平桥石材细部",
+          "suggestion": "Use rough light-gray stone block texture only as a material reference. Do not infer bridge width, pier spacing, or overall span from the close-up.",
+          "confidence": "low",
+          "basis_times": [
+            "10:00.000"
+          ],
+          "limits": "Only a close view was inspected. A map or wider camera view is required for bridge geometry."
+        }
+      ]
+    },
+    {
+      "id": "bili-route-donghong-to-foreign-language-school",
+      "groups": [
+        "fz",
+        "lc"
+      ],
+      "districts": [
+        "丰泽区",
+        "鲤城区"
+      ],
+      "towns": [
+        "东海街道",
+        "泉秀街道",
+        "开元街道"
+      ],
+      "platform": "Bilibili",
+      "video_id": "BV1TCC9zRE3u",
+      "title": "【泉州公交·新人作】泉州公交1路（东宏路公交首末站→泉州外国语学校）全程pov",
+      "author": "京局杭方",
+      "duration_seconds": 945,
+      "visual_status": "metadata_only",
+      "sources": [
+        {
+          "url": "https://www.bilibili.com/video/BV1TCC9zRE3u",
+          "title": "【泉州公交·新人作】泉州公交1路（东宏路公交首末站→泉州外国语学校）全程pov",
+          "kind": "lead",
+          "time": null,
+          "note": "Agent Reach read returned a stop list from Donghong Road bus terminal through Donghai, Quanzhou Xiu, Donghu, and the old city to Quanzhou Foreign Language School. Route and footage time alignment were not visually verified."
+        }
+      ],
+      "parameter_suggestions": []
+    },
+    {
+      "id": "bili-fudong-road-east-sea-extension",
+      "groups": [
+        "fz"
+      ],
+      "districts": [
+        "丰泽区"
+      ],
+      "towns": [
+        "东海街道"
+      ],
+      "platform": "Bilibili",
+      "video_id": "BV1ysUQzoEpU",
+      "title": "府东路北延伸南段通车 往返东海再添快捷通道",
+      "author": "柒巴士sevenbus",
+      "duration_seconds": 114,
+      "visual_status": "metadata_only",
+      "sources": [
+        {
+          "url": "https://www.bilibili.com/video/BV1ysUQzoEpU",
+          "title": "府东路北延伸南段通车 往返东海再添快捷通道",
+          "kind": "lead",
+          "time": null,
+          "note": "Agent Reach read returned a QZTV news credit and the road-opening topic. The road alignment and frames were not inspected."
+        }
+      ],
+      "parameter_suggestions": []
+    },
+    {
+      "id": "bili-chendai-andou-village",
+      "groups": [
+        "jn"
+      ],
+      "districts": [
+        "晋江市"
+      ],
+      "towns": [
+        "陈埭镇"
+      ],
+      "platform": "Bilibili",
+      "video_id": "BV1dYagzpEJ7",
+      "title": "逛晋江市陈埭镇岸兜村 散装的搭配 吐槽两句",
+      "author": "周队长-",
+      "duration_seconds": 1591,
+      "visual_status": "metadata_only",
+      "sources": [
+        {
+          "url": "https://www.bilibili.com/video/BV1dYagzpEJ7",
+          "title": "逛晋江市陈埭镇岸兜村 散装的搭配 吐槽两句",
+          "kind": "lead",
+          "time": null,
+          "note": "Search title names Andou Village in Chendai. Read returned no description, so the clip's actual street content and timestamps remain unverified."
+        }
+      ],
+      "parameter_suggestions": []
+    },
+    {
+      "id": "bili-licheng-zhongshan-cultural-tourism",
+      "groups": [
+        "lc"
+      ],
+      "districts": [
+        "鲤城区"
+      ],
+      "towns": [
+        "鲤中街道（中山路）"
+      ],
+      "platform": "Bilibili",
+      "video_id": "BV18T411r7cH",
+      "title": "百年泉州中山路，最爱不过这里的烟火",
+      "author": "海丝泉州文旅之声",
+      "duration_seconds": 204,
+      "visual_status": "metadata_only",
+      "sources": [
+        {
+          "url": "https://www.bilibili.com/video/BV18T411r7cH",
+          "title": "百年泉州中山路，最爱不过这里的烟火",
+          "kind": "lead",
+          "time": null,
+          "note": "Metadata and title only. No timecoded image was inspected, so no facade parameter is assigned."
+        }
+      ],
+      "parameter_suggestions": []
+    },
+    {
+      "id": "bili-licheng-zhongshan-walk-ride",
+      "groups": [
+        "lc"
+      ],
+      "districts": [
+        "鲤城区"
+      ],
+      "towns": [
+        "鲤中街道（中山路）"
+      ],
+      "platform": "Bilibili",
+      "video_id": "BV1HK4y1d7bW",
+      "title": "漫步 骑行｜泉州 中山路｜春季 晴天 日落后",
+      "author": "保温摩托MuffMoto",
+      "duration_seconds": 410,
+      "visual_status": "metadata_only",
+      "sources": [
+        {
+          "url": "https://www.bilibili.com/video/BV1HK4y1d7bW",
+          "title": "漫步 骑行｜泉州 中山路｜春季 晴天 日落后",
+          "kind": "lead",
+          "time": null,
+          "note": "Search title suggests a walking and cycling viewpoint. The season and lighting are title text only and were not confirmed from frames."
+        }
+      ],
+      "parameter_suggestions": []
+    },
+    {
+      "id": "bili-wudian-walk",
+      "groups": [
+        "jn"
+      ],
+      "districts": [
+        "晋江市"
+      ],
+      "towns": [
+        "梅岭街道（五店市）"
+      ],
+      "platform": "Bilibili",
+      "video_id": "BV1Bq4y1j7Qt",
+      "title": "漫步｜泉州 晋江 五店市｜夏季 阴天 早晨",
+      "author": "保温摩托MuffMoto",
+      "duration_seconds": 367,
+      "visual_status": "metadata_only",
+      "sources": [
+        {
+          "url": "https://www.bilibili.com/video/BV1Bq4y1j7Qt",
+          "title": "漫步｜泉州 晋江 五店市｜夏季 阴天 早晨",
+          "kind": "lead",
+          "time": null,
+          "note": "Agent Reach read confirmed the title, uploader, and duration only. No scene or camera direction was inferred from the title."
+        }
+      ],
+      "parameter_suggestions": [],
+      "place_ids": [
+        "jn-wudian"
+      ],
+      "place_mapping_confidence": "high"
+    },
+    {
+      "id": "bili-neikeng-evening-street",
+      "groups": [
+        "js"
+      ],
+      "districts": [
+        "晋江市"
+      ],
+      "towns": [
+        "内坑镇"
+      ],
+      "platform": "Bilibili",
+      "video_id": "BV16cx4zoEHX",
+      "title": "傍晚实拍晋江市内坑镇街景",
+      "author": "周队长-",
+      "duration_seconds": 1055,
+      "visual_status": "metadata_only",
+      "sources": [
+        {
+          "url": "https://www.bilibili.com/video/BV16cx4zoEHX",
+          "title": "傍晚实拍晋江市内坑镇街景",
+          "kind": "lead",
+          "time": null,
+          "note": "Search and read returned the title and duration only. Actual streetscape and timecodes remain unverified."
+        }
+      ],
+      "parameter_suggestions": []
+    },
+    {
+      "id": "cctv-shenhu-bay-20130604",
+      "groups": [
+        "js"
+      ],
+      "place_ids": [
+        "js-shenhu-port"
+      ],
+      "place_mapping_confidence": "medium",
+      "districts": [
+        "晋江市"
+      ],
+      "towns": [
+        "深沪镇"
+      ],
+      "platform": "CCTV",
+      "video_id": "VIDE1370365197402724",
+      "player_pid": "f88516e4debb4434a06d91620c4c6095",
+      "title": "《地理中国》 20130604 海洋奥秘•水下奇观",
+      "author": "央视网",
+      "duration_seconds": 1523,
+      "resolution": [
+        480,
+        270
+      ],
+      "visual_status": "sampled_timecoded_frames",
+      "sources": [
+        {
+          "url": "https://tv.cctv.com/2013/06/05/VIDE1370365197402724.shtml",
+          "title": "《地理中国》 20130604 海洋奥秘•水下奇观",
+          "kind": "preview",
+          "time": "04:00.000",
+          "note": "蓝灰色海面和深色近岸水纹延伸至远处低平天际线，低光画面中可见零散岸上灯点。央视节目简介明确将专题地点称为晋江市深沪湾，但该帧没有地名标牌，只支持湾岸背景关系。"
+        },
+        {
+          "url": "https://tv.cctv.com/2013/06/05/VIDE1370365197402724.shtml",
+          "title": "《地理中国》 20130604 海洋奥秘•水下奇观",
+          "kind": "preview",
+          "time": "16:00.000",
+          "note": "可见近岸湿滩、浅水和一艘小型木质渔船，画面右侧有人在滩边活动。节目简介指向深沪湾，单帧不能定位具体岸段或推算滩宽。"
+        }
+      ],
+      "parameter_suggestions": [
+        {
+          "topic": "深沪湾岸线背景",
+          "suggestion": "以低平海岸、近岸浅水和深蓝灰外海作为远景层次。可加入小型渔船作比例参照，但不要把这两帧扩展成特定港池或固定岸线平面。",
+          "confidence": "low",
+          "basis_times": [
+            "04:00.000",
+            "16:00.000"
+          ],
+          "limits": "预览分辨率为480×270，拍摄岸段、潮位、滩宽、船长和镜头方向均不可测。"
+        }
+      ]
+    },
+    {
+      "id": "cctv-shenhu-port-20260513",
+      "groups": [
+        "js"
+      ],
+      "place_ids": [
+        "js-shenhu-port"
+      ],
+      "place_mapping_confidence": "medium",
+      "districts": [
+        "晋江市"
+      ],
+      "towns": [
+        "深沪镇"
+      ],
+      "platform": "CCTV",
+      "video_id": "VIDE5aPAZPRhGr4mLkFLjRla260513",
+      "player_pid": "0f89a071321c4a458a2e4fe38d0efd69",
+      "title": "《地理·中国》 20260513 探寻家常“海味”3",
+      "author": "央视网",
+      "duration_seconds": 1698.84,
+      "resolution": [
+        480,
+        270
+      ],
+      "visual_status": "sampled_timecoded_frames",
+      "sources": [
+        {
+          "url": "https://tv.cctv.com/2026/05/13/VIDE5aPAZPRhGr4mLkFLjRla260513.shtml",
+          "title": "《地理·中国》 20260513 探寻家常“海味”3",
+          "kind": "preview",
+          "time": "10:20.000",
+          "note": "深沪相关专题中可见蓝色船身和其上方横向架杆。该画面只支持船舶局部的颜色与构件关系，没有码头全景或船体尺度。"
+        },
+        {
+          "url": "https://tv.cctv.com/2026/05/13/VIDE5aPAZPRhGr4mLkFLjRla260513.shtml",
+          "title": "《地理·中国》 20260513 探寻家常“海味”3",
+          "kind": "preview",
+          "time": "10:55.000",
+          "note": "高空斜视的长直块石防波堤，浅灰色铺装，内侧成排泊船，堤头有小红屋顶构筑物，岸上为密集楼群。属于深沪相关专题，单帧无法锁定具体泊位或确认所有可见船只的归属。"
+        }
+      ],
+      "parameter_suggestions": [
+        {
+          "topic": "深沪港防波堤与泊船关系",
+          "suggestion": "可在已由底图确认的岸线位置表现长直块石防波堤、浅灰堤顶铺装、内侧成排泊船及堤头小型红顶构筑物，岸后以密集低中层楼群作背景。蓝船身与横向架杆可作近景船只构件参考。",
+          "confidence": "qualitative",
+          "basis_times": [
+            "10:20.000",
+            "10:55.000"
+          ],
+          "limits": "节目属于深沪相关专题但单帧未锁定具体泊位。没有可信长度标尺、堤宽、船间距、楼高、拍摄方位或潮位数据，不据画面估算港池整体尺寸。"
+        }
+      ]
+    },
+    {
+      "id": "cctv-chendai-shoe-industry-20230729",
+      "groups": [
+        "jn"
+      ],
+      "place_ids": [
+        "jn-chendai"
+      ],
+      "place_mapping_confidence": "medium",
+      "districts": [
+        "晋江市"
+      ],
+      "towns": [
+        "陈埭镇"
+      ],
+      "platform": "CCTV",
+      "video_id": "VIDEZs8iZ1cLfXuFow29CIHY230729",
+      "player_pid": "2a42cd3df6084f17a5b3c102745cae98",
+      "title": "《新闻调查》 20230729 晋江鞋业破局",
+      "author": "央视网",
+      "duration_seconds": 2354,
+      "resolution": [
+        480,
+        270
+      ],
+      "visual_status": "sampled_timecoded_frames",
+      "sources": [
+        {
+          "url": "https://tv.cctv.com/2023/07/29/VIDEZs8iZ1cLfXuFow29CIHY230729.shtml",
+          "title": "《新闻调查》 20230729 晋江鞋业破局",
+          "kind": "preview",
+          "time": "15:00.000",
+          "note": "室内采访画面，人物后方可见多层鞋品或鞋材货架。该时点没有清晰的鞋类产品近景，也没有外部街道或厂房外立面。"
+        },
+        {
+          "url": "https://tv.cctv.com/2023/07/29/VIDEZs8iZ1cLfXuFow29CIHY230729.shtml",
+          "title": "《新闻调查》 20230729 晋江鞋业破局",
+          "kind": "preview",
+          "time": "18:00.000",
+          "note": "手持浅灰白运动鞋近景，鞋面和鞋底可见淡青蓝色部件。可读出产品展示语境，未显示厂房外墙或街道尺度。"
+        }
+      ],
+      "parameter_suggestions": [
+        {
+          "topic": "鞋业作业与陈列细节",
+          "suggestion": "近景道具可采用多层鞋品或鞋材货架，配浅灰白鞋体和淡青蓝部件。将这些元素限制在室内陈列或作业层，不据此增加厂房层数或地块宽度。",
+          "confidence": "qualitative",
+          "basis_times": [
+            "15:00.000",
+            "18:00.000"
+          ],
+          "limits": "央视节目简介确认涉及陈埭鞋业。15:00只见采访人和背景货架，18:00才见白色浅青鞋的近景。两帧均不支持具体企业、外立面、厂房高度、道路尺度或厂区坐标。"
+        }
+      ]
+    },
+    {
+      "id": "cctv-tangdong-village-20160502",
+      "groups": [
+        "js"
+      ],
+      "place_ids": [
+        "js-jingjing-tangdong"
+      ],
+      "place_mapping_confidence": "medium",
+      "districts": [
+        "晋江市"
+      ],
+      "towns": [
+        "金井镇塘东村"
+      ],
+      "platform": "CCTV",
+      "video_id": "VIDEJJs5wVwL7AkJXHZGKRDt160503",
+      "player_pid": "d3be14caa86948f2a3b27880a902e5df",
+      "title": "《记住乡愁第二季》 20160502 第二十七集 塘东村——忠义传家",
+      "author": "央视网",
+      "duration_seconds": 1797,
+      "resolution": [
+        480,
+        270
+      ],
+      "visual_status": "sampled_timecoded_frames",
+      "sources": [
+        {
+          "url": "https://tv.cctv.com/2016/05/03/VIDEJJs5wVwL7AkJXHZGKRDt160503.shtml",
+          "title": "《记住乡愁第二季》 20160502 第二十七集 塘东村——忠义传家",
+          "kind": "preview",
+          "time": "12:00.000",
+          "note": "一群村民和儿童聚集在浅色铺装的开敞场地，人物可提供低精度人体参照，背景建筑轮廓较少，不能估街道宽度。"
+        },
+        {
+          "url": "https://tv.cctv.com/2016/05/03/VIDEJJs5wVwL7AkJXHZGKRDt160503.shtml",
+          "title": "《记住乡愁第二季》 20160502 第二十七集 塘东村——忠义传家",
+          "kind": "preview",
+          "time": "15:00.000",
+          "note": "人物身后可见不规则块石与红褐色砖石拼接墙面，左侧有深色门洞边缘。成人与墙面的相对位置清楚，但墙体完整宽度和高度未入镜。"
+        },
+        {
+          "url": "https://tv.cctv.com/2016/05/03/VIDEJJs5wVwL7AkJXHZGKRDt160503.shtml",
+          "title": "《记住乡愁第二季》 20160502 第二十七集 塘东村——忠义传家",
+          "kind": "preview",
+          "time": "18:00.000",
+          "note": "有顶通廊内可见浅色墙面、白色方柱和深色顶棚，多名成年人通过。画面只说明通廊形态与人体关系，不能识别它是村中哪一栋建筑。"
+        }
+      ],
+      "parameter_suggestions": [
+        {
+          "topic": "塘东村墙体与通廊",
+          "suggestion": "村落近景可少量使用不规则浅赭、灰褐石块与红褐砖石混砌的墙面，配深色门洞；公共空间参考浅色铺装和白色方柱有顶通廊。保持元素为局部特征，避免外推整片村落统一立面。",
+          "confidence": "low",
+          "basis_times": [
+            "12:00.000",
+            "15:00.000",
+            "18:00.000"
+          ],
+          "limits": "节目题名和简介指向塘东村，取样未建立村内精确机位或街巷连续性。没有可靠墙高、柱距、巷宽、朝向或地块边界数据。"
+        }
+      ]
+    },
+    {
+      "id": "cctv-huaqiao-campus-20201101",
+      "groups": [
+        "fz"
+      ],
+      "place_ids": [
+        "fz-huada"
+      ],
+      "place_mapping_confidence": "low",
+      "districts": [
+        "丰泽区"
+      ],
+      "towns": [
+        "华大街道（华侨大学校区待确认）"
+      ],
+      "platform": "CCTV",
+      "video_id": "VIDEEO5TuBWeRb79IZ6aerJa201101",
+      "player_pid": "5f744019fa714822be590e0611d8f0a6",
+      "title": "[新闻直播间]华侨大学建校60周年 1960年创办 60年培养20万名海内外校友",
+      "author": "央视网",
+      "duration_seconds": 46.4,
+      "resolution": [
+        480,
+        270
+      ],
+      "visual_status": "sampled_timecoded_frames",
+      "sources": [
+        {
+          "url": "https://tv.cctv.com/2020/11/01/VIDEEO5TuBWeRb79IZ6aerJa201101.shtml",
+          "title": "[新闻直播间]华侨大学建校60周年 1960年创办 60年培养20万名海内外校友",
+          "kind": "preview",
+          "time": "00:45.000",
+          "note": "航拍可见成组浅灰白中低层教学楼，局部有淡粉色竖向楼梯或核心筒，楼间绿化带和运动场构成校园空间，远处另有高层城市建筑。官方条目确认华侨大学主题，但没有说明画面取自泉州校区还是另一校区，因此只作低置信度校园类型参考。"
+        }
+      ],
+      "parameter_suggestions": [
+        {
+          "topic": "华侨大学校园体量关系",
+          "suggestion": "若与泉州校区的独立资料相符，可参考多栋规整矩形教学楼、浅色外墙、淡粉色竖向构件、建筑之间的绿化步道及成片运动场。先只表达校园组团层次，不照搬单体尺寸或高层背景。",
+          "confidence": "low",
+          "basis_times": [
+            "00:45.000"
+          ],
+          "limits": "镜头为高位航拍，缺少地面尺寸参照；该条目未确认所摄校区，不能证明照片中的楼群位于丰泽华大街道。"
+        }
+      ]
+    }
+  ]
+}

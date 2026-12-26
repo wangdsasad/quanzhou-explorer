@@ -1,0 +1,116 @@
+{
+  "total": 3853,
+  "loaded": 2664,
+  "inferredJnLoaded": 61,
+  "loadedPairsIntersecting": 2,
+  "conflicts": [
+    {
+      "first": "fz-r2-b-ed8b3bf487a17ee6",
+      "second": "fz-r2-b-c27abbef75439d19",
+      "sharedBoxM2": 2.513
+    },
+    {
+      "first": "fz-r2-b-588eb01e333f6111",
+      "second": "fz-r2-b-85e826ef34441a6a",
+      "sharedBoxM2": 1.856
+    }
+  ],
+  "removedWithOnlyReflectedNewNeighbour": {
+    "fz": 92,
+    "jn": 59,
+    "lc": 25
+  },
+  "examples": [
+    {
+      "earlier": "fz-r2-b-c6995b8923b29408",
+      "later": "fz-r2-b-eb682d73b4a48792",
+      "distanceM": 6.52,
+      "mirrorOverlapM2": 91.915
+    },
+    {
+      "earlier": "fz-r2-b-9cdc93f3047d2b0e",
+      "later": "fz-r2-b-bbcdae05bf182e7a",
+      "distanceM": 1.806,
+      "mirrorOverlapM2": 6.534
+    },
+    {
+      "earlier": "fz-r2-b-e6d6c5e89f4b2084",
+      "later": "fz-r2-b-66984652c7073cfc",
+      "distanceM": 11.237,
+      "mirrorOverlapM2": 19.836
+    },
+    {
+      "earlier": "fz-r2-b-80dc8224580d0786",
+      "later": "fz-r2-b-1a7d92a1772284aa",
+      "distanceM": 1.045,
+      "mirrorOverlapM2": 0.003
+    },
+    {
+      "earlier": "fz-r2-b-565eb16e59d32916",
+      "later": "fz-r2-b-58ec86f86b6af3f6",
+      "distanceM": 1.286,
+      "mirrorOverlapM2": 0.263
+    },
+    {
+      "earlier": "fz-r2-b-2f45f41d0d5321bd",
+      "later": "fz-r2-b-8aac7150d28380b5",
+      "distanceM": 0.864,
+      "mirrorOverlapM2": 0.121
+    },
+    {
+      "earlier": "fz-r2-b-2fa91f4efe99a5ab",
+      "later": "fz-r2-b-43311985125b98e1",
+      "distanceM": 0.829,
+      "mirrorOverlapM2": 0.151
+    },
+    {
+      "earlier": "fz-r2-b-8165a50a33d308a9",
+      "later": "fz-r2-b-e41c9e240d5977a0",
+      "distanceM": 3.211,
+      "mirrorOverlapM2": 162.963
+    },
+    {
+      "earlier": "fz-r2-b-588eb01e333f6111",
+      "later": "fz-r2-b-a4528a58f3efa6fb",
+      "distanceM": 0.511,
+      "mirrorOverlapM2": 57.334
+    },
+    {
+      "earlier": "fz-r2-b-1a6d31502f4601b1",
+      "later": "fz-r2-b-fecade9cc9195bb2",
+      "distanceM": 11.266,
+      "mirrorOverlapM2": 16.378
+    },
+    {
+      "earlier": "fz-r2-b-36fb07c3e66fef09",
+      "later": "fz-r2-b-b997492bf1902d55",
+      "distanceM": 6.857,
+      "mirrorOverlapM2": 3.155
+    },
+    {
+      "earlier": "fz-r2-b-7f9ef822a2b1c876",
+      "later": "fz-r2-b-7f28f79b8a358229",
+      "distanceM": 3.823,
+      "mirrorOverlapM2": 473.845
+    },
+    {
+      "earlier": "fz-r2-b-9936462718e09fb7",
+      "later": "fz-r2-b-b6b4f7b74f94f016",
+      "distanceM": 4.723,
+      "mirrorOverlapM2": 12.108
+    },
+    {
+      "earlier": "fz-r2-b-3e1aeee0586bbc53",
+      "later": "fz-r2-b-bb51ccf075a1c9ce",
+      "distanceM": 3.115,
+      "mirrorOverlapM2": 93.853
+    },
+    {
+      "earlier": "fz-r2-b-3e1aeee0586bbc53",
+      "later": "fz-r2-b-f8b888647a616103",
+      "distanceM": 2.734,
+      "mirrorOverlapM2": 0.282
+    }
+  ],
+  "method": "取真实底图参数或推估框参数，在 XZ 平面按 Three.js 朝向重画矩形。按场景插入顺序检查加载模型对。镜像命中仅用于排查，旧版房屋仍可能独立构成避让原因。"
+}

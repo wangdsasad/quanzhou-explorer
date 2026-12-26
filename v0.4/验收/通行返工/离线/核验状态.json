@@ -1,0 +1,200 @@
+{
+  "sha": "d849a996d52dd89faf0b5c6975da10c5e16f448050d7ca14ff4a144a6181f353",
+  "baseline": "6219b2d92f6c63e9c050713be9a36c954dcb9198f793e9e5499b1cab03607110",
+  "unresolved": [
+    "base-lot:1542",
+    "base-lot:1543"
+  ],
+  "unresolvedStreets": [],
+  "groups": {
+    "逐街通行": {
+      "passed": true,
+      "info": {
+        "streets": 4979,
+        "baseline": 90,
+        "originalSamples": 1855831,
+        "originalFaults": 163,
+        "originalSegments": 6,
+        "activeSamples": 1856305,
+        "activeFaults": 0,
+        "activeSegments": 0,
+        "denseSamples": 535376,
+        "lost": 0,
+        "shifted": 0,
+        "changed": 7,
+        "originalPass": 84,
+        "reroutedPass": 6,
+        "pending": 0,
+        "newFaults": 0
+      },
+      "issues": [],
+      "errors": []
+    },
+    "全街细查": {
+      "passed": true,
+      "info": {
+        "count": 4979,
+        "probes": 7362591,
+        "bad": 0,
+        "bad90": 0
+      },
+      "issues": [],
+      "errors": []
+    },
+    "楼前接路": {
+      "passed": false,
+      "info": {
+        "parts": 20137,
+        "roads": 13543,
+        "missing": 0,
+        "input": 556,
+        "connected": 554,
+        "links": 554,
+        "checked": 251674,
+        "narrow": 0,
+        "physical": 0,
+        "changes": 7,
+        "tooFar": 0,
+        "offRoad": 0
+      },
+      "issues": [
+        "未满足全部检查 2"
+      ],
+      "errors": []
+    },
+    "全楼复核": {
+      "passed": false,
+      "info": {
+        "buildings": 14846,
+        "pois": 135,
+        "probes": 1305909,
+        "pending": 2,
+        "failedTargets": 2,
+        "routeAbsent": 2,
+        "player": 0,
+        "ground": 0,
+        "wall": 0,
+        "jump": 0,
+        "off": 0
+      },
+      "issues": [
+        "全量复查未通过 2 base-lot:1542,base-lot:1543"
+      ],
+      "errors": []
+    },
+    "图面核对": {
+      "passed": true,
+      "info": {
+        "rings": 20062,
+        "roadIds": 13295,
+        "links": 554,
+        "differentRings": 0,
+        "differentRoads": 0,
+        "pointMismatch": 0,
+        "doorDelta": 0,
+        "strokeGaps": 0,
+        "reviewGaps": 0,
+        "gapMeters": 0,
+        "focused": 646,
+        "inconsistent": 0,
+        "hitMiss": 0
+      },
+      "issues": [],
+      "errors": []
+    },
+    "铺装实物": {
+      "passed": true,
+      "info": {
+        "tested": 1389,
+        "buildings": 471,
+        "streets": 6,
+        "router": 18,
+        "missing": 0,
+        "walkFail": 0,
+        "wall": 0,
+        "buried": 0,
+        "elapsed": 7843
+      },
+      "issues": [],
+      "errors": []
+    },
+    "跨水实机": {
+      "passed": true,
+      "info": {
+        "spans": 32,
+        "ok": 32,
+        "missing": 0,
+        "unlabelled": 0,
+        "fail": 0,
+        "dryBoth": 5,
+        "probes": 4399
+      },
+      "issues": [],
+      "errors": []
+    },
+    "楼街画面": {
+      "passed": true,
+      "info": {
+        "checked": 5,
+        "rayMatch": 12,
+        "rayTotal": 12,
+        "walk": 5.037335870196354,
+        "flight": true
+      },
+      "issues": [],
+      "errors": []
+    },
+    "到街导航": {
+      "passed": true,
+      "info": {
+        "count": 128,
+        "ok": 128,
+        "adjusted": 0,
+        "probes": 3544442,
+        "maxMs": 2450
+      },
+      "issues": [],
+      "errors": []
+    },
+    "到楼导航0-2": {
+      "passed": false,
+      "info": {
+        "count": 278,
+        "ok": 277,
+        "adjusted": 0,
+        "probes": 3286122,
+        "maxMs": 2111
+      },
+      "issues": [
+        "未通过 1 base-lot:1543,无导航按钮,"
+      ],
+      "errors": []
+    },
+    "到楼导航1-2": {
+      "passed": false,
+      "info": {
+        "count": 278,
+        "ok": 277,
+        "adjusted": 0,
+        "probes": 3329117,
+        "maxMs": 2061
+      },
+      "issues": [
+        "未通过 1 base-lot:1542,无导航按钮,"
+      ],
+      "errors": []
+    },
+    "专属导航": {
+      "passed": true,
+      "info": {
+        "count": 135,
+        "ok": 135,
+        "adjusted": 0,
+        "probes": 2466042,
+        "maxMs": 1536
+      },
+      "issues": [],
+      "errors": []
+    }
+  }
+}

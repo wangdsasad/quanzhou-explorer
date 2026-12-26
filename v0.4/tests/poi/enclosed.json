@@ -1,0 +1,50 @@
+[
+  {
+    "id": "base-lot:1542",
+    "source": "way/1562019504",
+    "perimeter": 33.5541,
+    "shared": [
+      {
+        "id": "base-lot:1548",
+        "source": "way/1562019510",
+        "meters": 10.0974
+      },
+      {
+        "id": "base-lot:1554",
+        "source": "way/1562019516",
+        "meters": 6.6796
+      }
+    ],
+    "outerDistance": 10.2857,
+    "exposedWall": 16.7771
+  },
+  {
+    "id": "base-lot:1543",
+    "source": "way/1562019505",
+    "perimeter": 33.8073,
+    "shared": [
+      {
+        "id": "base-lot:1546",
+        "source": "way/1562019508",
+        "meters": 5.6534
+      },
+      {
+        "id": "base-lot:1547",
+        "source": "way/1562019509",
+        "meters": 8.1532
+      },
+      {
+        "id": "base-lot:1548",
+        "source": "way/1562019510",
+        "meters": 6.9247
+      },
+      {
+        "id": "base-lot:1554",
+        "source": "way/1562019516",
+        "meters": 13.076
+      }
+    ],
+    "outerDistance": 5.8455,
+    "exposedWall": 0.0
+  }
+]

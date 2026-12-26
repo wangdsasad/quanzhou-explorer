@@ -1,0 +1,1 @@
+{"label":"预检","sha":null,"errors":[],"requests":[],"issues":[],"info":{"count":1,"ok":1,"adjusted":0,"probes":10689,"maxMs":639},"readyMs":9528,"rows":[{"id":"fz-quanxiu","name":"浦西商业与沿街住区","ok":true,"meters":4246.5195267338695,"steps":10689,"ms":639,"delta":0,"offset":0,"block":0,"voids":0,"jump":0,"hit":null,"reason":""}],"passed":true}

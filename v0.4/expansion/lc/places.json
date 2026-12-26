@@ -1,0 +1,909 @@
+[
+  {
+    "id": "lc-kaiyuan-xihu",
+    "name": "开元街道西湖社区边缘街坊",
+    "district": "鲤城区",
+    "town": "开元街道",
+    "lon": 118.5800248,
+    "lat": 24.9254306,
+    "yaw": 0,
+    "door": [
+      0,
+      13
+    ],
+    "radius": 45,
+    "summary": "用一段社区临街巷口表现古城北缘的居住、便民服务与小尺度绿荫。锚点取西湖社区卫生服务站的公开地图点位，几何是街坊风貌样本，不表示该诊所本身的测绘模型。",
+    "style": {
+      "form": "三至五层的浅色抹灰步梯房、局部红砖墙面、底层小铺与退让门廊，巷道两侧留出树池和行走带",
+      "dimensionsMeters": {
+        "frontage": [
+          38,
+          55
+        ],
+        "depth": [
+          25,
+          36
+        ],
+        "height": [
+          9,
+          17
+        ]
+      },
+      "palette": [
+        "灰白墙面",
+        "暗红砖",
+        "灰瓦",
+        "深绿树冠"
+      ],
+      "features": [
+        "错开的屋顶高度",
+        "外挑小阳台",
+        "深色窗洞",
+        "临街树荫"
+      ],
+      "basis": "开元街道西湖社区点位及行政边界为位置依据；街坊体量与门面分格为片区级推断。",
+      "confidence": {
+        "anchor": "A-map-point",
+        "mass": "C-area-inference",
+        "facade": "C-area-inference"
+      }
+    },
+    "survey": {
+      "anchorSource": "OSM node 14123132421, 鲤城区开元街道西湖社区卫生服务站",
+      "frontage": "模型局部 +Z 暂朝南，按近似街巷样本布置，尚未由影像判定本点实际门向。",
+      "reference": "西湖社区地图点位；区街界线用于行政归属核对。",
+      "method": "WGS84 锚点直接取 OSM 节点。建筑进深、层数、色彩和门廊均为可视化推断，未以该节点代替建筑测量。",
+      "limits": "没有此锚点的逐户实拍或公开街景时码。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/14123132421",
+        "title": "开元街道西湖社区卫生服务站（OSM 点位）",
+        "kind": "map",
+        "time": "",
+        "note": "用于 WGS84 锚点；节点是诊所地图点，模型只表达周边街坊类型。"
+      },
+      {
+        "url": "https://www.openstreetmap.org/relation/17663822",
+        "title": "开元街道行政边界（OSM）",
+        "kind": "map",
+        "time": "",
+        "note": "用于核对开元街道归属；边界来源于项目既有 OSM 快照。"
+      },
+      {
+        "url": "https://www.qzlc.gov.cn/zjlc/gxqy/qhgk_1/202401/t20240104_2989717.htm",
+        "title": "鲤城区区划概况",
+        "kind": "text",
+        "time": "",
+        "note": "确认鲤城区现辖八个街道及街区区划口径。"
+      }
+    ]
+  },
+  {
+    "id": "lc-lizhong-yuanhe",
+    "name": "源和1916创意产业园",
+    "district": "鲤城区",
+    "town": "鲤中街道",
+    "lon": 118.5745201,
+    "lat": 24.9160103,
+    "yaw": 0,
+    "door": [
+      0,
+      17
+    ],
+    "radius": 54,
+    "summary": "以旧厂房改造后的创意园入口、厂房围合和高耸生产构筑物为识别核心，补充西街精细建模以外的工业遗存街区。",
+    "style": {
+      "form": "低层旧厂房组团、混凝土与红砖立面、方格窗、入口院落和一座细高砖砌烟囱；外侧保留窄人行通道",
+      "dimensionsMeters": {
+        "frontage": [
+          46,
+          66
+        ],
+        "depth": [
+          34,
+          52
+        ],
+        "height": [
+          6,
+          21
+        ]
+      },
+      "palette": [
+        "旧混凝土灰",
+        "烟囱红砖",
+        "砖红",
+        "灰绿金属窗"
+      ],
+      "features": [
+        "旧厂房围合",
+        "烟囱/筒仓式竖向构筑物",
+        "高窗与密窗格",
+        "入口庭院"
+      ],
+      "basis": "OSM 产业园面域与鲤中街道公开介绍支持工业园及旧厂房再利用背景。公开照片图卡的文字摘要只作形态线索，原图没有在本次会话中直接查看。",
+      "confidence": {
+        "anchor": "A-map-area",
+        "industrial-use": "B-public-text",
+        "facade": "C-photo-caption-lead"
+      }
+    },
+    "survey": {
+      "anchorSource": "OSM way 630414266, 源和1916创意产业园；中心由多边形节点坐标平均计算，误差按数十米理解。",
+      "frontage": "模型局部 +Z 朝向入口庭院一侧，公共资料不足以核定园区各入口朝向。",
+      "reference": "新门街 610 号、甲第巷口附近；以产业园 OSM 面域和公开地址作对照。",
+      "method": "园区边界来自本地 OSM 快照。宽度、进深取可识别厂房组团的保守区间，烟囱高度与各栋尺寸均为模型估算，不对应单一实测楼栋。",
+      "limits": "外部照片仅检索到图片图卡摘要；园内当前店铺、烟囱位置、楼栋拆改年份和所有入口未逐项核查。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/way/630414266",
+        "title": "源和1916创意产业园（OSM 面域）",
+        "kind": "map",
+        "time": "",
+        "note": "中心锚点由该面域节点坐标计算；不是建筑门点。"
+      },
+      {
+        "url": "https://zfjsj.quanzhou.gov.cn/zwgk/xsqdt/202104/t20210425_2548924.htm",
+        "title": "鲤城鲤中街道从细枝末节处保护“活的古城”",
+        "kind": "text",
+        "time": "",
+        "note": "区级部门资料记载源和1916产业园为文旅产业园区，并介绍鲤中街巷和旧民居。"
+      },
+      {
+        "url": "https://you.ctrip.com/sight/quanzhou243/2514855.html",
+        "title": "携程攻略：泉州源和1916创意产业园",
+        "kind": "lead",
+        "time": "",
+        "note": "公开页面检索结果提供入口照片图卡及描述；本次原图不可直接复核，不作为已看照片，也不能据此量尺寸。"
+      },
+      {
+        "url": "https://gp.xujc.com/2022/0325/c6529a136282/page.htm",
+        "title": "源和1916创意产业园",
+        "kind": "lead",
+        "time": "",
+        "note": "公开图文介绍检索结果涉及旧厂房和保留钢构；原图未在本次会话中直接查看，保留为后续取材线索。"
+      }
+    ]
+  },
+  {
+    "id": "lc-haibin-xinmen",
+    "name": "新门街海滨街道生活商街",
+    "district": "鲤城区",
+    "town": "海滨街道",
+    "lon": 118.5804189,
+    "lat": 24.9101516,
+    "yaw": 0,
+    "door": [
+      0,
+      13
+    ],
+    "radius": 48,
+    "summary": "以新门街为骨架的混合街坊样本，呈現沿街商用、里侧居住和可步行巷口的交替；不复刻西街骑楼立面。",
+    "style": {
+      "form": "四至六层混合用途楼、窄面宽商铺、局部退廊或遮棚，街巷转角保留小型树池与巷口空间",
+      "dimensionsMeters": {
+        "frontage": [
+          42,
+          58
+        ],
+        "depth": [
+          28,
+          40
+        ],
+        "height": [
+          12,
+          22
+        ]
+      },
+      "palette": [
+        "暖灰抹灰",
+        "浅石材",
+        "砖红点缀",
+        "深色玻璃"
+      ],
+      "features": [
+        "较连续的临街店面",
+        "不同年代楼层带",
+        "侧巷开口",
+        "空调机位与遮雨棚"
+      ],
+      "basis": "OSM 新门街线和海滨街道政府概况提供位置、道路和商业街区依据；细部楼型为片区估算。",
+      "confidence": {
+        "anchor": "A-road-line",
+        "street-function": "B-public-text",
+        "facade": "C-area-inference"
+      }
+    },
+    "survey": {
+      "anchorSource": "OSM way 72233706 的中点坐标，位于新门街西段；街道归属按海滨街道政府简介及 OSM 行政边界核对。",
+      "frontage": "局部 +Z 朝南作通用街面，原路段两侧建筑方向须由后续实拍逐段核准。",
+      "reference": "新门街及海滨街道“三纵三横”路网；道路走向依据 OSM way 几何。",
+      "method": "道路中点为可复查锚点。楼层、廊退、门面宽度和设备位置均为类型化估计，不将中山路骑楼细节搬到新门街。",
+      "limits": "尚无此段两侧同一时段的实拍交叉机位，也未逐户核对业态。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/way/72233706",
+        "title": "新门街（OSM 道路）",
+        "kind": "map",
+        "time": "",
+        "note": "锚点取道路几何中点，不是门牌入口。"
+      },
+      {
+        "url": "https://www.qzlc.gov.cn/zjlc/gxqy/jdgk/202003/t20200306_2057223.htm",
+        "title": "海滨街道概况",
+        "kind": "text",
+        "time": "",
+        "note": "列出新门街、中山路等主要街区及海滨街道范围。"
+      },
+      {
+        "url": "https://qzlc.gov.cn/zwgk/jdyq/gxyq/qhgk_1/202401/t20240104_2989717.htm",
+        "title": "鲤城区区划概况",
+        "kind": "text",
+        "time": "",
+        "note": "用于街道和区级行政归属交叉核对。"
+      }
+    ]
+  },
+  {
+    "id": "lc-linjiang-tianhou",
+    "name": "泉州天后宫",
+    "district": "鲤城区",
+    "town": "临江街道",
+    "lon": 118.5842807,
+    "lat": 24.8983801,
+    "yaw": 0,
+    "door": [
+      0,
+      24
+    ],
+    "radius": 52,
+    "summary": "按南北中轴、山门到正殿的序列搭建天后宫主要院落，落地点在南侧入口外，保留直达院内的通道。",
+    "style": {
+      "form": "圍合式廟院，南向山門、拜庭、重檐歇山主殿和兩側廊房；暗紅牆面、深色瓦檐木構底、重複開間與圓形紅燈籠作近景識別。灰石鋪面開間依廣播索引實看幀作低置信度補充。",
+      "dimensionsMeters": {
+        "site": [
+          70,
+          100
+        ],
+        "mainHall": [
+          30,
+          22
+        ],
+        "mainHallHeight": [
+          10,
+          16
+        ]
+      },
+      "palette": [
+        "胭脂红柱",
+        "灰白石台基",
+        "青灰瓦",
+        "赭红脊飾"
+      ],
+      "features": [
+        "中軸院落",
+        "重檐主殿與層疊屋脊",
+        "幾何可辨的門扇、窗格和天后殿匾",
+        "深色檐底與圓形紅燈籠",
+        "灰石鋪面與石欄杆"
+      ],
+      "basis": "泉州市政府文保說明給出中軸建築順序、殿宇形式和約6800平方米用地；OSM 建築多邊形確定錨點。廣播索引 00:01:05 提供周邊紅牆、連續瓦檐、紅燈籠和灰石鋪面的低置信度樣式參考，畫面本身沒有地名字幕。",
+      "confidence": {
+        "anchor": "A-building-footprint",
+        "layout": "A-public-heritage-record",
+        "roof-detail": "B-heritage-record-and-schematic",
+        "visual-detail": "C-broadcast-frame-low-confidence"
+      }
+    },
+    "survey": {
+      "anchorSource": "OSM way 294981693；坐标取闭合建筑多边形节点均值。",
+      "frontage": "正面朝南，局部 +Z；政府文保资料确认中轴由南向北布置。",
+      "reference": "天后路、天后宫院落以及隔街的德济门遗址。",
+      "method": "場地尺度以公開約6800平方米建築群用地估算；主殿面闊和層高以公開資料與屋頂外輪廓比例估算。廣播索引 00:01:05 的成人比例僅供開間與鋪材尺度粗估，透視、活動遮擋和站位歧義不支持精確測量。木構節點、彩繪、脊飾紋樣及各附屬殿逐棟尺寸沒有實測。",
+      "limits": "廣播索引將該幀與天后宮志願服務相聯，但畫面無地名字幕，不能確定拍攝建築就是天后宮主殿。影片頁面原片在本次工作中無法直接打開，按廣播組已看時碼索引作低置信度周邊參考。現場攝影年份與修繕前後差異未逐項核對。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/way/294981693",
+        "title": "泉郡天后宫（OSM 建筑轮廓）",
+        "kind": "map",
+        "time": "",
+        "note": "以公开轮廓求中心点，未由地图形状反推殿内构件。"
+      },
+      {
+        "url": "https://www.quanzhou.gov.cn/lyb/lswh/zdww/qgzdwwbhdwjj/202311/t20231130_2974354.htm",
+        "title": "泉州天后宫：全国重点文物保护单位简介",
+        "kind": "text",
+        "time": "",
+        "note": "列出由南向北的建筑次序、院落构成和建筑群面积。"
+      },
+      {
+        "url": "https://www.quanzhou.gov.cn/lyb/lswh/zdww/201510/t20151029_183308.htm",
+        "title": "泉州天后宫重点文物介绍",
+        "kind": "text",
+        "time": "",
+        "note": "补充现存殿、廊、亭及寝殿的形制记录。"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=js44S6f4Xj0",
+        "title": "福建泉州天后宫现状，拍摄于2026年4月29日",
+        "kind": "lead",
+        "time": "",
+        "note": "公开检索结果署名旅拍拍，并标注拍摄日；播放页画面在本次工作中无法查看，不能据此取尺寸或方向。"
+      },
+      {
+        "url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwobCqsOdwoTCpnFw.html",
+        "title": "〖泉州有东西·漫游慢生活〗节日“不打烊” 古城添亮色 中学生志愿服务队国庆假期服务游客",
+        "author": "李杨、黄武钢",
+        "kind": "frame",
+        "time": "00:01:05",
+        "note": "实看正片快照。背景為紅牆院落和一段帶深色木構底面的連續瓦檐，檐下懸紅燈籠，牆體開間重複；地面為灰色石鋪場地，有成年人提供尺度。報道文字提及天后宮志願服務，畫面沒有獨立地名字幕，宮廟歸屬仍需現場照片交叉核對。",
+        "observation": {
+          "camera": "院落內平視，正對紅牆和簷廊，方位未知",
+          "visible": [
+            "暗紅色牆面",
+            "灰白色基座或門框",
+            "連續深色瓦檐與木構底面",
+            "檐下圓形紅燈籠",
+            "重複開間",
+            "灰色石鋪地"
+          ],
+          "baySpacingMetersEstimate": [
+            2.5,
+            3.5
+          ],
+          "pavingUnitMetersEstimate": [
+            0.5,
+            0.8
+          ],
+          "confidence": "low",
+          "estimateBasis": "按可見成年人比例估計，透視和活動遮擋明顯。",
+          "locationUncertainty": "報道文字稱天后宮等點位有志願服務，但畫面沒有獨立地名字幕，僅作天后宮周邊院落樣式參考。",
+          "modelUse": "用於灰石鋪面、紅牆開間、深色檐底與紅燈籠的定性校準，不鎖定院落完整平面或精確朝向。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lc-linjiang-deji",
+    "name": "德济门遗址",
+    "district": "鲤城区",
+    "town": "临江街道",
+    "lon": 118.5840266,
+    "lat": 24.8974052,
+    "yaw": 0,
+    "door": [
+      0,
+      18
+    ],
+    "radius": 38,
+    "summary": "用低矮石墙、门道、沟槽、墩台与桥板关系表达考古遗址的开放地面格局，不补造完整城门立面。",
+    "style": {
+      "form": "近地面的花岗岩墙基与不规则遗址边界，门道跨越浅沟，局部墩台和石板桥面；外围为低矮保護栏和解释牌位置",
+      "dimensionsMeters": {
+        "excavatedArea": [
+          36,
+          60
+        ],
+        "wallLength": [
+          31,
+          48
+        ],
+        "wallWidth": [
+          7,
+          8
+        ],
+        "visibleHeight": [
+          0.4,
+          2.2
+        ]
+      },
+      "palette": [
+        "浅灰花岗岩",
+        "土褐色沟槽",
+        "暗灰石构件",
+        "淡色铺地"
+      ],
+      "features": [
+        "残存墙基",
+        "内外濠沟",
+        "瓮城折线",
+        "石板桥道"
+      ],
+      "basis": "泉州市政府文物頁記載遺址構成、發掘面積和牆體尺度；OSM 遺址輪廓定位。廣播索引 00:00:20 只支持臨江周邊石鋪廣場和低黑欄杆的弱參考，明確不映射為德濟門本體。",
+      "confidence": {
+        "anchor": "A-site-footprint",
+        "layout": "A-public-heritage-record",
+        "surface-detail": "B-schematic",
+        "surrounding-plaza-detail": "C-broadcast-frame-low-confidence"
+      }
+    },
+    "survey": {
+      "anchorSource": "OSM way 295690210，遗址多边形中心。",
+      "frontage": "轴线按坐北朝南的公开遗址资料，局部 +Z 朝南。",
+      "reference": "天后路与天后宫相隔的南门遗址；模型与天后宫分列，不合成一个地标。",
+      "method": "遗址尺度优先采用公开文物资料的发掘面积、墙长及墙宽；只有地面可读轮廓被建模，坑槽深度、地层、出土物和完整城门高度不复原。",
+      "limits": "遺址實體尺寸按政府文物記錄；相鄰廣場 frame 00:00:20 的確切站位未核實，因此新增的灰石鋪地和低欄杆只作周邊示意，不能當成遺址現況測繪。遺址開放邊界和現行展陳設施可能隨維護改變。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/way/295690210",
+        "title": "德济门遗址（OSM 轮廓）",
+        "kind": "map",
+        "time": "",
+        "note": "用于场地定位，轮廓不代表考古遗存深度。"
+      },
+      {
+        "url": "https://www.quanzhou.gov.cn/lyb/lswh/zdww/201510/t20151029_183287.htm",
+        "title": "德济门遗址：重点文物",
+        "kind": "text",
+        "time": "",
+        "note": "官方资料记载城垣、壕沟、拱桥、瓮城和遗址发掘范围。"
+      },
+      {
+        "url": "https://www.quanzhou.gov.cn/lyb/lytj/rmjdtj/202202/t20220224_2699980.htm",
+        "title": "德济门遗址：热门景点推荐",
+        "kind": "text",
+        "time": "",
+        "note": "补充遗址坐北面南、墙体与石条构筑信息。"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6JfuhjjdncA",
+        "title": "泉州德济门遗址4K",
+        "kind": "lead",
+        "time": "",
+        "note": "搜索到公开播放页，署名小兔子乖乖，发布于2019年6月21日；本次未获得可核验画面或时码。"
+      },
+      {
+        "url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwobCqsOdwoTCpnFw.html",
+        "title": "〖泉州有东西·漫游慢生活〗节日“不打烊” 古城添亮色 中学生志愿服务队国庆假期服务游客",
+        "author": "李杨、黄武钢",
+        "kind": "frame",
+        "time": "00:00:20",
+        "note": "實看正片快照。人群和電動車位於石鋪廣場，左側有低黑欄圍出的石質區，右後方為深紅色瓦頂傳統建築，遠處是兩層街屋。報道文字提及天后宮和中山南路等志願點，但單幀沒有地名牌，不能斷定所拍位置就是德濟門遺址。",
+        "observation": {
+          "camera": "廣場高度平視，朝向傳統建築與街屋，羅盤方向未知",
+          "visible": [
+            "灰色方形石鋪面",
+            "局部低黑色金屬圍欄",
+            "深紅色瓦頂傳統建築",
+            "遠處兩層街屋與首層店面"
+          ],
+          "confidence": "low",
+          "locationUncertainty": "索引標為天后宮與德濟門廣場交界，具體站位未確認。不能作為德濟門本體的外形、尺度或方位證據。",
+          "modelUse": "只作相鄰公共廣場灰石鋪面與低黑欄杆的弱參考。模型中的欄杆位置為示意，與考古遺構分開。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lc-jiangnan-south",
+    "name": "江南街道南部生活街坊",
+    "district": "鲤城区",
+    "town": "江南街道",
+    "lon": 118.5550975,
+    "lat": 24.8954681,
+    "yaw": 0,
+    "door": [
+      0,
+      14
+    ],
+    "radius": 52,
+    "summary": "用闽南低层住宅、成片树荫和近年城市更新道路之间的过渡表达江南街道南部；锚点是街道 place 点，非单栋房屋门牌。",
+    "style": {
+      "form": "一至三层砖混或红砖民居、部分新建四至六层住宅、院门和小型工场相邻，保留树丛及空地间隙",
+      "dimensionsMeters": {
+        "blockWidth": [
+          45,
+          70
+        ],
+        "blockDepth": [
+          35,
+          56
+        ],
+        "height": [
+          4,
+          19
+        ]
+      },
+      "palette": [
+        "闽南红砖",
+        "白石或浅灰墙脚",
+        "灰瓦",
+        "深绿树冠"
+      ],
+      "features": [
+        "院墙与门洞",
+        "红砖转角",
+        "坡屋顶与平屋面并存",
+        "道路两侧的树带"
+      ],
+      "basis": "OSM 江南街道 place 点与行政边界确定片区位置；鲤城区公开环境资料提及江南街道山林和生态片区，城市更新资料说明新区道路建设。建筑样式与局部尺度是谨慎的片区推断。",
+      "confidence": {
+        "anchor": "A-place-node",
+        "land-use-context": "B-public-text",
+        "building-form": "C-area-inference"
+      }
+    },
+    "survey": {
+      "anchorSource": "OSM node 8280857701，江南街道 place=suburb 标注点。",
+      "frontage": "局部 +Z 朝南，作为可漫游街坊的入口朝向；实地道路方向和宅门朝向未由视频确认。",
+      "reference": "江南街道 place 点、鲤城区行政边界和晋江以北的城区道路走廊。",
+      "method": "锚点直接来自 OSM 地点点位。范围半径采用一段完整街坊的游戏尺度；道路边线、院落、门牌和栋数不作实测声称。",
+      "limits": "当前未核到该锚点相邻社区的公开视频时码，江南中央公园仍是规划资料，未当作已建场景。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/8280857701",
+        "title": "江南街道 place 点（OSM）",
+        "kind": "map",
+        "time": "",
+        "note": "用于街道级锚定；该点是 place 标注，不是建筑入口。"
+      },
+      {
+        "url": "https://www.openstreetmap.org/relation/12120021",
+        "title": "江南街道行政边界（OSM）",
+        "kind": "map",
+        "time": "",
+        "note": "用于街道归属核对。"
+      },
+      {
+        "url": "https://www.qzlc.gov.cn/xxgk/zfxxgk/lcqzfxxgkml/11yjgl/202309/t20230920_2936901.htm",
+        "title": "鲤城区突发环境事件应急预案（第三次修订）",
+        "kind": "text",
+        "time": "",
+        "note": "说明江南街道生态与山林片区，提供区域背景而非本锚点实拍。"
+      },
+      {
+        "url": "https://www.qzlc.gov.cn/xxgk/gzdt/lcxw/202408/t20240805_3068405.htm",
+        "title": "备案完成！鲤城将建一中央公园，位于……",
+        "kind": "text",
+        "time": "",
+        "note": "公园规划选址涉及浮桥、常泰两街道；本模型没有把规划公园标为建成。"
+      }
+    ]
+  },
+  {
+    "id": "lc-fuqiao-community",
+    "name": "浮桥街道桥头生活街坊",
+    "district": "鲤城区",
+    "town": "浮桥街道",
+    "lon": 118.5572217,
+    "lat": 24.9173322,
+    "yaw": 0,
+    "door": [
+      0,
+      13
+    ],
+    "radius": 50,
+    "summary": "以浮桥街道标注点周边为锚，补一处小尺度社区商业与道路绿化场景；笋江路改造和跨街设施仅作为走廊背景，不冒充当前航拍核验。",
+    "style": {
+      "form": "一至五层街坊沿路混排，低层店屋、社区服务体量和中层住宅以小院、树带和街角口袋空间过渡",
+      "dimensionsMeters": {
+        "frontage": [
+          42,
+          62
+        ],
+        "depth": [
+          32,
+          48
+        ],
+        "height": [
+          4,
+          17
+        ]
+      },
+      "palette": [
+        "红砖",
+        "浅灰外墙",
+        "深灰瓦顶",
+        "树叶绿"
+      ],
+      "features": [
+        "较宽道路的绿化边带",
+        "低层商铺",
+        "住宅楼梯间凸窗",
+        "街坊内小院"
+      ],
+      "basis": "OSM 街道 place 点和边界提供行政位置；市政府资料记录笋江路 2.8 公里改造、道路拓宽和行人过街改善。该段建筑立面仍按普通生活街坊推断。",
+      "confidence": {
+        "anchor": "A-place-node",
+        "road-corridor": "B-public-text",
+        "facade": "C-area-inference"
+      }
+    },
+    "survey": {
+      "anchorSource": "OSM node 8280863250，名称为浮桥街道；作为街道级 place 点使用。",
+      "frontage": "局部 +Z 朝南，实际该街道节点与某一面建筑无直接对应。",
+      "reference": "浮桥街道 OSM 行政边界、笋江路南环路至临漳门旱闸的公开道路改造报道。",
+      "method": "place 点用于行政定位，半径按可读街坊组团估计。未将 2019 年施工报道中的规划天桥确定为当前仍存在的精确物件。",
+      "limits": "未找到该点位的可复查视频时码；街道内旧村、商品住宅和工商业地块差异大，本模型只覆盖一个样本组团。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/8280863250",
+        "title": "浮桥街道 place 点（OSM）",
+        "kind": "map",
+        "time": "",
+        "note": "用于行政定位，不作为单栋建筑地块。"
+      },
+      {
+        "url": "https://www.openstreetmap.org/relation/12120019",
+        "title": "浮桥街道行政边界（OSM）",
+        "kind": "map",
+        "time": "",
+        "note": "用于街道归属核对。"
+      },
+      {
+        "url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/tpxw/201903/t20190320_1456371.htm",
+        "title": "中心市区笋江路人行天桥开建",
+        "kind": "text",
+        "time": "",
+        "note": "市政府资料记录笋江路走向、道路拓宽和过街设施计划；报道年代为2019，不能单独证明现状。"
+      },
+      {
+        "url": "https://www.vjshi.com/watch/27963499.html",
+        "title": "泉州鲤城区工业区大景航拍：浮桥南环路、江南大街",
+        "kind": "lead",
+        "time": "",
+        "note": "检索到公开素材预览页及标题线索；未查看画面，不用于场景尺寸。"
+      }
+    ]
+  },
+  {
+    "id": "lc-jinlong-industry",
+    "name": "金龙街道产业—居住过渡街坊",
+    "district": "鲤城区",
+    "town": "金龙街道",
+    "lon": 118.5415192,
+    "lat": 24.9170026,
+    "yaw": 0,
+    "door": [
+      0,
+      17
+    ],
+    "radius": 52,
+    "summary": "以金龙街道办事处公开地图点为街道级位置参照，构造低层作业空间与社区门面相邻的产业—居住过渡段，不把某家工厂移植到这个点位。",
+    "style": {
+      "form": "低层车间与店屋、二至六层居住楼、半开敞装卸前场和局部巷道交错；屋顶以大跨度轻型厂房和瓦/平屋面分组",
+      "dimensionsMeters": {
+        "frontage": [
+          44,
+          66
+        ],
+        "depth": [
+          35,
+          54
+        ],
+        "height": [
+          5,
+          20
+        ]
+      },
+      "palette": [
+        "旧砖红",
+        "水泥灰",
+        "浅米色墙面",
+        "灰蓝金属屋面"
+      ],
+      "features": [
+        "厂房长跨",
+        "街面小铺",
+        "高窗与遮雨棚",
+        "住宅—作业空间并置"
+      ],
+      "basis": "金龙街道 OSM 点位与区级招商资料对金龙街道产业项目的记载支持片区级混合工商业背景；具体建筑形制为概括估算。",
+      "confidence": {
+        "anchor": "A-place-node",
+        "industrial-context": "B-public-text",
+        "facade": "C-area-inference"
+      }
+    },
+    "survey": {
+      "anchorSource": "OSM node 14183349023，金龙街道办事处；该点用于片区代表位置，不是罐头厂门点。",
+      "frontage": "局部 +Z 朝南作展示街面，未由现场视频确定实际道路朝向。",
+      "reference": "金龙街道公开地址和江南大街沿线工业项目资料。",
+      "method": "街道办公点作为可复查定位，几何按常见作业空间与居住街坊组合；公开资料提到的罐头厂文创园仅作为产业线索，不在此坐标复刻该项目。",
+      "limits": "缺少街道办周边同期影像、产业地块边界和厂房实测。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/14183349023",
+        "title": "金龙街道办事处（OSM 点位）",
+        "kind": "map",
+        "time": "",
+        "note": "街道级锚点，不代表邻近厂房的门牌或建筑中心。"
+      },
+      {
+        "url": "https://www.openstreetmap.org/relation/12120020",
+        "title": "金龙街道行政边界（OSM）",
+        "kind": "map",
+        "time": "",
+        "note": "用于行政归属和区域范围检查。"
+      },
+      {
+        "url": "https://fgw.fj.gov.cn/zwgk/jsxm/zsxm/202106/P020210611380714218102.pdf#page=67",
+        "title": "2021年福建省重点招商项目：泉州鲤城罐头厂文创园项目",
+        "kind": "text",
+        "time": "",
+        "note": "项目选址在鲤城区金龙街道，资料是规划/招商依据，不等同于已建成状态。"
+      },
+      {
+        "url": "https://www.9038e.com/diqucontent-318918065-1.html",
+        "title": "中侨罐头厂内房屋及空地公开招租公告",
+        "kind": "text",
+        "time": "",
+        "note": "公开招租信息给出江南大街1号地址及厂房/仓库用途；只用于证明产业地类线索。"
+      }
+    ]
+  },
+  {
+    "id": "lc-changtai-xiantang",
+    "name": "仙塘社区城乡产业边缘",
+    "district": "鲤城区",
+    "town": "常泰街道",
+    "lon": 118.509989,
+    "lat": 24.918747,
+    "yaw": 0,
+    "door": [
+      0,
+      15
+    ],
+    "radius": 58,
+    "summary": "以政府环境风险资料中的泉州西收费站出口坐标作常泰北侧道路锚点，表现城郊道路、零散小作坊和社区屋群的交界；不是仙塘社区中心点。",
+    "style": {
+      "form": "分散的一至三层民居、汽配/维修小作坊、金属卷门车间、较宽的外缘道路和少量菜地空隙",
+      "dimensionsMeters": {
+        "frontage": [
+          50,
+          72
+        ],
+        "depth": [
+          38,
+          60
+        ],
+        "height": [
+          4,
+          13
+        ]
+      },
+      "palette": [
+        "红砖与水泥灰",
+        "灰蓝彩钢",
+        "浅黄墙面",
+        "田地绿"
+      ],
+      "features": [
+        "村居院门",
+        "小型机修棚",
+        "不齐的屋顶线",
+        "道路边带与空地"
+      ],
+      "basis": "鲤城区公开环境预案给出仙塘社区泉州西收费站的具体经纬度，街道资料列明常泰路与产业园交通联系；村居和作坊组合来自社区层级的类型推断。",
+      "confidence": {
+        "anchor": "A-public-coordinate",
+        "road-context": "B-public-text",
+        "building-form": "C-area-inference"
+      }
+    },
+    "survey": {
+      "anchorSource": "政府环境风险表：常泰街道仙塘社区 G72 泉南高速泉州西收费站出口，118.509989E, 24.918747N。",
+      "frontage": "局部 +Z 朝南作为道路展示面，收费站与实际社区街巷的转向关系尚未实拍核验。",
+      "reference": "G72 泉州西收费站出口、仙塘社区范围和常泰街道交通联系。",
+      "method": "公开坐标按计划局部 WGS84 投影直接转换。几何是城乡交界类型化样本，不按公开坐标构造一座实际收费站。",
+      "limits": "该经纬度指向收费站出口相关风险点而非社区中心；没有该出口周边可查看的带时码影像，也没有逐户地块图。"
+    },
+    "sources": [
+      {
+        "url": "https://www.qzlc.gov.cn/xxgk/zfxxgk/lcqzfxxgkml/11yjgl/202309/t20230920_2936901.htm",
+        "title": "鲤城区突发环境事件应急预案（第三次修订）",
+        "kind": "text",
+        "time": "",
+        "note": "公开表格列出常泰街道仙塘社区泉州西收费站出口坐标，作为本条锚点来源。"
+      },
+      {
+        "url": "https://qzlc.gov.cn/xxgk/yatabljggk/bljg/rdtabl/202407/t20240726_3064147.htm",
+        "title": "鲤城区住建局关于常泰路等道路建设的答复",
+        "kind": "text",
+        "time": "",
+        "note": "描述常泰路、江滨南路及江南新区道路交通联系。"
+      },
+      {
+        "url": "https://www.yigecun.com/cityfild/showcun.aspx?id=5BEE87F0FC1947F2",
+        "title": "仙塘社区地点资料",
+        "kind": "lead",
+        "time": "",
+        "note": "社区周边道路与作坊词条线索，来源为第三方村庄目录，未作为精确建筑证据。"
+      }
+    ]
+  },
+  {
+    "id": "lc-hightech-nanhuan",
+    "name": "鲤城高新技术产业园区南环路片区",
+    "district": "鲤城区",
+    "town": "金龙街道",
+    "lon": 118.544813,
+    "lat": 24.904756,
+    "yaw": 0,
+    "door": [
+      0,
+      20
+    ],
+    "radius": 68,
+    "summary": "以政府环境风险表中鲤城高新技术产业开发区南环路1051号坐标作园区锚点，按公开科创中心的容积率和密度构建现代标准厂房/办公组团；不复刻企业具体厂房。",
+    "style": {
+      "form": "四至六层标准厂房与研发办公翼楼、浅色大跨度立面、连续高窗带、绿化前场和共享步行空间",
+      "dimensionsMeters": {
+        "campusWidth": [
+          75,
+          105
+        ],
+        "campusDepth": [
+          65,
+          95
+        ],
+        "height": [
+          16,
+          26
+        ]
+      },
+      "palette": [
+        "白灰墙面",
+        "玻璃蓝灰",
+        "浅绿景观",
+        "深灰屋顶设备区"
+      ],
+      "features": [
+        "标准化厂房体量",
+        "规则窗带",
+        "研发/服务前场",
+        "分散的树池和步行绿地"
+      ],
+      "basis": "官方高新区资料确认产业类别，公开风险表给出紫华路企业坐标；自然资源厅资料确认科创中心已开园、用地规模、容积率和建筑密度。具体楼栋轮廓与高度仍按模型区间估算。",
+      "confidence": {
+        "anchor": "A-public-coordinate",
+        "campus-program": "A-public-project-record",
+        "individual-building": "C-schematic"
+      }
+    },
+    "survey": {
+      "anchorSource": "政府环境风险表：泉州市鲤城高新技术产业开发区，南环路1051号，118.544813E, 24.904756N。",
+      "frontage": "局部 +Z 朝南作为园区展示面；现有公开资料未给出该企业地块的准确入口方向。",
+      "reference": "南环路1051号园区坐标、常泰街道仙塘社区科创中心项目与金龙—常泰产业片区。园区样本横跨相邻街道的产业管理边界，按园区项目单独登记。",
+      "method": "依据公开项目用地122.98亩、总建筑面积约24.19万平方米、容积率2.5及建筑密度35%设定校园组团规模上限；按企业坐标附近作一个可漫游样本，不声称每栋位置复原。",
+      "limits": "没有本锚点实拍视频时码、科创中心测绘图或楼栋坐标；图像搜索结果含园区航拍图卡，但未能直接查看原图。"
+    },
+    "sources": [
+      {
+        "url": "https://www.qzlc.gov.cn/xxgk/zfxxgk/lcqzfxxgkml/11yjgl/202309/t20230920_2936901.htm",
+        "title": "鲤城区突发环境事件应急预案（第三次修订）",
+        "kind": "text",
+        "time": "",
+        "note": "列出鲤城高新技术产业开发区南环路1051号及 118.544813E, 24.904756N，作为本条锚点来源；同表火炬电子坐标只作园区产业背景。"
+      },
+      {
+        "url": "https://qzlc.gov.cn/zwgk/jdyq/gxyq/jgsz/202103/t20210323_2528410.htm",
+        "title": "泉州市鲤城高新技术产业开发区简介",
+        "kind": "text",
+        "time": "",
+        "note": "说明园区产业门类及产业园区背景。"
+      },
+      {
+        "url": "https://zrzyt.fujian.gov.cn/ztzl/sxzygwzxsqzx/zyzxzx/202512/t20251211_7045269.htm",
+        "title": "鲤城区科创中心盘活项目",
+        "kind": "text",
+        "time": "",
+        "note": "记录科创中心位于常泰街道仙塘社区、项目用地规模、总建筑面积、容积率、密度及开园时间。"
+      },
+      {
+        "url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/202604/t20260423_3285854.htm",
+        "title": "从0到100！鲤城江南热土，向“上”生长！",
+        "kind": "lead",
+        "time": "",
+        "note": "检索到官方页面含高新区航拍配图；图像卡片摘要未在本次作为已看照片，未据此测量立面或道路。"
+      }
+    ]
+  }
+]

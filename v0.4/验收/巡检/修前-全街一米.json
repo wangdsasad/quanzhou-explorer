@@ -1,0 +1,5948 @@
+{
+  "sha": "62a26ff8a1c64e3c8956dc05ebb6fe98de2e79cda9e7b2541593376bd0278182",
+  "errors": [],
+  "step": 1,
+  "streets": 4979,
+  "meters": 1834954.6854747187,
+  "samples": 1855831,
+  "faults": 7769,
+  "blocked": 2560,
+  "noFloor": 5998,
+  "noSide": 6429,
+  "details": [
+    {
+      "id": "fz-r2-003ca61dcb568e",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 cb568e",
+      "width": 6,
+      "meters": 389.0793383483981,
+      "samples": 394,
+      "faults": 80,
+      "blocked": 0,
+      "noFloor": 80,
+      "noSide": 66,
+      "runs": [
+        {
+          "x": 2972.74,
+          "z": 3766.16,
+          "from": 282.12,
+          "to": 306.05,
+          "wall": 0,
+          "void": 25,
+          "noSide": 11
+        },
+        {
+          "x": 3010.88,
+          "z": 3799.25,
+          "from": 336.59,
+          "to": 389.08,
+          "wall": 0,
+          "void": 55,
+          "noSide": 55
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-00bbe24d0ccd9e",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 0ccd9e",
+      "width": 6,
+      "meters": 169.442322839003,
+      "samples": 172,
+      "faults": 92,
+      "blocked": 0,
+      "noFloor": 92,
+      "noSide": 89,
+      "runs": [
+        {
+          "x": 2390.93,
+          "z": 4003.43,
+          "from": 31.3,
+          "to": 75.99,
+          "wall": 0,
+          "void": 46,
+          "noSide": 44
+        },
+        {
+          "x": 2415.3,
+          "z": 4040.56,
+          "from": 79.98,
+          "to": 124.82,
+          "wall": 0,
+          "void": 46,
+          "noSide": 45
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-04b814d68a6009",
+      "district": "丰泽区",
+      "town": "城东街道",
+      "name": "未命名道路段 8a6009",
+      "width": 4,
+      "meters": 1822.8413184920867,
+      "samples": 1836,
+      "faults": 12,
+      "blocked": 12,
+      "noFloor": 0,
+      "noSide": 12,
+      "runs": [
+        {
+          "x": 5173.9,
+          "z": 1070.12,
+          "from": 198.06,
+          "to": 208.88,
+          "wall": 12,
+          "void": 0,
+          "noSide": 12
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-06420171d5c18e",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 d5c18e",
+      "width": 6,
+      "meters": 213.59439288922104,
+      "samples": 217,
+      "faults": 14,
+      "blocked": 14,
+      "noFloor": 0,
+      "noSide": 8,
+      "runs": [
+        {
+          "x": 382.83,
+          "z": -5607.54,
+          "from": 20.5,
+          "to": 33.19,
+          "wall": 14,
+          "void": 0,
+          "noSide": 8
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-08b753b2f49c58",
+      "district": "丰泽区",
+      "town": "城东街道",
+      "name": "未命名道路段 f49c58",
+      "width": 8,
+      "meters": 465.55719147851346,
+      "samples": 471,
+      "faults": 11,
+      "blocked": 11,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 5251.66,
+          "z": 295.78,
+          "from": 190.66,
+          "to": 200.62,
+          "wall": 11,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-0c742cd9b00984",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 b00984",
+      "width": 6,
+      "meters": 206.0070592158139,
+      "samples": 212,
+      "faults": 194,
+      "blocked": 0,
+      "noFloor": 194,
+      "noSide": 190,
+      "runs": [
+        {
+          "x": 2812.51,
+          "z": 3883.4,
+          "from": 0,
+          "to": 42.87,
+          "wall": 0,
+          "void": 44,
+          "noSide": 43
+        },
+        {
+          "x": 2858.35,
+          "z": 3884.53,
+          "from": 45.86,
+          "to": 103.57,
+          "wall": 0,
+          "void": 61,
+          "noSide": 59
+        },
+        {
+          "x": 2900.92,
+          "z": 3918.97,
+          "from": 107.44,
+          "to": 183.22,
+          "wall": 0,
+          "void": 79,
+          "noSide": 78
+        },
+        {
+          "x": 2951.18,
+          "z": 3868.68,
+          "from": 186.2,
+          "to": 195.11,
+          "wall": 0,
+          "void": 10,
+          "noSide": 10
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-0d47148d41942c",
+      "district": "丰泽区",
+      "town": "城东街道",
+      "name": "未命名道路段 41942c",
+      "width": 8,
+      "meters": 306.5322925671855,
+      "samples": 310,
+      "faults": 12,
+      "blocked": 12,
+      "noFloor": 0,
+      "noSide": 4,
+      "runs": [
+        {
+          "x": 5777.29,
+          "z": -142.45,
+          "from": 19.01,
+          "to": 29.93,
+          "wall": 12,
+          "void": 0,
+          "noSide": 4
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-0fcb917a4de66a",
+      "district": "丰泽区",
+      "town": "华大街道",
+      "name": "未命名道路段 4de66a",
+      "width": 4,
+      "meters": 448.66276906434206,
+      "samples": 457,
+      "faults": 1,
+      "blocked": 1,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 5197.5,
+          "z": -2641.85,
+          "from": 13.84,
+          "to": 13.84,
+          "wall": 1,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-133c25c2756cd6",
+      "district": "丰泽区",
+      "town": "城东街道",
+      "name": "未命名道路段 756cd6",
+      "width": 8,
+      "meters": 862.1388420222253,
+      "samples": 871,
+      "faults": 13,
+      "blocked": 13,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 5503.44,
+          "z": -40.37,
+          "from": 818.79,
+          "to": 830.77,
+          "wall": 13,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-142badc63e536e",
+      "district": "丰泽区",
+      "town": "城东街道",
+      "name": "未命名道路段 3e536e",
+      "width": 6,
+      "meters": 73.27697517009557,
+      "samples": 75,
+      "faults": 18,
+      "blocked": 18,
+      "noFloor": 0,
+      "noSide": 17,
+      "runs": [
+        {
+          "x": 4480.65,
+          "z": 865.48,
+          "from": 2,
+          "to": 19,
+          "wall": 18,
+          "void": 0,
+          "noSide": 17
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-142d127a9781b4",
+      "district": "丰泽区",
+      "town": "东湖街道",
+      "name": "未命名道路段 9781b4",
+      "width": 4,
+      "meters": 59.49732400234037,
+      "samples": 62,
+      "faults": 33,
+      "blocked": 33,
+      "noFloor": 0,
+      "noSide": 31,
+      "runs": [
+        {
+          "x": 2232.96,
+          "z": 274.74,
+          "from": 0,
+          "to": 30.71,
+          "wall": 33,
+          "void": 0,
+          "noSide": 31
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-174fc7ef4d2c50",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 4d2c50",
+      "width": 6,
+      "meters": 299.26581199213,
+      "samples": 303,
+      "faults": 12,
+      "blocked": 0,
+      "noFloor": 12,
+      "noSide": 11,
+      "runs": [
+        {
+          "x": 4062.55,
+          "z": 4209.05,
+          "from": 288.66,
+          "to": 299.27,
+          "wall": 0,
+          "void": 12,
+          "noSide": 11
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-1783e3bf587577",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 587577",
+      "width": 6,
+      "meters": 511.95430290513184,
+      "samples": 516,
+      "faults": 150,
+      "blocked": 150,
+      "noFloor": 0,
+      "noSide": 128,
+      "runs": [
+        {
+          "x": -410.59,
+          "z": -5288.43,
+          "from": 15.96,
+          "to": 26.94,
+          "wall": 12,
+          "void": 0,
+          "noSide": 7
+        },
+        {
+          "x": -423.18,
+          "z": -5359.16,
+          "from": 87.81,
+          "to": 104.76,
+          "wall": 18,
+          "void": 0,
+          "noSide": 17
+        },
+        {
+          "x": -428.65,
+          "z": -5389.58,
+          "from": 118.72,
+          "to": 142.65,
+          "wall": 25,
+          "void": 0,
+          "noSide": 25
+        },
+        {
+          "x": -435.19,
+          "z": -5425.89,
+          "from": 155.61,
+          "to": 173.56,
+          "wall": 19,
+          "void": 0,
+          "noSide": 19
+        },
+        {
+          "x": -440.67,
+          "z": -5456.32,
+          "from": 186.53,
+          "to": 210.46,
+          "wall": 25,
+          "void": 0,
+          "noSide": 25
+        },
+        {
+          "x": -447.74,
+          "z": -5495.57,
+          "from": 226.41,
+          "to": 239.38,
+          "wall": 14,
+          "void": 0,
+          "noSide": 13
+        },
+        {
+          "x": -453.61,
+          "z": -5560.5,
+          "from": 291.87,
+          "to": 305.69,
+          "wall": 15,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -453.67,
+          "z": -5591.26,
+          "from": 322.63,
+          "to": 343.55,
+          "wall": 22,
+          "void": 0,
+          "noSide": 22
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-1c741afc906ca1",
+      "district": "丰泽区",
+      "town": "丰泽街道",
+      "name": "未命名道路段 906ca1",
+      "width": 4,
+      "meters": 129.24665302196487,
+      "samples": 133,
+      "faults": 13,
+      "blocked": 13,
+      "noFloor": 1,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 459.14,
+          "z": 1990.64,
+          "from": 117.35,
+          "to": 129.25,
+          "wall": 13,
+          "void": 1,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-20dfa1ead8569b",
+      "district": "丰泽区",
+      "town": "城东街道",
+      "name": "未命名道路段 d8569b",
+      "width": 7,
+      "meters": 57.982936622860734,
+      "samples": 60,
+      "faults": 4,
+      "blocked": 4,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 5765.55,
+          "z": -141.4,
+          "from": 40.04,
+          "to": 43.03,
+          "wall": 4,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-26f2ea42a22b03",
+      "district": "丰泽区",
+      "town": "泉秀街道",
+      "name": "灯福街",
+      "width": 6,
+      "meters": 556.4003828624546,
+      "samples": 560,
+      "faults": 6,
+      "blocked": 6,
+      "noFloor": 4,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 624.8,
+          "z": 2330.22,
+          "from": 475.69,
+          "to": 480.66,
+          "wall": 6,
+          "void": 4,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-2a1394688baebb",
+      "district": "丰泽区",
+      "town": "泉秀街道",
+      "name": "未命名道路段 8baebb",
+      "width": 2,
+      "meters": 129.55146790338932,
+      "samples": 132,
+      "faults": 82,
+      "blocked": 0,
+      "noFloor": 82,
+      "noSide": 77,
+      "runs": [
+        {
+          "x": 2097.53,
+          "z": 4229.48,
+          "from": 1.96,
+          "to": 56.99,
+          "wall": 0,
+          "void": 57,
+          "noSide": 56
+        },
+        {
+          "x": 2049.57,
+          "z": 4277.15,
+          "from": 76.74,
+          "to": 99.63,
+          "wall": 0,
+          "void": 24,
+          "noSide": 20
+        },
+        {
+          "x": 2020.91,
+          "z": 4301.35,
+          "from": 115.59,
+          "to": 115.59,
+          "wall": 0,
+          "void": 1,
+          "noSide": 1
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-2b493b0fed592c",
+      "district": "丰泽区",
+      "town": "城东街道",
+      "name": "未命名道路段 ed592c",
+      "width": 6,
+      "meters": 256.3148046099104,
+      "samples": 258,
+      "faults": 35,
+      "blocked": 35,
+      "noFloor": 0,
+      "noSide": 29,
+      "runs": [
+        {
+          "x": 5189.45,
+          "z": -68.4,
+          "from": 26.99,
+          "to": 45.97,
+          "wall": 20,
+          "void": 0,
+          "noSide": 15
+        },
+        {
+          "x": 5361.9,
+          "z": -134.4,
+          "from": 237.45,
+          "to": 251.35,
+          "wall": 15,
+          "void": 0,
+          "noSide": 14
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-2e0d16a4103710",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 103710",
+      "width": 6,
+      "meters": 271.2100882965613,
+      "samples": 280,
+      "faults": 13,
+      "blocked": 13,
+      "noFloor": 0,
+      "noSide": 11,
+      "runs": [
+        {
+          "x": -362.99,
+          "z": -4763.91,
+          "from": 13.34,
+          "to": 24.83,
+          "wall": 13,
+          "void": 0,
+          "noSide": 11
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-33f22c8d40357a",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 40357a",
+      "width": 5,
+      "meters": 195.11017419109376,
+      "samples": 198,
+      "faults": 69,
+      "blocked": 0,
+      "noFloor": 69,
+      "noSide": 68,
+      "runs": [
+        {
+          "x": 3597.17,
+          "z": 3985.98,
+          "from": 0,
+          "to": 67.22,
+          "wall": 0,
+          "void": 69,
+          "noSide": 68
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-3c358c943f17da",
+      "district": "丰泽区",
+      "town": "城东街道",
+      "name": "未命名道路段 3f17da",
+      "width": 8,
+      "meters": 863.8374496668742,
+      "samples": 874,
+      "faults": 38,
+      "blocked": 38,
+      "noFloor": 0,
+      "noSide": 38,
+      "runs": [
+        {
+          "x": 5809.02,
+          "z": 263.48,
+          "from": 472.15,
+          "to": 491.95,
+          "wall": 21,
+          "void": 0,
+          "noSide": 21
+        },
+        {
+          "x": 5864.96,
+          "z": 314.12,
+          "from": 547.62,
+          "to": 563.48,
+          "wall": 17,
+          "void": 0,
+          "noSide": 17
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-3d60ff47adbfb3",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 adbfb3",
+      "width": 6,
+      "meters": 350.3411296161045,
+      "samples": 353,
+      "faults": 313,
+      "blocked": 0,
+      "noFloor": 313,
+      "noSide": 309,
+      "runs": [
+        {
+          "x": 2566.83,
+          "z": 4231.19,
+          "from": 0,
+          "to": 0.99,
+          "wall": 0,
+          "void": 2,
+          "noSide": 1
+        },
+        {
+          "x": 2581.03,
+          "z": 4208.52,
+          "from": 26.75,
+          "to": 50.56,
+          "wall": 0,
+          "void": 25,
+          "noSide": 24
+        },
+        {
+          "x": 2608.21,
+          "z": 4183.35,
+          "from": 64.47,
+          "to": 294.12,
+          "wall": 0,
+          "void": 231,
+          "noSide": 230
+        },
+        {
+          "x": 2807.19,
+          "z": 4063.11,
+          "from": 297.11,
+          "to": 350.34,
+          "wall": 0,
+          "void": 55,
+          "noSide": 54
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-43aa9054a43de3",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 a43de3",
+      "width": 6,
+      "meters": 521.0649477929953,
+      "samples": 525,
+      "faults": 21,
+      "blocked": 21,
+      "noFloor": 0,
+      "noSide": 21,
+      "runs": [
+        {
+          "x": -2378.19,
+          "z": -3073.83,
+          "from": 13.53,
+          "to": 32.44,
+          "wall": 21,
+          "void": 0,
+          "noSide": 21
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-440709be3f49c0",
+      "district": "丰泽区",
+      "town": "城东街道",
+      "name": "未命名道路段 3f49c0",
+      "width": 6,
+      "meters": 248.70327327954456,
+      "samples": 251,
+      "faults": 19,
+      "blocked": 19,
+      "noFloor": 0,
+      "noSide": 19,
+      "runs": [
+        {
+          "x": 6804.08,
+          "z": 99.33,
+          "from": 198.73,
+          "to": 216.71,
+          "wall": 19,
+          "void": 0,
+          "noSide": 19
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-47cdbf8a482bbe",
+      "district": "丰泽区",
+      "town": "城东街道",
+      "name": "未命名道路段 482bbe",
+      "width": 8,
+      "meters": 852.4702746544544,
+      "samples": 864,
+      "faults": 5,
+      "blocked": 5,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 5525.82,
+          "z": 550.65,
+          "from": 173.44,
+          "to": 177.36,
+          "wall": 5,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-53a956b04af57d",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 4af57d",
+      "width": 2,
+      "meters": 103.88725510004744,
+      "samples": 106,
+      "faults": 96,
+      "blocked": 0,
+      "noFloor": 96,
+      "noSide": 96,
+      "runs": [
+        {
+          "x": 3572.88,
+          "z": 3903.62,
+          "from": 9.85,
+          "to": 103.89,
+          "wall": 0,
+          "void": 96,
+          "noSide": 96
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-5693460d04c032",
+      "district": "丰泽区",
+      "town": "华大街道",
+      "name": "未命名道路段 04c032",
+      "width": 4,
+      "meters": 297.25834015137207,
+      "samples": 301,
+      "faults": 26,
+      "blocked": 26,
+      "noFloor": 23,
+      "noSide": 21,
+      "runs": [
+        {
+          "x": 5243.39,
+          "z": -2642.12,
+          "from": 41.42,
+          "to": 65.83,
+          "wall": 26,
+          "void": 23,
+          "noSide": 21
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-5a6799c11d585e",
+      "district": "丰泽区",
+      "town": "泉秀街道",
+      "name": "未命名道路段 1d585e",
+      "width": 4,
+      "meters": 31.516483262230746,
+      "samples": 41,
+      "faults": 10,
+      "blocked": 0,
+      "noFloor": 10,
+      "noSide": 7,
+      "runs": [
+        {
+          "x": 1923.54,
+          "z": 4105.01,
+          "from": 3.17,
+          "to": 6.35,
+          "wall": 0,
+          "void": 5,
+          "noSide": 4
+        },
+        {
+          "x": 1940.18,
+          "z": 4109.23,
+          "from": 24.52,
+          "to": 27.63,
+          "wall": 0,
+          "void": 5,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-5b31659a63e2fe",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 63e2fe",
+      "width": 4,
+      "meters": 622.1321183767496,
+      "samples": 627,
+      "faults": 133,
+      "blocked": 0,
+      "noFloor": 133,
+      "noSide": 129,
+      "runs": [
+        {
+          "x": -93.76,
+          "z": -2452.76,
+          "from": 0,
+          "to": 6.98,
+          "wall": 0,
+          "void": 8,
+          "noSide": 8
+        },
+        {
+          "x": -11.67,
+          "z": -2563.09,
+          "from": 137.52,
+          "to": 152.46,
+          "wall": 0,
+          "void": 16,
+          "noSide": 16
+        },
+        {
+          "x": -123.95,
+          "z": -2665.68,
+          "from": 312.72,
+          "to": 312.72,
+          "wall": 0,
+          "void": 1,
+          "noSide": 0
+        },
+        {
+          "x": -215,
+          "z": -2544.64,
+          "from": 467.29,
+          "to": 496.89,
+          "wall": 0,
+          "void": 31,
+          "noSide": 29
+        },
+        {
+          "x": -192.98,
+          "z": -2522.47,
+          "from": 500.87,
+          "to": 500.87,
+          "wall": 0,
+          "void": 1,
+          "noSide": 1
+        },
+        {
+          "x": -189.73,
+          "z": -2520.19,
+          "from": 504.85,
+          "to": 508.82,
+          "wall": 0,
+          "void": 5,
+          "noSide": 5
+        },
+        {
+          "x": -179.97,
+          "z": -2513.33,
+          "from": 516.77,
+          "to": 534.66,
+          "wall": 0,
+          "void": 19,
+          "noSide": 19
+        },
+        {
+          "x": -145.81,
+          "z": -2489.33,
+          "from": 558.52,
+          "to": 576.41,
+          "wall": 0,
+          "void": 19,
+          "noSide": 18
+        },
+        {
+          "x": -124.66,
+          "z": -2474.47,
+          "from": 584.36,
+          "to": 588.34,
+          "wall": 0,
+          "void": 5,
+          "noSide": 5
+        },
+        {
+          "x": -118.16,
+          "z": -2469.9,
+          "from": 592.31,
+          "to": 592.31,
+          "wall": 0,
+          "void": 1,
+          "noSide": 1
+        },
+        {
+          "x": -114.91,
+          "z": -2467.62,
+          "from": 596.29,
+          "to": 622.13,
+          "wall": 0,
+          "void": 27,
+          "noSide": 27
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-5b63358654727d",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 54727d",
+      "width": 5,
+      "meters": 450.1948994004647,
+      "samples": 455,
+      "faults": 283,
+      "blocked": 0,
+      "noFloor": 283,
+      "noSide": 282,
+      "runs": [
+        {
+          "x": 3597.17,
+          "z": 3985.98,
+          "from": 0,
+          "to": 280.42,
+          "wall": 0,
+          "void": 283,
+          "noSide": 282
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-652bc382ea9656",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 ea9656",
+      "width": 4,
+      "meters": 129.26260044712035,
+      "samples": 135,
+      "faults": 45,
+      "blocked": 0,
+      "noFloor": 45,
+      "noSide": 43,
+      "runs": [
+        {
+          "x": 3027.5,
+          "z": 3816.58,
+          "from": 0,
+          "to": 29.58,
+          "wall": 0,
+          "void": 31,
+          "noSide": 31
+        },
+        {
+          "x": 3082.53,
+          "z": 3768.84,
+          "from": 104.47,
+          "to": 116.89,
+          "wall": 0,
+          "void": 14,
+          "noSide": 12
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-69397ac77f209f",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 7f209f",
+      "width": 6,
+      "meters": 114.71218401656157,
+      "samples": 116,
+      "faults": 12,
+      "blocked": 12,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 183.58,
+          "z": -4541.57,
+          "from": 86.74,
+          "to": 97.73,
+          "wall": 12,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-776e7c3ecb2985",
+      "district": "丰泽区",
+      "town": "泉秀街道",
+      "name": "未命名道路段 cb2985",
+      "width": 4,
+      "meters": 495.19500742213245,
+      "samples": 511,
+      "faults": 204,
+      "blocked": 0,
+      "noFloor": 204,
+      "noSide": 141,
+      "runs": [
+        {
+          "x": 2044.61,
+          "z": 4124.91,
+          "from": 0,
+          "to": 4.57,
+          "wall": 0,
+          "void": 6,
+          "noSide": 4
+        },
+        {
+          "x": 2027.01,
+          "z": 4133.99,
+          "from": 20.82,
+          "to": 30.62,
+          "wall": 0,
+          "void": 11,
+          "noSide": 2
+        },
+        {
+          "x": 2014,
+          "z": 4138.07,
+          "from": 34.57,
+          "to": 216.03,
+          "wall": 0,
+          "void": 187,
+          "noSide": 135
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-7ecbd8a2af3a53",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 af3a53",
+      "width": 4,
+      "meters": 534.7770586801598,
+      "samples": 546,
+      "faults": 29,
+      "blocked": 29,
+      "noFloor": 0,
+      "noSide": 25,
+      "runs": [
+        {
+          "x": -2320.72,
+          "z": -3092.84,
+          "from": 7.7,
+          "to": 23.84,
+          "wall": 18,
+          "void": 0,
+          "noSide": 17
+        },
+        {
+          "x": -2348.31,
+          "z": -3110.17,
+          "from": 46.33,
+          "to": 55.85,
+          "wall": 11,
+          "void": 0,
+          "noSide": 8
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-8620962723c2fa",
+      "district": "丰泽区",
+      "town": "城东街道",
+      "name": "西辅路",
+      "width": 6,
+      "meters": 1370.5671164257544,
+      "samples": 1374,
+      "faults": 17,
+      "blocked": 17,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 5611.54,
+          "z": -554.8,
+          "from": 882.9,
+          "to": 898.86,
+          "wall": 17,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-88b9da4dab29cb",
+      "district": "丰泽区",
+      "town": "泉秀街道",
+      "name": "未命名道路段 ab29cb",
+      "width": 2,
+      "meters": 128.79381422566757,
+      "samples": 131,
+      "faults": 24,
+      "blocked": 0,
+      "noFloor": 24,
+      "noSide": 22,
+      "runs": [
+        {
+          "x": 1935.65,
+          "z": 4351.17,
+          "from": 84.97,
+          "to": 107.88,
+          "wall": 0,
+          "void": 24,
+          "noSide": 22
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-8aaef206190753",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 190753",
+      "width": 6,
+      "meters": 374.51112866849985,
+      "samples": 380,
+      "faults": 30,
+      "blocked": 30,
+      "noFloor": 28,
+      "noSide": 24,
+      "runs": [
+        {
+          "x": -2745.55,
+          "z": -4436.82,
+          "from": 149.46,
+          "to": 177.62,
+          "wall": 30,
+          "void": 28,
+          "noSide": 24
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-8b9739462e03f0",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "段湖路",
+      "width": 4,
+      "meters": 731.010848534964,
+      "samples": 738,
+      "faults": 24,
+      "blocked": 24,
+      "noFloor": 19,
+      "noSide": 18,
+      "runs": [
+        {
+          "x": -1630.53,
+          "z": -1914.44,
+          "from": 626.42,
+          "to": 631.37,
+          "wall": 6,
+          "void": 4,
+          "noSide": 3
+        },
+        {
+          "x": -1620.63,
+          "z": -1905.06,
+          "from": 640.33,
+          "to": 657.27,
+          "wall": 18,
+          "void": 15,
+          "noSide": 15
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-8d2f1269cf9312",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 cf9312",
+      "width": 4,
+      "meters": 107.38913312361241,
+      "samples": 112,
+      "faults": 75,
+      "blocked": 75,
+      "noFloor": 0,
+      "noSide": 74,
+      "runs": [
+        {
+          "x": -588.88,
+          "z": -2587.95,
+          "from": 34.23,
+          "to": 107.39,
+          "wall": 75,
+          "void": 0,
+          "noSide": 74
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-91cdd2d650ea52",
+      "district": "丰泽区",
+      "town": "城东街道",
+      "name": "未命名道路段 50ea52",
+      "width": 2,
+      "meters": 275.5336540623525,
+      "samples": 280,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 3,
+      "runs": [
+        {
+          "x": 7000.65,
+          "z": 1442.81,
+          "from": 210.72,
+          "to": 213.72,
+          "wall": 0,
+          "void": 4,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-932353bbb77678",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 b77678",
+      "width": 6,
+      "meters": 359.4490285144752,
+      "samples": 361,
+      "faults": 11,
+      "blocked": 11,
+      "noFloor": 0,
+      "noSide": 10,
+      "runs": [
+        {
+          "x": -140.03,
+          "z": -4803.15,
+          "from": 12.98,
+          "to": 22.96,
+          "wall": 11,
+          "void": 0,
+          "noSide": 10
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-943459c8d9c0b0",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 d9c0b0",
+      "width": 6,
+      "meters": 122.47680167242599,
+      "samples": 127,
+      "faults": 17,
+      "blocked": 17,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -626.94,
+          "z": -4603.09,
+          "from": 94.8,
+          "to": 110.61,
+          "wall": 17,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-9451812a58832a",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 58832a",
+      "width": 6,
+      "meters": 117.07314088268714,
+      "samples": 122,
+      "faults": 17,
+      "blocked": 17,
+      "noFloor": 0,
+      "noSide": 14,
+      "runs": [
+        {
+          "x": -121.12,
+          "z": -5054.33,
+          "from": 82.94,
+          "to": 98.54,
+          "wall": 17,
+          "void": 0,
+          "noSide": 14
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-981575f21e7f72",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 1e7f72",
+      "width": 4,
+      "meters": 115.2148710019675,
+      "samples": 117,
+      "faults": 9,
+      "blocked": 0,
+      "noFloor": 9,
+      "noSide": 9,
+      "runs": [
+        {
+          "x": -98.5,
+          "z": -2446.38,
+          "from": 107.27,
+          "to": 115.21,
+          "wall": 0,
+          "void": 9,
+          "noSide": 9
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-99fe732c483e5c",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 483e5c",
+      "width": 6,
+      "meters": 142.38788325618282,
+      "samples": 144,
+      "faults": 131,
+      "blocked": 0,
+      "noFloor": 131,
+      "noSide": 130,
+      "runs": [
+        {
+          "x": 2998.01,
+          "z": 4022.82,
+          "from": 0,
+          "to": 73.83,
+          "wall": 0,
+          "void": 75,
+          "noSide": 75
+        },
+        {
+          "x": 2917.42,
+          "z": 4036.34,
+          "from": 81.77,
+          "to": 129.46,
+          "wall": 0,
+          "void": 49,
+          "noSide": 49
+        },
+        {
+          "x": 2864.19,
+          "z": 4048.72,
+          "from": 136.42,
+          "to": 142.39,
+          "wall": 0,
+          "void": 7,
+          "noSide": 6
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-9b78aa8aa53d55",
+      "district": "丰泽区",
+      "town": "丰泽街道",
+      "name": "未命名道路段 a53d55",
+      "width": 2,
+      "meters": 48.515195557680755,
+      "samples": 50,
+      "faults": 22,
+      "blocked": 22,
+      "noFloor": 17,
+      "noSide": 18,
+      "runs": [
+        {
+          "x": 1572.78,
+          "z": 1738.13,
+          "from": 2.97,
+          "to": 23.76,
+          "wall": 22,
+          "void": 17,
+          "noSide": 18
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-9d4c2585d3ee10",
+      "district": "丰泽区",
+      "town": "丰泽街道",
+      "name": "未命名道路段 d3ee10",
+      "width": 4,
+      "meters": 94.40544256403119,
+      "samples": 97,
+      "faults": 2,
+      "blocked": 2,
+      "noFloor": 1,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 919.59,
+          "z": 1749.82,
+          "from": 93.42,
+          "to": 94.41,
+          "wall": 2,
+          "void": 1,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-9e17d176e62a2e",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 e62a2e",
+      "width": 6,
+      "meters": 95.55713239853114,
+      "samples": 100,
+      "faults": 26,
+      "blocked": 26,
+      "noFloor": 0,
+      "noSide": 22,
+      "runs": [
+        {
+          "x": -133.68,
+          "z": -5037.82,
+          "from": 18.35,
+          "to": 33.46,
+          "wall": 17,
+          "void": 0,
+          "noSide": 15
+        },
+        {
+          "x": -119.78,
+          "z": -5019.59,
+          "from": 44.16,
+          "to": 51.86,
+          "wall": 9,
+          "void": 0,
+          "noSide": 7
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-a01d90d9afbb54",
+      "district": "丰泽区",
+      "town": "泉秀街道",
+      "name": "未命名道路段 afbb54",
+      "width": 2,
+      "meters": 117.97373037170483,
+      "samples": 122,
+      "faults": 93,
+      "blocked": 0,
+      "noFloor": 93,
+      "noSide": 61,
+      "runs": [
+        {
+          "x": 2075.96,
+          "z": 4123.76,
+          "from": 3.87,
+          "to": 21.26,
+          "wall": 0,
+          "void": 19,
+          "noSide": 15
+        },
+        {
+          "x": 2052.35,
+          "z": 4132.31,
+          "from": 29.13,
+          "to": 29.13,
+          "wall": 0,
+          "void": 1,
+          "noSide": 0
+        },
+        {
+          "x": 2044.39,
+          "z": 4136,
+          "from": 37.97,
+          "to": 64.13,
+          "wall": 0,
+          "void": 28,
+          "noSide": 11
+        },
+        {
+          "x": 2014.29,
+          "z": 4141.72,
+          "from": 68.69,
+          "to": 81.28,
+          "wall": 0,
+          "void": 14,
+          "noSide": 10
+        },
+        {
+          "x": 1996.77,
+          "z": 4149.95,
+          "from": 88.23,
+          "to": 117.97,
+          "wall": 0,
+          "void": 31,
+          "noSide": 25
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-a15f13afa7e5cb",
+      "district": "丰泽区",
+      "town": "泉秀街道",
+      "name": "未命名道路段 a7e5cb",
+      "width": 2,
+      "meters": 373.5054289632004,
+      "samples": 383,
+      "faults": 74,
+      "blocked": 0,
+      "noFloor": 74,
+      "noSide": 62,
+      "runs": [
+        {
+          "x": 1850.55,
+          "z": 4234.37,
+          "from": 160.91,
+          "to": 178.55,
+          "wall": 0,
+          "void": 19,
+          "noSide": 17
+        },
+        {
+          "x": 1891.3,
+          "z": 4228.56,
+          "from": 203.08,
+          "to": 215.86,
+          "wall": 0,
+          "void": 14,
+          "noSide": 7
+        },
+        {
+          "x": 1938.58,
+          "z": 4233.7,
+          "from": 252.37,
+          "to": 259.13,
+          "wall": 0,
+          "void": 8,
+          "noSide": 6
+        },
+        {
+          "x": 2021.18,
+          "z": 4214.74,
+          "from": 339.36,
+          "to": 370.57,
+          "wall": 0,
+          "void": 33,
+          "noSide": 32
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-a2822db18bce5b",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 8bce5b",
+      "width": 6,
+      "meters": 332.5717052274378,
+      "samples": 341,
+      "faults": 124,
+      "blocked": 0,
+      "noFloor": 124,
+      "noSide": 123,
+      "runs": [
+        {
+          "x": 3147.04,
+          "z": 4149.44,
+          "from": 212.58,
+          "to": 332.57,
+          "wall": 0,
+          "void": 124,
+          "noSide": 123
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-a64afa1da7e5b2",
+      "district": "丰泽区",
+      "town": "东湖街道",
+      "name": "未命名道路段 a7e5b2",
+      "width": 6,
+      "meters": 101.27542327236662,
+      "samples": 104,
+      "faults": 1,
+      "blocked": 1,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 2679.01,
+          "z": 1051.14,
+          "from": 42.88,
+          "to": 42.88,
+          "wall": 1,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-a6616973aaafef",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 aaafef",
+      "width": 6,
+      "meters": 74.77662605452136,
+      "samples": 78,
+      "faults": 1,
+      "blocked": 1,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -157.07,
+          "z": -2340.7,
+          "from": 23.41,
+          "to": 23.41,
+          "wall": 1,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-aad16084d2047a",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 d2047a",
+      "width": 6,
+      "meters": 75.19353649880922,
+      "samples": 80,
+      "faults": 50,
+      "blocked": 50,
+      "noFloor": 48,
+      "noSide": 48,
+      "runs": [
+        {
+          "x": -1450.77,
+          "z": -6242.64,
+          "from": 13.34,
+          "to": 60.42,
+          "wall": 50,
+          "void": 48,
+          "noSide": 48
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-ad81a8d46a1c9d",
+      "district": "丰泽区",
+      "town": "泉秀街道",
+      "name": "未命名道路段 6a1c9d",
+      "width": 2,
+      "meters": 180.20402196036,
+      "samples": 187,
+      "faults": 65,
+      "blocked": 0,
+      "noFloor": 65,
+      "noSide": 59,
+      "runs": [
+        {
+          "x": 1992.04,
+          "z": 4153.78,
+          "from": 1.94,
+          "to": 35.65,
+          "wall": 0,
+          "void": 36,
+          "noSide": 33
+        },
+        {
+          "x": 1865.99,
+          "z": 4170.4,
+          "from": 130.86,
+          "to": 158.71,
+          "wall": 0,
+          "void": 29,
+          "noSide": 26
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-adad4095e382f8",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 e382f8",
+      "width": 6,
+      "meters": 164.59643431114333,
+      "samples": 171,
+      "faults": 163,
+      "blocked": 0,
+      "noFloor": 163,
+      "noSide": 156,
+      "runs": [
+        {
+          "x": 2858.37,
+          "z": 4050.05,
+          "from": 0,
+          "to": 8.46,
+          "wall": 0,
+          "void": 10,
+          "noSide": 7
+        },
+        {
+          "x": 2872.44,
+          "z": 4059.1,
+          "from": 17.11,
+          "to": 164.6,
+          "wall": 0,
+          "void": 153,
+          "noSide": 149
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-ae1f914aa17e24",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 a17e24",
+      "width": 6,
+      "meters": 536.5398367991922,
+      "samples": 544,
+      "faults": 18,
+      "blocked": 18,
+      "noFloor": 0,
+      "noSide": 10,
+      "runs": [
+        {
+          "x": -641.66,
+          "z": -3469.84,
+          "from": 116.34,
+          "to": 133.33,
+          "wall": 18,
+          "void": 0,
+          "noSide": 10
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-b180f1c3d5365d",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 d5365d",
+      "width": 6,
+      "meters": 385.08380229880663,
+      "samples": 396,
+      "faults": 5,
+      "blocked": 5,
+      "noFloor": 0,
+      "noSide": 5,
+      "runs": [
+        {
+          "x": -2392.12,
+          "z": -3080.68,
+          "from": 381.09,
+          "to": 385.08,
+          "wall": 5,
+          "void": 0,
+          "noSide": 5
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-b3229f8f460651",
+      "district": "丰泽区",
+      "town": "城东街道",
+      "name": "未命名道路段 460651",
+      "width": 6,
+      "meters": 48.332175661694436,
+      "samples": 50,
+      "faults": 22,
+      "blocked": 22,
+      "noFloor": 0,
+      "noSide": 20,
+      "runs": [
+        {
+          "x": 5439.49,
+          "z": -89.86,
+          "from": 7.97,
+          "to": 28.9,
+          "wall": 22,
+          "void": 0,
+          "noSide": 20
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-b3e61bf0bfa07b",
+      "district": "丰泽区",
+      "town": "丰泽街道",
+      "name": "未命名道路段 bfa07b",
+      "width": 6,
+      "meters": 54.752067540869795,
+      "samples": 56,
+      "faults": 7,
+      "blocked": 7,
+      "noFloor": 2,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 1162.6,
+          "z": 2276.65,
+          "from": 37.83,
+          "to": 43.8,
+          "wall": 7,
+          "void": 2,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-b499aebf10e690",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 10e690",
+      "width": 6,
+      "meters": 592.4059730288335,
+      "samples": 597,
+      "faults": 82,
+      "blocked": 0,
+      "noFloor": 82,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 2566.83,
+          "z": 4231.19,
+          "from": 0,
+          "to": 80.9,
+          "wall": 0,
+          "void": 82,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-b6ac7da185c68d",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 85c68d",
+      "width": 4,
+      "meters": 356.28768043980483,
+      "samples": 363,
+      "faults": 10,
+      "blocked": 10,
+      "noFloor": 6,
+      "noSide": 4,
+      "runs": [
+        {
+          "x": -2337.24,
+          "z": -6141.64,
+          "from": 40.32,
+          "to": 46.15,
+          "wall": 7,
+          "void": 5,
+          "noSide": 4
+        },
+        {
+          "x": -2341.26,
+          "z": -5981.77,
+          "from": 257.48,
+          "to": 259.45,
+          "wall": 3,
+          "void": 1,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-bdfe8055fe1e02",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 fe1e02",
+      "width": 6,
+      "meters": 251.9158328714524,
+      "samples": 254,
+      "faults": 14,
+      "blocked": 14,
+      "noFloor": 0,
+      "noSide": 8,
+      "runs": [
+        {
+          "x": -134.63,
+          "z": -4563.29,
+          "from": 18.97,
+          "to": 31.95,
+          "wall": 14,
+          "void": 0,
+          "noSide": 8
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-bffe8b72228367",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 228367",
+      "width": 2,
+      "meters": 1334.184724770155,
+      "samples": 1344,
+      "faults": 135,
+      "blocked": 0,
+      "noFloor": 135,
+      "noSide": 131,
+      "runs": [
+        {
+          "x": 3765.37,
+          "z": 4371.36,
+          "from": 82.6,
+          "to": 109.55,
+          "wall": 0,
+          "void": 28,
+          "noSide": 28
+        },
+        {
+          "x": 3729.1,
+          "z": 4378.34,
+          "from": 119.53,
+          "to": 164.45,
+          "wall": 0,
+          "void": 46,
+          "noSide": 44
+        },
+        {
+          "x": 3673.23,
+          "z": 4389.09,
+          "from": 176.43,
+          "to": 236.27,
+          "wall": 0,
+          "void": 61,
+          "noSide": 59
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-c0a435e5bd1947",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 bd1947",
+      "width": 6,
+      "meters": 260.4642321360511,
+      "samples": 262,
+      "faults": 215,
+      "blocked": 0,
+      "noFloor": 215,
+      "noSide": 214,
+      "runs": [
+        {
+          "x": 2343.3,
+          "z": 4364.64,
+          "from": 0,
+          "to": 128.78,
+          "wall": 0,
+          "void": 130,
+          "noSide": 129
+        },
+        {
+          "x": 2490.16,
+          "z": 4279.6,
+          "from": 169.71,
+          "to": 216.62,
+          "wall": 0,
+          "void": 48,
+          "noSide": 48
+        },
+        {
+          "x": 2537.48,
+          "z": 4251.8,
+          "from": 224.6,
+          "to": 260.46,
+          "wall": 0,
+          "void": 37,
+          "noSide": 37
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-c31bf9671e1048",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 1e1048",
+      "width": 5,
+      "meters": 245.43338885656885,
+      "samples": 249,
+      "faults": 19,
+      "blocked": 19,
+      "noFloor": 0,
+      "noSide": 17,
+      "runs": [
+        {
+          "x": -2122.36,
+          "z": -2665.91,
+          "from": 20.92,
+          "to": 38.62,
+          "wall": 19,
+          "void": 0,
+          "noSide": 17
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-c31f81254ef722",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "玉苍路",
+      "width": 6,
+      "meters": 491.04261169474876,
+      "samples": 493,
+      "faults": 9,
+      "blocked": 9,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -114.61,
+          "z": -5546.53,
+          "from": 456.11,
+          "to": 464.1,
+          "wall": 9,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-c354597213a107",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 13a107",
+      "width": 4,
+      "meters": 133.9009298230854,
+      "samples": 136,
+      "faults": 7,
+      "blocked": 7,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 2764.99,
+          "z": 3521.21,
+          "from": 0.99,
+          "to": 6.93,
+          "wall": 7,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-c8e595fb0100e1",
+      "district": "丰泽区",
+      "town": "泉秀街道",
+      "name": "未命名道路段 0100e1",
+      "width": 2,
+      "meters": 436.96399695242064,
+      "samples": 439,
+      "faults": 98,
+      "blocked": 98,
+      "noFloor": 96,
+      "noSide": 97,
+      "runs": [
+        {
+          "x": 792.26,
+          "z": 3393.81,
+          "from": 136.81,
+          "to": 233.67,
+          "wall": 98,
+          "void": 96,
+          "noSide": 97
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-c9bf8e3d3a0ac0",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 3a0ac0",
+      "width": 6,
+      "meters": 786.18695915765,
+      "samples": 799,
+      "faults": 18,
+      "blocked": 18,
+      "noFloor": 0,
+      "noSide": 11,
+      "runs": [
+        {
+          "x": 868.03,
+          "z": -5652.61,
+          "from": 164.48,
+          "to": 180.89,
+          "wall": 18,
+          "void": 0,
+          "noSide": 11
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-c9e6d097d0ad96",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 d0ad96",
+      "width": 4,
+      "meters": 130.85139785244448,
+      "samples": 136,
+      "faults": 10,
+      "blocked": 0,
+      "noFloor": 10,
+      "noSide": 7,
+      "runs": [
+        {
+          "x": -558.98,
+          "z": -2494.59,
+          "from": 47.67,
+          "to": 56.46,
+          "wall": 0,
+          "void": 10,
+          "noSide": 7
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-cac60465d02432",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 d02432",
+      "width": 6,
+      "meters": 191.0771107774032,
+      "samples": 195,
+      "faults": 117,
+      "blocked": 117,
+      "noFloor": 0,
+      "noSide": 107,
+      "runs": [
+        {
+          "x": -749.72,
+          "z": -3377.6,
+          "from": 32.36,
+          "to": 146.35,
+          "wall": 117,
+          "void": 0,
+          "noSide": 107
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-d2eaa74ba9f02d",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 a9f02d",
+      "width": 4,
+      "meters": 580.6795442110978,
+      "samples": 586,
+      "faults": 242,
+      "blocked": 0,
+      "noFloor": 242,
+      "noSide": 230,
+      "runs": [
+        {
+          "x": 3403.31,
+          "z": 4265.72,
+          "from": 235.93,
+          "to": 244.88,
+          "wall": 0,
+          "void": 10,
+          "noSide": 5
+        },
+        {
+          "x": 3445.37,
+          "z": 4280.63,
+          "from": 280.68,
+          "to": 363.26,
+          "wall": 0,
+          "void": 84,
+          "noSide": 83
+        },
+        {
+          "x": 3537.99,
+          "z": 4321.25,
+          "from": 381.96,
+          "to": 407.65,
+          "wall": 0,
+          "void": 27,
+          "noSide": 25
+        },
+        {
+          "x": 3587.25,
+          "z": 4321.21,
+          "from": 432.6,
+          "to": 464.55,
+          "wall": 0,
+          "void": 33,
+          "noSide": 30
+        },
+        {
+          "x": 3648.15,
+          "z": 4310.16,
+          "from": 494.49,
+          "to": 580.68,
+          "wall": 0,
+          "void": 88,
+          "noSide": 87
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-d9045e70a04627",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 a04627",
+      "width": 6,
+      "meters": 123.35529658319923,
+      "samples": 125,
+      "faults": 17,
+      "blocked": 17,
+      "noFloor": 15,
+      "noSide": 12,
+      "runs": [
+        {
+          "x": 2671.05,
+          "z": 3509.93,
+          "from": 23.79,
+          "to": 39.64,
+          "wall": 17,
+          "void": 15,
+          "noSide": 12
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-d943d30559d095",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 59d095",
+      "width": 6,
+      "meters": 726.2707832763125,
+      "samples": 730,
+      "faults": 618,
+      "blocked": 0,
+      "noFloor": 618,
+      "noSide": 610,
+      "runs": [
+        {
+          "x": 3133.88,
+          "z": 4037.38,
+          "from": 0,
+          "to": 135.23,
+          "wall": 0,
+          "void": 137,
+          "noSide": 137
+        },
+        {
+          "x": 3278.76,
+          "z": 4064.63,
+          "from": 148.06,
+          "to": 152.01,
+          "wall": 0,
+          "void": 5,
+          "noSide": 5
+        },
+        {
+          "x": 3285.9,
+          "z": 4067.99,
+          "from": 155.96,
+          "to": 160.9,
+          "wall": 0,
+          "void": 6,
+          "noSide": 1
+        },
+        {
+          "x": 3297.52,
+          "z": 4073.45,
+          "from": 168.79,
+          "to": 204.41,
+          "wall": 0,
+          "void": 37,
+          "noSide": 36
+        },
+        {
+          "x": 3333.37,
+          "z": 4090.27,
+          "from": 208.39,
+          "to": 328.86,
+          "wall": 0,
+          "void": 122,
+          "noSide": 122
+        },
+        {
+          "x": 3461.39,
+          "z": 4150.24,
+          "from": 349.76,
+          "to": 374.65,
+          "wall": 0,
+          "void": 26,
+          "noSide": 26
+        },
+        {
+          "x": 3500.25,
+          "z": 4168.35,
+          "from": 392.64,
+          "to": 510.52,
+          "wall": 0,
+          "void": 119,
+          "noSide": 118
+        },
+        {
+          "x": 3615.36,
+          "z": 4221.7,
+          "from": 519.51,
+          "to": 541.48,
+          "wall": 0,
+          "void": 23,
+          "noSide": 23
+        },
+        {
+          "x": 3644.33,
+          "z": 4235.2,
+          "from": 551.47,
+          "to": 574.44,
+          "wall": 0,
+          "void": 24,
+          "noSide": 23
+        },
+        {
+          "x": 3676.92,
+          "z": 4250.39,
+          "from": 587.43,
+          "to": 644.36,
+          "wall": 0,
+          "void": 58,
+          "noSide": 58
+        },
+        {
+          "x": 3733.46,
+          "z": 4275.61,
+          "from": 649.35,
+          "to": 685.32,
+          "wall": 0,
+          "void": 37,
+          "noSide": 37
+        },
+        {
+          "x": 3771.31,
+          "z": 4291.26,
+          "from": 690.31,
+          "to": 713.28,
+          "wall": 0,
+          "void": 24,
+          "noSide": 24
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-da5d4dcdaa3beb",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 aa3beb",
+      "width": 6,
+      "meters": 36.75176866492281,
+      "samples": 38,
+      "faults": 2,
+      "blocked": 2,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -875.09,
+          "z": -4976.38,
+          "from": 0,
+          "to": 0.99,
+          "wall": 2,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-e1a9387b3a9389",
+      "district": "丰泽区",
+      "town": "丰泽街道",
+      "name": "未命名道路段 3a9389",
+      "width": 6,
+      "meters": 61.31850699421804,
+      "samples": 63,
+      "faults": 22,
+      "blocked": 22,
+      "noFloor": 19,
+      "noSide": 12,
+      "runs": [
+        {
+          "x": 1201.27,
+          "z": 2286.02,
+          "from": 37.58,
+          "to": 58.35,
+          "wall": 22,
+          "void": 19,
+          "noSide": 12
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-e20db4be301af4",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "name": "未命名道路段 301af4",
+      "width": 6,
+      "meters": 136.8959385522278,
+      "samples": 139,
+      "faults": 92,
+      "blocked": 0,
+      "noFloor": 92,
+      "noSide": 89,
+      "runs": [
+        {
+          "x": 3133.88,
+          "z": 4037.38,
+          "from": 0,
+          "to": 64.49,
+          "wall": 0,
+          "void": 66,
+          "noSide": 65
+        },
+        {
+          "x": 3043.58,
+          "z": 4024.98,
+          "from": 91.27,
+          "to": 106.15,
+          "wall": 0,
+          "void": 16,
+          "noSide": 14
+        },
+        {
+          "x": 3006.93,
+          "z": 4023.24,
+          "from": 127.97,
+          "to": 136.9,
+          "wall": 0,
+          "void": 10,
+          "noSide": 10
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-e4d6d3380ca484",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "name": "未命名道路段 0ca484",
+      "width": 4,
+      "meters": 103.10593120655142,
+      "samples": 107,
+      "faults": 46,
+      "blocked": 46,
+      "noFloor": 46,
+      "noSide": 46,
+      "runs": [
+        {
+          "x": -2201.08,
+          "z": -6121.81,
+          "from": 56.24,
+          "to": 99.56,
+          "wall": 46,
+          "void": 46,
+          "noSide": 46
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-ec564e24202bbc",
+      "district": "丰泽区",
+      "town": "泉秀街道",
+      "name": "未命名道路段 202bbc",
+      "width": 2,
+      "meters": 255.32938561763044,
+      "samples": 259,
+      "faults": 54,
+      "blocked": 0,
+      "noFloor": 54,
+      "noSide": 49,
+      "runs": [
+        {
+          "x": 1918.48,
+          "z": 4241.62,
+          "from": 134.8,
+          "to": 143.7,
+          "wall": 0,
+          "void": 10,
+          "noSide": 7
+        },
+        {
+          "x": 1951.84,
+          "z": 4250.09,
+          "from": 169.62,
+          "to": 194.49,
+          "wall": 0,
+          "void": 26,
+          "noSide": 25
+        },
+        {
+          "x": 1995.39,
+          "z": 4283.09,
+          "from": 225.15,
+          "to": 241.85,
+          "wall": 0,
+          "void": 18,
+          "noSide": 17
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-ecf87b7174247a",
+      "district": "丰泽区",
+      "town": "东湖街道",
+      "name": "未命名道路段 74247a",
+      "width": 2,
+      "meters": 420.97569497773225,
+      "samples": 435,
+      "faults": 15,
+      "blocked": 15,
+      "noFloor": 8,
+      "noSide": 9,
+      "runs": [
+        {
+          "x": 1299.44,
+          "z": 206.81,
+          "from": 381.5,
+          "to": 384.38,
+          "wall": 4,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": 1297.94,
+          "z": 216.28,
+          "from": 391.09,
+          "to": 392.07,
+          "wall": 2,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": 1291.18,
+          "z": 233.53,
+          "from": 409.62,
+          "to": 417.19,
+          "wall": 9,
+          "void": 8,
+          "noSide": 9
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-ed70bd0c44ab17",
+      "district": "丰泽区",
+      "town": "东湖街道",
+      "name": "未命名道路段 44ab17",
+      "width": 4,
+      "meters": 40.93977892655113,
+      "samples": 43,
+      "faults": 22,
+      "blocked": 22,
+      "noFloor": 0,
+      "noSide": 20,
+      "runs": [
+        {
+          "x": 2237.8,
+          "z": 292.06,
+          "from": 20.91,
+          "to": 40.94,
+          "wall": 22,
+          "void": 0,
+          "noSide": 20
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-efca3e07630e3f",
+      "district": "丰泽区",
+      "town": "东湖街道",
+      "name": "未命名道路段 630e3f",
+      "width": 4,
+      "meters": 60.1212707783196,
+      "samples": 62,
+      "faults": 4,
+      "blocked": 4,
+      "noFloor": 0,
+      "noSide": 1,
+      "runs": [
+        {
+          "x": 2263.15,
+          "z": 317.53,
+          "from": 32.52,
+          "to": 35.48,
+          "wall": 4,
+          "void": 0,
+          "noSide": 1
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-f41d95fdda22fd",
+      "district": "丰泽区",
+      "town": "泉秀街道",
+      "name": "未命名道路段 da22fd",
+      "width": 2,
+      "meters": 493.5179785847962,
+      "samples": 507,
+      "faults": 13,
+      "blocked": 0,
+      "noFloor": 13,
+      "noSide": 9,
+      "runs": [
+        {
+          "x": 1987.94,
+          "z": 4113.78,
+          "from": 295.77,
+          "to": 307.17,
+          "wall": 0,
+          "void": 13,
+          "noSide": 9
+        }
+      ]
+    },
+    {
+      "id": "fz-r2-f8175bd97defa6",
+      "district": "丰泽区",
+      "town": "东湖街道",
+      "name": "未命名道路段 7defa6",
+      "width": 4,
+      "meters": 42.31732354439022,
+      "samples": 45,
+      "faults": 14,
+      "blocked": 14,
+      "noFloor": 0,
+      "noSide": 12,
+      "runs": [
+        {
+          "x": 2232.96,
+          "z": 274.74,
+          "from": 0,
+          "to": 12.63,
+          "wall": 14,
+          "void": 0,
+          "noSide": 12
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-007239151722e6e4",
+      "district": "晋江市",
+      "town": "西园街道",
+      "name": "未命名住宅道路段·99fd085c",
+      "width": 6,
+      "meters": 477.4217488314353,
+      "samples": 482,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 1,
+      "runs": [
+        {
+          "x": -4601.83,
+          "z": 9110.56,
+          "from": 14.11,
+          "to": 17.07,
+          "wall": 0,
+          "void": 4,
+          "noSide": 1
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-024024ac993285d4",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·8d56b5e7",
+      "width": 6,
+      "meters": 661.4998320181056,
+      "samples": 667,
+      "faults": 46,
+      "blocked": 0,
+      "noFloor": 46,
+      "noSide": 44,
+      "runs": [
+        {
+          "x": -5098.09,
+          "z": 7086.9,
+          "from": 79.19,
+          "to": 124.03,
+          "wall": 0,
+          "void": 46,
+          "noSide": 44
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-0bbdb8e585cbabd3",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "望江路",
+      "width": 10,
+      "meters": 1340.8093063967458,
+      "samples": 1353,
+      "faults": 9,
+      "blocked": 9,
+      "noFloor": 7,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -1381.85,
+          "z": 2594.77,
+          "from": 1278.03,
+          "to": 1286.01,
+          "wall": 9,
+          "void": 7,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-17139f123b3bd5f3",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "池峰路",
+      "width": 10,
+      "meters": 1618.1386341866282,
+      "samples": 1630,
+      "faults": 46,
+      "blocked": 28,
+      "noFloor": 44,
+      "noSide": 38,
+      "runs": [
+        {
+          "x": -1963.38,
+          "z": 3842.68,
+          "from": 833.06,
+          "to": 849.92,
+          "wall": 0,
+          "void": 18,
+          "noSide": 18
+        },
+        {
+          "x": -2059.27,
+          "z": 3729.59,
+          "from": 981.33,
+          "to": 1008.29,
+          "wall": 28,
+          "void": 26,
+          "noSide": 20
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-17adef58bf548598",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·9e828541",
+      "width": 6,
+      "meters": 631.1813838198645,
+      "samples": 638,
+      "faults": 3,
+      "blocked": 0,
+      "noFloor": 3,
+      "noSide": 3,
+      "runs": [
+        {
+          "x": -45.08,
+          "z": 7308.29,
+          "from": 185.72,
+          "to": 187.71,
+          "wall": 0,
+          "void": 3,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-186cb40e940b41f3",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名道路段·ca49af7b",
+      "width": 13,
+      "meters": 2189.372565010333,
+      "samples": 2199,
+      "faults": 18,
+      "blocked": 0,
+      "noFloor": 18,
+      "noSide": 18,
+      "runs": [
+        {
+          "x": -964.36,
+          "z": 3100.64,
+          "from": 414.76,
+          "to": 431.73,
+          "wall": 0,
+          "void": 18,
+          "noSide": 18
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-18e23470d9cee192",
+      "district": "晋江市",
+      "town": "紫帽镇",
+      "name": "未命名道路段·b0e6862c",
+      "width": 10,
+      "meters": 694.2351683894874,
+      "samples": 701,
+      "faults": 1,
+      "blocked": 0,
+      "noFloor": 1,
+      "noSide": 1,
+      "runs": [
+        {
+          "x": -6247.53,
+          "z": 5277.04,
+          "from": 25.68,
+          "to": 25.68,
+          "wall": 0,
+          "void": 1,
+          "noSide": 1
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-23d0015935b8390a",
+      "district": "晋江市",
+      "town": "西滨镇",
+      "name": "未命名住宅道路段·c46fa903",
+      "width": 6,
+      "meters": 724.7644628872252,
+      "samples": 728,
+      "faults": 19,
+      "blocked": 0,
+      "noFloor": 19,
+      "noSide": 17,
+      "runs": [
+        {
+          "x": 4776.64,
+          "z": 14011.76,
+          "from": 508.75,
+          "to": 526.72,
+          "wall": 0,
+          "void": 19,
+          "noSide": 17
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-251742018378d77f",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·11e3731c",
+      "width": 6,
+      "meters": 491.5312347361796,
+      "samples": 494,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 4,
+      "runs": [
+        {
+          "x": -193.49,
+          "z": 7746.91,
+          "from": 466.53,
+          "to": 469.53,
+          "wall": 0,
+          "void": 4,
+          "noSide": 4
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-2b1f422b9ab5276d",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·bb3f36c2",
+      "width": 6,
+      "meters": 634.3185814102072,
+      "samples": 642,
+      "faults": 30,
+      "blocked": 0,
+      "noFloor": 30,
+      "noSide": 23,
+      "runs": [
+        {
+          "x": -1794.09,
+          "z": 3621.62,
+          "from": 477.85,
+          "to": 506.46,
+          "wall": 0,
+          "void": 30,
+          "noSide": 23
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-35ec09edb730485c",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "绿洲路",
+      "width": 10,
+      "meters": 1849.9382199564513,
+      "samples": 1856,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 3,
+      "runs": [
+        {
+          "x": -86.1,
+          "z": 7519.73,
+          "from": 1084.61,
+          "to": 1087.61,
+          "wall": 0,
+          "void": 4,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-36c84fcc8f01eb1e",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名三级道路段·c68b5868",
+      "width": 8,
+      "meters": 581.9871210641166,
+      "samples": 587,
+      "faults": 3,
+      "blocked": 0,
+      "noFloor": 3,
+      "noSide": 2,
+      "runs": [
+        {
+          "x": -1157.7,
+          "z": 4587.84,
+          "from": 1.93,
+          "to": 3.86,
+          "wall": 0,
+          "void": 3,
+          "noSide": 2
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-3844b67138499e3b",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "池峰路",
+      "width": 10,
+      "meters": 2025.7807389002442,
+      "samples": 2035,
+      "faults": 18,
+      "blocked": 0,
+      "noFloor": 18,
+      "noSide": 18,
+      "runs": [
+        {
+          "x": -2004.38,
+          "z": 3857.28,
+          "from": 765.48,
+          "to": 782.33,
+          "wall": 0,
+          "void": 18,
+          "noSide": 18
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-38b17fcd27eca25f",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名三级道路段·9b4c4bee",
+      "width": 8,
+      "meters": 1435.230387249746,
+      "samples": 1442,
+      "faults": 30,
+      "blocked": 26,
+      "noFloor": 29,
+      "noSide": 22,
+      "runs": [
+        {
+          "x": -1190.68,
+          "z": 3145.15,
+          "from": 0,
+          "to": 0,
+          "wall": 0,
+          "void": 1,
+          "noSide": 0
+        },
+        {
+          "x": -1187.57,
+          "z": 3816.91,
+          "from": 672.08,
+          "to": 697.06,
+          "wall": 26,
+          "void": 25,
+          "noSide": 20
+        },
+        {
+          "x": -1158.16,
+          "z": 4575.43,
+          "from": 1431.24,
+          "to": 1433.24,
+          "wall": 0,
+          "void": 3,
+          "noSide": 2
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-409733d1e280a467",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·63eb28e2",
+      "width": 6,
+      "meters": 238.80761168476994,
+      "samples": 243,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 2,
+      "runs": [
+        {
+          "x": -4237.67,
+          "z": 6794.29,
+          "from": 1.99,
+          "to": 4.99,
+          "wall": 0,
+          "void": 4,
+          "noSide": 2
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-409819ecdd926229",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·3e39ce19",
+      "width": 6,
+      "meters": 1167.8048529457365,
+      "samples": 1171,
+      "faults": 3,
+      "blocked": 0,
+      "noFloor": 3,
+      "noSide": 3,
+      "runs": [
+        {
+          "x": -268.86,
+          "z": 7750.91,
+          "from": 244.78,
+          "to": 246.78,
+          "wall": 0,
+          "void": 3,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-55d8fbf1355b2430",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名三级道路段·66b93f2b",
+      "width": 8,
+      "meters": 279.9925219962176,
+      "samples": 283,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 856.87,
+          "z": 7303.34,
+          "from": 0,
+          "to": 2.99,
+          "wall": 0,
+          "void": 4,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-5640b784618413cb",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·7ae59755",
+      "width": 6,
+      "meters": 636.4919187940438,
+      "samples": 639,
+      "faults": 7,
+      "blocked": 0,
+      "noFloor": 7,
+      "noSide": 6,
+      "runs": [
+        {
+          "x": 225.5,
+          "z": 7743.94,
+          "from": 175.87,
+          "to": 178.87,
+          "wall": 0,
+          "void": 4,
+          "noSide": 3
+        },
+        {
+          "x": 226.33,
+          "z": 7304.28,
+          "from": 615.57,
+          "to": 617.57,
+          "wall": 0,
+          "void": 3,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-5c2fcf12e04e1f4c",
+      "district": "晋江市",
+      "town": "新塘街道",
+      "name": "未命名住宅道路段·66bd9a22",
+      "width": 6,
+      "meters": 536.0271187907335,
+      "samples": 544,
+      "faults": 5,
+      "blocked": 0,
+      "noFloor": 5,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 826.45,
+          "z": 13725.3,
+          "from": 508.77,
+          "to": 512.74,
+          "wall": 0,
+          "void": 5,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-612dce473bf29de2",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名三级道路段·bb92c6db",
+      "width": 8,
+      "meters": 1550.8810033757225,
+      "samples": 1560,
+      "faults": 18,
+      "blocked": 0,
+      "noFloor": 18,
+      "noSide": 18,
+      "runs": [
+        {
+          "x": -1159.22,
+          "z": 3142.55,
+          "from": 1428.6,
+          "to": 1445.54,
+          "wall": 0,
+          "void": 18,
+          "noSide": 18
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-63112508454ddd45",
+      "district": "晋江市",
+      "town": "青阳街道",
+      "name": "未命名服务道路段·b76648d0",
+      "width": 4,
+      "meters": 230.3076255096762,
+      "samples": 232,
+      "faults": 10,
+      "blocked": 0,
+      "noFloor": 10,
+      "noSide": 7,
+      "runs": [
+        {
+          "x": -473.48,
+          "z": 13783.4,
+          "from": 0,
+          "to": 8.94,
+          "wall": 0,
+          "void": 10,
+          "noSide": 7
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-64a7d395232d8e8c",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·e1253b33",
+      "width": 6,
+      "meters": 243.23358176863653,
+      "samples": 245,
+      "faults": 3,
+      "blocked": 0,
+      "noFloor": 3,
+      "noSide": 3,
+      "runs": [
+        {
+          "x": -96.75,
+          "z": 7772.43,
+          "from": 96.7,
+          "to": 98.69,
+          "wall": 0,
+          "void": 3,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-65f3ca2e719c76ba",
+      "district": "晋江市",
+      "town": "新塘街道",
+      "name": "未命名住宅道路段·704b1305",
+      "width": 6,
+      "meters": 2433.051799125364,
+      "samples": 2458,
+      "faults": 5,
+      "blocked": 0,
+      "noFloor": 5,
+      "noSide": 1,
+      "runs": [
+        {
+          "x": 1296.67,
+          "z": 14516.16,
+          "from": 368.2,
+          "to": 372.09,
+          "wall": 0,
+          "void": 5,
+          "noSide": 1
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-66c788c26732f808",
+      "district": "晋江市",
+      "town": "罗山街道",
+      "name": "南英路",
+      "width": 6.5,
+      "meters": 1431.7022439899035,
+      "samples": 1441,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 3,
+      "runs": [
+        {
+          "x": -3100.26,
+          "z": 18690.08,
+          "from": 786.59,
+          "to": 789.59,
+          "wall": 0,
+          "void": 4,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-6841e5165d365052",
+      "district": "晋江市",
+      "town": "青阳街道",
+      "name": "未命名道路段·76850133",
+      "width": 9.8,
+      "meters": 1126.449164783385,
+      "samples": 1132,
+      "faults": 8,
+      "blocked": 0,
+      "noFloor": 8,
+      "noSide": 7,
+      "runs": [
+        {
+          "x": -850.62,
+          "z": 12567.36,
+          "from": 614.47,
+          "to": 621.46,
+          "wall": 0,
+          "void": 8,
+          "noSide": 7
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-6f2e861a336fe81d",
+      "district": "晋江市",
+      "town": "罗山街道",
+      "name": "未命名服务道路段·c5bd14cb",
+      "width": 4,
+      "meters": 176.77581869824454,
+      "samples": 179,
+      "faults": 3,
+      "blocked": 0,
+      "noFloor": 3,
+      "noSide": 3,
+      "runs": [
+        {
+          "x": -1298.14,
+          "z": 14419.84,
+          "from": 162,
+          "to": 163.97,
+          "wall": 0,
+          "void": 3,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-7a0c463ca9d7f80f",
+      "district": "晋江市",
+      "town": "青阳街道",
+      "name": "未命名三级道路段·acc85374",
+      "width": 8,
+      "meters": 609.7065260492143,
+      "samples": 614,
+      "faults": 8,
+      "blocked": 0,
+      "noFloor": 8,
+      "noSide": 8,
+      "runs": [
+        {
+          "x": -341.66,
+          "z": 10450.4,
+          "from": 363.2,
+          "to": 370.16,
+          "wall": 0,
+          "void": 8,
+          "noSide": 8
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-82b2ddb65c397a41",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名三级道路段·25a7050d",
+      "width": 8,
+      "meters": 769.3608062576712,
+      "samples": 776,
+      "faults": 22,
+      "blocked": 0,
+      "noFloor": 22,
+      "noSide": 18,
+      "runs": [
+        {
+          "x": -1777.36,
+          "z": 3614.36,
+          "from": 466.88,
+          "to": 487.77,
+          "wall": 0,
+          "void": 22,
+          "noSide": 18
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-874bda3c40d90255",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·8ff943b7",
+      "width": 6,
+      "meters": 627.4107983143886,
+      "samples": 633,
+      "faults": 18,
+      "blocked": 0,
+      "noFloor": 18,
+      "noSide": 18,
+      "runs": [
+        {
+          "x": -1622.58,
+          "z": 3454.08,
+          "from": 159.71,
+          "to": 176.53,
+          "wall": 0,
+          "void": 18,
+          "noSide": 18
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-8a69216a4a204286",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名未分类道路段·00bdf3cd",
+      "width": 6,
+      "meters": 302.1284075983153,
+      "samples": 306,
+      "faults": 97,
+      "blocked": 0,
+      "noFloor": 97,
+      "noSide": 94,
+      "runs": [
+        {
+          "x": -3802.04,
+          "z": 7395.49,
+          "from": 54.76,
+          "to": 106.53,
+          "wall": 0,
+          "void": 53,
+          "noSide": 51
+        },
+        {
+          "x": -3694.63,
+          "z": 7236.06,
+          "from": 249.62,
+          "to": 292.22,
+          "wall": 0,
+          "void": 44,
+          "noSide": 43
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-8e108d63aa887811",
+      "district": "晋江市",
+      "town": "灵源街道",
+      "name": "未命名未分类道路段·2e6dd479",
+      "width": 6,
+      "meters": 261.68342897478306,
+      "samples": 263,
+      "faults": 67,
+      "blocked": 67,
+      "noFloor": 0,
+      "noSide": 67,
+      "runs": [
+        {
+          "x": -7094.45,
+          "z": 18752.66,
+          "from": 195.76,
+          "to": 261.68,
+          "wall": 67,
+          "void": 0,
+          "noSide": 67
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-97c8998326d30d34",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名三级道路段·2e90cbd4",
+      "width": 8,
+      "meters": 140.594576786642,
+      "samples": 142,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 858.78,
+          "z": 7305.59,
+          "from": 137.64,
+          "to": 140.59,
+          "wall": 0,
+          "void": 4,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-9aeb4168d7633cc8",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·d13e20e5",
+      "width": 6,
+      "meters": 440.40793405283296,
+      "samples": 448,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 4,
+      "runs": [
+        {
+          "x": 654.57,
+          "z": 7304.78,
+          "from": 218.49,
+          "to": 221.45,
+          "wall": 0,
+          "void": 4,
+          "noSide": 4
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-9b43f67fb1ce1531",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名服务道路段·6b77d32f",
+      "width": 4,
+      "meters": 154.24527661537317,
+      "samples": 159,
+      "faults": 9,
+      "blocked": 0,
+      "noFloor": 9,
+      "noSide": 8,
+      "runs": [
+        {
+          "x": -2236.9,
+          "z": 2942.21,
+          "from": 131.99,
+          "to": 139.97,
+          "wall": 0,
+          "void": 9,
+          "noSide": 8
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-a786dd14f8c08b7d",
+      "district": "晋江市",
+      "town": "青阳街道",
+      "name": "未命名住宅道路段·768c26b8",
+      "width": 6,
+      "meters": 477.94073283589444,
+      "samples": 480,
+      "faults": 8,
+      "blocked": 0,
+      "noFloor": 8,
+      "noSide": 7,
+      "runs": [
+        {
+          "x": -389.15,
+          "z": 10251.52,
+          "from": 233,
+          "to": 240,
+          "wall": 0,
+          "void": 8,
+          "noSide": 7
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-b2d36b76228ca15d",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "绿洲路",
+      "width": 10,
+      "meters": 1859.1703773803458,
+      "samples": 1867,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 3,
+      "runs": [
+        {
+          "x": -80.64,
+          "z": 7493.65,
+          "from": 774.19,
+          "to": 777.16,
+          "wall": 0,
+          "void": 4,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-b68228f2605fa1fd",
+      "district": "晋江市",
+      "town": "青阳街道",
+      "name": "未命名服务道路段·296bdf31",
+      "width": 4,
+      "meters": 105.4688922600354,
+      "samples": 108,
+      "faults": 1,
+      "blocked": 0,
+      "noFloor": 1,
+      "noSide": 1,
+      "runs": [
+        {
+          "x": 414.09,
+          "z": 11834.47,
+          "from": 1.97,
+          "to": 1.97,
+          "wall": 0,
+          "void": 1,
+          "noSide": 1
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-b9897fc46bc5b9c0",
+      "district": "晋江市",
+      "town": "青阳街道",
+      "name": "迎宾路",
+      "width": 10,
+      "meters": 1127.1097898768496,
+      "samples": 1134,
+      "faults": 8,
+      "blocked": 0,
+      "noFloor": 8,
+      "noSide": 7,
+      "runs": [
+        {
+          "x": -862.15,
+          "z": 12571.91,
+          "from": 505.72,
+          "to": 512.7,
+          "wall": 0,
+          "void": 8,
+          "noSide": 7
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-be90e360db6849ea",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "泉安北路",
+      "width": 13,
+      "meters": 1644.4659115916788,
+      "samples": 1653,
+      "faults": 18,
+      "blocked": 0,
+      "noFloor": 18,
+      "noSide": 18,
+      "runs": [
+        {
+          "x": -1174.87,
+          "z": 3143.46,
+          "from": 1430.04,
+          "to": 1446.98,
+          "wall": 0,
+          "void": 18,
+          "noSide": 18
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-bea0ccfd6e902519",
+      "district": "晋江市",
+      "town": "新塘街道",
+      "name": "未命名三级道路段·1d015490",
+      "width": 8,
+      "meters": 847.1553716202966,
+      "samples": 853,
+      "faults": 5,
+      "blocked": 0,
+      "noFloor": 5,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -351.55,
+          "z": 16090.84,
+          "from": 221.39,
+          "to": 225.33,
+          "wall": 0,
+          "void": 5,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-c1a4d1595f876bbc",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名三级道路段·c9cd2ad9",
+      "width": 8,
+      "meters": 2223.0524894174055,
+      "samples": 2235,
+      "faults": 2,
+      "blocked": 0,
+      "noFloor": 2,
+      "noSide": 1,
+      "runs": [
+        {
+          "x": 856.87,
+          "z": 7303.34,
+          "from": 0,
+          "to": 1,
+          "wall": 0,
+          "void": 2,
+          "noSide": 1
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-c49840c8731d3d7d",
+      "district": "晋江市",
+      "town": "灵源街道",
+      "name": "未命名三级道路段·b9235ed5",
+      "width": 8,
+      "meters": 164.27068667294319,
+      "samples": 166,
+      "faults": 3,
+      "blocked": 0,
+      "noFloor": 3,
+      "noSide": 1,
+      "runs": [
+        {
+          "x": -4405.76,
+          "z": 18505.47,
+          "from": 148.34,
+          "to": 150.33,
+          "wall": 0,
+          "void": 3,
+          "noSide": 1
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-c6cee10c20e994d5",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "望江路",
+      "width": 10,
+      "meters": 1341.1906729995699,
+      "samples": 1352,
+      "faults": 36,
+      "blocked": 36,
+      "noFloor": 33,
+      "noSide": 23,
+      "runs": [
+        {
+          "x": -1376.48,
+          "z": 2563.96,
+          "from": 35.95,
+          "to": 70.9,
+          "wall": 36,
+          "void": 33,
+          "noSide": 23
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-ca4aca8e905d5bf7",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名道路段·f90c3e1b",
+      "width": 10,
+      "meters": 315.17513424802445,
+      "samples": 319,
+      "faults": 24,
+      "blocked": 0,
+      "noFloor": 24,
+      "noSide": 16,
+      "runs": [
+        {
+          "x": -996.22,
+          "z": 3093.94,
+          "from": 125.71,
+          "to": 148.69,
+          "wall": 0,
+          "void": 24,
+          "noSide": 16
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-cad3d81898493f16",
+      "district": "晋江市",
+      "town": "青阳街道",
+      "name": "未命名住宅道路段·f10242f6",
+      "width": 6,
+      "meters": 308.8719166374945,
+      "samples": 312,
+      "faults": 8,
+      "blocked": 0,
+      "noFloor": 8,
+      "noSide": 8,
+      "runs": [
+        {
+          "x": -274.47,
+          "z": 10705.21,
+          "from": 183.99,
+          "to": 190.96,
+          "wall": 0,
+          "void": 8,
+          "noSide": 8
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-cae70387e10fb815",
+      "district": "晋江市",
+      "town": "罗山街道",
+      "name": "南英路",
+      "width": 6.5,
+      "meters": 1425.8096008981863,
+      "samples": 1433,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 3,
+      "runs": [
+        {
+          "x": -3082.33,
+          "z": 18695.26,
+          "from": 634,
+          "to": 637,
+          "wall": 0,
+          "void": 4,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-cb059a8beea99db4",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名三级道路段·147e3253",
+      "width": 8,
+      "meters": 790.4902829088492,
+      "samples": 797,
+      "faults": 44,
+      "blocked": 0,
+      "noFloor": 44,
+      "noSide": 34,
+      "runs": [
+        {
+          "x": -1956.74,
+          "z": 3837.01,
+          "from": 22.66,
+          "to": 42.18,
+          "wall": 0,
+          "void": 21,
+          "noSide": 17
+        },
+        {
+          "x": -1791.48,
+          "z": 3645.71,
+          "from": 288.19,
+          "to": 310.15,
+          "wall": 0,
+          "void": 23,
+          "noSide": 17
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-cfd3285f50e794f7",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·3d0d166f",
+      "width": 6,
+      "meters": 136.9558341218076,
+      "samples": 138,
+      "faults": 3,
+      "blocked": 0,
+      "noFloor": 3,
+      "noSide": 3,
+      "runs": [
+        {
+          "x": -922.8,
+          "z": 7734.48,
+          "from": 38.99,
+          "to": 40.99,
+          "wall": 0,
+          "void": 3,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-d388b8978e3ee3d4",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·295967a4",
+      "width": 6,
+      "meters": 374.2405612578042,
+      "samples": 376,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 3,
+      "runs": [
+        {
+          "x": 55.09,
+          "z": 8123.73,
+          "from": 141.85,
+          "to": 144.85,
+          "wall": 0,
+          "void": 4,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-d41ff1869ba2b37d",
+      "district": "晋江市",
+      "town": "新塘街道",
+      "name": "未命名道路段·dd3d76e3",
+      "width": 10,
+      "meters": 1039.832938672924,
+      "samples": 1046,
+      "faults": 18,
+      "blocked": 0,
+      "noFloor": 18,
+      "noSide": 17,
+      "runs": [
+        {
+          "x": 3727.22,
+          "z": 14539.05,
+          "from": 943.56,
+          "to": 960.38,
+          "wall": 0,
+          "void": 18,
+          "noSide": 17
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-dc222dd63642a12a",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·e0185f8d",
+      "width": 6,
+      "meters": 424.0554503831533,
+      "samples": 426,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 2,
+      "runs": [
+        {
+          "x": -31.91,
+          "z": 7976.9,
+          "from": 162.74,
+          "to": 165.74,
+          "wall": 0,
+          "void": 4,
+          "noSide": 2
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-de41dcc1fd04be80",
+      "district": "晋江市",
+      "town": "罗山街道",
+      "name": "未命名住宅道路段·dc68e089",
+      "width": 6,
+      "meters": 615.021890470113,
+      "samples": 622,
+      "faults": 9,
+      "blocked": 0,
+      "noFloor": 9,
+      "noSide": 9,
+      "runs": [
+        {
+          "x": -865.52,
+          "z": 14465.18,
+          "from": 66.37,
+          "to": 74.17,
+          "wall": 0,
+          "void": 9,
+          "noSide": 9
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-df423c5c3dd250a0",
+      "district": "晋江市",
+      "town": "青阳街道",
+      "name": "未命名住宅道路段·1a22b16f",
+      "width": 6,
+      "meters": 355.5952828676144,
+      "samples": 358,
+      "faults": 8,
+      "blocked": 0,
+      "noFloor": 8,
+      "noSide": 8,
+      "runs": [
+        {
+          "x": -982.14,
+          "z": 12733.32,
+          "from": 102.27,
+          "to": 109.22,
+          "wall": 0,
+          "void": 8,
+          "noSide": 8
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-e0adf01eedbff800",
+      "district": "晋江市",
+      "town": "青阳街道",
+      "name": "JJN Perimeter Rd",
+      "width": 4,
+      "meters": 5576.531874333308,
+      "samples": 5595,
+      "faults": 18,
+      "blocked": 0,
+      "noFloor": 18,
+      "noSide": 13,
+      "runs": [
+        {
+          "x": -475.38,
+          "z": 13791.08,
+          "from": 5318.47,
+          "to": 5335.13,
+          "wall": 0,
+          "void": 18,
+          "noSide": 13
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-e4e01b0e75b12d2d",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "泉安北路",
+      "width": 13,
+      "meters": 1950.527560358045,
+      "samples": 1959,
+      "faults": 27,
+      "blocked": 8,
+      "noFloor": 25,
+      "noSide": 17,
+      "runs": [
+        {
+          "x": -1191.31,
+          "z": 3127.5,
+          "from": 503.38,
+          "to": 521.04,
+          "wall": 0,
+          "void": 19,
+          "noSide": 17
+        },
+        {
+          "x": -1178.72,
+          "z": 3823.6,
+          "from": 1199.64,
+          "to": 1206.63,
+          "wall": 8,
+          "void": 6,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-e6750a39107f808c",
+      "district": "晋江市",
+      "town": "新塘街道",
+      "name": "鞋都路",
+      "width": 6.5,
+      "meters": 1000.8513455752416,
+      "samples": 1007,
+      "faults": 19,
+      "blocked": 0,
+      "noFloor": 19,
+      "noSide": 17,
+      "runs": [
+        {
+          "x": 3746.32,
+          "z": 14546.83,
+          "from": 60.47,
+          "to": 78.32,
+          "wall": 0,
+          "void": 19,
+          "noSide": 17
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-e8797e53abb6134e",
+      "district": "晋江市",
+      "town": "新塘街道",
+      "name": "未命名三级道路段·14edb036",
+      "width": 8,
+      "meters": 846.1174216955068,
+      "samples": 851,
+      "faults": 5,
+      "blocked": 0,
+      "noFloor": 5,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -334.58,
+          "z": 16083.12,
+          "from": 613.09,
+          "to": 617.03,
+          "wall": 0,
+          "void": 5,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-e9089c47adeb5827",
+      "district": "晋江市",
+      "town": "青阳街道",
+      "name": "未命名住宅道路段·8b0cf794",
+      "width": 6,
+      "meters": 211.8335698136629,
+      "samples": 213,
+      "faults": 8,
+      "blocked": 0,
+      "noFloor": 8,
+      "noSide": 8,
+      "runs": [
+        {
+          "x": -93.1,
+          "z": 11156.58,
+          "from": 46.96,
+          "to": 53.96,
+          "wall": 0,
+          "void": 8,
+          "noSide": 8
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-e9ef6c2df5a14a02",
+      "district": "晋江市",
+      "town": "新塘街道",
+      "name": "未命名三级道路段·5701d59d",
+      "width": 8,
+      "meters": 933.614900857568,
+      "samples": 939,
+      "faults": 8,
+      "blocked": 0,
+      "noFloor": 8,
+      "noSide": 8,
+      "runs": [
+        {
+          "x": 2865.11,
+          "z": 17157.63,
+          "from": 400.07,
+          "to": 407.06,
+          "wall": 0,
+          "void": 8,
+          "noSide": 8
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-e9f883083f574b9a",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名道路段·609d1e1c",
+      "width": 13,
+      "meters": 1080.359959562418,
+      "samples": 1092,
+      "faults": 3,
+      "blocked": 0,
+      "noFloor": 3,
+      "noSide": 3,
+      "runs": [
+        {
+          "x": -3291.42,
+          "z": 3615.61,
+          "from": 56.25,
+          "to": 58.21,
+          "wall": 0,
+          "void": 3,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-ec19fbbe6d508d5b",
+      "district": "晋江市",
+      "town": "青阳街道",
+      "name": "未命名三级道路段·695770f9",
+      "width": 8,
+      "meters": 1037.570685591982,
+      "samples": 1045,
+      "faults": 1,
+      "blocked": 0,
+      "noFloor": 1,
+      "noSide": 1,
+      "runs": [
+        {
+          "x": -288.46,
+          "z": 13403.68,
+          "from": 1037.57,
+          "to": 1037.57,
+          "wall": 0,
+          "void": 1,
+          "noSide": 1
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-f2fcbfaf5a18190e",
+      "district": "晋江市",
+      "town": "新塘街道",
+      "name": "未命名三级道路段·3a6f6cc0",
+      "width": 8,
+      "meters": 917.3725235983068,
+      "samples": 921,
+      "faults": 8,
+      "blocked": 0,
+      "noFloor": 8,
+      "noSide": 8,
+      "runs": [
+        {
+          "x": 2854.23,
+          "z": 17149.48,
+          "from": 524.87,
+          "to": 531.86,
+          "wall": 0,
+          "void": 8,
+          "noSide": 8
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-f6c419a7ed6aa7a3",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名道路段·df957405",
+      "width": 13,
+      "meters": 2170.8890413309214,
+      "samples": 2181,
+      "faults": 18,
+      "blocked": 0,
+      "noFloor": 18,
+      "noSide": 18,
+      "runs": [
+        {
+          "x": -943.87,
+          "z": 3109.02,
+          "from": 1745.01,
+          "to": 1761.7,
+          "wall": 0,
+          "void": 18,
+          "noSide": 18
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-f714f7050d9623cd",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名道路段·6ba9ffa2",
+      "width": 10,
+      "meters": 2492.1813344871534,
+      "samples": 2512,
+      "faults": 38,
+      "blocked": 0,
+      "noFloor": 38,
+      "noSide": 34,
+      "runs": [
+        {
+          "x": -1459.52,
+          "z": 3294.08,
+          "from": 950.74,
+          "to": 968.3,
+          "wall": 0,
+          "void": 19,
+          "noSide": 17
+        },
+        {
+          "x": -1434.99,
+          "z": 3297.83,
+          "from": 1526.4,
+          "to": 1544.12,
+          "wall": 0,
+          "void": 19,
+          "noSide": 17
+        }
+      ]
+    },
+    {
+      "id": "jn-r2-road-ffa02b0c8eb08683",
+      "district": "晋江市",
+      "town": "池店镇",
+      "name": "未命名住宅道路段·4378aaf8",
+      "width": 6,
+      "meters": 662.1680708721732,
+      "samples": 666,
+      "faults": 3,
+      "blocked": 0,
+      "noFloor": 3,
+      "noSide": 3,
+      "runs": [
+        {
+          "x": 524.37,
+          "z": 7751.17,
+          "from": 378.31,
+          "to": 380.31,
+          "wall": 0,
+          "void": 3,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "js-r2-0a192f6acc5a7b",
+      "district": "晋江市",
+      "town": "东石镇",
+      "name": "未命名道路段 cc5a7b",
+      "width": 6,
+      "meters": 970.0497165665364,
+      "samples": 984,
+      "faults": 106,
+      "blocked": 0,
+      "noFloor": 106,
+      "noSide": 96,
+      "runs": [
+        {
+          "x": -9836.35,
+          "z": 31691.15,
+          "from": 224.6,
+          "to": 289.67,
+          "wall": 0,
+          "void": 67,
+          "noSide": 62
+        },
+        {
+          "x": -9736.3,
+          "z": 31690.84,
+          "from": 325.25,
+          "to": 362.45,
+          "wall": 0,
+          "void": 39,
+          "noSide": 34
+        }
+      ]
+    },
+    {
+      "id": "js-r2-1acbc6182ab17f",
+      "district": "晋江市",
+      "town": "英林镇",
+      "name": "未命名道路段 2ab17f",
+      "width": 6,
+      "meters": 186.56970947229635,
+      "samples": 190,
+      "faults": 149,
+      "blocked": 0,
+      "noFloor": 149,
+      "noSide": 145,
+      "runs": [
+        {
+          "x": -4960.47,
+          "z": 34264.51,
+          "from": 0,
+          "to": 145.79,
+          "wall": 0,
+          "void": 149,
+          "noSide": 145
+        }
+      ]
+    },
+    {
+      "id": "js-r2-241af86f9d3126",
+      "district": "晋江市",
+      "town": "内坑镇",
+      "name": "未命名道路段 9d3126",
+      "width": 8,
+      "meters": 65.23769232583383,
+      "samples": 67,
+      "faults": 1,
+      "blocked": 0,
+      "noFloor": 1,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -13674.46,
+          "z": 11324.48,
+          "from": 0,
+          "to": 0,
+          "wall": 0,
+          "void": 1,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "js-r2-3bb41a689d4bdb",
+      "district": "晋江市",
+      "town": "东石镇",
+      "name": "未命名道路段 9d4bdb",
+      "width": 6,
+      "meters": 1006.8150569403505,
+      "samples": 1016,
+      "faults": 180,
+      "blocked": 0,
+      "noFloor": 180,
+      "noSide": 177,
+      "runs": [
+        {
+          "x": -13811.36,
+          "z": 27430.4,
+          "from": 573.66,
+          "to": 646.69,
+          "wall": 0,
+          "void": 75,
+          "noSide": 72
+        },
+        {
+          "x": -13737.28,
+          "z": 27446.67,
+          "from": 649.68,
+          "to": 753.16,
+          "wall": 0,
+          "void": 105,
+          "noSide": 105
+        }
+      ]
+    },
+    {
+      "id": "js-r2-4574e9bcb1bb46",
+      "district": "晋江市",
+      "town": "东石镇",
+      "name": "未命名道路段 b1bb46",
+      "width": 6,
+      "meters": 67.02140031363044,
+      "samples": 69,
+      "faults": 25,
+      "blocked": 0,
+      "noFloor": 25,
+      "noSide": 13,
+      "runs": [
+        {
+          "x": -14119.45,
+          "z": 31272.06,
+          "from": 43.37,
+          "to": 67.02,
+          "wall": 0,
+          "void": 25,
+          "noSide": 13
+        }
+      ]
+    },
+    {
+      "id": "js-r2-4e5b609db3e7b8",
+      "district": "晋江市",
+      "town": "磁灶镇",
+      "name": "未命名道路段 b3e7b8",
+      "width": 6,
+      "meters": 243.46269950645848,
+      "samples": 245,
+      "faults": 64,
+      "blocked": 64,
+      "noFloor": 58,
+      "noSide": 43,
+      "runs": [
+        {
+          "x": -8797.97,
+          "z": 11677.04,
+          "from": 165.49,
+          "to": 228.47,
+          "wall": 64,
+          "void": 58,
+          "noSide": 43
+        }
+      ]
+    },
+    {
+      "id": "js-r2-541b696eb154e4",
+      "district": "晋江市",
+      "town": "东石镇",
+      "name": "未命名道路段 b154e4",
+      "width": 8,
+      "meters": 1045.8493554309744,
+      "samples": 1054,
+      "faults": 57,
+      "blocked": 0,
+      "noFloor": 57,
+      "noSide": 57,
+      "runs": [
+        {
+          "x": -13695.03,
+          "z": 27621.89,
+          "from": 991.05,
+          "to": 1045.85,
+          "wall": 0,
+          "void": 57,
+          "noSide": 57
+        }
+      ]
+    },
+    {
+      "id": "js-r2-5ba7b1a12317ae",
+      "district": "晋江市",
+      "town": "东石镇",
+      "name": "未命名道路段 2317ae",
+      "width": 6,
+      "meters": 1512.6570825092958,
+      "samples": 1516,
+      "faults": 33,
+      "blocked": 0,
+      "noFloor": 33,
+      "noSide": 24,
+      "runs": [
+        {
+          "x": -11725.37,
+          "z": 31445.36,
+          "from": 1480.7,
+          "to": 1512.66,
+          "wall": 0,
+          "void": 33,
+          "noSide": 24
+        }
+      ]
+    },
+    {
+      "id": "js-r2-9fbf32c16c3c80",
+      "district": "晋江市",
+      "town": "东石镇",
+      "name": "白沙村西侧滨水路段（港区道路未核）",
+      "width": 6,
+      "meters": 460.48566818535556,
+      "samples": 463,
+      "faults": 23,
+      "blocked": 0,
+      "noFloor": 23,
+      "noSide": 16,
+      "runs": [
+        {
+          "x": -14083.22,
+          "z": 31555.1,
+          "from": 221.12,
+          "to": 243.1,
+          "wall": 0,
+          "void": 23,
+          "noSide": 16
+        }
+      ]
+    },
+    {
+      "id": "js-r2-a2a4d422007133",
+      "district": "晋江市",
+      "town": "龙湖镇",
+      "name": "未命名道路段 007133",
+      "width": 6,
+      "meters": 197.79792747615747,
+      "samples": 201,
+      "faults": 4,
+      "blocked": 4,
+      "noFloor": 2,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 3810.16,
+          "z": 26408.11,
+          "from": 101.47,
+          "to": 104.44,
+          "wall": 4,
+          "void": 2,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "js-r2-ab83cd404ea932",
+      "district": "晋江市",
+      "town": "磁灶镇",
+      "name": "未命名道路段 4ea932",
+      "width": 4,
+      "meters": 172.4858284033787,
+      "samples": 174,
+      "faults": 166,
+      "blocked": 166,
+      "noFloor": 165,
+      "noSide": 166,
+      "runs": [
+        {
+          "x": -8651.59,
+          "z": 11758.27,
+          "from": 7.98,
+          "to": 172.49,
+          "wall": 166,
+          "void": 165,
+          "noSide": 166
+        }
+      ]
+    },
+    {
+      "id": "js-r2-abb888eb7a5818",
+      "district": "晋江市",
+      "town": "磁灶镇",
+      "name": "未命名道路段 7a5818",
+      "width": 4,
+      "meters": 161.19638359877402,
+      "samples": 164,
+      "faults": 52,
+      "blocked": 52,
+      "noFloor": 50,
+      "noSide": 49,
+      "runs": [
+        {
+          "x": -8792.07,
+          "z": 11824.6,
+          "from": 0,
+          "to": 46.95,
+          "wall": 48,
+          "void": 48,
+          "noSide": 48
+        },
+        {
+          "x": -8725.26,
+          "z": 11796.1,
+          "from": 75.36,
+          "to": 78.21,
+          "wall": 4,
+          "void": 2,
+          "noSide": 1
+        }
+      ]
+    },
+    {
+      "id": "js-r2-c8d60ed65b5b50",
+      "district": "晋江市",
+      "town": "东石镇",
+      "name": "未命名道路段 5b5b50",
+      "width": 6,
+      "meters": 172.39749717023705,
+      "samples": 174,
+      "faults": 77,
+      "blocked": 0,
+      "noFloor": 77,
+      "noSide": 71,
+      "runs": [
+        {
+          "x": -13724.01,
+          "z": 27608.98,
+          "from": 0,
+          "to": 75.66,
+          "wall": 0,
+          "void": 77,
+          "noSide": 71
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-095fb722e79d6377",
+      "district": "鲤城区",
+      "town": "海滨街道",
+      "name": "新门街",
+      "width": 10,
+      "meters": 1272.0604097495116,
+      "samples": 1283,
+      "faults": 33,
+      "blocked": 33,
+      "noFloor": 29,
+      "noSide": 22,
+      "runs": [
+        {
+          "x": -650.37,
+          "z": 558.03,
+          "from": 773.76,
+          "to": 805.63,
+          "wall": 33,
+          "void": 29,
+          "noSide": 22
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-10794e8162edfc28",
+      "district": "鲤城区",
+      "town": "常泰街道",
+      "name": "南环路",
+      "width": 13,
+      "meters": 3153.220203656664,
+      "samples": 3163,
+      "faults": 10,
+      "blocked": 0,
+      "noFloor": 10,
+      "noSide": 2,
+      "runs": [
+        {
+          "x": -6552.68,
+          "z": 576.22,
+          "from": 734.88,
+          "to": 743.82,
+          "wall": 0,
+          "void": 10,
+          "noSide": 2
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-10f3034fd97ea802",
+      "district": "鲤城区",
+      "town": "开元街道",
+      "name": "二郎巷",
+      "width": 6,
+      "meters": 542.6259538043029,
+      "samples": 552,
+      "faults": 24,
+      "blocked": 24,
+      "noFloor": 0,
+      "noSide": 17,
+      "runs": [
+        {
+          "x": 657.99,
+          "z": -350.84,
+          "from": 470.85,
+          "to": 493.29,
+          "wall": 24,
+          "void": 0,
+          "noSide": 17
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-18a697dd93c6cad4",
+      "district": "鲤城区",
+      "town": "开元街道",
+      "name": "盛宏路",
+      "width": 6,
+      "meters": 344.57948275841176,
+      "samples": 351,
+      "faults": 23,
+      "blocked": 23,
+      "noFloor": 0,
+      "noSide": 21,
+      "runs": [
+        {
+          "x": -540.05,
+          "z": -600.01,
+          "from": 309.41,
+          "to": 330.9,
+          "wall": 23,
+          "void": 0,
+          "noSide": 21
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-1ba15c837c5437e1",
+      "district": "鲤城区",
+      "town": "海滨街道",
+      "name": "江滨北路",
+      "width": 13,
+      "meters": 2174.6749130710164,
+      "samples": 2186,
+      "faults": 5,
+      "blocked": 0,
+      "noFloor": 5,
+      "noSide": 5,
+      "runs": [
+        {
+          "x": -653.53,
+          "z": 1802.66,
+          "from": 0,
+          "to": 3.98,
+          "wall": 0,
+          "void": 5,
+          "noSide": 5
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-2287781e2c2fcc94",
+      "district": "鲤城区",
+      "town": "鲤中街道",
+      "name": "未标名街段 2c2fcc94",
+      "width": 6,
+      "meters": 448.81924050381787,
+      "samples": 455,
+      "faults": 7,
+      "blocked": 7,
+      "noFloor": 4,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 863.04,
+          "z": 1509,
+          "from": 377.41,
+          "to": 383.33,
+          "wall": 7,
+          "void": 4,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-287b821976abb4a4",
+      "district": "鲤城区",
+      "town": "江南街道",
+      "name": "未标名街段 76abb4a4",
+      "width": 4,
+      "meters": 161.69075328110597,
+      "samples": 165,
+      "faults": 4,
+      "blocked": 4,
+      "noFloor": 2,
+      "noSide": 2,
+      "runs": [
+        {
+          "x": -2815.2,
+          "z": 1454.15,
+          "from": 118.6,
+          "to": 121.6,
+          "wall": 4,
+          "void": 2,
+          "noSide": 2
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-2cbfb2d65d3564a0",
+      "district": "鲤城区",
+      "town": "金龙街道",
+      "name": "林荫大道",
+      "width": 8,
+      "meters": 964.4758702396331,
+      "samples": 975,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -3479.04,
+          "z": 188.6,
+          "from": 358.48,
+          "to": 361.37,
+          "wall": 0,
+          "void": 4,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-36921c579e77969d",
+      "district": "鲤城区",
+      "town": "鲤中街道",
+      "name": "温陵路",
+      "width": 13,
+      "meters": 1203.2194907264616,
+      "samples": 1214,
+      "faults": 5,
+      "blocked": 5,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": 793.98,
+          "z": 955.68,
+          "from": 452.56,
+          "to": 456.53,
+          "wall": 5,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-39faea8fc4a3ba19",
+      "district": "鲤城区",
+      "town": "海滨街道",
+      "name": "大郎巷",
+      "width": 6,
+      "meters": 280.2546765712202,
+      "samples": 287,
+      "faults": 10,
+      "blocked": 10,
+      "noFloor": 8,
+      "noSide": 5,
+      "runs": [
+        {
+          "x": -145.4,
+          "z": 1072.3,
+          "from": 168.64,
+          "to": 177.47,
+          "wall": 10,
+          "void": 8,
+          "noSide": 5
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-4c5a23ba5b3aba83",
+      "district": "鲤城区",
+      "town": "金龙街道",
+      "name": "繁荣大道",
+      "width": 10,
+      "meters": 1197.8836046189053,
+      "samples": 1214,
+      "faults": 7,
+      "blocked": 0,
+      "noFloor": 7,
+      "noSide": 1,
+      "runs": [
+        {
+          "x": -3332.7,
+          "z": 708.85,
+          "from": 35.29,
+          "to": 35.29,
+          "wall": 0,
+          "void": 1,
+          "noSide": 1
+        },
+        {
+          "x": -3499.65,
+          "z": 160.14,
+          "from": 609.55,
+          "to": 614.49,
+          "wall": 0,
+          "void": 6,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-59f706cd6731cdcc",
+      "district": "鲤城区",
+      "town": "海滨街道",
+      "name": "中山中路",
+      "width": 13,
+      "meters": 351.206526851416,
+      "samples": 354,
+      "faults": 4,
+      "blocked": 4,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -169.6,
+          "z": 612.97,
+          "from": 174.04,
+          "to": 177.01,
+          "wall": 4,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-5cf85a8dd187cc67",
+      "district": "鲤城区",
+      "town": "金龙街道",
+      "name": "南环路",
+      "width": 13,
+      "meters": 1410.0002696569763,
+      "samples": 1415,
+      "faults": 2,
+      "blocked": 0,
+      "noFloor": 2,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -3655.84,
+          "z": 1414.32,
+          "from": 545.46,
+          "to": 546.46,
+          "wall": 0,
+          "void": 2,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-607e2f6f1c0bf521",
+      "district": "鲤城区",
+      "town": "金龙街道",
+      "name": "笋江路",
+      "width": 10,
+      "meters": 859.7347072704848,
+      "samples": 866,
+      "faults": 2,
+      "blocked": 0,
+      "noFloor": 2,
+      "noSide": 2,
+      "runs": [
+        {
+          "x": -3364.19,
+          "z": 485.4,
+          "from": 167.13,
+          "to": 168.13,
+          "wall": 0,
+          "void": 2,
+          "noSide": 2
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-6818008a0ca22880",
+      "district": "鲤城区",
+      "town": "金龙街道",
+      "name": "未标名街段 0ca22880",
+      "width": 5,
+      "meters": 278.4238954440353,
+      "samples": 281,
+      "faults": 18,
+      "blocked": 18,
+      "noFloor": 10,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -5082.88,
+          "z": 727.8,
+          "from": 149.45,
+          "to": 166.44,
+          "wall": 18,
+          "void": 10,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-6e7a56f0aa2d83dc",
+      "district": "鲤城区",
+      "town": "鲤中街道",
+      "name": "温陵路",
+      "width": 13,
+      "meters": 1309.8022705421668,
+      "samples": 1319,
+      "faults": 30,
+      "blocked": 29,
+      "noFloor": 1,
+      "noSide": 15,
+      "runs": [
+        {
+          "x": 788.54,
+          "z": 943.22,
+          "from": 754.57,
+          "to": 782.49,
+          "wall": 29,
+          "void": 0,
+          "noSide": 15
+        },
+        {
+          "x": 566.4,
+          "z": 1404.33,
+          "from": 1266.55,
+          "to": 1266.55,
+          "wall": 0,
+          "void": 1,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-6f129af568fb4461",
+      "district": "鲤城区",
+      "town": "鲤中街道",
+      "name": "九一路",
+      "width": 6.5,
+      "meters": 711.5085554872903,
+      "samples": 717,
+      "faults": 66,
+      "blocked": 66,
+      "noFloor": 0,
+      "noSide": 60,
+      "runs": [
+        {
+          "x": 683.41,
+          "z": 864.77,
+          "from": 573.62,
+          "to": 638.56,
+          "wall": 66,
+          "void": 0,
+          "noSide": 60
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-712ff5e83c875efc",
+      "district": "鲤城区",
+      "town": "金龙街道",
+      "name": "笋江路",
+      "width": 10,
+      "meters": 835.6296353402346,
+      "samples": 840,
+      "faults": 2,
+      "blocked": 0,
+      "noFloor": 2,
+      "noSide": 2,
+      "runs": [
+        {
+          "x": -3360.61,
+          "z": 494.35,
+          "from": 683.14,
+          "to": 684.13,
+          "wall": 0,
+          "void": 2,
+          "noSide": 2
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-77c29bb465ca0de3",
+      "district": "鲤城区",
+      "town": "开元街道",
+      "name": "七星路",
+      "width": 6,
+      "meters": 237.2973798447466,
+      "samples": 240,
+      "faults": 3,
+      "blocked": 3,
+      "noFloor": 3,
+      "noSide": 1,
+      "runs": [
+        {
+          "x": -653.37,
+          "z": -1114.07,
+          "from": 0,
+          "to": 1.87,
+          "wall": 3,
+          "void": 3,
+          "noSide": 1
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-78334728758d9aa6",
+      "district": "鲤城区",
+      "town": "金龙街道",
+      "name": "池峰路",
+      "width": 10,
+      "meters": 1152.9608938172971,
+      "samples": 1158,
+      "faults": 2,
+      "blocked": 0,
+      "noFloor": 2,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -3945.83,
+          "z": 1714.31,
+          "from": 925.07,
+          "to": 926.07,
+          "wall": 0,
+          "void": 2,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-80d0743c6eac4830",
+      "district": "鲤城区",
+      "town": "开元街道",
+      "name": "未标名街段 6eac4830",
+      "width": 4,
+      "meters": 154.2537870571024,
+      "samples": 157,
+      "faults": 44,
+      "blocked": 44,
+      "noFloor": 0,
+      "noSide": 22,
+      "runs": [
+        {
+          "x": 160.31,
+          "z": -586.68,
+          "from": 30.86,
+          "to": 38.81,
+          "wall": 9,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": 176.21,
+          "z": -585.96,
+          "from": 46.77,
+          "to": 50.74,
+          "wall": 5,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": 206,
+          "z": -584.59,
+          "from": 76.59,
+          "to": 105.46,
+          "wall": 30,
+          "void": 0,
+          "noSide": 22
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-831fa50039f958f3",
+      "district": "鲤城区",
+      "town": "鲤中街道",
+      "name": "甲第巷",
+      "width": 6,
+      "meters": 433.4137748303615,
+      "samples": 439,
+      "faults": 12,
+      "blocked": 12,
+      "noFloor": 0,
+      "noSide": 10,
+      "runs": [
+        {
+          "x": -877.69,
+          "z": -198.1,
+          "from": 4.97,
+          "to": 15.91,
+          "wall": 12,
+          "void": 0,
+          "noSide": 10
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-84b80317ed17a2f1",
+      "district": "鲤城区",
+      "town": "金龙街道",
+      "name": "南环路",
+      "width": 13,
+      "meters": 1397.4995285905418,
+      "samples": 1405,
+      "faults": 2,
+      "blocked": 0,
+      "noFloor": 2,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -3669.3,
+          "z": 1423.52,
+          "from": 852.63,
+          "to": 853.63,
+          "wall": 0,
+          "void": 2,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-884580011d94f2b0",
+      "district": "鲤城区",
+      "town": "常泰街道",
+      "name": "未标名街段 1d94f2b0",
+      "width": 6,
+      "meters": 795.7735338081231,
+      "samples": 802,
+      "faults": 17,
+      "blocked": 17,
+      "noFloor": 16,
+      "noSide": 16,
+      "runs": [
+        {
+          "x": -7735.38,
+          "z": -394.66,
+          "from": 199.85,
+          "to": 215.48,
+          "wall": 17,
+          "void": 16,
+          "noSide": 16
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-8fbcf4792ca5fadb",
+      "district": "鲤城区",
+      "town": "开元街道",
+      "name": "县后街",
+      "width": 6,
+      "meters": 392.39101314985777,
+      "samples": 397,
+      "faults": 41,
+      "blocked": 41,
+      "noFloor": 0,
+      "noSide": 11,
+      "runs": [
+        {
+          "x": 221.47,
+          "z": -204.47,
+          "from": 8.91,
+          "to": 23.79,
+          "wall": 16,
+          "void": 0,
+          "noSide": 4
+        },
+        {
+          "x": 223,
+          "z": -223.02,
+          "from": 27.77,
+          "to": 36.71,
+          "wall": 10,
+          "void": 0,
+          "noSide": 7
+        },
+        {
+          "x": 226.24,
+          "z": -236.55,
+          "from": 41.68,
+          "to": 55.59,
+          "wall": 15,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-913baf9f2aac8fd8",
+      "district": "鲤城区",
+      "town": "江南街道",
+      "name": "兴贤路",
+      "width": 8,
+      "meters": 2182.540544463592,
+      "samples": 2187,
+      "faults": 8,
+      "blocked": 0,
+      "noFloor": 8,
+      "noSide": 7,
+      "runs": [
+        {
+          "x": -2175.92,
+          "z": 2404.04,
+          "from": 71.76,
+          "to": 78.75,
+          "wall": 0,
+          "void": 8,
+          "noSide": 7
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-a93391f795348954",
+      "district": "鲤城区",
+      "town": "浮桥街道",
+      "name": "江滨南路",
+      "width": 13,
+      "meters": 6485.767876131052,
+      "samples": 6522,
+      "faults": 4,
+      "blocked": 0,
+      "noFloor": 4,
+      "noSide": 2,
+      "runs": [
+        {
+          "x": -6664.47,
+          "z": -2944.66,
+          "from": 351.55,
+          "to": 354.52,
+          "wall": 0,
+          "void": 4,
+          "noSide": 2
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-ae55b3a81602f61c",
+      "district": "鲤城区",
+      "town": "鲤中街道",
+      "name": "九一路",
+      "width": 6.5,
+      "meters": 710.9283710186501,
+      "samples": 717,
+      "faults": 54,
+      "blocked": 54,
+      "noFloor": 0,
+      "noSide": 48,
+      "runs": [
+        {
+          "x": 739.18,
+          "z": 876.82,
+          "from": 82.29,
+          "to": 135.25,
+          "wall": 54,
+          "void": 0,
+          "noSide": 48
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-b44d2e871eff76ef",
+      "district": "鲤城区",
+      "town": "金龙街道",
+      "name": "池峰路",
+      "width": 10,
+      "meters": 1153.0785144059294,
+      "samples": 1162,
+      "faults": 2,
+      "blocked": 0,
+      "noFloor": 2,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -3933.6,
+          "z": 1661.81,
+          "from": 282.4,
+          "to": 283.38,
+          "wall": 0,
+          "void": 2,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-c9b0cb42a9c335a3",
+      "district": "鲤城区",
+      "town": "开元街道",
+      "name": "爱国路",
+      "width": 15,
+      "meters": 451.5295580889689,
+      "samples": 454,
+      "faults": 219,
+      "blocked": 219,
+      "noFloor": 0,
+      "noSide": 12,
+      "runs": [
+        {
+          "x": -517.98,
+          "z": -565.43,
+          "from": 157.63,
+          "to": 170.55,
+          "wall": 14,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -503.08,
+          "z": -565.4,
+          "from": 172.54,
+          "to": 186.45,
+          "wall": 15,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -487.18,
+          "z": -565.36,
+          "from": 188.43,
+          "to": 202.35,
+          "wall": 15,
+          "void": 0,
+          "noSide": 4
+        },
+        {
+          "x": -471.28,
+          "z": -565.33,
+          "from": 204.33,
+          "to": 216.26,
+          "wall": 13,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -453.4,
+          "z": -565.28,
+          "from": 222.22,
+          "to": 234.14,
+          "wall": 13,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -435.49,
+          "z": -565.31,
+          "from": 240.12,
+          "to": 247.12,
+          "wall": 8,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -415.51,
+          "z": -565.69,
+          "from": 260.11,
+          "to": 264.1,
+          "wall": 5,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -409.52,
+          "z": -565.8,
+          "from": 266.1,
+          "to": 278.09,
+          "wall": 13,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -395.53,
+          "z": -566.07,
+          "from": 280.09,
+          "to": 294.08,
+          "wall": 15,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -379.55,
+          "z": -566.37,
+          "from": 296.08,
+          "to": 309.07,
+          "wall": 14,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -364.56,
+          "z": -566.66,
+          "from": 311.07,
+          "to": 325.04,
+          "wall": 15,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -348.61,
+          "z": -567.24,
+          "from": 327.03,
+          "to": 332.02,
+          "wall": 6,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -333.68,
+          "z": -568.04,
+          "from": 341.98,
+          "to": 355.94,
+          "wall": 15,
+          "void": 0,
+          "noSide": 8
+        },
+        {
+          "x": -316.76,
+          "z": -568.95,
+          "from": 358.93,
+          "to": 369.89,
+          "wall": 12,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -301.83,
+          "z": -569.75,
+          "from": 373.88,
+          "to": 386.82,
+          "wall": 14,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -284.93,
+          "z": -570.66,
+          "from": 390.8,
+          "to": 400.76,
+          "wall": 11,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -270.02,
+          "z": -571.45,
+          "from": 405.73,
+          "to": 414.69,
+          "wall": 10,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -243.18,
+          "z": -572.89,
+          "from": 432.61,
+          "to": 432.61,
+          "wall": 1,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -236.22,
+          "z": -573.26,
+          "from": 439.58,
+          "to": 448.54,
+          "wall": 10,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-ce4e659f2f21a71a",
+      "district": "鲤城区",
+      "town": "常泰街道",
+      "name": "南环路",
+      "width": 13,
+      "meters": 3164.9179754277093,
+      "samples": 3173,
+      "faults": 10,
+      "blocked": 0,
+      "noFloor": 10,
+      "noSide": 2,
+      "runs": [
+        {
+          "x": -6552.74,
+          "z": 589.41,
+          "from": 2431.92,
+          "to": 2440.91,
+          "wall": 0,
+          "void": 10,
+          "noSide": 2
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-e7d283527a562d11",
+      "district": "鲤城区",
+      "town": "开元街道",
+      "name": "未标名街段 7a562d11",
+      "width": 4,
+      "meters": 161.308760256464,
+      "samples": 165,
+      "faults": 18,
+      "blocked": 18,
+      "noFloor": 0,
+      "noSide": 14,
+      "runs": [
+        {
+          "x": 625.08,
+          "z": -1271.01,
+          "from": 65.37,
+          "to": 82.19,
+          "wall": 18,
+          "void": 0,
+          "noSide": 14
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-e83f71c3bcfa96b6",
+      "district": "鲤城区",
+      "town": "江南街道",
+      "name": "未标名街段 bcfa96b6",
+      "width": 6,
+      "meters": 380.97163869172346,
+      "samples": 386,
+      "faults": 17,
+      "blocked": 17,
+      "noFloor": 12,
+      "noSide": 3,
+      "runs": [
+        {
+          "x": -4173.72,
+          "z": 2927.97,
+          "from": 190.55,
+          "to": 206.46,
+          "wall": 17,
+          "void": 12,
+          "noSide": 3
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-e8867adc66f6334d",
+      "district": "鲤城区",
+      "town": "鲤中街道",
+      "name": "东街",
+      "width": 6.5,
+      "meters": 622.6943736742072,
+      "samples": 629,
+      "faults": 2,
+      "blocked": 2,
+      "noFloor": 0,
+      "noSide": 0,
+      "runs": [
+        {
+          "x": -8.02,
+          "z": 6.64,
+          "from": 5.22,
+          "to": 5.22,
+          "wall": 1,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": 69.56,
+          "z": 21.18,
+          "from": 86.06,
+          "to": 86.06,
+          "wall": 1,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-eb12d9f282ce70cf",
+      "district": "鲤城区",
+      "town": "金龙街道",
+      "name": "繁荣大道",
+      "width": 10,
+      "meters": 1404.3619234138753,
+      "samples": 1421,
+      "faults": 2,
+      "blocked": 0,
+      "noFloor": 2,
+      "noSide": 1,
+      "runs": [
+        {
+          "x": -3346.34,
+          "z": 713.3,
+          "from": 1365.79,
+          "to": 1366.78,
+          "wall": 0,
+          "void": 2,
+          "noSide": 1
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-ec4773d7b95f0edf",
+      "district": "鲤城区",
+      "town": "开元街道",
+      "name": "爱国路",
+      "width": 16,
+      "meters": 354.06944224982954,
+      "samples": 357,
+      "faults": 145,
+      "blocked": 145,
+      "noFloor": 0,
+      "noSide": 24,
+      "runs": [
+        {
+          "x": 33.95,
+          "z": -584.76,
+          "from": 95.6,
+          "to": 105.56,
+          "wall": 11,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": 21.01,
+          "z": -584.31,
+          "from": 108.55,
+          "to": 123.49,
+          "wall": 16,
+          "void": 0,
+          "noSide": 5
+        },
+        {
+          "x": -26.76,
+          "z": -582.63,
+          "from": 156.35,
+          "to": 156.35,
+          "wall": 1,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -32.73,
+          "z": -582.39,
+          "from": 162.32,
+          "to": 170.29,
+          "wall": 9,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -56.61,
+          "z": -581.24,
+          "from": 186.22,
+          "to": 200.16,
+          "wall": 15,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -72.52,
+          "z": -580.47,
+          "from": 202.16,
+          "to": 209.13,
+          "wall": 8,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -101.35,
+          "z": -579.1,
+          "from": 231.02,
+          "to": 241.94,
+          "wall": 12,
+          "void": 0,
+          "noSide": 8
+        },
+        {
+          "x": -119.2,
+          "z": -578.35,
+          "from": 248.89,
+          "to": 261.79,
+          "wall": 14,
+          "void": 0,
+          "noSide": 2
+        },
+        {
+          "x": -135.06,
+          "z": -577.68,
+          "from": 264.76,
+          "to": 276.67,
+          "wall": 13,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -148.94,
+          "z": -577.09,
+          "from": 278.65,
+          "to": 293.54,
+          "wall": 16,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -166.79,
+          "z": -576.33,
+          "from": 296.52,
+          "to": 301.48,
+          "wall": 6,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -182.65,
+          "z": -575.66,
+          "from": 312.39,
+          "to": 322.32,
+          "wall": 11,
+          "void": 0,
+          "noSide": 0
+        },
+        {
+          "x": -197.52,
+          "z": -575.03,
+          "from": 327.28,
+          "to": 338.19,
+          "wall": 12,
+          "void": 0,
+          "noSide": 9
+        },
+        {
+          "x": -221.32,
+          "z": -574.03,
+          "from": 351.09,
+          "to": 351.09,
+          "wall": 1,
+          "void": 0,
+          "noSide": 0
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-f2765d1f8bf62932",
+      "district": "鲤城区",
+      "town": "海滨街道",
+      "name": "未标名街段 8bf62932",
+      "width": 6,
+      "meters": 142.573876806054,
+      "samples": 147,
+      "faults": 41,
+      "blocked": 41,
+      "noFloor": 0,
+      "noSide": 30,
+      "runs": [
+        {
+          "x": 139.11,
+          "z": 1642.52,
+          "from": 42.98,
+          "to": 59.58,
+          "wall": 18,
+          "void": 0,
+          "noSide": 12
+        },
+        {
+          "x": 76.93,
+          "z": 1609.08,
+          "from": 113.73,
+          "to": 135.61,
+          "wall": 23,
+          "void": 0,
+          "noSide": 18
+        }
+      ]
+    },
+    {
+      "id": "lc-r2-osm-road-lc-f6360b1909e8f5a6",
+      "district": "鲤城区",
+      "town": "浮桥街道",
+      "name": "江滨南路",
+      "width": 13,
+      "meters": 3286.492645570555,
+      "samples": 3301,
+      "faults": 3,
+      "blocked": 0,
+      "noFloor": 3,
+      "noSide": 2,
+      "runs": [
+        {
+          "x": -6656.95,
+          "z": -2954.52,
+          "from": 2920.24,
+          "to": 2922.23,
+          "wall": 0,
+          "void": 3,
+          "noSide": 2
+        }
+      ]
+    }
+  ],
+  "problemSegments": 201,
+  "noSideSegments": 165,
+  "stable": true
+}

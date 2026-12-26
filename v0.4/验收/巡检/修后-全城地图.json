@@ -1,0 +1,115 @@
+{
+  "sha": "6219b2d92f6c63e9c050713be9a36c954dcb9198f793e9e5499b1cab03607110",
+  "checks": 15,
+  "errors": [],
+  "issues": [],
+  "requests": [],
+  "summary": {
+    "total": 135,
+    "streets": 4979
+  },
+  "route": {
+    "god": false,
+    "cam": [
+      24.71239922436818,
+      2.45,
+      9.248048260528236
+    ],
+    "explorer": true,
+    "x": 16.7,
+    "z": 8.06,
+    "air": false,
+    "cycling": false,
+    "navOk": true,
+    "navDistance": 3177.4829185482517,
+    "waypoint": {
+      "id": "site:1",
+      "kind": "site",
+      "index": 1,
+      "name": "泉州博物馆",
+      "district": "丰泽区",
+      "x": -518.748,
+      "z": -2639.904,
+      "door": [
+        -532.5774921496261,
+        -2548.949367644724
+      ],
+      "town": "北峰街道",
+      "category": "博物馆",
+      "description": "穿过石牌坊，沿前庭走向西湖馆区的主展馆。"
+    },
+    "levels": [
+      -1,
+      -1,
+      -1,
+      -1
+    ]
+  },
+  "fly": {
+    "god": true,
+    "cam": [
+      -433.6780823091774,
+      104,
+      -2627.2901542709346
+    ],
+    "explorer": false,
+    "x": 16.7,
+    "z": 8.06,
+    "air": false,
+    "cycling": false,
+    "navOk": false,
+    "navDistance": 0,
+    "waypoint": null,
+    "levels": [
+      1,
+      0,
+      2,
+      -1
+    ]
+  },
+  "walk": {
+    "god": false,
+    "cam": [
+      115.9820265177493,
+      2.83,
+      1153.8348153836375
+    ],
+    "explorer": false,
+    "x": 115.16,
+    "z": 1146.38,
+    "air": false,
+    "cycling": false,
+    "navOk": false,
+    "navDistance": 0,
+    "waypoint": null,
+    "levels": [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "street": "lc-r2-osm-road-lc-85750f303ee70d76"
+  },
+  "fits": [
+    {
+      "action": "back",
+      "ok": true
+    },
+    {
+      "action": "route",
+      "ok": true
+    },
+    {
+      "action": "walk",
+      "ok": true
+    },
+    {
+      "action": "fly",
+      "ok": true
+    },
+    {
+      "action": "god",
+      "ok": true
+    }
+  ]
+}

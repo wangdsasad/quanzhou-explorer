@@ -1,0 +1,49 @@
+#props{
+ position:absolute;left:var(--edge);top:calc(var(--edge) + 59px);padding:5px;
+ background:linear-gradient(146deg,#113c36f2,#102e2de8);border-radius:12px;
+ width:249px;transform-origin:top left;
+}
+.propSlots,.propTitle,.propActions,#props button,.propSlots span{display:flex;align-items:center}
+.propSlots,.propActions{gap:4px}
+#props button{justify-content:center;gap:6px;border-radius:7px;font-size:12px;white-space:nowrap}
+#props button:hover{background-color:#ffffff18}
+#props kbd{font-size:11px;line-height:15px;min-width:16px;padding:0 3px;border-bottom-width:1px}
+#props .propSlots button{
+ flex:1;flex-direction:column;gap:2px;padding:3px 2px 6px;border:1px solid transparent;
+ background-color:#ffffff08;color:#f8e9c9;
+}
+#props .propSlots button:hover{background-color:#ffffff19}
+.propSlots span{gap:5px;font-weight:600}
+#props .propSlots button[aria-pressed=true]{
+ color:#fff6d7;background:linear-gradient(#475749,#745336);
+ border-color:#fed490;box-shadow:inset 0 0 13px #ffad4526;
+}
+#props button[aria-pressed=true] kbd{color:#432d15;background:#ffda91;border-color:transparent}
+#props .propSlots svg{width:44px;height:34px;filter:drop-shadow(0 2px 2px #141e2390)}
+#propDetails{padding:7px 3px 3px}
+.propTitle{justify-content:space-between;margin-left:3px;height:24px}
+.propTitle strong{font-size:15px;letter-spacing:.045em;color:#fff8e6}
+#props #propStow{padding:4px;color:#e4eadc}
+#propHint{color:#b1dbcf;font-size:12px;margin:2px 3px 9px;line-height:19px;white-space:nowrap}
+#propHint.hit{color:#ffdb89}
+#props .propActions button{padding:0 9px;height:34px;background:#ffffff12;flex:1;font-weight:600;touch-action:none}
+#props .propActions button:hover{background:#ffffff25}
+#props #propUse{position:relative;background:#ffdb9e;color:#143c35;overflow:hidden;isolation:isolate}
+#props #propUse:hover{background:#ffecb9}
+#props #propUse kbd{border-color:#76402069;color:#3d4832}
+#propUse i{position:absolute;inset:0;background:#f4a654;transform:scaleX(0);transform-origin:left;z-index:-1}
+#photo #photoPerson,#photo #photoFire{background:#ffffff16;color:#ffedce;margin-right:6px}
+#photo #photoPerson:hover,#photo #photoFire:hover{background:#ffffff26}
+@media(max-width:1060px),(max-height:650px){
+ #props{scale:.87;top:calc(var(--edge) + 51px)}
+}
+@media(max-width:660px){
+ #props{scale:.76;top:calc(var(--edge) + 113px)}
+ body:has(#props:not([hidden])) #notice{top:36%}
+ #photo button{padding:8px 9px;font-size:12px}
+}
+@media(max-height:520px){
+ #props{scale:.72;top:calc(var(--edge) + 47px)}
+ #props:not(:has(#propDetails[hidden])) .propSlots svg{display:none}
+ #hud:not(.cycling) #mini{width:90px}
+}

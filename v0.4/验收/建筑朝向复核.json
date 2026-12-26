@@ -1,0 +1,38 @@
+{
+  "total": 3908,
+  "loaded": 2885,
+  "inferredJnLoaded": 114,
+  "loadedPairsIntersecting": 0,
+  "conflicts": [],
+  "removedWithOnlyReflectedNewNeighbour": {
+    "fz": 3,
+    "lc": 1
+  },
+  "examples": [
+    {
+      "earlier": "fz-r2-b-a3bc44ca8d136690",
+      "later": "fz-r2-b-d128b1b65506628f",
+      "distanceM": 1.732,
+      "mirrorOverlapM2": 4.296
+    },
+    {
+      "earlier": "fz-r2-b-e148eaf7376e0a22",
+      "later": "fz-r2-b-e95f3502f8d09ba0",
+      "distanceM": 0.581,
+      "mirrorOverlapM2": 1.138
+    },
+    {
+      "earlier": "fz-r2-b-046c54ce610977a3",
+      "later": "fz-r2-b-4aa1b11b9ac01651",
+      "distanceM": 11.191,
+      "mirrorOverlapM2": 0.239
+    },
+    {
+      "earlier": "lc-bld-osm-way-1564390106-p01-lc",
+      "later": "lc-bld-osm-way-1564390107-p01-lc",
+      "distanceM": 3.482,
+      "mirrorOverlapM2": 12.0
+    }
+  ],
+  "method": "取真实底图参数或推估框参数，在 XZ 平面按 Three.js 朝向重画矩形。按场景插入顺序检查加载模型对。镜像命中仅用于排查，旧版房屋仍可能独立构成避让原因。"
+}

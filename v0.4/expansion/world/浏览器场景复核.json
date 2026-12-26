@@ -1,0 +1,48 @@
+{
+ "checks": [
+  {
+   "id": "fz-r2-04b814d68a6009",
+   "x": 5878.25,
+   "z": 1025.63,
+   "tris": 67835,
+   "floor": 0,
+   "blocked": false,
+   "surfaces": [
+    0.051488,
+    0.034,
+    0.034,
+    0.0005,
+    -0.07,
+    -0.073
+   ]
+  },
+  {
+   "id": "fz-r2-e379f594c2fdd3",
+   "x": -1796.55,
+   "z": -4994.92,
+   "tris": 46076,
+   "floor": 0,
+   "blocked": false,
+   "surfaces": [
+    0.051488,
+    0.034,
+    0.034,
+    0.0005,
+    -0.07,
+    -0.073
+   ]
+  }
+ ],
+ "stats": {
+  "total": 24895,
+  "blocked": 0,
+  "noFloor": 0,
+  "failures": [],
+  "failed": 0,
+  "moved": [],
+  "count": 4979,
+  "pois": 135,
+  "buildings": 2885
+ },
+ "errors": []
+}

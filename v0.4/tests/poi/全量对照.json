@@ -1,0 +1,11 @@
+{
+ "count": 14981,
+ "buildings": 14846,
+ "pois": 135,
+ "missing": [],
+ "unverified": [
+  "base-lot:1542",
+  "base-lot:1543"
+ ],
+ "offRoad": []
+}

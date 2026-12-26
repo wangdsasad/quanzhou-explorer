@@ -1,0 +1,27 @@
+{
+  "scope": "v0.4 晋江组本轮 corridor/building 输入，仅供几何验收定位，不覆盖 geo 组数据。",
+  "sourceFootprintId": "osm-way-166256045-p01-jn",
+  "corridorBuildingId": "jn-r2-building-osm-way-166256045-p01-jn",
+  "outlineAreaM2": 9260.6,
+  "orientedBoxAreaM2": 43640.4,
+  "outlineToBoxAreaRatio": 0.2122,
+  "boxOverlapPairs": [
+    {
+      "otherFootprintId": "osm-way-166256035-p01-jn",
+      "boxIntersectionM2": 11839.9,
+      "outlineIntersectionM2": 0.0
+    },
+    {
+      "otherFootprintId": "osm-way-166256040-p01-jn",
+      "boxIntersectionM2": 3113.7,
+      "outlineIntersectionM2": 0.0
+    },
+    {
+      "otherFootprintId": "osm-way-166256041-p01-jn",
+      "boxIntersectionM2": 5418.9,
+      "outlineIntersectionM2": 0.0
+    }
+  ],
+  "renderState": "Corridor row is retained. Full source outline is also retained as footprintRing on this row. The shared county renderer currently builds and collision-tests an oriented rectangle, so this custom ring is visible to integration but is not yet used by that renderer.",
+  "reviewAction": "Retest the three reported box conflicts using the exact concave source ring before excluding any of the four buildings. No permanent exclusion was added."
+}

@@ -1,0 +1,108 @@
+import {checkAlignment,crossDistrict} from '../tests/integration/alignment.mjs'
+import {legacyMap,checkFlight,checkRoute} from '../tests/integration/explorer.mjs'
+import {chromium} from 'playwright'
+import assert from 'node:assert/strict'
+import {readFile,writeFile} from 'node:fs/promises'
+import {resolve} from 'node:path'
+import {pathToFileURL} from 'node:url'
+
+const file=resolve(process.cwd(),'../网上泉州·逐街漫游.html')
+const html=await readFile(file,'utf8')
+const west=JSON.parse(await readFile('public/west.json','utf8'))
+const region=JSON.parse(await readFile('public/region.json','utf8'))
+assert.equal(/<(?:script|img|iframe)[^>]*\ssrc=["']https?:|<link[^>]*href=["']https?:/i.test(html),false,'offline HTML should not request external page resources')
+const browser=await chromium.launch({channel:process.env.BROWSER||'chrome',args:['--enable-gpu','--ignore-gpu-blocklist','--enable-unsafe-swiftshader']})
+try{
+ const context=await browser.newContext({viewport:{width:1440,height:900},acceptDownloads:true,offline:true})
+ const page=await context.newPage(),errors=[],http=[]
+ page.on('pageerror',error=>errors.push(String(error)))
+ page.on('console',message=>{if(message.type()==='error')errors.push(message.text())})
+ page.on('request',request=>{if(/^https?:/i.test(request.url()))http.push(request.url())})
+ const startupStarted=performance.now()
+ await page.goto(pathToFileURL(file).href,{waitUntil:'domcontentloaded',timeout:12000})
+ try{await page.waitForSelector('#loading',{state:'detached',timeout:Math.max(1,12000-(performance.now()-startupStarted))})}
+ catch(error){
+  const loading=await page.locator('#loading').textContent().catch(()=>'<loading element not present>')
+  throw new Error(`offline startup exceeded 12 seconds. Loading panel says ${loading}. ${String(error)}`)
+ }
+ const startupMs=Math.round(performance.now()-startupStarted)
+ assert.ok(startupMs<=8000,`offline startup took ${startupMs} ms, expected at most 8000 ms`)
+ const panelState=target=>target.locator('#panel').evaluate(element=>({open:element.open,display:getComputedStyle(element).display,rect:element.getBoundingClientRect().toJSON()}))
+ const styles=await page.evaluate(()=>Array.from(document.querySelectorAll('style'),node=>node.textContent).join('\n'))
+ for(const property of ['--paper','--ex-gold','--gf-glass']){
+  const count=styles.match(new RegExp(property+'\\s*:','g'))?.length??0
+  assert.equal(count,1,'offline CSS should define '+property+' exactly once')
+ }
+ const defaultPanel=await panelState(page)
+ assert.deepEqual({open:defaultPanel.open,display:defaultPanel.display},{open:false,display:'none'},`offline default view should not be covered by the closed dialog: ${JSON.stringify(defaultPanel)}`)
+ const westPage=await context.newPage()
+ await westPage.goto(`${pathToFileURL(file).href}#west`,{waitUntil:'domcontentloaded',timeout:12000})
+ await westPage.waitForSelector('#loading',{state:'detached',timeout:12000})
+ const westPanel=await panelState(westPage)
+ assert.deepEqual({open:westPanel.open,display:westPanel.display},{open:false,display:'none'},`offline #west view should keep the dialog hidden: ${JSON.stringify(westPanel)}`)
+ await checkFlight(westPage)
+ await checkRoute(westPage)
+ await crossDistrict(westPage,true)
+ await westPage.close()
+ const embedded=await page.evaluate(()=>({west:JSON.parse(document.querySelector('#district').textContent),area:JSON.parse(document.querySelector('#area').textContent)}))
+ assert.deepEqual(embedded.west,west,'offline project road data should match public/west.json')
+ assert.deepEqual(embedded.area,region,'offline base region should match public/region.json')
+ const exported=await page.evaluate(async()=>{
+ const combined=await fetch(document.querySelector('#regionLink').href).then(response=>response.json())
+  const increment=await fetch(document.querySelector('#incrementLink').href).then(response=>response.json())
+  const xilan=combined.evidence?.find(row=>row.id==='media-lizhong-tumen-xilan-cctv-0001')
+  return {attribution:combined.attribution,incrementCredit:increment.credit,incrementRoads:increment.roads?.length??0,incrementWater:increment.water?.length??0,placeCount:combined.places?.length??0,corridorCount:combined.corridors?.length??0,evidenceCount:combined.evidence?.length??0,xilanEvidence:xilan?{id:xilan.id,town:xilan.town,time:xilan.time,kind:xilan.kind}:null,withdrawnGuanyueIdPresent:Boolean(combined.evidence?.some(row=>row.id==='media-lizhong-tumen-guanyue-cctv-0001'))}
+ })
+ assert.ok(exported.attribution.includes('OpenStreetMap')&&exported.incrementCredit.includes('ODbL'),'offline exports should retain OpenStreetMap attribution')
+ assert.ok(exported.incrementRoads>0&&exported.incrementWater>0,'offline export should include the v0.3 OSM increment')
+ assert.ok(exported.placeCount>=43,'the combined offline export should include the Xunpu pier update and all new place records')
+ assert.ok(exported.corridorCount>0&&exported.evidenceCount>0,'offline export should include street segments and linked source evidence')
+ assert.deepEqual(exported.xilanEvidence,{id:'media-lizhong-tumen-xilan-cctv-0001',town:'鲤中街道',time:'00:00:45',kind:'preview'},'offline export should preserve the corrected Xilan preview evidence row')
+ assert.equal(exported.withdrawnGuanyueIdPresent,false,'offline export must omit the withdrawn Guanyue evidence ID')
+ await legacyMap(page)
+ const alignment=await checkAlignment(page,{release:true})
+ const openedPanel=await panelState(page)
+ assert.equal(openedPanel.display,'flex','offline open dialog should use the panel layout')
+ await page.keyboard.press('Escape');await page.waitForFunction(()=>document.querySelector('#panel')?.open===false)
+ const escapePanel=await panelState(page)
+ assert.deepEqual({open:escapePanel.open,display:escapePanel.display},{open:false,display:'none'},`offline Escape should hide the closed dialog: ${JSON.stringify(escapePanel)}`)
+ await legacyMap(page)
+ await page.locator('#placeSearch').fill('清源山南麓')
+ const row=page.locator('#cityGo > div:visible').first()
+ assert.ok(await row.count(),'the FZ place should be searchable while offline')
+ await row.locator('button').first().click()
+ await page.waitForFunction(()=>window.quanzhou.state.air===true)
+ assert.equal(await page.locator('#landmarkName').innerText(),'清源山南麓石刻与山门步道')
+ await page.screenshot({path:'tests/07-offline-fz-aerial.jpg',quality:94})
+ await page.locator('#land').click()
+ await page.waitForFunction(()=>window.quanzhou.state.air===false)
+ const grounded=await page.evaluate(()=>window.quanzhou.state)
+ await page.keyboard.press('g')
+ await page.waitForFunction(()=>window.quanzhou.state.air===true)
+ const returned=await page.evaluate(()=>window.quanzhou.state)
+ assert.ok(Math.hypot(returned.airTarget[0]-grounded.x,returned.airTarget[1]-grounded.z)<.05,'G should return to the same landing coordinates')
+ const streets=await page.evaluate(()=>window.quanzhou.streetIds)
+ assert.ok(Array.isArray(streets)&&streets.length===exported.corridorCount,'offline page should expose every corridor id through the browser API')
+ const streetId=streets[0],streetLanding=await page.evaluate(id=>window.quanzhou.streetLanding(id),streetId)
+ await legacyMap(page)
+ await page.evaluate(id=>window.quanzhou.walkStreet(id),streetId)
+ await page.waitForFunction(()=>window.quanzhou.state.air===false)
+ const walkPanel=await panelState(page)
+ assert.deepEqual({open:walkPanel.open,display:walkPanel.display},{open:false,display:'none'},`offline street walk should close and hide the dialog: ${JSON.stringify(walkPanel)}`)
+ await legacyMap(page)
+ await page.evaluate(id=>window.quanzhou.flyStreet(id),streetId)
+ await page.waitForFunction(()=>window.quanzhou.state.air===true)
+ const aerialPanel=await panelState(page)
+ assert.deepEqual({open:aerialPanel.open,display:aerialPanel.display},{open:false,display:'none'},`offline aerial mode should close and hide the dialog: ${JSON.stringify(aerialPanel)}`)
+ assert.equal(await page.locator('#landmarkName').innerText(),JSON.parse(await page.evaluate(async()=>await fetch(document.querySelector('#regionLink').href).then(r=>r.text()))).corridors[0].name,'street aerial should show the selected corridor name')
+ await page.evaluate(id=>window.quanzhou.walkStreet(id),streetId)
+ await page.waitForFunction(()=>window.quanzhou.state.air===false)
+ const streetGround=await page.evaluate(()=>window.quanzhou.state)
+ assert.ok(Math.hypot(streetGround.x-streetLanding.x,streetGround.z-streetLanding.z)<.05,'offline street walk should start at its declared validated entry')
+ await page.keyboard.press('g');await page.waitForFunction(()=>window.quanzhou.state.air===true)
+ assert.deepEqual(errors,[])
+ assert.deepEqual(http,[],'no network request should occur with the offline context')
+ const report={file,alignment,bytes:Buffer.byteLength(html),startupMs,oldRegionEmbedded:true,panelVisibility:{default:'pass',westHash:'pass',escape:'pass',streetWalk:'pass',streetAerial:'pass'},expansionExport:exported,fzSearch:true,freeAerial:true,groundedAt:{x:grounded.x,z:grounded.z},gReturnErrorM:Math.hypot(returned.airTarget[0]-grounded.x,returned.airTarget[1]-grounded.z),streetId,streetLanding,streetGround:{x:streetGround.x,z:streetGround.z},networkRequests:http,errors}
+ await writeFile('tests/offline-smoke.json',JSON.stringify(report,null,2))
+ console.log('PASS offline smoke',JSON.stringify(report))
+}finally{await browser.close()}

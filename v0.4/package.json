@@ -1,0 +1,42 @@
+{
+  "name": "quanzhou-street-roam-v04",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "build:web": "npm run typecheck && vite build",
+    "build:offline": "node tools/offline.mjs",
+    "build:west100": "npm run typecheck && node tools/offline.mjs --west100",
+    "test:west100": "node tools/check-storefronts.mjs --west100",
+    "test:clock": "node tools/check-clock-junction.mjs && node tools/check-storefronts.mjs --junction --west100",
+    "test:paving": "node tools/check-storefronts.mjs --paving --west100 && node tools/check-storefronts.mjs --paving",
+    "bench:west100": "node tools/bench-west.mjs",
+    "test:props": "node tools/check-props.mjs",
+    "bench:props": "node tools/bench-props.mjs",
+    "preview:west100": "node tools/preview-west.mjs",
+    "build": "npm run build:web && npm run build:offline",
+    "preview": "vite preview --host 127.0.0.1",
+    "check:world": "node tools/check-completeness.mjs",
+    "coverage": "node tools/check-coverage.mjs",
+    "check:offline": "node tools/check-offline.mjs",
+    "test": "npm run typecheck && node tools/test.mjs",
+    "test:motion": "node tools/check-motion.mjs && node tools/check-motion-browser.mjs",
+    "test:shops": "node tools/check-shop-plan.mjs && node tools/check-storefronts.mjs",
+    "catalog": "node tools/design-catalog.mjs",
+    "catalog:models": "node tools/design-models.mjs",
+    "catalog:views": "node tools/check-storefronts.mjs --design",
+    "test:catalog": "node tools/check-design.mjs",
+    "acceptance": "node tools/acceptance.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.180.0",
+    "playwright": "^1.60.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.2"
+  }
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>网上泉州 v0.1 · 西街见</title>
+<link href="/src/style.css" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' fill='%23c54327' rx='7'/><text x='4' y='32' fill='white' font-size='32'>泉</text></svg>">
+</head>
+<body>
+<canvas id="world"></canvas>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6" fill="currentColor" stroke="none"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.2 2.2m11.6 11.6L20 20M4 20l2.2-2.2M18 6l2-2"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 3a9.1 9.1 0 1 0 11 12Z"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2Zm6-2v16m6-14v16"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 6h4l2-3h6l2 3h4a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><path d="M7.3 8a4.7 4.7 0 1 1 7.6 3.7c-2.2 1.6-3 1.7-3 4.2M12 20v.2" stroke-width="2.5"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M19.5 10C19.5 15 12 22 12 22S4.5 15 4.5 10a7.5 7.5 0 0 1 15 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+<symbol id="i-bike" viewBox="0 0 24 24"><circle cx="5" cy="17" r="3"/><circle cx="19" cy="17" r="3"/><path d="M5 17h8l4-7h-5m7 7L15 5h-4m-7 6h5l2 6"/></symbol>
+</svg>
+<div id="hud">
+ <header>
+  <div id="brand"><span class="seal">网上<br>泉州</span><span class="calligraphy">西街见</span><span class="version">v0.1</span></div>
+  <button id="mission" title="查看地图 (M)"><span class="gold"><svg><use href="#i-mail"/></svg></span><span id="job">西街来信</span><span class="dash"></span><span id="distance"></span><small id="task"></small></button>
+ </header>
+ <nav>
+  <button id="time" title="切换时段 (N)"><svg><use href="#i-sun"/></svg><strong>16:30</strong></button>
+  <button id="camera" title="拍照 (P)" aria-label="拍照"><svg><use href="#i-camera"/></svg></button>
+  <button id="map" title="全城地图 (M)" aria-label="全城地图"><svg><use href="#i-map"/></svg></button>
+  <button id="help" title="操作指南 (H)" aria-label="操作指南"><svg><use href="#i-help"/></svg></button>
+ </nav>
+ <div id="mini"><button id="locate" title="打开地图 (M)"><canvas id="radar" width="400" height="400"></canvas><b>N</b></button>
+ <div id="location"><svg><use href="#i-pin"/></svg><span>泉州钟楼</span></div></div>
+ <div id="tips"></div>
+ <div id="guide"><div><svg><use href="#i-mail"/></svg></div><span></span></div>
+ <div id="prompt"></div>
+ <div id="drive"></div>
+ <footer><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL</a></footer>
+</div>
+<div id="notice"></div>
+<section id="photo" hidden><div>自由取景　·　拖动环顾　滚轮变焦　WASD 移动　Q / E 升降</div><button id="shoot">保存照片　↵</button> <button id="quit">退出　P</button></section>
+<dialog id="panel">
+<button id="close" title="关闭 (Esc)">×</button>
+<section id="instructions">
+ <h2>古城漫游指南</h2><p>从钟楼向西，沿西街可到开元寺。顺路在茶铺取封家书，送给山门前的收信人。</p>
+ <div id="keys"></div><p>骑行是虚拟玩法。实际出行请遵循现场交通规定。街道基于 OSM，建筑、人物与店铺均为艺术化创作。</p>
+ <p>© OpenStreetMap contributors · ODbL 1.0　<a href="/west.json" download="west.json" id="dataLink" style="text-decoration:underline">下载本区地图数据</a></p>
+</section>
+<section id="atlas">
+<h2>泉州古城 <small>选择下方地点快速前往</small></h2>
+<canvas id="bigmap" width="1200" height="850"></canvas><div id="go"></div>
+<p>地图数据 © OpenStreetMap contributors · ODbL 1.0　|　米制街网 · 示意建筑</p>
+</section>
+</dialog>
+<div id="loading"><div><span class="seal">网上<br>泉州</span><span class="calligraphy">西街见</span></div><p>正在铺开古城街巷…</p></div>
+<script type="module" src="/src/main.ts"></script>
+</body></html>

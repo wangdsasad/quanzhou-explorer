@@ -1,0 +1,1075 @@
+[
+  {
+    "id": "jn-wudian",
+    "name": "五店市红砖古厝群与巷口",
+    "district": "晋江市",
+    "town": "梅岭街道",
+    "lon": 118.57457347,
+    "lat": 24.82109163,
+    "yaw": 1.5707963267948966,
+    "door": [
+      0,
+      3
+    ],
+    "radius": 58,
+    "summary": "五店市传统街区范围内的干燥道路交汇处场景切片，表现红砖古厝、青石基座、深檐廊、院落铺地和树荫。模型用街角古厝及后景现代楼体表达老街与城市背景关系，不宣称逐栋复原。",
+    "style": {
+      "visibleFeatures": [
+        "红砖墙、青石基座与红瓦燕尾脊",
+        "进深约四至五米的遮阴门廊及重复柱列",
+        "红色竖向板饰和中央雕花木格屏风",
+        "低矮铺地前场、沿廊盆栽和临街树冠",
+        "低层古厝前景与分离的较高现代楼体后景",
+        "灰色窗框与窄竖向窗栅",
+        "红砖或砖饰立面、圆形墙面浮雕与深色瓦檐",
+        "灰色石质门套、深色入口与连续檐口",
+        "街边单层店面可与传统砖墙并置，招牌保持无品牌留白"
+      ],
+      "approximateDimensionsM": {
+        "mainHouseFrontage": [
+          13,
+          19
+        ],
+        "houseDepth": [
+          9,
+          15
+        ],
+        "eavesHeight": [
+          5,
+          7
+        ],
+        "ridgeHeight": [
+          7,
+          10
+        ],
+        "porchDepth": [
+          4,
+          5
+        ],
+        "columnBay": [
+          3.2,
+          3.8
+        ],
+        "retailFrontageHeightEstimateM": [
+          3,
+          5
+        ]
+      },
+      "palette": [
+        "朱红砖",
+        "青灰石",
+        "陶红瓦",
+        "旧木褐",
+        "暗红板饰",
+        "暖木色屏风",
+        "树荫绿",
+        "灰色窗框与石门套",
+        "深色瓦檐",
+        "无字门面招牌"
+      ],
+      "evidenceLevel": "OSM dry-road junction + official address; CCTV sampled timecoded frames support qualitative façade details; dimensions remain estimated",
+      "method": "定位改用本地福建 OSM 快照道路交点，base.json 的 roads[5166] 与 roads[5167] 在局部坐标 -1212.93,10437.61 相交；对应 118.57457347,24.82109163。原 way 630414271 节点均值 118.5743273,24.8207305 落在 base.water[87] 的 1438 平方米水面内，故保留该 way 仅作街区范围参照，不再将其中心作为落点。新锚点和 door 均在梅岭街道边界内，锚点离该水域边线约 26.8 米；门口 yaw=π/2、局部 door=[0,3]，对应向东道路边缘，距 road centerline 约 0.6 米、距水域约 27.7 米，向外 10 米接近段也未进入水面。附近 84.6 米内未见 base.lots 的建筑足迹，故按街角道路场景组织，不指认具体门牌建筑。时码画面只支撑定性构件与背景层次，开间、进深、檐高和柱距仍为风格估算。 另按媒体组广播索引 00:01:30、00:03:00 的实看帧记录加入灰窗框、竖栅、圆形墙饰、暗色檐口、灰石门套和无品牌沿街门面；广播地点归属按报道上下文推定，原作者未登记，且两帧均无可靠尺度。",
+      "viewDirection": "局部 +Z 由 yaw=π/2 转向地图东侧，和交点向东的道路段对齐。模型入口朝道路，实际镜头方位与单体建筑朝向未由时码画面定尺。",
+      "confidenceNotes": [
+        "央视 07:30、17:10、18:40 与广播 00:01:30、00:03:00 为公开索引中带时码的已取帧记录，支持定性构件与背景关系。",
+        "广播 00:01:30 的画面没有可靠标尺且只见一层立面带，不据此估算整栋层高。",
+        "广播 00:03:00 的 3–5 米立面高度为低置信度成人身高比例估算，只作为一层沿街入口尺度范围，不固定为主厝檐高。",
+        "广播两帧未出现可读五店市地名，地点归属依报道上下文，具体单体仍需现场照片复核。"
+      ],
+      "timecodedParameters": [
+        {
+          "time": "00:01:30",
+          "confidence": "medium-low",
+          "camera": "沿立面斜向仰视，转角与整栋高度未入镜",
+          "facade": "红砖或砖饰、灰窗框、窄竖窗栅、圆形浮雕、深色瓦檐",
+          "dimensions": "无可靠标尺，不估层高，仅确认当前可见的一层立面带",
+          "modelUse": "灰窗框、窄竖栅、圆形浮雕和深色檐口，均保留为局部细节。"
+        },
+        {
+          "time": "00:03:00",
+          "confidence": "low",
+          "camera": "人眼高度斜向街景，立面在画面左后方",
+          "frontageHeightEstimateM": [
+            3,
+            5
+          ],
+          "estimateBasis": "成人身高粗略比例，镜头斜角与遮挡较大",
+          "streetRelation": "传统红砖外墙和当代零售门面共存，行人贴近立面通行",
+          "modelUse": "侧翼配置普通无品牌门面、深入口和灰石门套，招牌作为可替换空白构件，不固化连锁品牌。"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/way/630414271",
+        "title": "OpenStreetMap 五店市传统街区轮廓",
+        "kind": "map",
+        "time": "",
+        "note": "该闭合街区轮廓用于确认五店市范围。其节点均值原作场景中心，但落入新版底图 water[87]，本轮改用道路交点；不再把该均值当作可落地入口。"
+      },
+      {
+        "url": "https://www.openstreetmap.org/?mlat=24.82109163&mlon=118.57457347#map=19/24.82109163/118.57457347",
+        "title": "OpenStreetMap 五店市道路交汇处定位",
+        "kind": "map",
+        "time": "",
+        "note": "新版 geo/base.json 中由福建 OSM PBF 派生的 roads[5166] 与 roads[5167] 在该锚点相交。门口坐标按 yaw=π/2 向东偏移 3 米，位于同一干燥道路边缘；当前锚点与门口均在梅岭街道边界内。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/ztzl/lhzt/bjsdlyxxgk/lyfw/202308/t20230801_2910370.htm",
+        "title": "晋江市政府 五店市进士路1号旅游服务信息",
+        "kind": "text",
+        "time": "",
+        "note": "明确五店市地址属梅岭街道，作为行政边界校正依据。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202602/t20260219_3268651.htm",
+        "title": "晋江市政府 五店市红砖古厝与燕尾脊报道",
+        "kind": "text",
+        "time": "",
+        "note": "支持红砖古厝、街区布局与闽南风貌，不提供单栋尺寸。"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=5-Xr1uAvjkQ",
+        "title": "老洪趴趴走 泉州晋江五店市传统街区闽南建筑2024",
+        "kind": "lead",
+        "time": "",
+        "note": "检索索引列出发布于 2024-01-17 的公开视频线索。没有播放器通道，未播放或查看时码画面，不参与几何定尺。"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=zSa8htlIPQA",
+        "title": "走进晋江五店市传统街区最具代表性闽南建筑朝北大厝",
+        "kind": "lead",
+        "time": "",
+        "note": "检索索引列出 2021-01-03 发布的公开视频线索。未查看正片或预览。"
+      },
+      {
+        "url": "https://tv.cctv.com/2019/03/01/VIDEu241oaSGgiS6OD0eLnsb190301.shtml",
+        "title": "《记住乡愁》 第五季 20190301 第四十一集 晋江五店市——红砖古厝 贤为尊",
+        "kind": "preview",
+        "time": "07:30.000",
+        "platform": "CCTV",
+        "author": "央视网",
+        "videoId": "VIDEu241oaSGgiS6OD0eLnsb190301",
+        "note": "预览画面显示深而遮阴的门廊、重复柱列、红色竖向板饰、花盆和低矮铺地前场。用于模型增加双排廊柱、深檐廊、红竖板、盆栽与铺地。画面无可靠尺度，几何尺寸仍为估算。",
+        "mediaItemId": "cctv-wudian-city-20190301"
+      },
+      {
+        "url": "https://tv.cctv.com/2019/03/01/VIDEu241oaSGgiS6OD0eLnsb190301.shtml",
+        "title": "《记住乡愁》 第五季 20190301 第四十一集 晋江五店市——红砖古厝 贤为尊",
+        "kind": "preview",
+        "time": "17:10.000",
+        "platform": "CCTV",
+        "author": "央视网",
+        "videoId": "VIDEu241oaSGgiS6OD0eLnsb190301",
+        "note": "近景显示密集花鸟与动物纹样的雕花木屏风。模型以木框和交叉格纹表达屏风细部，不从该画面推定宽高或间距。",
+        "mediaItemId": "cctv-wudian-city-20190301"
+      },
+      {
+        "url": "https://tv.cctv.com/2019/03/01/VIDEu241oaSGgiS6OD0eLnsb190301.shtml",
+        "title": "《记住乡愁》 第五季 20190301 第四十一集 晋江五店市——红砖古厝 贤为尊",
+        "kind": "preview",
+        "time": "18:40.000",
+        "platform": "CCTV",
+        "author": "央视网",
+        "videoId": "VIDEu241oaSGgiS6OD0eLnsb190301",
+        "note": "画面显示低层传统建筑、红瓦、树列遮荫及后方较高现代楼体。用于模型保留低层古厝前景、红瓦与树冠，并将现代楼体放在分离的后景；镜头远近不用于换算实际距离或楼高。",
+        "mediaItemId": "cctv-wudian-city-20190301"
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1Bq4y1j7Qt",
+        "title": "漫步｜泉州 晋江 五店市｜夏季 阴天 早晨",
+        "kind": "lead",
+        "time": null,
+        "platform": "Bilibili",
+        "author": "保温摩托MuffMoto",
+        "videoId": "BV1Bq4y1j7Qt",
+        "note": "共享媒体索引标记为 metadata_only，仅确认公开题名、作者和时长，没有可用时码画面。本记录不作为场景几何或风貌参数依据。",
+        "mediaItemId": "bili-wudian-walk"
+      },
+      {
+        "url": "https://control-center.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXDnsKCwqzCpsKVwoLDnHFw.html",
+        "title": "两岸媒体人齐聚泉州 探寻海峡两岸融合发展的泉州故事",
+        "author": null,
+        "authorStatus": "广播索引未登记作者，关联网页读取失败，未自行推定",
+        "kind": "frame",
+        "time": "00:01:30",
+        "note": "实看正片快照。近斜视一段红砖或红色砖饰立面，见灰色窗框、窄竖向窗栅、圆形浮雕装饰及深色瓦檐。报道文字称采访团到访五店市，但该帧没有可读地名牌，地点归属为报道上下文推定。",
+        "params": {
+          "camera": "沿立面斜向仰视，建筑转角和完整高度未入镜",
+          "facade": "红砖或红色砖饰，灰色窗套，窄竖窗栅，圆形墙饰，深色瓦檐",
+          "confidence": "medium-low",
+          "dimensions": "画面无可靠标尺，不估层高；仅能确认当前可见的一层立面带",
+          "model_use": "用于红砖墙面、灰窗套和瓦檐组合，具体建筑归属需现场照片复核"
+        },
+        "modelUse": "用于红砖墙面、灰窗套和瓦檐组合，具体建筑归属需现场照片复核",
+        "sourceIndex": "v0.3/expansion/broadcast/index.json"
+      },
+      {
+        "url": "https://control-center.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXDnsKCwqzCpsKVwoLDnHFw.html",
+        "title": "两岸媒体人齐聚泉州 探寻海峡两岸融合发展的泉州故事",
+        "author": null,
+        "authorStatus": "广播索引未登记作者，关联网页读取失败，未自行推定",
+        "kind": "frame",
+        "time": "00:03:00",
+        "note": "实看正片快照。游客站在红砖外墙的街边門面前，背景能看到深色入口、灰色石質門套和連續瓦檐，店招含现代连锁品牌标识。文章明确列出五店市采风，但该帧未出现五店市地名标牌，建筑位置按报道上下文归属。",
+        "params": {
+          "camera": "人眼高度的斜向街景，建筑立面位于画面左后方",
+          "frontage_height_m_est": [
+            3,
+            5
+          ],
+          "confidence": "low",
+          "estimate_basis": "以成年游客身高作粗略比例，镜头斜角及遮挡较大",
+          "street_relation": "传统红砖外墙与当代零售店招共存，步行人群贴近立面通行",
+          "model_use": "表现传统街区活化后的混合业态，不把店招作为历史立面固定构件"
+        },
+        "modelUse": "表现传统街区活化后的混合业态，不把店招作为历史立面固定构件",
+        "sourceIndex": "v0.3/expansion/broadcast/index.json"
+      }
+    ]
+  },
+  {
+    "id": "jn-qingyang",
+    "name": "青阳街道中心商贸街口与旧社区",
+    "district": "晋江市",
+    "town": "青阳街道",
+    "lon": 118.5770112,
+    "lat": 24.8181873,
+    "yaw": 0,
+    "door": [
+      0,
+      13
+    ],
+    "radius": 61,
+    "summary": "锚点取青阳街道 OSM 标注点，模型组合商贸街底店、社区住宅、背街小巷和一处道路绿化节点。此为街道中心的类型化切片，不冒充逐栋现场测绘。",
+    "style": {
+      "visibleFeatures": [
+        "沿街底商和连续遮阳檐",
+        "三至六层住商楼与背街小巷",
+        "社区店面、路口树池与人行带",
+        "新旧街屋并置的城区肌理"
+      ],
+      "approximateDimensionsM": {
+        "shopFrontage": [
+          4,
+          7
+        ],
+        "streetBlockDepth": [
+          12,
+          24
+        ],
+        "height": [
+          10,
+          23
+        ],
+        "sidewalk": [
+          2,
+          5
+        ]
+      },
+      "palette": [
+        "米白涂层",
+        "浅灰石材",
+        "旧砖红",
+        "蓝灰玻璃",
+        "行道树绿"
+      ],
+      "evidenceLevel": "OSM Qingyang anchor + official subdistrict text; buildings inferred",
+      "method": "坐标取 OSM place=suburb 青阳街道节点 5099803736，和梅岭街道标注点分开。街道级锚点不代表单栋建筑中心。青阳政府公开介绍支持市区商贸与文创园区背景，模型开间、层数、材质与树位为程序化估算。",
+      "viewDirection": "局部 +Z 为街道进入方向，实际街轴及门面朝向待底图和带位置影像核验。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/5099803736",
+        "title": "OpenStreetMap 青阳街道标注点",
+        "kind": "map",
+        "time": "",
+        "note": "WGS84 街道级位置；用于确保青阳有独立行政单元锚点。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/xxgk/ghjh/qygh/202104/t20210408_2540593.htm",
+        "title": "晋江市政府 青阳街道情况简介",
+        "kind": "text",
+        "time": "",
+        "note": "支持青阳位于晋江中心市区及其商贸、文创背景，不提供该点楼栋尺寸。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/yxjj/gkjj/xzqh/202307/t20230714_2904304.htm",
+        "title": "晋江市行政区划一览表",
+        "kind": "text",
+        "time": "",
+        "note": "用于核对青阳街道行政名称。"
+      }
+    ]
+  },
+  {
+    "id": "jn-meiling",
+    "name": "梅岭街道中心商住街坊",
+    "district": "晋江市",
+    "town": "梅岭街道",
+    "lon": 118.5665452,
+    "lat": 24.8218146,
+    "yaw": 0,
+    "door": [
+      0,
+      15
+    ],
+    "radius": 66,
+    "summary": "中心城区商住混合街坊切片，以连续商业裙房、较高住宅塔楼、成排人行树和路口退界表现梅岭城市街道。具体楼栋、道路宽度与当前立面未逐一核实。",
+    "style": {
+      "visibleFeatures": [
+        "商业裙房与上部住宅塔楼组合",
+        "多层窗带和转角店面",
+        "遮阳檐、街树、路灯与人行道",
+        "背街中低层住商建筑"
+      ],
+      "approximateDimensionsM": {
+        "podiumFrontage": [
+          24,
+          34
+        ],
+        "towerHeight": [
+          28,
+          43
+        ],
+        "streetShopHeight": [
+          4,
+          6
+        ]
+      },
+      "palette": [
+        "暖灰石材",
+        "米白涂层",
+        "蓝灰玻璃",
+        "深灰铝板",
+        "树冠绿"
+      ],
+      "evidenceLevel": "OSM place anchor + official administrative source; inferred massing",
+      "method": "坐标取 OSM place=suburb 的梅岭街道标注点，不是项目或楼栋测点。近年中心城区更新资料支持该片区为密集商住城市环境。模型尺度仅用于表达街廓层级，楼高、立面材料和店面节奏为程序化估算。",
+      "viewDirection": "模型局部 +Z 作为步行接近方向，非现场罗盘测向，后续可按底图道路轴旋转。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/5099803735",
+        "title": "OpenStreetMap 梅岭街道标注点",
+        "kind": "map",
+        "time": "",
+        "note": "WGS84 锚点；只表示街道级位置，不代表场景内单体建筑。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/yxjj/gkjj/xzqh/202307/t20230714_2904304.htm",
+        "title": "晋江市行政区划一览表",
+        "kind": "text",
+        "time": "",
+        "note": "用于核对梅岭街道名称和行政归属。"
+      },
+      {
+        "url": "https://www.ijjnews.com/zygl/rdxw/2026-01-16/466359.shtml",
+        "title": "晋江市中心城区片区更新省级样板工程",
+        "kind": "text",
+        "time": "",
+        "note": "说明中心城区更新、社区和商业街的城市背景。"
+      }
+    ]
+  },
+  {
+    "id": "jn-xiyuan",
+    "name": "西园街道社区巷与仓储街面",
+    "district": "晋江市",
+    "town": "西园街道",
+    "lon": 118.5406566,
+    "lat": 24.8213375,
+    "yaw": 0,
+    "door": [
+      0,
+      13
+    ],
+    "radius": 54,
+    "summary": "西园街道社区道路与产业用房交接的程序化街段。用窄巷、多开间小住宅、临街卷帘门和后侧仓储表达街道级混合肌理，不指定为某村逐栋复原。",
+    "style": {
+      "visibleFeatures": [
+        "窄街两侧不齐的住商立面",
+        "外露楼梯、阳台和小尺度遮棚",
+        "后排低层仓储与装卸门",
+        "街角榕树、线缆和排水沟"
+      ],
+      "approximateDimensionsM": {
+        "frontagePerBay": [
+          4,
+          7
+        ],
+        "residentialHeight": [
+          8,
+          15
+        ],
+        "warehouseHeight": [
+          6,
+          9
+        ]
+      },
+      "palette": [
+        "浅米灰",
+        "旧红砖",
+        "水泥灰",
+        "蓝绿窗玻璃",
+        "铁锈褐"
+      ],
+      "evidenceLevel": "OSM place anchor + administrative list; typological inference",
+      "method": "坐标取 OSM place=suburb 西园街道标注点。公开区划表核实行政单元，当前缺少能对应到该点的街景视频或单栋照片。住宅、仓储混合关系及全部立面细节均作为街道级推断，不能视作现场定量测绘。",
+      "viewDirection": "模型局部 +Z 沿巷口朝向，街道真实方位和建筑退线待底图与影像复核。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/5099803734",
+        "title": "OpenStreetMap 西园街道标注点",
+        "kind": "map",
+        "time": "",
+        "note": "WGS84 街道级锚点，不能约束某栋建筑的门牌位置。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/yxjj/gkjj/xzqh/202307/t20230714_2904304.htm",
+        "title": "晋江市行政区划一览表",
+        "kind": "text",
+        "time": "",
+        "note": "用于核对西园街道行政名称。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/xxgk/zfxxgkzl/ml/07/202612/t20261214_3351683.htm",
+        "title": "晋江市服务业扩能提质行动方案项目表",
+        "kind": "text",
+        "time": "",
+        "note": "列出西园街道物流产业园项目背景，不作为本模型单栋轮廓依据。"
+      }
+    ]
+  },
+  {
+    "id": "jn-luoshan",
+    "name": "罗山街道社区与工贸街廓",
+    "district": "晋江市",
+    "town": "罗山街道",
+    "lon": 118.5613847,
+    "lat": 24.7852443,
+    "yaw": 0,
+    "door": [
+      0,
+      13
+    ],
+    "radius": 60,
+    "summary": "罗山街道社区街道与小型工贸用房的混合街廓。模型以社区商铺、内街住宅、成组厂房屋面和局部绿化组织空间，避免把整个街道压缩成单个地标。",
+    "style": {
+      "visibleFeatures": [
+        "社区底商与中层住宅",
+        "一组低层工贸厂房",
+        "装卸口、遮棚和屋面设备",
+        "沿街人行树与小型空地"
+      ],
+      "approximateDimensionsM": {
+        "mainWorkshop": [
+          18,
+          28,
+          7,
+          10
+        ],
+        "housingHeight": [
+          15,
+          25
+        ],
+        "laneWidth": [
+          8,
+          13
+        ]
+      },
+      "palette": [
+        "浅水泥灰",
+        "砖红",
+        "陶瓦褐",
+        "低饱和蓝灰",
+        "叶绿"
+      ],
+      "evidenceLevel": "OSM place anchor + administrative source; block typology inferred",
+      "method": "锚点取 OSM place=suburb 罗山街道标注点，街道范围很大，点位只作区域代表。公开区划信息核实街道名称，模型建筑类型、层数、尺寸和店面分布均为程序化概括，尚无带时码影像或与锚点对应的实拍照片。",
+      "viewDirection": "局部 +Z 作为主街入口，朝向未实测。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/5099803733",
+        "title": "OpenStreetMap 罗山街道标注点",
+        "kind": "map",
+        "time": "",
+        "note": "WGS84 街道级参考点。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/yxjj/gkjj/xzqh/202307/t20230714_2904304.htm",
+        "title": "晋江市行政区划一览表",
+        "kind": "text",
+        "time": "",
+        "note": "核对街道名称和行政归属。"
+      }
+    ]
+  },
+  {
+    "id": "jn-xintang",
+    "name": "新塘街道产业社区道路",
+    "district": "晋江市",
+    "town": "新塘街道",
+    "lon": 118.600266,
+    "lat": 24.7712171,
+    "yaw": 0,
+    "door": [
+      0,
+      14
+    ],
+    "radius": 66,
+    "summary": "以新塘街道道路、产业社区与配套住宅组合构成的工业街区切片。主厂房、办公前厅和居住边缘分体建模，暂不将未核定项目范围解释成已建园区边界。",
+    "style": {
+      "visibleFeatures": [
+        "大跨低层厂房与办公前厅",
+        "沿街生活配套和中层宿舍",
+        "货车装卸院与绿化隔离带",
+        "电杆、路灯和宽路口"
+      ],
+      "approximateDimensionsM": {
+        "factoryBay": [
+          24,
+          38,
+          8,
+          12
+        ],
+        "officeHeight": [
+          10,
+          18
+        ],
+        "housingHeight": [
+          16,
+          28
+        ]
+      },
+      "palette": [
+        "浅灰金属板",
+        "米白墙面",
+        "蓝灰玻璃",
+        "道路灰",
+        "植被绿"
+      ],
+      "evidenceLevel": "OSM place anchor + official planning text; inferred site massing",
+      "method": "坐标取 OSM place=suburb 新塘街道标注点。政府公开规划将新塘定位为产业与交通发展片区，但此锚点不是某一建设项目的地块坐标。模型以产业社区的一般空间组织作低精度表达，建筑边界与当前施工进度均未逐栋核验。",
+      "viewDirection": "局部 +Z 面向程序化道路入口，实际道路方向待地理底图接入后旋转校准。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/5099803732",
+        "title": "OpenStreetMap 新塘街道标注点",
+        "kind": "map",
+        "time": "",
+        "note": "WGS84 街道级锚点，非产业项目地块测点。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/yxjj/gkjj/xzqh/202307/t20230714_2904304.htm",
+        "title": "晋江市行政区划一览表",
+        "kind": "text",
+        "time": "",
+        "note": "核对街道名称。"
+      },
+      {
+        "url": "https://szb.qzwb.com/qzwb/pc/att/202503/04/1884abe0-5602-44bc-81aa-f8ac28c89412.pdf",
+        "title": "泉州晚报晋东新区片区报道",
+        "kind": "text",
+        "time": "",
+        "note": "提供新塘片区产业小镇与区域交通背景，未用于单栋尺度。"
+      }
+    ]
+  },
+  {
+    "id": "jn-lingyuan",
+    "name": "灵水聚落巷口与闽南古厝",
+    "district": "晋江市",
+    "town": "灵源街道",
+    "lon": 118.510009,
+    "lat": 24.7402431,
+    "yaw": 0,
+    "door": [
+      0,
+      12
+    ],
+    "radius": 57,
+    "summary": "锚点取灵源街道灵水社区的 OSM 标注位置，模型表现聚落巷道、院墙、红砖和石材基座及树荫。具体古厝、巷名、年代与朝向没有逐栋验证。",
+    "style": {
+      "visibleFeatures": [
+        "红砖与石材拼接的传统民居",
+        "院墙和窄巷转角",
+        "灰瓦坡屋面与挑檐",
+        "大树下的小型开敞节点"
+      ],
+      "approximateDimensionsM": {
+        "houseFrontage": [
+          8,
+          15
+        ],
+        "houseDepth": [
+          8,
+          13
+        ],
+        "eavesHeight": [
+          4.5,
+          6.5
+        ],
+        "wallHeight": [
+          2,
+          3
+        ]
+      },
+      "palette": [
+        "红砖",
+        "青石",
+        "深灰瓦",
+        "旧白灰",
+        "榕树绿"
+      ],
+      "evidenceLevel": "OSM community anchor + public heritage text; typological inference",
+      "method": "坐标取 OSM 灵水社区节点 10174899999。晋江新闻网资料提到灵水古建筑群保护背景，但未定位到模型里的具体门楼。建筑尺寸、材料组合和树的位置作类型化表达，不能当成现状测量。",
+      "viewDirection": "局部 +Z 为聚落巷口入口，单体朝向待带位置的实拍核对。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/10174899999",
+        "title": "OpenStreetMap 灵水社区标注点",
+        "kind": "map",
+        "time": "",
+        "note": "WGS84 社区级锚点。"
+      },
+      {
+        "url": "https://news.ijjnews.com/system/2018/12/18/011041133.shtml",
+        "title": "晋江新闻网 一座古厝一种传承",
+        "kind": "text",
+        "time": "",
+        "note": "提及灵源灵水古建筑群保护背景，不能定位到本模型各单体。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/yxjj/gkjj/xzqh/202307/t20230714_2904304.htm",
+        "title": "晋江市行政区划一览表",
+        "kind": "text",
+        "time": "",
+        "note": "核对灵源街道归属。"
+      }
+    ]
+  },
+  {
+    "id": "jn-chidian",
+    "name": "池店镇中心街巷与社区店面",
+    "district": "晋江市",
+    "town": "池店镇",
+    "lon": 118.5744375,
+    "lat": 24.8688802,
+    "yaw": 0,
+    "door": [
+      0,
+      14
+    ],
+    "radius": 62,
+    "summary": "围绕池店镇 OSM place 标注点布置的镇区街巷切片，包含沿街住商楼、村镇小院、店面檐棚和后侧社区建筑。不是该镇全域或桥梁现状的几何复原。",
+    "style": {
+      "visibleFeatures": [
+        "连续底商与三至五层住商楼",
+        "小院墙、窄巷和村镇道路",
+        "临街雨棚、空调位和招牌带",
+        "背街成组屋顶与树冠"
+      ],
+      "approximateDimensionsM": {
+        "shopFrontage": [
+          4,
+          7
+        ],
+        "streetBlockDepth": [
+          12,
+          24
+        ],
+        "height": [
+          10,
+          20
+        ],
+        "laneWidth": [
+          7,
+          12
+        ]
+      },
+      "palette": [
+        "浅灰涂层",
+        "旧砖红",
+        "青灰玻璃",
+        "深色瓦",
+        "混凝土灰"
+      ],
+      "evidenceLevel": "OSM town anchor + video lead only; dimensions inferred",
+      "method": "锚点取 OSM place=town 池店镇节点 6865799844。公开短视频搜索结果能提供池店村落探访线索，但电脑端没有可用播放器，未看画面。模型按镇区住商混合类型估算，实景层数、具体道路宽度及立面均未核实。",
+      "viewDirection": "局部 +Z 作为街道进入方向，未以视频或罗盘核定。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/6865799844",
+        "title": "OpenStreetMap 池店镇标注点",
+        "kind": "map",
+        "time": "",
+        "note": "WGS84 镇级锚点，不作为具体村落入口坐标。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/yxjj/gkjj/xzqh/202307/t20230714_2904304.htm",
+        "title": "晋江市行政区划一览表",
+        "kind": "text",
+        "time": "",
+        "note": "核对池店镇行政名称。"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=5t5giDHX-Ig",
+        "title": "周队长 早上8点半探访池店镇赤塘村",
+        "kind": "lead",
+        "time": "",
+        "note": "检索索引显示作者周队长、发布于 2025-08-30。未查看正片或带时码预览，不能作为画面证据。"
+      }
+    ]
+  },
+  {
+    "id": "jn-qiaonan",
+    "name": "池店桥南片区住商街面",
+    "district": "晋江市",
+    "town": "池店镇",
+    "lon": 118.5659425,
+    "lat": 24.8816758,
+    "yaw": 0,
+    "door": [
+      0,
+      15
+    ],
+    "radius": 68,
+    "summary": "额外观察点取 OSM 中标注为桥南片区的位置，呈现片区住商楼、底层服务空间、路口退界和连接道路。没有把桥梁精确结构放在该锚点上，跨河桥面由地理底图组按真实路网处理。",
+    "style": {
+      "visibleFeatures": [
+        "较高住宅楼与商业裙房",
+        "临街店面和社区出入口",
+        "较宽的片区道路与人行退界",
+        "新旧住商体量并置"
+      ],
+      "approximateDimensionsM": {
+        "podiumFrontage": [
+          24,
+          38
+        ],
+        "towerHeight": [
+          30,
+          48
+        ],
+        "roadReserve": [
+          18,
+          30
+        ]
+      },
+      "palette": [
+        "浅灰石材",
+        "白色涂层",
+        "蓝灰玻璃",
+        "深灰遮棚",
+        "行道树绿"
+      ],
+      "evidenceLevel": "OSM Qiaonan marker + map context; high-rise massing inferred",
+      "method": "坐标取本地福建 OSM 快照中桥南片区节点 14293798963。标注点可以证明区域位置，不能证明桥头落点或具体楼栋。住宅高度、道路断面和立面细节为低精度推断。",
+      "viewDirection": "局部 +Z 作为街道入口方向，未据视频辨认来向。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/14293798963",
+        "title": "OpenStreetMap 池店桥南片区标注点",
+        "kind": "map",
+        "time": "",
+        "note": "WGS84 地名点。具体桥梁和建筑轮廓应以地理底图及现场影像另核。"
+      },
+      {
+        "url": "https://www.openstreetmap.org/node/14293798964",
+        "title": "OpenStreetMap 桥南片区相邻标注点",
+        "kind": "map",
+        "time": "",
+        "note": "相邻标注用于确认片区大致位置，不独立增加精度。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/yxjj/gkjj/xzqh/202307/t20230714_2904304.htm",
+        "title": "晋江市行政区划一览表",
+        "kind": "text",
+        "time": "",
+        "note": "用于池店镇行政归属核对。"
+      }
+    ]
+  },
+  {
+    "id": "jn-chendai",
+    "name": "陈埭鞋纺产业街与装卸厂房",
+    "district": "晋江市",
+    "town": "陈埭镇",
+    "lon": 118.596426,
+    "lat": 24.8265807,
+    "yaw": 0,
+    "door": [
+      0,
+      15
+    ],
+    "radius": 74,
+    "summary": "陈埭镇级产业街景切片，以大跨无品牌厂房、鞋材商铺和临街小型无品牌鞋样展示架表达鞋业背景。时码画面只用于室内货架和鞋样配色参考，不对应具体企业或厂房。",
+    "style": {
+      "visibleFeatures": [
+        "大跨度生产厂房与高侧窗",
+        "临街材料商店和连续遮雨棚",
+        "卷帘装卸门、货车回转空地",
+        "展示窗格和小型办公前厅",
+        "深色多层鞋样货架与成排产品陈列",
+        "浅灰白鞋体搭配淡青蓝色部件的无品牌样品"
+      ],
+      "approximateDimensionsM": {
+        "factoryBay": [
+          22,
+          34,
+          8,
+          12
+        ],
+        "shopFrontage": [
+          5,
+          9
+        ],
+        "loadingDoorWidth": [
+          4,
+          6
+        ],
+        "displayRackWidth": [
+          2.8,
+          3.4
+        ],
+        "displayShelfLevels": [
+          2,
+          4
+        ]
+      },
+      "palette": [
+        "浅灰金属板",
+        "深蓝灰窗带",
+        "混凝土灰",
+        "砖红",
+        "白色立面字带",
+        "深色货架",
+        "浅灰白鞋面",
+        "淡青蓝部件"
+      ],
+      "evidenceLevel": "OSM town anchor + Jinjiang government industrial text; CCTV sampled frames support indoor display props and product colors only; exterior form and dimensions inferred",
+      "method": "坐标取 OSM place=town 陈埭镇节点 6862746656。市政府资料确认陈埭的鞋服和鞋纺产业及鞋纺城项目。模型用无品牌的厂房、鞋材商铺和物流空间表现产业类型，未从视频量取尺寸或复原某家企业立面。 CCTV 15:00.000 的采访背景显示深色多层货架和成排鞋样，18:00.000 展示浅灰白鞋体及淡青蓝部件。模型只在沿街商铺窗口附近增加小型无品牌样架与同类配色，画面没有外墙、厂房尺度或街道信息，因此没有据此确定外部建筑几何。",
+      "viewDirection": "局部 +Z 面向街道展示面，厂房门向和实际街轴待照片核对。",
+      "timecodedParameters": [
+        {
+          "time": "15:00.000",
+          "confidence": "qualitative",
+          "observed": "采访人后方是深色多层鞋样或鞋材货架，产品成排摆放",
+          "modelUse": "在商铺展示窗附近加入小型多层无品牌鞋样架。",
+          "limits": "室内采访背景，不支持具体厂房立面、层数、街道尺度或企业归属。"
+        },
+        {
+          "time": "18:00.000",
+          "confidence": "qualitative",
+          "observed": "浅灰白运动鞋，鞋面和鞋底可见淡青蓝色部件",
+          "modelUse": "将小型样品统一为浅灰白基色和淡青蓝局部，不加商标。",
+          "limits": "产品近景，不用于估算厂房、货架或地块尺寸。"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/6862746656",
+        "title": "OpenStreetMap 陈埭镇标注点",
+        "kind": "map",
+        "time": "",
+        "note": "WGS84 镇级位置，不对应鞋纺城某一入口。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202603/t20260302_3271075.htm",
+        "title": "晋江市政府 陈埭鞋纺城与鞋服产业园调研",
+        "kind": "text",
+        "time": "",
+        "note": "支持制鞋、鞋纺材料采购及园区发展背景，不能提供本模型单体尺寸。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/yxjj/gkjj/xzqh/202307/t20230714_2904304.htm",
+        "title": "晋江市行政区划一览表",
+        "kind": "text",
+        "time": "",
+        "note": "用于核对陈埭镇行政名称。"
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1dYagzpEJ7",
+        "title": "逛晋江市陈埭镇岸兜村 散装的搭配 吐槽两句",
+        "kind": "lead",
+        "time": null,
+        "platform": "Bilibili",
+        "author": "周队长-",
+        "videoId": "BV1dYagzpEJ7",
+        "note": "共享媒体索引仅记录题名、作者与时长，visual_status 为 metadata_only，无已取时码画面。本组未据此修改街道、厂房或装卸口参数。",
+        "mediaItemId": "bili-chendai-andou-village"
+      },
+      {
+        "url": "https://tv.cctv.com/2023/07/29/VIDEZs8iZ1cLfXuFow29CIHY230729.shtml",
+        "title": "《新闻调查》 20230729 晋江鞋业破局",
+        "kind": "preview",
+        "time": "15:00.000",
+        "platform": "CCTV",
+        "author": "央视网",
+        "videoId": "VIDEZs8iZ1cLfXuFow29CIHY230729",
+        "mediaItemId": "cctv-chendai-shoe-industry-20230729",
+        "note": "室内采访画面显示人物后方有深色多层鞋样或鞋材货架，产品成排陈列。仅用于陈埭鞋业场景的无品牌小型室内样品架，不支持厂房外立面、层数、道路尺度或企业归属。"
+      },
+      {
+        "url": "https://tv.cctv.com/2023/07/29/VIDEZs8iZ1cLfXuFow29CIHY230729.shtml",
+        "title": "《新闻调查》 20230729 晋江鞋业破局",
+        "kind": "preview",
+        "time": "18:00.000",
+        "platform": "CCTV",
+        "author": "央视网",
+        "videoId": "VIDEZs8iZ1cLfXuFow29CIHY230729",
+        "mediaItemId": "cctv-chendai-shoe-industry-20230729",
+        "note": "浅灰白运动鞋近景，鞋面与鞋底见淡青蓝色部件。仅用于无品牌鞋样的灰白基色和淡青局部配色，不推断厂房外观或尺寸。"
+      }
+    ]
+  },
+  {
+    "id": "jn-xibin",
+    "name": "西滨镇排洪渠与厂居边缘",
+    "district": "晋江市",
+    "town": "西滨镇",
+    "lon": 118.6255147,
+    "lat": 24.7983966,
+    "yaw": 0,
+    "door": [
+      0,
+      13
+    ],
+    "radius": 70,
+    "summary": "以平原排洪渠、低层聚落和小型工业用房为组合的城镇边缘切片。水闸只作类型化结构，不能视作金鸡沟或小姐港某一水闸的准确复原。",
+    "style": {
+      "visibleFeatures": [
+        "低岸排洪渠与混凝土渠壁",
+        "两孔小型水闸和检修栏杆",
+        "低层住宅、厂房与开敞装卸面",
+        "岸边草地和桥涵道路"
+      ],
+      "approximateDimensionsM": {
+        "channelWidth": [
+          7,
+          12
+        ],
+        "gateSpan": [
+          4,
+          7
+        ],
+        "gateHeight": [
+          3,
+          5
+        ],
+        "workshopHeight": [
+          6,
+          9
+        ]
+      },
+      "palette": [
+        "水泥灰",
+        "水面蓝绿",
+        "锈红金属",
+        "低层砖墙色",
+        "沟岸草绿"
+      ],
+      "evidenceLevel": "OSM town anchor + official flood-control text; exact waterway unresolved",
+      "method": "锚点取 OSM place=town 西滨镇节点 6863220954。晋江市公开防汛资料列出金鸡沟、小姐港和多座水闸，证明镇域排洪设施背景，但未以该节点定位具体渠线。模型水渠与闸门只表达类型，不可用于桥闸导航或碰撞定位。",
+      "viewDirection": "局部 +Z 朝向程序化巡检步道，真实渠岸方位未现场核验。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/6863220954",
+        "title": "OpenStreetMap 西滨镇标注点",
+        "kind": "map",
+        "time": "",
+        "note": "WGS84 镇级参考点。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/xxgk/zfxxgkzl/zjdgk/18/zfxxgkml/202607/t20260720_3310496.htm",
+        "title": "西滨镇防汛防台风应急预案",
+        "kind": "text",
+        "time": "",
+        "note": "列出金鸡沟、小姐港和水闸设施，未核定本模型与任一水闸的距离。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/yxjj/gkjj/xzqh/202307/t20230714_2904304.htm",
+        "title": "晋江市行政区划一览表",
+        "kind": "text",
+        "time": "",
+        "note": "用于核对西滨镇行政归属。"
+      }
+    ]
+  },
+  {
+    "id": "jn-zimao",
+    "name": "紫帽镇区道路与乡镇服务街面",
+    "district": "晋江市",
+    "town": "紫帽镇",
+    "lon": 118.5212117,
+    "lat": 24.8672987,
+    "yaw": 0,
+    "door": [
+      0,
+      16
+    ],
+    "radius": 82,
+    "summary": "锚点改取紫帽镇 OSM place=town 标注点，落在紫帽镇区而非靠近镇界的紫帽山地名点。模型表现镇区低层住商街面、社区路口和乡村服务节点，山体与山上古迹不在该模型范围内。",
+    "style": {
+      "visibleFeatures": [
+        "低层镇区店面与住商楼",
+        "闽南砖石墙面和院墙节点",
+        "村镇道路、遮雨檐和小型公共空间",
+        "店屋后排与零散树冠"
+      ],
+      "approximateDimensionsM": {
+        "shopFrontage": [
+          4,
+          8
+        ],
+        "houseDepth": [
+          8,
+          15
+        ],
+        "eavesHeight": [
+          5,
+          8
+        ],
+        "streetWidth": [
+          8,
+          16
+        ]
+      },
+      "palette": [
+        "旧砖红",
+        "青灰石",
+        "浅米墙面",
+        "深灰瓦",
+        "树冠绿"
+      ],
+      "evidenceLevel": "OSM Zimao town anchor + official town profile; local form inferred",
+      "method": "坐标取 OSM place=town 紫帽镇节点 7649501319，避开先前紫帽山节点落在行政边界外侧约 1 米的问题。镇政府资料支持山麓小镇、国道与村镇发展背景，但本模型只表达镇区街道。具体房屋、街宽和朝向没有实拍定尺。",
+      "viewDirection": "局部 +Z 作为镇区道路入口，实际街轴未从带位置影像核定。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/7649501319",
+        "title": "OpenStreetMap 紫帽镇标注点",
+        "kind": "map",
+        "time": "",
+        "note": "WGS84 镇级点，替换了在紫帽镇行政边界外缘的紫帽山点。"
+      },
+      {
+        "url": "https://www.jinjiang.gov.cn/xxgk/zfxxgkzl/zjdgk/11/zfxxgkml/202103/t20210329_2532916.htm",
+        "title": "紫帽镇镇情简介",
+        "kind": "text",
+        "time": "",
+        "note": "支持紫帽镇交通、山麓和乡村建设背景，不用于推定单体建筑。"
+      }
+    ]
+  }
+]

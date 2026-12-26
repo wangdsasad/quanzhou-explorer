@@ -1,0 +1,832 @@
+{
+ "summary": {
+  "source": "sceneGeometry.json",
+  "ready": true,
+  "buildingParts": 20137,
+  "buildingIds": 20062,
+  "roadParts": 13543,
+  "roadIds": 13295,
+  "linkCount": 554,
+  "detourCount": 7,
+  "invalidBuildings": 0,
+  "invalidRoads": 0,
+  "invalidLinks": 0,
+  "duplicateLinks": [],
+  "unmatchedLinks": [],
+  "reviewedBuildings": 556,
+  "reviewedStreets": 90,
+  "inferredSpans": 32,
+  "crossingStreets": 32,
+  "unmatchedCrossingStreets": [],
+  "missingGeometry": [],
+  "missingLinks": [
+   "base-lot:1542",
+   "base-lot:1543"
+  ],
+  "pois": 135,
+  "streets": 4979,
+  "menu": 5114,
+  "missingStreets": []
+ },
+ "installed": true,
+ "rayFailures": [],
+ "parts": 1389,
+ "streetGaps": [],
+ "pathFailures": [],
+ "meters": 37411.32153280695,
+ "landings": 573,
+ "tiles": 104,
+ "triangles": 191057,
+ "checkedStreets": 4979,
+ "renders": [
+  {
+   "id": "fz-r2-981575f21e7f72",
+   "x": -109.46000000000001,
+   "z": -2431.0765,
+   "kind": "street",
+   "width": 1.12,
+   "hits": [
+    [
+     "mesh",
+     "馆前广场与庭园 / shade",
+     0.21800000071548312,
+     "#16221c"
+    ],
+    [
+     "sceneLink",
+     "接路石板 · -1,-7",
+     -0.008999999612569809,
+     "#d2be9e"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.0699999999994602,
+     "#99a77b"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07299999999946019,
+     "#99a77b"
+    ]
+   ],
+   "probe": {
+    "floor": 0,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+   }
+  },
+  {
+   "id": "fz-r2-8d2f1269cf9312",
+   "x": -588.6165000000001,
+   "z": -2597.867,
+   "kind": "street",
+   "width": 1.12,
+   "hits": [
+    [
+     "sceneLink",
+     "接路石板 · -2,-7",
+     0.052999999373923856,
+     "#a79480"
+    ],
+    [
+     "mesh",
+     "mesh",
+     0.04650000110268593,
+     "#a5ae83"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.06999999999942316,
+     "#99a77b"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07299999999942315,
+     "#99a77b"
+    ]
+   ],
+   "probe": {
+    "floor": 0.047,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+   }
+  },
+  {
+   "id": "network:fz-r2-3a12c7be02029d",
+   "x": 6643.19,
+   "z": 1042.6005,
+   "kind": "router",
+   "width": 1.2,
+   "hits": [
+    [
+     "sceneLink",
+     "接路石板 · 17,2",
+     -0.008999999612569809,
+     "#dacbb4"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07000000000023152,
+     "#99a77b"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.0730000000002315,
+     "#99a77b"
+    ]
+   ],
+   "probe": {
+    "floor": 0,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+   }
+  },
+  {
+   "id": "region-lot:11312",
+   "x": -739.8240000000001,
+   "z": -2791.9790000000003,
+   "kind": "building",
+   "width": 0.98,
+   "hits": [
+    [
+     "sceneLink",
+     "接路石板 · -2,-8",
+     -0.008999999612569809,
+     "#d7c6ab"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.06999999999938006,
+     "#99a77b"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07299999999938005,
+     "#99a77b"
+    ]
+   ],
+   "probe": {
+    "floor": 0,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+   }
+  },
+  {
+   "id": "base-lot:1555",
+   "x": -7.6274999999999995,
+   "z": 1733.8735,
+   "kind": "building",
+   "width": 0.98,
+   "hits": [
+    [
+     "sceneLink",
+     "接路石板 · -1,4",
+     -0.008999999612569809,
+     "#dacbb4"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.070000000000385,
+     "#99a77b"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07300000000038499,
+     "#99a77b"
+    ]
+   ],
+   "probe": {
+    "floor": 0,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+   }
+  },
+  {
+   "id": "lc-bld-osm-way-1558895229-p01-lc",
+   "x": -900.181,
+   "z": 189.184,
+   "kind": "building",
+   "width": 0.98,
+   "hits": [
+    [
+     "mesh",
+     "mesh",
+     0.03400000184797136,
+     "#ffffff"
+    ],
+    [
+     "sceneLink",
+     "接路石板 · -3,0",
+     -0.008999999612569809,
+     "#a79480"
+    ],
+    [
+     "oldPaving",
+     "oldPaving",
+     -0.021000000000051335,
+     "#ffffff"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07000000000004201,
+     "#99a77b"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.073000000000042,
+     "#99a77b"
+    ]
+   ],
+   "probe": {
+    "floor": 0,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+   }
+  },
+  {
+   "id": "osm-way-1561752426-p01-fz",
+   "x": 548.103,
+   "z": 2539.773,
+   "kind": "building",
+   "width": 0.98,
+   "hits": [
+    [
+     "sceneLink",
+     "接路石板 · 1,6",
+     -0.008999999612569809,
+     "#a79480"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07000000000056394,
+     "#99a77b"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07300000000056393,
+     "#99a77b"
+    ]
+   ],
+   "probe": {
+    "floor": 0,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+   }
+  }
+ ],
+ "crossings": [
+  {
+   "id": "inferred:306824148:1388.256",
+   "roadId": "base:808",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -4600.7777625696735,
+   "z": 9110.893160691232,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1103899586:78.587",
+   "roadId": "base:4793",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -5084.026742375399,
+   "z": 7069.618447248478,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1564800993:184.805",
+   "roadId": "base:8315",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -45.02820447802331,
+   "z": 7307.390680800578,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1457433219:909.038",
+   "roadId": "base:6587",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -193.49143158658768,
+   "z": 7748.346852384791,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:663542374:1084.502",
+   "roadId": "base:3071",
+   "width": 10,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -84.45244430703652,
+   "z": 7519.722621060786,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1457433219:2012.935",
+   "roadId": "base:6587",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -268.86310119443004,
+   "z": 7749.917134570389,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:363724496:137.625",
+   "roadId": "base:1118",
+   "width": 8,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 858.1086574920508,
+   "z": 7304.793654033225,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1067869413:283.273",
+   "roadId": "base:4640",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 225.51283908916585,
+   "z": 7742.654208420422,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1067869413:722.872",
+   "roadId": "base:4640",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 226.3155433785042,
+   "z": 7303.090324756157,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1185232530:507.921",
+   "roadId": "base:5110",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 828.0053833318044,
+   "z": 13725.792643064638,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1561388899:96.018",
+   "roadId": "base:7842",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -95.64983354337942,
+   "z": 7772.440703530497,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1185232529:1028.936",
+   "roadId": "base:5109",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 1298.4638336267772,
+   "z": 14518.45131768204,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:204533608:613.621",
+   "roadId": "base:220",
+   "width": 10,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -853.3239537893951,
+   "z": 12565.683942508263,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1184677799:817.58",
+   "roadId": "base:5057",
+   "width": 4,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -1298.1415225847322,
+   "z": 14419.524478048743,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:650129777:222.925",
+   "roadId": "base:2724",
+   "width": 8,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -345.1574471980323,
+   "z": 10451.253389532885,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1090938933:54.584",
+   "roadId": "base:4750",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -3790.3533546066315,
+   "z": 7372.278299132909,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1090938933:249.02",
+   "roadId": "base:4750",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -3679.3859544011707,
+   "z": 7221.015397489572,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:663542380:813.66",
+   "roadId": "base:3077",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 654.494083265476,
+   "z": 7303.264484988308,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1107056542:232.071",
+   "roadId": "base:4818",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -386.1577024826531,
+   "z": 10250.789714580998,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:663542375:774.119",
+   "roadId": "base:3072",
+   "width": 10,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -82.32473859957682,
+   "z": 7493.649798234861,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:204533607:504.766",
+   "roadId": "base:219",
+   "width": 10,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -859.5652776809583,
+   "z": 12573.564351532896,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:590137458:656.136",
+   "roadId": "base:2236",
+   "width": 8,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -4405.391578717875,
+   "z": 18504.544828935734,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:328903127:183.173",
+   "roadId": "base:822",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -277.5404624157036,
+   "z": 10706.079395801271,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:833213314:504.337",
+   "roadId": "base:3614",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -922.8194081546395,
+   "z": 7733.33806067113,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1457433218:261.604",
+   "roadId": "base:6586",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 56.340924660423994,
+   "z": 8123.1096696309905,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1457433217:162.312",
+   "roadId": "base:6585",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -30.57801504133434,
+   "z": 7976.602427429394,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:472159278:730.534",
+   "roadId": "base:1440",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -865.8630372702828,
+   "z": 14463.686984166536,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:328910075:102.058",
+   "roadId": "base:832",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -984.9544752658959,
+   "z": 12730.777230997535,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1112176447:46.188",
+   "roadId": "base:4842",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -96.08959025663344,
+   "z": 11157.843024212669,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:471396012:443.813",
+   "roadId": "base:1373",
+   "width": 8,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 2865.441313370374,
+   "z": 17154.231172183056,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:471396013:524.491",
+   "roadId": "base:1374",
+   "width": 8,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 2853.8890510872093,
+   "z": 17153.084192859595,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1457433218:871.822",
+   "roadId": "base:6586",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 524.9453113541086,
+   "z": 7750.444079183372,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  }
+ ],
+ "restored": [
+  {
+   "id": "base-lot:1161",
+   "source": "way/1559937662",
+   "vertices": 4,
+   "match": true
+  },
+  {
+   "id": "base-lot:1535",
+   "source": "way/1562019496",
+   "vertices": 8,
+   "match": true
+  },
+  {
+   "id": "base-lot:1536",
+   "source": "way/1562019497",
+   "vertices": 6,
+   "match": true
+  },
+  {
+   "id": "base-lot:1537",
+   "source": "way/1562019499",
+   "vertices": 4,
+   "match": true
+  },
+  {
+   "id": "base-lot:1542",
+   "source": "way/1562019504",
+   "vertices": 4,
+   "match": true
+  },
+  {
+   "id": "base-lot:1543",
+   "source": "way/1562019505",
+   "vertices": 6,
+   "match": true
+  },
+  {
+   "id": "base-lot:1544",
+   "source": "way/1562019506",
+   "vertices": 6,
+   "match": true
+  },
+  {
+   "id": "base-lot:1545",
+   "source": "way/1562019507",
+   "vertices": 5,
+   "match": true
+  },
+  {
+   "id": "base-lot:1546",
+   "source": "way/1562019508",
+   "vertices": 5,
+   "match": true
+  },
+  {
+   "id": "base-lot:1547",
+   "source": "way/1562019509",
+   "vertices": 5,
+   "match": true
+  },
+  {
+   "id": "base-lot:1548",
+   "source": "way/1562019510",
+   "vertices": 9,
+   "match": true
+  },
+  {
+   "id": "base-lot:1549",
+   "source": "way/1562019511",
+   "vertices": 5,
+   "match": true
+  },
+  {
+   "id": "base-lot:1550",
+   "source": "way/1562019512",
+   "vertices": 7,
+   "match": true
+  },
+  {
+   "id": "base-lot:1551",
+   "source": "way/1562019513",
+   "vertices": 5,
+   "match": true
+  },
+  {
+   "id": "base-lot:1552",
+   "source": "way/1562019514",
+   "vertices": 4,
+   "match": true
+  },
+  {
+   "id": "base-lot:1553",
+   "source": "way/1562019515",
+   "vertices": 4,
+   "match": true
+  },
+  {
+   "id": "base-lot:1554",
+   "source": "way/1562019516",
+   "vertices": 12,
+   "match": true
+  },
+  {
+   "id": "base-lot:1555",
+   "source": "way/1562019517",
+   "vertices": 3,
+   "match": true
+  },
+  {
+   "id": "base-lot:1999",
+   "source": "way/1582797688",
+   "vertices": 9,
+   "match": true
+  },
+  {
+   "id": "base-lot:2000",
+   "source": "way/1582797690",
+   "vertices": 4,
+   "match": true
+  },
+  {
+   "id": "base-lot:2001",
+   "source": "way/1582797691",
+   "vertices": 9,
+   "match": true
+  }
+ ],
+ "fineProbes": [
+  {
+   "id": "fz-r2-d632f7368420bf",
+   "check": {
+    "ok": true,
+    "reason": "",
+    "samples": 2525,
+    "distance": 126.02628805987828
+   }
+  }
+ ],
+ "errors": [],
+ "changedInputs": []
+}

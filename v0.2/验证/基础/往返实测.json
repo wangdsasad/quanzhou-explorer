@@ -1,0 +1,104 @@
+{
+  "checks": [
+    {
+      "label": "钟楼出发",
+      "x": 16.7,
+      "z": 8.06,
+      "stage": 0,
+      "cruise": 0,
+      "speed": 0,
+      "draw": 554,
+      "tris": 747602,
+      "distance": 158.29574117648585
+    },
+    {
+      "label": "导航到小西埕",
+      "x": 16.7,
+      "z": 8.06,
+      "stage": 0,
+      "cruise": 0,
+      "speed": 0,
+      "draw": 554,
+      "tris": 747602,
+      "distance": 322.0802249908179
+    },
+    {
+      "label": "going west",
+      "x": 16.7,
+      "z": 8.06,
+      "stage": 0,
+      "cruise": -1,
+      "speed": 0,
+      "draw": 579,
+      "tris": 798324,
+      "distance": 151.9291719749238
+    },
+    {
+      "label": "letter picked up",
+      "x": -135.6383952848317,
+      "z": -19.123805004949677,
+      "stage": 1,
+      "cruise": -1,
+      "speed": 6.032933333333347,
+      "draw": 346,
+      "tris": 788390,
+      "distance": 439.54093554921843
+    },
+    {
+      "label": "delivered",
+      "x": -560.4832548413749,
+      "z": -93.92798458222254,
+      "stage": 2,
+      "cruise": 0,
+      "speed": 0,
+      "draw": 216,
+      "tris": 975422,
+      "distance": 0
+    },
+    {
+      "label": "returning",
+      "x": -560.4832548413749,
+      "z": -93.92798458222254,
+      "stage": 2,
+      "cruise": 1,
+      "speed": 0,
+      "draw": 208,
+      "tris": 941012,
+      "distance": 0
+    },
+    {
+      "label": "back at clock tower",
+      "x": 16.022894836643843,
+      "z": 7.043391460798672,
+      "stage": 2,
+      "cruise": 0,
+      "speed": 0,
+      "draw": 258,
+      "tris": 596266,
+      "distance": 0
+    },
+    {
+      "label": "through the gate",
+      "x": -562,
+      "z": -121.89172499999759,
+      "stage": 2,
+      "cruise": 0,
+      "speed": 0,
+      "draw": 200,
+      "tris": 892132,
+      "distance": 0
+    },
+    {
+      "label": "reset",
+      "x": 16.7,
+      "z": 8.06,
+      "stage": 2,
+      "cruise": 0,
+      "speed": 0,
+      "draw": 422,
+      "tris": 723252,
+      "distance": 0
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,948 @@
+{
+  "sha256": "497aa68b4085519a66c8c6c17af5dd7ac58d558bc5e222c2ff08ee384cfffaf8",
+  "mode": "quick",
+  "count": 5413,
+  "issues": [
+    [
+      "入口不可用",
+      30
+    ],
+    [
+      "jn-r2-road-38b17fcd27eca25f",
+      "直接落地偏差"
+    ]
+  ],
+  "requests": [],
+  "errors": [],
+  "windows": [
+    {
+      "town": "东湖街道",
+      "id": "fz-r2-a7d6ccddfc805a",
+      "road": "东岳前街",
+      "distance": 0,
+      "triangles": 100566,
+      "draw": 183,
+      "hud": "丰泽 · 东湖\n东湖街道",
+      "groundScreen": "fz-东湖街道-步行.jpg",
+      "aerialScreen": "fz-东湖街道-航拍.jpg",
+      "ms": 14486,
+      "problems": []
+    },
+    {
+      "town": "丰泽街道",
+      "id": "fz-r2-f26f74e49339d2",
+      "road": "未命名道路段 9339d2",
+      "distance": 0,
+      "triangles": 85310,
+      "draw": 153,
+      "hud": "丰泽 · 丰泽\n丰泽街道",
+      "groundScreen": "fz-丰泽街道-步行.jpg",
+      "ms": 17164,
+      "problems": []
+    },
+    {
+      "town": "临海街道",
+      "id": "fz-r2-a3ab0e1beb2ff8",
+      "road": "后亭路",
+      "distance": 0,
+      "triangles": 67904,
+      "draw": 97,
+      "hud": "丰泽 · 临海\n后亭路",
+      "groundScreen": "fz-临海街道-步行.jpg",
+      "ms": 2749,
+      "problems": []
+    },
+    {
+      "town": "北峰街道",
+      "id": "fz-r2-0a062380259d14",
+      "road": "博后路",
+      "distance": 0,
+      "triangles": 126661,
+      "draw": 186,
+      "hud": "丰泽 · 北峰\n北峰街道",
+      "groundScreen": "fz-北峰街道-步行.jpg",
+      "ms": 13351,
+      "problems": []
+    },
+    {
+      "town": "华大街道",
+      "id": "fz-r2-db14efa6162760",
+      "road": "新铺街",
+      "distance": 0,
+      "triangles": 70368,
+      "draw": 127,
+      "hud": "丰泽 · 华大\n新铺街",
+      "groundScreen": "fz-华大街道-步行.jpg",
+      "ms": 2016,
+      "problems": []
+    },
+    {
+      "town": "城东街道",
+      "id": "fz-r2-1ca947f24b05c7",
+      "road": "浔江路",
+      "distance": 0,
+      "triangles": 98335,
+      "draw": 188,
+      "hud": "丰泽 · 城东\n城东街道",
+      "groundScreen": "fz-城东街道-步行.jpg",
+      "ms": 7784,
+      "problems": []
+    },
+    {
+      "town": "泉秀街道",
+      "id": "fz-r2-26f2ea42a22b03",
+      "road": "灯福街",
+      "distance": 0,
+      "triangles": 231849,
+      "draw": 158,
+      "hud": "丰泽 · 泉秀\n临江街道",
+      "groundScreen": "fz-泉秀街道-步行.jpg",
+      "ms": 5683,
+      "problems": []
+    },
+    {
+      "town": "常泰街道",
+      "id": "lc-r2-osm-road-lc-999edc511fa3be34",
+      "road": "江南大街",
+      "distance": 0,
+      "triangles": 63158,
+      "draw": 77,
+      "hud": "鲤城 · 常泰\n江南大街",
+      "groundScreen": "lc-常泰街道-步行.jpg",
+      "aerialScreen": "lc-常泰街道-航拍.jpg",
+      "ms": 7566,
+      "problems": []
+    },
+    {
+      "town": "浮桥街道",
+      "id": "lc-r2-osm-road-lc-e38e057eefd39392",
+      "road": "未命名街段 efd39392",
+      "distance": 0,
+      "triangles": 68070,
+      "draw": 115,
+      "hud": "鲤城 · 浮桥\n金龙街道",
+      "groundScreen": "lc-浮桥街道-步行.jpg",
+      "ms": 5700,
+      "problems": []
+    },
+    {
+      "town": "海滨街道",
+      "id": "lc-r2-osm-road-lc-956d960e0cb17fd5",
+      "road": "涂门街",
+      "distance": 0,
+      "triangles": 114673,
+      "draw": 205,
+      "hud": "鲤城 · 海滨\n临江街道",
+      "groundScreen": "lc-海滨街道-步行.jpg",
+      "ms": 6488,
+      "problems": []
+    },
+    {
+      "town": "江南街道",
+      "id": "lc-r2-osm-road-lc-168c9484d8757453",
+      "road": "未命名街段 d8757453",
+      "distance": 0,
+      "triangles": 61742,
+      "draw": 95,
+      "hud": "鲤城 · 江南\n江南街道",
+      "groundScreen": "lc-江南街道-步行.jpg",
+      "ms": 13778,
+      "problems": []
+    },
+    {
+      "town": "金龙街道",
+      "id": "lc-r2-osm-road-lc-1ba4213361d15407",
+      "road": "江南学院南街",
+      "distance": 0,
+      "triangles": 68466,
+      "draw": 122,
+      "hud": "鲤城 · 金龙\n金龙街道",
+      "groundScreen": "lc-金龙街道-步行.jpg",
+      "ms": 3000,
+      "problems": []
+    },
+    {
+      "town": "开元街道",
+      "id": "lc-r2-osm-road-lc-fdc599c77e1dc7dc",
+      "road": "学府街",
+      "distance": 0,
+      "triangles": 440424,
+      "draw": 222,
+      "hud": "鲤城 · 开元\n东湖街道",
+      "groundScreen": "lc-开元街道-步行.jpg",
+      "ms": 6111,
+      "problems": []
+    },
+    {
+      "town": "鲤中街道",
+      "id": "lc-r2-osm-road-lc-2a467251be8e2f32",
+      "road": "美食街",
+      "distance": 0,
+      "triangles": 109182,
+      "draw": 200,
+      "hud": "鲤城 · 鲤中\n东湖街道",
+      "groundScreen": "lc-鲤中街道-步行.jpg",
+      "ms": 453,
+      "problems": []
+    },
+    {
+      "town": "新塘街道",
+      "id": "jn-r2-road-bea0ccfd6e902519",
+      "road": "未命名三级道路段·1d015490",
+      "distance": 0,
+      "triangles": 74588,
+      "draw": 83,
+      "hud": "晋江 · 新塘\n未命名三级道路段·1d015490",
+      "groundScreen": "jn-新塘街道-步行.jpg",
+      "aerialScreen": "jn-新塘街道-航拍.jpg",
+      "ms": 5335,
+      "problems": []
+    },
+    {
+      "town": "池店镇",
+      "id": "jn-r2-road-38b17fcd27eca25f",
+      "road": "未命名三级道路段·9b4c4bee",
+      "distance": 1,
+      "triangles": 69881,
+      "draw": 85,
+      "hud": "晋江 · 池店\n池店镇",
+      "groundScreen": "jn-池店镇-步行.jpg",
+      "ms": 5834,
+      "problems": [
+        "直接落地偏差"
+      ]
+    },
+    {
+      "town": "灵源街道",
+      "id": "jn-r2-road-d046e20ade5ef84a",
+      "road": "世纪大道",
+      "distance": 0,
+      "triangles": 85438,
+      "draw": 70,
+      "hud": "晋江 · 罗山\n世纪大道",
+      "groundScreen": "jn-灵源街道-步行.jpg",
+      "ms": 3133,
+      "problems": []
+    },
+    {
+      "town": "紫帽镇",
+      "id": "jn-r2-road-36b5f48c6420791a",
+      "road": "303县道",
+      "distance": 0,
+      "triangles": 60213,
+      "draw": 58,
+      "hud": "晋江 · 紫帽\n303县道",
+      "groundScreen": "jn-紫帽镇-步行.jpg",
+      "ms": 2933,
+      "problems": []
+    },
+    {
+      "town": "罗山街道",
+      "id": "jn-r2-road-722aef8a537efee6",
+      "road": "世纪大道",
+      "distance": 0,
+      "triangles": 58237,
+      "draw": 62,
+      "hud": "晋江 · 青阳\n罗山街道",
+      "groundScreen": "jn-罗山街道-步行.jpg",
+      "ms": 8967,
+      "problems": []
+    },
+    {
+      "town": "西园街道",
+      "id": "jn-r2-road-9286b5641879c918",
+      "road": "未命名住宅道路段·5293876a",
+      "distance": 0,
+      "triangles": 64468,
+      "draw": 61,
+      "hud": "晋江 · 西园\n未命名住宅道路段·5293876a",
+      "groundScreen": "jn-西园街道-步行.jpg",
+      "ms": 4233,
+      "problems": []
+    },
+    {
+      "town": "西滨镇",
+      "id": "jn-r2-road-a08afad68488a901",
+      "road": "未命名三级道路段·3d4c7145",
+      "distance": 0,
+      "triangles": 57444,
+      "draw": 63,
+      "hud": "晋江 · 西滨\n西滨镇",
+      "groundScreen": "jn-西滨镇-步行.jpg",
+      "ms": 3850,
+      "problems": []
+    },
+    {
+      "town": "青阳街道",
+      "id": "jn-r2-road-962dc5c082572e10",
+      "road": "世纪大道",
+      "distance": 0,
+      "triangles": 58912,
+      "draw": 70,
+      "hud": "晋江 · 罗山\n罗山街道",
+      "groundScreen": "jn-青阳街道-步行.jpg",
+      "ms": 4201,
+      "problems": []
+    },
+    {
+      "town": "东石镇",
+      "id": "js-r2-ee1551b312f4db",
+      "road": "东福路",
+      "distance": 0,
+      "triangles": 67316,
+      "draw": 86,
+      "hud": "晋江 · 东石\n东福路",
+      "groundScreen": "js-东石镇-步行.jpg",
+      "aerialScreen": "js-东石镇-航拍.jpg",
+      "ms": 3066,
+      "problems": []
+    },
+    {
+      "town": "内坑镇",
+      "id": "js-r2-e7b8b4d6e85b25",
+      "road": "未命名道路段 e85b25",
+      "distance": 0,
+      "triangles": 75646,
+      "draw": 65,
+      "hud": "晋江 · 内坑\n未命名道路段 e85b25",
+      "groundScreen": "js-内坑镇-步行.jpg",
+      "ms": 1366,
+      "problems": []
+    },
+    {
+      "town": "永和镇",
+      "id": "js-r2-ab5072d71b4f7f",
+      "road": "未命名道路段 1b4f7f",
+      "distance": 0,
+      "triangles": 59712,
+      "draw": 66,
+      "hud": "晋江 · 永和\n未命名道路段 1b4f7f",
+      "groundScreen": "js-永和镇-步行.jpg",
+      "ms": 600,
+      "problems": []
+    },
+    {
+      "town": "磁灶镇",
+      "id": "js-r2-030a7a5ab8d92d",
+      "road": "未命名道路段 b8d92d",
+      "distance": 0,
+      "triangles": 79179,
+      "draw": 93,
+      "hud": "晋江 · 磁灶\n未命名道路段 b8d92d",
+      "groundScreen": "js-磁灶镇-步行.jpg",
+      "ms": 8634,
+      "problems": []
+    },
+    {
+      "town": "英林镇",
+      "id": "js-r2-32a1b08856dc2f",
+      "road": "未命名道路段 56dc2f",
+      "distance": 0,
+      "triangles": 54751,
+      "draw": 63,
+      "hud": "晋江 · 英林\n未命名道路段 56dc2f",
+      "groundScreen": "js-英林镇-步行.jpg",
+      "ms": 816,
+      "problems": []
+    },
+    {
+      "town": "龙湖镇",
+      "id": "js-r2-63cbcca6377dab",
+      "road": "未命名道路段 377dab",
+      "distance": 0,
+      "triangles": 64719,
+      "draw": 77,
+      "hud": "晋江 · 龙湖\n未命名道路段 377dab",
+      "groundScreen": "js-龙湖镇-步行.jpg",
+      "ms": 783,
+      "problems": []
+    }
+  ],
+  "previousPreserved": true,
+  "readyMs": 13945,
+  "api": [
+    "state",
+    "streetIds",
+    "spawn",
+    "flyTo",
+    "landAt",
+    "flyPlace",
+    "walkPlace",
+    "landingPlace",
+    "placeSurface",
+    "probePoint",
+    "streetLanding",
+    "flyStreet",
+    "walkStreet",
+    "getStreet",
+    "evidenceForStreet",
+    "streetRenderStats",
+    "getStreetRenderStatus"
+  ],
+  "inAppCount": 5413,
+  "landingProbes": {
+    "count": 5413,
+    "invalid": 30,
+    "invalidExamples": [
+      {
+        "id": "fz-r2-4136236f089bf9",
+        "x": 2614.84,
+        "z": 3932.88,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-00bbe24d0ccd9e",
+        "x": 2413.38,
+        "z": 4036.22,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-454b7b822e7b6f",
+        "x": 2936.89,
+        "z": 4057.29,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-99fe732c483e5c",
+        "x": 2927.71,
+        "z": 4033.9,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-53a956b04af57d",
+        "x": 3570.29,
+        "z": 3945.64,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-5b63358654727d",
+        "x": 3784.91,
+        "z": 4057.59,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-d943d30559d095",
+        "x": 3473.5,
+        "z": 4155.91,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-b551c9db7cb2f8",
+        "x": 2378.21,
+        "z": 4126.22,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-e695af3c945536",
+        "x": 3583.06,
+        "z": 4002.43,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-d2eaa74ba9f02d",
+        "x": 3454.12,
+        "z": 4284.73,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-3d60ff47adbfb3",
+        "x": 2703.65,
+        "z": 4127.52,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-0c742cd9b00984",
+        "x": 2899.51,
+        "z": 3918.68,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-adad4095e382f8",
+        "x": 2935.7,
+        "z": 4071.69,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-3a885b90f0e6f9",
+        "x": 2950.15,
+        "z": 4052.55,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-b17fd920f4393d",
+        "x": 2888.67,
+        "z": 4062.51,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-9e17d176e62a2e",
+        "x": -119.13,
+        "z": -5016.04,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-b3229f8f460651",
+        "x": 5454.95,
+        "z": -85.03,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-c8e595fb0100e1",
+        "x": 866.58,
+        "z": 3427.68,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-f8850d459ff16d",
+        "x": 2226.68,
+        "z": 4179.29,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-a01d90d9afbb54",
+        "x": 2023.85,
+        "z": 4140.15,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "lc-r2-osm-road-lc-59f706cd6731cdcc",
+        "x": -170.1727678331386,
+        "z": 614.4264973902576,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "lc-r2-osm-road-lc-c9b0cb42a9c335a3",
+        "x": -449.8500250649223,
+        "z": -565.2762210900769,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "lc-r2-osm-road-lc-80d0743c6eac4830",
+        "x": 206.53577153757212,
+        "z": -584.5635060395283,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "lc-r2-osm-road-lc-e7d283527a562d11",
+        "x": 613.1411423041715,
+        "z": -1273.4312347700923,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "jn-r2-road-55d8fbf1355b2430",
+        "x": 856.87,
+        "z": 7303.34,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 0,
+        "samples": 1
+      },
+      {
+        "id": "jn-r2-road-38b17fcd27eca25f",
+        "x": -1190.68,
+        "z": 3145.15,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 0,
+        "samples": 1
+      },
+      {
+        "id": "jn-r2-road-c1a4d1595f876bbc",
+        "x": 856.87,
+        "z": 7303.34,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 0,
+        "samples": 1
+      },
+      {
+        "id": "jn-r2-road-63112508454ddd45",
+        "x": -473.48,
+        "z": 13783.4,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 0,
+        "samples": 1
+      },
+      {
+        "id": "js-r2-9fbf32c16c3c80",
+        "x": -14081.98,
+        "z": 31546.07,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "js-r2-1acbc6182ab17f",
+        "x": -5025.39,
+        "z": 34209.61,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      }
+    ],
+    "moved": 0,
+    "movedExamples": []
+  },
+  "centerline": {
+    "probes": 5413,
+    "blocked": 30,
+    "problemSegments": 30,
+    "examples": [
+      {
+        "id": "fz-r2-142d127a9781b4",
+        "x": 2202.52,
+        "z": 259.03,
+        "rawError": 0,
+        "invalid": false,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-4136236f089bf9",
+        "x": 2614.84,
+        "z": 3932.88,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-00bbe24d0ccd9e",
+        "x": 2413.38,
+        "z": 4036.22,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-454b7b822e7b6f",
+        "x": 2936.89,
+        "z": 4057.29,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-99fe732c483e5c",
+        "x": 2927.71,
+        "z": 4033.9,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-53a956b04af57d",
+        "x": 3570.29,
+        "z": 3945.64,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-5b63358654727d",
+        "x": 3784.91,
+        "z": 4057.59,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-d943d30559d095",
+        "x": 3473.5,
+        "z": 4155.91,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-b551c9db7cb2f8",
+        "x": 2378.21,
+        "z": 4126.22,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-e695af3c945536",
+        "x": 3583.06,
+        "z": 4002.43,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-d2eaa74ba9f02d",
+        "x": 3454.12,
+        "z": 4284.73,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-3d60ff47adbfb3",
+        "x": 2703.65,
+        "z": 4127.52,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-0c742cd9b00984",
+        "x": 2899.51,
+        "z": 3918.68,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-adad4095e382f8",
+        "x": 2935.7,
+        "z": 4071.69,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-3a885b90f0e6f9",
+        "x": 2950.15,
+        "z": 4052.55,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-b17fd920f4393d",
+        "x": 2888.67,
+        "z": 4062.51,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-cac60465d02432",
+        "x": -639.87,
+        "z": -3406.34,
+        "rawError": 0,
+        "invalid": false,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-9e17d176e62a2e",
+        "x": -119.13,
+        "z": -5016.04,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-b3229f8f460651",
+        "x": 5454.95,
+        "z": -85.03,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-c8e595fb0100e1",
+        "x": 866.58,
+        "z": 3427.68,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-f8850d459ff16d",
+        "x": 2226.68,
+        "z": 4179.29,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "fz-r2-a01d90d9afbb54",
+        "x": 2023.85,
+        "z": 4140.15,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "lc-r2-osm-road-lc-59f706cd6731cdcc",
+        "x": -170.1727678331386,
+        "z": 614.4264973902576,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "lc-r2-osm-road-lc-c9b0cb42a9c335a3",
+        "x": -449.8500250649223,
+        "z": -565.2762210900769,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "lc-r2-osm-road-lc-80d0743c6eac4830",
+        "x": 206.53577153757212,
+        "z": -584.5635060395283,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "lc-r2-osm-road-lc-e7d283527a562d11",
+        "x": 613.1411423041715,
+        "z": -1273.4312347700923,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "jn-r2-road-9aeb4168d7633cc8",
+        "x": 451.97,
+        "z": 7328.38,
+        "rawError": 0,
+        "invalid": false,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "jn-r2-road-a786dd14f8c08b7d",
+        "x": -614.96,
+        "z": 10292.36,
+        "rawError": 0,
+        "invalid": false,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "js-r2-9fbf32c16c3c80",
+        "x": -14081.98,
+        "z": 31546.07,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      },
+      {
+        "id": "js-r2-1acbc6182ab17f",
+        "x": -5025.39,
+        "z": 34209.61,
+        "rawError": 0,
+        "invalid": true,
+        "stops": 1,
+        "samples": 1
+      }
+    ]
+  },
+  "streetTowns": 28,
+  "legacy": {
+    "count": 43,
+    "problems": []
+  },
+  "ride": true,
+  "backToOldTown": true,
+  "sameBuild": true,
+  "passed": false,
+  "durationMs": 243857
+}

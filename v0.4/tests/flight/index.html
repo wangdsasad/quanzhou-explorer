@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/src/style.css">
+<title>泉州 · 独立飞行测试</title>
+<canvas id="world"></canvas>
+<script>
+  addEventListener('error', () => window.flightError = true)
+  addEventListener('unhandledrejection', () => window.flightError = true)
+</script>
+<script type="module">
+  import * as T from 'three'
+  import {createGodFlight} from '../../src/godFlight'
+  import {regionWorld} from '../../src/views'
+  import {Bounds} from '../../src/geometry'
+  import {prepareArt} from '../../src/art'
+  import {city} from '../../src/city'
+  import {clockTower, monastery} from '../../src/landmarks'
+  import {sky} from '../../src/sky'
+
+  const canvas = document.querySelector('canvas')
+  const cam = new T.PerspectiveCamera(60, innerWidth/innerHeight, .14, 2580)
+  const renderer = new T.WebGLRenderer({canvas, antialias: true})
+  const scene = new T.Scene(), quarter = new T.Scene(), walls = new Bounds()
+  const [data, base] = await Promise.all(['/west.json','/region.json'].map(async file => (await fetch(file)).json()))
+  await prepareArt()
+  scene.add(quarter)
+  const stream = city(quarter, data, walls), clock = clockTower(quarter, walls), temple = monastery(quarter, data, walls)
+  const light = sky(scene, cam), region = regionWorld(scene, walls, base)
+  const actions = []
+  const flight = createGodFlight(cam, canvas, region.bounds,
+    Object.fromEntries(['map','land','shoot','exit'].map(key => [key, () => actions.push(key)])))
+  function draw() {
+    cam.aspect = innerWidth/innerHeight
+    cam.updateProjectionMatrix()
+    renderer.setSize(innerWidth,innerHeight,false)
+    const {x,z} = cam.position
+    quarter.visible = Math.hypot(x+300,z+25) < 1530
+    if (quarter.visible) { stream(x,z,true); clock(15); temple(x,z) }
+    region.update(cam.position,true,true)
+    light(15,0,0,true,new T.Vector3(x,0,z))
+    renderer.render(scene,cam)
+  }
+  Object.assign(window,{T,cam,flight,actions,draw,region,base})
+</script>
+</html>

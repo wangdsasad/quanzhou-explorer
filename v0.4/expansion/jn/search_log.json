@@ -1,0 +1,252 @@
+{
+  "scope": [
+    "青阳街道",
+    "西园街道",
+    "罗山街道",
+    "新塘街道",
+    "灵源街道",
+    "池店镇",
+    "西滨镇",
+    "紫帽镇"
+  ],
+  "searches": [
+    {
+      "method": "public web search",
+      "queries": [
+        "晋江青阳街道 青阳市场 青阳街 实拍 视频 街景",
+        "晋江 西园街道 石泉路 双龙路 街景 实拍 视频",
+        "晋江 罗山街道 街景 实拍 视频",
+        "晋江 新塘街道 街景 实拍 视频 鞋都路",
+        "晋江 新塘街道 梧林传统村落 视频 实拍 街景",
+        "晋江 灵源街道 灵水古街 街景 实拍 视频",
+        "晋江池店镇 赤塘村 凤池路 居善路 实拍 视频",
+        "晋江西滨镇 街景 实拍 视频",
+        "晋江紫帽镇 紫帽山 紫湖郊野公园 实拍 视频"
+      ],
+      "result": "收录本组 leads.json 中可辨认的公开视频页面和图文线索。只从网页搜索结果读取标题、作者或页面文字，未把搜索摘要当作画面观察。西滨镇独立可定位行车或沿街视频未查到。"
+    },
+    {
+      "method": "shared media and broadcast inventories",
+      "filesRead": [
+        "v0.4/expansion/media/leads.json",
+        "v0.4/expansion/broadcast/leads.json",
+        "v0.4/expansion/broadcast/evidence.json"
+      ],
+      "result": "广播线索含晋江多镇街候选。与广播组相同的节目 URL 不复制到本组 leads.json，抽帧结果和失败状态在下方 frameChecks 记录。广播 evidence 当前没有可直接关联到这八个街镇路段的已核实帧。"
+    }
+  ],
+  "sharedBroadcastReferences": [
+    {
+      "town": "青阳街道",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202504/t20250412_3157866.htm",
+      "title": "24小时智能巡河 青阳“上新”智能摄像头"
+    },
+    {
+      "town": "西园街道",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202608/t20260801_3315230.htm",
+      "title": "西园街道：微型消防站应急能力培训 筑牢基层安全防线"
+    },
+    {
+      "town": "罗山街道",
+      "url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwqzCusKWwoTCpnFw.html",
+      "title": "晋江：免费午餐暖胃又暖心；晋江：党建赋能小区治理 老旧小区焕发宜居新活力"
+    },
+    {
+      "town": "新塘街道",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202602/t20260207_3265519.htm",
+      "title": "市领导到新塘街道调研"
+    },
+    {
+      "town": "新塘街道、灵源街道",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202510/t20251011_3217370.htm",
+      "title": "灵源街道灵水社区亮相央视"
+    },
+    {
+      "town": "灵源街道",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202509/t20250906_3207657.htm",
+      "title": "灵源街道：文旅融合绘新卷 乡村振兴谱华章"
+    },
+    {
+      "town": "池店镇",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202412/t20241229_3124108.htm",
+      "title": "悦见新生活·两会VLOG 晋江：5个农贸市场改造投用 老百姓的“菜篮子”越拎越舒心"
+    },
+    {
+      "town": "池店镇",
+      "url": "https://sjz.sjzntv.cn/pages/2026/12/16/9994f7c347ef4aefb0d41744e9fae98c.html",
+      "title": "小店大国｜“超级晋江”集合，向内转！"
+    },
+    {
+      "town": "西滨镇",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202505/t20250510_3167893.htm",
+      "title": "《问答·晋江》住宅小区管理品质提升“一把手”专题访谈 西滨镇"
+    },
+    {
+      "town": "紫帽镇",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202407/t20240705_3057625.htm",
+      "title": "紫帽镇园板村：闲置空地变身消防主题微公园"
+    }
+  ],
+  "frameChecks": [
+    {
+      "town": "青阳街道",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202504/t20250412_3157866.htm",
+      "time": "00:01:00",
+      "method": "extract_frame.py, public page exposed direct video source, video stream only, audio disabled",
+      "observed": "手持平板或手机近景，未见具体街道或建筑外立面",
+      "disposition": "leads only; not street/building evidence"
+    },
+    {
+      "town": "青阳街道",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202504/t20250412_3157866.htm",
+      "time": "00:03:00",
+      "method": "extract_frame.py, public page exposed direct video source, video stream only, audio disabled",
+      "observed": "静帧编码器失败，没有生成可检查帧；按脚本提示停止该来源",
+      "disposition": "no evidence"
+    },
+    {
+      "town": "新塘街道",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202602/t20260207_3265519.htm",
+      "time": "00:01:00",
+      "method": "extract_frame.py, public page exposed direct video source, video stream only, audio disabled",
+      "observed": "斜俯视的长条多层浅灰白建筑、重复竖向窗带、楼间道路和停车带；具体园区未确认",
+      "disposition": "leads only; aerial is not tied to a named street or building"
+    },
+    {
+      "town": "灵源街道",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202509/t20250906_3207657.htm",
+      "time": "00:01:00",
+      "method": "extract_frame.py, public page exposed direct video source, video stream only, audio disabled",
+      "observed": "灵水社区字幕下的室内人物采访，背景有浅色装饰墙和红色牌匾",
+      "disposition": "leads only; indoor interview is not street/building evidence"
+    },
+    {
+      "town": "灵源街道",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202509/t20250906_3207657.htm",
+      "time": "00:02:00",
+      "method": "extract_frame.py, public page exposed direct video source, video stream only, audio disabled",
+      "observed": "高机位院落屋面镜头，红褐瓦面与上翘檐脊可见，具体院落无法确认",
+      "disposition": "leads only; exact town landmark and building location unresolved"
+    },
+    {
+      "town": "灵源街道",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202510/t20251011_3217370.htm",
+      "time": "00:02:00",
+      "method": "extract_frame.py, public page exposed direct video source, video stream only, audio disabled",
+      "observed": "院内人物采访背景的木质竖板和横向牌匾，没有街道或楼栋外立面",
+      "disposition": "leads only; indoor/interview frame"
+    },
+    {
+      "town": "灵源街道",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202510/t20251011_3217370.htm",
+      "time": "00:04:00",
+      "method": "extract_frame.py, public page exposed direct video source, video stream only, audio disabled",
+      "observed": "静帧编码器失败，没有生成可检查帧；按脚本提示停止该来源",
+      "disposition": "no evidence"
+    },
+    {
+      "town": "池店镇",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202412/t20241229_3124108.htm",
+      "time": "00:01:00",
+      "method": "extract_frame.py, public page exposed direct video source, video stream only, audio disabled",
+      "observed": "室内市场货架和摊位通道；该报道覆盖多个镇，画面没有市场名称",
+      "disposition": "leads only; cannot confirm this frame belongs to Chidian"
+    },
+    {
+      "town": "池店镇",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202412/t20241229_3124108.htm",
+      "time": "00:02:00",
+      "method": "extract_frame.py, public page exposed direct video source, video stream only, audio disabled",
+      "observed": "肉类柜台近景，未见市场名或街道环境",
+      "disposition": "leads only; cannot confirm this frame belongs to Chidian"
+    },
+    {
+      "town": "池店镇",
+      "url": "https://sjz.sjzntv.cn/pages/2026/12/16/9994f7c347ef4aefb0d41744e9fae98c.html",
+      "time": "00:01:00",
+      "method": "extract_frame.py, public page source check only",
+      "observed": "页面没有公开 MP4 source，脚本停止",
+      "disposition": "no evidence; no player or media-address workaround"
+    },
+    {
+      "town": "西滨镇",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202505/t20250510_3167893.htm",
+      "time": "00:01:00",
+      "method": "extract_frame.py, public page exposed direct video source, video stream only, audio disabled",
+      "observed": "小区公共铺装空间前的主持人与灰褐色多层住宅后景，画面无小区名、门牌或道路名",
+      "disposition": "leads only; town-level context does not locate a street or building"
+    },
+    {
+      "town": "西滨镇",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202505/t20250510_3167893.htm",
+      "time": "00:01:00",
+      "method": "frames.py public JPEG snapshot transform",
+      "observed": "返回类型为 video/mp4，未返回 JPEG；停止该 snapshot path",
+      "disposition": "no additional frame"
+    },
+    {
+      "town": "紫帽镇",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202407/t20240705_3057625.htm",
+      "time": "00:01:00",
+      "method": "extract_frame.py, public page exposed direct video source, video stream only, audio disabled",
+      "observed": "树下儿童滑梯、桌凳、红色圆形围边和黄色装饰，未见建筑外立面",
+      "disposition": "leads only; park furniture is not building evidence"
+    },
+    {
+      "town": "西园街道",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202608/t20260801_3315230.htm",
+      "time": "00:01:00",
+      "method": "extract_frame.py, public page exposed direct video source",
+      "observed": "静帧编码器失败，没有生成可检查帧；按脚本提示停止该来源",
+      "disposition": "no evidence"
+    },
+    {
+      "town": "罗山街道",
+      "url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwqzCusKWwoTCpnFw.html",
+      "time": null,
+      "method": "broadcast group public HTML review",
+      "observed": "公开文字有樟井、兰峰地点，但页面未暴露可使用的 MP4 source",
+      "disposition": "lead only; no frame requested"
+    }
+  ],
+  "acceptance": {
+    "evidenceRows": 0,
+    "reason": "None of the inspected frames could be tied to a specific JN geo street or a located individual building with enough confidence. They remain leads and must not be used as facades for unrelated roads.",
+    "networkLimits": "Used public article pages only. No login, verification, hidden player API, media segment, audio, or source-video file was saved."
+  },
+  "followupReview": {
+    "publicSearches": [
+      {
+        "query": "晋江新塘街道 梧林 朝东楼 CCTV 10:28",
+        "resultUrl": "https://news.ijjnews.com/jjxw/mtkjj/2025/10/15/453845.shtml",
+        "result": "公开文章给出片段时间与梧林线索，取帧脚本没有从节目页取得公开 MP4，未观察该视频画面。"
+      },
+      {
+        "query": "晋江 灵源 大山后 进士路",
+        "resultUrl": "https://jjjjb.fjdaily.com/pc/con/202411/03/content_407980.html",
+        "result": "公开文字确认道路名、道路起讫地标和改造信息，没有带时码的沿街画面。"
+      },
+      {
+        "query": "晋江 西滨 诚信农贸市场 地址",
+        "resultUrl": "https://www.jinjiang.gov.cn/xxgk/zfxxgkzl/bmzfxxgk/scjdglj/zfxxgkml/202601/P020260107333165892789.pdf#page=200",
+        "result": "官方经营许可表列出跃进村跃进北路2号市场店铺地址，但没有市场坐标、轮廓或外立面。"
+      },
+      {
+        "query": "晋江梧林朝东楼 中国新闻社公开视频",
+        "resultUrl": "https://www.youtube.com/watch?v=VB_rmJ2DSk4",
+        "result": "搜索结果只有标题和公开简介，未检查视频帧，作为 leads。"
+      }
+    ],
+    "sharedFrameMatchAudit": "已逐条复核 broadcast/evidence.json 中 11 条 JN 记录。它们均为片区样式、河道牌、航拍、训练设施或市场内景，没有一条可定位到 corridors.json 中具体道路段或 geo/footprints.json 中的单栋轮廓，因此没有向 corridors.json 写入 sourceIds。详细原因见 evidence_match_audit.json。",
+    "localDataLimits": [
+      "v0.4/expansion/geo/footprints.json 在西滨镇没有建筑轮廓；媒体帧仅拍市场内部。",
+      "罗山兰峰城市花园画面没有楼栋号；只能用于小区级样式参考。",
+      "取帧失败的页面不采用播放器地址、隐藏请求或其他路径绕过。"
+    ],
+    "accessLimits": [
+      "梧林公开页面在本地公开取帧脚本里没有暴露 MP4 source，未尝试播放器内部地址或替代下载。",
+      "高德地图 place 页面被网页工具的 robots 限制，Nominatim JSON URL 也无法由网页工具打开。未获得西滨诚信市场的可复核地图坐标或建筑轮廓。",
+      "西滨的官方许可地址可用于后续寻路，但不等同于已实看外立面或单栋定位。"
+    ]
+  }
+}
