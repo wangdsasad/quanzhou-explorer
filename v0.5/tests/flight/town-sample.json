@@ -1,0 +1,97 @@
+{
+ "visits": [
+  {
+   "town": "丰泽区/清源街道",
+   "street": "q5-c-b0011be708516090",
+   "approachStreet": "q5-c-5b74d4a43797385f",
+   "building": "q5-i-5e887436fe782408",
+   "landing": {
+    "x": 308.0338,
+    "z": -2255.2554,
+    "a": -0.1706322
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "泉州台商投资区/洛阳镇",
+   "street": "q5-c-d0186131f44159ec",
+   "approachStreet": "q5-c-87cd5e6b1797917e",
+   "building": "q5-i-a992e2b67fc9baa0",
+   "landing": {
+    "x": 11670.5,
+    "z": -690.725,
+    "a": 1.5036011
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/九都镇",
+   "street": "q5-c-595b8192e951cb14",
+   "approachStreet": "q5-c-ff5715899d39a851",
+   "building": "q5-i-11c6f588845762ca",
+   "landing": {
+    "x": -13411.3824,
+    "z": -32052.9305,
+    "a": 1.6668382
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "泉港区/涂岭镇",
+   "street": "q5-c-bf9ac11db4964e5d",
+   "approachStreet": "q5-c-227a6275f0e401c0",
+   "building": "q5-i-301e7f7ca70cf0c4",
+   "landing": {
+    "x": 22548.8636,
+    "z": -28002.7994,
+    "a": -1.7563243
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  }
+ ],
+ "errors": []
+}

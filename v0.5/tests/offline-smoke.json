@@ -1,0 +1,68 @@
+{
+  "file": "C:\\Users\\Administrator\\Desktop\\网上泉州\\v0.5\\tests\\integration\\footage-fix\\网上泉州·百镇漫游.html",
+  "alignment": {
+    "changed": 7,
+    "baseline": 90,
+    "baselineChanged": 6,
+    "additionalChanged": [
+      "fz-r2-d632f7368420bf"
+    ],
+    "network": 338,
+    "legacyCrossings": 32,
+    "addedCrossings": 17,
+    "crossings": 49,
+    "crossingBlocked": 0,
+    "detourBlocked": 0,
+    "originalBlocked": 6,
+    "currentBlocked": 0,
+    "missing": 0,
+    "pending": 0,
+    "clear": 556,
+    "blocked": 0
+  },
+  "bytes": 39409299,
+  "startupMs": 6604,
+  "oldRegionEmbedded": true,
+  "panelVisibility": {
+    "default": "pass",
+    "westHash": "pass",
+    "escape": "pass",
+    "streetWalk": "pass",
+    "streetAerial": "pass"
+  },
+  "expansionExport": {
+    "attribution": "© OpenStreetMap contributors · ODbL 1.0",
+    "incrementCredit": "© OpenStreetMap contributors · ODbL 1.0",
+    "incrementRoads": 20603,
+    "incrementWater": 1730,
+    "placeCount": 43,
+    "corridorCount": 16012,
+    "evidenceCount": 572,
+    "xilanEvidence": {
+      "id": "media-lizhong-tumen-xilan-cctv-0001",
+      "town": "鲤中街道",
+      "time": "00:00:45",
+      "kind": "preview"
+    },
+    "withdrawnGuanyueIdPresent": false
+  },
+  "fzSearch": true,
+  "freeAerial": true,
+  "groundedAt": {
+    "x": 819.3732199999531,
+    "z": -3565.3996259996866
+  },
+  "gReturnErrorM": 4.687428401686771e-13,
+  "streetId": "fz-r2-000d0728a58453",
+  "streetLanding": {
+    "x": 3730.97,
+    "z": 567.46,
+    "a": -1.623643
+  },
+  "streetGround": {
+    "x": 3730.97,
+    "z": 567.46
+  },
+  "networkRequests": [],
+  "errors": []
+}

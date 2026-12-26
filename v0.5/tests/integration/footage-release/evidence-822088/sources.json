@@ -1,0 +1,6684 @@
+[
+  {
+    "url": "https://www.bilibili.com/video/BV1uz4y1r7WG",
+    "title": "泉州：12月21日起新车站停止运营",
+    "platform": "哔哩哔哩",
+    "date": "2020-12-21",
+    "access": "打开原页面，使用公开清晰度，在正片进度条按所列时码暂停。逐帧索引仅供本地复核，画面未放入游戏。",
+    "videoIds": [
+      "g11-station"
+    ],
+    "frames": 4,
+    "previews": 0,
+    "streets": [
+      "fz-r2-52593ec28427a7"
+    ],
+    "visibleStreets": [],
+    "buildings": [
+      "fz-r2-b-63f06c04c6d820f4"
+    ],
+    "timestamps": [
+      {
+        "id": "g11-station-14",
+        "videoId": "g11-station",
+        "time": "00:00:14",
+        "kind": "frame",
+        "note": "夜间仰视，楼顶红色“泉州汽车站”独立字架。顶部为平直宽檐带，下层连续窗带以竖向浅色短墙分隔，右段受树木遮蔽。",
+        "proof": "tests/footage/11/BV1uz4y1r7WG/14.jpg",
+        "width": 1008,
+        "height": 567
+      },
+      {
+        "id": "g11-station-16",
+        "videoId": "g11-station",
+        "time": "00:00:16",
+        "kind": "frame",
+        "note": "同一外景继续。站名横跨屋顶，檐线上方有后退的小体量，窗列被前景树冠和灯光遮挡。",
+        "proof": "tests/footage/11/BV1uz4y1r7WG/16.jpg",
+        "width": 1008,
+        "height": 567
+      },
+      {
+        "id": "g11-station-18",
+        "videoId": "g11-station",
+        "time": "00:00:18",
+        "kind": "frame",
+        "note": "报道随后转到站内售票厅。可见并排编号的 4、5、6 号窗口和排队栏杆，辅助辨识客运站用途，不作外墙依据。",
+        "proof": "tests/footage/11/BV1uz4y1r7WG/18.jpg",
+        "width": 1008,
+        "height": 567
+      },
+      {
+        "id": "g11-station-199",
+        "videoId": "g11-station",
+        "time": "00:03:19",
+        "kind": "frame",
+        "note": "站内候车座椅、右侧连续检票口与柱列，区别于车站后侧露天停车场，不推断外墙开间。",
+        "proof": "tests/footage/11/BV1uz4y1r7WG/199.jpg",
+        "width": 1008,
+        "height": 567
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1e3411B7V9",
+    "title": "【公路POV-31】〔泉州22〕泉秀街（刺桐路口）→江南大街（常泰路口）「泉秀街-田安南路-田安大桥-江滨南路-浮桥街-江南大街」自驾行车记录 前方展望-4K",
+    "platform": "哔哩哔哩",
+    "date": "2021-08-25",
+    "access": "打开原页面，使用公开清晰度，在正片进度条按所列时码暂停。逐帧索引仅供本地复核，画面未放入游戏。",
+    "videoIds": [
+      "g11-yun"
+    ],
+    "frames": 13,
+    "previews": 0,
+    "streets": [
+      "fz-r2-a987af6e697cce",
+      "fz-r2-3ff5720edfe2bb",
+      "fz-r2-b4b14e336490cb"
+    ],
+    "visibleStreets": [
+      "fz-r2-a987af6e697cce",
+      "fz-r2-3ff5720edfe2bb",
+      "fz-r2-b4b14e336490cb"
+    ],
+    "buildings": [
+      "fz-r2-b-1c7c40a41fb914d3",
+      "fz-r2-b-dec216bccbfc936e"
+    ],
+    "timestamps": [
+      {
+        "id": "g11-yun-20",
+        "videoId": "g11-yun",
+        "time": "00:00:20",
+        "kind": "frame",
+        "note": "西行穿越刺桐路，左侧是深色弧形裙楼及蓝玻璃塔，右侧路口大屏在黄色住宅转角。",
+        "proof": "tests/footage/11/BV1e3411B7V9/20.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-yun-22",
+        "videoId": "g11-yun",
+        "time": "00:00:22",
+        "kind": "frame",
+        "note": "过刺桐路后，左侧为浅色连续阳台楼排，后接深红竖带较高塔楼，再后方是较低浅色楼。",
+        "proof": "tests/footage/11/BV1e3411B7V9/22.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-yun-23",
+        "videoId": "g11-yun",
+        "time": "00:00:23",
+        "kind": "frame",
+        "note": "路左近处是浅色连续楼排，远端终止于横向支路。支路之后是红白相间高楼，能看到其屋顶线及一侧叠置阳台。",
+        "proof": "tests/footage/11/BV1e3411B7V9/23.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-yun-25p5",
+        "videoId": "g11-yun",
+        "time": "00:00:25.500",
+        "kind": "frame",
+        "note": "画面左侧首幢高楼近景，浅灰白竖墙、两列暗红色凹面和转角外挑阳台，下面连续商铺带，后接一座有蓝色竖窗的低楼。",
+        "proof": "tests/footage/11/BV1e3411B7V9/25.5.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-yun-26p25",
+        "videoId": "g11-yun",
+        "time": "00:00:26.250",
+        "kind": "frame",
+        "note": "双黄线西行至斑马线。右侧绿化隔离带断开，禁转牌后是白色底层双拱门；左侧低层商业带上方是深红与白色竖带。",
+        "proof": "tests/footage/11/BV1e3411B7V9/26.25.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-yun-26p5",
+        "videoId": "g11-yun",
+        "time": "00:00:26.500",
+        "kind": "frame",
+        "note": "正穿过支路口，右侧白拱及侧巷可见，左侧红白塔楼之后是浅灰粉楼，带一条窄竖蓝带和弧形窗列。",
+        "proof": "tests/footage/11/BV1e3411B7V9/26.5.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-yun-27p25",
+        "videoId": "g11-yun",
+        "time": "00:00:27.250",
+        "kind": "frame",
+        "note": "西行过路口后，左侧红白塔楼退出画面，紧接的第二幢较低楼露出偏暖浅灰端墙、蓝灰竖带和弧形分层窗墙。",
+        "proof": "tests/footage/11/BV1e3411B7V9/27.25.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-yun-27p75",
+        "videoId": "g11-yun",
+        "time": "00:00:27.750",
+        "kind": "frame",
+        "note": "第二栋的弧形密窗带从画面左侧退出，远处为带深色屋顶字的另一楼，间有树冠，未将第三栋与第二栋合并。",
+        "proof": "tests/footage/11/BV1e3411B7V9/27.75.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-yun-31",
+        "videoId": "g11-yun",
+        "time": "00:00:31",
+        "kind": "frame",
+        "note": "后一个左侧支路口，先见低层浅墙与红顶，再接有格栅状屋架的高楼，三角绿化带在转角中断。",
+        "proof": "tests/footage/11/BV1e3411B7V9/31.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-yun-33",
+        "videoId": "g11-yun",
+        "time": "00:00:33",
+        "kind": "frame",
+        "note": "左侧支路的红顶楼角与树后高楼同框，左转口横向通行空间可见。",
+        "proof": "tests/footage/11/BV1e3411B7V9/33.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-yun-35",
+        "videoId": "g11-yun",
+        "time": "00:00:35",
+        "kind": "frame",
+        "note": "经过支路斑马线，左边绿化带重新接续，右侧可见商铺及人行过街标志。",
+        "proof": "tests/footage/11/BV1e3411B7V9/35.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-yun-46",
+        "videoId": "g11-yun",
+        "time": "00:00:46",
+        "kind": "frame",
+        "note": "抵达田安路交叉口，左侧大空地及带广告面的楼，右侧白色弧形横带转角楼。",
+        "proof": "tests/footage/11/BV1e3411B7V9/46.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-yun-48",
+        "videoId": "g11-yun",
+        "time": "00:00:48",
+        "kind": "frame",
+        "note": "左转田安南路，可见此前广告楼移到画面右方以及右侧连续红色高楼，确证行进方向。",
+        "proof": "tests/footage/11/BV1e3411B7V9/48.jpg",
+        "width": 668,
+        "height": 376
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1gh411Y7tX",
+    "title": "【公路POV-21】〔泉州14〕城东至北峰快速通道东段 | 刺桐北路→丰海路（府东路口） 「刺桐北路-城东至北峰快速通道-山海路-丰海路」自驾行程记录 前方展望",
+    "platform": "哔哩哔哩",
+    "date": "2021-06-25",
+    "access": "打开原页面，使用公开清晰度，在正片进度条按所列时码暂停。逐帧索引仅供本地复核，画面未放入游戏。",
+    "videoIds": [
+      "g11-fh"
+    ],
+    "frames": 15,
+    "previews": 0,
+    "streets": [
+      "q5-c-083e0d658325f6fc",
+      "q5-c-01acbc42a11652a5",
+      "q5-c-8582667efa34b75c",
+      "q5-c-cc9d61c6dbff3dfb",
+      "q5-c-f843ccdc41382f48",
+      "q5-c-7b069dcce230e669",
+      "q5-c-b577659c0a336676",
+      "q5-c-8cc09c4c6a72fd7e"
+    ],
+    "visibleStreets": [
+      "q5-c-083e0d658325f6fc",
+      "q5-c-01acbc42a11652a5",
+      "q5-c-8582667efa34b75c",
+      "q5-c-cc9d61c6dbff3dfb",
+      "q5-c-f843ccdc41382f48",
+      "q5-c-7b069dcce230e669",
+      "q5-c-b577659c0a336676",
+      "q5-c-8cc09c4c6a72fd7e"
+    ],
+    "buildings": [
+      "base-lot:236",
+      "base-lot:237"
+    ],
+    "timestamps": [
+      {
+        "id": "g11-fh-115",
+        "videoId": "g11-fh",
+        "time": "00:01:55",
+        "kind": "frame",
+        "note": "丰海路南行，双按街口交通灯下，右侧有一组上部挑出浅色顶板的住宅塔。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/115.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-fh-117",
+        "videoId": "g11-fh",
+        "time": "00:01:57",
+        "kind": "frame",
+        "note": "最后一座带挑出顶板的浅色住宅从右侧经过，下有公交站亭。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/117.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-fh-119",
+        "videoId": "g11-fh",
+        "time": "00:01:59",
+        "kind": "frame",
+        "note": "海星街口。路右绿化隔离带中断，停止线旁有电子警察横梁；横向空地后是一组深浅交错的矩形办公楼。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/119.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-fh-123",
+        "videoId": "g11-fh",
+        "time": "00:02:03",
+        "kind": "frame",
+        "note": "驶入开阔的海星街交叉口，左有锥桶导流，右侧围挡及高楼，信号灯后回到绿化中央带。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/123.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-fh-126",
+        "videoId": "g11-fh",
+        "time": "00:02:06",
+        "kind": "frame",
+        "note": "直行过海星街，双排乔木，蓝色路牌横跨部分车道，右侧楼排仍可见。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/126.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-fh-128",
+        "videoId": "g11-fh",
+        "time": "00:02:08",
+        "kind": "frame",
+        "note": "下一个开口临近，右侧建筑从一栋靠近道路的蓝灰直楼过渡到一对有塔吊的施工双楼。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/128.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-fh-130",
+        "videoId": "g11-fh",
+        "time": "00:02:10",
+        "kind": "frame",
+        "note": "滨海街交叉口。岛式路灯、正向绿灯与左转红灯，下一个象限是施工双楼，右侧已形成横向车道。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/130.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-fh-133",
+        "videoId": "g11-fh",
+        "time": "00:02:13",
+        "kind": "frame",
+        "note": "过滨海街，施工塔楼逐渐移出，后侧有蓝绿色高楼和另一工地。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/133.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-fh-136",
+        "videoId": "g11-fh",
+        "time": "00:02:16",
+        "kind": "frame",
+        "note": "大兴街交叉口，左侧红白路障与黄黑护栏，右侧近角是窄高楼、远角为方形绿网工地。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/136.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-fh-138",
+        "videoId": "g11-fh",
+        "time": "00:02:18",
+        "kind": "frame",
+        "note": "过大兴街，右侧蓝白色围挡与施工塔吊，靠外侧绿网楼后面开始出现弧形塔。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/138.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-fh-139",
+        "videoId": "g11-fh",
+        "time": "00:02:19",
+        "kind": "frame",
+        "note": "经过施工楼，深色竖线圆角玻璃塔在后方独立显露，前侧工地上方为吊臂。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/139.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-fh-140",
+        "videoId": "g11-fh",
+        "time": "00:02:20",
+        "kind": "frame",
+        "note": "右侧弧形深蓝玻璃大厦从树冠上方完整露出，上部为连续竖向反光带，屋顶端部圆转。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/140.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-fh-141",
+        "videoId": "g11-fh",
+        "time": "00:02:21",
+        "kind": "frame",
+        "note": "行至圆角塔侧，明暗竖向玻璃带向基座收束，下部有浅色裙房。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/141.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-fh-142",
+        "videoId": "g11-fh",
+        "time": "00:02:22",
+        "kind": "frame",
+        "note": "圆角塔向右移出，前方路口对面露出一栋扁长、水平线条密集的楼，背后为更高住宅。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/142.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-fh-143",
+        "videoId": "g11-fh",
+        "time": "00:02:23",
+        "kind": "frame",
+        "note": "府东路口，交叉道路开口右侧过街是横带状长楼，屋面有间断的矩形突出构件与通透横梁。",
+        "proof": "tests/footage/11/BV1gh411Y7tX/143.jpg",
+        "width": 668,
+        "height": 376
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1vu411J7qk",
+    "title": "户外航拍《泉州四朵金花》",
+    "platform": "哔哩哔哩",
+    "date": "2023-08-19",
+    "access": "打开原页面，使用公开清晰度，在正片进度条按所列时码暂停。逐帧索引仅供本地复核，画面未放入游戏。",
+    "videoIds": [
+      "g11-petals"
+    ],
+    "frames": 13,
+    "previews": 0,
+    "streets": [
+      "q5-c-9393d00ec4dd04b6",
+      "q5-c-1f1eb84fd662d82a",
+      "q5-c-327c15e9a8ab3019",
+      "q5-c-14e256abc7e98c47"
+    ],
+    "visibleStreets": [
+      "q5-c-9393d00ec4dd04b6",
+      "q5-c-1f1eb84fd662d82a",
+      "q5-c-327c15e9a8ab3019",
+      "q5-c-14e256abc7e98c47"
+    ],
+    "buildings": [
+      "base-lot:162",
+      "base-lot:163",
+      "base-lot:164",
+      "base-lot:165",
+      "base-lot:30",
+      "base-lot:29"
+    ],
+    "timestamps": [
+      {
+        "id": "g11-petals-1",
+        "videoId": "g11-petals",
+        "time": "00:00:01",
+        "kind": "frame",
+        "note": "从大兴街上空朝行政中心方向，红色环形构筑物居中。近左层叠横带，近右散点孔纹；远左零散小孔，远右密集斜孔。每座馆朝中心一端都有蓝色玻璃体。",
+        "proof": "tests/footage/11/BV1vu411J7qk/1.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-petals-10",
+        "videoId": "g11-petals",
+        "time": "00:00:10",
+        "kind": "frame",
+        "note": "镜头向府西路一侧移动，图书馆在前排右侧，巨大横向切口下可见红色内衬，屋面有围合的设备平台。",
+        "proof": "tests/footage/11/BV1vu411J7qk/10.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-petals-20",
+        "videoId": "g11-petals",
+        "time": "00:00:20",
+        "kind": "frame",
+        "note": "沿大兴街近侧转向府西路，中央红环的右前馆与右后馆由中央通道隔开，散点孔纹下有横向切口。",
+        "proof": "tests/footage/11/BV1vu411J7qk/20.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-petals-40",
+        "videoId": "g11-petals",
+        "time": "00:00:40",
+        "kind": "frame",
+        "note": "府西路方向，近侧两馆在几何中心红环前方。左边浅金圆弧壳体下部有红色内缩开口，右馆为水平带窗。",
+        "proof": "tests/footage/11/BV1vu411J7qk/40.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-petals-45",
+        "videoId": "g11-petals",
+        "time": "00:00:45",
+        "kind": "frame",
+        "note": "近右大剧院朝街侧，上部为层叠的水平外皮和狭长暗缝，右下大斜切露出深色内层，左侧有红色竖向边。",
+        "proof": "tests/footage/11/BV1vu411J7qk/45.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-petals-55",
+        "videoId": "g11-petals",
+        "time": "00:00:55",
+        "kind": "frame",
+        "note": "沿府西路看近排二馆，近左科技与规划馆的浅金外壳中嵌红色弧口，近右大剧院的层叠带在下部切出退进玻璃面。",
+        "proof": "tests/footage/11/BV1vu411J7qk/55.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-petals-60",
+        "videoId": "g11-petals",
+        "time": "00:01:00",
+        "kind": "frame",
+        "note": "府西路在画面下缘，近左科技与规划馆屋面有圆弧玻璃体和设备；前壁右半为大红色弧口，位置与隔中央轴的横带馆区分。",
+        "proof": "tests/footage/11/BV1vu411J7qk/60.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-petals-80",
+        "videoId": "g11-petals",
+        "time": "00:01:20",
+        "kind": "frame",
+        "note": "从府西路侧继续沿环线，左后馆可以看到规律斜孔阵，右后馆为两段较疏散的图形孔群。近侧两馆的红色开口彼此相对。",
+        "proof": "tests/footage/11/BV1vu411J7qk/80.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-petals-100",
+        "videoId": "g11-petals",
+        "time": "00:01:40",
+        "kind": "frame",
+        "note": "转至滨海街与府西路交会方向，斜孔馆靠画面左，外墙下沿有长梭形窄窗，内侧为弧形蓝色玻璃体。",
+        "proof": "tests/footage/11/BV1vu411J7qk/100.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-petals-115",
+        "videoId": "g11-petals",
+        "time": "00:01:55",
+        "kind": "frame",
+        "note": "滨海街近侧左馆在中央红环之前，斜孔阵延续到圆角，正下方有长条深色切口。右侧另馆为零散小孔与水平窗，后排两馆在红环后方。",
+        "proof": "tests/footage/11/BV1vu411J7qk/115.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-petals-5",
+        "videoId": "g11-petals",
+        "time": "00:00:05",
+        "kind": "frame",
+        "note": "固定滨海街后的矩形草地为中心轴。左上和右上后排楼冠高于近排楼冠，近排楼朝公园的端部有居中宽玻璃带、两道出挑平檐及浅色侧翼。",
+        "proof": "tests/footage/11/BV1vu411J7qk/5.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-petals-15",
+        "videoId": "g11-petals",
+        "time": "00:00:15",
+        "kind": "frame",
+        "note": "从大兴街偏府西路侧看，行政中心前排两楼仍分别与两对场馆处在轴线同侧，后排两栋错位露出。草地后还有一栋居中的长楼，不与这四栋合并。",
+        "proof": "tests/footage/11/BV1vu411J7qk/15.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-petals-25",
+        "videoId": "g11-petals",
+        "time": "00:00:25",
+        "kind": "frame",
+        "note": "斜向视点显示前排中庭及后方第二排楼冠，行政中心草坪右侧建筑有一侧长翼，左侧楼端邻府西路。",
+        "proof": "tests/footage/11/BV1vu411J7qk/25.jpg",
+        "width": 668,
+        "height": 376
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1TCC9zRE3u",
+    "title": "【泉州公交·新人作】泉州公交1路（东宏路公交首末站→泉州外国语学校）全程pov",
+    "platform": "哔哩哔哩",
+    "date": "2026-12-14",
+    "access": "打开原页面，使用公开清晰度，在正片进度条按所列时码暂停。逐帧索引仅供本地复核，画面未放入游戏。",
+    "videoIds": [
+      "g11-bus1"
+    ],
+    "frames": 57,
+    "previews": 0,
+    "streets": [
+      "q5-c-01acbc42a11652a5",
+      "q5-c-9393d00ec4dd04b6",
+      "q5-c-327c15e9a8ab3019",
+      "q5-c-b0eb37612d84bca7",
+      "q5-c-eef3ebe767b20af5",
+      "q5-c-01c45350f5495af5",
+      "q5-c-8cc09c4c6a72fd7e",
+      "q5-c-22f6334de99c58f1",
+      "q5-c-a3985971ec37012a",
+      "q5-c-0ee943d66072fc10",
+      "q5-c-1b8ceacea354b055",
+      "q5-c-d0284f9c4b3cdc08",
+      "q5-c-60407769e4e63876",
+      "q5-c-c1a6fd0faafa9781",
+      "q5-c-fd5b6b1372af34d1",
+      "q5-c-2fe988f2dfb03443"
+    ],
+    "visibleStreets": [
+      "q5-c-01acbc42a11652a5",
+      "q5-c-9393d00ec4dd04b6",
+      "q5-c-327c15e9a8ab3019",
+      "q5-c-b0eb37612d84bca7",
+      "q5-c-eef3ebe767b20af5",
+      "q5-c-01c45350f5495af5",
+      "q5-c-8cc09c4c6a72fd7e",
+      "q5-c-22f6334de99c58f1",
+      "q5-c-a3985971ec37012a",
+      "q5-c-0ee943d66072fc10",
+      "q5-c-1b8ceacea354b055",
+      "q5-c-d0284f9c4b3cdc08",
+      "q5-c-60407769e4e63876",
+      "q5-c-c1a6fd0faafa9781",
+      "q5-c-fd5b6b1372af34d1",
+      "q5-c-2fe988f2dfb03443"
+    ],
+    "buildings": [
+      "base-lot:237"
+    ],
+    "timestamps": [
+      {
+        "id": "g11-bus1-16",
+        "videoId": "g11-bus1",
+        "time": "00:00:16",
+        "kind": "frame",
+        "note": "港湾街两侧高层住宅，右侧黄色立面有深色格栅端墙。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/16.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-22",
+        "videoId": "g11-bus1",
+        "time": "00:00:22",
+        "kind": "frame",
+        "note": "直行前方有红色交通信号及横向开口，浅色住宅群继续延伸。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/22.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-35",
+        "videoId": "g11-bus1",
+        "time": "00:00:35",
+        "kind": "frame",
+        "note": "右上蓝色方向牌有东宁路、丰海路方向。左侧孤立高楼，右侧连续浅色高楼。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/35.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-48",
+        "videoId": "g11-bus1",
+        "time": "00:00:48",
+        "kind": "frame",
+        "note": "接近带人行天桥的宽路口，路口另一边有两栋玻璃高楼，车向左转。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/48.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-50",
+        "videoId": "g11-bus1",
+        "time": "00:00:50",
+        "kind": "frame",
+        "note": "左转后沿东海大街北行，近侧是密集塔楼。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/50.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-55",
+        "videoId": "g11-bus1",
+        "time": "00:00:55",
+        "kind": "frame",
+        "note": "经过两侧塔楼，前方出现右转导流车道。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/55.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-58",
+        "videoId": "g11-bus1",
+        "time": "00:00:58",
+        "kind": "frame",
+        "note": "右侧导流与让行牌，路对面为浅黄色住宅和深色弧形裙房。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/58.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-60",
+        "videoId": "g11-bus1",
+        "time": "00:01:00",
+        "kind": "frame",
+        "note": "转至大兴街。左侧暖黄色住宅以弧形窗墙包角，下部深色裙房。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/60.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-63",
+        "videoId": "g11-bus1",
+        "time": "00:01:03",
+        "kind": "frame",
+        "note": "右侧隔离围挡，左前白色横带基座从暖黄色住宅旁出现。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/63.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-70",
+        "videoId": "g11-bus1",
+        "time": "00:01:10",
+        "kind": "frame",
+        "note": "上方蓝牌指向府西路、府东路一带，右侧绿色隔离带连续。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/70.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-87",
+        "videoId": "g11-bus1",
+        "time": "00:01:27",
+        "kind": "frame",
+        "note": "直行经过高层塔楼间的交通灯，远方出现浅铜色低层文化建筑。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/87.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-97",
+        "videoId": "g11-bus1",
+        "time": "00:01:37",
+        "kind": "frame",
+        "note": "左边可见横带状剧院外皮与其后散点孔馆，近处让行标志和过街牌。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/97.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-106",
+        "videoId": "g11-bus1",
+        "time": "00:01:46",
+        "kind": "frame",
+        "note": "左侧车窗之前为浅铜色散点纹的图书馆，后方为高层双塔，前方有顶部两侧开口的大楼。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/106.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-110",
+        "videoId": "g11-bus1",
+        "time": "00:01:50",
+        "kind": "frame",
+        "note": "前方灰色框架顶塔楼，右邻蓝绿色玻璃塔，路面有导向箭头。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/110.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-114",
+        "videoId": "g11-bus1",
+        "time": "00:01:54",
+        "kind": "frame",
+        "note": "驶入路口，绿色玻璃楼移向左方，路边为横向红白色围挡。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/114.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-116",
+        "videoId": "g11-bus1",
+        "time": "00:01:56",
+        "kind": "frame",
+        "note": "右转过程中，路中央投影蓝灰玻璃塔，右前为另一幢深色圆转玻璃楼。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/116.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-118",
+        "videoId": "g11-bus1",
+        "time": "00:01:58",
+        "kind": "frame",
+        "note": "直行府东路，圆角玻璃高楼已在前方偏左，前景为成排行道树。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/118.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-120",
+        "videoId": "g11-bus1",
+        "time": "00:02:00",
+        "kind": "frame",
+        "note": "圆转玻璃楼由前方移至左侧，远端有两道信号横梁。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/120.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-123",
+        "videoId": "g11-bus1",
+        "time": "00:02:03",
+        "kind": "frame",
+        "note": "右侧近角可见水平窗带长楼，楼顶有外挑的通透架构，远侧为第二处信号。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/123.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-124",
+        "videoId": "g11-bus1",
+        "time": "00:02:04",
+        "kind": "frame",
+        "note": "匹克国际中心弧顶塔身在左侧退出，右侧外挑屋架靠近车窗立柱。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/124.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-125p5",
+        "videoId": "g11-bus1",
+        "time": "00:02:05.500",
+        "kind": "frame",
+        "note": "车向前通过绿灯，右边窗框后仍有浅色横带与檐上构架。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/125.5.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-130",
+        "videoId": "g11-bus1",
+        "time": "00:02:10",
+        "kind": "frame",
+        "note": "准备左转，前方信号与隔离围挡形成新的横向街角。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/130.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-133",
+        "videoId": "g11-bus1",
+        "time": "00:02:13",
+        "kind": "frame",
+        "note": "从府东路左转至丰海路，车前导流线旁为成排围挡。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/133.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-138",
+        "videoId": "g11-bus1",
+        "time": "00:02:18",
+        "kind": "frame",
+        "note": "街侧连续绿色施工围挡，后方有多栋高楼。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/138.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-150",
+        "videoId": "g11-bus1",
+        "time": "00:02:30",
+        "kind": "frame",
+        "note": "沿路施工架向前方延伸，右侧上方可见高架施工段。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/150.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-160",
+        "videoId": "g11-bus1",
+        "time": "00:02:40",
+        "kind": "frame",
+        "note": "前方工架横跨视线，可见标有安全通道的施工构件。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/160.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-170",
+        "videoId": "g11-bus1",
+        "time": "00:02:50",
+        "kind": "frame",
+        "note": "靠近下一路口，信号灯前方有两栋浅黄色高楼。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/170.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-181",
+        "videoId": "g11-bus1",
+        "time": "00:03:01",
+        "kind": "frame",
+        "note": "准备左转，丰海路旁浅黄色楼逐渐移至右边。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/181.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-183",
+        "videoId": "g11-bus1",
+        "time": "00:03:03",
+        "kind": "frame",
+        "note": "转入海星街，左边为平顶教学楼，右侧树后是浅色住宅转角，前方有背向悬臂路牌。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/183.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-184",
+        "videoId": "g11-bus1",
+        "time": "00:03:04",
+        "kind": "frame",
+        "note": "路左校园楼连续退后，右侧一排浅色高楼底部是商业基座。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/184.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-185",
+        "videoId": "g11-bus1",
+        "time": "00:03:05",
+        "kind": "frame",
+        "note": "平顶校园在左，住宅底商和下一个小型蓝色指示牌在右前方。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/185.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-187",
+        "videoId": "g11-bus1",
+        "time": "00:03:07",
+        "kind": "frame",
+        "note": "住宅底商前有红色店面和蓝色站亭，右侧路边即晋光小学东海校区站。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/187.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-190",
+        "videoId": "g11-bus1",
+        "time": "00:03:10",
+        "kind": "frame",
+        "note": "到站后行道树与站亭贴近车道，前方一处蓝牌面向本方向。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/190.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-192",
+        "videoId": "g11-bus1",
+        "time": "00:03:12",
+        "kind": "frame",
+        "note": "驶离公交站后可见蓝牌指向市行政中心与府西路。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/192.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-196",
+        "videoId": "g11-bus1",
+        "time": "00:03:16",
+        "kind": "frame",
+        "note": "行道树间有交通标志，正前方下一处交叉口可见。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/196.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-200",
+        "videoId": "g11-bus1",
+        "time": "00:03:20",
+        "kind": "frame",
+        "note": "信号杆横跨前方，右侧办公楼很长的浅色挑檐从树冠上方露出。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/200.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-205",
+        "videoId": "g11-bus1",
+        "time": "00:03:25",
+        "kind": "frame",
+        "note": "接近交通灯，白色装饰路灯沿树排分布，办公楼顶架靠近。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/205.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-207",
+        "videoId": "g11-bus1",
+        "time": "00:03:27",
+        "kind": "frame",
+        "note": "透过挡风玻璃见多头装饰灯及上部有长檐格栅的建筑，前方为红灯。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/207.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-215",
+        "videoId": "g11-bus1",
+        "time": "00:03:35",
+        "kind": "frame",
+        "note": "过信号口，路侧见锥桶和限速标志，视线两旁为浓密树冠。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/215.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-217",
+        "videoId": "g11-bus1",
+        "time": "00:03:37",
+        "kind": "frame",
+        "note": "锥桶连续排在路中，路旁有分枝式灯具，前面是指向府西路的路牌。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/217.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-220",
+        "videoId": "g11-bus1",
+        "time": "00:03:40",
+        "kind": "frame",
+        "note": "驶至路右公交站亭前，两侧树木形成连续绿带。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/220.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-222",
+        "videoId": "g11-bus1",
+        "time": "00:03:42",
+        "kind": "frame",
+        "note": "蓝色路牌左指滨海街，右侧为行政中心站台，横向道路远方有红色横幅。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/222.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-227",
+        "videoId": "g11-bus1",
+        "time": "00:03:47",
+        "kind": "frame",
+        "note": "转向前横幅与道路正对，能看到横向路面和树墙，车辆向左拐。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/227.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-230",
+        "videoId": "g11-bus1",
+        "time": "00:03:50",
+        "kind": "frame",
+        "note": "转到府西路，隔离绿带与双排行道树沿道路向前。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/230.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-235",
+        "videoId": "g11-bus1",
+        "time": "00:03:55",
+        "kind": "frame",
+        "note": "前方可见车道指示牌，左侧树冠后为浅铜色建筑。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/235.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-237",
+        "videoId": "g11-bus1",
+        "time": "00:03:57",
+        "kind": "frame",
+        "note": "左侧公共文化中心金色外皮从路侧显露。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/237.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-240",
+        "videoId": "g11-bus1",
+        "time": "00:04:00",
+        "kind": "frame",
+        "note": "右转进入滨海街，外侧为狭长开缝的灰色楼，树带及锥桶在转弯处中断。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/240.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-242",
+        "videoId": "g11-bus1",
+        "time": "00:04:02",
+        "kind": "frame",
+        "note": "进入滨海街，车道右侧为灰色长楼与低矮树列。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/242.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-250",
+        "videoId": "g11-bus1",
+        "time": "00:04:10",
+        "kind": "frame",
+        "note": "正前方树荫路和高层住宅群，车辆行至天桥前。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/250.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-260",
+        "videoId": "g11-bus1",
+        "time": "00:04:20",
+        "kind": "frame",
+        "note": "跨路天桥有两道白色弧形构件与圆形支撑，住宅塔在后方。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/260.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-270",
+        "videoId": "g11-bus1",
+        "time": "00:04:30",
+        "kind": "frame",
+        "note": "右侧站牌可辨泉州师院，前方有横跨道路的人行桥及蓝色导向牌。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/270.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-285",
+        "videoId": "g11-bus1",
+        "time": "00:04:45",
+        "kind": "frame",
+        "note": "过街桥之后，沿街高层密集，浅暖色墙配偏绿色窗带。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/285.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-305",
+        "videoId": "g11-bus1",
+        "time": "00:05:05",
+        "kind": "frame",
+        "note": "经过路侧公交站点与高层底商，街道继续向前。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/305.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-315",
+        "videoId": "g11-bus1",
+        "time": "00:05:15",
+        "kind": "frame",
+        "note": "右侧出现连续红色底商招面，前方可见横向过街设施。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/315.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-320",
+        "videoId": "g11-bus1",
+        "time": "00:05:20",
+        "kind": "frame",
+        "note": "右前是偏红大楼，顶部大窗与浅色横带交错，左前有培英路口蓝色导向牌。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/320.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-325",
+        "videoId": "g11-bus1",
+        "time": "00:05:25",
+        "kind": "frame",
+        "note": "驶过路口，头顶是绿色信号灯，右侧为底商和白色护栏。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/325.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus1-330",
+        "videoId": "g11-bus1",
+        "time": "00:05:30",
+        "kind": "frame",
+        "note": "右侧商业和高层住宅从前窗移出，远端交叉口前左侧有高低错层住宅。",
+        "proof": "tests/footage/11/BV1TCC9zRE3u/330.jpg",
+        "width": 668,
+        "height": 376
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1e12tBEEAc",
+    "title": "【POV】北洛江命脉通道·朋山岭隧道打破因山地阻隔的发展制约 [泉州 北清路泉山路口→洛江河市工业区]",
+    "platform": "哔哩哔哩",
+    "date": "2025-12-03",
+    "access": "打开原页面，使用公开清晰度，在正片进度条按所列时码暂停。逐帧索引仅供本地复核，画面未放入游戏。",
+    "videoIds": [
+      "g11-north"
+    ],
+    "frames": 17,
+    "previews": 0,
+    "streets": [
+      "q5-c-4a41db1a11006a25",
+      "q5-c-fc4cd838a94fbea3",
+      "q5-c-05fb86ef2d017726",
+      "q5-c-419b273289b28f7c",
+      "q5-c-df8465742814b6c6",
+      "q5-c-ad427700f9f4a2f9",
+      "fz-r2-9118c8681cfb6c"
+    ],
+    "visibleStreets": [
+      "q5-c-4a41db1a11006a25",
+      "q5-c-fc4cd838a94fbea3",
+      "q5-c-05fb86ef2d017726",
+      "q5-c-419b273289b28f7c",
+      "q5-c-df8465742814b6c6",
+      "q5-c-ad427700f9f4a2f9",
+      "fz-r2-9118c8681cfb6c"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g11-north-13",
+        "videoId": "g11-north",
+        "time": "00:00:13",
+        "kind": "frame",
+        "note": "起始大路口右前为浅色横线住宅转角，左侧独立窄楼有空透的楼顶架，左转灯亮。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/13.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-16",
+        "videoId": "g11-north",
+        "time": "00:00:16",
+        "kind": "frame",
+        "note": "向左转，窄楼及绿色围挡向画面右边移动，后方是青山和高架桥面。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/16.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-24",
+        "videoId": "g11-north",
+        "time": "00:00:24",
+        "kind": "frame",
+        "note": "两条直行车道下穿蓝灰色高架，两侧有分隔绿化带。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/24.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-29",
+        "videoId": "g11-north",
+        "time": "00:00:29",
+        "kind": "frame",
+        "note": "出桥后行车道两侧树木、低楼，左侧红砖蓝窗构筑物，远端可见山体。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/29.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-40",
+        "videoId": "g11-north",
+        "time": "00:00:40",
+        "kind": "frame",
+        "note": "中央树带右侧北行，右侧红砖沿街低楼一层有连续铺招，中间有绿化带。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/40.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-44",
+        "videoId": "g11-north",
+        "time": "00:00:44",
+        "kind": "frame",
+        "note": "横向人行斑马线，前方九一〇医院的红色徽记方向牌、树岛，向右有上坡支路。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/44.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-46",
+        "videoId": "g11-north",
+        "time": "00:00:46",
+        "kind": "frame",
+        "note": "进入圆形交叉口，中心环岛有绿化、花坛，通往右侧的道路逐渐升高。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/46.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-48",
+        "videoId": "g11-north",
+        "time": "00:00:48",
+        "kind": "frame",
+        "note": "绕岛，右侧大树，前面是两层、三层连续暖色房屋和底商，左侧是中央岛。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/48.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-50",
+        "videoId": "g11-north",
+        "time": "00:00:50",
+        "kind": "frame",
+        "note": "出环岛后，左侧围挡与行道树，右侧窗墙转角底商，斑马线前方为两车道。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/50.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-56",
+        "videoId": "g11-north",
+        "time": "00:00:56",
+        "kind": "frame",
+        "note": "树木分隔双向行驶，右侧树下连续矮墙，左侧蓝色围挡。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/56.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-62",
+        "videoId": "g11-north",
+        "time": "00:01:02",
+        "kind": "frame",
+        "note": "电塔前抵达丁字口，路面清晰右转标线，右边白色栏杆，前方高架。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/62.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-64",
+        "videoId": "g11-north",
+        "time": "00:01:04",
+        "kind": "frame",
+        "note": "右转进入普贤路，右侧白色镶边的橙色楼，主辅道由三角导线与绿化带分离。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/64.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-66",
+        "videoId": "g11-north",
+        "time": "00:01:06",
+        "kind": "frame",
+        "note": "主道向北，绿篱右边辅道连续，紧邻低层营业铺面。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/66.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-70",
+        "videoId": "g11-north",
+        "time": "00:01:10",
+        "kind": "frame",
+        "note": "过人行横道，右侧铺面前并行的辅路在过街牌位置中断后延续。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/70.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-102",
+        "videoId": "g11-north",
+        "time": "00:01:42",
+        "kind": "frame",
+        "note": "方向牌将泉州站方向与朋山岭隧道方向分开，右侧临街建筑与主道之间还有辅道。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/102.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-115",
+        "videoId": "g11-north",
+        "time": "00:01:55",
+        "kind": "frame",
+        "note": "主路与右侧辅路隔开，向山谷缓弯，右侧低楼与树带沿着辅路。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/115.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-north-120",
+        "videoId": "g11-north",
+        "time": "00:02:00",
+        "kind": "frame",
+        "note": "山体前蓝色隧道预告牌，右侧树带后仍有辅道及隔离带开口。",
+        "proof": "tests/footage/11/BV1e12tBEEAc/120.jpg",
+        "width": 668,
+        "height": 376
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1ZL411W7nm",
+    "title": "清源山下——华侨大学泉州校区航拍",
+    "platform": "哔哩哔哩",
+    "date": "2021-09-30",
+    "access": "打开原页面，使用公开清晰度，在正片进度条按所列时码暂停。逐帧索引仅供本地复核，画面未放入游戏。",
+    "videoIds": [
+      "g11-hqu"
+    ],
+    "frames": 6,
+    "previews": 0,
+    "streets": [
+      "fz-r2-79bb7bc82f04dc",
+      "fz-r2-de69a35ed95afb",
+      "fz-r2-5f3d1065401aef",
+      "fz-r2-919d8d798104a4"
+    ],
+    "visibleStreets": [
+      "fz-r2-79bb7bc82f04dc",
+      "fz-r2-de69a35ed95afb",
+      "fz-r2-5f3d1065401aef",
+      "fz-r2-919d8d798104a4"
+    ],
+    "buildings": [
+      "fz-r2-b-c6b954b2a0aed6bf"
+    ],
+    "timestamps": [
+      {
+        "id": "g11-hqu-6",
+        "videoId": "g11-hqu",
+        "time": "00:00:06",
+        "kind": "frame",
+        "note": "向东南方俯视校园，居中长方草坪、中央雕塑与校外两栋高层之间的校门成一直线。左侧是椭圆弧顶。",
+        "proof": "tests/footage/11/BV1ZL411W7nm/6.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-hqu-21",
+        "videoId": "g11-hqu",
+        "time": "00:00:21",
+        "kind": "frame",
+        "note": "从校内朝校门看，承露泉居中，前方有长方形草地及两侧道路，右侧半圆红色广场，左侧白色屋盖在北侧。",
+        "proof": "tests/footage/11/BV1ZL411W7nm/21.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-hqu-23",
+        "videoId": "g11-hqu",
+        "time": "00:00:23",
+        "kind": "frame",
+        "note": "中央轴线上，校门与承露泉之间是笔直道路，喷泉左边有横向接路伸向树下，西侧是草坪尽头的横向路面。",
+        "proof": "tests/footage/11/BV1ZL411W7nm/23.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-hqu-25",
+        "videoId": "g11-hqu",
+        "time": "00:00:25",
+        "kind": "frame",
+        "note": "校门左边依次是低层平屋顶楼和白色薄壳状屋盖，旁有弧窗高楼。承露泉左侧横路露出，尽头被树冠遮住。",
+        "proof": "tests/footage/11/BV1ZL411W7nm/25.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-hqu-26",
+        "videoId": "g11-hqu",
+        "time": "00:00:26",
+        "kind": "frame",
+        "note": "沿校门中轴向外看，左侧白色椭圆屋顶可见两侧下压，拱顶明亮，背后为校外高楼；前景为低层合院。",
+        "proof": "tests/footage/11/BV1ZL411W7nm/26.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-hqu-30",
+        "videoId": "g11-hqu",
+        "time": "00:00:30",
+        "kind": "frame",
+        "note": "校门与喷泉仍对齐，左侧红色跑道、白色高楼、椭圆棚顶和临校门的低楼由北向南依次分列。",
+        "proof": "tests/footage/11/BV1ZL411W7nm/30.jpg",
+        "width": 668,
+        "height": 376
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV14xUYz5Eoz",
+    "title": "【泉州公交】泉州微1路POV 海星小区首末站-东海泰禾广场",
+    "platform": "哔哩哔哩",
+    "date": "2026-12-18",
+    "access": "打开原页面，使用公开清晰度，在正片进度条按所列时码暂停。逐帧索引仅供本地复核，画面未放入游戏。",
+    "videoIds": [
+      "g11-micro"
+    ],
+    "frames": 13,
+    "previews": 0,
+    "streets": [
+      "q5-c-c1a6fd0faafa9781",
+      "q5-c-2fe988f2dfb03443",
+      "fz-r2-d72e3beb88ba94",
+      "fz-r2-e849b656ed2856"
+    ],
+    "visibleStreets": [
+      "q5-c-c1a6fd0faafa9781",
+      "q5-c-2fe988f2dfb03443",
+      "fz-r2-d72e3beb88ba94",
+      "fz-r2-e849b656ed2856"
+    ],
+    "buildings": [
+      "fz-r2-b-e5f931cbda6ceba5"
+    ],
+    "timestamps": [
+      {
+        "id": "g11-micro-120",
+        "videoId": "g11-micro",
+        "time": "00:02:00",
+        "kind": "frame",
+        "note": "过街桥在行车方向横跨滨海街，右侧灰蓝和黄色高楼，下方有信号灯及斑马线。",
+        "proof": "tests/footage/11/BV14xUYz5Eoz/120.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-micro-160",
+        "videoId": "g11-micro",
+        "time": "00:02:40",
+        "kind": "frame",
+        "note": "东海大街西行，在多层高塔前经过有直行灯和左转灯的宽阔路口。",
+        "proof": "tests/footage/11/BV14xUYz5Eoz/160.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-micro-180",
+        "videoId": "g11-micro",
+        "time": "00:03:00",
+        "kind": "frame",
+        "note": "浅蓝顶天桥后出现高架分岔，车辆选择右侧通道，远处为坡顶住宅。",
+        "proof": "tests/footage/11/BV14xUYz5Eoz/180.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-micro-184",
+        "videoId": "g11-micro",
+        "time": "00:03:04",
+        "kind": "frame",
+        "note": "下穿桥后汇入分隔道路，坡顶住宅位于右侧山坡上方。",
+        "proof": "tests/footage/11/BV14xUYz5Eoz/184.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-micro-198",
+        "videoId": "g11-micro",
+        "time": "00:03:18",
+        "kind": "frame",
+        "note": "驶过临近封闭围挡的一段后，进入有路口灯架和多条转向车道的十字口，左前建筑为土黄弧角楼。",
+        "proof": "tests/footage/11/BV14xUYz5Eoz/198.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-micro-200",
+        "videoId": "g11-micro",
+        "time": "00:03:20",
+        "kind": "frame",
+        "note": "左转后，红砖楼前的过街横纹和带有花坛的出入口贴近车辆。",
+        "proof": "tests/footage/11/BV14xUYz5Eoz/200.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-micro-204p5",
+        "videoId": "g11-micro",
+        "time": "00:03:24.500",
+        "kind": "frame",
+        "note": "分流岛旁右转，左前高层为深灰暖白竖线，右前街角楼有连续浅色外框、暗窗及棕榈树带。",
+        "proof": "tests/footage/11/BV14xUYz5Eoz/204.5.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-micro-205",
+        "videoId": "g11-micro",
+        "time": "00:03:25",
+        "kind": "frame",
+        "note": "转角正对首栋高楼侧下部，浅米色竖框、深灰窗墙及一层高窗商铺，中央有棕榈树和绿篱。",
+        "proof": "tests/footage/11/BV14xUYz5Eoz/205.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-micro-206p5",
+        "videoId": "g11-micro",
+        "time": "00:03:26.500",
+        "kind": "frame",
+        "note": "右转后进入两侧高楼的大兴街，左侧为绿化中央带，右侧停有多辆车。",
+        "proof": "tests/footage/11/BV14xUYz5Eoz/206.5.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-micro-208",
+        "videoId": "g11-micro",
+        "time": "00:03:28",
+        "kind": "frame",
+        "note": "实景蓝色路牌指向通港街、晋江大桥，直行右侧临时停车区和浅色高楼同框。",
+        "proof": "tests/footage/11/BV14xUYz5Eoz/208.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-micro-210",
+        "videoId": "g11-micro",
+        "time": "00:03:30",
+        "kind": "frame",
+        "note": "面对一对深竖缝浅色塔楼，右转导流岛有过街及让行标志，右方有停放的两轮车。",
+        "proof": "tests/footage/11/BV14xUYz5Eoz/210.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-micro-210p5",
+        "videoId": "g11-micro",
+        "time": "00:03:30.500",
+        "kind": "frame",
+        "note": "经过导流岛和斑马线，浅色塔楼正对转弯处，右转后是港湾街一侧。",
+        "proof": "tests/footage/11/BV14xUYz5Eoz/210.5.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-micro-212",
+        "videoId": "g11-micro",
+        "time": "00:03:32",
+        "kind": "frame",
+        "note": "右转后右边为购物中心巨幅斜格外墙、折线雨棚，前方高架横跨道路。",
+        "proof": "tests/footage/11/BV14xUYz5Eoz/212.jpg",
+        "width": 668,
+        "height": 376
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1DP4y1t7tY",
+    "title": "【公路POV-41】〔泉州30〕田安北路（丰泽广场东门）→G324北迎宾大道（华大北门）6.6km自驾行车记录 前方展望",
+    "platform": "哔哩哔哩",
+    "date": "2021-10-23",
+    "access": "打开原页面，使用公开清晰度，在正片进度条按所列时码暂停。逐帧索引仅供本地复核，画面未放入游戏。",
+    "videoIds": [
+      "g11-g324"
+    ],
+    "frames": 14,
+    "previews": 0,
+    "streets": [
+      "fz-r2-bb43090061d518",
+      "fz-r2-1ca947f24b05c7",
+      "fz-r2-9ff55459d7e6e8"
+    ],
+    "visibleStreets": [
+      "fz-r2-bb43090061d518",
+      "fz-r2-1ca947f24b05c7",
+      "fz-r2-9ff55459d7e6e8"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g11-g324-25p5",
+        "videoId": "g11-g324",
+        "time": "00:00:25.500",
+        "kind": "frame",
+        "note": "沿田安北路过湖心街信号口。横杆实景路牌、左侧带蓝玻璃的格状立面及右侧带蓝灰竖带的浅色楼同框。",
+        "proof": "tests/footage/11/BV1DP4y1t7tY/25.5.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-g324-34",
+        "videoId": "g11-g324",
+        "time": "00:00:34",
+        "kind": "frame",
+        "note": "右侧低层底商前蓝色站牌，前方是一间圆转绿窗楼，后侧露出深浅相间的高层。",
+        "proof": "tests/footage/11/BV1DP4y1t7tY/34.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-g324-38",
+        "videoId": "g11-g324",
+        "time": "00:00:38",
+        "kind": "frame",
+        "note": "浅色双塔前，右侧横向平直巷口位于斑马线旁，转角低层底商上部为圆形绿窗，后方上部楼体退后。",
+        "proof": "tests/footage/11/BV1DP4y1t7tY/38.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-g324-42",
+        "videoId": "g11-g324",
+        "time": "00:00:42",
+        "kind": "frame",
+        "note": "继续北行，右侧出现公交长亭和施工挡板，蓝色指路牌引向下一个宽路口。",
+        "proof": "tests/footage/11/BV1DP4y1t7tY/42.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-g324-46",
+        "videoId": "g11-g324",
+        "time": "00:00:46",
+        "kind": "frame",
+        "note": "抵达东湖街，右侧有浅色柱和粉色墙带的折线转角楼，车向右转。",
+        "proof": "tests/footage/11/BV1DP4y1t7tY/46.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-g324-70",
+        "videoId": "g11-g324",
+        "time": "00:01:10",
+        "kind": "frame",
+        "note": "东湖街经过刺桐路交叉口，左侧大体量玻璃楼转角带银白顶弧。右侧为深色高层住宅。",
+        "proof": "tests/footage/11/BV1DP4y1t7tY/70.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-g324-80",
+        "videoId": "g11-g324",
+        "time": "00:01:20",
+        "kind": "frame",
+        "note": "离开高层住宅后，右侧出现一处较宽的平交开口，浅色低楼和深色屋顶在远侧街角。",
+        "proof": "tests/footage/11/BV1DP4y1t7tY/80.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-g324-82",
+        "videoId": "g11-g324",
+        "time": "00:01:22",
+        "kind": "frame",
+        "note": "右侧树列有多行棕色旅游指示牌，左侧有阳台挑出的长排住宅。",
+        "proof": "tests/footage/11/BV1DP4y1t7tY/82.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-g324-84",
+        "videoId": "g11-g324",
+        "time": "00:01:24",
+        "kind": "frame",
+        "note": "驶过棕色路标后，浅色长楼端部右侧见一处横向开口，端面有红字。",
+        "proof": "tests/footage/11/BV1DP4y1t7tY/84.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-g324-90",
+        "videoId": "g11-g324",
+        "time": "00:01:30",
+        "kind": "frame",
+        "note": "蓝色路牌与车道分向箭头，右侧树带，远处见立交分流。",
+        "proof": "tests/footage/11/BV1DP4y1t7tY/90.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-g324-146",
+        "videoId": "g11-g324",
+        "time": "00:02:26",
+        "kind": "frame",
+        "note": "进入北迎宾大道地面路，左侧高架续行，右侧蓝色方向牌与浅色幕墙。",
+        "proof": "tests/footage/11/BV1DP4y1t7tY/146.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-g324-149",
+        "videoId": "g11-g324",
+        "time": "00:02:29",
+        "kind": "frame",
+        "note": "高架之下的信号口，停车线和粗斑马线向右延伸，右前浅黄色密集塔楼。",
+        "proof": "tests/footage/11/BV1DP4y1t7tY/149.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-g324-152",
+        "videoId": "g11-g324",
+        "time": "00:02:32",
+        "kind": "frame",
+        "note": "信号转绿，中间窄岛在高大浅黄色住宅前，右侧横向车道清楚。",
+        "proof": "tests/footage/11/BV1DP4y1t7tY/152.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-g324-154",
+        "videoId": "g11-g324",
+        "time": "00:02:34",
+        "kind": "frame",
+        "note": "过路口远端斑马线，右侧绿化带恢复，后方为深灰色格窗写字楼，仍在高架地面一侧。",
+        "proof": "tests/footage/11/BV1DP4y1t7tY/154.jpg",
+        "width": 668,
+        "height": 376
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1Ea411Y7Uv",
+    "title": "【QZ-18】【4K】【闽南语报站】泉州公交32路，百捷中央广场→泉州一院城东分院首末站 前方展望（POV）",
+    "platform": "哔哩哔哩",
+    "date": "2022-04-23",
+    "access": "打开原页面，使用公开清晰度，在正片进度条按所列时码暂停。逐帧索引仅供本地复核，画面未放入游戏。",
+    "videoIds": [
+      "g11-bus32"
+    ],
+    "frames": 25,
+    "previews": 0,
+    "streets": [
+      "fz-r2-1ca947f24b05c7",
+      "fz-r2-9ff55459d7e6e8",
+      "fz-r2-89f36a3e62dd81",
+      "fz-r2-b3d77bd297bf2d",
+      "fz-r2-cf0545f5f9dff8",
+      "fz-r2-de192b820bb704",
+      "fz-r2-8743295cd4c8e8",
+      "fz-r2-a4478d86fa0c70"
+    ],
+    "visibleStreets": [
+      "fz-r2-1ca947f24b05c7",
+      "fz-r2-9ff55459d7e6e8",
+      "fz-r2-89f36a3e62dd81",
+      "fz-r2-b3d77bd297bf2d",
+      "fz-r2-cf0545f5f9dff8",
+      "fz-r2-de192b820bb704",
+      "fz-r2-8743295cd4c8e8",
+      "fz-r2-a4478d86fa0c70"
+    ],
+    "buildings": [
+      "fz-r2-b-f349472607adf9e3"
+    ],
+    "timestamps": [
+      {
+        "id": "g11-bus32-260",
+        "videoId": "g11-bus32",
+        "time": "00:04:20",
+        "kind": "frame",
+        "note": "刺桐路向东湖街右转后，经过树旁公交站与右侧红蓝相间的加油棚。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/260.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-264",
+        "videoId": "g11-bus32",
+        "time": "00:04:24",
+        "kind": "frame",
+        "note": "过站继续向东，路面有向右箭头，左侧是带红色端墙、白色水平带的双高楼。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/264.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-265",
+        "videoId": "g11-bus32",
+        "time": "00:04:25",
+        "kind": "frame",
+        "note": "信号口横道右侧，底层店面上有三排窗，浅粉竖框与深红窗间墙间隔，远侧棕色屋顶和双高楼同时可见。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/265.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-266",
+        "videoId": "g11-bus32",
+        "time": "00:04:26",
+        "kind": "frame",
+        "note": "过路口后右边为同一排粉色竖框店面，路侧有斑马线和单独站牌，路中隔离栏恢复。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/266.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-324",
+        "videoId": "g11-bus32",
+        "time": "00:05:24",
+        "kind": "frame",
+        "note": "高架在左，右侧为弧形电器商场，信号灯和浅黄色高层在前方，与 2021 年 149 秒同向。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/324.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-327",
+        "videoId": "g11-bus32",
+        "time": "00:05:27",
+        "kind": "frame",
+        "note": "进入第一处斑马线后右侧有低绿岛和支路口，前方直行是双塔。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/327.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-328",
+        "videoId": "g11-bus32",
+        "time": "00:05:28",
+        "kind": "frame",
+        "note": "通过前一个开口后才沿绿岛右转，浅黄色塔楼和连排裙房在转弯外侧。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/328.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-329",
+        "videoId": "g11-bus32",
+        "time": "00:05:29",
+        "kind": "frame",
+        "note": "转入通源街，原先位于右前的住宅塔转到左侧，前方过街桥。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/329.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-331",
+        "videoId": "g11-bus32",
+        "time": "00:05:31",
+        "kind": "frame",
+        "note": "通源街行至第一处横跨路面的桥，桥下一侧有亮黄色建筑。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/331.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-335",
+        "videoId": "g11-bus32",
+        "time": "00:05:35",
+        "kind": "frame",
+        "note": "路左一座圆转蓝色玻璃楼，前方是黄墙、坡顶的高层住宅，桥下道路已在后方。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/335.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-338",
+        "videoId": "g11-bus32",
+        "time": "00:05:38",
+        "kind": "frame",
+        "note": "黄墙住宅下临一排商铺，抵达斑马线，路右树带中断。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/338.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-339",
+        "videoId": "g11-bus32",
+        "time": "00:05:39",
+        "kind": "frame",
+        "note": "在支路口停等，左边住宅底部是红色横带，右侧街角有两层低楼，宽横路将两侧树带分开。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/339.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-341",
+        "videoId": "g11-bus32",
+        "time": "00:05:41",
+        "kind": "frame",
+        "note": "过横路之后，左侧绿篱恢复，树木尽头可看到下一处下穿桥洞。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/341.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-342",
+        "videoId": "g11-bus32",
+        "time": "00:05:42",
+        "kind": "frame",
+        "note": "经过公交站开口，立柱上有 40 标志，左边是黄墙住宅，前方渐近第二处桥洞。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/342.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-344",
+        "videoId": "g11-bus32",
+        "time": "00:05:44",
+        "kind": "frame",
+        "note": "通源街前方下穿高架，左侧隔离带开口，可见蓝绿色玻璃大厦与浅色建筑。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/344.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-345",
+        "videoId": "g11-bus32",
+        "time": "00:05:45",
+        "kind": "frame",
+        "note": "高架桥前有横向开口与转向指示牌，主路从桥下通过，桥后可见信号灯。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/345.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-347",
+        "videoId": "g11-bus32",
+        "time": "00:05:47",
+        "kind": "frame",
+        "note": "从桥下出来后抵达东辅路口，前面有横向斑马线和狭长分隔岛，左前转角为青绿色玻璃楼。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/347.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-348p5",
+        "videoId": "g11-bus32",
+        "time": "00:05:48.500",
+        "kind": "frame",
+        "note": "左转途中，青绿色玻璃外面两道开格竖带和浅色实墙端面从左侧显露，楼体前有树阵。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/348.5.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-348p875",
+        "videoId": "g11-bus32",
+        "time": "00:05:48.875",
+        "kind": "frame",
+        "note": "斜对转角塔楼。中央窄玻璃带夹在两列深色格窗间，两边是宽青绿色玻璃，外侧细浅色竖线，右端有浅灰实墙。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/348.875.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-349p25",
+        "videoId": "g11-bus32",
+        "time": "00:05:49.250",
+        "kind": "frame",
+        "note": "转完后绿玻璃楼退向右侧，后面依次出现白色长楼与深色带圆顶的楼；斑马线和棕榈行道树在角楼前。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/349.25.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-225",
+        "videoId": "g11-bus32",
+        "time": "00:03:45",
+        "kind": "frame",
+        "note": "向北过宽阔十字路口，右侧首栋楼有 PICC 标识、圆拱底层和横向浅色带，后方依次为浅墙绿玻璃、蓝色弧玻璃楼。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/225.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-226",
+        "videoId": "g11-bus32",
+        "time": "00:03:46",
+        "kind": "frame",
+        "note": "北行，右侧树冠遮去首层，浅色直墙之后露出青蓝色弧面上部。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/226.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-227p5",
+        "videoId": "g11-bus32",
+        "time": "00:03:47.500",
+        "kind": "frame",
+        "note": "越过人保大楼后右侧绿色护栏临近断点，树后有横向路口、浅粉住宅端墙。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/227.5.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-228",
+        "videoId": "g11-bus32",
+        "time": "00:03:48",
+        "kind": "frame",
+        "note": "右侧路口开敞，紧接蓝玻璃转角与绿色护栏起点，主路已有公交站黄色边线。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/228.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-bus32-230",
+        "videoId": "g11-bus32",
+        "time": "00:03:50",
+        "kind": "frame",
+        "note": "沿刺桐路至近侧公交站，蓝色站牌与黄色停车边线同框，前方车道有分向箭头。",
+        "proof": "tests/footage/11/BV1Ea411Y7Uv/230.jpg",
+        "width": 668,
+        "height": 376
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV12J4m177QH",
+    "title": "泉州公交K902路（海峡体育中心首末站→石狮服装城客运站）第一视角展望",
+    "platform": "哔哩哔哩",
+    "date": "2024-03-22",
+    "access": "打开原页面，使用公开清晰度，在正片进度条按所列时码暂停。逐帧索引仅供本地复核，画面未放入游戏。",
+    "videoIds": [
+      "g11-k902"
+    ],
+    "frames": 11,
+    "previews": 0,
+    "streets": [
+      "fz-r2-89f36a3e62dd81",
+      "fz-r2-b3d77bd297bf2d",
+      "fz-r2-cf0545f5f9dff8",
+      "fz-r2-de192b820bb704"
+    ],
+    "visibleStreets": [
+      "fz-r2-89f36a3e62dd81",
+      "fz-r2-b3d77bd297bf2d",
+      "fz-r2-cf0545f5f9dff8",
+      "fz-r2-de192b820bb704"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g11-k902-27p5",
+        "videoId": "g11-k902",
+        "time": "00:00:27.500",
+        "kind": "frame",
+        "note": "沿东辅路南行，左边为有成排深色窗格的浅色长楼，再往前是背面有竖排小窗的白色塔。",
+        "proof": "tests/footage/11/BV12J4m177QH/27.5.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-k902-28p25",
+        "videoId": "g11-k902",
+        "time": "00:00:28.250",
+        "kind": "frame",
+        "note": "白色建筑后侧已至左边缘，路面有左转及直行右转箭头，右侧是行道树。",
+        "proof": "tests/footage/11/BV12J4m177QH/28.25.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-k902-29p25",
+        "videoId": "g11-k902",
+        "time": "00:00:29.250",
+        "kind": "frame",
+        "note": "路面右转与直行箭头、前方横向信号灯以及路口对面双塔同时可见。",
+        "proof": "tests/footage/11/BV12J4m177QH/29.25.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-k902-30",
+        "videoId": "g11-k902",
+        "time": "00:00:30",
+        "kind": "frame",
+        "note": "东辅路接通源街，右转专用道与直行车道之间有三角小岛，前方有高压电塔。",
+        "proof": "tests/footage/11/BV12J4m177QH/30.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-k902-30p5",
+        "videoId": "g11-k902",
+        "time": "00:00:30.500",
+        "kind": "frame",
+        "note": "绕过小岛后右转，经过横道线，右边露出高架，往返车道由狭长绿岛隔开。",
+        "proof": "tests/footage/11/BV12J4m177QH/30.5.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-k902-31",
+        "videoId": "g11-k902",
+        "time": "00:00:31",
+        "kind": "frame",
+        "note": "进入通源街后，路前横跨高架，左侧对向车道有一辆红色公交车，出口在前方柱间。",
+        "proof": "tests/footage/11/BV12J4m177QH/31.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-k902-32",
+        "videoId": "g11-k902",
+        "time": "00:00:32",
+        "kind": "frame",
+        "note": "从桥下通过，左侧为柱列及对向车道，右侧梁下还有独立空间。",
+        "proof": "tests/footage/11/BV12J4m177QH/32.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-k902-32p5",
+        "videoId": "g11-k902",
+        "time": "00:00:32.500",
+        "kind": "frame",
+        "note": "反向出桥后，左边中央绿带中断，右前黄墙住宅前为树篱与开口。",
+        "proof": "tests/footage/11/BV12J4m177QH/32.5.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-k902-35",
+        "videoId": "g11-k902",
+        "time": "00:00:35",
+        "kind": "frame",
+        "note": "中央绿带恢复后，树下有连续商铺和红色招面，前方信号横杆与路口开口可见。",
+        "proof": "tests/footage/11/BV12J4m177QH/35.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-k902-38",
+        "videoId": "g11-k902",
+        "time": "00:00:38",
+        "kind": "frame",
+        "note": "停等后接近信号路口，右侧低绿篱结束，左侧电线下有白色低层楼。",
+        "proof": "tests/footage/11/BV12J4m177QH/38.jpg",
+        "width": 668,
+        "height": 376
+      },
+      {
+        "id": "g11-k902-39",
+        "videoId": "g11-k902",
+        "time": "00:00:39",
+        "kind": "frame",
+        "note": "反向穿过路口，右侧横道接向转角绿玻璃横窗长楼，左侧低楼前有宽阔的横向车道。",
+        "proof": "tests/footage/11/BV12J4m177QH/39.jpg",
+        "width": 668,
+        "height": 376
+      }
+    ]
+  },
+  {
+    "url": "https://tv.cctv.com/2026/06/09/VIDEcGaVSbwK7cie4lXXO3aq260609.shtml",
+    "title": "《血脉里的潮汐》在泉州 一条涂门街就是一本摊开的史书",
+    "platform": "央视网",
+    "date": "2026-06-09",
+    "access": "打开原片页，点播正片，按播放器起点定位所列时码后暂停，按建筑锚点与本地核查图复核。",
+    "videoIds": [
+      "g12-tm"
+    ],
+    "frames": 2,
+    "previews": 0,
+    "streets": [
+      "lc-r2-osm-road-lc-85750f303ee70d76"
+    ],
+    "visibleStreets": [],
+    "buildings": [
+      "lc-bld-osm-way-1315123272-p01-lc"
+    ],
+    "timestamps": [
+      {
+        "id": "g12-tm-43",
+        "videoId": "g12-tm",
+        "time": "00:00:43",
+        "kind": "frame",
+        "note": "临街瓦檐下的木门楼夹在两家店铺间，门洞偏左，右边有窄木板墙。",
+        "proof": "tests/footage/12/frames/tm-43.jpg",
+        "width": 940,
+        "height": 529
+      },
+      {
+        "id": "g12-tm-45",
+        "videoId": "g12-tm",
+        "time": "00:00:45",
+        "kind": "frame",
+        "note": "红底金字锡兰世家匾，左边门牌露出末两位 76，匾下两个外挑圆木端。",
+        "proof": "tests/footage/12/frames/tm-45.jpg",
+        "width": 940,
+        "height": 529
+      }
+    ]
+  },
+  {
+    "url": "https://tv.cctv.com/2019/03/28/VIDEBkBNq9MFrZ1MDEHrWlL7190328.shtml",
+    "title": "《记住乡愁》第五季 第五十八集 泉州西街——海丝起点 闽南古韵",
+    "platform": "央视网",
+    "date": "2019-03-28",
+    "access": "打开原片页，点播正片，按播放器起点定位所列时码后暂停，按建筑锚点与本地核查图复核。",
+    "videoIds": [
+      "g12-west",
+      "g17-west2019"
+    ],
+    "frames": 10,
+    "previews": 0,
+    "streets": [
+      "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "lc-r2-osm-road-lc-0bc4a611091a815f",
+      "lc-r2-osm-road-lc-f0ae8558439630e2"
+    ],
+    "visibleStreets": [
+      "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "lc-r2-osm-road-lc-0bc4a611091a815f",
+      "lc-r2-osm-road-lc-f0ae8558439630e2"
+    ],
+    "buildings": [
+      "front:S02",
+      "front:S03",
+      "front:S05",
+      "front:S06",
+      "front:N06",
+      "lc-bld-osm-way-294973996-p01-lc",
+      "old:0"
+    ],
+    "timestamps": [
+      {
+        "id": "g12-west-230",
+        "videoId": "g12-west",
+        "time": "00:03:50",
+        "kind": "frame",
+        "note": "朝西拍摄，钟楼在路中，双石塔在右后方。钟楼两侧红瓦屋列及右侧平顶转角骑楼可辨。",
+        "proof": "tests/footage/12/frames/west-230.jpg",
+        "width": 670,
+        "height": 500
+      },
+      {
+        "id": "g12-west-201",
+        "videoId": "g12-west",
+        "time": "00:03:21",
+        "kind": "frame",
+        "note": "沿街朝西，画面右边的开元寺围墙和石塔、左侧屋列、塔下沿街入口与红旗。",
+        "proof": "tests/footage/12/frames/west-201.jpg",
+        "width": 670,
+        "height": 500
+      },
+      {
+        "id": "g12-west-191",
+        "videoId": "g12-west",
+        "time": "00:03:11",
+        "kind": "frame",
+        "note": "从西街往钟楼，右侧红砖廊柱由近到远延伸至浅色的弧角，树在左侧，钟楼之后可见对街转角。",
+        "proof": "tests/footage/12/frames/west-191.jpg",
+        "width": 670,
+        "height": 500
+      },
+      {
+        "id": "g12-west-171",
+        "videoId": "g12-west",
+        "time": "00:02:51",
+        "kind": "frame",
+        "note": "朝西眺望，画面右是钟楼及北排，蓝色窗罩后接树冠，双塔在同一街轴右侧。",
+        "proof": "tests/footage/12/frames/west-171.jpg",
+        "width": 670,
+        "height": 500
+      },
+      {
+        "id": "g12-row-229",
+        "videoId": "g12-west",
+        "time": "00:03:49",
+        "kind": "frame",
+        "note": "从东往西，左边起伏山花和弧形转角，北侧栏杆平顶转角，夹钟楼相望。",
+        "proof": "tests/footage/12/frames/row-229.jpg",
+        "width": 670,
+        "height": 500
+      },
+      {
+        "id": "g12-row-131",
+        "videoId": "g12-west",
+        "time": "00:02:11",
+        "kind": "frame",
+        "note": "机位升高，南侧连续小瓦顶接巷口，北侧露台向西接蓝色窗罩与树冠。",
+        "proof": "tests/footage/12/frames/row-131.jpg",
+        "width": 670,
+        "height": 500
+      },
+      {
+        "id": "g12-row-237",
+        "videoId": "g12-west",
+        "time": "00:03:57",
+        "kind": "frame",
+        "note": "开元寺围墙有红色字框、下段石基和瓦檐，石塔在其后，街对侧连续店铺。",
+        "proof": "tests/footage/12/frames/row-237.jpg",
+        "width": 670,
+        "height": 500
+      },
+      {
+        "id": "g12-row-241",
+        "videoId": "g12-west",
+        "time": "00:04:01",
+        "kind": "frame",
+        "note": "从西街西段向东看，左侧白尖顶红十字的教堂，沿街前方有横向斑马线和两座石塔。",
+        "proof": "tests/footage/12/frames/row-241.jpg",
+        "width": 670,
+        "height": 500
+      },
+      {
+        "id": "g12-west-242",
+        "videoId": "g12-west",
+        "time": "00:04:02",
+        "kind": "frame",
+        "note": "同一航拍镜头向东略移，近侧教堂双坡瓦面、白色小塔和沿街红瓦群，新华路横过西街。",
+        "proof": "tests/footage/12/frames/west-242.jpg",
+        "width": 670,
+        "height": 500
+      },
+      {
+        "id": "g17-west171",
+        "videoId": "g17-west2019",
+        "time": "00:02:51",
+        "kind": "frame",
+        "width": 480,
+        "height": 270,
+        "note": "右侧白色方塔与钟面，西向街轴尽头可见开元寺双塔。",
+        "proof": "tests/footage/17/west171.jpg"
+      },
+      {
+        "id": "g17-west172",
+        "videoId": "g17-west2019",
+        "time": "00:02:52",
+        "kind": "frame",
+        "width": 480,
+        "height": 270,
+        "note": "同一方塔双面近景，深色圈边与刻度、上方浅色叠檐和狭窗清晰可见。",
+        "proof": "tests/footage/17/west172.jpg"
+      }
+    ]
+  },
+  {
+    "url": "https://tv.cctv.com/2024/05/20/VIDEOUYqzM0oXkCxHOE47QH8240520.shtml",
+    "title": "[正点财经]文旅兴 消费旺 福建泉州：行走老街 穿越古今",
+    "platform": "央视网",
+    "date": "2024-05-20",
+    "access": "打开原片页，点播正片，按播放器起点定位所列时码后暂停，按建筑锚点与本地核查图复核。",
+    "videoIds": [
+      "g12-old"
+    ],
+    "frames": 6,
+    "previews": 0,
+    "streets": [
+      "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "lc-r2-osm-road-lc-32787f17011f13e6"
+    ],
+    "visibleStreets": [
+      "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "lc-r2-osm-road-lc-32787f17011f13e6"
+    ],
+    "buildings": [
+      "front:N03",
+      "front:N06",
+      "front:P01",
+      "front:E06"
+    ],
+    "timestamps": [
+      {
+        "id": "g12-old-63",
+        "videoId": "g12-old",
+        "time": "00:01:03",
+        "kind": "frame",
+        "note": "西街入口、茶空间横额、骑楼露台与岗亭同框，露台在画面左边。",
+        "proof": "tests/footage/12/frames/old-63.jpg",
+        "width": 940,
+        "height": 529
+      },
+      {
+        "id": "g12-old-69",
+        "videoId": "g12-old",
+        "time": "00:01:09",
+        "kind": "frame",
+        "note": "钟楼四柱后方的平顶岗亭，左右为两块独立屏，岗亭后有便利店色带。",
+        "proof": "tests/footage/12/frames/old-69.jpg",
+        "width": 940,
+        "height": 529
+      },
+      {
+        "id": "g12-sq-64",
+        "videoId": "g12-old",
+        "time": "00:01:04",
+        "kind": "frame",
+        "note": "街口蓝牌旁，古茗上方有红色茶空间横额；画面左，露台端头和红砖柱邻接转角浅色槽柱。",
+        "proof": "tests/footage/12/frames/sq-64.jpg",
+        "width": 940,
+        "height": 529
+      },
+      {
+        "id": "g12-sq-70",
+        "videoId": "g12-old",
+        "time": "00:01:10",
+        "kind": "frame",
+        "note": "从钟楼前高处看西北角，横额下商铺、岗亭正面和右侧路口的位置可交叉核定。",
+        "proof": "tests/footage/12/frames/sq-70.jpg",
+        "width": 940,
+        "height": 529
+      },
+      {
+        "id": "g12-sq-71",
+        "videoId": "g12-old",
+        "time": "00:01:11",
+        "kind": "frame",
+        "note": "从中山中路沿骑楼往北，钟楼居中，右侧五交化字带尽头接白色亮檐，左侧树列。",
+        "proof": "tests/footage/12/frames/sq-71.jpg",
+        "width": 940,
+        "height": 529
+      },
+      {
+        "id": "g12-sq-84",
+        "videoId": "g12-old",
+        "time": "00:01:24",
+        "kind": "frame",
+        "note": "右边双层浅色上拱骑楼起山花，远处竖题建筑在钟楼右边，左右街排均向钟楼汇合。",
+        "proof": "tests/footage/12/frames/sq-84.jpg",
+        "width": 940,
+        "height": 529
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1SJ4m1s7NL",
+    "title": "福建泉州西街钟楼 大年三十晚 从江滨北路起-新华南路-新华北路-西街钟楼",
+    "platform": "哔哩哔哩",
+    "date": "2024-02-10",
+    "access": "原播放器普通清晰度免登录正片，拖至时码后暂停。只依据建筑、道路和相邻关系，屏幕字样不计为街景证据。",
+    "videoIds": [
+      "g12-drive"
+    ],
+    "frames": 9,
+    "previews": 0,
+    "streets": [
+      "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "lc-r2-osm-road-lc-0bc4a611091a815f",
+      "lc-r2-osm-road-lc-32787f17011f13e6",
+      "lc-r2-osm-road-lc-f0ae8558439630e2",
+      "lc-r2-osm-road-lc-03f116beaa9dd44d",
+      "lc-r2-osm-road-lc-1abcd8cc44327616",
+      "lc-r2-osm-road-lc-64d1006abca7996e",
+      "lc-r2-osm-road-lc-43c5c4add9133b50",
+      "lc-r2-osm-road-lc-e8867adc66f6334d",
+      "lc-r2-osm-road-lc-6e0d90daf25ff80b",
+      "lc-r2-osm-road-lc-095fb722e79d6377"
+    ],
+    "visibleStreets": [
+      "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "lc-r2-osm-road-lc-0bc4a611091a815f",
+      "lc-r2-osm-road-lc-32787f17011f13e6",
+      "lc-r2-osm-road-lc-f0ae8558439630e2",
+      "lc-r2-osm-road-lc-03f116beaa9dd44d",
+      "lc-r2-osm-road-lc-1abcd8cc44327616",
+      "lc-r2-osm-road-lc-64d1006abca7996e",
+      "lc-r2-osm-road-lc-43c5c4add9133b50",
+      "lc-r2-osm-road-lc-e8867adc66f6334d",
+      "lc-r2-osm-road-lc-6e0d90daf25ff80b",
+      "lc-r2-osm-road-lc-095fb722e79d6377"
+    ],
+    "buildings": [
+      "front:E01",
+      "front:E02",
+      "front:E05",
+      "front:E06"
+    ],
+    "timestamps": [
+      {
+        "id": "g12-flight-44",
+        "videoId": "g12-drive",
+        "time": "00:00:44",
+        "kind": "frame",
+        "note": "沿新华路朝北，斑马线右前紧邻亮灯的仁寿塔和寺墙，横向街道是西街。",
+        "proof": "tests/footage/12/frames/flight-44.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-flight-45",
+        "videoId": "g12-drive",
+        "time": "00:00:45",
+        "kind": "frame",
+        "note": "西塔八角形基台与临街围墙，左下方能辨东西向西街和新华路相交。",
+        "proof": "tests/footage/12/frames/flight-45.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-flight-74",
+        "videoId": "g12-drive",
+        "time": "00:01:14",
+        "kind": "frame",
+        "note": "向东看钟楼口全景。左侧为一低一高的钟楼百货西翼与斜面，右侧双山花分别对应折角和南伸段。",
+        "proof": "tests/footage/12/frames/flight-74.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-flight-77",
+        "videoId": "g12-drive",
+        "time": "00:01:17",
+        "kind": "frame",
+        "note": "东街向画面上方延伸，右侧折面中央冠饰与接入中山中路方向三角山花相邻。",
+        "proof": "tests/footage/12/frames/flight-77.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-drive-70",
+        "videoId": "g12-drive",
+        "time": "00:01:10",
+        "kind": "frame",
+        "note": "钟楼东边的横向斑马线，两侧为百货转角高楼和双层廊屋，中山路从画面左向右横过钟楼。",
+        "proof": "tests/footage/12/frames/drive-70.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-drive-80",
+        "videoId": "g12-drive",
+        "time": "00:01:20",
+        "kind": "frame",
+        "note": "钟楼和东街过街斑马线在同一轴上，左下是西街露台和北侧小坡顶，右上是骑楼折面。",
+        "proof": "tests/footage/12/frames/drive-80.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-drive-40",
+        "videoId": "g12-drive",
+        "time": "00:00:40",
+        "kind": "frame",
+        "note": "朝北越过新门街横街，交叉口两边连续亮檐，远处新华路直向双塔西侧。",
+        "proof": "tests/footage/12/frames/drive-40.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-flight-37",
+        "videoId": "g12-drive",
+        "time": "00:00:37",
+        "kind": "frame",
+        "note": "新华南路朝北，前方横向金色屋檐延伸至两侧，南段路旁树带与交叉口灯带相接。",
+        "proof": "tests/footage/12/frames/flight-37.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-flight-41",
+        "videoId": "g12-drive",
+        "time": "00:00:41",
+        "kind": "frame",
+        "note": "过横街后仍沿同一条路向北，开元寺双塔在路东，两处塔光高低相错。",
+        "proof": "tests/footage/12/frames/flight-41.jpg",
+        "width": 928,
+        "height": 522
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1Ao4y137ww",
+    "title": "泉州清净寺，中国现存最古老的伊斯兰教日，86版西游记曾在此取景。",
+    "platform": "哔哩哔哩",
+    "date": "2023-05-25",
+    "access": "打开原片页，点播正片，按播放器起点定位所列时码后暂停，按建筑锚点与本地核查图复核。",
+    "videoIds": [
+      "g12-qj"
+    ],
+    "frames": 4,
+    "previews": 0,
+    "streets": [
+      "lc-r2-osm-road-lc-d08fc9fac75bcd58",
+      "lc-r2-osm-road-lc-2cb5c95cf1efb1bb"
+    ],
+    "visibleStreets": [],
+    "buildings": [
+      "lc-bld-osm-way-1309514760-p01-lc",
+      "lc-bld-osm-way-463338027-p01-lc"
+    ],
+    "timestamps": [
+      {
+        "id": "g12-mosque-4",
+        "videoId": "g12-qj",
+        "time": "00:00:04",
+        "kind": "frame",
+        "note": "正对灰绿色石砌门楼，外层尖拱后仍有内拱，平台四周为城垛状收边。",
+        "proof": "tests/footage/12/frames/mosque-4.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-mosque-6",
+        "videoId": "g12-qj",
+        "time": "00:00:06",
+        "kind": "frame",
+        "note": "门楼右侧石墙文保碑清楚写有清净寺，和前一画面右侧石框位置吻合。",
+        "proof": "tests/footage/12/frames/mosque-6.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-mosque-16",
+        "videoId": "g12-qj",
+        "time": "00:00:16",
+        "kind": "frame",
+        "note": "从奉天坛遗址一侧越过低墙看门楼上端平台与连续垛口。",
+        "proof": "tests/footage/12/frames/mosque-16.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-mosque-14",
+        "videoId": "g12-qj",
+        "time": "00:00:14",
+        "kind": "frame",
+        "note": "前坪望向新礼拜堂，浅色圆柱托起尖拱，拱上为灰绿色饰带与浅色压檐。右侧画幅有裁切。",
+        "proof": "tests/footage/12/frames/mosque-14.jpg",
+        "width": 928,
+        "height": 522
+      }
+    ]
+  },
+  {
+    "url": "https://tv.cctv.com/2016/09/28/VIDEqQhHl4xBlX8wBaUsnnmf160928.shtml",
+    "title": "《远方的家》一带一路 第20集 泉州：市井十洲人",
+    "platform": "央视网",
+    "date": "2016-09-28",
+    "access": "打开原片页，点播正片，按播放器起点定位所列时码后暂停，按建筑锚点与本地核查图复核。",
+    "videoIds": [
+      "g12-coast"
+    ],
+    "frames": 3,
+    "previews": 0,
+    "streets": [
+      "q5-c-1bc293fafcad54dc",
+      "q5-c-d8f7ee77b14d8808"
+    ],
+    "visibleStreets": [
+      "q5-c-1bc293fafcad54dc",
+      "q5-c-d8f7ee77b14d8808"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g12-coast-260",
+        "videoId": "g12-coast",
+        "time": "00:04:20",
+        "kind": "frame",
+        "note": "挂灯的泉郡富美宫街门在后，巷口紧贴红砖住宅与阳台，通道从横额下向河边延伸。",
+        "proof": "tests/footage/12/frames/coast-260.jpg",
+        "width": 670,
+        "height": 500
+      },
+      {
+        "id": "g12-coast-320",
+        "videoId": "g12-coast",
+        "time": "00:05:20",
+        "kind": "frame",
+        "note": "同一巷道回望有蓝色顶棚和柱廊，右侧台阶连接白瓷砖小楼，有近邻退台。",
+        "proof": "tests/footage/12/frames/coast-320.jpg",
+        "width": 670,
+        "height": 500
+      },
+      {
+        "id": "g12-coast-380",
+        "videoId": "g12-coast",
+        "time": "00:06:20",
+        "kind": "frame",
+        "note": "明来远驿遗址碑与石栏河沟同框，对岸红砖建筑有石基、对开木门和浅色窗框。",
+        "proof": "tests/footage/12/frames/coast-380.jpg",
+        "width": 670,
+        "height": 500
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1YXNUe8Ejk",
+    "title": "【泉州公交】泉州4路POV 泉州北附中学-四黄",
+    "platform": "哔哩哔哩",
+    "date": "2025-02-09",
+    "access": "原站默认清晰度，打开正片按分秒暂停。站名叠字只辅助排序，路段用路口形状、过街设施、沿路建筑与相邻镜头核对。",
+    "videoIds": [
+      "g12-line4"
+    ],
+    "frames": 16,
+    "previews": 0,
+    "streets": [
+      "lc-r2-osm-road-lc-85750f303ee70d76",
+      "lc-r2-osm-road-lc-095fb722e79d6377",
+      "lc-r2-osm-road-lc-9973223e872e6186",
+      "lc-r2-osm-road-lc-e24a7f2bc1d60ede",
+      "lc-r2-osm-road-lc-f8d2dad1e4899192",
+      "lc-r2-osm-road-lc-b73d345c3f9254f2",
+      "lc-r2-osm-road-lc-2dd0e32beda0a116",
+      "lc-r2-osm-road-lc-95e76cad245ae533",
+      "lc-r2-osm-road-lc-ec9f002a933afb27"
+    ],
+    "visibleStreets": [
+      "lc-r2-osm-road-lc-85750f303ee70d76",
+      "lc-r2-osm-road-lc-095fb722e79d6377",
+      "lc-r2-osm-road-lc-9973223e872e6186",
+      "lc-r2-osm-road-lc-e24a7f2bc1d60ede",
+      "lc-r2-osm-road-lc-f8d2dad1e4899192",
+      "lc-r2-osm-road-lc-b73d345c3f9254f2",
+      "lc-r2-osm-road-lc-2dd0e32beda0a116",
+      "lc-r2-osm-road-lc-95e76cad245ae533",
+      "lc-r2-osm-road-lc-ec9f002a933afb27"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g12-city4-137",
+        "videoId": "g12-line4",
+        "time": "00:02:17",
+        "kind": "frame",
+        "note": "百汇红砖商场在路右，拱形玻璃大窗正对路口，路左建筑有成排菱形窗。",
+        "proof": "tests/footage/12/frames/city4-137.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-city4-143",
+        "videoId": "g12-line4",
+        "time": "00:02:23",
+        "kind": "frame",
+        "note": "穿过百汇路口后，右边为长廊，左侧林荫与低墙，公交车向中山路行进。",
+        "proof": "tests/footage/12/frames/city4-143.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-city4-156",
+        "videoId": "g12-line4",
+        "time": "00:02:36",
+        "kind": "frame",
+        "note": "中山路以西，街口对面连续骑楼及红色路隔，街右一排浅色廊柱。",
+        "proof": "tests/footage/12/frames/city4-156.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-city4-172",
+        "videoId": "g12-line4",
+        "time": "00:02:52",
+        "kind": "frame",
+        "note": "东西向骑楼街过新华南路，路右圆角红砖楼转入新门街。",
+        "proof": "tests/footage/12/frames/city4-172.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-city4-193",
+        "videoId": "g12-line4",
+        "time": "00:03:13",
+        "kind": "frame",
+        "note": "临漳门环岛前，路牌画出分岔，右侧收在红柱廊与树行。",
+        "proof": "tests/footage/12/frames/city4-193.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-city4-205",
+        "videoId": "g12-line4",
+        "time": "00:03:25",
+        "kind": "frame",
+        "note": "临漳门环岛转出，前方城门一侧有门洞和垛口，左侧蓝色导向板。",
+        "proof": "tests/footage/12/frames/city4-205.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-city4-211",
+        "videoId": "g12-line4",
+        "time": "00:03:31",
+        "kind": "frame",
+        "note": "过城门后沿临水绿地行驶，路中白栏杆，前方高楼逐渐接近。",
+        "proof": "tests/footage/12/frames/city4-211.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-city4-217",
+        "videoId": "g12-line4",
+        "time": "00:03:37",
+        "kind": "frame",
+        "note": "出城方向，白色斜拱与密排横索在右，前方江滨南路横跨。",
+        "proof": "tests/footage/12/frames/city4-217.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-city4-219",
+        "videoId": "g12-line4",
+        "time": "00:03:39",
+        "kind": "frame",
+        "note": "驶离白拱进入橙色梁底下方，右边是护栏与桥头高楼。",
+        "proof": "tests/footage/12/frames/city4-219.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-city4-223",
+        "videoId": "g12-line4",
+        "time": "00:03:43",
+        "kind": "frame",
+        "note": "过江后第一个大十字路口，左手商场，右侧高层住宅裙房和向右道路。",
+        "proof": "tests/footage/12/frames/city4-223.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-west4-295",
+        "videoId": "g12-line4",
+        "time": "00:04:55",
+        "kind": "frame",
+        "note": "过浮桥街向西，车道前方有蓝色导向牌、路中树阵，左侧住宅高层。",
+        "proof": "tests/footage/12/frames/west4-295.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-west4-304",
+        "videoId": "g12-line4",
+        "time": "00:05:04",
+        "kind": "frame",
+        "note": "一侧为成排高层，右侧有分隔带和站棚，前方跨线桥及方向牌。",
+        "proof": "tests/footage/12/frames/west4-304.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-west4-317",
+        "videoId": "g12-line4",
+        "time": "00:05:17",
+        "kind": "frame",
+        "note": "过跨线桥后，主路与支道以灌丛分隔，蓝色围栏及工地在右。",
+        "proof": "tests/footage/12/frames/west4-317.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-west4-325",
+        "videoId": "g12-line4",
+        "time": "00:05:25",
+        "kind": "frame",
+        "note": "西行遇信号灯十字路口，右前低楼与围墙，高层住宅变成成排沿街小楼。",
+        "proof": "tests/footage/12/frames/west4-325.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-west4-327",
+        "videoId": "g12-line4",
+        "time": "00:05:27",
+        "kind": "frame",
+        "note": "十字口以西，树行和围墙后露出浅绿入口，沿原主路向前。",
+        "proof": "tests/footage/12/frames/west4-327.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line4-310",
+        "videoId": "g12-line4",
+        "time": "00:05:10",
+        "kind": "frame",
+        "note": "横跨道路的高架下有绿灯和分隔路侧，右侧棕榈与隔离带连续。",
+        "proof": "tests/footage/12/frames/line4-310.jpg",
+        "width": 928,
+        "height": 522
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV18PCAzJESE",
+    "title": "【POV-40】泉州公交24路 (客运中心站-市中医院首末站) 全程前方展望",
+    "platform": "哔哩哔哩",
+    "date": "2026-12-26",
+    "access": "原站默认清晰度，打开正片按分秒暂停。站名叠字只辅助排序，路段用路口形状、过街设施、沿路建筑与相邻镜头核对。",
+    "videoIds": [
+      "g12-line24"
+    ],
+    "frames": 23,
+    "previews": 0,
+    "streets": [
+      "lc-r2-osm-road-lc-85750f303ee70d76",
+      "lc-r2-osm-road-lc-095fb722e79d6377",
+      "lc-r2-osm-road-lc-9973223e872e6186",
+      "lc-r2-osm-road-lc-e24a7f2bc1d60ede",
+      "lc-r2-osm-road-lc-f8d2dad1e4899192",
+      "lc-r2-osm-road-lc-b73d345c3f9254f2",
+      "lc-r2-osm-road-lc-2dd0e32beda0a116",
+      "lc-r2-osm-road-lc-913baf9f2aac8fd8",
+      "lc-r2-osm-road-lc-178651e422ccddbf",
+      "lc-r2-osm-road-lc-5cf85a8dd187cc67",
+      "lc-r2-osm-road-lc-45cdb20cc2d5c7d6"
+    ],
+    "visibleStreets": [
+      "lc-r2-osm-road-lc-85750f303ee70d76",
+      "lc-r2-osm-road-lc-095fb722e79d6377",
+      "lc-r2-osm-road-lc-9973223e872e6186",
+      "lc-r2-osm-road-lc-e24a7f2bc1d60ede",
+      "lc-r2-osm-road-lc-f8d2dad1e4899192",
+      "lc-r2-osm-road-lc-b73d345c3f9254f2",
+      "lc-r2-osm-road-lc-2dd0e32beda0a116",
+      "lc-r2-osm-road-lc-913baf9f2aac8fd8",
+      "lc-r2-osm-road-lc-178651e422ccddbf",
+      "lc-r2-osm-road-lc-5cf85a8dd187cc67",
+      "lc-r2-osm-road-lc-45cdb20cc2d5c7d6"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g12-line24-200",
+        "videoId": "g12-line24",
+        "time": "00:03:20",
+        "kind": "frame",
+        "note": "同一百汇路口，西行斑马线正前，玻璃横拱、红墙和对面菱窗辨认清楚。",
+        "proof": "tests/footage/12/frames/line24-200.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line24-235",
+        "videoId": "g12-line24",
+        "time": "00:03:55",
+        "kind": "frame",
+        "note": "从新门街东段向西，右侧骑楼成列，尽端为新华南路圆弧角楼。",
+        "proof": "tests/footage/12/frames/line24-235.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line24-265",
+        "videoId": "g12-line24",
+        "time": "00:04:25",
+        "kind": "frame",
+        "note": "蔬菜公司站附近的橙色弧角门面、道路对面红砖楼，环岛在前方。",
+        "proof": "tests/footage/12/frames/line24-265.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line24-295",
+        "videoId": "g12-line24",
+        "time": "00:04:55",
+        "kind": "frame",
+        "note": "桥南十字口，左前玻璃商场与纵向高楼，路口左转进入兴贤路。",
+        "proof": "tests/footage/12/frames/line24-295.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line24-310",
+        "videoId": "g12-line24",
+        "time": "00:05:10",
+        "kind": "frame",
+        "note": "左转后的浮桥站，右边独立候车棚，前方树荫和中央隔离栏。",
+        "proof": "tests/footage/12/frames/line24-310.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line24-340",
+        "videoId": "g12-line24",
+        "time": "00:05:40",
+        "kind": "frame",
+        "note": "建材市场一侧，右边站杆、纵列树木和沿街门面，左侧低层连续店屋。",
+        "proof": "tests/footage/12/frames/line24-340.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line24-370",
+        "videoId": "g12-line24",
+        "time": "00:06:10",
+        "kind": "frame",
+        "note": "转西后见中间绿篱、右侧站棚和前方高层群，路在楼群前转弯。",
+        "proof": "tests/footage/12/frames/line24-370.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line24-400",
+        "videoId": "g12-line24",
+        "time": "00:06:40",
+        "kind": "frame",
+        "note": "过大型灯控路口，左侧中央绿带，右临连续站棚和树阵。",
+        "proof": "tests/footage/12/frames/line24-400.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line24-420",
+        "videoId": "g12-line24",
+        "time": "00:07:00",
+        "kind": "frame",
+        "note": "南环路到池峰路，曲线高架斜跨，右转车道对面是高楼和红白色加油棚。",
+        "proof": "tests/footage/12/frames/line24-420.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line24-430",
+        "videoId": "g12-line24",
+        "time": "00:07:10",
+        "kind": "frame",
+        "note": "右转过古店，林荫中前方待转弯，右侧树后接市中医院首末站。",
+        "proof": "tests/footage/12/frames/line24-430.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-south24-284",
+        "videoId": "g12-line24",
+        "time": "00:04:44",
+        "kind": "frame",
+        "note": "临漳门西侧出城，过右侧站台后上桥，左前双联高层，右侧为绿地。",
+        "proof": "tests/footage/12/frames/south24-284.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-south24-289",
+        "videoId": "g12-line24",
+        "time": "00:04:49",
+        "kind": "frame",
+        "note": "从桥面看两侧成对白拱和横杆，拱外是分隔的迎面车道。",
+        "proof": "tests/footage/12/frames/south24-289.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-south24-292",
+        "videoId": "g12-line24",
+        "time": "00:04:52",
+        "kind": "frame",
+        "note": "刚驶出桥，镜头在高架下，路左一排低商店，前方是信号灯。",
+        "proof": "tests/footage/12/frames/south24-292.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-south24-301",
+        "videoId": "g12-line24",
+        "time": "00:05:01",
+        "kind": "frame",
+        "note": "笋江路桥头路口，斑马线前左转车道，两侧高层和蓝灰色商业裙房。",
+        "proof": "tests/footage/12/frames/south24-301.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-south24-308",
+        "videoId": "g12-line24",
+        "time": "00:05:08",
+        "kind": "frame",
+        "note": "向左转弯完毕，进入较窄的树列商业街，中央白色隔离栏和招牌相接。",
+        "proof": "tests/footage/12/frames/south24-308.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-south24-360",
+        "videoId": "g12-line24",
+        "time": "00:06:00",
+        "kind": "frame",
+        "note": "经过浦口后到丁字口，前面为大路隔离带和成排树木，右转进入南环路。",
+        "proof": "tests/footage/12/frames/south24-360.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-south24-366",
+        "videoId": "g12-line24",
+        "time": "00:06:06",
+        "kind": "frame",
+        "note": "南环路西向，近处白色隔离栏，前方蓝色道路牌、中央树带和低矮街屋。",
+        "proof": "tests/footage/12/frames/south24-366.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-south24-380",
+        "videoId": "g12-line24",
+        "time": "00:06:20",
+        "kind": "frame",
+        "note": "中央绿带开口近侧，右手直行导向牌，前方红顶与浅色街屋交替。",
+        "proof": "tests/footage/12/frames/south24-380.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-south24-396",
+        "videoId": "g12-line24",
+        "time": "00:06:36",
+        "kind": "frame",
+        "note": "大路口两侧开阔，左前红砖楼端面弧窗，右前平窗红砖楼，交叉街与中央绿带中断。",
+        "proof": "tests/footage/12/frames/south24-396.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-south24-408",
+        "videoId": "g12-line24",
+        "time": "00:06:48",
+        "kind": "frame",
+        "note": "过樟崎到洋仕，右侧黄墙店面和红色挂旗，向前能看到高架起弯。",
+        "proof": "tests/footage/12/frames/south24-408.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-south24-412",
+        "videoId": "g12-line24",
+        "time": "00:06:52",
+        "kind": "frame",
+        "note": "路面可见池峰方向字样，高架横过前方，右侧设有专用右转车道。",
+        "proof": "tests/footage/12/frames/south24-412.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-south24-425",
+        "videoId": "g12-line24",
+        "time": "00:07:05",
+        "kind": "frame",
+        "note": "右转池峰路，油站转至左手，林荫和中央隔离带向前伸展。",
+        "proof": "tests/footage/12/frames/south24-425.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-south24-432",
+        "videoId": "g12-line24",
+        "time": "00:07:12",
+        "kind": "frame",
+        "note": "前方低矮站房接树阵，车从池峰路转进首末站。",
+        "proof": "tests/footage/12/frames/south24-432.jpg",
+        "width": 928,
+        "height": 522
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1Rm4y1e7GA",
+    "title": "【生日作】【改线纪念】泉州公交40路（新塘·尚好家园→客运中心站）第一视角展望",
+    "platform": "哔哩哔哩",
+    "date": "2023-06-24",
+    "access": "原站默认清晰度，打开正片按分秒暂停。站名叠字只辅助排序，路段用路口形状、过街设施、沿路建筑与相邻镜头核对。",
+    "videoIds": [
+      "g12-line40"
+    ],
+    "frames": 30,
+    "previews": 0,
+    "streets": [
+      "lc-r2-osm-road-lc-095fb722e79d6377",
+      "lc-r2-osm-road-lc-95e76cad245ae533",
+      "lc-r2-osm-road-lc-3bcf7b21c81dd577",
+      "lc-r2-osm-road-lc-64e9c5d7751246e5",
+      "lc-r2-osm-road-lc-5a824a41e83ffba2",
+      "lc-r2-osm-road-lc-a30ad8b33f682bf0",
+      "lc-r2-osm-road-lc-09c531060f3f21eb",
+      "lc-r2-osm-road-lc-2251804b023df507",
+      "lc-r2-osm-road-lc-264ba16c88a9ad07",
+      "lc-r2-osm-road-lc-6f129af568fb4461",
+      "lc-r2-osm-road-lc-f0bf5f71c73db16c",
+      "lc-r2-osm-road-lc-8bb5bf133b6bdedd"
+    ],
+    "visibleStreets": [
+      "lc-r2-osm-road-lc-095fb722e79d6377",
+      "lc-r2-osm-road-lc-95e76cad245ae533",
+      "lc-r2-osm-road-lc-3bcf7b21c81dd577",
+      "lc-r2-osm-road-lc-64e9c5d7751246e5",
+      "lc-r2-osm-road-lc-5a824a41e83ffba2",
+      "lc-r2-osm-road-lc-a30ad8b33f682bf0",
+      "lc-r2-osm-road-lc-09c531060f3f21eb",
+      "lc-r2-osm-road-lc-2251804b023df507",
+      "lc-r2-osm-road-lc-264ba16c88a9ad07",
+      "lc-r2-osm-road-lc-6f129af568fb4461",
+      "lc-r2-osm-road-lc-f0bf5f71c73db16c"
+    ],
+    "buildings": [
+      "lc-bld-osm-way-1553601480-p01-lc"
+    ],
+    "timestamps": [
+      {
+        "id": "g12-line40-110",
+        "videoId": "g12-line40",
+        "time": "00:01:50",
+        "kind": "frame",
+        "note": "向东前方低矮厂房街与大型金褐色转角楼相接，右侧有右转分隔带。",
+        "proof": "tests/footage/12/frames/line40-110.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line40-170",
+        "videoId": "g12-line40",
+        "time": "00:02:50",
+        "kind": "frame",
+        "note": "北行桥前路面，两侧连续首层商铺，前方江滨南路高架。",
+        "proof": "tests/footage/12/frames/line40-170.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line40-180",
+        "videoId": "g12-line40",
+        "time": "00:03:00",
+        "kind": "frame",
+        "note": "下桥后通往临漳门方向，右边林带，路中白护栏，前方逐渐出现转盘。",
+        "proof": "tests/footage/12/frames/line40-180.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line40-230",
+        "videoId": "g12-line40",
+        "time": "00:03:50",
+        "kind": "frame",
+        "note": "在新门街与濠沟墘的街口，左侧蓝色转角门头，街对面骑楼带红顶和弧形转角。",
+        "proof": "tests/footage/12/frames/line40-230.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line40-240",
+        "videoId": "g12-line40",
+        "time": "00:04:00",
+        "kind": "frame",
+        "note": "两侧檐廊之间的庄府巷，右前带圆顶的折角楼，前方斑马线过中山中路。",
+        "proof": "tests/footage/12/frames/line40-240.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-line40-270",
+        "videoId": "g12-line40",
+        "time": "00:04:30",
+        "kind": "frame",
+        "note": "将到温陵路的斑马线，交叉口左角为黄色弧形楼，右为多层商业体，前方延入丰泽街。",
+        "proof": "tests/footage/12/frames/line40-270.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-109",
+        "videoId": "g12-line40",
+        "time": "00:01:49",
+        "kind": "frame",
+        "note": "转出后进入江南大街东端，两侧隔离栏和低层建筑，前方为金鲤大道与池峰路交叉口。",
+        "proof": "tests/footage/12/frames/east40-109.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-111",
+        "videoId": "g12-line40",
+        "time": "00:01:51",
+        "kind": "frame",
+        "note": "正对横向斑马线，右为高出相邻低楼的金色转角，往东继续到培新机械厂。",
+        "proof": "tests/footage/12/frames/east40-111.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-167",
+        "videoId": "g12-line40",
+        "time": "00:02:47",
+        "kind": "frame",
+        "note": "左转后从商场与红色横招之间进入桥头，远处的江滨南路横跨车道。",
+        "proof": "tests/footage/12/frames/east40-167.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-173",
+        "videoId": "g12-line40",
+        "time": "00:02:53",
+        "kind": "frame",
+        "note": "从桥南一侧北行，两侧白色桥拱，前方河对岸是绿地而非高楼。",
+        "proof": "tests/footage/12/frames/east40-173.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-175",
+        "videoId": "g12-line40",
+        "time": "00:02:55",
+        "kind": "frame",
+        "note": "行至斜拱另一端，右边林带和桥面分隔栏，左边同桥反向车道。",
+        "proof": "tests/footage/12/frames/east40-175.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-178",
+        "videoId": "g12-line40",
+        "time": "00:02:58",
+        "kind": "frame",
+        "note": "由笋江桥下到三千坛站，右边为站棚，前方通往转盘。",
+        "proof": "tests/footage/12/frames/east40-178.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-182",
+        "videoId": "g12-line40",
+        "time": "00:03:02",
+        "kind": "frame",
+        "note": "近临漳门的环岛提示牌，双向车道分隔，右侧连续树行。",
+        "proof": "tests/footage/12/frames/east40-182.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-195",
+        "videoId": "g12-line40",
+        "time": "00:03:15",
+        "kind": "frame",
+        "note": "由转盘转入新门街，街口浅色方柱立在砖楼下，右侧蓝色小店招。",
+        "proof": "tests/footage/12/frames/east40-195.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-198",
+        "videoId": "g12-line40",
+        "time": "00:03:18",
+        "kind": "frame",
+        "note": "从环岛一侧朝东，右手是红檐候车亭和底商，街道两侧树冠连成一线。",
+        "proof": "tests/footage/12/frames/east40-198.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-215",
+        "videoId": "g12-line40",
+        "time": "00:03:35",
+        "kind": "frame",
+        "note": "街口两边均为红砖廊楼，横街设灯控与斑马线，东北角红楼与夜间航拍可对照。",
+        "proof": "tests/footage/12/frames/east40-215.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-232",
+        "videoId": "g12-line40",
+        "time": "00:03:52",
+        "kind": "frame",
+        "note": "左转后进入短直街段，右侧红底横招与前面明亮高楼在同边，左侧低斜屋面。",
+        "proof": "tests/footage/12/frames/east40-232.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-234",
+        "videoId": "g12-line40",
+        "time": "00:03:54",
+        "kind": "frame",
+        "note": "由新门街往北，右侧转角弧廊，左侧低楼，前方树下路边停车，随后右转。",
+        "proof": "tests/footage/12/frames/east40-234.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-236",
+        "videoId": "g12-line40",
+        "time": "00:03:56",
+        "kind": "frame",
+        "note": "转弯后左边有矮墙和红顶小屋，右侧连续浅色多层檐廊直向中山路。",
+        "proof": "tests/footage/12/frames/east40-236.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-239",
+        "videoId": "g12-line40",
+        "time": "00:03:59",
+        "kind": "frame",
+        "note": "圆顶街角楼正对右侧，左边树荫和街边退让形成的开敞处。",
+        "proof": "tests/footage/12/frames/east40-239.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-241",
+        "videoId": "g12-line40",
+        "time": "00:04:01",
+        "kind": "frame",
+        "note": "驶过斑马线，圆顶角楼下为红色横匾，街对面浅色弧廊，继续进入打锡街。",
+        "proof": "tests/footage/12/frames/east40-241.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-244",
+        "videoId": "g12-line40",
+        "time": "00:04:04",
+        "kind": "frame",
+        "note": "过中山路向东，路面两侧均为骑楼，左侧浅色方柱，右侧窄檐。",
+        "proof": "tests/footage/12/frames/east40-244.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-255",
+        "videoId": "g12-line40",
+        "time": "00:04:15",
+        "kind": "frame",
+        "note": "打锡街东口，右侧绿栏收头、灯控与路旁树丛，左侧浅色转角。",
+        "proof": "tests/footage/12/frames/east40-255.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-258",
+        "videoId": "g12-line40",
+        "time": "00:04:18",
+        "kind": "frame",
+        "note": "向东越过街口进入有中央双黄线的九一路，右侧停车带外为绿篱栏杆。",
+        "proof": "tests/footage/12/frames/east40-258.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-262",
+        "videoId": "g12-line40",
+        "time": "00:04:22",
+        "kind": "frame",
+        "note": "商业街边有蓝色商铺、右边店面及限速牌，沿路中双黄线通往温陵路。",
+        "proof": "tests/footage/12/frames/east40-262.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-268",
+        "videoId": "g12-line40",
+        "time": "00:04:28",
+        "kind": "frame",
+        "note": "路中导向箭头和蓝色路牌在温陵路口前，右侧蓝招和浅色长楼。",
+        "proof": "tests/footage/12/frames/east40-268.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-east40-273",
+        "videoId": "g12-line40",
+        "time": "00:04:33",
+        "kind": "frame",
+        "note": "已越灯控十字口，浅色高层和街边底商夹着直路，两侧有公交车和慢行车。",
+        "proof": "tests/footage/12/frames/east40-273.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-shops-255.4",
+        "videoId": "g12-line40",
+        "time": "00:04:15.400",
+        "kind": "frame",
+        "note": "打锡街到九一路转接路口。斑马线正对，左前浅色低檐和后方高墙，右前蓝白岗亭与树下红屏。",
+        "proof": "tests/footage/12/frames/shops-255.4.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-shops-256.3",
+        "videoId": "g12-line40",
+        "time": "00:04:16.300",
+        "kind": "frame",
+        "note": "已到路口中部，左侧楼沿街角展开，浅底挑檐有暗红色窄线，入口一排方柱，后接浅色墙面。",
+        "proof": "tests/footage/12/frames/shops-256.3.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-shops-257",
+        "videoId": "g12-line40",
+        "time": "00:04:17",
+        "kind": "frame",
+        "note": "再向前行，红色檐口的浅色店面在最左，与后方绿色横招相接。",
+        "proof": "tests/footage/12/frames/shops-257.jpg",
+        "width": 928,
+        "height": 522
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1jS4y1S79Q",
+    "title": "【POV-4】泉州公交41路(泉州体校→田洋村）POV展望",
+    "platform": "哔哩哔哩",
+    "date": "2022-03-07",
+    "access": "原站默认清晰度，打开正片按分秒暂停。站名叠字只辅助排序，路段用路口形状、过街设施、沿路建筑与相邻镜头核对。",
+    "videoIds": [
+      "g12-line41"
+    ],
+    "frames": 29,
+    "previews": 0,
+    "streets": [
+      "lc-r2-osm-road-lc-03f116beaa9dd44d",
+      "lc-r2-osm-road-lc-1abcd8cc44327616",
+      "lc-r2-osm-road-lc-5cf85a8dd187cc67",
+      "lc-r2-osm-road-lc-54a2e51d4efe6a0a",
+      "lc-r2-osm-road-lc-248fbe4dffadd043",
+      "lc-r2-osm-road-lc-b6690f0c8df1a1b6",
+      "lc-r2-osm-road-lc-7062607dfa21b383",
+      "lc-r2-osm-road-lc-ecdd7c08fc92b9fa",
+      "lc-r2-osm-road-lc-10794e8162edfc28"
+    ],
+    "visibleStreets": [
+      "lc-r2-osm-road-lc-03f116beaa9dd44d",
+      "lc-r2-osm-road-lc-1abcd8cc44327616",
+      "lc-r2-osm-road-lc-5cf85a8dd187cc67",
+      "lc-r2-osm-road-lc-54a2e51d4efe6a0a",
+      "lc-r2-osm-road-lc-248fbe4dffadd043",
+      "lc-r2-osm-road-lc-b6690f0c8df1a1b6",
+      "lc-r2-osm-road-lc-7062607dfa21b383",
+      "lc-r2-osm-road-lc-ecdd7c08fc92b9fa",
+      "lc-r2-osm-road-lc-10794e8162edfc28"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g12-park41-151",
+        "videoId": "g12-line41",
+        "time": "00:02:31",
+        "kind": "frame",
+        "note": "在红砖楼交叉口转北后，路面双黄线，右边低矮建筑与停靠的车。",
+        "proof": "tests/footage/12/frames/park41-151.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-155",
+        "videoId": "g12-line41",
+        "time": "00:02:35",
+        "kind": "frame",
+        "note": "向北经过省五建一侧，双黄线夹在树列下，两旁为低檐店面。",
+        "proof": "tests/footage/12/frames/park41-155.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-171",
+        "videoId": "g12-line41",
+        "time": "00:02:51",
+        "kind": "frame",
+        "note": "在西街横向路口处，信号灯与树行缺口，右侧红招前转入寺西侧树带。",
+        "proof": "tests/footage/12/frames/park41-171.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-179",
+        "videoId": "g12-line41",
+        "time": "00:02:59",
+        "kind": "frame",
+        "note": "过横向街口后沿右侧红墙、树阵向北，前方直行近校门一带。",
+        "proof": "tests/footage/12/frames/park41-179.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-182",
+        "videoId": "g12-line41",
+        "time": "00:03:02",
+        "kind": "frame",
+        "note": "右手长红墙与连续树阵，下有停放的车，左边车排连续。",
+        "proof": "tests/footage/12/frames/park41-182.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-188",
+        "videoId": "g12-line41",
+        "time": "00:03:08",
+        "kind": "frame",
+        "note": "培元中学一带街道收窄，越过路口往城西路，右侧树篱延伸。",
+        "proof": "tests/footage/12/frames/park41-188.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-191",
+        "videoId": "g12-line41",
+        "time": "00:03:11",
+        "kind": "frame",
+        "note": "前方横向分隔道路，路口外侧是浅色多层圆弧阳台，右边成片树冠。",
+        "proof": "tests/footage/12/frames/park41-191.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-194",
+        "videoId": "g12-line41",
+        "time": "00:03:14",
+        "kind": "frame",
+        "note": "抵达大十字路口，沿横向斑马线向左进入城西路，前见圆角长楼和分隔车道。",
+        "proof": "tests/footage/12/frames/park41-194.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-217",
+        "videoId": "g12-line41",
+        "time": "00:03:37",
+        "kind": "frame",
+        "note": "龙头山附近向临漳门方向，分隔带右侧为蓝色的环岛预告牌，斜向进入转盘。",
+        "proof": "tests/footage/12/frames/park41-217.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-220",
+        "videoId": "g12-line41",
+        "time": "00:03:40",
+        "kind": "frame",
+        "note": "右侧绿化分隔带收进大转盘，左前车辆沿转盘汇入，随后往笋江桥。",
+        "proof": "tests/footage/12/frames/park41-220.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-278",
+        "videoId": "g12-line41",
+        "time": "00:04:38",
+        "kind": "frame",
+        "note": "在兴贤路右转入窄街前，路口树列打开，斑马线及右侧转角楼前有停靠车辆。",
+        "proof": "tests/footage/12/frames/park41-278.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-282",
+        "videoId": "g12-line41",
+        "time": "00:04:42",
+        "kind": "frame",
+        "note": "右转后街口首排红色横招，左边一列低楼，车道缩窄，无中央绿化带。",
+        "proof": "tests/footage/12/frames/park41-282.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-285",
+        "videoId": "g12-line41",
+        "time": "00:04:45",
+        "kind": "frame",
+        "note": "驶过连续底商，前方一条横向道路将街角楼分开，右侧多层浅色楼有暗色竖招。",
+        "proof": "tests/footage/12/frames/park41-285.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-288",
+        "videoId": "g12-line41",
+        "time": "00:04:48",
+        "kind": "frame",
+        "note": "十字口的对面转角见大块绿色横招和红色包边，车辆在此转向。",
+        "proof": "tests/footage/12/frames/park41-288.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-293",
+        "videoId": "g12-line41",
+        "time": "00:04:53",
+        "kind": "frame",
+        "note": "沿一侧车排向前，两边成片树荫，楼体退在树后，沿路往西北。",
+        "proof": "tests/footage/12/frames/park41-293.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-301",
+        "videoId": "g12-line41",
+        "time": "00:05:01",
+        "kind": "frame",
+        "note": "前方浅色横楼旁道路拐弯，右侧浓荫，左侧一排车和底商。",
+        "proof": "tests/footage/12/frames/park41-301.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-304",
+        "videoId": "g12-line41",
+        "time": "00:05:04",
+        "kind": "frame",
+        "note": "道路弯曲处近红色店面，两侧低楼和树行，随后从窄道穿出至主干道。",
+        "proof": "tests/footage/12/frames/park41-304.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-313",
+        "videoId": "g12-line41",
+        "time": "00:05:13",
+        "kind": "frame",
+        "note": "进入南环路后路中有树带和隔离设施，右侧沿街仓铺前有停放车辆。",
+        "proof": "tests/footage/12/frames/park41-313.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-319",
+        "videoId": "g12-line41",
+        "time": "00:05:19",
+        "kind": "frame",
+        "note": "过洋仕村口，中央树带延续，远处见横街路牌。",
+        "proof": "tests/footage/12/frames/park41-319.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-322",
+        "videoId": "g12-line41",
+        "time": "00:05:22",
+        "kind": "frame",
+        "note": "将到池峰路口，路中绿化在交叉口前收窄，左前见站棚，右边有浅色高楼。",
+        "proof": "tests/footage/12/frames/park41-322.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-326",
+        "videoId": "g12-line41",
+        "time": "00:05:26",
+        "kind": "frame",
+        "note": "从十字口往西，右侧油站旁主辅分隔重新出现，前方沿直线经过厂房区。",
+        "proof": "tests/footage/12/frames/park41-326.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-332",
+        "videoId": "g12-line41",
+        "time": "00:05:32",
+        "kind": "frame",
+        "note": "临近经贸学院，连续浅色商业楼在道路左侧，中央树带中间有开口。",
+        "proof": "tests/footage/12/frames/park41-332.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-336",
+        "videoId": "g12-line41",
+        "time": "00:05:36",
+        "kind": "frame",
+        "note": "灰白色过街天桥横过双向车道，近侧为低檐店面，前方右侧公交停靠。",
+        "proof": "tests/footage/12/frames/park41-336.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-338",
+        "videoId": "g12-line41",
+        "time": "00:05:38",
+        "kind": "frame",
+        "note": "出天桥后右边临泉州经贸学院的站台，有公交停靠，左侧商业楼，路中树带连续。",
+        "proof": "tests/footage/12/frames/park41-338.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-348",
+        "videoId": "g12-line41",
+        "time": "00:05:48",
+        "kind": "frame",
+        "note": "赤土村口，路中为矮色护栏，左侧有一排连续浅墙底商，右树与街口相接。",
+        "proof": "tests/footage/12/frames/park41-348.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-352",
+        "videoId": "g12-line41",
+        "time": "00:05:52",
+        "kind": "frame",
+        "note": "车行至灯控路口前，右侧绿玻璃弧形转角楼，左侧白色长楼，路中白护栏。",
+        "proof": "tests/footage/12/frames/park41-352.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-357",
+        "videoId": "g12-line41",
+        "time": "00:05:57",
+        "kind": "frame",
+        "note": "路口以后分隔带重新变成树列，车道笔直向前，左前山脊可见。",
+        "proof": "tests/footage/12/frames/park41-357.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-362",
+        "videoId": "g12-line41",
+        "time": "00:06:02",
+        "kind": "frame",
+        "note": "驶进右侧教育基地公交港湾，路面标有公交字样和斜线区，前方为蓝色路牌和浅色高楼。",
+        "proof": "tests/footage/12/frames/park41-362.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-park41-364",
+        "videoId": "g12-line41",
+        "time": "00:06:04",
+        "kind": "frame",
+        "note": "出港湾后路口信号灯、圆弧面高楼与绿带开口相接，仍沿主路行驶。",
+        "proof": "tests/footage/12/frames/park41-364.jpg",
+        "width": 928,
+        "height": 522
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1tJipBvEXy",
+    "title": "泉州古城花巷里的南洋楼“傅宅”",
+    "platform": "哔哩哔哩",
+    "date": "2026-01-05",
+    "access": "打开原片页，点播正片，按播放器起点定位所列时码后暂停，按建筑锚点与本地核查图复核。",
+    "videoIds": [
+      "g12-fu"
+    ],
+    "frames": 5,
+    "previews": 0,
+    "streets": [
+      "lc-r2-osm-road-lc-d51697a96e321f93",
+      "lc-r2-osm-road-lc-8739e70d22bb3f29"
+    ],
+    "visibleStreets": [
+      "lc-r2-osm-road-lc-8739e70d22bb3f29"
+    ],
+    "buildings": [
+      "lc-bld-osm-way-1315123275-p01-lc"
+    ],
+    "timestamps": [
+      {
+        "id": "g12-fu-2",
+        "videoId": "g12-fu",
+        "time": "00:00:02",
+        "kind": "frame",
+        "note": "石板前坪北端球形石墩护栏，隔窄路相对的是翘脊红瓦排屋，东北角可见巷口。",
+        "proof": "tests/footage/12/frames/fu-2.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-fu-5",
+        "videoId": "g12-fu",
+        "time": "00:00:05",
+        "kind": "frame",
+        "note": "转身面对弧形台阶，两层白柱托起弧廊，红砖面上外侧有一对绿窗与拱形窗楣。",
+        "proof": "tests/footage/12/frames/fu-5.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-fu-8",
+        "videoId": "g12-fu",
+        "time": "00:00:08",
+        "kind": "frame",
+        "note": "沿左手台阶走近，首层入口左右为绿百叶，角柱上方可见二层外侧的浅色窗楣。",
+        "proof": "tests/footage/12/frames/fu-8.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-fu-35",
+        "videoId": "g12-fu",
+        "time": "00:00:35",
+        "kind": "frame",
+        "note": "穿堂后回看另一面，二层为直线阳台与花瓶栏，正面上方有凸起的山花。",
+        "proof": "tests/footage/12/frames/fu-35.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-fu-89",
+        "videoId": "g12-fu",
+        "time": "00:01:29",
+        "kind": "frame",
+        "note": "从楼上向前坪俯看，圆弧阳台影子落在石坪，隔横向街面是红瓦商铺和路边一排球墩。",
+        "proof": "tests/footage/12/frames/fu-89.jpg",
+        "width": 928,
+        "height": 522
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV14s421w71i",
+    "title": "【步行泉州】泉州八景之一“清真夕照” - 清净寺，古代阿拉伯人在泉州的精神家园 - 2024.03",
+    "platform": "哔哩哔哩",
+    "date": "2024-05-21",
+    "access": "打开原片页，点播正片，按播放器起点定位所列时码后暂停，按建筑锚点与本地核查图复核。",
+    "videoIds": [
+      "g12-qwalk"
+    ],
+    "frames": 13,
+    "previews": 0,
+    "streets": [
+      "lc-r2-osm-road-lc-d08fc9fac75bcd58",
+      "lc-r2-osm-road-lc-2cb5c95cf1efb1bb",
+      "lc-r2-osm-road-lc-3f192653b276c5f4"
+    ],
+    "visibleStreets": [
+      "lc-r2-osm-road-lc-d08fc9fac75bcd58"
+    ],
+    "buildings": [
+      "lc-bld-osm-way-463338027-p01-lc",
+      "lc-bld-osm-way-1309514759-p01-lc"
+    ],
+    "timestamps": [
+      {
+        "id": "g12-qhall-165",
+        "videoId": "g12-qwalk",
+        "time": "00:02:45",
+        "kind": "frame",
+        "note": "沿门楼东侧院落看向新礼拜堂侧面，双拱两旁各有两扇绿窗，屋面上方露出浅色圆顶。",
+        "proof": "tests/footage/12/frames/qhall-165.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-qhall-205",
+        "videoId": "g12-qwalk",
+        "time": "00:03:25",
+        "kind": "frame",
+        "note": "转过双绿窗一角，左为侧墙，正面圆柱尖拱廊顶两角有小尖塔，右后方是红砖山墙。",
+        "proof": "tests/footage/12/frames/qhall-205.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-qhall-210",
+        "videoId": "g12-qwalk",
+        "time": "00:03:30",
+        "kind": "frame",
+        "note": "正对前坪台阶的五道尖拱由圆柱承托，灰色装饰带上方为水平檐线，右后方仍有红砖墙。",
+        "proof": "tests/footage/12/frames/qhall-210.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-qhall-215",
+        "videoId": "g12-qwalk",
+        "time": "00:03:35",
+        "kind": "frame",
+        "note": "走近后左侧拱洞放大，五拱与内壁之间有明显阴影，台阶上为开敞柱廊。",
+        "proof": "tests/footage/12/frames/qhall-215.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-qhall-585",
+        "videoId": "g12-qwalk",
+        "time": "00:09:45",
+        "kind": "frame",
+        "note": "从白墙进入院落，左边是奉天坛石墙，前方红瓦檐与木扇正对铺地中轴，右边为树丛。",
+        "proof": "tests/footage/12/frames/qhall-585.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-qhall-595",
+        "videoId": "g12-qwalk",
+        "time": "00:09:55",
+        "kind": "frame",
+        "note": "从庭院正对单层红瓦厅堂，三段立面中间开敞，石阶居中，左右木隔扇立于柱间，檐角上翘。",
+        "proof": "tests/footage/12/frames/qhall-595.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-qhall-605",
+        "videoId": "g12-qwalk",
+        "time": "00:10:05",
+        "kind": "frame",
+        "note": "右侧四扇木隔扇、横向门楣和红砖墀头，旁边台阶通向水渠上方的拱形门。",
+        "proof": "tests/footage/12/frames/qhall-605.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-qhall-610",
+        "videoId": "g12-qwalk",
+        "time": "00:10:10",
+        "kind": "frame",
+        "note": "由厅堂前向右看，院墙两座细塔之间有高出石垛的尖拱门，能透过看到第二道门。",
+        "proof": "tests/footage/12/frames/qhall-610.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-qhall-974",
+        "videoId": "g12-qwalk",
+        "time": "00:16:14",
+        "kind": "frame",
+        "note": "顺门楼石拱下的出口朝外，三重拱框住门外浅色铺地和树带。",
+        "proof": "tests/footage/12/frames/qhall-974.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-qhall-982",
+        "videoId": "g12-qwalk",
+        "time": "00:16:22",
+        "kind": "frame",
+        "note": "由门楼外拱向外仰望，铁栅尖拱上方有两棵棕榈，正对红砖高楼。",
+        "proof": "tests/footage/12/frames/qhall-982.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-qhall-995",
+        "videoId": "g12-qwalk",
+        "time": "00:16:35",
+        "kind": "frame",
+        "note": "沿前坪往西北走，奉天坛临街连续长方孔石墙在右，脚下为连续浅色大块方格铺地。",
+        "proof": "tests/footage/12/frames/qhall-995.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-qwalk-600",
+        "videoId": "g12-qwalk",
+        "time": "00:10:00",
+        "kind": "frame",
+        "note": "正厅木扇、石柱与檐下木构，右边紧接院落通水渠的石门，和前后行进方向相符。",
+        "proof": "tests/footage/12/frames/qwalk-600.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-qwalk-990",
+        "videoId": "g12-qwalk",
+        "time": "00:16:30",
+        "kind": "frame",
+        "note": "出门楼后朝西北行，右侧为奉天坛条石开孔墙，左侧绿篱隔开涂门街行车道，脚下的宽步道有双线分格。",
+        "proof": "tests/footage/12/frames/qwalk-990.jpg",
+        "width": 928,
+        "height": 522
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1o5SFziEP5",
+    "title": "福建师范大学泉州附属中学泉州15中",
+    "platform": "哔哩哔哩",
+    "date": "2026-12-21",
+    "access": "打开原片页，点播正片，按播放器起点定位所列时码后暂停，按建筑锚点与本地核查图复核。",
+    "videoIds": [
+      "g12-fj"
+    ],
+    "frames": 10,
+    "previews": 0,
+    "streets": [
+      "lc-r2-osm-road-lc-e38e057eefd39392",
+      "lc-r2-osm-road-lc-54adc83c1078fad5"
+    ],
+    "visibleStreets": [
+      "lc-r2-osm-road-lc-54adc83c1078fad5"
+    ],
+    "buildings": [
+      "lc-bld-osm-way-1558341680-p01-lc",
+      "lc-bld-osm-way-1558341681-p01-lc",
+      "osm-way-1558341682-p01-lc",
+      "osm-way-1558341683-p01-lc",
+      "osm-way-1558341684-p01-lc",
+      "osm-way-1558341685-p01-lc"
+    ],
+    "timestamps": [
+      {
+        "id": "g12-fj-2",
+        "videoId": "g12-fj",
+        "time": "00:00:02",
+        "kind": "frame",
+        "note": "校门后红白楼的中段有三列白色分隔和小窗，正前方为学校围墙。",
+        "proof": "tests/footage/12/frames/fj-2.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-fj-15",
+        "videoId": "g12-fj",
+        "time": "00:00:15",
+        "kind": "frame",
+        "note": "从田径场朝南斜看，左手繁荣大道，校内跑道南侧球场以南依次为白墙平顶、红顶与带浅色竖向楼梯间的长楼。",
+        "proof": "tests/footage/12/frames/fj-15.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-fj-24",
+        "videoId": "g12-fj",
+        "time": "00:00:24",
+        "kind": "frame",
+        "note": "横向看跑道外部树行分隔的主干道，对侧高层住宅，右侧路口与红色端墙相接。",
+        "proof": "tests/footage/12/frames/fj-24.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-fja-12",
+        "videoId": "g12-fj",
+        "time": "00:00:12",
+        "kind": "frame",
+        "note": "画面下方为蓝灰采光顶，中间两块球场正对蓝色面板白色双翼，后面是三排长楼和红色端墙。",
+        "proof": "tests/footage/12/frames/fja-12.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-fja-13",
+        "videoId": "g12-fj",
+        "time": "00:00:13",
+        "kind": "frame",
+        "note": "蓝色中段正面夹在两条窄窗之间，后侧三排长楼平行，最远一排有两条白色竖向分隔。",
+        "proof": "tests/footage/12/frames/fja-13.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-fja-14",
+        "videoId": "g12-fj",
+        "time": "00:00:14",
+        "kind": "frame",
+        "note": "球场右侧为蓝色面板，两侧凸出的浅色边墙，远处白墙长楼在红色端墙右边。",
+        "proof": "tests/footage/12/frames/fja-14.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-fja-16",
+        "videoId": "g12-fj",
+        "time": "00:00:16",
+        "kind": "frame",
+        "note": "绕到西北侧后，可见中排长楼橙色屋面及一段升高的短顶，后方同向长楼有白色楼梯间。",
+        "proof": "tests/footage/12/frames/fja-16.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-fja-17",
+        "videoId": "g12-fj",
+        "time": "00:00:17",
+        "kind": "frame",
+        "note": "临十字口的红色端墙和白色窗带后面是一处内院，球场和绿篱在其北面。",
+        "proof": "tests/footage/12/frames/fja-17.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-fja-18",
+        "videoId": "g12-fj",
+        "time": "00:00:18",
+        "kind": "frame",
+        "note": "近侧白色长楼的深色平顶与前方蓝色小屋面分明。树遮挡首层，下方另有蓝色中段的独立楼。",
+        "proof": "tests/footage/12/frames/fja-18.jpg",
+        "width": 928,
+        "height": 522
+      },
+      {
+        "id": "g12-fja-32",
+        "videoId": "g12-fj",
+        "time": "00:00:32",
+        "kind": "frame",
+        "note": "从弧墙上方看足球场，屋面中间有一段蓝灰色采光带，两边为浅色屋面，西侧弧面有两条深色水平带。",
+        "proof": "tests/footage/12/frames/fja-32.jpg",
+        "width": 928,
+        "height": 522
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202510/t20251014_3218206.htm",
+    "title": "梧林“最美烂尾楼”朝东楼完成维护升级",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2025-10-14",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-east"
+    ],
+    "frames": 2,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-d1c3a560306ae42a"
+    ],
+    "visibleStreets": [],
+    "buildings": [
+      "jn-r2-building-osm-way-1217925592-p01-jn",
+      "jn-r2-building-osm-way-1217925593-p01-jn"
+    ],
+    "timestamps": [
+      {
+        "id": "g13-east-24",
+        "videoId": "g13-east",
+        "time": "00:00:24",
+        "kind": "frame",
+        "note": "朝东楼院落朝东南一面。左为两列窄翼，中央单层院门，右为宽体主楼、局部加高与弧栏。",
+        "proof": "tests/footage/13/frames/east-24.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g13-east-26",
+        "videoId": "g13-east",
+        "time": "00:00:26",
+        "kind": "frame",
+        "note": "镜头推近后两翼仍由矮门分开。左翼顶层开敞，宽体二层可分辨四窗与一门。",
+        "proof": "tests/footage/13/frames/east-26.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202602/t20260216_3268532.htm",
+    "title": "闽南年味·来去晋江 梧林 五店市迎新春“开门红” 游客古厝寻年味享松弛",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2026-02-16",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-festival"
+    ],
+    "frames": 1,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-d1c3a560306ae42a"
+    ],
+    "visibleStreets": [],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g13-festival-39",
+        "videoId": "g13-festival",
+        "time": "00:00:39",
+        "kind": "frame",
+        "note": "石铺广场反面核对。左宽楼加高端有弧栏，中央带圆洞的门廊，右窄翼顶为多角敞亭，左右顺序反转。",
+        "proof": "tests/footage/13/frames/festival-39.jpg",
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202412/t20241225_3122470.htm",
+    "title": "山姆会员商店晋江店26日开业",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2024-12-25",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-sam"
+    ],
+    "frames": 1,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-17adef58bf548598"
+    ],
+    "visibleStreets": [
+      "jn-r2-road-17adef58bf548598"
+    ],
+    "buildings": [
+      "jn-r2-building-osm-way-1352092086-p01-jn"
+    ],
+    "timestamps": [
+      {
+        "id": "g13-sam-14",
+        "videoId": "g13-sam",
+        "time": "00:00:14",
+        "kind": "frame",
+        "note": "池店山姆航拍。蓝底菱形标识分布在相邻两面，三幅竖画、白色竖纹上墙、深灰下墙和转角斜切线清楚可见。",
+        "proof": "tests/footage/13/frames/sam-14.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202301/t20230127_2840715.htm",
+    "title": "记者探店梧林新空间",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2023-01-27",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-shop"
+    ],
+    "frames": 2,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-d1c3a560306ae42a"
+    ],
+    "visibleStreets": [],
+    "buildings": [
+      "jn-r2-building-osm-way-1355176874-p01-jn"
+    ],
+    "timestamps": [
+      {
+        "id": "g13-shop-108",
+        "videoId": "g13-shop",
+        "time": "00:01:48",
+        "kind": "frame",
+        "note": "日暮从红砖墙夹巷看梧林枪楼。三层竖向单列尖饰小窗，二、三层转角立柱和灰色围栏。",
+        "proof": "tests/footage/13/frames/shop-108.jpg",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "id": "g13-shop-212",
+        "videoId": "g13-shop",
+        "time": "00:03:32",
+        "kind": "frame",
+        "note": "同一节目转角夜景。每面单列小窗，转角廊柱、顶端浅色栏板与弧形挑出部位连续可辨。夜灯不取色。",
+        "proof": "tests/footage/13/frames/shop-212.jpg",
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202402/t20240222_3007076.htm",
+    "title": "元宵到梧林感受系列民俗活动",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2024-02-22",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-lantern"
+    ],
+    "frames": 1,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-d1c3a560306ae42a"
+    ],
+    "visibleStreets": [],
+    "buildings": [
+      "jn-r2-building-osm-way-1355176874-p01-jn"
+    ],
+    "timestamps": [
+      {
+        "id": "g13-lantern-32",
+        "videoId": "g13-lantern",
+        "time": "00:00:32",
+        "kind": "frame",
+        "note": "元宵白天镜头，修养楼上层角柱与窗额、层间圆饰、平顶围栏可见。右侧为低矮燕尾红砖墙和石柱门廊。",
+        "proof": "tests/footage/13/frames/lantern-32.jpg",
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202601/t20260119_3258388.htm",
+    "title": "深学争优敢为争先 实干争效 陈埭镇：全力推动晋东新区建设提速增效",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2026-01-19",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-area"
+    ],
+    "frames": 1,
+    "previews": 0,
+    "streets": [
+      "q5-c-14ef17913b76d1b6"
+    ],
+    "visibleStreets": [
+      "q5-c-14ef17913b76d1b6"
+    ],
+    "buildings": [
+      "base-lot:262"
+    ],
+    "timestamps": [
+      {
+        "id": "g13-area-28",
+        "videoId": "g13-area",
+        "time": "00:00:28",
+        "kind": "frame",
+        "note": "陈埭航拍西立面。一期左端竖排晋江国际鞋纺城，A、C 分区在中央门楼两侧，远景为白色双馆；前场绿化带、辅路、分隔主路平行。",
+        "proof": "tests/footage/13/frames/area-28.jpg",
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202601/t20260101_3248930.htm",
+    "title": "晋江国际鞋纺城二期建设全面推进",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2026-01-01",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-phase"
+    ],
+    "frames": 1,
+    "previews": 0,
+    "streets": [
+      "q5-c-14ef17913b76d1b6"
+    ],
+    "visibleStreets": [],
+    "buildings": [
+      "base-lot:262"
+    ],
+    "timestamps": [
+      {
+        "id": "g13-phase-139",
+        "videoId": "g13-phase",
+        "time": "00:02:19",
+        "kind": "frame",
+        "note": "一期已建成市场主入口近景。左 A 右 C，中央灰色多折面连廊，两侧浅赭色实板。仅使用此时刻实拍，剔除同片二期效果图。",
+        "proof": "tests/footage/13/frames/phase-139.jpg",
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202506/t20250613_3179930.htm",
+    "title": "晋江国际鞋纺城：强链补链 加大推广 积极打造全球鞋服纺织供应链创新中心",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2025-06-13",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-textile"
+    ],
+    "frames": 1,
+    "previews": 0,
+    "streets": [
+      "q5-c-14ef17913b76d1b6"
+    ],
+    "visibleStreets": [],
+    "buildings": [
+      "base-lot:262"
+    ],
+    "timestamps": [
+      {
+        "id": "g13-textile-116",
+        "videoId": "g13-textile",
+        "time": "00:01:56",
+        "kind": "frame",
+        "note": "反向侧证。C 与 D 分区一侧中央横向连桥、双排平屋面、橙黄与铁红上下错列墙板。与 A/C 主入口非同一面，不混作窗列。",
+        "proof": "tests/footage/13/frames/textile-116.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202304/t20230411_2868223.htm",
+    "title": "24年蓄势前行 晋江鞋体博会发展历程（一）",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2023-04-11",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-early"
+    ],
+    "frames": 2,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-ee542da1432c5a4a"
+    ],
+    "visibleStreets": [],
+    "buildings": [
+      "jn-r2-building-osm-way-129207259-p01-jn"
+    ],
+    "timestamps": [
+      {
+        "id": "g13-early-74",
+        "videoId": "g13-early",
+        "time": "00:01:14",
+        "kind": "frame",
+        "note": "从过街天桥看晋江 SM 国际广场。左为白色角部和蓝色横窗，中间为米黄色竖框，右为 SM CITY 标识与蓝白几何格栅。",
+        "proof": "tests/footage/13/frames/early-74.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g13-early-172",
+        "videoId": "g13-early",
+        "time": "00:02:52",
+        "kind": "frame",
+        "note": "更远的路口视角。两面均有 SM CITY 泉州晋江标识、连续白色平直压顶、蓝色窄窗带，天桥在画面下方。",
+        "proof": "tests/footage/13/frames/early-172.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202308/t20230810_2919329.htm",
+    "title": "强化场地养护 以最佳状态迎接参赛队到来",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2023-08-10",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-pitch"
+    ],
+    "frames": 4,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-f7fd94ac481f447d"
+    ],
+    "visibleStreets": [],
+    "buildings": [
+      "jn-r2-building-osm-way-1155998828-p01-jn",
+      "osm-way-1155998829-p01-jn",
+      "base-lot:380"
+    ],
+    "timestamps": [
+      {
+        "id": "g13-pitch-67",
+        "videoId": "g13-pitch",
+        "time": "00:01:07",
+        "kind": "frame",
+        "note": "高位斜看三面看台。近侧为橙色横格栅和浅色曲顶，远端背靠裸岩有拱形挑檐与连续柱列，画面左下球门后是露天看台。",
+        "proof": "tests/footage/13/frames/pitch-67.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g13-pitch-69",
+        "videoId": "g13-pitch",
+        "time": "00:01:09",
+        "kind": "frame",
+        "note": "机位横移。近侧看台的浅灰竖肋顶板、白色包边、橙色百叶背墙清楚，和对侧弧檐隔场相望。",
+        "proof": "tests/footage/13/frames/pitch-69.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g13-pitch-40",
+        "videoId": "g13-pitch",
+        "time": "00:00:40",
+        "kind": "frame",
+        "note": "从场内向无固定看台的山壁一端拍摄，画面左侧长看台有浅色弧形外挑檐带，灰柱置于多排座椅后方。",
+        "proof": "tests/footage/13/frames/pitch-40.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g13-pitch-76",
+        "videoId": "g13-pitch",
+        "time": "00:01:16",
+        "kind": "frame",
+        "note": "球门后方露天看台近景。中部大屏由两根灰色方柱支承，蓝白灰座席沿看台延伸，未见长边看台的罩棚。",
+        "proof": "tests/footage/13/frames/pitch-76.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://tv.cctv.com/2019/03/01/VIDEu241oaSGgiS6OD0eLnsb190301.shtml",
+    "title": "《记住乡愁》第五季 第四十一集 晋江五店市——红砖古厝 贤为尊",
+    "platform": "央视网",
+    "date": "2019-03-01",
+    "access": "央视网原播放器定位到 02:12、02:14 及 14:00。采用全区航拍和池南直巷近航拍交叉定位。",
+    "videoIds": [
+      "g13-ctv"
+    ],
+    "frames": 3,
+    "previews": 0,
+    "streets": [
+      "q5-c-bf34f746c5aceefc",
+      "q5-c-8fa81fb828d1e85d",
+      "q5-c-d960d77b217ab1d6"
+    ],
+    "visibleStreets": [
+      "q5-c-bf34f746c5aceefc",
+      "q5-c-8fa81fb828d1e85d",
+      "q5-c-d960d77b217ab1d6"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g13-ctv-840",
+        "videoId": "g13-ctv",
+        "time": "00:14:00",
+        "kind": "frame",
+        "note": "从东向西航拍，五店市中部水池前窄后宽，画面左侧石铺直街在成排大厝和绿地之间穿行。",
+        "proof": "tests/footage/13/frames/ctv-840.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g13-ctv-132",
+        "videoId": "g13-ctv",
+        "time": "00:02:12",
+        "kind": "frame",
+        "note": "五店市全景左下角，林地和亭子南缘可见中央分隔带、行驶车辆和成排路侧停车。",
+        "proof": "tests/footage/13/frames/ctv-132.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g13-ctv-134",
+        "videoId": "g13-ctv",
+        "time": "00:02:14",
+        "kind": "frame",
+        "note": "右边住宅塔楼和古厝之间有一条绕街区边沿转折的道路，拐向远侧大水面。中部另有小水池。",
+        "proof": "tests/footage/13/frames/ctv-134.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202301/t20230128_2841043.htm",
+    "title": "紫帽：打造高质量生态宜居小城镇",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2023-01-28",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-zim"
+    ],
+    "frames": 1,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-0689b8f3c29d1d53"
+    ],
+    "visibleStreets": [
+      "jn-r2-road-0689b8f3c29d1d53"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g13-zim-136",
+        "videoId": "g13-zim",
+        "time": "00:02:16",
+        "kind": "frame",
+        "note": "紫帽山顶部白球和外扩塔身，路面从右下沿山脊绕到雷达站门前。",
+        "proof": "tests/footage/13/frames/zim-136.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202511/t20251121_3233266.htm",
+    "title": "紫帽山福道建成开放 景区游览路线再升级",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2025-11-21",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-zim3"
+    ],
+    "frames": 2,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-0689b8f3c29d1d53"
+    ],
+    "visibleStreets": [
+      "jn-r2-road-0689b8f3c29d1d53"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g13-zim3-56",
+        "videoId": "g13-zim3",
+        "time": "00:00:56",
+        "kind": "frame",
+        "note": "紫帽山航拍。林间沥青车道带青绿色护坡，绕伸出的狭长山脊折返，远景有山脚聚落。",
+        "proof": "tests/footage/13/frames/zim3-56.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g13-zim3-68",
+        "videoId": "g13-zim3",
+        "time": "00:01:08",
+        "kind": "frame",
+        "note": "另一处折返。下层弧形路与上层长直坡夹着树丛，车道有黄色横线和白色路缘。",
+        "proof": "tests/footage/13/frames/zim3-68.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202610/t20261024_3338286.htm",
+    "title": "西园街道：精准绘制交通热力图 15个事故高发点完成整改",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2026-10-24",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-heat"
+    ],
+    "frames": 3,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-f198630dfb59e311",
+      "jn-r2-road-707aae8cd207a5ae"
+    ],
+    "visibleStreets": [
+      "jn-r2-road-f198630dfb59e311",
+      "jn-r2-road-707aae8cd207a5ae"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g13-heat-44",
+        "videoId": "g13-heat",
+        "time": "00:00:44",
+        "kind": "frame",
+        "note": "镜头对准直线天桥的桥柱和绿化带，能读出富山路施工提示，桥柱两边的机动车道同时可见。",
+        "proof": "tests/footage/13/frames/heat-44.jpg",
+        "width": 854,
+        "height": 480
+      },
+      {
+        "id": "g13-heat-74",
+        "videoId": "g13-heat",
+        "time": "00:01:14",
+        "kind": "frame",
+        "note": "镜头正对版筑天桥，下部可见右侧车道、标线、两侧店面与等待区护栏。",
+        "proof": "tests/footage/13/frames/heat-74.jpg",
+        "width": 854,
+        "height": 480
+      },
+      {
+        "id": "g13-heat-84",
+        "videoId": "g13-heat",
+        "time": "00:01:24",
+        "kind": "frame",
+        "note": "画面两侧分别为来车与去车车道。中央路口设有两排黄黑减速带、护栏和天桥柱。",
+        "proof": "tests/footage/13/frames/heat-84.jpg",
+        "width": 854,
+        "height": 480
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202411/t20241107_3102487.htm",
+    "title": "循足迹 向未来 2024“耕读泉州”活动走进西滨镇跃进村",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2024-11-07",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-farm2"
+    ],
+    "frames": 2,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-196e60614919035d"
+    ],
+    "visibleStreets": [
+      "jn-r2-road-196e60614919035d"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g13-farm2-15",
+        "videoId": "g13-farm2",
+        "time": "00:00:15",
+        "kind": "frame",
+        "note": "街口绿色跃进南路指示牌、限速牌、临街树坑与路面。街口对面可见粉橙色二层商铺，白框窗下有短黑栏。",
+        "proof": "tests/footage/13/frames/farm2-15.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g13-farm2-17",
+        "videoId": "g13-farm2",
+        "time": "00:00:17",
+        "kind": "frame",
+        "note": "街口朝村内转入后的直路，黄线、红白路桩和树列同时可见，后方仍能看到街口的二层店排。",
+        "proof": "tests/footage/13/frames/farm2-17.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202310/t20231024_2956391.htm",
+    "title": "“晋江经验”引领西滨跃进村从“移居村”蜕变为“宜居村”",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2023-10-24",
+    "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。",
+    "videoIds": [
+      "g13-farm"
+    ],
+    "frames": 1,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-196e60614919035d"
+    ],
+    "visibleStreets": [
+      "jn-r2-road-196e60614919035d"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g13-farm-137",
+        "videoId": "g13-farm",
+        "time": "00:02:17",
+        "kind": "frame",
+        "note": "早一期跃进村节目拍到成排行道树间的村内直街，右有施工围挡，远端能见横杆。",
+        "proof": "tests/footage/13/frames/farm-137.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202406/t20240610_3045595.htm",
+    "title": "市领导调研安海三里街片区（历史镇区）有机更新项目",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2024-06-10",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-sanli"
+    ],
+    "frames": 7,
+    "previews": 0,
+    "streets": [
+      "q5-c-2f2d6e69c64c8d9a",
+      "q5-c-b5ae78a3af74b9a2",
+      "q5-c-e8c9364a35613e25",
+      "q5-c-80ddefe32abb4ae1"
+    ],
+    "visibleStreets": [
+      "q5-c-2f2d6e69c64c8d9a",
+      "q5-c-b5ae78a3af74b9a2",
+      "q5-c-e8c9364a35613e25",
+      "q5-c-80ddefe32abb4ae1"
+    ],
+    "buildings": [
+      "q5-i-13b1b31ef62d5122",
+      "base-lot:477",
+      "base-lot:1996"
+    ],
+    "timestamps": [
+      {
+        "id": "g14-sanli-0039",
+        "videoId": "g14-sanli",
+        "time": "00:00:39",
+        "kind": "frame",
+        "note": "航拍白塔、塔前八角围栏、路中央隔栏及对面连续红墙商铺。右方金色双拱标志和山花位于同一排，白塔与商铺隔兴安路。",
+        "proof": "tests/footage/14/check/sanli/39-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-sanli-0042",
+        "videoId": "g14-sanli",
+        "time": "00:00:42",
+        "kind": "frame",
+        "note": "三里街西南口正视。左为折角商铺翼，白色拱形窗套及横向线脚跨越红墙。牌坊右为弧面，远右白色商业体。左翼沿大路与内街侧立面须区分。",
+        "proof": "tests/footage/14/check/sanli/42-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-sanli-0044",
+        "videoId": "g14-sanli",
+        "time": "00:00:44",
+        "kind": "frame",
+        "note": "左商铺翼首层深色横带上方，局部 198–370 像素间为两组三联浅套尖拱窗。组间由一根较宽的浅色方柱分开。",
+        "proof": "tests/footage/14/check/sanli/44-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-sanli-0049",
+        "videoId": "g14-sanli",
+        "time": "00:00:49",
+        "kind": "frame",
+        "note": "石牌坊中门可辨三里街。左侧金色双拱店标、大屏和山花，下方内街由连桥跨过，右侧弧面独立于左翼。",
+        "proof": "tests/footage/14/check/sanli/49-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-sanli-0038",
+        "videoId": "g14-sanli",
+        "time": "00:00:38",
+        "kind": "frame",
+        "note": "白塔和白石围栏左侧，隔窄步道可见红墙、橙色筒瓦屋面、檐角彩色脊饰和小型红塔形装饰。远处商铺与白塔之间有车行道路。",
+        "proof": "tests/footage/14/check/sanli/38-960.jpg",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "id": "g14-sanli-0041",
+        "videoId": "g14-sanli",
+        "time": "00:00:41",
+        "kind": "frame",
+        "note": "镜头向塔身推进，左下角继续可见紧靠铺地通道的瓦屋，浅橙红瓦和檐角彩饰与塔身分离，建筑背后为矮院墙。",
+        "proof": "tests/footage/14/check/sanli/41-960.jpg",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "id": "g14-sanli-0047",
+        "videoId": "g14-sanli",
+        "time": "00:00:47",
+        "kind": "frame",
+        "note": "三里街牌坊右侧的弧面商铺之外，独立车道后是大体量浅灰格板商业楼，面向通道的一侧有水平深色玻璃带，后方为多栋浅色高层。",
+        "proof": "tests/footage/14/check/sanli/47-1280.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202502/t20250221_3142402.htm",
+    "title": "深沪渔港通过“国家中心渔港”等级认定",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2025-02-21",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-shenport"
+    ],
+    "frames": 4,
+    "previews": 0,
+    "streets": [
+      "q5-c-16f2345975d11e7d",
+      "q5-c-4f2d553542d0c2a1"
+    ],
+    "visibleStreets": [
+      "q5-c-16f2345975d11e7d",
+      "q5-c-4f2d553542d0c2a1"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g14-shenport-0015",
+        "videoId": "g14-shenport",
+        "time": "00:00:15",
+        "kind": "frame",
+        "note": "从海上看深沪中心渔港。画面中左侧有一条笔直的长突堤，尽头略折，内侧停船，外围另有带红色吊机的工业码头。渔港不可和左侧外码头混同。",
+        "proof": "tests/footage/14/check/shenport/15-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-shenport-0020",
+        "videoId": "g14-shenport",
+        "time": "00:00:20",
+        "kind": "frame",
+        "note": "内港对岸中央可辨带竖向蓝窗和双侧拱顶的浅色楼，两边为较窄街屋，右方为高层。可与 58 秒核对同一处港池南岸。",
+        "proof": "tests/footage/14/check/shenport/20-960.jpg",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "id": "g14-shenport-0058",
+        "videoId": "g14-shenport",
+        "time": "00:00:58",
+        "kind": "frame",
+        "note": "顺突堤向岸上看，左为堤外消浪区和堆场，右为紧贴泊位的密集渔船，前方为街屋。堤端与港池背后路口位置清楚。",
+        "proof": "tests/footage/14/check/shenport/58-960.jpg",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "id": "g14-shenport-0081",
+        "videoId": "g14-shenport",
+        "time": "00:01:21",
+        "kind": "frame",
+        "note": "侧视长堤。外坡混凝土消浪块、写有晋江深沪渔港的入口标识、双白线混凝土车道、内港渔船依次排列。",
+        "proof": "tests/footage/14/check/shenport/81-960.jpg",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202511/t20251121_3233269.htm",
+    "title": "深化拓展“1+6”专项行动 东石白沙二级渔港完成建设",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2025-11-21",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-dongshi"
+    ],
+    "frames": 4,
+    "previews": 0,
+    "streets": [
+      "js-r2-4574e9bcb1bb46"
+    ],
+    "visibleStreets": [
+      "js-r2-4574e9bcb1bb46"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g14-dongshi-0018",
+        "videoId": "g14-dongshi",
+        "time": "00:00:18",
+        "kind": "frame",
+        "note": "白沙渔港折角长堤后方有灰心浅色环形铺地，两处开口同时接向右上方的沿岸小路。路再向左上经水闸，两侧为鱼塘和潮滩。",
+        "proof": "tests/footage/14/check/dongshi/18-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-dongshi-0030",
+        "videoId": "g14-dongshi",
+        "time": "00:00:30",
+        "kind": "frame",
+        "note": "反向航拍以五孔水闸、旁侧管理房、港池入口和远端塔楼核对同一路段。港池在水闸外，路旁内陆一侧是平行鱼塘。",
+        "proof": "tests/footage/14/check/dongshi/30-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-dongshi-0062",
+        "videoId": "g14-dongshi",
+        "time": "00:01:02",
+        "kind": "frame",
+        "note": "俯拍可见两条白色平台连接口终于沿岸道路，右上可见水闸。白色折角堤本身并非这条路。",
+        "proof": "tests/footage/14/check/dongshi/62-480.jpg",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "id": "g14-dongshi-0074",
+        "videoId": "g14-dongshi",
+        "time": "00:01:14",
+        "kind": "frame",
+        "note": "从折角堤朝接岸处看，左为闸，正前为鱼塘，两个新建接入口与旧路交接，右侧通往村内。",
+        "proof": "tests/footage/14/check/dongshi/74-480.jpg",
+        "width": 480,
+        "height": 270
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202612/t20261224_3355051.htm",
+    "title": "石井书院修缮工程完工 打造安海文旅新场景",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2026-12-24",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-academy"
+    ],
+    "frames": 2,
+    "previews": 0,
+    "streets": [
+      "q5-c-639ef9746abe0bf8"
+    ],
+    "visibleStreets": [],
+    "buildings": [
+      "base-lot:373"
+    ],
+    "timestamps": [
+      {
+        "id": "g14-academy-0020",
+        "videoId": "g14-academy",
+        "time": "00:00:20",
+        "kind": "frame",
+        "note": "成功路旁的石井书院修缮后航拍。入口广场前方，中间屋脊高、两侧短脊低，门廊两侧短墙各开一处小型多边形洞窗。",
+        "proof": "tests/footage/14/check/academy/20-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-academy-0022",
+        "videoId": "g14-academy",
+        "time": "00:00:22",
+        "kind": "frame",
+        "note": "斜俯视院落。入口中段深色柱列分成三跨，地面红边；左右厢廊通向后殿。左侧停车坪、前方广场和右侧窄巷均清楚。",
+        "proof": "tests/footage/14/check/academy/22-1280.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202612/t20261203_3348919.htm",
+    "title": "石井书院空间布展陈列工作有序推进中",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2026-12-03",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-academy2"
+    ],
+    "frames": 1,
+    "previews": 0,
+    "streets": [
+      "q5-c-639ef9746abe0bf8"
+    ],
+    "visibleStreets": [],
+    "buildings": [
+      "base-lot:373"
+    ],
+    "timestamps": [
+      {
+        "id": "g14-academy2-0024",
+        "videoId": "g14-academy2",
+        "time": "00:00:24",
+        "kind": "frame",
+        "note": "另一条新闻从庭院回看屋脊和两侧廊道。檐下朱红，贴瓦卷端及向上挑起的灰脊清楚。前方石刻不属于门楼。",
+        "proof": "tests/footage/14/check/academy2/24-1280.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202510/t20251010_3216983.htm",
+    "title": "国庆中秋长假 晋江铁路客流突破37万人次",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2025-10-10",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-station3"
+    ],
+    "frames": 2,
+    "previews": 0,
+    "streets": [
+      "js-r2-64925d567c1d75"
+    ],
+    "visibleStreets": [
+      "js-r2-64925d567c1d75"
+    ],
+    "buildings": [
+      "js-neikeng-station"
+    ],
+    "timestamps": [
+      {
+        "id": "g14-station3-0012",
+        "videoId": "g14-station3",
+        "time": "00:00:12",
+        "kind": "frame",
+        "note": "内坑晋江站正面航拍。三块橙红斜屋面、四道斜格梁、三弧玻璃窗和横贯站前的车道。可见站台在屋面后方、前场右侧是停车区。",
+        "proof": "tests/footage/14/check/station3/12-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-station3-0013",
+        "videoId": "g14-station3",
+        "time": "00:00:13",
+        "kind": "frame",
+        "note": "同机位向前推进。中部高屋面前缘大致为 x=490 至 780，侧翼为 x=293 至 490、x=780 至 859。站前突出的雨棚下是入口，车道与铺石广场平行。",
+        "proof": "tests/footage/14/check/station3/13-1280.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202510/t20251002_3215853.htm",
+    "title": "国庆中秋长假首日 晋江铁路客流突破5万人次",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2025-10-02",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-station2"
+    ],
+    "frames": 1,
+    "previews": 0,
+    "streets": [
+      "js-r2-64925d567c1d75"
+    ],
+    "visibleStreets": [
+      "js-r2-64925d567c1d75"
+    ],
+    "buildings": [
+      "js-neikeng-station"
+    ],
+    "timestamps": [
+      {
+        "id": "g14-station2-0015",
+        "videoId": "g14-station2",
+        "time": "00:00:15",
+        "kind": "frame",
+        "note": "另一条正片从站前近处拍摄，屋面顶端可辨晋江二字。金属斜格梁有连续暗缝，雨棚上方浅弧玻璃带；前方白色交通护栏分隔转弯车流。",
+        "proof": "tests/footage/14/check/station2/15-1280.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202310/t20231003_2946162.htm",
+    "title": "黄金周游来晋江：在金井 遇见醉美海岸",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2023-10-03",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-jinhai"
+    ],
+    "frames": 2,
+    "previews": 0,
+    "streets": [
+      "q5-c-ba83bbe5d417152f",
+      "q5-c-e3d463be63c372df"
+    ],
+    "visibleStreets": [
+      "q5-c-ba83bbe5d417152f",
+      "q5-c-e3d463be63c372df"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g14-jinhai-0132",
+        "videoId": "g14-jinhai",
+        "time": "00:02:12",
+        "kind": "frame",
+        "note": "围头港斜俯视。左下集装箱堆场靠外的铺装道路向装卸臂方向延伸，右侧另有一条伸入海面的长堤。",
+        "proof": "tests/footage/14/check/jinhai/132-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-jinhai-0210",
+        "videoId": "g14-jinhai",
+        "time": "00:03:30",
+        "kind": "frame",
+        "note": "从海上看围头半岛，画面左下的集装箱码头沿外缘有一条浅色长路，在林带西侧折向北方，接岸后继续沿村西南边缘弯向村口，右方是弧形沙滩。",
+        "proof": "tests/footage/14/check/jinhai/210-1280.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202604/t20260430_3288374.htm",
+    "title": "“五一”潮玩晋江 免费滨海巴士一站带你直达金井深沪",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2026-04-30",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-bus"
+    ],
+    "frames": 1,
+    "previews": 0,
+    "streets": [
+      "q5-c-ba83bbe5d417152f",
+      "q5-c-e3d463be63c372df"
+    ],
+    "visibleStreets": [
+      "q5-c-ba83bbe5d417152f",
+      "q5-c-e3d463be63c372df"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g14-bus-0102",
+        "videoId": "g14-bus",
+        "time": "00:01:42",
+        "kind": "frame",
+        "note": "从陆地回看围头港，左为沙滩和集装箱装卸设备，中间隔林带，右为长直突堤，内侧有港区道路。",
+        "proof": "tests/footage/14/check/bus/102-384.jpg",
+        "width": 384,
+        "height": 216
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202303/t20230325_2861868.htm",
+    "title": "永和邵厝村“窄巷”变宽记",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2023-03-25",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-shaocuo"
+    ],
+    "frames": 4,
+    "previews": 0,
+    "streets": [
+      "js-r2-8f2aed58b3abf4",
+      "js-r2-13855488ec2649"
+    ],
+    "visibleStreets": [
+      "js-r2-8f2aed58b3abf4",
+      "js-r2-13855488ec2649"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g14-shaocuo-0124",
+        "videoId": "g14-shaocuo",
+        "time": "00:02:04",
+        "kind": "frame",
+        "note": "永和邵厝村新铺主路航拍。黑色路面、白色边线、窄红色人行边带，画面上方道路紧靠红色椭圆跑道，前段靠石材堆场。",
+        "proof": "tests/footage/14/check/shaocuo/124-960.jpg",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "id": "g14-shaocuo-0128",
+        "videoId": "g14-shaocuo",
+        "time": "00:02:08",
+        "kind": "frame",
+        "note": "连续航拍换角度，校内跑道与路平行相邻，学校同侧紧邻石料堆场；对面可见斜接小巷和白色平顶建筑。",
+        "proof": "tests/footage/14/check/shaocuo/128-960.jpg",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "id": "g14-shaocuo-0130",
+        "videoId": "g14-shaocuo",
+        "time": "00:02:10",
+        "kind": "frame",
+        "note": "村北石料场岔口。画面下方主路与左方入村支路合流，向右上沿石料厂边弯曲。厂内有绿顶料棚、双白筒和蓝色长棚。",
+        "proof": "tests/footage/14/check/shaocuo/130-960.jpg",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "id": "g14-shaocuo-0133",
+        "videoId": "g14-shaocuo",
+        "time": "00:02:13",
+        "kind": "frame",
+        "note": "同一岔口左臂临红顶小楼，右上方为大白顶厂房，厂前可见一条绿色横带。",
+        "proof": "tests/footage/14/check/shaocuo/133-960.jpg",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202404/t20240430_3033394.htm",
+    "title": "永和镇43个市级重点项目已完成投资10.18亿元",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2024-04-30",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-yproject"
+    ],
+    "frames": 1,
+    "previews": 0,
+    "streets": [
+      "js-r2-8f2aed58b3abf4",
+      "js-r2-13855488ec2649"
+    ],
+    "visibleStreets": [
+      "js-r2-8f2aed58b3abf4",
+      "js-r2-13855488ec2649"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g14-yproject-0056",
+        "videoId": "g14-yproject",
+        "time": "00:00:56",
+        "kind": "frame",
+        "note": "另一条新闻航拍可见邵厝石窟和相同的绿色折角料棚、并排双白筒、白色大屋面与浅蓝色金属棚。仅作岔口位置互证，非同日影像。",
+        "proof": "tests/footage/14/check/yproject/56-960.jpg",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202609/t20260923_3330890.htm",
+    "title": "乡村振兴·村村美   磁灶4个村18个项目纳入省级乡村振兴示范创建资金补助",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2026-09-23",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-village4"
+    ],
+    "frames": 3,
+    "previews": 0,
+    "streets": [
+      "js-r2-d900460faeb778"
+    ],
+    "visibleStreets": [
+      "js-r2-d900460faeb778"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g14-village4-0116",
+        "videoId": "g14-village4",
+        "time": "00:01:56",
+        "kind": "frame",
+        "note": "路边巨石可辨岭畔，红砖波浪形矮墙与鱼形陶塑相接，路口可见石牌坊、桥栏、树列及临水道路。",
+        "proof": "tests/footage/14/check/village4/116-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-village4-0118",
+        "videoId": "g14-village4",
+        "time": "00:01:58",
+        "kind": "frame",
+        "note": "接近岭畔村口，陶鱼后的横向黑色铺装路与前方白色桥栏相接，过街处可见减速带。",
+        "proof": "tests/footage/14/check/village4/118-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-village4-0123",
+        "videoId": "g14-village4",
+        "time": "00:02:03",
+        "kind": "frame",
+        "note": "航拍九十九溪，近处桥头、两岸街屋、沿溪路和远端桥跨能顺序核对。画面下方为溪岸坡地。",
+        "proof": "tests/footage/14/check/village4/123-1280.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202508/t20250818_3201276.htm",
+    "title": "创新发展“晋江经验”思与行 磁灶苏垵村：打造“自在乡村”旅游目的地",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2025-08-18",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-suan"
+    ],
+    "frames": 3,
+    "previews": 0,
+    "streets": [
+      "js-r2-ea245b3a580163"
+    ],
+    "visibleStreets": [
+      "js-r2-ea245b3a580163"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g14-suan-0184",
+        "videoId": "g14-suan",
+        "time": "00:03:04",
+        "kind": "frame",
+        "note": "从苏垵村内一岸隔水看普光寺，连续红色翘檐前有石像、水车、红色护栏和贴水路段。",
+        "proof": "tests/footage/14/check/suan/184-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-suan-0214",
+        "videoId": "g14-suan",
+        "time": "00:03:34",
+        "kind": "frame",
+        "note": "顺苏垵溪边道路前进，左有石像、水面和护栏，右为黄色小屋与墙，前方道路转向红瓦寺院。",
+        "proof": "tests/footage/14/check/suan/214-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-suan-0215",
+        "videoId": "g14-suan",
+        "time": "00:03:35",
+        "kind": "frame",
+        "note": "靠近小屋，溪侧路面单一黑色铺装带、白色边线和树荫，前方转弯后经过寺院前场。",
+        "proof": "tests/footage/14/check/suan/215-1280.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202412/t20241207_3114223.htm",
+    "title": "台湾蔡正元：我对晋江的建设非常崇拜",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2024-12-07",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-temple"
+    ],
+    "frames": 4,
+    "previews": 0,
+    "streets": [
+      "q5-c-780a9c05933f40ae"
+    ],
+    "visibleStreets": [],
+    "buildings": [
+      "base-lot:658",
+      "base-lot:657"
+    ],
+    "timestamps": [
+      {
+        "id": "g14-temple-0030",
+        "videoId": "g14-temple",
+        "time": "00:00:30",
+        "kind": "frame",
+        "note": "山门可辨龙山古地。门内从左到右为遮阳棚后被石柱遮住的西侧建筑、中央绿色坡顶前殿和东侧高出花墙的楼阁。",
+        "proof": "tests/footage/14/check/temple/30-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-temple-0036",
+        "videoId": "g14-temple",
+        "time": "00:00:36",
+        "kind": "frame",
+        "note": "东侧楼阁南立面。左边仍见前殿的绿瓦与白色围栏。高处重檐有翘角和脊饰，两道檐口之间是深色回纹格，下部浅地红色菱形分块围绕一处圆形透雕。",
+        "proof": "tests/footage/14/check/temple/36-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-temple-0038",
+        "videoId": "g14-temple",
+        "time": "00:00:38",
+        "kind": "frame",
+        "note": "东侧楼阁靠近镜头，三处红白几何装饰面板中间一块更宽，有方框圆心。墙顶横向透雕和绿色瓦当位于回纹格之下。",
+        "proof": "tests/footage/14/check/temple/38-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-temple-0039",
+        "videoId": "g14-temple",
+        "time": "00:00:39",
+        "kind": "frame",
+        "note": "从广场向北，前殿西侧的楼檐只见于最左上角，灰色瓦当下是一截深色格带，屋脊上翘。下部被绿色临时遮阳棚挡住。",
+        "proof": "tests/footage/14/check/temple/39-1280.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202509/t20250917_3210986.htm",
+    "title": "乡贤捐资超百万元 助力英林镇龙西小学老校换新颜",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2025-09-17",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-longxi"
+    ],
+    "frames": 2,
+    "previews": 0,
+    "streets": [
+      "js-r2-7a8d6d97f84ddc",
+      "js-r2-2b96f4c9184de0",
+      "js-r2-a3bbedc00df962"
+    ],
+    "visibleStreets": [
+      "js-r2-7a8d6d97f84ddc",
+      "js-r2-2b96f4c9184de0",
+      "js-r2-a3bbedc00df962"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g14-longxi-0022",
+        "videoId": "g14-longxi",
+        "time": "00:00:22",
+        "kind": "frame",
+        "note": "英林龙西小学航拍。画面最下沿为白色围墙之外的校门前路面，左侧围墙外的侧路沿跑道往后延伸，依次经过红色主楼和后方白色弧形楼。",
+        "proof": "tests/footage/14/check/longxi/22-1280.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g14-longxi-0025",
+        "videoId": "g14-longxi",
+        "time": "00:00:25",
+        "kind": "frame",
+        "note": "画面底边可见校门外路面，左下角有横向白色标线，靠左侧围墙向后直行是林地与两所学校之间的窄路。",
+        "proof": "tests/footage/14/check/longxi/25-960.jpg",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202307/t20230721_2907074.htm",
+    "title": "英林龙西幼儿园新园区：外装收尾 内装开始施工",
+    "platform": "晋江市人民政府 · 晋江要闻",
+    "date": "2023-07-21",
+    "access": "在公开新闻页播放正文视频，从该条新闻片头起按时码暂停，核对画面框及后述锚点。",
+    "videoIds": [
+      "g14-longxinew"
+    ],
+    "frames": 2,
+    "previews": 0,
+    "streets": [
+      "js-r2-a3bbedc00df962"
+    ],
+    "visibleStreets": [
+      "js-r2-a3bbedc00df962"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g14-longxinew-0015",
+        "videoId": "g14-longxinew",
+        "time": "00:00:15",
+        "kind": "frame",
+        "note": "更早的幼儿园新园施工航拍。白色圆角楼与两道红屋顶可和小学后方同一院落对照，画面左侧的浅色路面沿林缘与学校围墙延伸。",
+        "proof": "tests/footage/14/check/longxinew/15-960.jpg",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "id": "g14-longxinew-0050",
+        "videoId": "g14-longxinew",
+        "time": "00:00:50",
+        "kind": "frame",
+        "note": "侧上方俯拍，右为小学，左为红色屋面与白色圆角楼围合的幼儿园，画面下沿校外浅色路旁可见短门廊，经过两校交界；不含院内过道。",
+        "proof": "tests/footage/14/check/longxinew/50-960.jpg",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1cG4y167yc",
+    "title": "【公路POV】石泉路晋江入城 世纪大道福兴路城区穿行 [泉州 石狮石金路南环路口→晋江世纪大道湖光路口] 15.9km 自驾行车记录 前方展望",
+    "platform": "哔哩哔哩",
+    "date": "2022-08-30",
+    "access": "原播放器普通清晰度，按视频时间轴定位。录制日 2022-06-26，片中加速，不以播放时长推算距离。",
+    "videoIds": [
+      "g15-jj-drive"
+    ],
+    "frames": 23,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-ee542da1432c5a4a",
+      "jn-r2-road-abf0c5653d883569",
+      "jn-r2-road-5e52bfc4914bfef7",
+      "jn-r2-road-b1c3866c20c91547",
+      "jn-r2-road-50e4e574540c0a67",
+      "jn-r2-road-307cdc38a3765566",
+      "jn-r2-road-242580c36a4210cc",
+      "jn-r2-road-962dc5c082572e10",
+      "jn-r2-road-3e66d33e1bcb1e8c",
+      "q5-c-6796bc64ba180a10"
+    ],
+    "visibleStreets": [
+      "jn-r2-road-ee542da1432c5a4a",
+      "jn-r2-road-abf0c5653d883569",
+      "jn-r2-road-5e52bfc4914bfef7",
+      "jn-r2-road-b1c3866c20c91547",
+      "jn-r2-road-50e4e574540c0a67",
+      "jn-r2-road-307cdc38a3765566",
+      "jn-r2-road-242580c36a4210cc",
+      "jn-r2-road-962dc5c082572e10",
+      "jn-r2-road-3e66d33e1bcb1e8c",
+      "q5-c-6796bc64ba180a10"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g15-jj-150",
+        "videoId": "g15-jj-drive",
+        "time": "00:02:30",
+        "kind": "frame",
+        "note": "道路中央已变为种植分隔带与高杆灯，右侧树冠连续，前方横桥跨越行车方向。",
+        "proof": "tests/footage/15/view-150.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-152",
+        "videoId": "g15-jj-drive",
+        "time": "00:02:32",
+        "kind": "frame",
+        "note": "前方横桥渐近，左侧整排浅色立面，右侧连续行道树，分隔带出现黄绿灌木。",
+        "proof": "tests/footage/15/view-152.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-155",
+        "videoId": "g15-jj-drive",
+        "time": "00:02:35",
+        "kind": "frame",
+        "note": "到东西三路交点前，横向高架、两侧桥墩和桥下信号灯同框，中央绿化带在路口断开。",
+        "proof": "tests/footage/15/view-155.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-158",
+        "videoId": "g15-jj-drive",
+        "time": "00:02:38",
+        "kind": "frame",
+        "note": "过横桥后，左侧隔离带开口有调头标志和高杆，右侧连续树冠。路向延续石泉路，片中改标福兴路。",
+        "proof": "tests/footage/15/view-158.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-250",
+        "videoId": "g15-jj-drive",
+        "time": "00:04:10",
+        "kind": "frame",
+        "note": "和平南路方向前段，左侧红褐与白色楼组及白色护栏，路中连续半球状修剪绿篱。",
+        "proof": "tests/footage/15/view-250.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-260",
+        "videoId": "g15-jj-drive",
+        "time": "00:04:20",
+        "kind": "frame",
+        "note": "横过和平南路口，宽斑马线、横向多车道及西南侧一排浅色多层楼，路口中央高杆灯。",
+        "proof": "tests/footage/15/view-260.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-262",
+        "videoId": "g15-jj-drive",
+        "time": "00:04:22",
+        "kind": "frame",
+        "note": "路口对侧低绿篱由信号杆处重新起始，街角浅色多层楼底部连续门面，右侧人行道通行口。",
+        "proof": "tests/footage/15/view-262.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-266",
+        "videoId": "g15-jj-drive",
+        "time": "00:04:26",
+        "kind": "frame",
+        "note": "离开和平南路口，路中白色护栏、黄绿色球状绿篱延续，右侧整排行道树。",
+        "proof": "tests/footage/15/view-266.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-273",
+        "videoId": "g15-jj-drive",
+        "time": "00:04:33",
+        "kind": "frame",
+        "note": "路中绿带变低，右侧分支开口和多层楼局部，远处信号与高层组团渐近。",
+        "proof": "tests/footage/15/view-273.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-281",
+        "videoId": "g15-jj-drive",
+        "time": "00:04:41",
+        "kind": "frame",
+        "note": "泉安南路交叉口两侧斑马线、左侧浅色斜角楼及右侧浅黄色楼；对面分隔带与路树延续。",
+        "proof": "tests/footage/15/view-281.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-300",
+        "videoId": "g15-jj-drive",
+        "time": "00:05:00",
+        "kind": "frame",
+        "note": "右转进入世纪大道，横向车流与斑马线，路对面两座竖直条带办公楼和山坡，右侧为延伸树带。",
+        "proof": "tests/footage/15/view-300.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-303",
+        "videoId": "g15-jj-drive",
+        "time": "00:05:03",
+        "kind": "frame",
+        "note": "右转完成，左侧中央绿带与右侧连续树荫形成多车道直行走廊。",
+        "proof": "tests/footage/15/view-303.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-310",
+        "videoId": "g15-jj-drive",
+        "time": "00:05:10",
+        "kind": "frame",
+        "note": "右侧住宅塔楼与深红、浅色竖框商业裙楼相接，左为宽绿带，多头路灯可见。",
+        "proof": "tests/footage/15/view-310.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-324",
+        "videoId": "g15-jj-drive",
+        "time": "00:05:24",
+        "kind": "frame",
+        "note": "文景路口前右侧灰白方格楼、旗杆，中央绿带和横向信号。画面中部被车遮挡。",
+        "proof": "tests/footage/15/view-324.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-338",
+        "videoId": "g15-jj-drive",
+        "time": "00:05:38",
+        "kind": "frame",
+        "note": "北行左侧宽绿带，右侧浅色带连续窗的楼排和分支口，向长兴路接近。",
+        "proof": "tests/footage/15/view-338.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-350",
+        "videoId": "g15-jj-drive",
+        "time": "00:05:50",
+        "kind": "frame",
+        "note": "长兴路口前分向箭头与左方调头牌，前方右侧为矩形高层组团，中央带即将中断。",
+        "proof": "tests/footage/15/view-350.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-352",
+        "videoId": "g15-jj-drive",
+        "time": "00:05:52",
+        "kind": "frame",
+        "note": "长兴路宽交叉口，右转角大型商业裙房与浅色方格塔楼，对面左侧弧形多层楼。",
+        "proof": "tests/footage/15/view-352.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-355",
+        "videoId": "g15-jj-drive",
+        "time": "00:05:55",
+        "kind": "frame",
+        "note": "直行出长兴路，左侧连续弧形浅色阳台，右侧高层组团与底部商铺，中央绿化带重新出现。",
+        "proof": "tests/footage/15/view-355.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-363",
+        "videoId": "g15-jj-drive",
+        "time": "00:06:03",
+        "kind": "frame",
+        "note": "迎宾路口前，左前方深米色弧形楼群与中央多头灯，右侧树冠连续。",
+        "proof": "tests/footage/15/view-363.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-387",
+        "videoId": "g15-jj-drive",
+        "time": "00:06:27",
+        "kind": "frame",
+        "note": "北行左弯，右侧白色楼排后连接竖向棕灰高层群，左侧中央绿化与弯道连续。",
+        "proof": "tests/footage/15/view-387.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-389",
+        "videoId": "g15-jj-drive",
+        "time": "00:06:29",
+        "kind": "frame",
+        "note": "右侧多栋米褐高楼竖向线脚清晰，前方出现蓝灰玻璃楼，左侧有浅色低楼。",
+        "proof": "tests/footage/15/view-389.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-391",
+        "videoId": "g15-jj-drive",
+        "time": "00:06:31",
+        "kind": "frame",
+        "note": "左侧浅色住宅排楼和右侧米色竖线高楼夹道，右前蓝色反光矩形楼。",
+        "proof": "tests/footage/15/view-391.jpg",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "id": "g15-jj-393",
+        "videoId": "g15-jj-drive",
+        "time": "00:06:33",
+        "kind": "frame",
+        "note": "近湖光路口的分向箭头，右前两块错列反光玻璃立面、左侧浅色高楼。原片在路口前结束。",
+        "proof": "tests/footage/15/view-393.jpg",
+        "width": 640,
+        "height": 360
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1z8u369EBV",
+    "title": "【东湖片区进入晋江城区】泉州公交31路（圣墓→泉州综合保税区），前方展望",
+    "platform": "哔哩哔哩",
+    "date": "2026-08-08",
+    "access": "原网页普通画质时间轴。部分前挡风玻璃视野受遮挡或发生剪辑，应与路口蓝牌、两侧实物和街口顺序一起核查。",
+    "videoIds": [
+      "g15-eastbus"
+    ],
+    "frames": 13,
+    "previews": 0,
+    "streets": [
+      "fz-r2-9ff55459d7e6e8",
+      "lc-r2-osm-road-lc-095fb722e79d6377",
+      "lc-r2-osm-road-lc-09c531060f3f21eb",
+      "lc-r2-osm-road-lc-2251804b023df507"
+    ],
+    "visibleStreets": [
+      "fz-r2-9ff55459d7e6e8",
+      "lc-r2-osm-road-lc-095fb722e79d6377",
+      "lc-r2-osm-road-lc-09c531060f3f21eb",
+      "lc-r2-osm-road-lc-2251804b023df507"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g15-eastbus-2",
+        "videoId": "g15-eastbus",
+        "time": "00:00:02",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "沿窄路直行，左为有蓝色宣传栏的围墙，右侧有停车线、行道树和浅色院墙。",
+        "proof": "tests/footage/15/east-2.jpg"
+      },
+      {
+        "id": "g15-eastbus-5",
+        "videoId": "g15-eastbus",
+        "time": "00:00:05",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "左侧红色门柱及出入口渐近，路缘转角紧接带黄黑标志的立杆，前方蓝色墙栏和右侧停车线连续。",
+        "proof": "tests/footage/15/east-5.jpg"
+      },
+      {
+        "id": "g15-eastbus-7",
+        "videoId": "g15-eastbus",
+        "time": "00:00:07",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "黄黑立杆在左侧开口后方，路面可见黄色网格和两处井盖，右侧是一列树和浅色围墙。",
+        "proof": "tests/footage/15/east-7.jpg"
+      },
+      {
+        "id": "g15-eastbus-10",
+        "videoId": "g15-eastbus",
+        "time": "00:00:10",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "向前经过蓝色墙栏，左侧有横巷开口和蓝色箱体。右侧停车排向前延伸，远处浅色长楼见连续开窗。",
+        "proof": "tests/footage/15/east-10.jpg"
+      },
+      {
+        "id": "g15-eastbus-105",
+        "videoId": "g15-eastbus",
+        "time": "00:01:45",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "前方多根灰色方柱上有圆灯，横梁后排列红旗，路口树木与右边小亭同框。",
+        "proof": "tests/footage/15/east-105.jpg"
+      },
+      {
+        "id": "g15-eastbus-108",
+        "videoId": "g15-eastbus",
+        "time": "00:01:48",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "竖牌上可辨泉州市鲤城区人民政府，门柱前有石狮；仅取公共机关门头作地理定位。",
+        "proof": "tests/footage/15/east-108.jpg"
+      },
+      {
+        "id": "g15-eastbus-110",
+        "videoId": "g15-eastbus",
+        "time": "00:01:50",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "画面右侧为外挑浅色连续栏杆，下方多块招带，前方海滨二字出现在转角楼屋顶上方。",
+        "proof": "tests/footage/15/east-110.jpg"
+      },
+      {
+        "id": "g15-eastbus-111",
+        "videoId": "g15-eastbus",
+        "time": "00:01:51",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "路口蓝色实物指示牌清楚列出新门街、中山路、新华路。后方低楼弧形转角和更高圆角楼并列。",
+        "proof": "tests/footage/15/east-111.jpg"
+      },
+      {
+        "id": "g15-eastbus-112",
+        "videoId": "g15-eastbus",
+        "time": "00:01:52",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "路对面左侧有广告板，中央红色转角带两扇尖拱窗罩和横向白线，右侧另有较高圆角楼。",
+        "proof": "tests/footage/15/east-112.jpg"
+      },
+      {
+        "id": "g15-eastbus-113",
+        "videoId": "g15-eastbus",
+        "time": "00:01:53",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "近景清楚分辨弧角楼首层柱距、上面三排窗与顶部矮栏，和左侧横栅建筑间有明显接缝。",
+        "proof": "tests/footage/15/east-113.jpg"
+      },
+      {
+        "id": "g15-eastbus-118",
+        "videoId": "g15-eastbus",
+        "time": "00:01:58",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "同一街角前后相继入镜，外墙浅色竖线和屋顶双弧冠可见，后面高楼轮廓独立。",
+        "proof": "tests/footage/15/east-118.jpg"
+      },
+      {
+        "id": "g15-eastbus-122",
+        "videoId": "g15-eastbus",
+        "time": "00:02:02",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "转向后右侧出现通长柱廊，红褐首层，树列中有蓝色停靠牌。",
+        "proof": "tests/footage/15/east-122.jpg"
+      },
+      {
+        "id": "g15-eastbus-125",
+        "videoId": "g15-eastbus",
+        "time": "00:02:05",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "沿右侧连续建筑和树列行进，前方行人过街标识，底层遮檐在立柱上延续。",
+        "proof": "tests/footage/15/east-125.jpg"
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1Vp4y1B7na",
+    "title": "【QZ-11】【4K】【闽南语报站】泉州公交33路，福厦高铁泉州站→泉州汽车站 前方展望（POV）",
+    "platform": "哔哩哔哩",
+    "date": "2020-12-25",
+    "access": "网页原播放器普通画质。视频经过加速，按时间轴定位后逐帧核查，路名和街景为拍摄时状态。",
+    "videoIds": [
+      "g15-north"
+    ],
+    "frames": 17,
+    "previews": 0,
+    "streets": [
+      "fz-r2-5ffbcd14d7416d",
+      "q5-c-c492cb62b035688f",
+      "q5-c-5b0b875128d172f7",
+      "q5-c-ece81c7c981b1ec4",
+      "q5-c-67755d0bb674db68",
+      "q5-c-673ad554606abcfb",
+      "q5-c-19d119f204bf12f9"
+    ],
+    "visibleStreets": [
+      "fz-r2-5ffbcd14d7416d",
+      "q5-c-c492cb62b035688f",
+      "q5-c-5b0b875128d172f7",
+      "q5-c-ece81c7c981b1ec4",
+      "q5-c-67755d0bb674db68",
+      "q5-c-673ad554606abcfb",
+      "q5-c-19d119f204bf12f9"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g15-north-135-3",
+        "videoId": "g15-north",
+        "time": "00:02:15.300",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "越过候车亭，右边路缘向南回折并开放路口，绿化带从开口另一侧开始，后方浅色楼前有台阶。",
+        "proof": "tests/footage/15/north-135.3.jpg"
+      },
+      {
+        "id": "g15-north-135-4",
+        "videoId": "g15-north",
+        "time": "00:02:15.400",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "三中队实物蓝牌在头顶，左侧中央绿篱中断，右侧开口的铺装与车道相接，转角后树列和绿化带延续。",
+        "proof": "tests/footage/15/north-135.4.jpg"
+      },
+      {
+        "id": "g15-north-149",
+        "videoId": "g15-north",
+        "time": "00:02:29",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "西湖公园后的浅弯结束，左侧停车位、矮隔离桩和密集乔木相邻，双黄线贯通。",
+        "proof": "tests/footage/15/north-149.jpg"
+      },
+      {
+        "id": "g15-north-154",
+        "videoId": "g15-north",
+        "time": "00:02:34",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "两侧树列夹持，直行双黄线，右侧出入口有修剪绿篱，后方楼体被树遮挡。",
+        "proof": "tests/footage/15/north-154.jpg"
+      },
+      {
+        "id": "g15-north-157",
+        "videoId": "g15-north",
+        "time": "00:02:37",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "右方候车亭紧贴树列，地面有直行箭头，前方蓝色方向牌在树冠下露出。",
+        "proof": "tests/footage/15/north-157.jpg"
+      },
+      {
+        "id": "g15-north-161-7",
+        "videoId": "g15-north",
+        "time": "00:02:41.700",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "过建南花园站后路面及上方蓝牌同框，左右分指泉山路和西贤路，前方双向车道由树列围合。",
+        "proof": "tests/footage/15/north-161.7.jpg"
+      },
+      {
+        "id": "g15-north-172",
+        "videoId": "g15-north",
+        "time": "00:02:52",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "路口前左边围挡终止于横街，有绿白招牌的弧角楼面向车道，右侧开口前有过街标志。",
+        "proof": "tests/footage/15/north-172.jpg"
+      },
+      {
+        "id": "g15-north-160",
+        "videoId": "g15-north",
+        "time": "00:02:40",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "行车右侧直行兼右转箭头，路缘绿篱断开，横向出入口与转弯车辆可见，左侧受遮挡。",
+        "proof": "tests/footage/15/north-160.jpg"
+      },
+      {
+        "id": "g15-north-160-7",
+        "videoId": "g15-north",
+        "time": "00:02:40.700",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "斑马线右端接铺装开口，再往前是绿篱和西湖街预告牌。",
+        "proof": "tests/footage/15/north-160.7.jpg"
+      },
+      {
+        "id": "g15-north-175",
+        "videoId": "g15-north",
+        "time": "00:02:55",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "左侧施工围挡收口，横向车流从带弧角的白色楼前经过，路面与新华路相连。",
+        "proof": "tests/footage/15/north-175.jpg"
+      },
+      {
+        "id": "g15-north-175-5",
+        "videoId": "g15-north",
+        "time": "00:02:55.500",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "斑马线左端对角处白色宽檐下绿白招牌环绕，临时护栏与过街口可辨。",
+        "proof": "tests/footage/15/north-175.5.jpg"
+      },
+      {
+        "id": "g15-north-176",
+        "videoId": "g15-north",
+        "time": "00:02:56",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "到达交点，右侧横街路面、转角楼底的红色横招、围挡与过街车流可见。",
+        "proof": "tests/footage/15/north-176.jpg"
+      },
+      {
+        "id": "g15-north-186",
+        "videoId": "g15-north",
+        "time": "00:03:06",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "树列间双黄线过渡到路口分向段，车道蓝牌、右方围挡及远处黄色拱门同向可见。",
+        "proof": "tests/footage/15/north-186.jpg"
+      },
+      {
+        "id": "g15-north-188",
+        "videoId": "g15-north",
+        "time": "00:03:08",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "右转箭头与沿路蓝色围挡，前面横路上方出现信号灯，黄色拱门渐近。",
+        "proof": "tests/footage/15/north-188.jpg"
+      },
+      {
+        "id": "g15-north-189",
+        "videoId": "g15-north",
+        "time": "00:03:09",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "开元寺方向指引牌在右边，单独右转车道通向信号灯和左侧车队前的交叉口。",
+        "proof": "tests/footage/15/north-189.jpg"
+      },
+      {
+        "id": "g15-north-190",
+        "videoId": "g15-north",
+        "time": "00:03:10",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "第一道斑马线、横向路面、路口信号和黄色拱门同时可见。左前建筑红瓦浅色，右前为浅色高楼。",
+        "proof": "tests/footage/15/north-190.jpg"
+      },
+      {
+        "id": "g15-north-190-5",
+        "videoId": "g15-north",
+        "time": "00:03:10.500",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "穿越路口时，前方第二道斑马线、横街右侧近景和黄色拱门下方的绿化带清楚可见。",
+        "proof": "tests/footage/15/north-190.5.jpg"
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1UFaKzbEed",
+    "title": "【泉州南安一线牵兼厦泉运转核心线路】泉州公交K207路POV（温陵路公交首末站→南安石井泉金客运码头）前方展望",
+    "platform": "哔哩哔哩",
+    "date": "2025-09-05",
+    "access": "公开网页普通画质。先沿南迎宾大道由泉州南高速跨线桥驶到紫帽高架，再过后厝街站，转入辅道经苏垵路口。",
+    "videoIds": [
+      "g15-k207"
+    ],
+    "frames": 7,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-ba46a3efa03c2aff",
+      "jn-r2-road-726c6de33315b80e",
+      "js-r2-b5c14bca1d4bde"
+    ],
+    "visibleStreets": [
+      "jn-r2-road-ba46a3efa03c2aff",
+      "jn-r2-road-726c6de33315b80e",
+      "js-r2-b5c14bca1d4bde"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g15-k207-267",
+        "videoId": "g15-k207",
+        "time": "00:04:27",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "桥下平交口，近端斑马线外为横向路面，右转支道由带红白立柱的绿岛分隔，左方桥墩成排。",
+        "proof": "tests/footage/15/k207-267.jpg"
+      },
+      {
+        "id": "g15-k207-270",
+        "videoId": "g15-k207",
+        "time": "00:04:30",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "横向行车穿过桥下，右侧岛尖和近侧横街边缘可见，车道正前方是另一道斑马线。",
+        "proof": "tests/footage/15/k207-270.jpg"
+      },
+      {
+        "id": "g15-k207-272-5",
+        "videoId": "g15-k207",
+        "time": "00:04:32.500",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "经过近侧岛尖后，横街另一半铺装延伸至对侧花坛。桥墩下黄黑警示带与远处白线同框。",
+        "proof": "tests/footage/15/k207-272.5.jpg"
+      },
+      {
+        "id": "g15-k207-273",
+        "videoId": "g15-k207",
+        "time": "00:04:33",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "镜头已过路中，横街远端的斑马线与桥侧分隔岛边缘相接，远端路缘在右方回转。",
+        "proof": "tests/footage/15/k207-273.jpg"
+      },
+      {
+        "id": "g15-k207-312",
+        "videoId": "g15-k207",
+        "time": "00:05:12",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "辅道接近信号路口，左边绿带终止，前方开口和横向货车、对侧山体同框。",
+        "proof": "tests/footage/15/k207-312.jpg"
+      },
+      {
+        "id": "g15-k207-314",
+        "videoId": "g15-k207",
+        "time": "00:05:14",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "近侧斑马线左方接横向铺装，对角为长段绿色围挡和黄黑隔离块。",
+        "proof": "tests/footage/15/k207-314.jpg"
+      },
+      {
+        "id": "g15-k207-318",
+        "videoId": "g15-k207",
+        "time": "00:05:18",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "横向路面在左侧和辅道贯通，路口对面树列从分隔岛向右弯曲。",
+        "proof": "tests/footage/15/k207-318.jpg"
+      }
+    ]
+  },
+  {
+    "url": "https://www.bilibili.com/video/BV1a13UzKEqY",
+    "title": "【泉州公交·直插晋江，东进石狮】泉州K902路POV 海峡体育中心首末站-石狮服装城客运站",
+    "platform": "哔哩哔哩",
+    "date": "2025-07-05",
+    "access": "公开原播放器普通画质。加速镜头，先跳到所在整秒，再逐帧核对。路口只证明入镜的局部，车内插图不作证。",
+    "videoIds": [
+      "g15-k902"
+    ],
+    "frames": 13,
+    "previews": 0,
+    "streets": [
+      "fz-r2-b3d77bd297bf2d",
+      "fz-r2-cf0545f5f9dff8",
+      "fz-r2-d1ac9c146e515f",
+      "fz-r2-84449da3227713",
+      "fz-r2-0e13698ec45eca",
+      "fz-r2-6bf2b79345c49f"
+    ],
+    "visibleStreets": [
+      "fz-r2-b3d77bd297bf2d",
+      "fz-r2-cf0545f5f9dff8",
+      "fz-r2-d1ac9c146e515f",
+      "fz-r2-84449da3227713",
+      "fz-r2-0e13698ec45eca",
+      "fz-r2-6bf2b79345c49f"
+    ],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g15-k902-39-3",
+        "videoId": "g15-k902",
+        "time": "00:00:39.300",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "右侧树篱在指路牌前中断，白车从右方支路探出，车前可见交叉口铺装。",
+        "proof": "tests/footage/15/k902-39.3.jpg"
+      },
+      {
+        "id": "g15-k902-39-6",
+        "videoId": "g15-k902",
+        "time": "00:00:39.600",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "转角路缘、路灯和蓝色桶在画面右侧，白车车头朝向镜头。",
+        "proof": "tests/footage/15/k902-39.6.jpg"
+      },
+      {
+        "id": "g15-k902-42",
+        "videoId": "g15-k902",
+        "time": "00:00:42",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "斑马线向两侧延伸，左侧分隔岛结束，右侧开口有黄红色条幅和横向车辆。",
+        "proof": "tests/footage/15/k902-42.jpg"
+      },
+      {
+        "id": "g15-k902-42-3",
+        "videoId": "g15-k902",
+        "time": "00:00:42.300",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "驶过横街后路侧重新出现树篱，地面可见白色导向箭头。",
+        "proof": "tests/footage/15/k902-42.3.jpg"
+      },
+      {
+        "id": "g15-k902-42-8",
+        "videoId": "g15-k902",
+        "time": "00:00:42.800",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "停车列和路侧隔离栏在右方缺口前结束。",
+        "proof": "tests/footage/15/k902-42.8.jpg"
+      },
+      {
+        "id": "g15-k902-43",
+        "videoId": "g15-k902",
+        "time": "00:00:43",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "可见横向铺装，转角橙色招牌旁为蓝白带状立面，前方蓝色跨路桥。",
+        "proof": "tests/footage/15/k902-43.jpg"
+      },
+      {
+        "id": "g15-k902-43-2",
+        "videoId": "g15-k902",
+        "time": "00:00:43.200",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "经过街角，红色店面与绿色招牌先后出现。",
+        "proof": "tests/footage/15/k902-43.2.jpg"
+      },
+      {
+        "id": "g15-k902-125-5",
+        "videoId": "g15-k902",
+        "time": "00:02:05.500",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "右侧斑马线与横街铺装相接，街角长白色门楣下有深蓝色遮棚，路侧停有汽车。",
+        "proof": "tests/footage/15/k902-125.5.jpg"
+      },
+      {
+        "id": "g15-k902-125-6",
+        "videoId": "g15-k902",
+        "time": "00:02:05.600",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "右侧斑马线和路口的两轮车可见，右上角插图不计。",
+        "proof": "tests/footage/15/k902-125.6.jpg"
+      },
+      {
+        "id": "g15-k902-127-7",
+        "videoId": "g15-k902",
+        "time": "00:02:07.700",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "右方交叉口铺装旁有停放的汽车，转角为红橙色楼体和白色横带。",
+        "proof": "tests/footage/15/k902-127.7.jpg"
+      },
+      {
+        "id": "g15-k902-127-8",
+        "videoId": "g15-k902",
+        "time": "00:02:07.800",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "前方为绿灯，街口斑马线和右侧红色招牌同框。",
+        "proof": "tests/footage/15/k902-127.8.jpg"
+      },
+      {
+        "id": "g15-k902-132",
+        "videoId": "g15-k902",
+        "time": "00:02:12",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "右侧路缘转弯，支路铺装可见，岛上蓝色慢行标志与白车同框。",
+        "proof": "tests/footage/15/k902-132.jpg"
+      },
+      {
+        "id": "g15-k902-132-3",
+        "videoId": "g15-k902",
+        "time": "00:02:12.300",
+        "kind": "frame",
+        "width": 640,
+        "height": 360,
+        "note": "驶过开口，前方蓝色分道指示牌和下穿口可见。",
+        "proof": "tests/footage/15/k902-132.3.jpg"
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202501/t20250118_3132274.htm",
+    "title": "晋江五店市国潮街区开街 “人气旺”带动“消费火”",
+    "platform": "晋江市人民政府",
+    "date": "2025-01-18",
+    "access": "打开原新闻页，在正文视频暂停后将进度条拖至相应时码。完整片长约 03:10。",
+    "videoIds": [
+      "g16-jj-20250118"
+    ],
+    "frames": 5,
+    "previews": 0,
+    "streets": [],
+    "visibleStreets": [],
+    "buildings": [],
+    "timestamps": [
+      {
+        "id": "g16-jj-20250118-0215",
+        "videoId": "g16-jj-20250118",
+        "time": "00:02:15",
+        "kind": "frame",
+        "note": "高处俯看铺地步道及成排红色灯架，左侧密集低矮坡瓦顶和内院，右侧多栋白边折线檐、红砖色新楼，远处为高层街坊。",
+        "proof": "tests/footage/16/wudian-135.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g16-jj-20250118-0218",
+        "videoId": "g16-jj-20250118",
+        "time": "00:02:18",
+        "kind": "frame",
+        "note": "另一方向的斜俯视。左部新楼有灰白收边和折坡瓦顶，右侧为低矮旧街房，中央有大型白色活动装置，装置不得作为建筑几何。",
+        "proof": "tests/footage/16/wudian-138.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g16-jj-20250118-0219",
+        "videoId": "g16-jj-20250118",
+        "time": "00:02:19",
+        "kind": "frame",
+        "note": "临广场的新楼正立面有“超级安踏”招牌和右缘数字 8，两层可见，左部通高玻璃分格，右部深红砖色柱墩，首层玻璃门。",
+        "proof": "tests/footage/16/wudian-139.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g16-jj-20250118-0221",
+        "videoId": "g16-jj-20250118",
+        "time": "00:02:21",
+        "kind": "frame",
+        "note": "可用店招、右侧 8 字牌及左侧社区服务中心邻接关系复查同一面。上层可见深框横窗，红棕瓦顶边缘为浅灰白色，前景装置遮住中部底层。",
+        "proof": "tests/footage/16/wudian-141.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g16-jj-20250118-0223",
+        "videoId": "g16-jj-20250118",
+        "time": "00:02:23",
+        "kind": "frame",
+        "note": "另一街段左侧上下两排拱券、浅色栏杆、红砖色柱和檐下平带，右侧红砖墙上有一排镂空小栏杆。灯架沿步道连续排布。",
+        "proof": "tests/footage/16/wudian-143.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202411/t20241123_3108811.htm",
+    "title": "首届梧林戏剧周开幕",
+    "platform": "晋江市人民政府",
+    "date": "2024-11-23",
+    "access": "打开新闻正文播放器，暂停后拖至 01:26 至 01:29。看右侧较高的戏台和左后方窄塔，01:30 已切到另一处临水活动台。",
+    "videoIds": [
+      "g16-opera"
+    ],
+    "frames": 3,
+    "previews": 0,
+    "streets": [
+      "jn-r2-road-d1c3a560306ae42a"
+    ],
+    "visibleStreets": [],
+    "buildings": [
+      "jn-r2-building-osm-way-1217925579-p01-jn"
+    ],
+    "timestamps": [
+      {
+        "id": "g16-opera-86",
+        "videoId": "g16-opera",
+        "time": "00:01:26",
+        "kind": "frame",
+        "note": "航拍向前推进。右侧多排矮屋顶后，独立木构戏台背面有长出檐和两端翘起的高脊。左后有窄塔，隔着低矮红厝和前场。",
+        "proof": "tests/footage/16/opera-86.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g16-opera-88",
+        "videoId": "g16-opera",
+        "time": "00:01:28",
+        "kind": "frame",
+        "note": "右侧戏台屋面有清楚的陶色瓦垄、浅色弧形脊和挑角。下方木背板有竖向框，沿台一侧露空。背景及前景的多排坡瓦不属于该单体。",
+        "proof": "tests/footage/16/opera-88.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "id": "g16-opera-89",
+        "videoId": "g16-opera",
+        "time": "00:01:29",
+        "kind": "frame",
+        "note": "右侧侧边高出相邻房屋的独立檐角清楚。中部有树和广场人群，戏台下沿被近处房顶遮挡，不推出入开口、层数和总高。",
+        "proof": "tests/footage/16/opera-89.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>同一街口 · 街景对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#11282d;color:#eaf2e9;font:15px/1.6 'Microsoft Yahei',sans-serif}main{max-width:1456px;margin:auto;padding:22px 4vw 32px}header,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;margin:0 0 19px}header p{margin:0;color:#a2c6bf;font-size:13px}h1{font:700 26px/1.4 'Songti SC','SimSun',serif;letter-spacing:2px;margin:0 0 4px}a,button{font:inherit;cursor:pointer;text-decoration:none;color:inherit;background:none;border:1px solid #3e5c60;border-radius:9px;padding:6px 14px}button:hover,a:hover{background:#214448;border-color:#83adab}button[aria-pressed=true]{background:#edc68a;border-color:#edc68a;color:#173739}a{font-size:14px}#compare{position:relative;margin:20px auto;overflow:hidden;width:min(100%,112vh);aspect-ratio:8/5;border-radius:13px;background:#214348;isolation:isolate;box-shadow:0 9px 35px #091d215e;--p:48%}#compare img{width:100%;height:100%;position:absolute;object-fit:contain;inset:0}#after{clip-path:inset(0 0 0 var(--p))}#compare b{position:absolute;top:16%;font-size:13px;background:#0d2529dc;color:white;border-radius:6px;padding:6px 11px;pointer-events:none;box-shadow:0 1px 8px #10242730}#left{left:3%}#right{right:3%;color:#ffcf8f!important}#bar{position:absolute;left:var(--p);height:100%;top:0;width:2px;background:#fff3cb;box-shadow:0 0 6px #2c392d}#bar:after{content:"‹  ›";position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);width:43px;height:43px;background:#fff5d8;color:#173739;display:grid;place-content:center;border-radius:50%;font:bold 25px sans-serif;box-shadow:0 2px 12px #142c2777}input{opacity:0;position:absolute;inset:0;width:100%;height:100%;cursor:ew-resize;touch-action:pan-y;margin:0}#compare:focus-within{outline:2px solid #edc68a}footer{justify-content:center;color:#b7d3d0;font-size:13px}footer button{font-size:13px;padding:4px 12px}#note{margin:16px auto 0;font-size:12px;color:#acc4c1;text-align:center}nav{justify-content:center;gap:7px}nav button{font-size:14px}header>a{margin-left:auto}#game{background:#236458;border-color:#2c7c6f}#caption{text-align:center;color:#f0d6a2;font-size:15px;margin-top:15px}#caption strong{color:white;margin-right:12px}@media(max-width:700px){main{padding:18px 10px}header>a{margin-left:0}nav button{font-size:13px;padding:6px 9px}#compare b{font-size:10px;padding:4px 7px}#bar:after{font-size:18px;width:30px;height:30px}footer span{width:100%;text-align:center}#caption{font-size:13px}}
+#compare b{top:24%}
+</style>
+<main>
+<header><div><h1>同一街口 · 街景对照</h1><p>网上泉州　/　前三步扩建　/　离线游戏截图</p></div><a href="百镇验收地图.html">查看全部镇街 ↗</a><a id="game" target="qzGame" href="../../网上泉州·百镇漫游.html">到这个街口 ↗</a></header>
+<nav id="towns"></nav>
+<div id="caption" aria-live="polite"></div>
+<div id="compare">
+<img id="before" alt="第一版的街景">
+<img id="after" alt="补密和绿化后的街景">
+<b id="left">补密前</b><b id="right">补密后</b><div id="bar"></div>
+<input type="range" min="0" max="100" value="48" aria-label="左右移动分隔线查看补密前后">
+</div>
+<footer><button data-x="100">只看之前</button><button data-x="48">左右对照</button><button data-x="0">只看现在</button><span>拖动分隔线或用方向键对照</span></footer>
+<div id="note">画面来自相同游戏入口，时钟与行人位置可能不同。新增楼群、路树和店面外观含推估。道路数据 © OpenStreetMap contributors。</div>
+</main>
+<script>
+const arr=[{"town":"洛阳镇","entryId":"q5-c-d0186131f44159ec","district":"泉州台商投资区","sample":"西亭街"},{"town":"马甲镇","entryId":"q5-c-64cdef451966f3a0","district":"洛江区","sample":"X304 · 未命名道路 · 360002974"},{"town":"崇武镇","entryId":"q5-c-9ac9405f3ec6b451","district":"惠安县","sample":"未命名居住街巷 · 589917768"},{"town":"九都镇","entryId":"q5-c-595b8192e951cb14","district":"南安市","sample":"未命名居住街巷 · 360056404"},{"town":"山腰街道","entryId":"q5-c-d7b9a43ff535f300","district":"泉港区","sample":"中兴街"},{"town":"祥芝镇","entryId":"q5-c-9f2ad74757c0da82","district":"石狮市","sample":"石祥路"},{"town":"东海街道","entryId":"q5-c-fc4967ec0e81ebb5","district":"丰泽区","sample":"滨海街"},{"town":"清源街道","entryId":"q5-c-b0011be708516090","district":"丰泽区","sample":"泉山路"}]
+const $=q=>document.querySelector(q)
+function bar(v){
+ $('input').value=v
+ $('#compare').style.setProperty('--p',v+'%')
+ $('#left').hidden=v<21;$('#right').hidden=v>79
+}
+$('input').oninput=e=>bar(+e.currentTarget.value)
+for(const b of document.querySelectorAll('[data-x]'))b.onclick=()=>bar(+b.dataset.x)
+for(const r of arr){
+ const b=document.createElement('button')
+ b.textContent=r.town
+ b.onclick=()=>{
+  for(const s of $('#towns').children)s.setAttribute('aria-pressed',s===b)
+  $('#before').src='首包/路面-'+r.town+'.jpg'
+  $('#after').src='离线/路面-'+r.town+'.jpg'
+  $('#game').href='../../网上泉州·百镇漫游.html#street='+encodeURIComponent(r.entryId)
+  $('#caption').textContent=r.district+'  /  '+r.town+'　·　'+r.sample
+  bar(43)
+ }
+ $('#towns').append(b)
+}
+$('#towns').firstElementChild.click()
+</script>
+</html>

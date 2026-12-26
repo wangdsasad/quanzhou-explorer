@@ -1,0 +1,3886 @@
+{
+  "offline": true,
+  "render": true,
+  "errors": [],
+  "external": [],
+  "checked": [
+    {
+      "street": "fz-r2-52593ec28427a7",
+      "frames": 4,
+      "subjects": 1
+    },
+    {
+      "street": "fz-r2-a987af6e697cce",
+      "frames": 9,
+      "subjects": 2
+    },
+    {
+      "street": "fz-r2-3ff5720edfe2bb",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-b4b14e336490cb",
+      "frames": 6,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-083e0d658325f6fc",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-01acbc42a11652a5",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-8582667efa34b75c",
+      "frames": 11,
+      "subjects": 1
+    },
+    {
+      "street": "q5-c-cc9d61c6dbff3dfb",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-f843ccdc41382f48",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-7b069dcce230e669",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-b577659c0a336676",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-9393d00ec4dd04b6",
+      "frames": 10,
+      "subjects": 2
+    },
+    {
+      "street": "q5-c-1f1eb84fd662d82a",
+      "frames": 6,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-327c15e9a8ab3019",
+      "frames": 13,
+      "subjects": 1
+    },
+    {
+      "street": "q5-c-14e256abc7e98c47",
+      "frames": 8,
+      "subjects": 3
+    },
+    {
+      "street": "q5-c-b0eb37612d84bca7",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-eef3ebe767b20af5",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-01c45350f5495af5",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-8cc09c4c6a72fd7e",
+      "frames": 6,
+      "subjects": 1
+    },
+    {
+      "street": "q5-c-22f6334de99c58f1",
+      "frames": 6,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-a3985971ec37012a",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-0ee943d66072fc10",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-1b8ceacea354b055",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-d0284f9c4b3cdc08",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-60407769e4e63876",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-c1a6fd0faafa9781",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-fd5b6b1372af34d1",
+      "frames": 5,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-2fe988f2dfb03443",
+      "frames": 5,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-4a41db1a11006a25",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-fc4cd838a94fbea3",
+      "frames": 5,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-05fb86ef2d017726",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-419b273289b28f7c",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-df8465742814b6c6",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-ad427700f9f4a2f9",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-9118c8681cfb6c",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-79bb7bc82f04dc",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-de69a35ed95afb",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-5f3d1065401aef",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-919d8d798104a4",
+      "frames": 6,
+      "subjects": 1
+    },
+    {
+      "street": "fz-r2-d72e3beb88ba94",
+      "frames": 9,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-e849b656ed2856",
+      "frames": 3,
+      "subjects": 1
+    },
+    {
+      "street": "fz-r2-bb43090061d518",
+      "frames": 5,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-1ca947f24b05c7",
+      "frames": 8,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-9ff55459d7e6e8",
+      "frames": 13,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-89f36a3e62dd81",
+      "frames": 9,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-b3d77bd297bf2d",
+      "frames": 9,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-cf0545f5f9dff8",
+      "frames": 7,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-de192b820bb704",
+      "frames": 13,
+      "subjects": 1
+    },
+    {
+      "street": "fz-r2-8743295cd4c8e8",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-a4478d86fa0c70",
+      "frames": 5,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-85750f303ee70d76",
+      "frames": 4,
+      "subjects": 1
+    },
+    {
+      "street": "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "frames": 12,
+      "subjects": 8
+    },
+    {
+      "street": "lc-r2-osm-road-lc-0bc4a611091a815f",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-32787f17011f13e6",
+      "frames": 5,
+      "subjects": 1
+    },
+    {
+      "street": "lc-r2-osm-road-lc-f0ae8558439630e2",
+      "frames": 3,
+      "subjects": 1
+    },
+    {
+      "street": "lc-r2-osm-road-lc-03f116beaa9dd44d",
+      "frames": 5,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-1abcd8cc44327616",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-64d1006abca7996e",
+      "frames": 2,
+      "subjects": 1
+    },
+    {
+      "street": "lc-r2-osm-road-lc-43c5c4add9133b50",
+      "frames": 2,
+      "subjects": 1
+    },
+    {
+      "street": "lc-r2-osm-road-lc-e8867adc66f6334d",
+      "frames": 3,
+      "subjects": 1
+    },
+    {
+      "street": "lc-r2-osm-road-lc-d08fc9fac75bcd58",
+      "frames": 7,
+      "subjects": 1
+    },
+    {
+      "street": "q5-c-1bc293fafcad54dc",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-d8f7ee77b14d8808",
+      "frames": 1,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-6e0d90daf25ff80b",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-095fb722e79d6377",
+      "frames": 12,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-9973223e872e6186",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-e24a7f2bc1d60ede",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-f8d2dad1e4899192",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-b73d345c3f9254f2",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-2dd0e32beda0a116",
+      "frames": 5,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-913baf9f2aac8fd8",
+      "frames": 5,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-178651e422ccddbf",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-5cf85a8dd187cc67",
+      "frames": 8,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-45cdb20cc2d5c7d6",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-95e76cad245ae533",
+      "frames": 6,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-ec9f002a933afb27",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-3bcf7b21c81dd577",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-64e9c5d7751246e5",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-5a824a41e83ffba2",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-a30ad8b33f682bf0",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-09c531060f3f21eb",
+      "frames": 5,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-2251804b023df507",
+      "frames": 5,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-264ba16c88a9ad07",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-6f129af568fb4461",
+      "frames": 7,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-f0bf5f71c73db16c",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-8bb5bf133b6bdedd",
+      "frames": 3,
+      "subjects": 1
+    },
+    {
+      "street": "lc-r2-osm-road-lc-54a2e51d4efe6a0a",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-248fbe4dffadd043",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-b6690f0c8df1a1b6",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-7062607dfa21b383",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-ecdd7c08fc92b9fa",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-10794e8162edfc28",
+      "frames": 5,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-d51697a96e321f93",
+      "frames": 4,
+      "subjects": 1
+    },
+    {
+      "street": "lc-r2-osm-road-lc-8739e70d22bb3f29",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "lc-r2-osm-road-lc-2cb5c95cf1efb1bb",
+      "frames": 5,
+      "subjects": 1
+    },
+    {
+      "street": "lc-r2-osm-road-lc-3f192653b276c5f4",
+      "frames": 5,
+      "subjects": 1
+    },
+    {
+      "street": "lc-r2-osm-road-lc-e38e057eefd39392",
+      "frames": 5,
+      "subjects": 2
+    },
+    {
+      "street": "lc-r2-osm-road-lc-54adc83c1078fad5",
+      "frames": 8,
+      "subjects": 4
+    },
+    {
+      "street": "jn-r2-road-d1c3a560306ae42a",
+      "frames": 9,
+      "subjects": 4
+    },
+    {
+      "street": "jn-r2-road-17adef58bf548598",
+      "frames": 1,
+      "subjects": 1
+    },
+    {
+      "street": "q5-c-14ef17913b76d1b6",
+      "frames": 3,
+      "subjects": 1
+    },
+    {
+      "street": "jn-r2-road-ee542da1432c5a4a",
+      "frames": 8,
+      "subjects": 1
+    },
+    {
+      "street": "jn-r2-road-f7fd94ac481f447d",
+      "frames": 4,
+      "subjects": 3
+    },
+    {
+      "street": "q5-c-bf34f746c5aceefc",
+      "frames": 1,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-8fa81fb828d1e85d",
+      "frames": 1,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-d960d77b217ab1d6",
+      "frames": 1,
+      "subjects": 0
+    },
+    {
+      "street": "jn-r2-road-0689b8f3c29d1d53",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "jn-r2-road-f198630dfb59e311",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "jn-r2-road-707aae8cd207a5ae",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "jn-r2-road-196e60614919035d",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-2f2d6e69c64c8d9a",
+      "frames": 4,
+      "subjects": 1
+    },
+    {
+      "street": "q5-c-b5ae78a3af74b9a2",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-e8c9364a35613e25",
+      "frames": 2,
+      "subjects": 1
+    },
+    {
+      "street": "q5-c-80ddefe32abb4ae1",
+      "frames": 2,
+      "subjects": 1
+    },
+    {
+      "street": "q5-c-16f2345975d11e7d",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-4f2d553542d0c2a1",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "js-r2-4574e9bcb1bb46",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-639ef9746abe0bf8",
+      "frames": 3,
+      "subjects": 1
+    },
+    {
+      "street": "js-r2-64925d567c1d75",
+      "frames": 3,
+      "subjects": 1
+    },
+    {
+      "street": "q5-c-ba83bbe5d417152f",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-e3d463be63c372df",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "js-r2-8f2aed58b3abf4",
+      "frames": 5,
+      "subjects": 0
+    },
+    {
+      "street": "js-r2-13855488ec2649",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "js-r2-d900460faeb778",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "js-r2-ea245b3a580163",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-780a9c05933f40ae",
+      "frames": 4,
+      "subjects": 2
+    },
+    {
+      "street": "js-r2-7a8d6d97f84ddc",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "js-r2-2b96f4c9184de0",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "js-r2-a3bbedc00df962",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "jn-r2-road-abf0c5653d883569",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "jn-r2-road-5e52bfc4914bfef7",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "jn-r2-road-b1c3866c20c91547",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "jn-r2-road-50e4e574540c0a67",
+      "frames": 1,
+      "subjects": 0
+    },
+    {
+      "street": "jn-r2-road-307cdc38a3765566",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "jn-r2-road-242580c36a4210cc",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "jn-r2-road-962dc5c082572e10",
+      "frames": 5,
+      "subjects": 0
+    },
+    {
+      "street": "jn-r2-road-3e66d33e1bcb1e8c",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-6796bc64ba180a10",
+      "frames": 4,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-5ffbcd14d7416d",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-c492cb62b035688f",
+      "frames": 5,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-5b0b875128d172f7",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-ece81c7c981b1ec4",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-67755d0bb674db68",
+      "frames": 1,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-673ad554606abcfb",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "q5-c-19d119f204bf12f9",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "jn-r2-road-ba46a3efa03c2aff",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "jn-r2-road-726c6de33315b80e",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "js-r2-b5c14bca1d4bde",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-d1ac9c146e515f",
+      "frames": 3,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-84449da3227713",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-0e13698ec45eca",
+      "frames": 2,
+      "subjects": 0
+    },
+    {
+      "street": "fz-r2-6bf2b79345c49f",
+      "frames": 2,
+      "subjects": 0
+    }
+  ],
+  "views": [
+    {
+      "id": "old:0",
+      "cam": [
+        3.8,
+        11.87,
+        4.65
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 3.3773243989337783e-16,
+      "applied": [
+        "wall",
+        "trim",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 0,
+        "x": -0.14886814900147968,
+        "z": 0.7911152091907179,
+        "yaw": -0.186,
+        "width": 1.61
+      }
+    },
+    {
+      "id": "fz-r2-b-63f06c04c6d820f4",
+      "cam": [
+        287.287168024755,
+        4.5,
+        2104.7721078079617
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.178150275989535e-13,
+      "applied": [
+        "eave",
+        "windowRows"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 6,
+        "x": 301.225,
+        "z": 2106.09,
+        "yaw": -1.6650710693550161,
+        "width": 34.312366575332426
+      }
+    },
+    {
+      "id": "fz-r2-b-1c7c40a41fb914d3",
+      "cam": [
+        1272.382906300784,
+        31,
+        2667.939543141379
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 2.4162982164746836e-14,
+      "applied": [
+        "wall",
+        "ground",
+        "trim"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": 1241.77,
+        "z": 2719.89,
+        "yaw": 2.708768006098885,
+        "width": 36.85896363165958
+      }
+    },
+    {
+      "id": "fz-r2-b-dec216bccbfc936e",
+      "cam": [
+        1229.5749304206684,
+        32.6,
+        2704.894210047979
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.2126615228684193e-13,
+      "applied": [
+        "wall",
+        "glass"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 1,
+        "x": 1216.8249999999998,
+        "z": 2718.3050000000003,
+        "yaw": 1.096069440534389,
+        "width": 20.586505288659357
+      }
+    },
+    {
+      "id": "base-lot:236",
+      "cam": [
+        9621.301050150092,
+        76.2594,
+        5346.271894520672
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 3.27788370310543e-13,
+      "applied": [
+        "material",
+        "glass"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 4,
+        "x": 9520.23595,
+        "z": 5349.56515,
+        "yaw": 1.1087591264371013,
+        "width": 41.516457152556065,
+        "part": 0
+      }
+    },
+    {
+      "id": "base-lot:162",
+      "cam": [
+        8755.646354405942,
+        15,
+        4991.4984651626
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.8584148168149095e-13,
+      "applied": [
+        "wall",
+        "doorColor",
+        "roofType",
+        "glass",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 0,
+        "x": 8807.464049999999,
+        "z": 4984.9878499999995,
+        "yaw": -1.0925356480931228,
+        "width": 94.7125552831301,
+        "part": 0
+      }
+    },
+    {
+      "id": "base-lot:163",
+      "cam": [
+        8862.438396958725,
+        18,
+        5227.013347824951
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 4.495676748814141e-14,
+      "applied": [
+        "wall",
+        "trim",
+        "eave",
+        "roofType",
+        "glass"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 1,
+        "x": 8907.9335,
+        "z": 5179.84885,
+        "yaw": -1.097146871885905,
+        "width": 117.37833137155215,
+        "part": 0
+      }
+    },
+    {
+      "id": "base-lot:164",
+      "cam": [
+        9160.604768560646,
+        18,
+        5098.212426653908
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 4.5257410592072896e-13,
+      "applied": [
+        "roofType",
+        "wall",
+        "glass",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 4,
+        "x": 9141.335149999999,
+        "z": 5081.0919,
+        "yaw": 0.5767248613883771,
+        "width": 37.8046955238362,
+        "part": 0
+      }
+    },
+    {
+      "id": "base-lot:165",
+      "cam": [
+        8978.368708731217,
+        13,
+        4800.8529474377965
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 5.996347959210803e-13,
+      "applied": [
+        "wall",
+        "glass",
+        "roofType",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 8,
+        "x": 8996.81595,
+        "z": 4820.4667,
+        "yaw": -2.649828102676565,
+        "width": 29.417889216767335,
+        "part": 0
+      }
+    },
+    {
+      "id": "base-lot:30",
+      "cam": [
+        8748.998533506561,
+        12,
+        4805.016295108199
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 6.534556677629767e-13,
+      "applied": [
+        "glass",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 5,
+        "x": 8717.490600000001,
+        "z": 4773.91565,
+        "yaw": 0.47015283020463644,
+        "width": 90.7877566583167,
+        "part": 0
+      }
+    },
+    {
+      "id": "base-lot:29",
+      "cam": [
+        8951.551954614308,
+        12,
+        4700.0411035145025
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 2.8453054320186406e-13,
+      "applied": [
+        "glass",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 1,
+        "x": 8919.9801,
+        "z": 4669.005349999999,
+        "yaw": 0.47221027436348434,
+        "width": 90.03227193095958,
+        "part": 0
+      }
+    },
+    {
+      "id": "base-lot:237",
+      "cam": [
+        9449.945999158646,
+        12,
+        5424.912880061127
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 5.755514510484518e-13,
+      "applied": [
+        "eave",
+        "trim",
+        "roof"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": 9422.0748,
+        "z": 5459.3105,
+        "yaw": 2.138873072263834,
+        "width": 75.74442663853321,
+        "part": 0
+      }
+    },
+    {
+      "id": "fz-r2-b-c6b954b2a0aed6bf",
+      "cam": [
+        5661.48,
+        45,
+        -2366.4
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 2.0115773722140826e-13,
+      "applied": [
+        "roof",
+        "roofType"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": 5600.455,
+        "z": -2407.295,
+        "yaw": -0.5797383288878906,
+        "width": 13.088598091469422
+      }
+    },
+    {
+      "id": "fz-r2-b-e5f931cbda6ceba5",
+      "cam": [
+        4605.300270607242,
+        3.79,
+        4160.084629799986
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 2.1023970087740704e-13,
+      "applied": [
+        "wall",
+        "glass",
+        "ground"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 1,
+        "x": 4615.38,
+        "z": 4150.165,
+        "yaw": -0.9353002831354724,
+        "width": 39.72527281215265
+      }
+    },
+    {
+      "id": "fz-r2-b-f349472607adf9e3",
+      "cam": [
+        6209.783293541343,
+        4.2,
+        -1167.0793678772595
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 9.686340129872032e-14,
+      "applied": [
+        "glass",
+        "wall",
+        "trim",
+        "material"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 6,
+        "x": 6217.26,
+        "z": -1166.475,
+        "yaw": -1.798630434207308,
+        "width": 12.308066460658994
+      }
+    },
+    {
+      "id": "lc-bld-osm-way-1315123272-p01-lc",
+      "cam": [
+        115.77616778921461,
+        1.93,
+        1145.3538063517624
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.5191545073330032e-14,
+      "applied": [
+        "doorColor",
+        "trim"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 0,
+        "x": 106.935,
+        "z": 1132.805,
+        "yaw": -0.6218061472410238,
+        "width": 67.20981624733106
+      }
+    },
+    {
+      "id": "front:S02",
+      "cam": [
+        -10.998176997267784,
+        6.596,
+        8.945213584801241
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 3.9739936517281115e-16,
+      "applied": [
+        "panes",
+        "trim",
+        "wall"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": -16.206291056790587,
+        "z": 10.804366064562089,
+        "yaw": 1.913669,
+        "width": 4.438
+      }
+    },
+    {
+      "id": "front:S03",
+      "cam": [
+        -15.452009787631404,
+        5.8999999999999995,
+        2.9388379091100783
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 8.125323285481904e-16,
+      "applied": [
+        "windowColumns",
+        "wall"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": -18.75256481045931,
+        "z": 7.375868057901663,
+        "yaw": 2.502029,
+        "width": 4.487
+      }
+    },
+    {
+      "id": "front:S05",
+      "cam": [
+        -33.610911523217794,
+        3.992,
+        -6.636793078658189
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 2.4835037038225095e-16,
+      "applied": [
+        "floors",
+        "roofType",
+        "wall"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": -35.105296273157634,
+        "z": 3.250917183032695,
+        "yaw": -3.291593,
+        "width": 21.35
+      }
+    },
+    {
+      "id": "front:S06",
+      "cam": [
+        -54.903703637593246,
+        3.992,
+        -9.854950905620871
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 3.1286640826953805e-16,
+      "applied": [
+        "floors",
+        "ground",
+        "wall"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": -56.398088387533086,
+        "z": 0.03275935607001301,
+        "yaw": -3.291593,
+        "width": 21.72
+      }
+    },
+    {
+      "id": "front:N03",
+      "cam": [
+        -13.852850084158089,
+        4.86,
+        -14.500309829881301
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 3.7751664318895323e-16,
+      "applied": [
+        "windowColumns",
+        "ground"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": -14.87882454498806,
+        "z": -20.998953455148396,
+        "yaw": 0.540582,
+        "width": 9.859
+      }
+    },
+    {
+      "id": "front:N06",
+      "cam": [
+        -35.11501011957758,
+        3.992,
+        -6.722662753023325
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 5.635475559608569e-16,
+      "applied": [
+        "floors",
+        "eave",
+        "ground"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": -33.62062879484159,
+        "z": -16.610373532383747,
+        "yaw": -0.15,
+        "width": 16.05
+      }
+    },
+    {
+      "id": "front:P01",
+      "cam": [
+        -7.637486344724841,
+        1.96,
+        -9.145100281618166
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 4.131738432078702e-16,
+      "applied": [
+        "floors",
+        "roofType",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": -10.505304726456075,
+        "z": -13.470804586052814,
+        "yaw": 0.58544,
+        "width": 5.664
+      }
+    },
+    {
+      "id": "lc-bld-osm-way-294973996-p01-lc",
+      "cam": [
+        -810.4008958628532,
+        16,
+        -152.3025004125843
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.2119878185460126e-14,
+      "applied": [
+        "roofType",
+        "roof",
+        "trim"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 0,
+        "x": -799.69,
+        "z": -165.725,
+        "yaw": -0.4649073186011122,
+        "width": 21.300800454443095
+      }
+    },
+    {
+      "id": "front:E01",
+      "cam": [
+        0.8208471751749435,
+        7.47056,
+        -36.872951011150306
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.5079327657103755e-15,
+      "applied": [
+        "floors",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": 21.176724895217724,
+        "z": -31.71172613262913,
+        "yaw": -1.819113,
+        "width": 26.488
+      }
+    },
+    {
+      "id": "front:E02",
+      "cam": [
+        4.766599764837963,
+        9.46176,
+        -1.3064850303683357
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 3.7136050016160643e-16,
+      "applied": [
+        "floors",
+        "windowColumns"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": 21.695732135631275,
+        "z": -13.732444839258672,
+        "yaw": -0.937615,
+        "width": 12.756
+      }
+    },
+    {
+      "id": "front:E05",
+      "cam": [
+        11.504883848029145,
+        6.8,
+        16.57898800613432
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 6.811435411151494e-16,
+      "applied": [
+        "floors",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": 15.991235934869634,
+        "z": 25.51613771691471,
+        "yaw": -2.676355,
+        "width": 31.777
+      }
+    },
+    {
+      "id": "front:E06",
+      "cam": [
+        -9.266200327739686,
+        6.8,
+        35.13207190451303
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.3617391448822496e-15,
+      "applied": [
+        "eave",
+        "ground"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": -1.0424676865973703,
+        "z": 42.931758693705945,
+        "yaw": -1.83963,
+        "width": 21.341
+      }
+    },
+    {
+      "id": "lc-bld-osm-way-1309514760-p01-lc",
+      "cam": [
+        22.596807874317445,
+        2.8,
+        1084.8249565928206
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 3.763485135839968e-14,
+      "applied": [
+        "material",
+        "wall",
+        "trim",
+        "ground",
+        "bays",
+        "roofType",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 0,
+        "x": 27.33,
+        "z": 1077.8249999999998,
+        "yaw": -0.5945560949222335,
+        "width": 7.194616042569593
+      }
+    },
+    {
+      "id": "lc-bld-osm-way-1553601480-p01-lc",
+      "cam": [
+        182.10012146386902,
+        2.63,
+        693.4683149007528
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 3.4989643425563487e-15,
+      "applied": [
+        "ground",
+        "trim",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 0,
+        "x": 186.78,
+        "z": 687.16,
+        "yaw": -0.4331345783174703,
+        "width": 51.89198782085728
+      }
+    },
+    {
+      "id": "lc-bld-osm-way-1315123275-p01-lc",
+      "cam": [
+        -328.1926822553164,
+        3.102,
+        394.3967247840294
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 9.85416995856451e-15,
+      "applied": [
+        "floors",
+        "material",
+        "wall",
+        "trim",
+        "ground",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": -327.70500000000004,
+        "z": 403.755,
+        "yaw": 2.8100801003018416,
+        "width": 14.90136235382522
+      }
+    },
+    {
+      "id": "lc-bld-osm-way-463338027-p01-lc",
+      "cam": [
+        56.84411883292719,
+        5.261,
+        1095.9187267754874
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 5.92737522099657e-16,
+      "applied": [
+        "bays",
+        "ground",
+        "material",
+        "wall",
+        "trim",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 0,
+        "x": 67.725,
+        "z": 1087.005,
+        "yaw": -0.626367608030857,
+        "width": 17.860621489746663
+      }
+    },
+    {
+      "id": "lc-bld-osm-way-1309514759-p01-lc",
+      "cam": [
+        42.52810371619371,
+        3.102,
+        1043.5754246020208
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 7.159719560132461e-14,
+      "applied": [
+        "floors",
+        "bays",
+        "bayWidths",
+        "ground",
+        "roofType",
+        "eave",
+        "roof",
+        "doorColor"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 1,
+        "x": 34.07,
+        "z": 1038.67,
+        "yaw": 0.8967009622737783,
+        "width": 9.676528303064028
+      }
+    },
+    {
+      "id": "lc-bld-osm-way-1558341680-p01-lc",
+      "cam": [
+        -4220.573020009989,
+        34.4,
+        -1474.840967983288
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 3.1221270281737165e-13,
+      "applied": [
+        "roof",
+        "wall",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": -4231.76,
+        "z": -1494.17,
+        "yaw": 0.17741888589545768,
+        "width": 22.77755035116821
+      }
+    },
+    {
+      "id": "lc-bld-osm-way-1558341681-p01-lc",
+      "cam": [
+        -4239.886100781083,
+        14.23,
+        -1474.4825816176824
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.864773917191847e-13,
+      "applied": [
+        "wall",
+        "trim",
+        "ground",
+        "roofType"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 3,
+        "x": -4232.695,
+        "z": -1448.365,
+        "yaw": -2.954216308810052,
+        "width": 48.15285038292161
+      }
+    },
+    {
+      "id": "osm-way-1558341682-p01-lc",
+      "cam": [
+        -4192.555167139754,
+        20.439999999999998,
+        -1448.8293926389808
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 2.435808126058872e-13,
+      "applied": [
+        "wall",
+        "roofType"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 3,
+        "x": -4181.805,
+        "z": -1419.425,
+        "yaw": -2.9314520374642816,
+        "width": 65.2452925504979
+      }
+    },
+    {
+      "id": "osm-way-1558341683-p01-lc",
+      "cam": [
+        -4107.729518271463,
+        20.439999999999998,
+        -1408.3340983126986
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 9.905833896438331e-14,
+      "applied": [
+        "wall",
+        "trim",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 3,
+        "x": -4100.26,
+        "z": -1389.56,
+        "yaw": -2.981437692467725,
+        "width": 36.8718646124658
+      }
+    },
+    {
+      "id": "osm-way-1558341684-p01-lc",
+      "cam": [
+        -4184.704199450128,
+        20.439999999999998,
+        -1405.1338595178006
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 2.564162767142451e-13,
+      "applied": [
+        "roof",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 4,
+        "x": -4172.625,
+        "z": -1376.25,
+        "yaw": -2.8858578733762603,
+        "width": 74.63738004512135
+      }
+    },
+    {
+      "id": "osm-way-1558341685-p01-lc",
+      "cam": [
+        -4176.5028739529125,
+        20.439999999999998,
+        -1371.4055353302408
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 2.0381557017412736e-13,
+      "applied": [
+        "trim",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 3,
+        "x": -4165.62,
+        "z": -1342.05,
+        "yaw": -2.926935129696833,
+        "width": 69.76105790482241
+      }
+    },
+    {
+      "id": "jn-r2-building-osm-way-1217925592-p01-jn",
+      "cam": [
+        727.1930129083084,
+        3.15,
+        17620.815329107318
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.4187480932489546e-12,
+      "applied": [
+        "wall",
+        "roofType",
+        "eave",
+        "bays",
+        "windowColumns",
+        "windowCenters",
+        "windowWidthRatio"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 1,
+        "x": 716.335,
+        "z": 17611.614999999998,
+        "yaw": 0.9346557580492219,
+        "width": 17.11846371611691
+      }
+    },
+    {
+      "id": "jn-r2-building-osm-way-1217925593-p01-jn",
+      "cam": [
+        711.6591726946879,
+        2.9,
+        17628.658365766565
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.5108950710333973e-13,
+      "applied": [
+        "wall",
+        "floors",
+        "roofType",
+        "eave",
+        "windowColumns"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 1,
+        "x": 705.36,
+        "z": 17624.23,
+        "yaw": 0.9580547440720545,
+        "width": 6.503076195155411
+      }
+    },
+    {
+      "id": "jn-r2-building-osm-way-1352092086-p01-jn",
+      "cam": [
+        -91.24495853694086,
+        8.8,
+        7431.5552136035985
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 5.4391384620270354e-14,
+      "applied": [
+        "wall",
+        "roofType",
+        "roof",
+        "ground",
+        "material",
+        "trim"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 3,
+        "x": -37.735,
+        "z": 7395.825,
+        "yaw": -1.5849199043066957,
+        "width": 126.74264081200094
+      }
+    },
+    {
+      "id": "jn-r2-building-osm-way-1355176874-p01-jn",
+      "cam": [
+        540.6419982857162,
+        3.1,
+        17548.642184665685
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.2185151336367959e-12,
+      "applied": [
+        "floors",
+        "windowColumns",
+        "windowCenters",
+        "windowWidthRatio",
+        "roofType",
+        "eave",
+        "wall",
+        "trim"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 1,
+        "x": 533.03,
+        "z": 17544.64,
+        "yaw": 1.0867433871075391,
+        "width": 6.575408732542509
+      }
+    },
+    {
+      "id": "base-lot:262",
+      "cam": [
+        3640,
+        15.8,
+        7832
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.742422579575496e-14,
+      "applied": [
+        "wall",
+        "trim",
+        "glass",
+        "roofType",
+        "roof",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 1,
+        "x": 3740.7546,
+        "z": 7741.0395,
+        "yaw": -1.538904814569759,
+        "width": 179.58291632836284,
+        "part": 1
+      }
+    },
+    {
+      "id": "jn-r2-building-osm-way-129207259-p01-jn",
+      "cam": [
+        -2616.90257319607,
+        5.3,
+        14866.297073831216
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 3.982815665487482e-13,
+      "applied": [
+        "wall",
+        "panes",
+        "windowRows",
+        "glass",
+        "trim",
+        "eave",
+        "roofType"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 1,
+        "x": -2597.69,
+        "z": 14885.490000000002,
+        "yaw": -2.207852264785941,
+        "width": 44.68492810780836
+      }
+    },
+    {
+      "id": "jn-r2-building-osm-way-1155998828-p01-jn",
+      "cam": [
+        -6896.86352654275,
+        10.61,
+        17997.740840952923
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 7.452079776201921e-13,
+      "applied": [
+        "eave",
+        "ground",
+        "trim"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 10,
+        "x": -6922.385,
+        "z": 18017.96,
+        "yaw": 1.594830159748677,
+        "width": 14.564206123233715
+      }
+    },
+    {
+      "id": "osm-way-1155998829-p01-jn",
+      "cam": [
+        -6777.1502052352025,
+        16.2,
+        18026.201906861304
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 6.803335114581101e-13,
+      "applied": [
+        "wall",
+        "trim",
+        "roof",
+        "eave",
+        "roofType"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 17,
+        "x": -6799.639999999999,
+        "z": 18011.64,
+        "yaw": 1.5904016576521487,
+        "width": 7.14137241711926
+      }
+    },
+    {
+      "id": "base-lot:380",
+      "cam": [
+        -6863.50310580192,
+        10,
+        18053.96673948344
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.2883771070955171e-13,
+      "applied": [
+        "eave",
+        "wall",
+        "trim"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 16,
+        "x": -6876.057650000001,
+        "z": 18076.22395,
+        "yaw": -3.1214630179901333,
+        "width": 30.817343417303128,
+        "part": 0
+      }
+    },
+    {
+      "id": "q5-i-13b1b31ef62d5122",
+      "cam": [
+        -13248.581078916026,
+        4.9,
+        22375.92036105966
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.7537925257084594e-12,
+      "applied": [
+        "wall",
+        "trim",
+        "glass",
+        "windowColumns",
+        "windowCenters",
+        "eave",
+        "ground"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": -13241.510578967995,
+        "z": 22369.726167772,
+        "yaw": -0.8513653999999421,
+        "width": 14.039999999999827
+      }
+    },
+    {
+      "id": "base-lot:477",
+      "cam": [
+        -13277.22887362312,
+        8.51,
+        22465.07985054911
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.0328806375129543e-12,
+      "applied": [
+        "roof",
+        "wall",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": -13287.190900000001,
+        "z": 22465.9505,
+        "yaw": 1.65797164526687,
+        "width": 19.725504888849663,
+        "part": 0
+      }
+    },
+    {
+      "id": "base-lot:1996",
+      "cam": [
+        -13143.2366797979,
+        6.2,
+        22382.366562935254
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 9.398322062845846e-13,
+      "applied": [
+        "wall",
+        "material"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 3,
+        "x": -13129.8573,
+        "z": 22398.868199999997,
+        "yaw": -2.6120453994896202,
+        "width": 160.56018803638767,
+        "part": 0
+      }
+    },
+    {
+      "id": "base-lot:373",
+      "cam": [
+        -13092.68832186892,
+        6.84,
+        21874.015650986123
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 2.9111044459922097e-13,
+      "applied": [
+        "roof",
+        "wall",
+        "trim",
+        "bays",
+        "ground",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 4,
+        "x": -13073.611799999999,
+        "z": 21870.39815,
+        "yaw": -1.1758942671399204,
+        "width": 21.702661672015573,
+        "part": 0
+      }
+    },
+    {
+      "id": "js-neikeng-station",
+      "cam": [
+        -13370.108905999574,
+        12.27,
+        13098.824238000227
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 2.7665305357100174e-13,
+      "applied": [
+        "roof",
+        "trim",
+        "glass",
+        "wall",
+        "roofType",
+        "windowColumns",
+        "windowCenters",
+        "eave",
+        "ground"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 2,
+        "x": -13378.108905999574,
+        "z": 13065.824238000227,
+        "yaw": 0,
+        "width": 42
+      }
+    },
+    {
+      "id": "base-lot:658",
+      "cam": [
+        -12640.26639011366,
+        10.27,
+        21067.05422077131
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 3.859596686868793e-13,
+      "applied": [
+        "wall",
+        "trim",
+        "roof",
+        "material",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 0,
+        "x": -12640.960899999998,
+        "z": 21056.612699999998,
+        "yaw": -0.08804924236626195,
+        "width": 6.297796598811215,
+        "part": 0
+      }
+    },
+    {
+      "id": "base-lot:657",
+      "cam": [
+        -12671.798799854449,
+        12.256,
+        21060.011880625123
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 1.4275779204366526e-13,
+      "applied": [
+        "roof",
+        "eave"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 7,
+        "x": -12669.7971,
+        "z": 21053.339399999997,
+        "yaw": -0.08617241944021715,
+        "width": 6.306801677554354,
+        "part": 0
+      }
+    },
+    {
+      "id": "jn-r2-building-osm-way-1217925579-p01-jn",
+      "cam": [
+        587.030101418266,
+        9.38,
+        17539.475063412145
+      ],
+      "god": true,
+      "explorer": false,
+      "fov": 56,
+      "player": [
+        16.7,
+        8.06
+      ],
+      "posError": 0,
+      "aimError": 5.354996760934323e-13,
+      "applied": [
+        "roofType",
+        "roof",
+        "eave",
+        "trim",
+        "material"
+      ],
+      "pending": [],
+      "lod": 0,
+      "status": "drawn",
+      "face": {
+        "edge": 0,
+        "x": 592.615,
+        "z": 17529.36,
+        "yaw": -0.8579855516365062,
+        "width": 10.62751617265364
+      }
+    }
+  ],
+  "readyMs": 10951,
+  "map": {
+    "linkedStreets": 152,
+    "visibleStreets": 142,
+    "attachmentOnly": 10,
+    "frames": 495,
+    "streets": 152,
+    "buildings": 56,
+    "unit": "楼体或局部记录，非独立栋数",
+    "scopes": {
+      "仅楼体归属": 10,
+      "实见街段": 142,
+      "沿街轮廓局部": 22,
+      "底图楼局部": 15,
+      "专模立面": 10,
+      "专模构件": 1,
+      "独立轮廓局部": 5,
+      "推估楼局部": 1,
+      "地标专模": 1,
+      "旧城专模": 1
+    },
+    "missing": [],
+    "ids": [
+      "fz-r2-52593ec28427a7",
+      "fz-r2-a987af6e697cce",
+      "fz-r2-3ff5720edfe2bb",
+      "fz-r2-b4b14e336490cb",
+      "q5-c-083e0d658325f6fc",
+      "q5-c-01acbc42a11652a5",
+      "q5-c-8582667efa34b75c",
+      "q5-c-cc9d61c6dbff3dfb",
+      "q5-c-f843ccdc41382f48",
+      "q5-c-7b069dcce230e669",
+      "q5-c-b577659c0a336676",
+      "q5-c-9393d00ec4dd04b6",
+      "q5-c-1f1eb84fd662d82a",
+      "q5-c-327c15e9a8ab3019",
+      "q5-c-14e256abc7e98c47",
+      "q5-c-b0eb37612d84bca7",
+      "q5-c-eef3ebe767b20af5",
+      "q5-c-01c45350f5495af5",
+      "q5-c-8cc09c4c6a72fd7e",
+      "q5-c-22f6334de99c58f1",
+      "q5-c-a3985971ec37012a",
+      "q5-c-0ee943d66072fc10",
+      "q5-c-1b8ceacea354b055",
+      "q5-c-d0284f9c4b3cdc08",
+      "q5-c-60407769e4e63876",
+      "q5-c-c1a6fd0faafa9781",
+      "q5-c-fd5b6b1372af34d1",
+      "q5-c-2fe988f2dfb03443",
+      "q5-c-4a41db1a11006a25",
+      "q5-c-fc4cd838a94fbea3",
+      "q5-c-05fb86ef2d017726",
+      "q5-c-419b273289b28f7c",
+      "q5-c-df8465742814b6c6",
+      "q5-c-ad427700f9f4a2f9",
+      "fz-r2-9118c8681cfb6c",
+      "fz-r2-79bb7bc82f04dc",
+      "fz-r2-de69a35ed95afb",
+      "fz-r2-5f3d1065401aef",
+      "fz-r2-919d8d798104a4",
+      "fz-r2-d72e3beb88ba94",
+      "fz-r2-e849b656ed2856",
+      "fz-r2-bb43090061d518",
+      "fz-r2-1ca947f24b05c7",
+      "fz-r2-9ff55459d7e6e8",
+      "fz-r2-89f36a3e62dd81",
+      "fz-r2-b3d77bd297bf2d",
+      "fz-r2-cf0545f5f9dff8",
+      "fz-r2-de192b820bb704",
+      "fz-r2-8743295cd4c8e8",
+      "fz-r2-a4478d86fa0c70",
+      "lc-r2-osm-road-lc-85750f303ee70d76",
+      "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "lc-r2-osm-road-lc-0bc4a611091a815f",
+      "lc-r2-osm-road-lc-32787f17011f13e6",
+      "lc-r2-osm-road-lc-f0ae8558439630e2",
+      "lc-r2-osm-road-lc-03f116beaa9dd44d",
+      "lc-r2-osm-road-lc-1abcd8cc44327616",
+      "lc-r2-osm-road-lc-64d1006abca7996e",
+      "lc-r2-osm-road-lc-43c5c4add9133b50",
+      "lc-r2-osm-road-lc-e8867adc66f6334d",
+      "lc-r2-osm-road-lc-d08fc9fac75bcd58",
+      "q5-c-1bc293fafcad54dc",
+      "q5-c-d8f7ee77b14d8808",
+      "lc-r2-osm-road-lc-6e0d90daf25ff80b",
+      "lc-r2-osm-road-lc-095fb722e79d6377",
+      "lc-r2-osm-road-lc-9973223e872e6186",
+      "lc-r2-osm-road-lc-e24a7f2bc1d60ede",
+      "lc-r2-osm-road-lc-f8d2dad1e4899192",
+      "lc-r2-osm-road-lc-b73d345c3f9254f2",
+      "lc-r2-osm-road-lc-2dd0e32beda0a116",
+      "lc-r2-osm-road-lc-913baf9f2aac8fd8",
+      "lc-r2-osm-road-lc-178651e422ccddbf",
+      "lc-r2-osm-road-lc-5cf85a8dd187cc67",
+      "lc-r2-osm-road-lc-45cdb20cc2d5c7d6",
+      "lc-r2-osm-road-lc-95e76cad245ae533",
+      "lc-r2-osm-road-lc-ec9f002a933afb27",
+      "lc-r2-osm-road-lc-3bcf7b21c81dd577",
+      "lc-r2-osm-road-lc-64e9c5d7751246e5",
+      "lc-r2-osm-road-lc-5a824a41e83ffba2",
+      "lc-r2-osm-road-lc-a30ad8b33f682bf0",
+      "lc-r2-osm-road-lc-09c531060f3f21eb",
+      "lc-r2-osm-road-lc-2251804b023df507",
+      "lc-r2-osm-road-lc-264ba16c88a9ad07",
+      "lc-r2-osm-road-lc-6f129af568fb4461",
+      "lc-r2-osm-road-lc-f0bf5f71c73db16c",
+      "lc-r2-osm-road-lc-8bb5bf133b6bdedd",
+      "lc-r2-osm-road-lc-54a2e51d4efe6a0a",
+      "lc-r2-osm-road-lc-248fbe4dffadd043",
+      "lc-r2-osm-road-lc-b6690f0c8df1a1b6",
+      "lc-r2-osm-road-lc-7062607dfa21b383",
+      "lc-r2-osm-road-lc-ecdd7c08fc92b9fa",
+      "lc-r2-osm-road-lc-10794e8162edfc28",
+      "lc-r2-osm-road-lc-d51697a96e321f93",
+      "lc-r2-osm-road-lc-8739e70d22bb3f29",
+      "lc-r2-osm-road-lc-2cb5c95cf1efb1bb",
+      "lc-r2-osm-road-lc-3f192653b276c5f4",
+      "lc-r2-osm-road-lc-e38e057eefd39392",
+      "lc-r2-osm-road-lc-54adc83c1078fad5",
+      "jn-r2-road-d1c3a560306ae42a",
+      "jn-r2-road-17adef58bf548598",
+      "q5-c-14ef17913b76d1b6",
+      "jn-r2-road-ee542da1432c5a4a",
+      "jn-r2-road-f7fd94ac481f447d",
+      "q5-c-bf34f746c5aceefc",
+      "q5-c-8fa81fb828d1e85d",
+      "q5-c-d960d77b217ab1d6",
+      "jn-r2-road-0689b8f3c29d1d53",
+      "jn-r2-road-f198630dfb59e311",
+      "jn-r2-road-707aae8cd207a5ae",
+      "jn-r2-road-196e60614919035d",
+      "q5-c-2f2d6e69c64c8d9a",
+      "q5-c-b5ae78a3af74b9a2",
+      "q5-c-e8c9364a35613e25",
+      "q5-c-80ddefe32abb4ae1",
+      "q5-c-16f2345975d11e7d",
+      "q5-c-4f2d553542d0c2a1",
+      "js-r2-4574e9bcb1bb46",
+      "q5-c-639ef9746abe0bf8",
+      "js-r2-64925d567c1d75",
+      "q5-c-ba83bbe5d417152f",
+      "q5-c-e3d463be63c372df",
+      "js-r2-8f2aed58b3abf4",
+      "js-r2-13855488ec2649",
+      "js-r2-d900460faeb778",
+      "js-r2-ea245b3a580163",
+      "q5-c-780a9c05933f40ae",
+      "js-r2-7a8d6d97f84ddc",
+      "js-r2-2b96f4c9184de0",
+      "js-r2-a3bbedc00df962",
+      "jn-r2-road-abf0c5653d883569",
+      "jn-r2-road-5e52bfc4914bfef7",
+      "jn-r2-road-b1c3866c20c91547",
+      "jn-r2-road-50e4e574540c0a67",
+      "jn-r2-road-307cdc38a3765566",
+      "jn-r2-road-242580c36a4210cc",
+      "jn-r2-road-962dc5c082572e10",
+      "jn-r2-road-3e66d33e1bcb1e8c",
+      "q5-c-6796bc64ba180a10",
+      "fz-r2-5ffbcd14d7416d",
+      "q5-c-c492cb62b035688f",
+      "q5-c-5b0b875128d172f7",
+      "q5-c-ece81c7c981b1ec4",
+      "q5-c-67755d0bb674db68",
+      "q5-c-673ad554606abcfb",
+      "q5-c-19d119f204bf12f9",
+      "jn-r2-road-ba46a3efa03c2aff",
+      "jn-r2-road-726c6de33315b80e",
+      "js-r2-b5c14bca1d4bde",
+      "fz-r2-d1ac9c146e515f",
+      "fz-r2-84449da3227713",
+      "fz-r2-0e13698ec45eca",
+      "fz-r2-6bf2b79345c49f",
+      "fz-r2-b-63f06c04c6d820f4",
+      "fz-r2-b-1c7c40a41fb914d3",
+      "fz-r2-b-dec216bccbfc936e",
+      "base-lot:236",
+      "base-lot:162",
+      "base-lot:163",
+      "base-lot:164",
+      "base-lot:165",
+      "base-lot:30",
+      "base-lot:29",
+      "base-lot:237",
+      "fz-r2-b-c6b954b2a0aed6bf",
+      "fz-r2-b-e5f931cbda6ceba5",
+      "fz-r2-b-f349472607adf9e3",
+      "lc-bld-osm-way-1315123272-p01-lc",
+      "front:S02",
+      "front:S03",
+      "front:S05",
+      "front:S06",
+      "front:N03",
+      "front:N06",
+      "front:P01",
+      "lc-bld-osm-way-294973996-p01-lc",
+      "front:E01",
+      "front:E02",
+      "front:E05",
+      "front:E06",
+      "lc-bld-osm-way-1309514760-p01-lc",
+      "lc-bld-osm-way-1553601480-p01-lc",
+      "lc-bld-osm-way-1315123275-p01-lc",
+      "lc-bld-osm-way-463338027-p01-lc",
+      "lc-bld-osm-way-1309514759-p01-lc",
+      "lc-bld-osm-way-1558341680-p01-lc",
+      "lc-bld-osm-way-1558341681-p01-lc",
+      "osm-way-1558341682-p01-lc",
+      "osm-way-1558341683-p01-lc",
+      "osm-way-1558341684-p01-lc",
+      "osm-way-1558341685-p01-lc",
+      "jn-r2-building-osm-way-1217925592-p01-jn",
+      "jn-r2-building-osm-way-1217925593-p01-jn",
+      "jn-r2-building-osm-way-1352092086-p01-jn",
+      "jn-r2-building-osm-way-1355176874-p01-jn",
+      "base-lot:262",
+      "jn-r2-building-osm-way-129207259-p01-jn",
+      "jn-r2-building-osm-way-1155998828-p01-jn",
+      "osm-way-1155998829-p01-jn",
+      "base-lot:380",
+      "q5-i-13b1b31ef62d5122",
+      "base-lot:477",
+      "base-lot:1996",
+      "base-lot:373",
+      "js-neikeng-station",
+      "base-lot:658",
+      "base-lot:657",
+      "jn-r2-building-osm-way-1217925579-p01-jn",
+      "old:0"
+    ]
+  },
+  "world": {
+    "bounds": [
+      -46300.22,
+      -44197.51,
+      48354.254,
+      44889.18
+    ],
+    "roads": 22571,
+    "lots": 13396,
+    "water": 1765,
+    "trees": 40807,
+    "streets": 16012,
+    "towns": 100,
+    "pois": 135,
+    "crossings": 49,
+    "roadLinks": 338,
+    "layers": 39,
+    "ferries": 2,
+    "requested": 40439,
+    "retained": 39414
+  },
+  "links": {
+    "legacy": 554,
+    "added": 36533,
+    "regional": 36531,
+    "courtyard": 2,
+    "total": 37087
+  },
+  "problems": [],
+  "immutable": true,
+  "previews": 5,
+  "frames": 537,
+  "corrections": [
+    {
+      "id": "base-lot:29",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计",
+      "fronts": [
+        {
+          "part": 0,
+          "edge": 1,
+          "sourceEdge": 1
+        }
+      ],
+      "parts": [
+        {
+          "inside": 78,
+          "missed": 0
+        }
+      ]
+    },
+    {
+      "id": "base-lot:30",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计",
+      "fronts": [
+        {
+          "part": 0,
+          "edge": 5,
+          "sourceEdge": 5
+        }
+      ],
+      "parts": [
+        {
+          "inside": 74,
+          "missed": 0
+        }
+      ]
+    },
+    {
+      "id": "base-lot:162",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计",
+      "fronts": [
+        {
+          "part": 0,
+          "edge": 0,
+          "sourceEdge": 0
+        }
+      ],
+      "parts": [
+        {
+          "inside": 82,
+          "missed": 0
+        }
+      ]
+    },
+    {
+      "id": "base-lot:163",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计",
+      "fronts": [
+        {
+          "part": 0,
+          "edge": 1,
+          "sourceEdge": 1
+        }
+      ],
+      "parts": [
+        {
+          "inside": 78,
+          "missed": 0
+        }
+      ]
+    },
+    {
+      "id": "base-lot:164",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计。为既有路面保留退让空间",
+      "fronts": [
+        {
+          "part": 0,
+          "edge": 4,
+          "sourceEdge": 3
+        }
+      ],
+      "parts": [
+        {
+          "inside": 90,
+          "missed": 0
+        }
+      ]
+    },
+    {
+      "id": "base-lot:165",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计",
+      "fronts": [
+        {
+          "part": 0,
+          "edge": 8,
+          "sourceEdge": 8
+        }
+      ],
+      "parts": [
+        {
+          "inside": 81,
+          "missed": 0
+        }
+      ]
+    },
+    {
+      "id": "base-lot:236",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计",
+      "fronts": [
+        {
+          "part": 0,
+          "edge": 4,
+          "sourceEdge": 4
+        }
+      ],
+      "parts": [
+        {
+          "inside": 85,
+          "missed": 0
+        }
+      ]
+    },
+    {
+      "id": "base-lot:237",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计",
+      "fronts": [
+        {
+          "part": 0,
+          "edge": 2,
+          "sourceEdge": 2
+        }
+      ],
+      "parts": [
+        {
+          "inside": 72,
+          "missed": 0
+        }
+      ]
+    },
+    {
+      "id": "base-lot:262",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计。按既有地面道路分成两翼，仍属同一底图对象",
+      "fronts": [
+        {
+          "part": 1,
+          "edge": 1,
+          "sourceEdge": 3
+        },
+        {
+          "part": 0,
+          "edge": 3,
+          "sourceEdge": 4
+        }
+      ],
+      "parts": [
+        {
+          "inside": 117,
+          "missed": 0
+        },
+        {
+          "inside": 121,
+          "missed": 0
+        }
+      ]
+    },
+    {
+      "id": "base-lot:373",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计。为既有路面保留退让空间",
+      "fronts": [
+        {
+          "part": 0,
+          "edge": 4,
+          "sourceEdge": 0
+        }
+      ],
+      "parts": [
+        {
+          "inside": 81,
+          "missed": 0
+        }
+      ]
+    },
+    {
+      "id": "base-lot:380",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计",
+      "fronts": [
+        {
+          "part": 0,
+          "edge": 16,
+          "sourceEdge": 16
+        },
+        {
+          "part": 0,
+          "edge": 12,
+          "sourceEdge": 12
+        },
+        {
+          "part": 0,
+          "edge": 20,
+          "sourceEdge": 20
+        }
+      ],
+      "parts": [
+        {
+          "inside": 95,
+          "missed": 0
+        }
+      ]
+    },
+    {
+      "id": "base-lot:477",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计",
+      "fronts": [
+        {
+          "part": 0,
+          "edge": 2,
+          "sourceEdge": 2
+        }
+      ],
+      "parts": [
+        {
+          "inside": 119,
+          "missed": 0
+        }
+      ]
+    },
+    {
+      "id": "base-lot:1996",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计",
+      "fronts": [
+        {
+          "part": 0,
+          "edge": 3,
+          "sourceEdge": 3
+        }
+      ],
+      "parts": [
+        {
+          "inside": 81,
+          "missed": 0
+        }
+      ]
+    },
+    {
+      "id": "base-lot:657",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计。按相邻楼体 656 边缘退让约 9.6 厘米",
+      "fronts": [
+        {
+          "part": 0,
+          "edge": 7,
+          "sourceEdge": 0
+        }
+      ],
+      "parts": [
+        {
+          "inside": 115,
+          "missed": 0
+        }
+      ]
+    },
+    {
+      "id": "base-lot:658",
+      "adjusted": true,
+      "hasRings": true,
+      "warning": "底图按 OSM 外环纠偏，街侧局部取样，高度和装饰比例为估计",
+      "fronts": [
+        {
+          "part": 0,
+          "edge": 0,
+          "sourceEdge": 0
+        }
+      ],
+      "parts": [
+        {
+          "inside": 121,
+          "missed": 0
+        }
+      ]
+    }
+  ],
+  "player": [
+    16.7,
+    8.06
+  ],
+  "before": {
+    "verified": 56,
+    "drawn": 12,
+    "near": 11,
+    "fields": 30
+  },
+  "anchors": [
+    {
+      "id": "fz-r2-b-63f06c04c6d820f4",
+      "street": "fz-r2-52593ec28427a7",
+      "keys": [
+        "eave",
+        "windowRows"
+      ],
+      "name": "泉州汽车站（2020 年停运前旧貌）"
+    },
+    {
+      "id": "fz-r2-b-1c7c40a41fb914d3",
+      "street": "fz-r2-a987af6e697cce",
+      "keys": [
+        "wall",
+        "ground",
+        "trim"
+      ],
+      "name": "运通大厦"
+    },
+    {
+      "id": "fz-r2-b-dec216bccbfc936e",
+      "street": "fz-r2-a987af6e697cce",
+      "keys": [
+        "wall",
+        "glass"
+      ],
+      "name": "洛江外贸大厦"
+    },
+    {
+      "id": "base-lot:236",
+      "street": "q5-c-8582667efa34b75c",
+      "keys": [
+        "material",
+        "glass"
+      ],
+      "name": "匹克国际中心"
+    },
+    {
+      "id": "base-lot:162",
+      "street": "q5-c-9393d00ec4dd04b6",
+      "keys": [
+        "wall",
+        "doorColor",
+        "roofType",
+        "glass",
+        "eave"
+      ],
+      "name": "泉州科技与规划馆"
+    },
+    {
+      "id": "base-lot:163",
+      "street": "q5-c-9393d00ec4dd04b6",
+      "keys": [
+        "wall",
+        "trim",
+        "eave",
+        "roofType",
+        "glass"
+      ],
+      "name": "泉州大剧院"
+    },
+    {
+      "id": "base-lot:164",
+      "street": "q5-c-327c15e9a8ab3019",
+      "keys": [
+        "roofType",
+        "wall",
+        "glass",
+        "eave"
+      ],
+      "name": "泉州图书馆东海馆"
+    },
+    {
+      "id": "base-lot:165",
+      "street": "q5-c-14e256abc7e98c47",
+      "keys": [
+        "wall",
+        "glass",
+        "roofType",
+        "eave"
+      ],
+      "name": "泉州工人文化宫"
+    },
+    {
+      "id": "base-lot:30",
+      "street": "q5-c-14e256abc7e98c47",
+      "keys": [
+        "glass",
+        "eave"
+      ],
+      "name": "东海行政中心·滨海街靠府西路楼"
+    },
+    {
+      "id": "base-lot:29",
+      "street": "q5-c-14e256abc7e98c47",
+      "keys": [
+        "glass",
+        "eave"
+      ],
+      "name": "东海行政中心·滨海街靠府东路楼"
+    },
+    {
+      "id": "base-lot:237",
+      "street": "q5-c-8cc09c4c6a72fd7e",
+      "keys": [
+        "eave",
+        "trim",
+        "roof"
+      ],
+      "name": "府东路与丰海路口横窗楼"
+    },
+    {
+      "id": "fz-r2-b-c6b954b2a0aed6bf",
+      "street": "fz-r2-919d8d798104a4",
+      "keys": [
+        "roof",
+        "roofType"
+      ],
+      "name": "陈影鹤游泳馆"
+    },
+    {
+      "id": "fz-r2-b-e5f931cbda6ceba5",
+      "street": "fz-r2-e849b656ed2856",
+      "keys": [
+        "wall",
+        "glass",
+        "ground"
+      ],
+      "name": "东海泰禾片区 5 号楼"
+    },
+    {
+      "id": "fz-r2-b-f349472607adf9e3",
+      "street": "fz-r2-de192b820bb704",
+      "keys": [
+        "glass",
+        "wall",
+        "trim",
+        "material"
+      ],
+      "name": "泉信科技园"
+    },
+    {
+      "id": "lc-bld-osm-way-1315123272-p01-lc",
+      "street": "lc-r2-osm-road-lc-85750f303ee70d76",
+      "keys": [
+        "doorColor",
+        "trim"
+      ],
+      "name": "锡兰侨民旧居 · 锡兰世家门楼"
+    },
+    {
+      "id": "front:S02",
+      "street": "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "keys": [
+        "panes",
+        "trim",
+        "wall"
+      ],
+      "name": "西街南排 · 转角山花宽窗"
+    },
+    {
+      "id": "front:S03",
+      "street": "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "keys": [
+        "windowColumns",
+        "wall"
+      ],
+      "name": "西街南排 · 转角成对窄窗"
+    },
+    {
+      "id": "front:S05",
+      "street": "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "keys": [
+        "floors",
+        "roofType",
+        "wall"
+      ],
+      "name": "西街南排 · 方砖柱廊东段"
+    },
+    {
+      "id": "front:S06",
+      "street": "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "keys": [
+        "floors",
+        "ground",
+        "wall"
+      ],
+      "name": "西街南排 · 方砖柱廊西段"
+    },
+    {
+      "id": "front:N03",
+      "street": "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "keys": [
+        "windowColumns",
+        "ground"
+      ],
+      "name": "西街北排 · 茶空间折面"
+    },
+    {
+      "id": "front:N06",
+      "street": "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "keys": [
+        "floors",
+        "eave",
+        "ground"
+      ],
+      "name": "西街北排 · 开敞露台"
+    },
+    {
+      "id": "front:P01",
+      "street": "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "keys": [
+        "floors",
+        "roofType",
+        "eave"
+      ],
+      "name": "钟楼西北侧岗亭"
+    },
+    {
+      "id": "old:0",
+      "street": "lc-r2-osm-road-lc-2c0352f6f0647b4d",
+      "keys": [
+        "wall",
+        "trim",
+        "eave"
+      ],
+      "name": "泉州钟楼"
+    },
+    {
+      "id": "front:E06",
+      "street": "lc-r2-osm-road-lc-32787f17011f13e6",
+      "keys": [
+        "eave",
+        "ground"
+      ],
+      "name": "中山中路 · 近钟楼圆柱廊"
+    },
+    {
+      "id": "lc-bld-osm-way-294973996-p01-lc",
+      "street": "lc-r2-osm-road-lc-f0ae8558439630e2",
+      "keys": [
+        "roofType",
+        "roof",
+        "trim"
+      ],
+      "name": "泉西堂 · 屋面及尖顶"
+    },
+    {
+      "id": "front:E01",
+      "street": "lc-r2-osm-road-lc-64d1006abca7996e",
+      "keys": [
+        "floors",
+        "eave"
+      ],
+      "name": "钟楼百货 · 北翼"
+    },
+    {
+      "id": "front:E02",
+      "street": "lc-r2-osm-road-lc-43c5c4add9133b50",
+      "keys": [
+        "floors",
+        "windowColumns"
+      ],
+      "name": "钟楼百货 · 转角窗组"
+    },
+    {
+      "id": "front:E05",
+      "street": "lc-r2-osm-road-lc-e8867adc66f6334d",
+      "keys": [
+        "floors",
+        "eave"
+      ],
+      "name": "东街东南角 · 斜向折面"
+    },
+    {
+      "id": "lc-bld-osm-way-1309514760-p01-lc",
+      "street": "lc-r2-osm-road-lc-d08fc9fac75bcd58",
+      "keys": [
+        "material",
+        "wall",
+        "trim",
+        "ground",
+        "bays",
+        "roofType",
+        "eave"
+      ],
+      "name": "清净寺 · 涂门街端面"
+    },
+    {
+      "id": "lc-bld-osm-way-1553601480-p01-lc",
+      "street": "lc-r2-osm-road-lc-8bb5bf133b6bdedd",
+      "keys": [
+        "ground",
+        "trim",
+        "eave"
+      ],
+      "name": "九一街中国银行 · 首层横檐"
+    },
+    {
+      "id": "lc-bld-osm-way-1315123275-p01-lc",
+      "street": "lc-r2-osm-road-lc-d51697a96e321f93",
+      "keys": [
+        "floors",
+        "material",
+        "wall",
+        "trim",
+        "ground",
+        "eave"
+      ],
+      "name": "花巷傅宅 · 北面双层圆廊"
+    },
+    {
+      "id": "lc-bld-osm-way-463338027-p01-lc",
+      "street": "lc-r2-osm-road-lc-2cb5c95cf1efb1bb",
+      "keys": [
+        "bays",
+        "ground",
+        "material",
+        "wall",
+        "trim",
+        "eave"
+      ],
+      "name": "清净寺 · 新礼拜堂五拱柱廊"
+    },
+    {
+      "id": "lc-bld-osm-way-1309514759-p01-lc",
+      "street": "lc-r2-osm-road-lc-3f192653b276c5f4",
+      "keys": [
+        "floors",
+        "bays",
+        "bayWidths",
+        "ground",
+        "roofType",
+        "eave",
+        "roof",
+        "doorColor"
+      ],
+      "name": "清净寺 · 明善堂"
+    },
+    {
+      "id": "lc-bld-osm-way-1558341680-p01-lc",
+      "street": "lc-r2-osm-road-lc-e38e057eefd39392",
+      "keys": [
+        "roof",
+        "wall",
+        "eave"
+      ],
+      "name": "福建师范大学泉州附属中学 · 球场西侧弧墙"
+    },
+    {
+      "id": "lc-bld-osm-way-1558341681-p01-lc",
+      "street": "lc-r2-osm-road-lc-e38e057eefd39392",
+      "keys": [
+        "wall",
+        "trim",
+        "ground",
+        "roofType"
+      ],
+      "name": "福建师范大学泉州附属中学 · 球场南侧蓝白楼"
+    },
+    {
+      "id": "osm-way-1558341682-p01-lc",
+      "street": "lc-r2-osm-road-lc-54adc83c1078fad5",
+      "keys": [
+        "wall",
+        "roofType"
+      ],
+      "name": "福建师范大学泉州附属中学 · 北排平顶楼"
+    },
+    {
+      "id": "osm-way-1558341683-p01-lc",
+      "street": "lc-r2-osm-road-lc-54adc83c1078fad5",
+      "keys": [
+        "wall",
+        "trim",
+        "eave"
+      ],
+      "name": "福建师范大学泉州附属中学 · 东南角红白楼"
+    },
+    {
+      "id": "osm-way-1558341684-p01-lc",
+      "street": "lc-r2-osm-road-lc-54adc83c1078fad5",
+      "keys": [
+        "roof",
+        "eave"
+      ],
+      "name": "福建师范大学泉州附属中学 · 中排橙顶楼"
+    },
+    {
+      "id": "osm-way-1558341685-p01-lc",
+      "street": "lc-r2-osm-road-lc-54adc83c1078fad5",
+      "keys": [
+        "trim",
+        "eave"
+      ],
+      "name": "福建师范大学泉州附属中学 · 南排长楼"
+    },
+    {
+      "id": "jn-r2-building-osm-way-1217925592-p01-jn",
+      "street": "jn-r2-road-d1c3a560306ae42a",
+      "keys": [
+        "wall",
+        "roofType",
+        "eave",
+        "bays",
+        "windowColumns",
+        "windowCenters",
+        "windowWidthRatio"
+      ],
+      "name": "梧林朝东楼主楼"
+    },
+    {
+      "id": "jn-r2-building-osm-way-1217925593-p01-jn",
+      "street": "jn-r2-road-d1c3a560306ae42a",
+      "keys": [
+        "wall",
+        "floors",
+        "roofType",
+        "eave",
+        "windowColumns"
+      ],
+      "name": "梧林朝东楼西南窄翼"
+    },
+    {
+      "id": "jn-r2-building-osm-way-1355176874-p01-jn",
+      "street": "jn-r2-road-d1c3a560306ae42a",
+      "keys": [
+        "floors",
+        "windowColumns",
+        "windowCenters",
+        "windowWidthRatio",
+        "roofType",
+        "eave",
+        "wall",
+        "trim"
+      ],
+      "name": "梧林修养楼（枪楼）"
+    },
+    {
+      "id": "jn-r2-building-osm-way-1217925579-p01-jn",
+      "street": "jn-r2-road-d1c3a560306ae42a",
+      "keys": [
+        "roofType",
+        "roof",
+        "eave",
+        "trim",
+        "material"
+      ],
+      "name": "梧林戏台 · 燕尾瓦檐"
+    },
+    {
+      "id": "jn-r2-building-osm-way-1352092086-p01-jn",
+      "street": "jn-r2-road-17adef58bf548598",
+      "keys": [
+        "wall",
+        "roofType",
+        "roof",
+        "ground",
+        "material",
+        "trim"
+      ],
+      "name": "池店山姆会员商店"
+    },
+    {
+      "id": "base-lot:262",
+      "street": "q5-c-14ef17913b76d1b6",
+      "keys": [
+        "wall",
+        "trim",
+        "glass",
+        "roofType",
+        "roof",
+        "eave"
+      ],
+      "name": "晋江国际鞋纺城一期"
+    },
+    {
+      "id": "jn-r2-building-osm-way-129207259-p01-jn",
+      "street": "jn-r2-road-ee542da1432c5a4a",
+      "keys": [
+        "wall",
+        "panes",
+        "windowRows",
+        "glass",
+        "trim",
+        "eave",
+        "roofType"
+      ],
+      "name": "罗山 SM 国际广场"
+    },
+    {
+      "id": "jn-r2-building-osm-way-1155998828-p01-jn",
+      "street": "jn-r2-road-f7fd94ac481f447d",
+      "keys": [
+        "eave",
+        "ground",
+        "trim"
+      ],
+      "name": "晋江足球训练中心西看台"
+    },
+    {
+      "id": "osm-way-1155998829-p01-jn",
+      "street": "jn-r2-road-f7fd94ac481f447d",
+      "keys": [
+        "wall",
+        "trim",
+        "roof",
+        "eave",
+        "roofType"
+      ],
+      "name": "晋江足球训练中心东看台"
+    },
+    {
+      "id": "base-lot:380",
+      "street": "jn-r2-road-f7fd94ac481f447d",
+      "keys": [
+        "eave",
+        "wall",
+        "trim"
+      ],
+      "name": "晋江足球训练中心南端露天看台"
+    },
+    {
+      "id": "q5-i-13b1b31ef62d5122",
+      "street": "q5-c-2f2d6e69c64c8d9a",
+      "keys": [
+        "wall",
+        "trim",
+        "glass",
+        "windowColumns",
+        "windowCenters",
+        "eave",
+        "ground"
+      ],
+      "name": "安海三里街兴安路侧商铺局部"
+    },
+    {
+      "id": "base-lot:477",
+      "street": "q5-c-e8c9364a35613e25",
+      "keys": [
+        "roof",
+        "wall",
+        "eave"
+      ],
+      "name": "安海水心禅寺白塔侧瓦檐"
+    },
+    {
+      "id": "base-lot:1996",
+      "street": "q5-c-80ddefe32abb4ae1",
+      "keys": [
+        "wall",
+        "material"
+      ],
+      "name": "安海大润发临通道外墙"
+    },
+    {
+      "id": "base-lot:373",
+      "street": "q5-c-639ef9746abe0bf8",
+      "keys": [
+        "roof",
+        "wall",
+        "trim",
+        "bays",
+        "ground",
+        "eave"
+      ],
+      "name": "安海石井书院门廊"
+    },
+    {
+      "id": "js-neikeng-station",
+      "street": "js-r2-64925d567c1d75",
+      "keys": [
+        "roof",
+        "trim",
+        "glass",
+        "wall",
+        "roofType",
+        "windowColumns",
+        "windowCenters",
+        "eave",
+        "ground"
+      ],
+      "name": "内坑晋江站站房"
+    },
+    {
+      "id": "base-lot:658",
+      "street": "q5-c-780a9c05933f40ae",
+      "keys": [
+        "wall",
+        "trim",
+        "roof",
+        "material",
+        "eave"
+      ],
+      "name": "安海龙山寺前场东侧楼阁"
+    },
+    {
+      "id": "base-lot:657",
+      "street": "q5-c-780a9c05933f40ae",
+      "keys": [
+        "roof",
+        "eave"
+      ],
+      "name": "安海龙山寺前场西侧楼阁上檐"
+    }
+  ],
+  "candidates": [
+    "fz-r2-b-63f06c04c6d820f4",
+    "fz-r2-b-1c7c40a41fb914d3",
+    "fz-r2-b-dec216bccbfc936e",
+    "base-lot:236",
+    "base-lot:162",
+    "base-lot:163",
+    "base-lot:164",
+    "base-lot:165",
+    "base-lot:30",
+    "base-lot:29",
+    "base-lot:237",
+    "fz-r2-b-c6b954b2a0aed6bf",
+    "fz-r2-b-e5f931cbda6ceba5",
+    "fz-r2-b-f349472607adf9e3",
+    "lc-bld-osm-way-1315123272-p01-lc",
+    "front:S02",
+    "front:S03",
+    "front:S05",
+    "front:S06",
+    "front:N03",
+    "front:N06",
+    "front:P01",
+    "lc-bld-osm-way-294973996-p01-lc",
+    "front:E01",
+    "front:E02",
+    "front:E05",
+    "front:E06",
+    "lc-bld-osm-way-1309514760-p01-lc",
+    "lc-bld-osm-way-1553601480-p01-lc",
+    "lc-bld-osm-way-1315123275-p01-lc",
+    "lc-bld-osm-way-463338027-p01-lc",
+    "lc-bld-osm-way-1309514759-p01-lc",
+    "lc-bld-osm-way-1558341680-p01-lc",
+    "lc-bld-osm-way-1558341681-p01-lc",
+    "osm-way-1558341682-p01-lc",
+    "osm-way-1558341683-p01-lc",
+    "osm-way-1558341684-p01-lc",
+    "osm-way-1558341685-p01-lc",
+    "jn-r2-building-osm-way-1217925592-p01-jn",
+    "jn-r2-building-osm-way-1217925593-p01-jn",
+    "jn-r2-building-osm-way-1352092086-p01-jn",
+    "jn-r2-building-osm-way-1355176874-p01-jn",
+    "base-lot:262",
+    "jn-r2-building-osm-way-129207259-p01-jn",
+    "jn-r2-building-osm-way-1155998828-p01-jn",
+    "osm-way-1155998829-p01-jn",
+    "base-lot:380",
+    "q5-i-13b1b31ef62d5122",
+    "base-lot:477",
+    "base-lot:1996",
+    "base-lot:373",
+    "js-neikeng-station",
+    "base-lot:658",
+    "base-lot:657",
+    "jn-r2-building-osm-way-1217925579-p01-jn",
+    "old:0"
+  ],
+  "noCamera": [],
+  "unavailable": [],
+  "end": {
+    "god": false,
+    "player": [
+      16.7,
+      8.06
+    ],
+    "summary": {
+      "verified": 56,
+      "drawn": 56,
+      "near": 56,
+      "fields": 213
+    }
+  },
+  "pending": [],
+  "parameters": 213,
+  "passed": true
+}

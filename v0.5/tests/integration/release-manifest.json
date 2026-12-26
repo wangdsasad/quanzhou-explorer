@@ -1,0 +1,105 @@
+{
+  "version": "0.5.0",
+  "revision": 2,
+  "file": "网上泉州·百镇漫游.html",
+  "bytes": 38758402,
+  "sha256": "75117ab80a9ad4824fe09d679b2e387988152bf0c6ca7d65ff1d13de68823cd7",
+  "blocks": [
+    {
+      "id": "qz-data-0",
+      "name": "expansion/region5/roadMeta.json",
+      "bytes": 3320577,
+      "sha": "fe5f496770f8e7a2b8a0ee1985daf06579f1e523b4108948a7a4bc6986838f87"
+    },
+    {
+      "id": "qz-data-1",
+      "name": "expansion/fz/corridors.json",
+      "bytes": 2440359,
+      "sha": "18bfdecfd30d8f97b343ffba32181e34606490c40ba58d85551d84a8ada13b0b"
+    },
+    {
+      "id": "qz-data-2",
+      "name": "expansion/js/corridors.json",
+      "bytes": 2115471,
+      "sha": "79cad6a46d4f107c702ceecd76807af46ced06fd7eba2d2ae849e1878ee25e91"
+    },
+    {
+      "id": "qz-data-3",
+      "name": "expansion/lc/corridors.json",
+      "bytes": 2545239,
+      "sha": "a3d1ba1212cdf6fdb234d7da7639cef5a4faf5ce3ea04cf4728ebecaf6c473d9"
+    },
+    {
+      "id": "qz-data-4",
+      "name": "src/sceneLinksData.json",
+      "bytes": 4531359,
+      "sha": "d6cd8da1caacdd0f6a7d8067027d62491cbc0089a8492db84748573482818b8a"
+    },
+    {
+      "id": "qz-data-5",
+      "name": "expansion/region5/footprints.json",
+      "bytes": 174339,
+      "sha": "0368e6aebd1fa605755d6eb592444d9b35bab4959251de1dc50aa470ce51d7c8"
+    },
+    {
+      "id": "qz-data-6",
+      "name": "expansion/world/surfaceWater.json",
+      "bytes": 463318,
+      "sha": "87a4a048901b8d3969fab27a4cabbf1094fdcfbb054a81c7588f70556b513036"
+    },
+    {
+      "id": "qz-data-7",
+      "name": "expansion/jn/corridors.json",
+      "bytes": 3951658,
+      "sha": "481e813c6d7c241b490ad18dcc1a843861ffb2fdaeed3d63e6bae6fa77732777"
+    },
+    {
+      "id": "qz-data-8",
+      "name": "expansion/geo/footprints.json",
+      "bytes": 758729,
+      "sha": "dcb30c901abae92f6d59613fca121a31df84826f2a1407f1dd3f275ec4132dfc"
+    },
+    {
+      "id": "qz-data-9",
+      "name": "expansion/geo/streets.json",
+      "bytes": 2309182,
+      "sha": "e27bf56c68d593f950d8740a76c8185f725e89e1bdf5f61b4e262a4209d52f5b"
+    },
+    {
+      "id": "qz-data-10",
+      "name": "../v0.3/expansion/geo/base.json",
+      "bytes": 2851325,
+      "sha": "7979a1ee861eea8b4a35c84c84472f212ca8f5ab3a49ccb11972e89553b74c9f"
+    },
+    {
+      "id": "qz-data-11",
+      "name": "src/sceneLinks5.json",
+      "bytes": 6666330,
+      "sha": "0c10299ea87a03a4e0d1bc099e80b0b4c04908e5d81733f0de831931f7b6e418"
+    },
+    {
+      "id": "qz-data-12",
+      "name": "expansion/region5/streets.json",
+      "bytes": 4572860,
+      "sha": "13028bc44b1190c3f65b9c05cfe9236d236a12a2ba2d81dd203d2a786baf317a"
+    },
+    {
+      "id": "qz-data-13",
+      "name": "expansion/region5/base.json",
+      "bytes": 5612111,
+      "sha": "bde543c31bd5b78cf8c339d4f5aef79c1d05d7dd5d4004d6813102ef9090466a"
+    },
+    {
+      "id": "qz-data-14",
+      "name": "expansion/world/sceneGeometry.json",
+      "bytes": 12382121,
+      "sha": "f6345f3d23783f988e64aa8eeeb6c16291a054b4904b87e38b777e244dd8069a"
+    },
+    {
+      "id": "qz-data-15",
+      "name": "expansion/region5/corridors.json",
+      "bytes": 22264526,
+      "sha": "70a496f4aea6064e10fe21578879a561bdc02e2b9921fccf1c921389f708fd99"
+    }
+  ]
+}

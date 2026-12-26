@@ -1,0 +1,345 @@
+[
+ {
+  "id": "inferred:306824148:1388.256",
+  "ok": true,
+  "metres": 5.736000330368237,
+  "steps": 59,
+  "height": 0
+ },
+ {
+  "id": "inferred:1103899586:78.587",
+  "ok": true,
+  "metres": 47.47657464692378,
+  "steps": 476,
+  "height": 0
+ },
+ {
+  "id": "inferred:1564800993:184.805",
+  "ok": true,
+  "metres": 5.313826849009368,
+  "steps": 55,
+  "height": 0
+ },
+ {
+  "id": "inferred:1457433219:909.038",
+  "ok": true,
+  "metres": 5.200415387986633,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred:663542374:1084.502",
+  "ok": true,
+  "metres": 5.2122303412517175,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred:1457433219:2012.935",
+  "ok": true,
+  "metres": 5.201212996253295,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred:363724496:137.625",
+  "ok": true,
+  "metres": 5.97535060903026,
+  "steps": 62,
+  "height": 0
+ },
+ {
+  "id": "inferred:1067869413:283.273",
+  "ok": true,
+  "metres": 5.201317415038821,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred:1067869413:722.872",
+  "ok": true,
+  "metres": 5.200103803588773,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred:1185232530:507.921",
+  "ok": true,
+  "metres": 6.662075091150994,
+  "steps": 68,
+  "height": 0
+ },
+ {
+  "id": "inferred:1561388899:96.018",
+  "ok": true,
+  "metres": 5.247813275940467,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred:1185232529:1028.936",
+  "ok": true,
+  "metres": 5.9568289774329966,
+  "steps": 62,
+  "height": 0
+ },
+ {
+  "id": "inferred:204533608:613.621",
+  "ok": true,
+  "metres": 9.752302149338007,
+  "steps": 99,
+  "height": 0
+ },
+ {
+  "id": "inferred:1184677799:817.58",
+  "ok": true,
+  "metres": 5.21109704065338,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred:650129777:222.925",
+  "ok": true,
+  "metres": 9.710789343857186,
+  "steps": 99,
+  "height": 0
+ },
+ {
+  "id": "inferred:1090938933:54.584",
+  "ok": true,
+  "metres": 54.029892273459694,
+  "steps": 542,
+  "height": 0
+ },
+ {
+  "id": "inferred:1090938933:249.02",
+  "ok": true,
+  "metres": 45.73090522431764,
+  "steps": 459,
+  "height": 0
+ },
+ {
+  "id": "inferred:663542380:813.66",
+  "ok": true,
+  "metres": 5.20477210040699,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred:1107056542:232.071",
+  "ok": true,
+  "metres": 9.733983022432716,
+  "steps": 99,
+  "height": 0
+ },
+ {
+  "id": "inferred:663542375:774.119",
+  "ok": true,
+  "metres": 5.212108554375469,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred:204533607:504.766",
+  "ok": true,
+  "metres": 9.741304733191392,
+  "steps": 99,
+  "height": 0
+ },
+ {
+  "id": "inferred:590137458:656.136",
+  "ok": true,
+  "metres": 5.49543919478646,
+  "steps": 56,
+  "height": 0
+ },
+ {
+  "id": "inferred:328903127:183.173",
+  "ok": true,
+  "metres": 9.705250012621303,
+  "steps": 99,
+  "height": 0
+ },
+ {
+  "id": "inferred:833213314:504.337",
+  "ok": true,
+  "metres": 5.205467907748176,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred:1457433218:261.604",
+  "ok": true,
+  "metres": 5.229593979421566,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred:1457433217:162.312",
+  "ok": true,
+  "metres": 5.286287113788396,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred:472159278:730.534",
+  "ok": true,
+  "metres": 9.701013377008284,
+  "steps": 99,
+  "height": 0
+ },
+ {
+  "id": "inferred:328910075:102.058",
+  "ok": true,
+  "metres": 9.712425993411685,
+  "steps": 99,
+  "height": 0
+ },
+ {
+  "id": "inferred:1112176447:46.188",
+  "ok": true,
+  "metres": 9.737565533708322,
+  "steps": 99,
+  "height": 0
+ },
+ {
+  "id": "inferred:471396012:443.813",
+  "ok": true,
+  "metres": 9.70036801018432,
+  "steps": 99,
+  "height": 0
+ },
+ {
+  "id": "inferred:471396013:524.491",
+  "ok": true,
+  "metres": 9.700442189136778,
+  "steps": 99,
+  "height": 0
+ },
+ {
+  "id": "inferred:1457433218:871.822",
+  "ok": true,
+  "metres": 5.258596201231779,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred5:965332797:1290.393",
+  "ok": true,
+  "metres": 5.884018052699831,
+  "steps": 61,
+  "height": 0
+ },
+ {
+  "id": "inferred5:261307159:1573.46",
+  "ok": true,
+  "metres": 5.213616471214755,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred5:1100794884:85.613",
+  "ok": true,
+  "metres": 5.239910173533389,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred5:824107141:282.03",
+  "ok": true,
+  "metres": 5.212984016953634,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred5:1022702787:552.084",
+  "ok": true,
+  "metres": 5.200240302407173,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred5:360148462:1225.253",
+  "ok": true,
+  "metres": 5.252506569703568,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred5:965332784:1374.982",
+  "ok": true,
+  "metres": 5.193827257438554,
+  "steps": 53,
+  "height": 0
+ },
+ {
+  "id": "inferred5:965330116:2796.072",
+  "ok": true,
+  "metres": 5.1966457545603815,
+  "steps": 53,
+  "height": 0
+ },
+ {
+  "id": "inferred5:965332782:587.834",
+  "ok": true,
+  "metres": 5.359015912715607,
+  "steps": 55,
+  "height": 0
+ },
+ {
+  "id": "inferred5:1426777021:274.653",
+  "ok": true,
+  "metres": 5.202706476707592,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred5:965332793:181.102",
+  "ok": true,
+  "metres": 5.2040866873491645,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred5:1102864721:163.492",
+  "ok": true,
+  "metres": 5.661391595464443,
+  "steps": 58,
+  "height": 0
+ },
+ {
+  "id": "inferred5:1022702786:178.855",
+  "ok": true,
+  "metres": 5.200877886674259,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred5:910109504:73.848",
+  "ok": true,
+  "metres": 5.211123708036551,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred5:1050474657:222.326",
+  "ok": true,
+  "metres": 5.185680997250569,
+  "steps": 53,
+  "height": 0
+ },
+ {
+  "id": "inferred5:1050474656:133.698",
+  "ok": true,
+  "metres": 5.202589941173203,
+  "steps": 54,
+  "height": 0
+ },
+ {
+  "id": "inferred5:1101272433:210.003",
+  "ok": true,
+  "metres": 5.312821278660316,
+  "steps": 55,
+  "height": 0
+ }
+]

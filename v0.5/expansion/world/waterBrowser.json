@@ -1,0 +1,1137 @@
+{
+ "checks": [
+  {
+   "id": "inferred:306824148:1388.256",
+   "x": -4600.7777625696735,
+   "z": 9110.893160691232,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.048,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 116,
+    "wet": 80,
+    "blocked": 0,
+    "outside": 120,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1103899586:78.587",
+   "x": -5084.026742375399,
+   "z": 7069.618447248478,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.048,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 951,
+    "wet": 915,
+    "blocked": 0,
+    "outside": 1811,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1564800993:184.805",
+   "x": -45.02820447802331,
+   "z": 7307.390680800578,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 108,
+    "wet": 72,
+    "blocked": 0,
+    "outside": 146,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1457433219:909.038",
+   "x": -193.49143158658768,
+   "z": 7748.346852384791,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:663542374:1084.502",
+   "x": -84.45244430703653,
+   "z": 7519.722621060786,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 140,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1457433219:2012.935",
+   "x": -268.86310119443004,
+   "z": 7749.917134570389,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:363724496:137.625",
+   "x": 858.1086574920508,
+   "z": 7304.793654033225,
+   "heights": [
+    0.065,
+    0.064,
+    0.008,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 123,
+    "wet": 87,
+    "blocked": 0,
+    "outside": 42,
+    "escaped": 0,
+    "adjacent": 40
+   }
+  },
+  {
+   "id": "inferred:1067869413:283.273",
+   "x": 225.51283908916585,
+   "z": 7742.654208420422,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1067869413:722.872",
+   "x": 226.3155433785042,
+   "z": 7303.090324756157,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1185232530:507.921",
+   "x": 828.0053833318044,
+   "z": 13725.792643064638,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 135,
+    "wet": 99,
+    "blocked": 0,
+    "outside": 0,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1561388899:96.018",
+   "x": -95.64983354337942,
+   "z": 7772.440703530497,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1185232529:1028.936",
+   "x": 1298.4638336267772,
+   "z": 14518.45131768204,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 122,
+    "wet": 86,
+    "blocked": 0,
+    "outside": 63,
+    "escaped": 0,
+    "adjacent": 61
+   }
+  },
+  {
+   "id": "inferred:204533608:613.621",
+   "x": -853.3239537893951,
+   "z": 12565.683942508263,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 197,
+    "wet": 161,
+    "blocked": 0,
+    "outside": 162,
+    "escaped": 0,
+    "adjacent": 162
+   }
+  },
+  {
+   "id": "inferred:1184677799:817.58",
+   "x": -1298.1415225847322,
+   "z": 14419.524478048743,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 107,
+    "wet": 72,
+    "blocked": 0,
+    "outside": 143,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:650129777:222.925",
+   "x": -345.1574471980323,
+   "z": 10451.253389532885,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 196,
+    "wet": 160,
+    "blocked": 0,
+    "outside": 322,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1090938933:54.584",
+   "x": -3790.3533546066315,
+   "z": 7372.278299132909,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.048,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 1082,
+    "wet": 1046,
+    "blocked": 0,
+    "outside": 2079,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1090938933:249.02",
+   "x": -3679.3859544011707,
+   "z": 7221.015397489572,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.048,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 916,
+    "wet": 880,
+    "blocked": 0,
+    "outside": 1754,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:663542380:813.66",
+   "x": 654.494083265476,
+   "z": 7303.264484988308,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1107056542:232.071",
+   "x": -386.1577024826531,
+   "z": 10250.789714580998,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 196,
+    "wet": 160,
+    "blocked": 0,
+    "outside": 322,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:663542375:774.119",
+   "x": -82.32473859957682,
+   "z": 7493.649798234861,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 140,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:204533607:504.766",
+   "x": -859.5652776809583,
+   "z": 12573.564351532896,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 196,
+    "wet": 160,
+    "blocked": 0,
+    "outside": 161,
+    "escaped": 0,
+    "adjacent": 161
+   }
+  },
+  {
+   "id": "inferred:590137458:656.136",
+   "x": -4405.391578717875,
+   "z": 18504.544828935734,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 111,
+    "wet": 75,
+    "blocked": 0,
+    "outside": 114,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:328903127:183.173",
+   "x": -277.5404624157036,
+   "z": 10706.079395801271,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 196,
+    "wet": 160,
+    "blocked": 0,
+    "outside": 322,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:833213314:504.337",
+   "x": -922.8194081546395,
+   "z": 7733.33806067113,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1457433218:261.604",
+   "x": 56.340924660423994,
+   "z": 8123.1096696309905,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1457433217:162.312",
+   "x": -30.578015041334325,
+   "z": 7976.602427429394,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 107,
+    "wet": 71,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:472159278:730.534",
+   "x": -865.8630372702828,
+   "z": 14463.686984166536,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 197,
+    "wet": 161,
+    "blocked": 0,
+    "outside": 324,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:328910075:102.058",
+   "x": -984.9544752658959,
+   "z": 12730.777230997535,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 196,
+    "wet": 160,
+    "blocked": 0,
+    "outside": 322,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1112176447:46.188",
+   "x": -96.08959025663344,
+   "z": 11157.843024212669,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 196,
+    "wet": 160,
+    "blocked": 0,
+    "outside": 322,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:471396012:443.813",
+   "x": 2865.441313370374,
+   "z": 17154.231172183056,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 196,
+    "wet": 160,
+    "blocked": 0,
+    "outside": 322,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:471396013:524.491",
+   "x": 2853.8890510872093,
+   "z": 17153.084192859595,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 196,
+    "wet": 160,
+    "blocked": 0,
+    "outside": 322,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred:1457433218:871.822",
+   "x": 524.9453113541086,
+   "z": 7750.444079183372,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 107,
+    "wet": 71,
+    "blocked": 0,
+    "outside": 144,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:965332797:1290.393",
+   "x": 22771.98414765024,
+   "z": -18275.223440790927,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 121,
+    "wet": 85,
+    "blocked": 0,
+    "outside": 107,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:261307159:1573.46",
+   "x": 19587.05565795406,
+   "z": -7678.364217655831,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:1100794884:85.613",
+   "x": -20723.197450913798,
+   "z": -14923.501328252314,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:824107141:282.03",
+   "x": 24066.980446896603,
+   "z": -27719.14006622902,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 140,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:1022702787:552.084",
+   "x": 4706.264974317642,
+   "z": 6994.569706459886,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:360148462:1225.253",
+   "x": -20735.38611503376,
+   "z": -13339.693087602385,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 107,
+    "wet": 71,
+    "blocked": 0,
+    "outside": 144,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:965332784:1374.982",
+   "x": 17436.727509517787,
+   "z": -19294.74580555944,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 105,
+    "wet": 69,
+    "blocked": 0,
+    "outside": 140,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:965330116:2796.072",
+   "x": 13666.867879784011,
+   "z": -17259.38936714828,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 105,
+    "wet": 69,
+    "blocked": 0,
+    "outside": 140,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:965332782:587.834",
+   "x": 14394.489059542702,
+   "z": -17842.533193405106,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 109,
+    "wet": 73,
+    "blocked": 0,
+    "outside": 140,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:1426777021:274.653",
+   "x": 19805.85293501571,
+   "z": -7708.294055306587,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:965332793:181.102",
+   "x": 21643.551563596928,
+   "z": -16855.531270145206,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 107,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 148,
+    "escaped": 0,
+    "adjacent": 7
+   }
+  },
+  {
+   "id": "inferred5:1102864721:163.492",
+   "x": -830.3112576542129,
+   "z": 40198.709526298284,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 115,
+    "wet": 79,
+    "blocked": 0,
+    "outside": 124,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:1022702786:178.855",
+   "x": 4706.040842407107,
+   "z": 7010.713399097302,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:910109504:73.848",
+   "x": 4792.105411355787,
+   "z": 9809.532130966178,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:1050474657:222.326",
+   "x": 2922.0769547839604,
+   "z": -32092.02115193481,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 105,
+    "wet": 69,
+    "blocked": 0,
+    "outside": 140,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:1050474656:133.698",
+   "x": 2841.8701148390446,
+   "z": -32185.523953313204,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 106,
+    "wet": 70,
+    "blocked": 0,
+    "outside": 142,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  },
+  {
+   "id": "inferred5:1101272433:210.003",
+   "x": 3478.2628062564636,
+   "z": -24035.91137043264,
+   "heights": [
+    0.065,
+    0.064,
+    -0.016,
+    -0.07
+   ],
+   "hasDeck": true,
+   "hasWater": true,
+   "floor": 0,
+   "wall": false,
+   "controls": {
+    "samples": 108,
+    "wet": 72,
+    "blocked": 0,
+    "outside": 144,
+    "escaped": 0,
+    "adjacent": 0
+   }
+  }
+ ],
+ "errors": []
+}

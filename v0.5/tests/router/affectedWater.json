@@ -1,0 +1,382 @@
+[
+ {
+  "id": 631,
+  "kind": "stream",
+  "roadId": "base:14530",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "辋川镇"
+  ],
+  "targets": [
+   "q5-c-02c89a318e3c417f",
+   "q5-c-0b999a9a8550ab7a",
+   "q5-c-15354e88c3c2a6ca",
+   "q5-c-21e62a89a68a5d98",
+   "q5-c-2d09a1723c7c9fee",
+   "q5-c-44290114e0c7cbad",
+   "q5-c-4e2a42b5233747b9",
+   "q5-c-50a15eafffaa27ec",
+   "q5-c-552effddb1d44a7a",
+   "q5-c-620d2175bb10d58c",
+   "q5-c-6a697b99eb887400",
+   "q5-c-7ec6bb60b1f26ea2",
+   "q5-c-9341e5887c4f1947",
+   "q5-c-9da26631c8044317",
+   "q5-c-b560ea5d98edaec3",
+   "q5-c-cbba970a8ba710b9",
+   "q5-c-d1b3f4c082c3b0dd",
+   "q5-c-dbb282baef6ca3ac",
+   "q5-c-e850249d386e5457",
+   "q5-c-f123b7b76a40b45b",
+   "q5-c-f1ff3c1dfff2b691"
+  ],
+  "originalUnreachable": [
+   "q5-c-02c89a318e3c417f",
+   "q5-c-0b999a9a8550ab7a",
+   "q5-c-15354e88c3c2a6ca",
+   "q5-c-21e62a89a68a5d98",
+   "q5-c-2d09a1723c7c9fee",
+   "q5-c-44290114e0c7cbad",
+   "q5-c-4e2a42b5233747b9",
+   "q5-c-50a15eafffaa27ec",
+   "q5-c-552effddb1d44a7a",
+   "q5-c-620d2175bb10d58c",
+   "q5-c-6a697b99eb887400",
+   "q5-c-7ec6bb60b1f26ea2",
+   "q5-c-9341e5887c4f1947",
+   "q5-c-9da26631c8044317",
+   "q5-c-b560ea5d98edaec3",
+   "q5-c-cbba970a8ba710b9",
+   "q5-c-d1b3f4c082c3b0dd",
+   "q5-c-dbb282baef6ca3ac",
+   "q5-c-e850249d386e5457",
+   "q5-c-f123b7b76a40b45b",
+   "q5-c-f1ff3c1dfff2b691"
+  ]
+ },
+ {
+  "id": 541,
+  "kind": "stream",
+  "roadId": "base:9679",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "螺阳镇"
+  ],
+  "targets": [
+   "q5-c-1dfa268a72065c56",
+   "q5-c-2257a088a7a6a44c",
+   "q5-c-22f619435365458b",
+   "q5-c-26d51f7601f65aed",
+   "q5-c-486f622421a3d404",
+   "q5-c-645be0c0f08b3671",
+   "q5-c-684599c6daf884ef",
+   "q5-c-7a21657ccfcdde00",
+   "q5-c-7a8b1e350cef4beb",
+   "q5-c-807413818951423c",
+   "q5-c-97b4afe7c6668ad5",
+   "q5-c-9ddda9b4acc89286",
+   "q5-c-c36d61fe423fa6d0",
+   "q5-c-c54e4d34b5832df7",
+   "q5-c-d72b64c2250ae010",
+   "q5-c-ea35a5eec74c3e1e"
+  ],
+  "originalUnreachable": [
+   "q5-c-1dfa268a72065c56",
+   "q5-c-2257a088a7a6a44c",
+   "q5-c-22f619435365458b",
+   "q5-c-26d51f7601f65aed",
+   "q5-c-486f622421a3d404",
+   "q5-c-645be0c0f08b3671",
+   "q5-c-684599c6daf884ef",
+   "q5-c-7a21657ccfcdde00",
+   "q5-c-7a8b1e350cef4beb",
+   "q5-c-807413818951423c",
+   "q5-c-97b4afe7c6668ad5",
+   "q5-c-9ddda9b4acc89286",
+   "q5-c-c36d61fe423fa6d0",
+   "q5-c-c54e4d34b5832df7",
+   "q5-c-d72b64c2250ae010",
+   "q5-c-ea35a5eec74c3e1e"
+  ]
+ },
+ {
+  "id": 655,
+  "kind": "stream",
+  "roadId": "base:15422",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "省新镇"
+  ],
+  "targets": [
+   "q5-c-61a331d660b3f595",
+   "q5-c-77f39416df891697",
+   "q5-c-ecff9178ea7cca5e"
+  ],
+  "originalUnreachable": [
+   "q5-c-61a331d660b3f595",
+   "q5-c-77f39416df891697",
+   "q5-c-ecff9178ea7cca5e"
+  ]
+ },
+ {
+  "id": 613,
+  "kind": "stream",
+  "roadId": "base:13352",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "涂岭镇"
+  ],
+  "targets": [
+   "q5-c-06c92460980b0e2f",
+   "q5-c-1b2da4cc3f880ec7",
+   "q5-c-c53c604846f1edb7"
+  ],
+  "originalUnreachable": [
+   "q5-c-06c92460980b0e2f",
+   "q5-c-1b2da4cc3f880ec7",
+   "q5-c-c53c604846f1edb7"
+  ]
+ },
+ {
+  "id": 348,
+  "kind": "stream",
+  "roadId": "base:4584",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "陈埭镇"
+  ],
+  "targets": [
+   "q5-c-1a28c59552ddccfe",
+   "q5-c-56195212ca5a3443"
+  ],
+  "originalUnreachable": [
+   "q5-c-1a28c59552ddccfe",
+   "q5-c-56195212ca5a3443"
+  ]
+ },
+ {
+  "id": 545,
+  "kind": "ditch",
+  "roadId": "base:20122",
+  "decision": "上层渡槽，下层沿既有路通行，勿架路桥",
+  "towns": [
+   "河市镇"
+  ],
+  "targets": [
+   "q5-c-2e0d7fa4b9d7d10a",
+   "q5-c-cff641462abe78c4"
+  ],
+  "originalUnreachable": [
+   "q5-c-2e0d7fa4b9d7d10a",
+   "q5-c-cff641462abe78c4"
+  ]
+ },
+ {
+  "id": 550,
+  "kind": "stream",
+  "roadId": "base:10329",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "省新镇"
+  ],
+  "targets": [
+   "q5-c-5395ffda79541567"
+  ],
+  "originalUnreachable": [
+   "q5-c-5395ffda79541567"
+  ]
+ },
+ {
+  "id": 715,
+  "kind": "lake",
+  "roadId": "base:19432",
+  "decision": "待核，不跨湖、不接线",
+  "towns": [
+   "石井镇"
+  ],
+  "targets": [
+   "q5-c-587dce603703e90f"
+  ],
+  "originalUnreachable": []
+ },
+ {
+  "id": 629,
+  "kind": "stream",
+  "roadId": "base:14517",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "紫山镇"
+  ],
+  "targets": [
+   "q5-c-a80c854d6ade2b92"
+  ],
+  "originalUnreachable": [
+   "q5-c-a80c854d6ade2b92"
+  ]
+ },
+ {
+  "id": 626,
+  "kind": "stream",
+  "roadId": "base:14463",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "紫山镇"
+  ],
+  "targets": [
+   "q5-c-b7d29a4af1eec4ff"
+  ],
+  "originalUnreachable": [
+   "q5-c-b7d29a4af1eec4ff"
+  ]
+ },
+ {
+  "id": 627,
+  "kind": "stream",
+  "roadId": "base:14515",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "紫山镇"
+  ],
+  "targets": [
+   "q5-c-f785c4264e02d1e5"
+  ],
+  "originalUnreachable": [
+   "q5-c-f785c4264e02d1e5"
+  ]
+ },
+ {
+  "id": 698,
+  "kind": "stream",
+  "roadId": "base:18222",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "螺阳镇"
+  ],
+  "targets": [
+   "q5-c-07b4200eff659247"
+  ],
+  "originalUnreachable": [
+   "q5-c-07b4200eff659247"
+  ]
+ },
+ {
+  "id": 630,
+  "kind": "stream",
+  "roadId": "base:14526",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "辋川镇"
+  ],
+  "targets": [
+   "q5-c-eaea361d1d2d3925"
+  ],
+  "originalUnreachable": [
+   "q5-c-eaea361d1d2d3925"
+  ]
+ },
+ {
+  "id": 358,
+  "kind": "stream",
+  "roadId": "base:4784",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "金井镇"
+  ],
+  "targets": [
+   "q5-c-2dfdc16575dd32fa"
+  ],
+  "originalUnreachable": [
+   "q5-c-2dfdc16575dd32fa"
+  ]
+ },
+ {
+  "id": 347,
+  "kind": "stream",
+  "roadId": "base:4583",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "陈埭镇"
+  ],
+  "targets": [
+   "q5-c-14ec2cb82f143e3d"
+  ],
+  "originalUnreachable": [
+   "q5-c-14ec2cb82f143e3d"
+  ]
+ },
+ {
+  "id": 333,
+  "kind": "stream",
+  "roadId": "base:3968",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "陈埭镇"
+  ],
+  "targets": [
+   "q5-c-dadde1f158bf12a8"
+  ],
+  "originalUnreachable": [
+   "q5-c-dadde1f158bf12a8"
+  ]
+ },
+ {
+  "id": 427,
+  "kind": "canal",
+  "roadId": "base:6490",
+  "decision": "单列复核，非已核实桥涵",
+  "towns": [
+   "陈埭镇"
+  ],
+  "targets": [
+   "q5-c-e3ae4bdc508950a9"
+  ],
+  "originalUnreachable": [
+   "q5-c-e3ae4bdc508950a9"
+  ]
+ },
+ {
+  "id": 650,
+  "kind": "stream",
+  "roadId": "base:15251",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "罗溪镇"
+  ],
+  "targets": [
+   "q5-c-4d9e36295f8402a2"
+  ],
+  "originalUnreachable": [
+   "q5-c-4d9e36295f8402a2"
+  ]
+ },
+ {
+  "id": 648,
+  "kind": "stream",
+  "roadId": "base:15250",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "罗溪镇"
+  ],
+  "targets": [
+   "q5-c-aa2fd27fed082185"
+  ],
+  "originalUnreachable": [
+   "q5-c-aa2fd27fed082185"
+  ]
+ },
+ {
+  "id": 657,
+  "kind": "stream",
+  "roadId": "base:15427",
+  "decision": "仅沿原路推估过水路面",
+  "towns": [
+   "马甲镇"
+  ],
+  "targets": [
+   "q5-c-22f3310e6168ce30"
+  ],
+  "originalUnreachable": [
+   "q5-c-22f3310e6168ce30"
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+Offline startup ms 6497
+Alignment {
+  changed: 7,
+  baseline: 90,
+  baselineChanged: 6,
+  additionalChanged: [ 'fz-r2-d632f7368420bf' ],
+  network: 205,
+  legacyCrossings: 32,
+  addedCrossings: 17,
+  crossings: 49,
+  crossingBlocked: 0,
+  detourBlocked: 0,
+  originalBlocked: 6,
+  currentBlocked: 0,
+  missing: 0,
+  pending: 2,
+  clear: 554,
+  blocked: 0
+} mesh true ray [
+  [ 'mesh', 1.6566795668370264 ],
+  [ 'mesh', 1.581719190888158 ],
+  [ 'mesh', 1.5755742507937436 ],
+  [ 'mesh', 1.566122402875323 ],
+  [ 'mesh', 1.5182257006545212 ],
+  [ 'mesh', 0.6760633573681771 ],
+  [ 'mesh', 0.34257598900794983 ],
+  [ 'mesh', 0.3321799881458283 ]
+]
+Cross district HUD {
+  x: -3790.7563316455694,
+  z: 7371.990394936709,
+  street: undefined,
+  tracking: false,
+  explorer: false,
+  location: '晋江 · 池店\n九十九溪 · 跨水路面',
+  task: '前往其他地点',
+  prompt: 'E骑车',
+  caption: '网上泉州',
+  clock: false,
+  updated: true
+}
+PASS offline smoke {"file":"C:\\Users\\Administrator\\Desktop\\网上泉州\\网上泉州·百镇漫游.html","alignment":{"changed":7,"baseline":90,"baselineChanged":6,"additionalChanged":["fz-r2-d632f7368420bf"],"network":205,"legacyCrossings":32,"addedCrossings":17,"crossings":49,"crossingBlocked":0,"detourBlocked":0,"originalBlocked":6,"currentBlocked":0,"missing":0,"pending":2,"clear":554,"blocked":0},"bytes":38758402,"startupMs":6497,"oldRegionEmbedded":true,"panelVisibility":{"default":"pass","westHash":"pass","escape":"pass","streetWalk":"pass","streetAerial":"pass"},"expansionExport":{"attribution":"© OpenStreetMap contributors · ODbL 1.0","incrementCredit":"© OpenStreetMap contributors · ODbL 1.0","incrementRoads":20603,"incrementWater":1730,"placeCount":43,"corridorCount":16012,"evidenceCount":42,"xilanEvidence":{"id":"media-lizhong-tumen-xilan-cctv-0001","town":"鲤中街道","time":"00:00:45","kind":"preview"},"withdrawnGuanyueIdPresent":false},"fzSearch":true,"freeAerial":true,"groundedAt":{"x":819.3732199999531,"z":-3565.3996259996866},"gReturnErrorM":4.687428401686771e-13,"streetId":"fz-r2-000d0728a58453","streetLanding":{"x":3730.97,"z":567.46,"a":-1.623643},"streetGround":{"x":3730.97,"z":567.46},"networkRequests":[],"errors":[]}

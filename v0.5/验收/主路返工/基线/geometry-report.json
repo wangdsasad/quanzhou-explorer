@@ -1,0 +1,2558 @@
+{
+ "preview": false,
+ "cutParts": 256,
+ "crossings": 49,
+ "buildings": 56666,
+ "roads": 26023,
+ "cells": 44363,
+ "slabs": 258221,
+ "uniqueBuildings": 56591,
+ "splitBuildings": 69,
+ "counts": {
+  "base": 11415,
+  "streetExact": 1293,
+  "independent": 477,
+  "streetBox": 38120,
+  "cut": 144,
+  "supplement": 1178,
+  "streetCurved": 1,
+  "ground": 22844,
+  "approach": 51,
+  "old": 5047,
+  "arcade": 78,
+  "north": 91,
+  "west": 189,
+  "ride": 1131,
+  "site": 42,
+  "link": 550,
+  "authored": 33,
+  "junction": 5
+ },
+ "baseline": 556,
+ "missing": [],
+ "links": {
+  "building": {
+   "count": 37085,
+   "painted": 36886,
+   "meters": 125049.538,
+   "rejected": [],
+   "excluded": 0
+  },
+  "router": {
+   "count": 205,
+   "painted": 187,
+   "meters": 9984.618,
+   "rejected": [],
+   "excluded": 0
+  },
+  "street": {
+   "count": 21,
+   "painted": 6,
+   "meters": 578.013,
+   "rejected": [],
+   "excluded": 0
+  },
+  "originalFaults": 1193,
+  "originalStillBlocked": 163,
+  "runtimeBlocked": 0,
+  "pieces": 51017,
+  "mapGaps": 0,
+  "legacyLinks": 554,
+  "newLinks": 36531,
+  "unverified": 0
+ },
+ "activeTowns": 72,
+ "verifiedTowns": 72,
+ "newStreets": 11033,
+ "bounds": [
+  -46300.22,
+  -44197.51,
+  48354.254,
+  44889.18
+ ],
+ "pieces": {
+  "region-lot:159": 3,
+  "region-lot:209": 5,
+  "region-lot:337": 2,
+  "region-lot:412": 2,
+  "region-lot:572": 12,
+  "region-lot:578": 9,
+  "region-lot:652": 2,
+  "region-lot:789": 2,
+  "region-lot:846": 2,
+  "region-lot:800": 1,
+  "region-lot:822": 2,
+  "base-lot:2001": 1,
+  "base-lot:1999": 1,
+  "base-lot:2000": 1,
+  "region-lot:3280": 4,
+  "region-lot:3436": 1,
+  "region-lot:3445": 5,
+  "region-lot:3446": 3,
+  "region-lot:3447": 2,
+  "region-lot:4057": 2,
+  "region-lot:5836": 3,
+  "region-lot:5837": 1,
+  "region-lot:5840": 2,
+  "region-lot:5841": 2,
+  "region-lot:5843": 2,
+  "region-lot:5845": 2,
+  "region-lot:5846": 2,
+  "region-lot:5847": 2,
+  "region-lot:5859": 4,
+  "region-lot:5927": 1,
+  "region-lot:6583": 2,
+  "region-lot:6116": 1,
+  "region-lot:6122": 2,
+  "region-lot:6128": 3,
+  "region-lot:6129": 5,
+  "region-lot:6143": 1,
+  "region-lot:6158": 1,
+  "region-lot:6804": 1,
+  "region-lot:6241": 1,
+  "region-lot:7196": 2,
+  "region-lot:9072": 1,
+  "region-lot:7051": 2,
+  "region-lot:7288": 2,
+  "region-lot:9064": 1,
+  "region-lot:9308": 2,
+  "region-lot:10012": 2,
+  "region-lot:9411": 3,
+  "region-lot:9445": 4,
+  "base-lot:1161": 1,
+  "base-lot:1535": 1,
+  "base-lot:1536": 1,
+  "base-lot:1542": 1,
+  "base-lot:1543": 1,
+  "base-lot:1544": 1,
+  "base-lot:1546": 1,
+  "base-lot:1547": 1,
+  "base-lot:1548": 1,
+  "base-lot:1549": 1,
+  "base-lot:1551": 1,
+  "base-lot:1552": 1,
+  "base-lot:1554": 1,
+  "base-lot:1555": 1,
+  "base-lot:1537": 1,
+  "base-lot:1545": 1,
+  "base-lot:531": 3,
+  "base-lot:1550": 1,
+  "base-lot:1553": 1,
+  "base-lot:1530": 2,
+  "base-lot:1531": 2
+ },
+ "towns": [
+  {
+   "district": "丰泽区",
+   "town": "清源街道",
+   "stage": 1,
+   "townBasis": "boundary",
+   "osmRelationId": 17994740,
+   "streets": 379,
+   "requested": 114,
+   "models": 114,
+   "links": 114,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-5b74d4a43797385f",
+    "building": "q5-i-5e887436fe782408",
+    "entry": [
+     -128.515,
+     -1391.495
+    ],
+    "door": [
+     -128.9374,
+     -1386.0842
+    ],
+    "distance": 10.465534912272695
+   }
+  },
+  {
+   "district": "丰泽区",
+   "town": "东海街道",
+   "stage": 1,
+   "townBasis": "boundary",
+   "osmRelationId": 12119806,
+   "streets": 556,
+   "requested": 642,
+   "models": 642,
+   "links": 642,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-d4456d8fecf3a822",
+    "building": "q5-i-c26c5c0e31ec15f4",
+    "entry": [
+     7186.5261,
+     6218.7378
+    ],
+    "door": [
+     7186.8924,
+     6213.0982
+    ],
+    "distance": 10.544979922693276
+   }
+  },
+  {
+   "district": "鲤城区",
+   "town": "临江街道",
+   "stage": 1,
+   "townBasis": "boundary",
+   "osmRelationId": 12120024,
+   "streets": 142,
+   "requested": 126,
+   "models": 126,
+   "links": 126,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-561879a0aa440ba5",
+    "building": "q5-i-ab4db4d07312d1b2",
+    "entry": [
+     -304.0188,
+     2260.2138
+    ],
+    "door": [
+     -308.2699,
+     2260.6208
+    ],
+    "distance": 10.314356616386677
+   }
+  },
+  {
+   "district": "晋江市",
+   "town": "梅岭街道",
+   "stage": 1,
+   "townBasis": "boundary",
+   "osmRelationId": 20247006,
+   "streets": 152,
+   "requested": 490,
+   "models": 490,
+   "links": 490,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-81ab2c267ddabd55",
+    "building": "q5-i-38180d6e4dfdee3c",
+    "entry": [
+     -825.1514,
+     8929.9062
+    ],
+    "door": [
+     -820.1316,
+     8928.4374
+    ],
+    "distance": 11.472798013126612
+   }
+  },
+  {
+   "district": "晋江市",
+   "town": "陈埭镇",
+   "stage": 1,
+   "townBasis": "boundary",
+   "osmRelationId": 20247000,
+   "streets": 325,
+   "requested": 1328,
+   "models": 1328,
+   "links": 1328,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-b4b4f960ae69392c",
+    "building": "q5-i-18a6a6b9358ab828",
+    "entry": [
+     -674.1619,
+     8887.3728
+    ],
+    "door": [
+     -670.0419,
+     8888.173
+    ],
+    "distance": 9.393089856910942
+   }
+  },
+  {
+   "district": "晋江市",
+   "town": "安海镇",
+   "stage": 1,
+   "townBasis": "boundary",
+   "osmRelationId": 20246996,
+   "streets": 328,
+   "requested": 1323,
+   "models": 1323,
+   "links": 1323,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-b5ae78a3af74b9a2",
+    "building": "q5-i-85554b4adaf474a8",
+    "entry": [
+     -13193.5679,
+     22378.7393
+    ],
+    "door": [
+     -13198.511,
+     22375.7186
+    ],
+    "distance": 10.582645522269742
+   }
+  },
+  {
+   "district": "晋江市",
+   "town": "深沪镇",
+   "stage": 1,
+   "townBasis": "boundary",
+   "osmRelationId": 20246992,
+   "streets": 126,
+   "requested": 539,
+   "models": 539,
+   "links": 539,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-0f7f4d00e750a396",
+    "building": "q5-i-16bf98ec8b812d7f",
+    "entry": [
+     5478.8027,
+     35919.5915
+    ],
+    "door": [
+     5472.595,
+     35917.3685
+    ],
+    "distance": 11.236220624838303
+   }
+  },
+  {
+   "district": "晋江市",
+   "town": "金井镇",
+   "stage": 1,
+   "townBasis": "boundary",
+   "osmRelationId": 20246993,
+   "streets": 489,
+   "requested": 1527,
+   "models": 1527,
+   "links": 1527,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-28a74d15bfc2dd34",
+    "building": "q5-i-a1de021325a49564",
+    "entry": [
+     -299.6922,
+     42502.6119
+    ],
+    "door": [
+     -293.6893,
+     42502.974
+    ],
+    "distance": 10.48866435920019
+   }
+  },
+  {
+   "district": "洛江区",
+   "town": "万安街道",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 12115580,
+   "streets": 104,
+   "requested": 139,
+   "models": 139,
+   "links": 139,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-f68da4e709cfa333",
+    "building": "q5-i-1dad42d7bad44778",
+    "entry": [
+     8190.488,
+     -2123.9821
+    ],
+    "door": [
+     8192.9658,
+     -2116.3211
+    ],
+    "distance": 13.28033370100336
+   }
+  },
+  {
+   "district": "洛江区",
+   "town": "双阳街道",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 12115579,
+   "streets": 36,
+   "requested": 245,
+   "models": 245,
+   "links": 245,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-759bd004045bd3a4",
+    "building": "q5-i-6615380a1db46bb8",
+    "entry": [
+     5631.9375,
+     -6224.1691
+    ],
+    "door": [
+     5628.6157,
+     -6219.9573
+    ],
+    "distance": 10.944976781154287
+   }
+  },
+  {
+   "district": "洛江区",
+   "town": "罗溪镇",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 12115576,
+   "streets": 52,
+   "requested": 229,
+   "models": 229,
+   "links": 229,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-44df48e971271dbf",
+    "building": "q5-i-8671c4ce4a283dc2",
+    "entry": [
+     2770.9624,
+     -32226.6004
+    ],
+    "door": [
+     2777.9713,
+     -32229.0477
+    ],
+    "distance": 12.447159794909576
+   }
+  },
+  {
+   "district": "洛江区",
+   "town": "马甲镇",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 12115577,
+   "streets": 66,
+   "requested": 269,
+   "models": 269,
+   "links": 269,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-0c3a54fac7475fbe",
+    "building": "q5-i-58452e772a19706b",
+    "entry": [
+     3139.01,
+     -22633.655
+    ],
+    "door": [
+     3140.0884,
+     -22639.3885
+    ],
+    "distance": 10.910213802213661
+   }
+  },
+  {
+   "district": "洛江区",
+   "town": "河市镇",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 12115578,
+   "streets": 163,
+   "requested": 587,
+   "models": 587,
+   "links": 587,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-ccc1dc0551dec22f",
+    "building": "q5-i-af210d9c7a6d68eb",
+    "entry": [
+     2026.335,
+     -15016.935
+    ],
+    "door": [
+     2021.8158,
+     -15011.9102
+    ],
+    "distance": 10.633642402299804
+   }
+  },
+  {
+   "district": "洛江区",
+   "town": "虹山乡",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 12115575,
+   "streets": 35,
+   "requested": 194,
+   "models": 194,
+   "links": 194,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-c8973203108088f6",
+    "building": "q5-i-86273064d0503a4e",
+    "entry": [
+     535.235,
+     -39905.23
+    ],
+    "door": [
+     530.1944,
+     -39901.3244
+    ],
+    "distance": 11.41715042294271
+   }
+  },
+  {
+   "district": "泉州台商投资区",
+   "town": "张坂镇",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 19175609,
+   "streets": 219,
+   "requested": 785,
+   "models": 785,
+   "links": 785,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-69260812ceab0adb",
+    "building": "q5-i-b7d9d17586360719",
+    "entry": [
+     18168.4727,
+     4848.474
+    ],
+    "door": [
+     18172.651,
+     4851.7929
+    ],
+    "distance": 11.270957912265171
+   }
+  },
+  {
+   "district": "泉州台商投资区",
+   "town": "洛阳镇",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 19175606,
+   "streets": 135,
+   "requested": 525,
+   "models": 525,
+   "links": 525,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-87cd5e6b1797917e",
+    "building": "q5-i-a992e2b67fc9baa0",
+    "entry": [
+     13487.0406,
+     -2926.4658
+    ],
+    "door": [
+     13483.3515,
+     -2931.3502
+    ],
+    "distance": 11.851617719535591
+   }
+  },
+  {
+   "district": "泉州台商投资区",
+   "town": "东园镇",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 19175608,
+   "streets": 298,
+   "requested": 945,
+   "models": 945,
+   "links": 945,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-f9a8d1875f807d31",
+    "building": "q5-i-f47176e085003217",
+    "entry": [
+     13735.7043,
+     6263.6778
+    ],
+    "door": [
+     13730.3302,
+     6266.4565
+    ],
+    "distance": 10.931699930934322
+   }
+  },
+  {
+   "district": "泉州台商投资区",
+   "town": "百崎回族乡",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 19175603,
+   "streets": 85,
+   "requested": 317,
+   "models": 317,
+   "links": 317,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-4a7bfee75b53af5d",
+    "building": "q5-i-e1219b0758588acb",
+    "entry": [
+     15068.6728,
+     2286.7753
+    ],
+    "door": [
+     15074.266,
+     2291.7752
+    ],
+    "distance": 12.246820985463371
+   }
+  },
+  {
+   "district": "石狮市",
+   "town": "湖滨街道",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 12118138,
+   "streets": 241,
+   "requested": 641,
+   "models": 641,
+   "links": 641,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-00fc332caedf8a21",
+    "building": "q5-i-b9f5fb29bb3ad8a4",
+    "entry": [
+     4343.695,
+     19851.495
+    ],
+    "door": [
+     4347.024,
+     19847.419
+    ],
+    "distance": 10.812145811540486
+   }
+  },
+  {
+   "district": "石狮市",
+   "town": "凤里街道",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 12118137,
+   "streets": 110,
+   "requested": 323,
+   "models": 323,
+   "links": 323,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-5fe911a9f82f6184",
+    "building": "q5-i-5708c2770b2bd7e0",
+    "entry": [
+     4398.675,
+     17874.5
+    ],
+    "door": [
+     4399.4159,
+     17879.8349
+    ],
+    "distance": 11.656309922097028
+   }
+  },
+  {
+   "district": "石狮市",
+   "town": "灵秀镇",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 12118136,
+   "streets": 173,
+   "requested": 662,
+   "models": 662,
+   "links": 662,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-5cea25bfbd35459a",
+    "building": "q5-i-b53e607fe54c31d2",
+    "entry": [
+     3139.3792,
+     22004.4978
+    ],
+    "door": [
+     3134.0233,
+     22003.4365
+    ],
+    "distance": 10.554994081003034
+   }
+  },
+  {
+   "district": "石狮市",
+   "town": "宝盖镇",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 12118135,
+   "streets": 299,
+   "requested": 991,
+   "models": 991,
+   "links": 991,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-dea34b99a418f512",
+    "building": "q5-i-4e824894d38a6bc1",
+    "entry": [
+     6732.805,
+     17967.78
+    ],
+    "door": [
+     6727.3972,
+     17966.7102
+    ],
+    "distance": 10.951775002252855
+   }
+  },
+  {
+   "district": "石狮市",
+   "town": "蚶江镇",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 17928337,
+   "streets": 259,
+   "requested": 944,
+   "models": 944,
+   "links": 944,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-6dc7a0fee4ade84d",
+    "building": "q5-i-a066860beaed68fc",
+    "entry": [
+     12540.5277,
+     12964.5748
+    ],
+    "door": [
+     12548.6861,
+     12967.6154
+    ],
+    "distance": 11.669346890035573
+   }
+  },
+  {
+   "district": "石狮市",
+   "town": "永宁镇",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 17928333,
+   "streets": 336,
+   "requested": 948,
+   "models": 948,
+   "links": 948,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-cf27492dce5a3002",
+    "building": "q5-p-af3ea83fddb6a15b",
+    "entry": [
+     11208.4646,
+     23287.3905
+    ],
+    "door": [
+     11206.1764,
+     23289.2929
+    ],
+    "distance": 7.068097156235463
+   }
+  },
+  {
+   "district": "石狮市",
+   "town": "祥芝镇",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 17928336,
+   "streets": 177,
+   "requested": 582,
+   "models": 582,
+   "links": 582,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-663ea742bb9ddc80",
+    "building": "q5-i-629aed6d36182804",
+    "entry": [
+     17479,
+     16991.925
+    ],
+    "door": [
+     17473.2633,
+     16993.017
+    ],
+    "distance": 11.003529065257721
+   }
+  },
+  {
+   "district": "石狮市",
+   "town": "鸿山镇",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 17928335,
+   "streets": 139,
+   "requested": 567,
+   "models": 567,
+   "links": 567,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-8e6e7cfbf1279029",
+    "building": "q5-i-e027176bd0c6c968",
+    "entry": [
+     18599.58,
+     18270.145
+    ],
+    "door": [
+     18606.3218,
+     18269.1308
+    ],
+    "distance": 11.623047124138823
+   }
+  },
+  {
+   "district": "石狮市",
+   "town": "锦尚镇",
+   "stage": 2,
+   "townBasis": "boundary",
+   "osmRelationId": 17928334,
+   "streets": 215,
+   "requested": 498,
+   "models": 498,
+   "links": 498,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-4e841f03feecaa0e",
+    "building": "q5-i-2af59573cec04591",
+    "entry": [
+     12346.88,
+     18958.205
+    ],
+    "door": [
+     12346.5044,
+     18963.6771
+    ],
+    "distance": 11.413757114111046
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "溪美街道",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 5099806099,
+   "placeXZ": [
+    -21203.8252,
+    -5022.0238
+   ],
+   "searchRadiusM": 801,
+   "estimated": true,
+   "villageNodes": [
+    11254056425
+   ],
+   "streets": 62,
+   "requested": 195,
+   "models": 195,
+   "links": 195,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-33b88fd643e2b9ea",
+    "building": "q5-i-3d9c91071c237453",
+    "entry": [
+     -20542.515,
+     -5205.34
+    ],
+    "door": [
+     -20546.5985,
+     -5211.3409
+    ],
+    "distance": 12.488479129582121
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "柳城街道",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 5099806098,
+   "placeXZ": [
+    -19584.3332,
+    -4485.321
+   ],
+   "searchRadiusM": 801,
+   "estimated": true,
+   "villageNodes": [
+    10827484649,
+    13102896087,
+    13102896084,
+    10827484648,
+    13353688164,
+    13102896083,
+    12495487292,
+    13353688163
+   ],
+   "streets": 112,
+   "requested": 358,
+   "models": 358,
+   "links": 358,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-ac36c390a7cc1423",
+    "building": "q5-i-37df5c5cd32ea558",
+    "entry": [
+     -15082.245,
+     -3391.41
+    ],
+    "door": [
+     -15083.4269,
+     -3397.2649
+    ],
+    "distance": 12.428975395421627
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "美林街道",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 5099806097,
+   "placeXZ": [
+    -20633.2542,
+    -6916.8333
+   ],
+   "searchRadiusM": 930,
+   "estimated": true,
+   "villageNodes": [
+    13085682057,
+    11559757200,
+    8972005693,
+    11001873082,
+    12495517192,
+    10840934352,
+    13085682054
+   ],
+   "streets": 84,
+   "requested": 244,
+   "models": 244,
+   "links": 244,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-813c884a2eeb4ed5",
+    "building": "q5-i-fd65bb703f5e0b38",
+    "entry": [
+     -20504.9,
+     -6768.735
+    ],
+    "door": [
+     -20499.1386,
+     -6764.5183
+    ],
+    "distance": 11.79245315021545
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "省新镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 3647517115,
+   "placeXZ": [
+    -20932.8694,
+    -13742.5693
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    3647517207,
+    3647517199,
+    3647517198,
+    3647517076,
+    3647517114,
+    3647507887
+   ],
+   "streets": 58,
+   "requested": 209,
+   "models": 209,
+   "links": 209,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-6990b4eb86c8de57",
+    "building": "q5-i-517acb5d312df6e2",
+    "entry": [
+     -19603.6425,
+     -12951.6329
+    ],
+    "door": [
+     -19596.9191,
+     -12950.109
+    ],
+    "distance": 12.446172477114398
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "东田镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 2469923177,
+   "placeXZ": [
+    -29450.4313,
+    53.9671
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    6014412913,
+    8173130424,
+    12883916175,
+    8173130427,
+    13116046102,
+    13116046112
+   ],
+   "streets": 61,
+   "requested": 253,
+   "models": 253,
+   "links": 253,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-0cffd90c193411ce",
+    "building": "q5-i-f060ccd2ea1c7f77",
+    "entry": [
+     -29832.0588,
+     820.7818
+    ],
+    "door": [
+     -29838.5266,
+     818.0707
+    ],
+    "distance": 11.712785089806617
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "英都镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 2470036268,
+   "placeXZ": [
+    -34186.6833,
+    -6216.5342
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    13264603797,
+    13264603796,
+    12457468352,
+    11488987037
+   ],
+   "streets": 57,
+   "requested": 218,
+   "models": 218,
+   "links": 218,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-1d124db25b52b535",
+    "building": "q5-i-e0ffe40cad33c5e5",
+    "entry": [
+     -33885.121,
+     -7439.9426
+    ],
+    "door": [
+     -33881.707,
+     -7445.3803
+    ],
+    "distance": 11.692400210818604
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "翔云镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 2470036266,
+   "placeXZ": [
+    -43005.0828,
+    -6058.5873
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    8276897165,
+    8276897164,
+    6014412527
+   ],
+   "streets": 23,
+   "requested": 97,
+   "models": 97,
+   "links": 97,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-34bf4eefe90cd43e",
+    "building": "q5-i-978cd0e1399f5cec",
+    "entry": [
+     -42977.066,
+     -5908.8154
+    ],
+    "door": [
+     -42984.5877,
+     -5910.1022
+    ],
+    "distance": 14.16852275786001
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "金淘镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 3647507874,
+   "placeXZ": [
+    -23624.3655,
+    -22712.9011
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    3647517085,
+    3647517209,
+    3647517205,
+    3647517196,
+    3647517098,
+    13315766907,
+    3647517118,
+    3647517120,
+    3647507855,
+    3647517080,
+    12511696709,
+    13315766906,
+    3647507847
+   ],
+   "streets": 149,
+   "requested": 593,
+   "models": 593,
+   "links": 593,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-61b385f1670b8254",
+    "building": "q5-i-6c833c9ca5916683",
+    "entry": [
+     -26803.601,
+     -25152.2137
+    ],
+    "door": [
+     -26804.215,
+     -25157.982
+    ],
+    "distance": 10.381910715275884
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "诗山镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 3647517121,
+   "placeXZ": [
+    -30645.4575,
+    -29993.7024
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    3647517117,
+    3647517112,
+    3647517099,
+    3647507864,
+    3647507853,
+    3647517200
+   ],
+   "streets": 42,
+   "requested": 130,
+   "models": 130,
+   "links": 130,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-725e868d1e04f8d2",
+    "building": "q5-i-66042697478a0f60",
+    "entry": [
+     -30239.305,
+     -30660.88
+    ],
+    "door": [
+     -30236.8601,
+     -30665.7063
+    ],
+    "distance": 10.789225519007541
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "蓬华镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 8274578598,
+   "placeXZ": [
+    -40272.32,
+    -31657.8112
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    13114085364,
+    13114085363,
+    13114085365
+   ],
+   "streets": 21,
+   "requested": 230,
+   "models": 230,
+   "links": 230,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-c26258c9acef60a4",
+    "building": "q5-i-21c7d0764ecf0c7b",
+    "entry": [
+     -39602.12,
+     -30875.55
+    ],
+    "door": [
+     -39610.3305,
+     -30876.4061
+    ],
+    "distance": 13.645297512692348
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "码头镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 3647507888,
+   "placeXZ": [
+    -22567.1912,
+    -30697.2027
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    3647507859,
+    3647519534,
+    3647517195,
+    3647507834,
+    3647507883,
+    3647507877,
+    3647517197,
+    3647507879,
+    3647507852,
+    3646579275
+   ],
+   "streets": 21,
+   "requested": 134,
+   "models": 134,
+   "links": 134,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-34aff8ae29b30ada",
+    "building": "q5-i-3004563f57a1f084",
+    "entry": [
+     -24896.2445,
+     -28886.2805
+    ],
+    "door": [
+     -24902.7592,
+     -28889.9582
+    ],
+    "distance": 12.905609884076329
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "九都镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 3646579259,
+   "placeXZ": [
+    -13392.08,
+    -32095.7958
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    3646579278
+   ],
+   "streets": 5,
+   "requested": 93,
+   "models": 93,
+   "links": 93,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-595b8192e951cb14",
+    "building": "q5-d-b68cefdea0e88f31",
+    "entry": [
+     -13411.3824,
+     -32052.9305
+    ],
+    "door": [
+     -13416.4005,
+     -32058.6657
+    ],
+    "distance": 13.210249192201363
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "乐峰镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 8274578600,
+   "placeXZ": [
+    -4308.1191,
+    -31649.4592
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    7505740359
+   ],
+   "streets": 57,
+   "requested": 242,
+   "models": 242,
+   "links": 242,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-85116225c1aa1d5b",
+    "building": "q5-i-983ab35f5a92ad87",
+    "entry": [
+     -3327.2536,
+     -30909.756
+    ],
+    "door": [
+     -3322.2601,
+     -30907.1893
+    ],
+    "distance": 10.320118638853133
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "罗东镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 3646579269,
+   "placeXZ": [
+    -9392.4658,
+    -26986.6293
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    3646586896,
+    3646579270,
+    3646579248,
+    3646579232
+   ],
+   "streets": 42,
+   "requested": 191,
+   "models": 191,
+   "links": 191,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-926ac1497123aee6",
+    "building": "q5-i-1a9b73aaf10c7adc",
+    "entry": [
+     -8520.9323,
+     -27004.1975
+    ],
+    "door": [
+     -8521.3813,
+     -27009.7395
+    ],
+    "distance": 11.172874950523603
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "梅山镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 3646579273,
+   "placeXZ": [
+    -12182.0321,
+    -22657.1838
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    3646586911,
+    3646579272,
+    3646579285,
+    3646586904,
+    3646586915,
+    3646579291,
+    3646579290,
+    11665739985,
+    3646579279,
+    3646579247,
+    3646579241
+   ],
+   "streets": 54,
+   "requested": 297,
+   "models": 297,
+   "links": 297,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-f99a1a1fcf8026f8",
+    "building": "q5-d-ba0a445f8de12b8a",
+    "entry": [
+     -11939.1574,
+     -23201.9515
+    ],
+    "door": [
+     -11939.89,
+     -23209.4295
+    ],
+    "distance": 12.067654039623884
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "洪濑镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 21776205,
+   "streets": 99,
+   "requested": 607,
+   "models": 607,
+   "links": 607,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-2f9e55b1373e0fa7",
+    "building": "q5-i-bd6bf744a9afab5d",
+    "entry": [
+     -6572.6046,
+     -15605.0964
+    ],
+    "door": [
+     -6570.2972,
+     -15599.8184
+    ],
+    "distance": 10.368016914048487
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "洪梅镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 3646579253,
+   "placeXZ": [
+    -4914.0472,
+    -21729.7066
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    3646586905,
+    3646579287,
+    3646586898
+   ],
+   "streets": 13,
+   "requested": 79,
+   "models": 79,
+   "links": 79,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-b6747d8d7c5670d0",
+    "building": "q5-i-6bb180f0ed8b669f",
+    "entry": [
+     -6590.5628,
+     -22076.3932
+    ],
+    "door": [
+     -6585.4448,
+     -22068.8128
+    ],
+    "distance": 14.919503574179423
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "康美镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 8235712907,
+   "placeXZ": [
+    -10968.4586,
+    -14184.1096
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    10130220427,
+    13147622919,
+    13147598091,
+    13147622915,
+    13147622916,
+    13147598090,
+    13226594380,
+    13147622917
+   ],
+   "streets": 66,
+   "requested": 378,
+   "models": 378,
+   "links": 378,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-ffcbe225b6056608",
+    "building": "q5-i-95c010bf4482199d",
+    "entry": [
+     -8683.0677,
+     -14142.7348
+    ],
+    "door": [
+     -8682.2479,
+     -14148.1272
+    ],
+    "distance": 11.107621539285615
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "丰州镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 21486406,
+   "streets": 499,
+   "requested": 937,
+   "models": 937,
+   "links": 937,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-9bd745abe395e59b",
+    "building": "q5-i-9b6a12a6280fa6cc",
+    "entry": [
+     -4888.0956,
+     -3982.3807
+    ],
+    "door": [
+     -4889.0256,
+     -3977.8194
+    ],
+    "distance": 9.827453153793519
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "霞美镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 21919297,
+   "streets": 164,
+   "requested": 680,
+   "models": 680,
+   "links": 680,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-1d7ec0422f3c8707",
+    "building": "q5-i-1ebc8ca58c047bce",
+    "entry": [
+     -13235.1922,
+     -249.1091
+    ],
+    "door": [
+     -13242.1527,
+     -248.3224
+    ],
+    "distance": 11.851543606637087
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "官桥镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 2469923178,
+   "placeXZ": [
+    -16126.459,
+    12097.0145
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    10963889729,
+    12495346627,
+    10920884687,
+    13113944135,
+    13113944132,
+    13202077790,
+    10198536395,
+    11662106134,
+    12495367214,
+    13113944136,
+    12495741051
+   ],
+   "streets": 169,
+   "requested": 462,
+   "models": 462,
+   "links": 462,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-b1c6182b51b085c8",
+    "building": "q5-i-39842bc8e7d54a6f",
+    "entry": [
+     -16476.9504,
+     12038.6553
+    ],
+    "door": [
+     -16471.3733,
+     12036.769
+    ],
+    "distance": 11.239924804463818
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "水头镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 12113617,
+   "streets": 551,
+   "requested": 1736,
+   "models": 1736,
+   "links": 1736,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-3a52e3231fea06f5",
+    "building": "q5-i-57336682b0beadc9",
+    "entry": [
+     -17690.3849,
+     21024.2199
+    ],
+    "door": [
+     -17692.974,
+     21028.1637
+    ],
+    "distance": 9.802828319417616
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "石井镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 12113618,
+   "streets": 610,
+   "requested": 1825,
+   "models": 1825,
+   "links": 1825,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-94b6184eb9bc76f1",
+    "building": "q5-i-5aafddbf07a256e5",
+    "entry": [
+     -22763.2629,
+     29807.2955
+    ],
+    "door": [
+     -22765.8952,
+     29802.438
+    ],
+    "distance": 10.1445652213389
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "眉山乡",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 3647507890,
+   "placeXZ": [
+    -28364.5168,
+    -19096.9252
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    3647517091,
+    3647517078,
+    3647517074,
+    3647517108,
+    3647517093,
+    3647507861,
+    3647507860
+   ],
+   "streets": 27,
+   "requested": 163,
+   "models": 163,
+   "links": 163,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-635dcd738db3338d",
+    "building": "q5-i-bb8e633799daeedc",
+    "entry": [
+     -33122.372,
+     -20350.6216
+    ],
+    "door": [
+     -33128.5641,
+     -20347.1831
+    ],
+    "distance": 13.002938947790758
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "向阳乡",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 3644993255,
+   "placeXZ": [
+    -9959.5921,
+    -39242.7759
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    3646586903,
+    3644993234,
+    3644993241,
+    3646579271
+   ],
+   "streets": 11,
+   "requested": 54,
+   "models": 54,
+   "links": 54,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-db64e4c77edc4ca8",
+    "building": "q5-i-bcbed4d369a33947",
+    "entry": [
+     -12625.7905,
+     -38514.3602
+    ],
+    "door": [
+     -12621.3082,
+     -38506.0359
+    ],
+    "distance": 13.68479002579551
+   }
+  },
+  {
+   "district": "南安市",
+   "town": "仑苍镇",
+   "stage": 3,
+   "townBasis": "place",
+   "osmNodeId": 2470036262,
+   "placeXZ": [
+    -30905.9881,
+    -10447.7821
+   ],
+   "searchRadiusM": 1300,
+   "estimated": true,
+   "villageNodes": [
+    13311759265,
+    3647507851,
+    3647507871,
+    3647507840,
+    13302796590,
+    3647507839
+   ],
+   "streets": 82,
+   "requested": 365,
+   "models": 365,
+   "links": 365,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-05bc96001a2bb460",
+    "building": "q5-i-29c8dfad6dc31aa8",
+    "entry": [
+     -31630.4164,
+     -10455.7335
+    ],
+    "door": [
+     -31628.3552,
+     -10460.8133
+    ],
+    "distance": 10.873140669557403
+   }
+  },
+  {
+   "district": "惠安县",
+   "town": "螺城镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 19175619,
+   "streets": 186,
+   "requested": 660,
+   "models": 660,
+   "links": 660,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-c54c837f3d13405f",
+    "building": "q5-i-0a369333d5990078",
+    "entry": [
+     21078.13,
+     -13044.04
+    ],
+    "door": [
+     21082.9534,
+     -13043.6212
+    ],
+    "distance": 9.610829745655066
+   }
+  },
+  {
+   "district": "惠安县",
+   "town": "螺阳镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 19175618,
+   "streets": 177,
+   "requested": 601,
+   "models": 601,
+   "links": 601,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-28adbef0c7fa5710",
+    "building": "q5-i-a1c367953466609a",
+    "entry": [
+     21464.045,
+     -8446.2777
+    ],
+    "door": [
+     21461.2844,
+     -8443.0534
+    ],
+    "distance": 9.137201784462748
+   }
+  },
+  {
+   "district": "惠安县",
+   "town": "黄塘镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 19175605,
+   "streets": 185,
+   "requested": 551,
+   "models": 551,
+   "links": 551,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-dcf1b26dec995234",
+    "building": "q5-i-00c258ed16410b4f",
+    "entry": [
+     13900.0257,
+     -10458.9684
+    ],
+    "door": [
+     13894.9352,
+     -10457.5672
+    ],
+    "distance": 10.192424838575041
+   }
+  },
+  {
+   "district": "惠安县",
+   "town": "紫山镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 19175604,
+   "streets": 187,
+   "requested": 581,
+   "models": 581,
+   "links": 581,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-82186515e502a2cb",
+    "building": "q5-i-563c34d3bfc7b7ce",
+    "entry": [
+     14682.581,
+     -18177.4354
+    ],
+    "door": [
+     14687.1077,
+     -18173.5994
+    ],
+    "distance": 10.823262152418225
+   }
+  },
+  {
+   "district": "惠安县",
+   "town": "辋川镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 19175617,
+   "streets": 226,
+   "requested": 1129,
+   "models": 1129,
+   "links": 1129,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-cd8f4a9674361482",
+    "building": "q5-i-a832c61d023c2e2d",
+    "entry": [
+     24161.5387,
+     -18424.3462
+    ],
+    "door": [
+     24167.4543,
+     -18427.1278
+    ],
+    "distance": 10.820452301545195
+   }
+  },
+  {
+   "district": "惠安县",
+   "town": "涂寨镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 19175610,
+   "streets": 127,
+   "requested": 569,
+   "models": 569,
+   "links": 569,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-2d90fb1849b33147",
+    "building": "q5-i-7189e7bbb9e15188",
+    "entry": [
+     25106.9771,
+     -4303.2377
+    ],
+    "door": [
+     25103.5936,
+     -4307.3366
+    ],
+    "distance": 9.9972908415238
+   }
+  },
+  {
+   "district": "惠安县",
+   "town": "东岭镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 19175611,
+   "streets": 100,
+   "requested": 501,
+   "models": 501,
+   "links": 501,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-649df2447a2d48fc",
+    "building": "q5-i-9e17a2dd3ef21eb3",
+    "entry": [
+     32834.0946,
+     -6969.0199
+    ],
+    "door": [
+     32830.8601,
+     -6964.6574
+    ],
+    "distance": 11.240380261360318
+   }
+  },
+  {
+   "district": "惠安县",
+   "town": "东桥镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 19175616,
+   "streets": 94,
+   "requested": 496,
+   "models": 496,
+   "links": 496,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-3a9e2ca4c44f745d",
+    "building": "q5-i-b5c8685a96271644",
+    "entry": [
+     32852.1051,
+     -9408.423
+    ],
+    "door": [
+     32851.4033,
+     -9402.4623
+    ],
+    "distance": 11.696866433794705
+   }
+  },
+  {
+   "district": "惠安县",
+   "town": "崇武镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 19175613,
+   "streets": 148,
+   "requested": 724,
+   "models": 724,
+   "links": 724,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-795246926a766da3",
+    "building": "q5-i-8cf33559f48e069a",
+    "entry": [
+     37485.0843,
+     2856.2983
+    ],
+    "door": [
+     37481.4939,
+     2860.2077
+    ],
+    "distance": 10.384311918468107
+   }
+  },
+  {
+   "district": "惠安县",
+   "town": "山霞镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 19175612,
+   "streets": 113,
+   "requested": 658,
+   "models": 658,
+   "links": 658,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-9a007797f037fae7",
+    "building": "q5-i-9757716a309bcfa6",
+    "entry": [
+     26750.5913,
+     -4616.5486
+    ],
+    "door": [
+     26754.2367,
+     -4611.4111
+    ],
+    "distance": 10.762935020708348
+   }
+  },
+  {
+   "district": "惠安县",
+   "town": "小岞镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 19175614,
+   "streets": 19,
+   "requested": 183,
+   "models": 183,
+   "links": 183,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-40e4a7c3087e6b86",
+    "building": "q5-i-515af132acecc8dc",
+    "entry": [
+     41477.498,
+     -3735.519
+    ],
+    "door": [
+     41471.2795,
+     -3731.5049
+    ],
+    "distance": 13.122147261023382
+   }
+  },
+  {
+   "district": "惠安县",
+   "town": "净峰镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 19175615,
+   "streets": 61,
+   "requested": 413,
+   "models": 413,
+   "links": 413,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-a67004323a66e5af",
+    "building": "q5-i-fe0de2b459b81d1b",
+    "entry": [
+     39111.869,
+     -5933.3116
+    ],
+    "door": [
+     39107.3724,
+     -5936.3325
+    ],
+    "distance": 11.278436957305933
+   }
+  },
+  {
+   "district": "泉港区",
+   "town": "山腰街道",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 17994748,
+   "streets": 122,
+   "requested": 486,
+   "models": 486,
+   "links": 486,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-47df6959d09a0255",
+    "building": "q5-i-b9f60c6a2069f568",
+    "entry": [
+     33465.1241,
+     -23795.9763
+    ],
+    "door": [
+     33467.7694,
+     -23800.1902
+    ],
+    "distance": 9.744872148982239
+   }
+  },
+  {
+   "district": "泉港区",
+   "town": "后龙镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 17994747,
+   "streets": 23,
+   "requested": 151,
+   "models": 151,
+   "links": 151,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-585116b06c6acbe8",
+    "building": "q5-d-bb87dad88caae1f8",
+    "entry": [
+     35466.7205,
+     -26927.2928
+    ],
+    "door": [
+     35466.9486,
+     -26934.0416
+    ],
+    "distance": 10.99541398311235
+   }
+  },
+  {
+   "district": "泉港区",
+   "town": "峰尾镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 17994746,
+   "streets": 55,
+   "requested": 232,
+   "models": 232,
+   "links": 232,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-639a3cde95efa027",
+    "building": "q5-i-252aa0a87aa72bb4",
+    "entry": [
+     35229.3994,
+     -24031.1505
+    ],
+    "door": [
+     35227.3595,
+     -24036.7253
+    ],
+    "distance": 10.795935281856645
+   }
+  },
+  {
+   "district": "泉港区",
+   "town": "前黄镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 17994745,
+   "streets": 75,
+   "requested": 263,
+   "models": 263,
+   "links": 263,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-94081912bf2595bc",
+    "building": "q5-i-916b35f8f4f41ec5",
+    "entry": [
+     28532.1996,
+     -23927.072
+    ],
+    "door": [
+     28526.2416,
+     -23923.9069
+    ],
+    "distance": 11.338183384034846
+   }
+  },
+  {
+   "district": "泉港区",
+   "town": "涂岭镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 12117039,
+   "streets": 230,
+   "requested": 549,
+   "models": 549,
+   "links": 549,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-227a6275f0e401c0",
+    "building": "q5-i-301e7f7ca70cf0c4",
+    "entry": [
+     22738.8137,
+     -28281.0392
+    ],
+    "door": [
+     22742.7054,
+     -28284.5763
+    ],
+    "distance": 9.962939940097932
+   }
+  },
+  {
+   "district": "泉港区",
+   "town": "南埔镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 17994744,
+   "streets": 75,
+   "requested": 295,
+   "models": 295,
+   "links": 295,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-6ad39255fc7ef906",
+    "building": "q5-i-88ae09d03af50953",
+    "entry": [
+     29333.0855,
+     -29095.0328
+    ],
+    "door": [
+     29327.8765,
+     -29094.2548
+    ],
+    "distance": 11.29714591080516
+   }
+  },
+  {
+   "district": "泉港区",
+   "town": "界山镇",
+   "stage": 3,
+   "townBasis": "boundary",
+   "osmRelationId": 17994743,
+   "streets": 52,
+   "requested": 239,
+   "models": 239,
+   "links": 239,
+   "gaps": [],
+   "blocked": [],
+   "outside": [],
+   "skipped": [],
+   "sample": {
+    "street": "q5-c-cc071f67c079df48",
+    "building": "q5-i-b5c9a4faf128baf0",
+    "entry": [
+     29183.5155,
+     -34105.2859
+    ],
+    "door": [
+     29191.3843,
+     -34105.9358
+    ],
+    "distance": 12.631712696621317
+   }
+  }
+ ],
+ "sources": {
+  "public/region.json": "69aa42b8fa7c5e70dc7032d7088999c3e33ea7158423cdce5cca520876ca8ebe",
+  "public/west.json": "d6edc866ca86d66e7ccd6329219dc11056c69b06df3d9ab31c634ad75f2932ad",
+  "tests/flight/buildGeometry.mjs": "f21149925ff7a6bb61682dc33ba15c8a2d06ae693abd931acd7110e4536fc725",
+  "tests/flight/joinRoads.mjs": "f5c81f5325dd167dbc63d1af923ed8844b814bc38d952824fa38aa02a6361301",
+  "tests/flight/legacy.json": "62956c85e999d2b158ba3e29a57184ee2747938f0d93ea1a75afdaa2331b3e13",
+  "tests/flight/museumApproaches.mjs": "e52f94fa5d5ce78c2ddeb6f09d5da8a277b17af649beaa5bcc0d89c2f7fe659f",
+  "tests/flight/scenePavement.mjs": "ea79faab21822430da7ccd410b2921fde1a2f76966f3ce2ee34ccac48deacdc6",
+  "tests/flight/sceneSource.mjs": "cc277356e815c1691051d72c3e33c16f854128319ec8ed3e83c74e86d19929d3",
+  "tests/flight/slabTrace.mjs": "c56a83c5fa1c38660c53f9a795b66241a7ed8846d549e1974a5793647ed8fb93",
+  "tests/flight/towns.mjs": "f4dd7f7de775536338500d2e13115c17a61bb7fbe46bf7670af02d5b118c7ea5",
+  "expansion/world/index.ts": "f06808b66f09bd0bf85677de2c867f66710475a0ca151b5d599d7afe061e05f7",
+  "expansion/fz/places.json": "f6608b9080a161cbf3cd9dbbedb369b6db06f9a7c7de0647f01ad4d42f82daae",
+  "expansion/jn/places.json": "e9acbbc08490fa6330ff3bdba3a7880fded4bf3d141647ee8df0548247ccf8c4",
+  "expansion/js/places.json": "a8fc8141768d9871b471efcff9cf5f4e8ddc580205fab132673d99d574917d00",
+  "expansion/lc/places.json": "0ae69353a82eebccb07a6f70aa6abee3015e9e425a08e28365e577efc6c1b178",
+  "expansion/fz/models.ts": "78c718817a9fde471ea39da84ba1cb70e6ff90ee54468400c4bda613ccccda8b",
+  "src/siteFrame.ts": "81022e01c664122b7ccfa18705c531274d2af01d1ae56bbd6174fd59b7ebb625",
+  "expansion/jn/models.ts": "217a93fff89cb886278def150a00bb6035ef62a7faf51989df76998995f69a3c",
+  "expansion/js/models.ts": "b538b415b0d02ee617330f872f332235c94d85abfc522f2d830890cd31b896b2",
+  "expansion/lc/models.ts": "4a92efa56d1159900e07e0e03f5d97f3f77a292df80e8f970b176788e66e1083",
+  "expansion/region5/base.json": "bde543c31bd5b78cf8c339d4f5aef79c1d05d7dd5d4004d6813102ef9090466a",
+  "expansion/world/streets.ts": "603f329bab9c56673b0e3da69684ad5d74a27cd412882e4fa826b31f581b1cab",
+  "expansion/region5/corridors.json": "70a496f4aea6064e10fe21578879a561bdc02e2b9921fccf1c921389f708fd99",
+  "expansion/region5/footprints.json": "0368e6aebd1fa605755d6eb592444d9b35bab4959251de1dc50aa470ce51d7c8",
+  "expansion/region5/streets.json": "13028bc44b1190c3f65b9c05cfe9236d236a12a2ba2d81dd203d2a786baf317a",
+  "expansion/region5/towns.json": "025aaa1f3656be0d424358d4634040b05a3f00ff6fe338ee481d365faa634832",
+  "expansion/fz/corridors.json": "18bfdecfd30d8f97b343ffba32181e34606490c40ba58d85551d84a8ada13b0b",
+  "expansion/jn/corridors.json": "481e813c6d7c241b490ad18dcc1a843861ffb2fdaeed3d63e6bae6fa77732777",
+  "expansion/js/corridors.json": "79cad6a46d4f107c702ceecd76807af46ced06fd7eba2d2ae849e1878ee25e91",
+  "expansion/lc/corridors.json": "a3d1ba1212cdf6fdb234d7da7639cef5a4faf5ce3ea04cf4728ebecaf6c473d9",
+  "expansion/broadcast/evidence.json": "b2b63bcb0ab4c5ef9c74fe498325061e3e657701bf5b258012088512591b44bf",
+  "expansion/fz/evidence.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+  "expansion/jn/evidence.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "expansion/js/evidence.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "expansion/lc/evidence.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+  "expansion/media/evidence.json": "e2bd818c6246292b0a39f6ed1d1cc529149cd2c9d2a9764c421daa4154c542dd",
+  "expansion/geo/streets.json": "e27bf56c68d593f950d8740a76c8185f725e89e1bdf5f61b4e262a4209d52f5b",
+  "expansion/geo/footprints.json": "dcb30c901abae92f6d59613fca121a31df84826f2a1407f1dd3f275ec4132dfc",
+  "expansion/world/cornerDetours.json": "227f719d11bfb1c3775d34d687d73c5b931a49009acb6aff014d21d46106a2d4",
+  "expansion/world/siteDetours.json": "6e07d0b9fac83c5aa2c9cc97bf68ffd2ab08de1bd16d13520bafc7584df7aaac",
+  "expansion/world/waterDetours.json": "13cafa8bebf0ca23e3c3f8c5e4f9a8032b355f941c976f2d0fdc51556e329db0",
+  "expansion/world/detours.ts": "d5db47bb7eabafa3e5d4b2ea061b07bd00ffda2e00e9dd415e0de9d7077b8ec6",
+  "expansion/world/crossings.ts": "08e6ccb5a2d7138f29a00d409fe69c4c0eaf569563974c20a50a828c392534f8",
+  "expansion/world/waterCrossings.json": "415da310275f6d87fbf802b2bb305cd036d4125c703d0caa0991b6abe7f49af9",
+  "expansion/world/waterCuts.json": "4295da196e1d15a49add1fa373ba31f630fef5e750a4f8f52c2abbf41b07011c",
+  "expansion/world/waterCuts5.json": "7b649e7295569cbb692aee8594a2ee9db7e91c433567116148ddadd5c42b32b0",
+  "src/county.ts": "936aebf3aad06f04922493a96322c2e9c32559215c2e92bd5ac88956eec85e05",
+  "expansion/world/verge5.ts": "a2a2219c2c9d504892a8bbd6915d435269aa5da4d646d44e9d478c92405cd76b",
+  "src/geometry.ts": "9d074634da8ebacf27ebb82e2cd073190617d1631171b08d47b317e6381a4c52",
+  "src/shopPlan.ts": "04fd4555f8f8f9a91e5ba9fd85c0c0bce3777864778305b7cbe85d309f7081d7",
+  "expansion/world/buildingLinks.json": "b3cc61e6d1b6820cce96e5f25ea2e18150fac7f56d3f83202bb34eba067d3d80",
+  "src/roadRouterLinks.json": "31f2d9223ca33ee454432018aac8248b4971efb2dc8e2ffeed53372cca0a88ae",
+  "expansion/world/frontage5.ts": "634dbfe0d5f79f66c190f70290031de74d2a809bc7036588b5086f3c5874e873",
+  "src/junction/materials.ts": "54a71d98d51dbf156180731499aaf3359e7f94ee6405a8dbe42a193bcc90af29",
+  "src/streetscape/facade.ts": "fe1b8e369f22a5395d017d572830b4b42ccb7c6f113efead53d2175ef1285c95",
+  "expansion/world/entranceFootprints.ts": "778d3e003cf93479f6b78e0433483b61c4e138fa3cc51aeec50cf7891f25cbc2",
+  "expansion/world/entranceFootprints.json": "b806b614e25f7ac25bb00d676b92355d783988b359d87fcf2198ad03bee15f77",
+  "src/landmarkFootprints.ts": "6dffea5a3e784d7c06b76237617e1e65a53ad0c81e1c574dd1a49d4818c4bcae",
+  "expansion/world/surfaces.ts": "ce7296ee00790e5d6b0b938a140a833d2f1538f2fe7bfce1d483db8645365038",
+  "src/storefront.ts": "2dc1f5b177ab6c4fe3c1113078cd7ad4ec5e8f59b271642a74f85b07f8fc7853",
+  "expansion/world/audit.ts": "2335e7a1d6633519fb380331df2a3b87a1c8fe5eb8c253147abceda5214c080e",
+  "expansion/world/surfaceWater.json": "87a4a048901b8d3969fab27a4cabbf1094fdcfbb054a81c7588f70556b513036",
+  "expansion/world/estuary5.json": "218b2b51377a36bee14b5acc4b539351e2a33ef29c925136f1a3cb553b2e1ff1",
+  "src/views.ts": "bfc254bfba9338876f5a078186b63170bf0425f27338bc69e627719e63e023b6",
+  "src/expansion.ts": "68a151cbe5da15addf2f4bb2283f92c0336cd973f0fee9fb65453fbafeff9fc3",
+  "expansion/lc/legacy-sources.json": "ab6ac447b7d74197a61315fb04a454cb75e693612e1b6a02013b39536704a67a",
+  "src/mintai.ts": "8341bcff9a7c29213dc397018a3dd5c85f7f67efaded47c2808107549c65dc6a",
+  "src/mintaiReduced.ts": "e639e468882e0fd029614d2313d4119d911786ec7e245ca02ddc6b579550f0c4",
+  "src/quanzhouMuseum.ts": "5c5a7b9e303e948e1ee42cc08d723e9aec663ba0c18fe009a9d18c49bf39720b",
+  "src/quanzhouMuseumCraft.ts": "c72fbadaae1ddf5af5f69f8572f97379879d844444d3241f0b3020ba3ad3a9e9",
+  "src/foliage.ts": "522098e1d47691e4a70ed9f6a0da1543f73ab6327636c3f18f2c49f155d39497",
+  "src/lakePavilion.ts": "d67bfc3034248389b96f8749d8c2ebd893443c833a307e5820d571d53d3dc7ad",
+  "src/luoyang.ts": "e319974839442e52d3b4a52616e6486d51095521cb47e2c32bbb146b103a737c",
+  "src/mangrove.ts": "39d7a669b3785028be7df9d54afe9c10b2c25d2ae7cf93d95ce926c6f38df76a",
+  "src/city.ts": "cf518d55881d3823cb404a2e51e42ee23e5ef39d072fc87301eaf20e57f53a95",
+  "src/street.ts": "d9c649ea78ffdc9135744ba94f2325081f538e2523123f6ab1faa32b4b3a5502",
+  "src/arcadePlan.ts": "e0016955f015c223ec730eef7963a7c8586dd2ba1b2ec41f0e4f5bbda7a9a1c7",
+  "src/junction/upper.ts": "fa65860c242994b6aa618431c832793ff3edae6248235d9d8b47954e38eec443",
+  "src/streetscape/gardens.ts": "ae8c5222147da2ba52245ea5fb7db953efc9c8e594962288b9121e61fb2d07b5",
+  "src/streetscape/materials.ts": "7e25ca684e72e1438669f6e682c387cd49e58ae33db470bce65572525e5605b5",
+  "src/junction/shops.ts": "a017227570ac98fc105c196d7b4fdb517fdbde50fd9729373344e5d3c9275802",
+  "src/streetscape/trees.ts": "ed370382023aa2703a329f163713f00d4a5446938cada35f2d3f5b6deccc067c",
+  "src/rideOld.ts": "5bb2047cedb1a1b16a5184ee4eb017d4a53ad5d10c94f5cdead468a46aaaa95d",
+  "src/rideSurvey.ts": "5974637b9483b62fe7a7d33855d8ca3af2d629c0059ee190a1a60b2362fa7b46",
+  "src/rideOldArt.ts": "4e6b290714e0b6694f3e92986bd76a3dfa5c6bbf0eaa09721d1fcd6e30a49b57",
+  "src/ridePath.ts": "9cdcc40fc63eb8f9b30a4f8a8cd7b3f5ca16928ea332fef84315077fb8acd136",
+  "src/navigation.ts": "9fb435002024b5172601ba9236f441b55d5a0a84f1f6b9e6f8ed9b761fac5a58",
+  "src/art.ts": "d7cb21f0720d879abb212db76a0bad7e0afb3e163d61e015905e9313ba28afc2",
+  "src/streetArt.ts": "64bf4f211549455679062070ba986793f6546d6fd36404521cc08fb56807539b",
+  "src/oldCityFit.ts": "c32d610fab0f2916a02919699a91845388fc2a0340772ce7399777cc391158ed",
+  "src/oldCityParcels.json": "e113cfdbaaa00aba59179adde9887d3830d1e27703625aa25a235ab2f0a00ad7",
+  "src/clockJunction.ts": "24bda37c947a9167bb92cb79a5b5d583406c56c5e059bcfdbef9983ff51a830f",
+  "src/westPaving.ts": "1b2beceeec303da5314f7feccdf8a2eb2ba798e88254fc88f6dc32db0bb5459e",
+  "src/landmarks.ts": "e52c5c0ef3dd421dd0580bdf2952c790a4e1d4a8857cd787d6f68c6196d2fc49",
+  "src/kaiyuan.ts": "38e90f0461688813f49a254f923497956240e0bf939e6b13ccd56a73ae358d58",
+  "src/belfry.ts": "4ad016f2516abd263e4dc5ecff05fa5aac11ce80b7f306a37fc8586ee182d38f",
+  "src/rideStreet.ts": "c391356cf145379a808c85d05d8e51d3db7e9bfa90756b13d6d84e6f700ec9fe",
+  "src/rideStreetLine.ts": "56775ebc12f7d77dbbc33e8f9147cf53cde9e64daf205a0742a9d99f49f70b18",
+  "src/rideStreetCraft.ts": "577f054d35190966a6c42dc854e1e6d63f5e741da8dbfd4a2452003350026954",
+  "src/rideNorth.ts": "a8410361a30af938bca78517e790f53943d115ba5f68736dae07d5c45b41d1d3",
+  "src/rideNorthPlan.ts": "78babe91cb18d6b51be8edfe65f18af31863080bb72c488217c8819d8a10a9dd",
+  "src/rideNorthArt.ts": "bf8d8b86148d7285ce147f7bf1d60b517995627deea203dbe046278c8c60d0f8",
+  "src/rideStops.ts": "4278a60c3abe031bbd8afc3c8225947df6a09bf6e8d8c8f3ec7a1327e60154e2"
+ }
+}

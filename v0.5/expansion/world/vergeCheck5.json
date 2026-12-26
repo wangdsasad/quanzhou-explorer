@@ -1,0 +1,14 @@
+{
+ "summary": {
+  "sample": 14574,
+  "sources": {
+   "building": 56666,
+   "strip-street": 28,
+   "strip-router": 522,
+   "strip-building": 50467,
+   "road": 26023
+  },
+  "conflicts": 0
+ },
+ "failures": []
+}

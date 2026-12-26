@@ -1,0 +1,179 @@
+{
+ "origin": [
+  16.7,
+  8.06
+ ],
+ "tests": 262,
+ "mainlandStreets": 255,
+ "doors": [
+  "base-lot:1542",
+  "base-lot:1543"
+ ],
+ "voyages": [
+  {
+   "id": "q5-c-40437f88989df466",
+   "via": "shijing"
+  },
+  {
+   "id": "q5-c-68f1b72f162f3b28",
+   "via": "shijing"
+  },
+  {
+   "id": "q5-c-c637cd500c6d4265",
+   "via": "shijing"
+  },
+  {
+   "id": "q5-c-1fa7d2e3e6ecb261",
+   "via": "shijing"
+  },
+  {
+   "id": "q5-c-8d055e3be1f43f04",
+   "via": "nanpu"
+  }
+ ],
+ "transferMetres": 147401.44193794875,
+ "sea": [
+  {
+   "id": "shijing",
+   "length": 6319.625393388425,
+   "samples": 31615,
+   "blocked": 0,
+   "main": [
+    -16132.945857724564,
+    33138.14297159075
+   ],
+   "island": [
+    -13541.418102804748,
+    38766.42317108818
+   ]
+  },
+  {
+   "id": "nanpu",
+   "length": 2838.043713068284,
+   "samples": 14219,
+   "blocked": 0,
+   "main": [
+    39315.77929862386,
+    -27975.516263639678
+   ],
+   "island": [
+    41299.956107023296,
+    -29556.71519288266
+   ]
+  }
+ ],
+ "walkSamples": 39643518,
+ "inputs": {
+  "11": 55,
+  "12": 35,
+  "13": 39,
+  "14": 4
+ },
+ "totalLinks": 338,
+ "layerLinks": 38,
+ "intervals": 39,
+ "adjacentRoadSamples": 133642,
+ "gradeChecks": 10,
+ "doorLayers": {
+  "doors": 37087,
+  "samples": 6201836,
+  "details": [
+   {
+    "id": "q5-i-292c048ddb71c742",
+    "out": {
+     "peak": 0,
+     "first": 0
+    },
+    "back": {
+     "peak": 0,
+     "first": 0
+    }
+   }
+  ],
+  "failed": []
+ },
+ "export": {
+  "building": {
+   "count": 37087,
+   "painted": 36888,
+   "meters": 125075.296,
+   "rejected": [],
+   "excluded": 0
+  },
+  "router": {
+   "count": 338,
+   "painted": 294,
+   "meters": 59324.881,
+   "rejected": [],
+   "excluded": 0
+  },
+  "street": {
+   "count": 21,
+   "painted": 6,
+   "meters": 578.013,
+   "rejected": [],
+   "excluded": 0
+  },
+  "originalFaults": 1193,
+  "originalStillBlocked": 163,
+  "runtimeBlocked": 0,
+  "pieces": 51261,
+  "mapGaps": 0,
+  "legacyLinks": 554,
+  "newLinks": 36533,
+  "unverified": 0
+ },
+ "audit": {
+  "ui": {
+   "checked": 100,
+   "passed": 100,
+   "failed": []
+  },
+  "links": {
+   "checked": 338,
+   "passed": 338,
+   "failed": []
+  },
+  "water": {
+   "checked": 49,
+   "passed": 49,
+   "failed": []
+  },
+  "buildings": {
+   "checked": 37087,
+   "passed": 37087,
+   "failed": []
+  },
+  "fallback": {
+   "checked": 22,
+   "passed": 22,
+   "failed": []
+  },
+  "network": {
+   "total": 16012,
+   "passed": 16012,
+   "tree": 15990,
+   "vertices": 247185,
+   "edges": 278168,
+   "steps": 34895762,
+   "failed": [],
+   "previous": 15752,
+   "returned": 260,
+   "removed": []
+  }
+ },
+ "hashes": {
+  "src/roadRouter.ts": "f3415bb9a25934f9b75ac6c083fd3005fe6167f2c0e7a73fe31ecc7f64f38f5a",
+  "src/roadRouterData.ts": "48ef1d1a246cf9b1391fd845956df64a733d93d5c905b7a73a126afa8086794f",
+  "src/roadRouterGraph.ts": "c3fad2f05c66f6fed83a5a93d343c8fd7204f4a0ac855b847f8cf2a03e17c719",
+  "src/roadRouterLinks.json": "83d46a22d48f881747f6f2c7f59217faa3a0f0a87f4da9b79fc32fb66e20fcb2",
+  "src/roadRouterFerry.ts": "de7350be6db94337f9959ecbf52ee7d5416e6415a66eaf388e7a0d1c7bdd3c8f",
+  "src/roadRouterFerries.json": "ac9641b7e79049133e790491cc00487c88872b6aec047a399b3db3bef9c7829a",
+  "src/sceneLinks5.json": "af7af43d569be7b9a944416605553939bf0026eb5c77eecf6de4e802f86b6604",
+  "src/sceneLinksData.json": "753e0f7a45cf8c1011915febd5bef7d4a1b2024ddf4741170c88dd58d5ca0560",
+  "expansion/world/layers5.json": "091f4ff1bc0de5923edd51eed832f96a5bcf7c81f16ddf7f200df4aaa9c0fc0a",
+  "expansion/world/layers5.ts": "242cf5a49b4f86e246af78f00d49af0c7853a555952e3d71a977ebdae938600f",
+  "expansion/world/buildingLinks.json": "b3cc61e6d1b6820cce96e5f25ea2e18150fac7f56d3f83202bb34eba067d3d80",
+  "expansion/world/sceneGeometry.json": "b025e380babde86db48e93a11b6077900138e385faaff9c78a7c3f9951dda2c0"
+ }
+}

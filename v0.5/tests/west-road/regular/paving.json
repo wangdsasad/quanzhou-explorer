@@ -1,0 +1,12 @@
+{
+  "original": 5095.159700000001,
+  "rebuilt": 5095.159700000002,
+  "tested": 91,
+  "errors": [],
+  "walk": {
+    "ok": true,
+    "reason": "",
+    "samples": 1350,
+    "distance": 134.66323620159318
+  }
+}

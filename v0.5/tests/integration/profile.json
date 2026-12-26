@@ -1,0 +1,180 @@
+{
+  "list": [
+    {
+      "name": "modules",
+      "ms": 18059,
+      "at": 18059
+    },
+    {
+      "name": "async function start(){",
+      "ms": 123,
+      "at": 18181
+    },
+    {
+      "name": "const area=mergeExpansionBase",
+      "ms": 5,
+      "at": 18187
+    },
+    {
+      "name": "const renderer=new T.WebGLRenderer",
+      "ms": 429,
+      "at": 18615
+    },
+    {
+      "name": "await artwork",
+      "ms": 832,
+      "at": 19447
+    },
+    {
+      "name": "const quarter=new T.Scene()",
+      "ms": 1115,
+      "at": 20562
+    },
+    {
+      "name": "const daylight=sky",
+      "ms": 1,
+      "at": 20563
+    },
+    {
+      "name": "const region=regionWorld",
+      "ms": 3100,
+      "at": 23663
+    },
+    {
+      "name": "const god=createGodFlight",
+      "ms": 1,
+      "at": 23664
+    },
+    {
+      "name": "const sections=[",
+      "ms": 118,
+      "at": 23782
+    },
+    {
+      "name": "installSceneLinks(scene)",
+      "ms": 163,
+      "at": 23945
+    },
+    {
+      "name": "const trip=new Cycling",
+      "ms": 1,
+      "at": 23946
+    },
+    {
+      "name": "const travelMap=rideGuide",
+      "ms": 1,
+      "at": 23947
+    },
+    {
+      "name": "const follow=new FollowCamera",
+      "ms": 18,
+      "at": 23964
+    },
+    {
+      "name": "const life=streetLife",
+      "ms": 211,
+      "at": 24175
+    },
+    {
+      "name": "const plan=planner",
+      "ms": 5,
+      "at": 24180
+    },
+    {
+      "name": "const props=createProps",
+      "ms": 7,
+      "at": 24186
+    },
+    {
+      "name": "const countyStreetStats=",
+      "ms": 59,
+      "at": 24245
+    },
+    {
+      "name": "const pois=buildPOIs",
+      "ms": 18,
+      "at": 24263
+    },
+    {
+      "name": "const explorer=createExplorer",
+      "ms": 546,
+      "at": 24808
+    },
+    {
+      "name": "const streetSearchIndex=",
+      "ms": 2,
+      "at": 24810
+    },
+    {
+      "name": "let last=performance.now()",
+      "ms": 1,
+      "at": 24811
+    },
+    {
+      "name": "frame(last)",
+      "ms": 331,
+      "at": 25141
+    },
+    {
+      "name": "region.update(eye,wide,flying)",
+      "ms": 338,
+      "at": 25479
+    },
+    {
+      "name": "weather.uniforms.skyShade.value.copy",
+      "ms": 51,
+      "at": 25530
+    },
+    {
+      "name": "draw()\n }",
+      "ms": 1734,
+      "at": 27264
+    }
+  ],
+  "summary": {
+    "bounds": [
+      -46300.22,
+      -44197.51,
+      48354.254,
+      44889.18
+    ],
+    "roads": 22571,
+    "lots": 13396,
+    "water": 1765,
+    "trees": 40807,
+    "streets": 16012,
+    "towns": 100,
+    "pois": 135,
+    "requested": 36557,
+    "retained": 35532
+  },
+  "overview": {
+    "names": [
+      "洛江区",
+      "台商区",
+      "石狮市",
+      "惠安县",
+      "南安市",
+      "泉港区",
+      "泉州站",
+      "蟳埔",
+      "安平桥",
+      "深沪港",
+      "塘东"
+    ],
+    "font": 14.5
+  },
+  "phone": {
+    "font": 9.2,
+    "width": 334
+  },
+  "remoteShopAndProps": {
+    "street": "q5-c-9ac9405f3ec6b451",
+    "returned": true,
+    "props": [
+      1,
+      2,
+      3
+    ]
+  }
+}

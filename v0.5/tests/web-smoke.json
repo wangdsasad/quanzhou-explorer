@@ -1,0 +1,965 @@
+{
+  "type": "web-preview",
+  "startupMeasurements": [
+    6786,
+    5232
+  ],
+  "townSummary": [
+    {
+      "stage": 0,
+      "expected": 28,
+      "towns": 28,
+      "streets": 4979,
+      "buildings": 3908
+    },
+    {
+      "stage": 1,
+      "expected": 8,
+      "towns": 8,
+      "streets": 2497,
+      "buildings": 6089
+    },
+    {
+      "stage": 2,
+      "expected": 19,
+      "towns": 19,
+      "streets": 3142,
+      "buildings": 10391
+    },
+    {
+      "stage": 3,
+      "expected": 45,
+      "towns": 45,
+      "streets": 5394,
+      "buildings": 20051
+    }
+  ],
+  "startupMs": 6786,
+  "scope": "desktop",
+  "oldFourLandmarks": "pass",
+  "panelVisibility": {
+    "default": "pass",
+    "westHash": "pass",
+    "escape": "pass",
+    "streetWalk": "pass",
+    "streetAerial": "pass"
+  },
+  "ceylonAudit": {
+    "sourceId": "media-lizhong-tumen-xilan-cctv-0001",
+    "sourceTown": "鲤中街道",
+    "sourceTime": "00:00:45",
+    "sourceKind": "preview",
+    "sourceTitle": "《血脉里的潮汐》：在泉州 一条涂门街就是一本摊开的史书",
+    "corridorId": "lc-r2-osm-road-lc-85750f303ee70d76",
+    "linked": [
+      {
+        "id": "media-lizhong-tumen-xilan-cctv-0001",
+        "title": "《血脉里的潮汐》：在泉州 一条涂门街就是一本摊开的史书",
+        "time": "00:00:45",
+        "kind": "preview"
+      },
+      {
+        "id": "g12-city4-137",
+        "title": "【泉州公交】泉州4路POV 泉州北附中学-四黄",
+        "time": "00:02:17",
+        "kind": "frame"
+      },
+      {
+        "id": "g12-line24-200",
+        "title": "【POV-40】泉州公交24路 (客运中心站-市中医院首末站) 全程前方展望",
+        "time": "00:03:20",
+        "kind": "frame"
+      },
+      {
+        "id": "g12-tm-43",
+        "title": "《血脉里的潮汐》在泉州 一条涂门街就是一本摊开的史书",
+        "time": "00:00:43",
+        "kind": "frame"
+      },
+      {
+        "id": "g12-tm-45",
+        "title": "《血脉里的潮汐》在泉州 一条涂门街就是一本摊开的史书",
+        "time": "00:00:45",
+        "kind": "frame"
+      }
+    ]
+  },
+  "evidenceCoverage": {
+    "linked": 155,
+    "frames": 155,
+    "previews": 3
+  },
+  "placeCount": 43,
+  "groups": [
+    "fz",
+    "lc",
+    "jn",
+    "js"
+  ],
+  "streetCount": 16012,
+  "streetList": {
+    "initialRows": 60,
+    "afterOneLoadMore": 120,
+    "fullCatalogSearch": "pass",
+    "staleDetailsCollapsed": "pass",
+    "buildingFilter": "pass",
+    "retainedBuildingFilter": "pass",
+    "linkedSourceFilter": "pass",
+    "frameFilter": "pass",
+    "combinedFrameAndBuildingFilter": "pass",
+    "streetRenderTotals": {
+      "requested": 40439,
+      "rendered": 39414,
+      "skipped": 1025,
+      "byCorridorRequested": 40439,
+      "byCorridorRendered": 39414,
+      "byCorridorSkipped": 1025
+    },
+    "townEvidenceIndex": "pass",
+    "townPreviewIndex": "pass",
+    "selectedStreetHud": {
+      "town": "鲤城 · 鲤中",
+      "street": "涂门街"
+    },
+    "distantHud": {
+      "town": "晋江 · 英林",
+      "street": "未命名道路段 7b81ac"
+    }
+  },
+  "streetLandingErrorMeters": 0,
+  "streetWalkingMeters": 1.1986191951125091,
+  "streetGReturnErrorMeters": 0,
+  "westStreetGReturnErrorMeters": 5.684341886080802e-14,
+  "secondStreetLandingErrorMeters": 0,
+  "secondStreetGReturnErrorMeters": 0,
+  "poolStreetLandingErrorMeters": 0,
+  "poolStreetPreviewErrorMeters": 5.084229945850415e-13,
+  "poolStreetSafe": true,
+  "safeEntryAudit": {
+    "count": 16012,
+    "shifted": 1,
+    "shiftedIds": [
+      "fz-r2-5b31659a63e2fe"
+    ],
+    "maxPreviewError": 0,
+    "maxWalkError": 0,
+    "failures": []
+  },
+  "allLandingErrorsUnderMeters": 0.05,
+  "allGReturnErrorsUnderMeters": 0.05,
+  "landingFailures": [],
+  "landingDetails": [
+    {
+      "id": "fz-qingyuan",
+      "expected": {
+        "x": 819.3732199999531,
+        "z": -3565.3996259996866,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": 819.3732199999531,
+        "z": -3565.3996259996866,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "fz-beifeng",
+      "expected": {
+        "x": -2721.488901999015,
+        "z": -6595.050936999728,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -2721.488901999015,
+        "z": -6595.050936999728,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "fz-beifeng-core",
+      "expected": {
+        "x": -1587.0545059994906,
+        "z": -1894.4181619998362,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -1587.0545059994906,
+        "z": -1894.4181619998362,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "fz-donghu",
+      "expected": {
+        "x": 1270.3265000012564,
+        "z": 231.87484100022974,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": 1270.3265000012564,
+        "z": 231.87484100022974,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "fz-fengze",
+      "expected": {
+        "x": 2239.5830940006354,
+        "z": 2376.472937999963,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": 2239.5830940006354,
+        "z": 2376.472937999963,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "fz-quanxiu",
+      "expected": {
+        "x": 833.384694000754,
+        "z": 3375.1573380001296,
+        "a": 6.283185307179586
+      },
+      "actual": {
+        "x": 833.384694000754,
+        "z": 3375.1573380001296,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "fz-huada",
+      "expected": {
+        "x": 5230.845906000438,
+        "z": -2607.1418389999717,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": 5230.845906000438,
+        "z": -2607.1418389999717,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "fz-chengdong",
+      "expected": {
+        "x": 6807.495352000358,
+        "z": -752.2960329997599,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": 6807.495352000358,
+        "z": -752.2960329997599,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "fz-donghai",
+      "expected": {
+        "x": 6212.280510000825,
+        "z": 6422.589015000114,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": 6212.280510000825,
+        "z": 6422.589015000114,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "fz-donghai-wharf",
+      "expected": {
+        "x": 5458.120702000569,
+        "z": 5147.7374600003095,
+        "a": 6.283185307179586
+      },
+      "actual": {
+        "x": 5458.120702000569,
+        "z": 5147.7374600003095,
+        "floor": 0.04
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0.04,
+        "blocked": false
+      }
+    },
+    {
+      "id": "fz-linhai",
+      "expected": {
+        "x": 3342.7214940005047,
+        "z": 3630.820138000336,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": 3342.7214940005047,
+        "z": 3630.820138000336,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "lc-kaiyuan-xihu",
+      "expected": {
+        "x": -662.236609999029,
+        "z": -1107.017623999691,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -662.236609999029,
+        "z": -1107.017623999691,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "lc-lizhong-yuanhe",
+      "expected": {
+        "x": -1218.3214039993347,
+        "z": -59.53099299984564,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -1218.3214039993347,
+        "z": -59.53099299984564,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "lc-haibin-xinmen",
+      "expected": {
+        "x": -622.4246279996282,
+        "z": 585.4372060002644,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -622.4246279996282,
+        "z": 585.4372060002644,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "lc-linjiang-tianhou",
+      "expected": {
+        "x": -232.30559200006297,
+        "z": 1900.3662610000727,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -232.30559200006297,
+        "z": 1900.3662610000727,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "lc-linjiang-deji",
+      "expected": {
+        "x": -257.9747739992814,
+        "z": 2002.3559339999867,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -257.9747739992814,
+        "z": 2002.3559339999867,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "lc-jiangnan-south",
+      "expected": {
+        "x": -3180.3924559991956,
+        "z": 2212.928501000297,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -3180.3924559991956,
+        "z": 2212.928501000297,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "lc-fuqiao-community",
+      "expected": {
+        "x": -2965.805771999474,
+        "z": -209.957855999918,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -2965.805771999474,
+        "z": -209.957855999918,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "lc-jinlong-industry",
+      "expected": {
+        "x": -4552.072321999805,
+        "z": -169.44806399985197,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -4552.072321999805,
+        "z": -169.44806399985197,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "lc-changtai-xiantang",
+      "expected": {
+        "x": -7737.253125998971,
+        "z": -364.6752519998251,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -7737.253125998971,
+        "z": -364.6752519998251,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "lc-hightech-nanhuan",
+      "expected": {
+        "x": -4219.332645998929,
+        "z": 1190.1078180002582,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -4219.332645998929,
+        "z": 1190.1078180002582,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "jn-wudian",
+      "expected": {
+        "x": -1209.929966598993,
+        "z": 10437.61008289998,
+        "a": 4.71238898038469
+      },
+      "actual": {
+        "x": -1209.929966598993,
+        "z": 10437.61008289998,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "jn-qingyang",
+      "expected": {
+        "x": -966.6704819993043,
+        "z": 10772.322716999957,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -966.6704819993043,
+        "z": 10772.322716999957,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "jn-meiling",
+      "expected": {
+        "x": -2023.9458020001207,
+        "z": 10372.526696000179,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -2023.9458020001207,
+        "z": 10372.526696000179,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "jn-xiyuan",
+      "expected": {
+        "x": -4639.212173998869,
+        "z": 10423.375063000314,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -4639.212173998869,
+        "z": 10423.375063000314,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "jn-luoshan",
+      "expected": {
+        "x": -2545.259511998922,
+        "z": 14421.418827000294,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -2545.259511998922,
+        "z": 14421.418827000294,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "jn-xintang",
+      "expected": {
+        "x": 1382.5294140010678,
+        "z": 15976.211771000015,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": 1382.5294140010678,
+        "z": 15976.211771000015,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "jn-lingyuan",
+      "expected": {
+        "x": -7735.2327259997655,
+        "z": 19405.20175100007,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -7735.2327259997655,
+        "z": 19405.20175100007,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "jn-chidian",
+      "expected": {
+        "x": -1226.665655999227,
+        "z": 5158.070184000198,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -1226.665655999227,
+        "z": 5158.070184000198,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "jn-qiaonan",
+      "expected": {
+        "x": -2084.83055599886,
+        "z": 3741.7015720001473,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -2084.83055599886,
+        "z": 3741.7015720001473,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "jn-chendai",
+      "expected": {
+        "x": 994.612613999962,
+        "z": 9844.585799000044,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": 994.612613999962,
+        "z": 9844.585799000044,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "jn-xibin",
+      "expected": {
+        "x": 3933.153088000228,
+        "z": 12964.538556000121,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": 3933.153088000228,
+        "z": 12964.538556000121,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "jn-zimao",
+      "expected": {
+        "x": -6603.535971999932,
+        "z": 5335.252939000236,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -6603.535971999932,
+        "z": 5335.252939000236,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "js-cizao-kiln",
+      "expected": {
+        "x": -11941.604506000122,
+        "z": 6946.304638000304,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -11941.604506000122,
+        "z": 6946.304638000304,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "js-neikeng-station",
+      "expected": {
+        "x": -13378.108905999574,
+        "z": 13087.824238000227,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -13378.108905999574,
+        "z": 13087.824238000227,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "js-anhai-anping-bridge",
+      "expected": {
+        "x": -14338.942048319685,
+        "z": 22710.554117240023,
+        "a": 4.955747831589793
+      },
+      "actual": {
+        "x": -14338.942048319685,
+        "z": 22710.554117240023,
+        "floor": 1.62
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 1.62,
+        "blocked": false
+      }
+    },
+    {
+      "id": "js-dongshi-old-street",
+      "expected": {
+        "x": -13410.435305999785,
+        "z": 27492.678138000218,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -13410.435305999785,
+        "z": 27492.678138000218,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "js-yonghe-stoneworks",
+      "expected": {
+        "x": -2058.8179059999347,
+        "z": 24320.00993799998,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -2058.8179059999347,
+        "z": 24320.00993799998,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "js-yinglin-apparel",
+      "expected": {
+        "x": -1294.0965059998146,
+        "z": 31519.167638000083,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -1294.0965059998146,
+        "z": 31519.167638000083,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "js-longhu-weaving",
+      "expected": {
+        "x": 3795.2910940005986,
+        "z": 26412.562938000217,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": 3795.2910940005986,
+        "z": 26412.562938000217,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "js-shenhu-port",
+      "expected": {
+        "x": 9498.880294000728,
+        "z": 31651.55313799998,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": 9498.880294000728,
+        "z": 31651.55313799998,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "js-jingjing-tangdong",
+      "expected": {
+        "x": -1057.4955059998765,
+        "z": 40843.047938562675,
+        "a": 1.570796353589793
+      },
+      "actual": {
+        "x": -1057.4955059998765,
+        "z": 40843.047938562675,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    },
+    {
+      "id": "js-dev-wuli",
+      "expected": {
+        "x": -5896.56770599928,
+        "z": 19011.588437999962,
+        "a": 3.141592653589793
+      },
+      "actual": {
+        "x": -5896.56770599928,
+        "z": 19011.588437999962,
+        "floor": 0
+      },
+      "errorMeters": 0,
+      "requestedProbe": {
+        "floor": 0,
+        "blocked": false
+      }
+    }
+  ],
+  "legacyEvidence": "pass",
+  "bridgeSurfaceContract": "pass",
+  "mapOverview": {
+    "contentWidthPx": 1407,
+    "contentHeightPx": 942,
+    "canvasWidthPx": 1460,
+    "canvasHeightPx": 1000,
+    "labelCount": 11,
+    "labelNames": [
+      "洛江区",
+      "台商区",
+      "石狮市",
+      "惠安县",
+      "南安市",
+      "泉港区",
+      "泉州站",
+      "蟳埔",
+      "安平桥",
+      "深沪港",
+      "塘东"
+    ],
+    "labelFontScreenPx": 13.6
+  },
+  "radarExtentMeters": 470,
+  "zoomedLabelCount": 30,
+  "nearMiddleFarEyeLevel": "pass",
+  "mapZoom": "pass",
+  "streetFilterAndSources": "pass",
+  "sourceView": "pass",
+  "townSearch": "pass",
+  "oldTownRegression": "pass",
+  "mobile": "not-run",
+  "desktopStreetLayout": {
+    "aside": 420,
+    "map": 762.796875
+  },
+  "streetFocusZoom": 124,
+  "errors": []
+}

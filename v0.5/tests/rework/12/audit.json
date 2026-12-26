@@ -1,0 +1,1811 @@
+{
+ "summary": {
+  "targets": 49,
+  "clockPass": 49,
+  "towns": 19,
+  "paths": 35,
+  "localMeters": 5637.62610024791,
+  "localSamples": 112812,
+  "clockSteps": 5471670,
+  "ownLayers": 30,
+  "allLayers": 39,
+  "verifiedAxis": 23,
+  "meshRays": 6123,
+  "dryControls": 3564,
+  "maxMapError": 0,
+  "peakHeightError": 0,
+  "retained": {
+   "crossings": {
+    "total": 49,
+    "samples": 8831,
+    "faults": []
+   },
+   "network": {
+    "total": 205,
+    "samples": 372649,
+    "faults": []
+   },
+   "buildings": {
+    "total": 37085,
+    "samples": 1578137,
+    "faults": []
+   }
+  }
+ },
+ "sources": {
+  "验收/主路返工/基线/remaining.json": "b6765377d52c59e22249a24a62b8568022a92b0c568a0e6f70217e5d91dfd828",
+  "expansion/world/layers5.json": "53d9c7c82a695dfb72646484c6f46ac255810aa35c611e9e23b059914f4019da",
+  "expansion/world/layers5.ts": "242cf5a49b4f86e246af78f00d49af0c7853a555952e3d71a977ebdae938600f",
+  "expansion/world/arcade13.json": "fcf09c48067d610eb293265720ff97c6e3941e242fe960c2750a95f1b872b020",
+  "src/county.ts": "9e9e8154bb9feb04a97f1a2ce71474b97ab5e3bd9181275babba005fc756d844",
+  "src/roadRouterLinks.json": "094245ae448cf42427978b3e8362b363ec5e721a61b2790ddd7ef63faafb203d",
+  "expansion/world/sceneGeometry.json": "0aabcf8a45a3166f4391330dc26a0745c7c42b7f3f81bbe0a5d8c1ebd6c40361",
+  "tests/rework/links12.json": "aaf9063a80da5611df63264c4989da63aa30a216403857afe431b46d572d3874",
+  "tests/rework/layers12.json": "948de8b768b57a074eb250f2603531d8dca3a9f3ec114b8a58d0089eab8cdbc9"
+ },
+ "row": [
+  {
+   "id": "q5-c-603887f9e5752b93",
+   "branch": 680,
+   "town": "水头镇",
+   "entry": [
+    -26967.4101,
+    24216.2272
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 51871.357381829046,
+    "samples": 137033,
+    "wet": 6706,
+    "up": 5.8
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-680",
+   "source": "水头镇 · 按已映射道路和地形接续，游戏推估同岸步道，现实结构与通行待核。",
+   "kind": "dry",
+   "fromComponent": 519,
+   "toComponent": 520,
+   "linkMeters": 129.74779111799833,
+   "profiles": []
+  },
+  {
+   "id": "q5-c-010318b4dc4ef82a",
+   "branch": 689,
+   "town": "水头镇",
+   "entry": [
+    -24665.5064,
+    24708.7744
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 48663.79604762801,
+    "samples": 128533,
+    "wet": 6719,
+    "up": 1.62
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-689",
+   "source": "水头镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 527,
+   "toComponent": -1,
+   "linkMeters": 1304.5504663676281,
+   "profiles": [
+    {
+     "start": 845.9842047156668,
+     "end": 862.1876564730363,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-29524ef7878ef254",
+   "branch": 689,
+   "town": "水头镇",
+   "entry": [
+    -24901.5975,
+    24764.9052
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 48964.55702156492,
+    "samples": 129330,
+    "wet": 6719,
+    "up": 1.62
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-689",
+   "source": "水头镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 527,
+   "toComponent": -1,
+   "linkMeters": 1304.5504663676281,
+   "profiles": [
+    {
+     "start": 845.9842047156668,
+     "end": 862.1876564730363,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-2e73cab498566901",
+   "branch": 689,
+   "town": "水头镇",
+   "entry": [
+    -24805.4272,
+    24664.9726
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 48843.612877497864,
+    "samples": 129011,
+    "wet": 6719,
+    "up": 1.62
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-689",
+   "source": "水头镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 527,
+   "toComponent": -1,
+   "linkMeters": 1304.5504663676281,
+   "profiles": [
+    {
+     "start": 845.9842047156668,
+     "end": 862.1876564730363,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-59c062162db1b7ea",
+   "branch": 690,
+   "town": "水头镇",
+   "entry": [
+    -25134.12,
+    24741.89
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 49137.29167402689,
+    "samples": 129784,
+    "wet": 6719,
+    "up": 1.62
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-690",
+   "source": "水头镇 · 按已映射道路和地形接续，游戏推估同岸步道，现实结构与通行待核。",
+   "kind": "dry",
+   "fromComponent": 528,
+   "toComponent": 527,
+   "linkMeters": 163.27391295468843,
+   "profiles": []
+  },
+  {
+   "id": "q5-c-9df267bf3806b64d",
+   "branch": 690,
+   "town": "水头镇",
+   "entry": [
+    -25123.125,
+    24753.2758
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 49138.981914034695,
+    "samples": 129791,
+    "wet": 6719,
+    "up": 1.62
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-690",
+   "source": "水头镇 · 按已映射道路和地形接续，游戏推估同岸步道，现实结构与通行待核。",
+   "kind": "dry",
+   "fromComponent": 528,
+   "toComponent": 527,
+   "linkMeters": 163.27391295468843,
+   "profiles": []
+  },
+  {
+   "id": "q5-c-b3716a8e97286700",
+   "branch": 689,
+   "town": "水头镇",
+   "entry": [
+    -24809.4746,
+    24725.8535
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 48785.610224472846,
+    "samples": 128857,
+    "wet": 6719,
+    "up": 1.62
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-689",
+   "source": "水头镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 527,
+   "toComponent": -1,
+   "linkMeters": 1304.5504663676281,
+   "profiles": [
+    {
+     "start": 845.9842047156668,
+     "end": 862.1876564730363,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-bc305f5ac798b3c8",
+   "branch": 689,
+   "town": "水头镇",
+   "entry": [
+    -24725.1449,
+    24773.5522
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 48669.449816748274,
+    "samples": 128549,
+    "wet": 6719,
+    "up": 1.62
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-689",
+   "source": "水头镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 527,
+   "toComponent": -1,
+   "linkMeters": 1304.5504663676281,
+   "profiles": [
+    {
+     "start": 845.9842047156668,
+     "end": 862.1876564730363,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-c6192903f21d3502",
+   "branch": 689,
+   "town": "水头镇",
+   "entry": [
+    -24701.7098,
+    24795.7277
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 48623.764815317765,
+    "samples": 128428,
+    "wet": 6719,
+    "up": 1.62
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-689",
+   "source": "水头镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 527,
+   "toComponent": -1,
+   "linkMeters": 1304.5504663676281,
+   "profiles": [
+    {
+     "start": 845.9842047156668,
+     "end": 862.1876564730363,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-d4a721a4dbd23f76",
+   "branch": 689,
+   "town": "水头镇",
+   "entry": [
+    -24928.415,
+    24844.58
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 49052.11333573882,
+    "samples": 129560,
+    "wet": 6719,
+    "up": 1.62
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-689",
+   "source": "水头镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 527,
+   "toComponent": -1,
+   "linkMeters": 1304.5504663676281,
+   "profiles": [
+    {
+     "start": 845.9842047156668,
+     "end": 862.1876564730363,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-de5f0f29e9eebe27",
+   "branch": 689,
+   "town": "水头镇",
+   "entry": [
+    -24934.2957,
+    24675.1419
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 48930.09947940695,
+    "samples": 129240,
+    "wet": 6719,
+    "up": 1.62
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-689",
+   "source": "水头镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 527,
+   "toComponent": -1,
+   "linkMeters": 1304.5504663676281,
+   "profiles": [
+    {
+     "start": 845.9842047156668,
+     "end": 862.1876564730363,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-b85f33cce7c2d539",
+   "branch": 645,
+   "town": "石井镇",
+   "entry": [
+    -16665.1438,
+    28626.9633
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 40028.34548994619,
+    "samples": 105713,
+    "wet": 6918,
+    "up": 1.62
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-645",
+   "source": "石井镇 · 沿既有道路轴线（OSM 983051698），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 497,
+   "toComponent": -1,
+   "linkMeters": 28.272702399998536,
+   "profiles": [
+    {
+     "start": 0.2999990394693839,
+     "end": 27.97270340906946,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-39d61b76879ca7da",
+   "branch": 701,
+   "town": "诗山镇",
+   "entry": [
+    -29859.3947,
+    -29842.8156
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 52870.36225938282,
+    "samples": 139629,
+    "wet": 294,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-701",
+   "source": "诗山镇 · 沿既有道路轴线（OSM 1426810315），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 535,
+   "toComponent": 536,
+   "linkMeters": 13.780844300000414,
+   "profiles": [
+    {
+     "start": 0.29999279803553325,
+     "end": 13.480851494255667,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-443283bb4082c096",
+   "branch": 700,
+   "town": "诗山镇",
+   "entry": [
+    -32173.4641,
+    -29151.2117
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 55003.59939327804,
+    "samples": 145253,
+    "wet": 338,
+    "up": 0.8199999999999913
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-700",
+   "source": "诗山镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 534,
+   "toComponent": -1,
+   "linkMeters": 593.7980245903448,
+   "profiles": [
+    {
+     "start": 529.1008653529354,
+     "end": 542.437560765911,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-c10d5d0b449ee2a1",
+   "branch": 702,
+   "town": "诗山镇",
+   "entry": [
+    -29640.7163,
+    -29819.4861
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 52645.803800298214,
+    "samples": 139034,
+    "wet": 284,
+    "up": 0
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-702",
+   "source": "诗山镇 · 按已映射道路和地形接续，游戏推估同岸步道，现实结构与通行待核。",
+   "kind": "dry",
+   "fromComponent": 536,
+   "toComponent": -1,
+   "linkMeters": 574.7146507052968,
+   "profiles": []
+  },
+  {
+   "id": "q5-c-5f3738f33fd13eb3",
+   "branch": 563,
+   "town": "崇武镇",
+   "entry": [
+    37397.7398,
+    4221.7299
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 50559.827846009845,
+    "samples": 133504,
+    "wet": 2443,
+    "up": 2.6
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-563",
+   "source": "崇武镇 · 沿既有道路轴线（OSM 472419761），原轴沿岸游戏推估栈桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 438,
+   "toComponent": -1,
+   "linkMeters": 82.46670909659133,
+   "profiles": [
+    {
+     "start": 0,
+     "end": 82.46670909659133,
+     "rise": 0.7866751360192457,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-bbf9b2fa099ad18d",
+   "branch": 564,
+   "town": "崇武镇",
+   "entry": [
+    37242.1104,
+    4299.8956
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 50741.6046630946,
+    "samples": 133985,
+    "wet": 2546,
+    "up": 2.6
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-564",
+   "source": "崇武镇 · 沿既有道路轴线（OSM 472419761），原轴沿岸游戏推估栈桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 439,
+   "toComponent": 438,
+   "linkMeters": 49.351598500006396,
+   "profiles": [
+    {
+     "start": 0,
+     "end": 49.14670706285486,
+     "rise": 0.761179952265829,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-c89a0f0850cc2028",
+   "branch": 565,
+   "town": "崇武镇",
+   "entry": [
+    37102.3105,
+    4406.8365
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 50918.93154268235,
+    "samples": 134453,
+    "wet": 2657,
+    "up": 2.6
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-565",
+   "source": "崇武镇 · 沿既有道路轴线（OSM 472419761），原轴沿岸游戏推估栈桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 440,
+   "toComponent": 439,
+   "linkMeters": 52.261629999997595,
+   "profiles": [
+    {
+     "start": 0.29957377706140864,
+     "end": 52.03642511695461,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-9cca63e4f7f114b3",
+   "branch": 592,
+   "town": "螺阳镇",
+   "entry": [
+    19515.2191,
+    -5392.486
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 43174.15684338069,
+    "samples": 114035,
+    "wet": 2263,
+    "up": 2.6
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-592",
+   "source": "螺阳镇 · 沿既有道路轴线（OSM 614022614），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 460,
+   "toComponent": -1,
+   "linkMeters": 28.705801199998557,
+   "profiles": [
+    {
+     "start": 0.2990540292321162,
+     "end": 28.406747019343225,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-3d4670dfe64daa55",
+   "branch": 636,
+   "town": "辋川镇",
+   "entry": [
+    23102.6802,
+    -18762.3826
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 41202.96625814298,
+    "samples": 108842,
+    "wet": 686,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-636",
+   "source": "辋川镇 · 沿既有道路轴线（OSM 965332805），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 492,
+   "toComponent": -1,
+   "linkMeters": 15.598215700000118,
+   "profiles": [
+    {
+     "start": 0.27922036635724634,
+     "end": 15.318995937320498,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-b3c1321387456e97",
+   "branch": 633,
+   "town": "辋川镇",
+   "entry": [
+    23741.3522,
+    -18605.8764
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 37756.67791871653,
+    "samples": 99739,
+    "wet": 688,
+    "up": 5.8
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-633",
+   "source": "辋川镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 489,
+   "toComponent": 488,
+   "linkMeters": 469.3054306888159,
+   "profiles": [
+    {
+     "start": 238.9526581985619,
+     "end": 255.24213800277712,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-be1cc0e6221e27dc",
+   "branch": 635,
+   "town": "辋川镇",
+   "entry": [
+    23128.4359,
+    -18549.5052
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 36983.28714851315,
+    "samples": 97694,
+    "wet": 671,
+    "up": 0
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-635",
+   "source": "辋川镇 · 按已映射道路和地形接续，游戏推估同岸步道，现实结构与通行待核。",
+   "kind": "dry",
+   "fromComponent": 491,
+   "toComponent": -1,
+   "linkMeters": 108.6526826301059,
+   "profiles": []
+  },
+  {
+   "id": "q5-c-cd8f4a9674361482",
+   "branch": 634,
+   "town": "辋川镇",
+   "entry": [
+    24161.5387,
+    -18424.3462
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 38223.33863582555,
+    "samples": 100973,
+    "wet": 702,
+    "up": 5.8
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-634",
+   "source": "辋川镇 · 沿既有道路轴线（OSM 965332803），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 490,
+   "toComponent": 489,
+   "linkMeters": 15.45365289999841,
+   "profiles": [
+    {
+     "start": 0.2808730940422741,
+     "end": 15.172779594646467,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-df7cfec293f026e3",
+   "branch": 632,
+   "town": "辋川镇",
+   "entry": [
+    23369.5027,
+    -18193.215
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 36969.002333412434,
+    "samples": 97658,
+    "wet": 671,
+    "up": 5.8
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-632",
+   "source": "辋川镇 · 按已映射道路和地形接续，跨越隔离车道的游戏推估人行天桥，现实结构与通行待核。",
+   "kind": "overpass",
+   "fromComponent": 488,
+   "toComponent": -1,
+   "linkMeters": 119.80010090406437,
+   "profiles": [
+    {
+     "start": 9.21041089872481,
+     "end": 102.13951288048183,
+     "rise": 5.8,
+     "kind": "overpass"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-ba31957d9bc104f0",
+   "branch": 89,
+   "town": "深沪镇",
+   "entry": [
+    8080.5099,
+    32409.1676
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 46247.74728299537,
+    "samples": 122128,
+    "wet": 1532,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-89",
+   "source": "深沪镇 · 沿既有道路轴线（OSM 405553554），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 76,
+   "toComponent": 75,
+   "linkMeters": 15.803099093345075,
+   "profiles": [
+    {
+     "start": 1.3105825232858699,
+     "end": 14.49252436812997,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-2c55f6f7a6717019",
+   "branch": 651,
+   "town": "张坂镇",
+   "entry": [
+    24761.5557,
+    5260.4662
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 36786.17432221472,
+    "samples": 97186,
+    "wet": 2433,
+    "up": 2.6
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-651",
+   "source": "张坂镇 · 按已映射道路和地形接续，游戏推估同岸步道，现实结构与通行待核。",
+   "kind": "dry",
+   "fromComponent": 500,
+   "toComponent": 448,
+   "linkMeters": 124.83097929301954,
+   "profiles": []
+  },
+  {
+   "id": "q5-c-496db80568b1f257",
+   "branch": 652,
+   "town": "张坂镇",
+   "entry": [
+    24804.355,
+    5217.3823
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 36847.01549084014,
+    "samples": 97347,
+    "wet": 2450,
+    "up": 2.6
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-652",
+   "source": "张坂镇 · 沿既有道路轴线（OSM 1057576190），原轴沿岸游戏推估栈桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 501,
+   "toComponent": 500,
+   "linkMeters": 16.503945199998785,
+   "profiles": [
+    {
+     "start": 0.2635765642372725,
+     "end": 16.258050510125916,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-621b5371caa2dace",
+   "branch": 651,
+   "town": "张坂镇",
+   "entry": [
+    24409.4484,
+    5089.9951
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 36733.865825228764,
+    "samples": 97049,
+    "wet": 2433,
+    "up": 2.6
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-651",
+   "source": "张坂镇 · 按已映射道路和地形接续，游戏推估同岸步道，现实结构与通行待核。",
+   "kind": "dry",
+   "fromComponent": 500,
+   "toComponent": 448,
+   "linkMeters": 124.83097929301954,
+   "profiles": []
+  },
+  {
+   "id": "q5-c-492da3b5fa3664ce",
+   "branch": 578,
+   "town": "洛阳镇",
+   "entry": [
+    13087.7603,
+    -4063.9602
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 27785.766209749905,
+    "samples": 73465,
+    "wet": 2022,
+    "up": 2.6
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-578",
+   "source": "洛阳镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 450,
+   "toComponent": -1,
+   "linkMeters": 81.11961998596774,
+   "profiles": [
+    {
+     "start": 65.54793359470008,
+     "end": 78.73554815544163,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-165fa27fcc0b44b4",
+   "branch": 553,
+   "town": "前黄镇",
+   "entry": [
+    29204.1696,
+    -26369.6215
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 83015.1645186627,
+    "samples": 219490,
+    "wet": 1036,
+    "up": 0
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-553",
+   "source": "前黄镇 · 按已映射道路和地形接续，游戏推估同岸步道，现实结构与通行待核。",
+   "kind": "dry",
+   "fromComponent": 431,
+   "toComponent": -1,
+   "linkMeters": 765.9987501295261,
+   "profiles": []
+  },
+  {
+   "id": "q5-c-90eb8bcfd28f136f",
+   "branch": 585,
+   "town": "山腰街道",
+   "entry": [
+    29592.4115,
+    -20901.5962
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 91748.180571896,
+    "samples": 242542,
+    "wet": 1143,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-585",
+   "source": "山腰街道 · 沿既有道路轴线（OSM 599195284），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 453,
+   "toComponent": 452,
+   "linkMeters": 13.988236598574316,
+   "profiles": [
+    {
+     "start": 0.29474029576310645,
+     "end": 13.688561215740886,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-618f977b6fbdefd9",
+   "branch": 684,
+   "town": "河市镇",
+   "entry": [
+    5976.5663,
+    -16397.274
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 20831.46669237029,
+    "samples": 55188,
+    "wet": 209,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-684",
+   "source": "河市镇 · 沿既有道路轴线（OSM 1348173512），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 523,
+   "toComponent": -1,
+   "linkMeters": 30.59159190000222,
+   "profiles": [
+    {
+     "start": 0.2948623644673365,
+     "end": 30.296729700665516,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-93d4550e7637ed77",
+   "branch": 546,
+   "town": "河市镇",
+   "entry": [
+    7516.7586,
+    -19693.5466
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 34541.57554904354,
+    "samples": 91281,
+    "wet": 1018,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-546",
+   "source": "河市镇 · 沿既有道路轴线（OSM 360003038），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 426,
+   "toComponent": -1,
+   "linkMeters": 28.398497699999933,
+   "profiles": [
+    {
+     "start": 0.29973686378563436,
+     "end": 28.09876079594108,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-a34a468cdd3c1d3c",
+   "branch": 608,
+   "town": "河市镇",
+   "entry": [
+    9201.77,
+    -23263.0433
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 37525.884363639234,
+    "samples": 99170,
+    "wet": 1094,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-608",
+   "source": "河市镇 · 沿既有道路轴线（OSM 700995234），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 473,
+   "toComponent": -1,
+   "linkMeters": 56.91708312947705,
+   "profiles": [
+    {
+     "start": 0.299140806998758,
+     "end": 56.91708312947705,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-5587bd24513ff262",
+   "branch": 608,
+   "town": "马甲镇",
+   "entry": [
+    9833.8695,
+    -23625.0285
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 39088.28789942278,
+    "samples": 103302,
+    "wet": 1094,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-608",
+   "source": "河市镇 · 沿既有道路轴线（OSM 700995234），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 473,
+   "toComponent": -1,
+   "linkMeters": 56.91708312947705,
+   "profiles": [
+    {
+     "start": 0.299140806998758,
+     "end": 56.91708312947705,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-86c1581a30f2a0ce",
+   "branch": 665,
+   "town": "马甲镇",
+   "entry": [
+    -196.9654,
+    -21915.3541
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 28152.994322852534,
+    "samples": 74515,
+    "wet": 546,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-665",
+   "source": "马甲镇 · 沿既有道路轴线（OSM 1243687146），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 510,
+   "toComponent": -1,
+   "linkMeters": 54.95438529999999,
+   "profiles": [
+    {
+     "start": 0.29956012540578403,
+     "end": 54.65711384538301,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-b3a7f5f79c333461",
+   "branch": 608,
+   "town": "马甲镇",
+   "entry": [
+    9759.6611,
+    -23393.155
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 38726.75716060271,
+    "samples": 102347,
+    "wet": 1094,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-608",
+   "source": "河市镇 · 沿既有道路轴线（OSM 700995234），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 473,
+   "toComponent": -1,
+   "linkMeters": 56.91708312947705,
+   "profiles": [
+    {
+     "start": 0.299140806998758,
+     "end": 56.91708312947705,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "jn-r2-road-acab9e305a8c1332",
+   "branch": 435,
+   "town": "紫帽镇",
+   "entry": [
+    -6770.661,
+    6359.772
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 11184.166615261642,
+    "samples": 29607,
+    "wet": 1125,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-435",
+   "source": "紫帽镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 337,
+   "toComponent": -1,
+   "linkMeters": 431.36516502842437,
+   "profiles": [
+    {
+     "start": 53.53014634200319,
+     "end": 67.10301447025611,
+     "rise": 0.82,
+     "kind": "footbridge"
+    },
+    {
+     "start": 399.2341931301052,
+     "end": 414.606813374718,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "js-r2-8efcab38ef25ae",
+   "branch": 294,
+   "town": "东石镇",
+   "entry": [
+    -6487.64,
+    31844.13
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 37482.85094496331,
+    "samples": 98993,
+    "wet": 1885,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-294",
+   "source": "东石镇 · 沿既有道路轴线，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 228,
+   "toComponent": -1,
+   "linkMeters": 89.41137828619937,
+   "profiles": [
+    {
+     "start": 26.284097690491976,
+     "end": 39.507993913534804,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-56479d76aa273f03",
+   "branch": 628,
+   "town": "紫山镇",
+   "entry": [
+    16700.8483,
+    -19031.8014
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 38459.30582954872,
+    "samples": 101635,
+    "wet": 679,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-628",
+   "source": "紫山镇 · 沿既有道路轴线（OSM 965332784），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 487,
+   "toComponent": -1,
+   "linkMeters": 14.273950044937955,
+   "profiles": [
+    {
+     "start": 0.29858356632047034,
+     "end": 13.990490060723683,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-3ca9627856af1d3f",
+   "branch": 587,
+   "town": "螺阳镇",
+   "entry": [
+    18943.0145,
+    -7588.6673
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 45949.40966181396,
+    "samples": 121335,
+    "wet": 777,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-587",
+   "source": "螺阳镇 · 沿既有道路轴线（OSM 614022485），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 455,
+   "toComponent": -1,
+   "linkMeters": 13.82602500000262,
+   "profiles": [
+    {
+     "start": 0.29947107074198254,
+     "end": 13.52655394740098,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-6fd325a1440766db",
+   "branch": 259,
+   "town": "金井镇",
+   "entry": [
+    -750.143,
+    39582.3973
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 47368.522256947654,
+    "samples": 125101,
+    "wet": 1780,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-259",
+   "source": "金井镇 · 沿既有道路轴线，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 199,
+   "toComponent": -1,
+   "linkMeters": 43.97896143012897,
+   "profiles": [
+    {
+     "start": 1.3100266786056327,
+     "end": 42.65767717575182,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-9b0dd3833fec4de6",
+   "branch": 259,
+   "town": "金井镇",
+   "entry": [
+    -942.1641,
+    39385.4388
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 47492.810285519125,
+    "samples": 125429,
+    "wet": 1780,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-259",
+   "source": "金井镇 · 沿既有道路轴线，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 199,
+   "toComponent": -1,
+   "linkMeters": 43.97896143012897,
+   "profiles": [
+    {
+     "start": 1.3100266786056327,
+     "end": 42.65767717575182,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-e11ed93d8f34f813",
+   "branch": 259,
+   "town": "金井镇",
+   "entry": [
+    -767.1578,
+    39472.1087
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 47224.69584972978,
+    "samples": 124722,
+    "wet": 1780,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-259",
+   "source": "金井镇 · 沿既有道路轴线，游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 199,
+   "toComponent": -1,
+   "linkMeters": 43.97896143012897,
+   "profiles": [
+    {
+     "start": 1.3100266786056327,
+     "end": 42.65767717575182,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-2eae8320624558aa",
+   "branch": 352,
+   "town": "陈埭镇",
+   "entry": [
+    5188.1046,
+    7610.712
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 12086.099483266433,
+    "samples": 31961,
+    "wet": 1154,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-352",
+   "source": "陈埭镇 · 沿既有道路轴线（OSM 1071438120），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 274,
+   "toComponent": -1,
+   "linkMeters": 67.48100055860478,
+   "profiles": [
+    {
+     "start": 1.3101512962050839,
+     "end": 66.16795382315915,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-e3ae4bdc508950a9",
+   "branch": 427,
+   "town": "陈埭镇",
+   "entry": [
+    1272.9678,
+    12298.6664
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 14858.184465318383,
+    "samples": 39271,
+    "wet": 1123,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "渠段待核",
+   "link": "network:rw12-427",
+   "source": "陈埭镇 · 沿既有道路轴线（OSM 1446208569），游戏推估过水步桥，梧垵溪 328910076 为 canal，仅按连续道路线低置信推估，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 332,
+   "toComponent": -1,
+   "linkMeters": 20.380748814169415,
+   "profiles": [
+    {
+     "start": 1.318080184541044,
+     "end": 19.06267095692537,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-2e0d7fa4b9d7d10a",
+   "branch": 545,
+   "town": "河市镇",
+   "entry": [
+    6370.2449,
+    -17058.7402
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 21493.80516896173,
+    "samples": 56937,
+    "wet": 160,
+    "up": 0
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "渡槽下层待核",
+   "link": "network:rw12-545",
+   "source": "河市镇 · 沿既有道路轴线（OSM 1542805480），水道 360003093 标注 bridge=aqueduct、layer=1，游戏推估上槽下路，净空待核，现实结构与通行待核。",
+   "kind": "underAqueduct",
+   "fromComponent": 425,
+   "toComponent": -1,
+   "linkMeters": 4.282115999996843,
+   "profiles": [
+    {
+     "start": 0,
+     "end": 4.282115999996842,
+     "rise": 0,
+     "kind": "underAqueduct"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-cff641462abe78c4",
+   "branch": 545,
+   "town": "河市镇",
+   "entry": [
+    6799.3605,
+    -18149.6287
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 22774.609663217096,
+    "samples": 60325,
+    "wet": 213,
+    "up": 0
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "渡槽下层待核",
+   "link": "network:rw12-545",
+   "source": "河市镇 · 沿既有道路轴线（OSM 1542805480），水道 360003093 标注 bridge=aqueduct、layer=1，游戏推估上槽下路，净空待核，现实结构与通行待核。",
+   "kind": "underAqueduct",
+   "fromComponent": 425,
+   "toComponent": -1,
+   "linkMeters": 4.282115999996843,
+   "profiles": [
+    {
+     "start": 0,
+     "end": 4.282115999996842,
+     "rise": 0,
+     "kind": "underAqueduct"
+    }
+   ]
+  },
+  {
+   "id": "q5-c-200d9a024f8c16aa",
+   "branch": 649,
+   "town": "罗溪镇",
+   "entry": [
+    3084.2535,
+    -32271.4265
+   ],
+   "route": true,
+   "walked": {
+    "ok": true,
+    "metres": 38845.816661078105,
+    "samples": 102716,
+    "wet": 197,
+    "up": 0.82
+   },
+   "ok": true,
+   "origin": [
+    16.7,
+    8.06
+   ],
+   "reason": "最近候选穿水",
+   "link": "network:rw12-649",
+   "source": "罗溪镇 · 沿既有道路轴线（OSM 1050474656），游戏推估过水步桥，现实结构与通行待核。",
+   "kind": "footbridge",
+   "fromComponent": 499,
+   "toComponent": -1,
+   "linkMeters": 13.786352699999552,
+   "profiles": [
+    {
+     "start": 0.2999219823307797,
+     "end": 13.486430765968596,
+     "rise": 0.82,
+     "kind": "footbridge"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+  "log": [
+    {
+      "name": "南埔设为目的地",
+      "k": "m",
+      "focus": "BODY",
+      "open": false,
+      "ms": 4
+    },
+    {
+      "name": "南埔设为目的地",
+      "k": "Escape",
+      "focus": "BODY",
+      "open": false,
+      "ms": 4
+    },
+    {
+      "name": "切换下一处",
+      "k": "m",
+      "focus": "BODY",
+      "open": false,
+      "ms": 2
+    },
+    {
+      "name": "切换下一处",
+      "k": "Escape",
+      "focus": "BODY",
+      "open": false,
+      "ms": 3
+    },
+    {
+      "name": "搜索框输入 mM",
+      "k": "Escape",
+      "focus": "INPUT",
+      "open": false,
+      "ms": 5
+    },
+    {
+      "name": "航行中 M 开图",
+      "k": "m",
+      "focus": "CANVAS",
+      "open": false,
+      "phase": "sailing",
+      "ms": 3
+    },
+    {
+      "name": "航行中按钮开图",
+      "k": "Escape",
+      "focus": "CANVAS",
+      "open": false,
+      "phase": "sailing",
+      "ms": 3
+    }
+  ],
+  "errors": []
+}

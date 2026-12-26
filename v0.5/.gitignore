@@ -1,0 +1,14 @@
+# Local copies of third-party playback frames and contact sheets
+/tests/footage/**/*.jpg
+/tests/footage/**/*.jpeg
+/tests/footage/**/*.png
+/tests/footage/**/*.webp
+/tests/footage/**/*-playback.json
+/验收/实拍复核/预检/
+
+# Temporary browser bundles and prior release snapshots
+**/.vite*/
+/tests/integration/footage-candidate/
+/tests/integration/footage-fix/web/
+/tests/integration/footage-release/web/
+/验收/*/基线/网上泉州·百镇漫游.html

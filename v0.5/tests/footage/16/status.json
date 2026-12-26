@@ -1,0 +1,95 @@
+{
+  "fingerprint": "e32d5c1223d063a06e4a5e70c2c3a3f78015a1f7d66f00fb698ebf8674f0c7ef",
+  "streetTarget": 7476,
+  "streetModelsTarget": 8972,
+  "streetsWithModels": 2174,
+  "sources": 69,
+  "missingSourceDates": [],
+  "frames": 530,
+  "netNewFrames": 530,
+  "previews": 0,
+  "unassignedFrames": 5,
+  "linkedFrames": 525,
+  "combined": {
+    "frames": 567,
+    "previews": 5,
+    "sources": 89
+  },
+  "reviewedRecords": 64,
+  "scopes": {
+    "streetFootprint": 30,
+    "baseLot": 15,
+    "frontage": 10,
+    "kiosk": 1,
+    "outline": 5,
+    "inferredStreetModel": 1,
+    "landmark": 2
+  },
+  "correctedLots": [
+    "base-lot:29",
+    "base-lot:30",
+    "base-lot:162",
+    "base-lot:163",
+    "base-lot:164",
+    "base-lot:165",
+    "base-lot:236",
+    "base-lot:237",
+    "base-lot:262",
+    "base-lot:373",
+    "base-lot:380",
+    "base-lot:477",
+    "base-lot:1996",
+    "base-lot:657",
+    "base-lot:658"
+  ],
+  "uncorrectedLots": [],
+  "unit": "按实机对象 ID 统计局部或楼体，不表示完整独立实楼的栋数。单栋多面、折面与专模构件不额外换算为实楼。",
+  "associatedStreets": 152,
+  "verifiedStreets": 142,
+  "attachmentOnly": 10,
+  "streetOnly": 116,
+  "verifiedStreetModels": 31,
+  "standaloneBuildings": 20,
+  "manualAssets": 13,
+  "withoutStreetEvidence": 7334,
+  "withoutModelEvidence": 8941,
+  "parameterCounts": {
+    "visible": 125,
+    "estimate": 118,
+    "scaled": 0
+  },
+  "district": [
+    {
+      "name": "丰泽区",
+      "totalStreets": 2753,
+      "withStreetModels": 521,
+      "associatedStreets": 61,
+      "verifiedStreets": 60,
+      "attachmentOnly": 1,
+      "totalBuildings": 1567,
+      "verifiedBuildings": 7
+    },
+    {
+      "name": "晋江市",
+      "totalStreets": 4221,
+      "withStreetModels": 1334,
+      "associatedStreets": 43,
+      "verifiedStreets": 39,
+      "attachmentOnly": 4,
+      "totalBuildings": 6210,
+      "verifiedBuildings": 11
+    },
+    {
+      "name": "鲤城区",
+      "totalStreets": 502,
+      "withStreetModels": 319,
+      "associatedStreets": 48,
+      "verifiedStreets": 43,
+      "attachmentOnly": 5,
+      "totalBuildings": 1195,
+      "verifiedBuildings": 13
+    }
+  ],
+  "fullCoverage": false,
+  "problems": []
+}

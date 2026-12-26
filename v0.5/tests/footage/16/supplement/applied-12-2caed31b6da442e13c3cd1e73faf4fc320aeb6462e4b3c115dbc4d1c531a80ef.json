@@ -1,0 +1,249 @@
+{
+  "groups": [
+    {
+      "group": 12,
+      "status": "submitted",
+      "sha": "2caed31b6da442e13c3cd1e73faf4fc320aeb6462e4b3c115dbc4d1c531a80ef",
+      "changes": [
+        {
+          "kind": "videos",
+          "id": "g12b-eastwalk",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-hgate-107.5",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-hgate-109.3",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-hgate-109.6",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-hgate-110.5",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-eblock-785",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-eblock-805",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-eblock-860",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-eblock-870",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-eblock-880",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-eblock-890",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-eblock-935",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-ecross-882",
+          "action": "new"
+        },
+        {
+          "kind": "streets",
+          "id": "lc-r2-osm-road-lc-09c531060f3f21eb",
+          "action": "additional evidence",
+          "frameIds": [
+            "g12b-hgate-110.5"
+          ]
+        },
+        {
+          "kind": "streets",
+          "id": "lc-r2-osm-road-lc-09c531060f3f21eb",
+          "action": "additional evidence",
+          "frameIds": [
+            "g12b-hgate-109.6",
+            "g12b-hgate-109.3",
+            "g12b-hgate-107.5"
+          ]
+        },
+        {
+          "kind": "streets",
+          "id": "lc-r2-osm-road-lc-43c5c4add9133b50",
+          "action": "additional evidence",
+          "frameIds": [
+            "g12b-eblock-860",
+            "g12b-eblock-805",
+            "g12b-eblock-870",
+            "g12b-eblock-890"
+          ]
+        },
+        {
+          "kind": "streets",
+          "id": "lc-r2-osm-road-lc-43c5c4add9133b50",
+          "action": "additional evidence",
+          "frameIds": [
+            "g12b-eblock-785"
+          ]
+        },
+        {
+          "kind": "streets",
+          "id": "lc-r2-osm-road-lc-e8867adc66f6334d",
+          "action": "additional evidence",
+          "frameIds": [
+            "g12b-ecross-882",
+            "g12b-eblock-880",
+            "g12b-eblock-870"
+          ]
+        },
+        {
+          "kind": "streets",
+          "id": "lc-r2-osm-road-lc-e8867adc66f6334d",
+          "action": "additional evidence",
+          "frameIds": [
+            "g12b-eblock-935"
+          ]
+        },
+        {
+          "kind": "buildings",
+          "id": "lc-bld-osm-way-1582797669-p01-lc",
+          "action": "new",
+          "name": "永相逢庄府店 · 靠区政府一侧首层",
+          "street": "lc-r2-osm-road-lc-09c531060f3f21eb",
+          "parameters": [
+            "ground",
+            "eave",
+            "trim",
+            "doorColor"
+          ],
+          "frameIds": [
+            "g12b-hgate-109.6",
+            "g12b-hgate-109.3",
+            "g12b-hgate-107.5",
+            "g12b-hgate-110.5"
+          ]
+        },
+        {
+          "kind": "buildings",
+          "id": "lc-bld-osm-way-1509403880-p01-lc",
+          "action": "new",
+          "name": "东街北排 · 候车亭西端玻璃门面",
+          "street": "lc-r2-osm-road-lc-43c5c4add9133b50",
+          "parameters": [
+            "ground",
+            "eave",
+            "trim"
+          ],
+          "frameIds": [
+            "g12b-eblock-860",
+            "g12b-eblock-785",
+            "g12b-eblock-805",
+            "g12b-eblock-870",
+            "g12b-eblock-890"
+          ]
+        },
+        {
+          "kind": "buildings",
+          "id": "lc-bld-osm-way-1509435149-p01-lc",
+          "action": "new",
+          "name": "东街南排 · 树下灰檐柱廊中段",
+          "street": "lc-r2-osm-road-lc-e8867adc66f6334d",
+          "parameters": [
+            "ground",
+            "eave",
+            "wall",
+            "trim"
+          ],
+          "frameIds": [
+            "g12b-ecross-882",
+            "g12b-eblock-880",
+            "g12b-eblock-870",
+            "g12b-eblock-935"
+          ]
+        }
+      ]
+    }
+  ],
+  "before": {
+    "sources": 63,
+    "frames": 500,
+    "linked": 495,
+    "associated": 152,
+    "road": 142,
+    "attachment": 10,
+    "objects": 56,
+    "models": 23,
+    "parameters": {
+      "visible": 108,
+      "estimate": 105,
+      "scaled": 0
+    },
+    "counts": [
+      152,
+      56,
+      213,
+      15
+    ]
+  },
+  "after": {
+    "sources": 64,
+    "frames": 512,
+    "linked": 507,
+    "associated": 152,
+    "road": 142,
+    "attachment": 10,
+    "objects": 59,
+    "models": 26,
+    "parameters": {
+      "visible": 114,
+      "estimate": 110,
+      "scaled": 0
+    },
+    "counts": [
+      152,
+      59,
+      224,
+      15
+    ]
+  },
+  "duplicateTimes": [],
+  "original": {
+    "11.json": "9815e1ecf0efed41a673ab68f71e2c1bbc4db51048547adcbb3faf1c014d0708",
+    "12.json": "7705b7b8b851067719bc251b6dd15814f591d917fa92f2f5808bc28466aa83f5",
+    "13.json": "52cfcdaf9865649a05df64c319a9e2aa7be5eca1ef4664244af76c90298accf7",
+    "14.json": "d4e02338adc96c1150f7b9dc26baac8dd4d1f0399aaeace8f54b59ba841ac264",
+    "15.json": "c796450b3619f047312e3fffead47f9e7f13766597f74dc67738f39505ecbea6",
+    "16.json": "189f7dfdc4c09ace67670d5a93d3a3d1aa26eb43ee5e511be1f73a58e816a86b",
+    "17.json": "92e8631e79fbf42fc21bfed8ff26e81b70c737426bd53414b712f068e56e869b"
+  },
+  "proposed": {
+    "11.json": "9815e1ecf0efed41a673ab68f71e2c1bbc4db51048547adcbb3faf1c014d0708",
+    "12.json": "bde4ead058587817cef9af389f652870759968ad2f9521a4afce08f1eed70525",
+    "13.json": "52cfcdaf9865649a05df64c319a9e2aa7be5eca1ef4664244af76c90298accf7",
+    "14.json": "d4e02338adc96c1150f7b9dc26baac8dd4d1f0399aaeace8f54b59ba841ac264",
+    "15.json": "c796450b3619f047312e3fffead47f9e7f13766597f74dc67738f39505ecbea6",
+    "16.json": "189f7dfdc4c09ace67670d5a93d3a3d1aa26eb43ee5e511be1f73a58e816a86b",
+    "17.json": "92e8631e79fbf42fc21bfed8ff26e81b70c737426bd53414b712f068e56e869b"
+  }
+}

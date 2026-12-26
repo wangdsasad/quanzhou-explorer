@@ -1,0 +1,1489 @@
+{
+  "scope": [
+    "青阳街道",
+    "西园街道",
+    "罗山街道",
+    "新塘街道",
+    "灵源街道",
+    "池店镇",
+    "西滨镇",
+    "紫帽镇"
+  ],
+  "corridors": 1145,
+  "footprintBuildings": 150,
+  "inferredBuildings": 114,
+  "renderedBuildingRows": 264,
+  "evidenceRows": 0,
+  "sharedEvidenceRows": 11,
+  "approvedExactEvidenceLinks": 0,
+  "corridorsAndBuildingsWithoutTimecodedSource": 1409,
+  "perTown": {
+    "青阳街道": {
+      "corridors100mPlus": 173,
+      "distinctRoads300mPlus": 85,
+      "namedRoadCorridors": 26,
+      "walkableClassOrLocalStreetCorridors": 148,
+      "displayOnlyMajorRoadCorridors": 25,
+      "geoFootprints": 28,
+      "assignedFootprints": 28,
+      "nearRoadFootprints30m": 19,
+      "nearRoadFootprints100m": 27,
+      "unassignedFootprints": 0,
+      "corridorsWith5AssignedFootprints": 0,
+      "corridorsWith5FootprintsWithin100m": 0,
+      "connectedShortRoads": 74,
+      "unattachedShortRoads": 35,
+      "unattachedShortRoadIds": [
+        "osm-road-jn-011d5f15f24d5210",
+        "osm-road-jn-08341704ca3d6757",
+        "osm-road-jn-0f40cd24c1bad501",
+        "osm-road-jn-16a42e6b438632c4",
+        "osm-road-jn-206be878b908f2ff",
+        "osm-road-jn-222575d8e62d7b5b",
+        "osm-road-jn-224e10a5a3c242ed",
+        "osm-road-jn-23d402b0c2cbc376",
+        "osm-road-jn-2b6f83da507bde06",
+        "osm-road-jn-3103175202c7478a",
+        "osm-road-jn-38b7e03c5e0c4c68",
+        "osm-road-jn-3f6ff2fafbeb7e82",
+        "osm-road-jn-458dfbc73c76383b",
+        "osm-road-jn-4d63b2c7dfd3045a",
+        "osm-road-jn-4f5cfabdb963b1c3",
+        "osm-road-jn-531c7fd374b477d0",
+        "osm-road-jn-53f1f0066808c238",
+        "osm-road-jn-650e56fcad055578",
+        "osm-road-jn-6bcf5617c4ee1164",
+        "osm-road-jn-6f27b754c1a08f46",
+        "osm-road-jn-7d784d3fd07e8095",
+        "osm-road-jn-81ac9d4ed71f5995",
+        "osm-road-jn-87d20ffbd3411962",
+        "osm-road-jn-8dd55caf33de9494",
+        "osm-road-jn-92694e1342efdb93",
+        "osm-road-jn-9a985fd99f7315a7",
+        "osm-road-jn-a7c7317d7d29cbce",
+        "osm-road-jn-aa5a4a332917dee9",
+        "osm-road-jn-cb8e643fc09471f4",
+        "osm-road-jn-cb9bed5f6be9e217",
+        "osm-road-jn-ce16e42f7cd5c0b4",
+        "osm-road-jn-d462e02a452ef24e",
+        "osm-road-jn-de2642ed74bd14b7",
+        "osm-road-jn-f534e41ff82df91b",
+        "osm-road-jn-fd78e62d3380a051"
+      ],
+      "inferredFrontageModels": 13,
+      "corridorsWith5RenderedModels": 3,
+      "corridorsWith5NearRoadModels": 3,
+      "inferredEvidenceLinks": 0
+    },
+    "西园街道": {
+      "corridors100mPlus": 105,
+      "distinctRoads300mPlus": 63,
+      "namedRoadCorridors": 8,
+      "walkableClassOrLocalStreetCorridors": 86,
+      "displayOnlyMajorRoadCorridors": 19,
+      "geoFootprints": 41,
+      "assignedFootprints": 41,
+      "nearRoadFootprints30m": 11,
+      "nearRoadFootprints100m": 26,
+      "unassignedFootprints": 0,
+      "corridorsWith5AssignedFootprints": 2,
+      "corridorsWith5FootprintsWithin100m": 1,
+      "connectedShortRoads": 26,
+      "unattachedShortRoads": 6,
+      "unattachedShortRoadIds": [
+        "osm-road-jn-182ea533fea4d0ea",
+        "osm-road-jn-1f2738e1f7234553",
+        "osm-road-jn-2c75fe038b78f3c7",
+        "osm-road-jn-60a8843539b9e306",
+        "osm-road-jn-8f882c803bd72b14",
+        "osm-road-jn-c081b20578bc1be3"
+      ],
+      "inferredFrontageModels": 13,
+      "corridorsWith5RenderedModels": 4,
+      "corridorsWith5NearRoadModels": 3,
+      "inferredEvidenceLinks": 0
+    },
+    "罗山街道": {
+      "corridors100mPlus": 265,
+      "distinctRoads300mPlus": 139,
+      "namedRoadCorridors": 13,
+      "walkableClassOrLocalStreetCorridors": 215,
+      "displayOnlyMajorRoadCorridors": 50,
+      "geoFootprints": 12,
+      "assignedFootprints": 12,
+      "nearRoadFootprints30m": 7,
+      "nearRoadFootprints100m": 10,
+      "unassignedFootprints": 0,
+      "corridorsWith5AssignedFootprints": 0,
+      "corridorsWith5FootprintsWithin100m": 0,
+      "connectedShortRoads": 63,
+      "unattachedShortRoads": 17,
+      "unattachedShortRoadIds": [
+        "osm-road-jn-081c7d126518fc1d",
+        "osm-road-jn-26744243513412ac",
+        "osm-road-jn-4401b02cf3d10ee0",
+        "osm-road-jn-48d99312e9e3d517",
+        "osm-road-jn-4e4345c10b00ecd1",
+        "osm-road-jn-72ceda1837faba37",
+        "osm-road-jn-73fc1670b4e8bde6",
+        "osm-road-jn-8bc5e537ac2462ff",
+        "osm-road-jn-a95c1d7b21bfc153",
+        "osm-road-jn-af902ac2cca1e430",
+        "osm-road-jn-da859ad69abfb764",
+        "osm-road-jn-dc8735a44bf000bb",
+        "osm-road-jn-dca71601f33705a4",
+        "osm-road-jn-ea3aebbb804851ce",
+        "osm-road-jn-f10cc2d4745562f4",
+        "osm-road-jn-fc2bafc10e2f464e",
+        "osm-road-jn-fddd085ea8601c39"
+      ],
+      "inferredFrontageModels": 15,
+      "corridorsWith5RenderedModels": 3,
+      "corridorsWith5NearRoadModels": 3,
+      "inferredEvidenceLinks": 0
+    },
+    "新塘街道": {
+      "corridors100mPlus": 111,
+      "distinctRoads300mPlus": 74,
+      "namedRoadCorridors": 2,
+      "walkableClassOrLocalStreetCorridors": 88,
+      "displayOnlyMajorRoadCorridors": 23,
+      "geoFootprints": 36,
+      "assignedFootprints": 36,
+      "nearRoadFootprints30m": 17,
+      "nearRoadFootprints100m": 34,
+      "unassignedFootprints": 0,
+      "corridorsWith5AssignedFootprints": 1,
+      "corridorsWith5FootprintsWithin100m": 1,
+      "connectedShortRoads": 56,
+      "unattachedShortRoads": 21,
+      "unattachedShortRoadIds": [
+        "osm-road-jn-0e804d727c9f02e1",
+        "osm-road-jn-111c63d9e14ccbc6",
+        "osm-road-jn-22b20e09e7ddfb49",
+        "osm-road-jn-24803cce4c11f66e",
+        "osm-road-jn-36806a363b83b71f",
+        "osm-road-jn-3b8c5b668329d3fd",
+        "osm-road-jn-4870d738110c79fb",
+        "osm-road-jn-4ada6d5a9cf3072a",
+        "osm-road-jn-5dd5411b4be1f676",
+        "osm-road-jn-652e362a3a9a278b",
+        "osm-road-jn-6d634db203e8c8ad",
+        "osm-road-jn-8cc3db45318eb743",
+        "osm-road-jn-8dfed8b6052b4183",
+        "osm-road-jn-9ba3ff183a86adff",
+        "osm-road-jn-a1b08e425c3f8896",
+        "osm-road-jn-aa10b7f94a444cd1",
+        "osm-road-jn-bc16f7e72e0ecf76",
+        "osm-road-jn-d2c1c3eadd6f1368",
+        "osm-road-jn-de9f4d555c22acd7",
+        "osm-road-jn-e15541b123597bc2",
+        "osm-road-jn-fbdd44025d03d46d"
+      ],
+      "inferredFrontageModels": 15,
+      "corridorsWith5RenderedModels": 4,
+      "corridorsWith5NearRoadModels": 4,
+      "inferredEvidenceLinks": 0
+    },
+    "灵源街道": {
+      "corridors100mPlus": 94,
+      "distinctRoads300mPlus": 60,
+      "namedRoadCorridors": 9,
+      "walkableClassOrLocalStreetCorridors": 71,
+      "displayOnlyMajorRoadCorridors": 23,
+      "geoFootprints": 3,
+      "assignedFootprints": 3,
+      "nearRoadFootprints30m": 2,
+      "nearRoadFootprints100m": 2,
+      "unassignedFootprints": 0,
+      "corridorsWith5AssignedFootprints": 0,
+      "corridorsWith5FootprintsWithin100m": 0,
+      "connectedShortRoads": 32,
+      "unattachedShortRoads": 18,
+      "unattachedShortRoadIds": [
+        "osm-road-jn-00b28a75a1e43aa0",
+        "osm-road-jn-04b537d6c5187ee0",
+        "osm-road-jn-2358405f233c40d2",
+        "osm-road-jn-332ebdca1b2dd571",
+        "osm-road-jn-454d113bd16c589d",
+        "osm-road-jn-72b01a7d702e9758",
+        "osm-road-jn-7545483a67e769b3",
+        "osm-road-jn-7eaecbb9184a19c8",
+        "osm-road-jn-8078216b09a6aff1",
+        "osm-road-jn-a76b738525571c3a",
+        "osm-road-jn-a8a21ea45e6ceb7c",
+        "osm-road-jn-b2026a62a7e46cf8",
+        "osm-road-jn-cc57f15ca1c3bbc2",
+        "osm-road-jn-cf7579fbf51e4faf",
+        "osm-road-jn-d27ea17967e5cb74",
+        "osm-road-jn-d78b0bc838a0ee67",
+        "osm-road-jn-f0a138585ffcd912",
+        "osm-road-jn-fec42d93773ed292"
+      ],
+      "inferredFrontageModels": 15,
+      "corridorsWith5RenderedModels": 3,
+      "corridorsWith5NearRoadModels": 3,
+      "inferredEvidenceLinks": 0
+    },
+    "池店镇": {
+      "corridors100mPlus": 271,
+      "distinctRoads300mPlus": 144,
+      "namedRoadCorridors": 43,
+      "walkableClassOrLocalStreetCorridors": 198,
+      "displayOnlyMajorRoadCorridors": 73,
+      "geoFootprints": 11,
+      "assignedFootprints": 11,
+      "nearRoadFootprints30m": 10,
+      "nearRoadFootprints100m": 11,
+      "unassignedFootprints": 0,
+      "corridorsWith5AssignedFootprints": 0,
+      "corridorsWith5FootprintsWithin100m": 0,
+      "connectedShortRoads": 115,
+      "unattachedShortRoads": 18,
+      "unattachedShortRoadIds": [
+        "osm-road-jn-2493da47db7bae8a",
+        "osm-road-jn-26b9a17e9d33b58a",
+        "osm-road-jn-4ae1356584f6f309",
+        "osm-road-jn-5b93f2de70995656",
+        "osm-road-jn-5d5e2582c5d21731",
+        "osm-road-jn-622672cd1b5cb3dd",
+        "osm-road-jn-64c8337b53a4e1d3",
+        "osm-road-jn-6f8a111be6d14e9e",
+        "osm-road-jn-733327dc3085c668",
+        "osm-road-jn-74c62b469172b5ae",
+        "osm-road-jn-74f0f2d5a2f53789",
+        "osm-road-jn-a4696e1d019558ee",
+        "osm-road-jn-aba159946b9272b2",
+        "osm-road-jn-c25284b5e2e9493a",
+        "osm-road-jn-c6dc8b97ea84b647",
+        "osm-road-jn-dad65bf782aa6806",
+        "osm-road-jn-e11310d45482c3d8",
+        "osm-road-jn-f1458f198d1eaf65"
+      ],
+      "inferredFrontageModels": 14,
+      "corridorsWith5RenderedModels": 3,
+      "corridorsWith5NearRoadModels": 3,
+      "inferredEvidenceLinks": 0
+    },
+    "西滨镇": {
+      "corridors100mPlus": 20,
+      "distinctRoads300mPlus": 16,
+      "namedRoadCorridors": 0,
+      "walkableClassOrLocalStreetCorridors": 18,
+      "displayOnlyMajorRoadCorridors": 2,
+      "geoFootprints": 0,
+      "assignedFootprints": 0,
+      "nearRoadFootprints30m": 0,
+      "nearRoadFootprints100m": 0,
+      "unassignedFootprints": 0,
+      "corridorsWith5AssignedFootprints": 0,
+      "corridorsWith5FootprintsWithin100m": 0,
+      "connectedShortRoads": 3,
+      "unattachedShortRoads": 4,
+      "unattachedShortRoadIds": [
+        "osm-road-jn-5290f92a031b41e7",
+        "osm-road-jn-83ce9a18c60245d7",
+        "osm-road-jn-cb71687b0e5aeba4",
+        "osm-road-jn-d33666d26b06477d"
+      ],
+      "inferredFrontageModels": 15,
+      "corridorsWith5RenderedModels": 3,
+      "corridorsWith5NearRoadModels": 3,
+      "inferredEvidenceLinks": 0
+    },
+    "紫帽镇": {
+      "corridors100mPlus": 106,
+      "distinctRoads300mPlus": 43,
+      "namedRoadCorridors": 2,
+      "walkableClassOrLocalStreetCorridors": 90,
+      "displayOnlyMajorRoadCorridors": 16,
+      "geoFootprints": 19,
+      "assignedFootprints": 19,
+      "nearRoadFootprints30m": 7,
+      "nearRoadFootprints100m": 16,
+      "unassignedFootprints": 0,
+      "corridorsWith5AssignedFootprints": 1,
+      "corridorsWith5FootprintsWithin100m": 1,
+      "connectedShortRoads": 54,
+      "unattachedShortRoads": 17,
+      "unattachedShortRoadIds": [
+        "osm-road-jn-03cc4d20b3fbb7c4",
+        "osm-road-jn-06af326efc3191ef",
+        "osm-road-jn-1856e790e856f943",
+        "osm-road-jn-1ce36812c6db7db4",
+        "osm-road-jn-1df32c9237d5878a",
+        "osm-road-jn-1e8ee7b491ef62b2",
+        "osm-road-jn-2699c2dbfdbb874a",
+        "osm-road-jn-2e7e6de48aed3687",
+        "osm-road-jn-48902ebc82fef7f6",
+        "osm-road-jn-49de1cb13d4f300a",
+        "osm-road-jn-75a3977d67c41ffb",
+        "osm-road-jn-89f07fbd93bfabae",
+        "osm-road-jn-a6e8db045ac1d5ae",
+        "osm-road-jn-ad74747f83efc90f",
+        "osm-road-jn-bf7216eae532b743",
+        "osm-road-jn-d281103f5f110faf",
+        "osm-road-jn-ea7b75cc12b2e204"
+      ],
+      "inferredFrontageModels": 14,
+      "corridorsWith5RenderedModels": 3,
+      "corridorsWith5NearRoadModels": 3,
+      "inferredEvidenceLinks": 0
+    }
+  },
+  "entryAudit": {
+    "青阳街道": {
+      "entries": 173,
+      "uniqueRoundedTo10cm": 173,
+      "entriesWithLateralOffset": 0,
+      "maxLateralOffsetM": 0.0
+    },
+    "西园街道": {
+      "entries": 105,
+      "uniqueRoundedTo10cm": 105,
+      "entriesWithLateralOffset": 0,
+      "maxLateralOffsetM": 0.0
+    },
+    "罗山街道": {
+      "entries": 265,
+      "uniqueRoundedTo10cm": 265,
+      "entriesWithLateralOffset": 0,
+      "maxLateralOffsetM": 0.0
+    },
+    "新塘街道": {
+      "entries": 111,
+      "uniqueRoundedTo10cm": 111,
+      "entriesWithLateralOffset": 0,
+      "maxLateralOffsetM": 0.0
+    },
+    "灵源街道": {
+      "entries": 94,
+      "uniqueRoundedTo10cm": 94,
+      "entriesWithLateralOffset": 0,
+      "maxLateralOffsetM": 0.0
+    },
+    "池店镇": {
+      "entries": 271,
+      "uniqueRoundedTo10cm": 271,
+      "entriesWithLateralOffset": 0,
+      "maxLateralOffsetM": 0.0
+    },
+    "西滨镇": {
+      "entries": 20,
+      "uniqueRoundedTo10cm": 20,
+      "entriesWithLateralOffset": 0,
+      "maxLateralOffsetM": 0.0
+    },
+    "紫帽镇": {
+      "entries": 106,
+      "uniqueRoundedTo10cm": 106,
+      "entriesWithLateralOffset": 0,
+      "maxLateralOffsetM": 0.0
+    }
+  },
+  "landingExclusions": [
+    {
+      "corridorId": "jn-r2-road-1106aa6825334251",
+      "town": "青阳街道",
+      "roadId": "osm-road-jn-8c5041d7b8646053",
+      "name": "未命名服务道路段·b8646053",
+      "lengthM": 107.05,
+      "reason": "jn-r2-road-1106aa6825334251 has no dry in-bound landing within the mapped road width",
+      "buildingIdsPreserved": [],
+      "reviewStatus": "not exported as a landing until safe surface is verified"
+    },
+    {
+      "corridorId": "jn-r2-road-82a9202d81fee810",
+      "town": "青阳街道",
+      "roadId": "osm-road-jn-19d27aad55aacf7e",
+      "name": "未命名道路段·55aacf7e",
+      "lengthM": 341.18,
+      "reason": "jn-r2-road-82a9202d81fee810 has no dry in-bound landing within the mapped road width",
+      "buildingIdsPreserved": [],
+      "reviewStatus": "not exported as a landing until safe surface is verified"
+    },
+    {
+      "corridorId": "jn-r2-road-70c7941157e130ef",
+      "town": "青阳街道",
+      "roadId": "osm-road-jn-7a59c34f780247b8",
+      "name": "未命名道路段·780247b8",
+      "lengthM": 391.53,
+      "reason": "jn-r2-road-70c7941157e130ef has no dry in-bound landing within the mapped road width",
+      "buildingIdsPreserved": [
+        "jn-r2-building-osm-way-204232351-p01-jn"
+      ],
+      "reviewStatus": "not exported as a landing until safe surface is verified",
+      "reassignedBuildingIds": [
+        "jn-r2-building-osm-way-204232351-p01-jn"
+      ]
+    }
+  ],
+  "buildingReassignments": [
+    {
+      "buildingId": "jn-r2-building-osm-way-204232351-p01-jn",
+      "fromCorridorId": "jn-r2-road-70c7941157e130ef",
+      "toCorridorId": "jn-r2-road-6ac7146f34963e77",
+      "footprintId": "osm-way-204232351-p01-jn",
+      "outlineToRoadM": 7.18,
+      "centerToRoadM": 89.2
+    }
+  ],
+  "inferredFrontageAudit": {
+    "rule": "Only OSM residential/living_street corridors or roads with mapped building/local-road support are eligible. Every added row is basis=inferred with empty sourceIds and footprintId=null. No single-building evidence is claimed.",
+    "targetQualifyingRoadsPerTown": 2,
+    "minimumBuildingsPerQualifyingRoad": 5,
+    "candidateRoads": 670,
+    "inferredBuildings": 114,
+    "qualifyingRoads": 24,
+    "byTown": {
+      "青阳街道": {
+        "qualifyingRoads": 3,
+        "corridorIds": [
+          "jn-r2-road-e6c407c17a9afa6e",
+          "jn-r2-road-efd8a530cf0370f3",
+          "jn-r2-road-83a9559219eab149"
+        ],
+        "inferredBuildings": 13,
+        "reviewedCandidates": 3
+      },
+      "西园街道": {
+        "qualifyingRoads": 3,
+        "corridorIds": [
+          "jn-r2-road-a07e8978ec0afb02",
+          "jn-r2-road-6ab241d204e0aa16",
+          "jn-r2-road-d43fe6c55aa307b7"
+        ],
+        "inferredBuildings": 13,
+        "reviewedCandidates": 4
+      },
+      "罗山街道": {
+        "qualifyingRoads": 3,
+        "corridorIds": [
+          "jn-r2-road-a523430a1ccb006f",
+          "jn-r2-road-a3eb21f8c9b6f648",
+          "jn-r2-road-4c416365a7b7bb01"
+        ],
+        "inferredBuildings": 15,
+        "reviewedCandidates": 3
+      },
+      "新塘街道": {
+        "qualifyingRoads": 3,
+        "corridorIds": [
+          "jn-r2-road-bfc9d0c30e5b9cae",
+          "jn-r2-road-5b6b1a9b3b52a9eb",
+          "jn-r2-road-6fc9e934e857ea7f"
+        ],
+        "inferredBuildings": 15,
+        "reviewedCandidates": 3
+      },
+      "灵源街道": {
+        "qualifyingRoads": 3,
+        "corridorIds": [
+          "jn-r2-road-0dec230688dd5453",
+          "jn-r2-road-0057091cfe50c984",
+          "jn-r2-road-a8166ca272462c10"
+        ],
+        "inferredBuildings": 15,
+        "reviewedCandidates": 3
+      },
+      "池店镇": {
+        "qualifyingRoads": 3,
+        "corridorIds": [
+          "jn-r2-road-c8689dd343bdc0e4",
+          "jn-r2-road-d2884c18050f6351",
+          "jn-r2-road-2a485e10539f6ad6"
+        ],
+        "inferredBuildings": 14,
+        "reviewedCandidates": 4
+      },
+      "西滨镇": {
+        "qualifyingRoads": 3,
+        "corridorIds": [
+          "jn-r2-road-cea606f4eeb5ec1f",
+          "jn-r2-road-773b3125f0b75b2e",
+          "jn-r2-road-b9298c8835ff2b73"
+        ],
+        "inferredBuildings": 15,
+        "reviewedCandidates": 3
+      },
+      "紫帽镇": {
+        "qualifyingRoads": 3,
+        "corridorIds": [
+          "jn-r2-road-aac539098233a4fd",
+          "jn-r2-road-44d8057ae79ec280",
+          "jn-r2-road-6b8aa182acc034e2"
+        ],
+        "inferredBuildings": 14,
+        "reviewedCandidates": 3
+      }
+    },
+    "roads": [
+      {
+        "corridorId": "jn-r2-road-e6c407c17a9afa6e",
+        "roadId": "osm-road-jn-f0a14a3f92f23f4c",
+        "name": "未命名住宅道路段·92f23f4c",
+        "highway": "residential",
+        "lengthM": 452.29,
+        "score": 594,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 7,
+        "nearbyLocalRoadCount85m": 14,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 7,
+          "nearbyLocalRoadCount85m": 14
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-efd8a530cf0370f3",
+        "roadId": "osm-road-jn-09a300db9e57678b",
+        "name": "未命名住宅道路段·9e57678b",
+        "highway": "residential",
+        "lengthM": 325.31,
+        "score": 584,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 6,
+        "nearbyLocalRoadCount85m": 13,
+        "placement": {
+          "fraction": 0.5,
+          "side": 1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 6,
+          "nearbyLocalRoadCount85m": 13
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-83a9559219eab149",
+        "roadId": "osm-road-jn-c9714293fc458b2d",
+        "name": "未命名住宅道路段·fc458b2d",
+        "highway": "residential",
+        "lengthM": 352.27,
+        "score": 584,
+        "existingNearRoadFootprints": 2,
+        "placedInferred": 3,
+        "nearbyFootprintCount120m": 6,
+        "nearbyLocalRoadCount85m": 8,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 6,
+          "nearbyLocalRoadCount85m": 8
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-7dcdff2e603061e4",
+        "roadId": "osm-road-jn-4eb9e9c216e23fca",
+        "name": "未命名生活街道段·16e23fca",
+        "highway": "living_street",
+        "lengthM": 491.23,
+        "score": 606,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 0,
+        "status": "placement rejected by land/road/park/water/building/tree/boundary collision screen",
+        "nearbyFootprintCount120m": 0,
+        "nearbyLocalRoadCount85m": 2
+      },
+      {
+        "corridorId": "jn-r2-road-a07e8978ec0afb02",
+        "roadId": "osm-road-jn-1ef3e94566d041f9",
+        "name": "未命名住宅道路段·66d041f9",
+        "highway": "residential",
+        "lengthM": 505.84,
+        "score": 586,
+        "existingNearRoadFootprints": 1,
+        "placedInferred": 4,
+        "nearbyFootprintCount120m": 8,
+        "nearbyLocalRoadCount85m": 2,
+        "placement": {
+          "fraction": 0.5,
+          "side": 1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 8,
+          "nearbyLocalRoadCount85m": 2
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-6ab241d204e0aa16",
+        "roadId": "osm-road-jn-cdbfa636161ecf14",
+        "name": "未命名住宅道路段·161ecf14",
+        "highway": "residential",
+        "lengthM": 323.9,
+        "score": 566,
+        "existingNearRoadFootprints": 1,
+        "placedInferred": 4,
+        "nearbyFootprintCount120m": 6,
+        "nearbyLocalRoadCount85m": 2,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 6,
+          "nearbyLocalRoadCount85m": 2
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-d43fe6c55aa307b7",
+        "roadId": "osm-road-jn-c3fe4ea525ad7575",
+        "name": "未命名住宅道路段·25ad7575",
+        "highway": "residential",
+        "lengthM": 1180.64,
+        "score": 548,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 3,
+        "nearbyLocalRoadCount85m": 6,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 3,
+          "nearbyLocalRoadCount85m": 6
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-a523430a1ccb006f",
+        "roadId": "osm-road-jn-4a5c8ecbcb5f310a",
+        "name": "未命名生活街道段·cb5f310a",
+        "highway": "living_street",
+        "lengthM": 429.04,
+        "score": 612,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 0,
+        "nearbyLocalRoadCount85m": 4,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 0,
+          "nearbyLocalRoadCount85m": 4
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-a3eb21f8c9b6f648",
+        "roadId": "osm-road-jn-8c6c70b842f60cd9",
+        "name": "未命名生活街道段·42f60cd9",
+        "highway": "living_street",
+        "lengthM": 190.64,
+        "score": 612,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 0,
+        "nearbyLocalRoadCount85m": 4,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 0,
+          "nearbyLocalRoadCount85m": 4
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-4c416365a7b7bb01",
+        "roadId": "osm-road-jn-910f26024cedd6c0",
+        "name": "未命名生活街道段·4cedd6c0",
+        "highway": "living_street",
+        "lengthM": 284.15,
+        "score": 612,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 0,
+        "nearbyLocalRoadCount85m": 4,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 0,
+          "nearbyLocalRoadCount85m": 4
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-bfc9d0c30e5b9cae",
+        "roadId": "osm-road-jn-c4fab83ee28e8b56",
+        "name": "未命名住宅道路段·e28e8b56",
+        "highway": "residential",
+        "lengthM": 1657.5,
+        "score": 541,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 2,
+        "nearbyLocalRoadCount85m": 7,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 2,
+          "nearbyLocalRoadCount85m": 7
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-5b6b1a9b3b52a9eb",
+        "roadId": "osm-road-jn-06a7c10fd602ce2a",
+        "name": "未命名住宅道路段·d602ce2a",
+        "highway": "residential",
+        "lengthM": 168.12,
+        "score": 524,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 0,
+        "nearbyLocalRoadCount85m": 9,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 0,
+          "nearbyLocalRoadCount85m": 9
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-6fc9e934e857ea7f",
+        "roadId": "osm-road-jn-176af488a321ae2b",
+        "name": "未命名住宅道路段·a321ae2b",
+        "highway": "residential",
+        "lengthM": 121.61,
+        "score": 524,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 0,
+        "nearbyLocalRoadCount85m": 8,
+        "placement": {
+          "fraction": 0.66,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 0,
+          "nearbyLocalRoadCount85m": 8
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-0dec230688dd5453",
+        "roadId": "osm-road-jn-4216e5b6350934cb",
+        "name": "未命名生活街道段·350934cb",
+        "highway": "living_street",
+        "lengthM": 678.95,
+        "score": 612,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 0,
+        "nearbyLocalRoadCount85m": 4,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 0,
+          "nearbyLocalRoadCount85m": 4
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-0057091cfe50c984",
+        "roadId": "osm-road-jn-17f269299e0b6dc0",
+        "name": "未命名生活街道段·9e0b6dc0",
+        "highway": "living_street",
+        "lengthM": 124.87,
+        "score": 609,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 0,
+        "nearbyLocalRoadCount85m": 3,
+        "placement": {
+          "fraction": 0.34,
+          "side": 1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 0,
+          "nearbyLocalRoadCount85m": 3
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-a8166ca272462c10",
+        "roadId": "osm-road-jn-214635fac2ef4c24",
+        "name": "未命名生活街道段·c2ef4c24",
+        "highway": "living_street",
+        "lengthM": 910.51,
+        "score": 609,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 0,
+        "nearbyLocalRoadCount85m": 3,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 0,
+          "nearbyLocalRoadCount85m": 3
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-c8689dd343bdc0e4",
+        "roadId": "osm-road-jn-0281bda39dd7483b",
+        "name": "乐园路",
+        "highway": "residential",
+        "lengthM": 335.87,
+        "score": 548,
+        "existingNearRoadFootprints": 1,
+        "placedInferred": 4,
+        "nearbyFootprintCount120m": 2,
+        "nearbyLocalRoadCount85m": 9,
+        "placement": {
+          "fraction": 0.66,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 2,
+          "nearbyLocalRoadCount85m": 9
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-d2884c18050f6351",
+        "roadId": "osm-road-jn-6131fe830bb9aa21",
+        "name": "未命名住宅道路段·0bb9aa21",
+        "highway": "residential",
+        "lengthM": 179.85,
+        "score": 535,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 2,
+        "nearbyLocalRoadCount85m": 5,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 2,
+          "nearbyLocalRoadCount85m": 5
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-87b2c24cdd004026",
+        "roadId": "osm-road-jn-e0dad2db86cacc8d",
+        "name": "未命名住宅道路段·86cacc8d",
+        "highway": "residential",
+        "lengthM": 226.35,
+        "score": 535,
+        "existingNearRoadFootprints": 1,
+        "placedInferred": 0,
+        "status": "placement rejected by land/road/park/water/building/tree/boundary collision screen",
+        "nearbyFootprintCount120m": 2,
+        "nearbyLocalRoadCount85m": 5
+      },
+      {
+        "corridorId": "jn-r2-road-2a485e10539f6ad6",
+        "roadId": "osm-road-jn-a135f76b77a1ecc5",
+        "name": "未命名住宅道路段·77a1ecc5",
+        "highway": "residential",
+        "lengthM": 298.72,
+        "score": 532,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 2,
+        "nearbyLocalRoadCount85m": 4,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": true,
+          "nearbyFootprintCount120m": 2,
+          "nearbyLocalRoadCount85m": 4
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-cea606f4eeb5ec1f",
+        "roadId": "osm-road-jn-1f7a8f3adbba0d09",
+        "name": "未命名住宅道路段·dbba0d09",
+        "highway": "residential",
+        "lengthM": 287.97,
+        "score": 515,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 0,
+        "nearbyLocalRoadCount85m": 5,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 0,
+          "nearbyLocalRoadCount85m": 5
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-773b3125f0b75b2e",
+        "roadId": "osm-road-jn-29e5697163b83a33",
+        "name": "未命名住宅道路段·63b83a33",
+        "highway": "residential",
+        "lengthM": 428.99,
+        "score": 515,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 0,
+        "nearbyLocalRoadCount85m": 5,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 0,
+          "nearbyLocalRoadCount85m": 5
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-b9298c8835ff2b73",
+        "roadId": "osm-road-jn-875cc3fdc5590f88",
+        "name": "未命名住宅道路段·c5590f88",
+        "highway": "residential",
+        "lengthM": 336.18,
+        "score": 512,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 0,
+        "nearbyLocalRoadCount85m": 4,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 0,
+          "nearbyLocalRoadCount85m": 4
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-aac539098233a4fd",
+        "roadId": "osm-road-jn-b1f6282460679b66",
+        "name": "未命名住宅道路段·60679b66",
+        "highway": "residential",
+        "lengthM": 160.07,
+        "score": 592,
+        "existingNearRoadFootprints": 1,
+        "placedInferred": 4,
+        "nearbyFootprintCount120m": 8,
+        "nearbyLocalRoadCount85m": 4,
+        "placement": {
+          "fraction": 0.5,
+          "side": -1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 8,
+          "nearbyLocalRoadCount85m": 4
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-44d8057ae79ec280",
+        "roadId": "osm-road-jn-39265b6703c63f5c",
+        "name": "未命名住宅道路段·03c63f5c",
+        "highway": "residential",
+        "lengthM": 169.28,
+        "score": 591,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 7,
+        "nearbyLocalRoadCount85m": 7,
+        "placement": {
+          "fraction": 0.5,
+          "side": 1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 7,
+          "nearbyLocalRoadCount85m": 7
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      },
+      {
+        "corridorId": "jn-r2-road-6b8aa182acc034e2",
+        "roadId": "osm-road-jn-8701f28a8c25884c",
+        "name": "未命名住宅道路段·8c25884c",
+        "highway": "residential",
+        "lengthM": 209.62,
+        "score": 588,
+        "existingNearRoadFootprints": 0,
+        "placedInferred": 5,
+        "nearbyFootprintCount120m": 7,
+        "nearbyLocalRoadCount85m": 6,
+        "placement": {
+          "fraction": 0.5,
+          "side": 1,
+          "industrialContext": false,
+          "nearbyFootprintCount120m": 7,
+          "nearbyLocalRoadCount85m": 6
+        },
+        "totalNearRoadModels": 5,
+        "status": "qualifies"
+      }
+    ]
+  },
+  "boundaryFootprintExclusions": [
+    {
+      "buildingId": "osm-way-1155998829-p01-jn",
+      "town": "灵源街道",
+      "source": "OpenStreetMap way/1155998829",
+      "center": [
+        -6818.86,
+        18011.51
+      ],
+      "footprintRing": [
+        [
+          -6839.29,
+          17964.65
+        ],
+        [
+          -6835.27,
+          17972.52
+        ],
+        [
+          -6831.85,
+          17980.81
+        ],
+        [
+          -6829.47,
+          17990.02
+        ],
+        [
+          -6827.92,
+          17998.3
+        ],
+        [
+          -6827.57,
+          18005.33
+        ],
+        [
+          -6827.63,
+          18010.66
+        ],
+        [
+          -6828.44,
+          18021.49
+        ],
+        [
+          -6829.57,
+          18030.84
+        ],
+        [
+          -6831.31,
+          18040.26
+        ],
+        [
+          -6834.5,
+          18050.72
+        ],
+        [
+          -6836.93,
+          18057.89
+        ],
+        [
+          -6825.41,
+          18069.4
+        ],
+        [
+          -6817.81,
+          18062.9
+        ],
+        [
+          -6809.74,
+          18051.71
+        ],
+        [
+          -6804.28,
+          18041.14
+        ],
+        [
+          -6801.24,
+          18028.33
+        ],
+        [
+          -6799.57,
+          18015.21
+        ],
+        [
+          -6799.71,
+          18008.07
+        ],
+        [
+          -6800.06,
+          18001.96
+        ],
+        [
+          -6803.28,
+          17990.08
+        ],
+        [
+          -6808.79,
+          17978.41
+        ],
+        [
+          -6814.92,
+          17967.16
+        ],
+        [
+          -6820.99,
+          17960.38
+        ],
+        [
+          -6827.9,
+          17954.01
+        ],
+        [
+          -6839.29,
+          17964.65
+        ]
+      ],
+      "overlapAreaM2": 366.9,
+      "footprintAreaM2": 2704.59,
+      "overlapRatio": 0.1357,
+      "reason": "centroid lies outside the town boundary and less than half of the footprint is inside; retain in geo source, do not move into JN"
+    }
+  ],
+  "shortRoadReview": {
+    "count7To10m": 34,
+    "rows7To10m": [
+      {
+        "town": "青阳街道",
+        "roadId": "osm-road-jn-08923f12c82d760b",
+        "name": "",
+        "lengthM": 10.31,
+        "nearestLongRoadId": "osm-road-jn-19d27aad55aacf7e",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "青阳街道",
+        "roadId": "osm-road-jn-23d402b0c2cbc376",
+        "name": "",
+        "lengthM": 9.31,
+        "nearestLongRoadId": "osm-road-jn-9aca674e244a607f",
+        "endpointOrLineGapM": 21.63,
+        "includedInNetworkSegments": false
+      },
+      {
+        "town": "青阳街道",
+        "roadId": "osm-road-jn-782a50180c70c1ef",
+        "name": "",
+        "lengthM": 8.7,
+        "nearestLongRoadId": "osm-road-jn-7bb1798966093386",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "青阳街道",
+        "roadId": "osm-road-jn-8dd55caf33de9494",
+        "name": "",
+        "lengthM": 9.83,
+        "nearestLongRoadId": "osm-road-jn-20c67a0db62283f3",
+        "endpointOrLineGapM": 36.81,
+        "includedInNetworkSegments": false
+      },
+      {
+        "town": "青阳街道",
+        "roadId": "osm-road-jn-aa5a4a332917dee9",
+        "name": "世纪大道",
+        "lengthM": 10.22,
+        "nearestLongRoadId": "osm-road-jn-0c1ac383f8333644",
+        "endpointOrLineGapM": 27.67,
+        "includedInNetworkSegments": false
+      },
+      {
+        "town": "青阳街道",
+        "roadId": "osm-road-jn-e420638a0641e6cb",
+        "name": "",
+        "lengthM": 10.05,
+        "nearestLongRoadId": "osm-road-jn-7bb1798966093386",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "西园街道",
+        "roadId": "osm-road-jn-780b9b03d9e71db5",
+        "name": "",
+        "lengthM": 9.66,
+        "nearestLongRoadId": "osm-road-jn-357ef8a28452262c",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "罗山街道",
+        "roadId": "osm-road-jn-72ceda1837faba37",
+        "name": "",
+        "lengthM": 8.11,
+        "nearestLongRoadId": "osm-road-jn-623d7c0888b35f10",
+        "endpointOrLineGapM": 10.38,
+        "includedInNetworkSegments": false
+      },
+      {
+        "town": "罗山街道",
+        "roadId": "osm-road-jn-7cdacbc2510792b9",
+        "name": "",
+        "lengthM": 9.85,
+        "nearestLongRoadId": "osm-road-jn-0aa1646c52fddf51",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "新塘街道",
+        "roadId": "osm-road-jn-0593907a78d04068",
+        "name": "",
+        "lengthM": 7.38,
+        "nearestLongRoadId": "osm-road-jn-254328ebe974839e",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "新塘街道",
+        "roadId": "osm-road-jn-09c12abf87f34d32",
+        "name": "",
+        "lengthM": 7.55,
+        "nearestLongRoadId": "osm-road-jn-4669813dba29a76e",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "新塘街道",
+        "roadId": "osm-road-jn-12af754617539761",
+        "name": "",
+        "lengthM": 7.33,
+        "nearestLongRoadId": "osm-road-jn-3344842f514a3624",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "新塘街道",
+        "roadId": "osm-road-jn-2d5b8b37079aa58d",
+        "name": "",
+        "lengthM": 10.16,
+        "nearestLongRoadId": "osm-road-jn-66339bc4a6e251e1",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "新塘街道",
+        "roadId": "osm-road-jn-47911c01422f690e",
+        "name": "",
+        "lengthM": 7.21,
+        "nearestLongRoadId": "osm-road-jn-4af2e97ff6fc6f28",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "新塘街道",
+        "roadId": "osm-road-jn-4cd9472f6233bcfe",
+        "name": "",
+        "lengthM": 7.31,
+        "nearestLongRoadId": "osm-road-jn-06a7c10fd602ce2a",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "新塘街道",
+        "roadId": "osm-road-jn-652e362a3a9a278b",
+        "name": "",
+        "lengthM": 10.38,
+        "nearestLongRoadId": "osm-road-jn-7e25ff89ebd2a23a",
+        "endpointOrLineGapM": 8.11,
+        "includedInNetworkSegments": false
+      },
+      {
+        "town": "新塘街道",
+        "roadId": "osm-road-jn-7c4f0a28f0ccacc7",
+        "name": "",
+        "lengthM": 8.16,
+        "nearestLongRoadId": "osm-road-jn-2e0769b5c64603de",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "新塘街道",
+        "roadId": "osm-road-jn-aaecb6ebdfd5b048",
+        "name": "",
+        "lengthM": 7.31,
+        "nearestLongRoadId": "osm-road-jn-2e0769b5c64603de",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "新塘街道",
+        "roadId": "osm-road-jn-c76de222ebb1d3fe",
+        "name": "",
+        "lengthM": 8.36,
+        "nearestLongRoadId": "osm-road-jn-06a7c10fd602ce2a",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "新塘街道",
+        "roadId": "osm-road-jn-c88e316ff5f6f37e",
+        "name": "",
+        "lengthM": 8.3,
+        "nearestLongRoadId": "osm-road-jn-254328ebe974839e",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "新塘街道",
+        "roadId": "osm-road-jn-cc6c21ed04445f8e",
+        "name": "",
+        "lengthM": 9.21,
+        "nearestLongRoadId": "osm-road-jn-4669813dba29a76e",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "新塘街道",
+        "roadId": "osm-road-jn-d2dbbcc96557fc26",
+        "name": "",
+        "lengthM": 8.06,
+        "nearestLongRoadId": "osm-road-jn-254328ebe974839e",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "灵源街道",
+        "roadId": "osm-road-jn-8078216b09a6aff1",
+        "name": "",
+        "lengthM": 9.2,
+        "nearestLongRoadId": "osm-road-jn-fa39a5715fc14d62",
+        "endpointOrLineGapM": 216.59,
+        "includedInNetworkSegments": false
+      },
+      {
+        "town": "灵源街道",
+        "roadId": "osm-road-jn-cc57f15ca1c3bbc2",
+        "name": "",
+        "lengthM": 7.05,
+        "nearestLongRoadId": "osm-road-jn-c41f007e0ad9e6f3",
+        "endpointOrLineGapM": 153.35,
+        "includedInNetworkSegments": false
+      },
+      {
+        "town": "池店镇",
+        "roadId": "osm-road-jn-0043d5685a5b0218",
+        "name": "",
+        "lengthM": 7.13,
+        "nearestLongRoadId": "osm-road-jn-8e1fe0b3eabd6503",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "池店镇",
+        "roadId": "osm-road-jn-32ba2adea5f3f8a4",
+        "name": "",
+        "lengthM": 8.77,
+        "nearestLongRoadId": "osm-road-jn-72bb934e2f6973b1",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "池店镇",
+        "roadId": "osm-road-jn-5b93f2de70995656",
+        "name": "",
+        "lengthM": 7.63,
+        "nearestLongRoadId": "osm-road-jn-890ddf27c89078b9",
+        "endpointOrLineGapM": 25.56,
+        "includedInNetworkSegments": false
+      },
+      {
+        "town": "池店镇",
+        "roadId": "osm-road-jn-8371becad2bc07a6",
+        "name": "",
+        "lengthM": 7.81,
+        "nearestLongRoadId": "osm-road-jn-2147a8976b77d32f",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "池店镇",
+        "roadId": "osm-road-jn-a551f853c5a80d5e",
+        "name": "",
+        "lengthM": 9.48,
+        "nearestLongRoadId": "osm-road-jn-8e1fe0b3eabd6503",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "池店镇",
+        "roadId": "osm-road-jn-c21dc35490aa1142",
+        "name": "",
+        "lengthM": 7.09,
+        "nearestLongRoadId": "osm-road-jn-58730190f5b4e046",
+        "endpointOrLineGapM": 1.86,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "池店镇",
+        "roadId": "osm-road-jn-c6ce76d6d25b0f48",
+        "name": "",
+        "lengthM": 10.08,
+        "nearestLongRoadId": "osm-road-jn-5d7e3f9e93c2fc60",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "池店镇",
+        "roadId": "osm-road-jn-e9a9a4c3ab29feb8",
+        "name": "崇宏街",
+        "lengthM": 10.42,
+        "nearestLongRoadId": "osm-road-jn-8e1fe0b3eabd6503",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "紫帽镇",
+        "roadId": "osm-road-jn-1aca0a0ceeb1d3fa",
+        "name": "",
+        "lengthM": 9.19,
+        "nearestLongRoadId": "osm-road-jn-8701f28a8c25884c",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      },
+      {
+        "town": "紫帽镇",
+        "roadId": "osm-road-jn-5f4799a29b394472",
+        "name": "",
+        "lengthM": 8.41,
+        "nearestLongRoadId": "osm-road-jn-a661b52f859cc9dd",
+        "endpointOrLineGapM": 0.0,
+        "includedInNetworkSegments": true
+      }
+    ],
+    "connectedRowsIncludedAsNetworkSegments": 26,
+    "unattachedRows": 8
+  },
+  "worldAuditSourceRequirement": "The global world audit may warn when a corridor or building has no timecoded source. Shared JN frames were inspected for exact geographic matches. No sourceIds are attached to inferred streetfronts because none of the available observations locates those individual models.",
+  "errors": []
+}

@@ -1,0 +1,141 @@
+{
+  "scope": [
+    "新塘街道",
+    "池店镇",
+    "灵源街道",
+    "紫帽镇",
+    "罗山街道",
+    "西园街道",
+    "西滨镇",
+    "青阳街道"
+  ],
+  "sourceFile": "v0.4/expansion/broadcast/evidence.json",
+  "reviewedEvidenceIds": [
+    "jn-qingyang-20250412-0140",
+    "jn-qingyang-20250412-0150",
+    "jn-lingyuan-20250906-0200",
+    "jn-lingyuan-20250906-0220",
+    "jn-lingyuan-20250906-0240",
+    "jn-xintang-20260207-0100",
+    "jn-chidian-20241229-0040",
+    "jn-xiyuan-20260801-0040",
+    "jn-zimao-20240705-0080",
+    "jn-xibin-20261013-0040",
+    "jn-luoshan-20261125-0100"
+  ],
+  "approvedEntityLinks": [],
+  "corridorLinkCount": 0,
+  "buildingLinkCount": 0,
+  "unmatched": [
+    {
+      "evidenceId": "jn-qingyang-20250412-0140",
+      "town": "青阳街道",
+      "scope": "riverbank",
+      "corridorIds": [],
+      "buildingIds": [],
+      "decision": "not linked to corridors.json",
+      "reason": "河岸与栏杆/树荫可见，但报道点位含多条河道，帧内没有独立地名。"
+    },
+    {
+      "evidenceId": "jn-qingyang-20250412-0150",
+      "town": "青阳街道",
+      "scope": "watershed-sign",
+      "corridorIds": [],
+      "buildingIds": [],
+      "decision": "not linked to corridors.json",
+      "reason": "牌名可确认普照溪流域，帧没有可核验的具体河段、牌位坐标或可对应的道路建筑。"
+    },
+    {
+      "evidenceId": "jn-lingyuan-20250906-0200",
+      "town": "灵源街道",
+      "scope": "traditional-roof-area",
+      "corridorIds": [],
+      "buildingIds": [],
+      "decision": "not linked to corridors.json",
+      "reason": "村名和单栋均未确认，不能连到灵水古街或其它具体建筑。"
+    },
+    {
+      "evidenceId": "jn-lingyuan-20250906-0220",
+      "town": "灵源街道",
+      "scope": "village-wall-feature",
+      "corridorIds": [],
+      "buildingIds": [],
+      "decision": "not linked to corridors.json",
+      "reason": "画面只有展示墙及远处楼房，村名、道路、建筑号均未确认。"
+    },
+    {
+      "evidenceId": "jn-lingyuan-20250906-0240",
+      "town": "灵源街道",
+      "scope": "aerial-area",
+      "corridorIds": [],
+      "buildingIds": [],
+      "decision": "not linked to corridors.json",
+      "reason": "字幕能确认社区，航拍道路和建筑位置仍未核实。"
+    },
+    {
+      "evidenceId": "jn-xintang-20260207-0100",
+      "town": "新塘街道",
+      "scope": "industrial-park-style",
+      "corridorIds": [],
+      "buildingIds": [],
+      "decision": "not linked to corridors.json",
+      "reason": "画面为园区级航拍且未见园区名牌，不能确定具体地块或单栋。"
+    },
+    {
+      "evidenceId": "jn-chidian-20241229-0040",
+      "town": "池店镇",
+      "scope": "market-interior",
+      "corridorIds": [],
+      "buildingIds": [],
+      "decision": "not linked to corridors.json",
+      "reason": "片段对应具名市场且可见室内摊位，不提供外立面、楼层或建筑轮廓。"
+    },
+    {
+      "evidenceId": "jn-xiyuan-20260801-0040",
+      "town": "西园街道",
+      "scope": "fire-training-module",
+      "corridorIds": [],
+      "buildingIds": [],
+      "decision": "not linked to corridors.json",
+      "reason": "仅训练舱门局部，不代表普通街屋或基地外立面，尚无可定位的 footprint。"
+    },
+    {
+      "evidenceId": "jn-zimao-20240705-0080",
+      "town": "紫帽镇",
+      "scope": "micropark",
+      "corridorIds": [],
+      "buildingIds": [],
+      "decision": "not linked to corridors.json",
+      "reason": "报道和字幕指向公园，帧不显示建筑外立面或精确公园范围。"
+    },
+    {
+      "evidenceId": "jn-xibin-20261013-0040",
+      "town": "西滨镇",
+      "scope": "market-interior",
+      "corridorIds": [],
+      "buildingIds": [],
+      "decision": "not linked to corridors.json",
+      "reason": "片段对应具名市场内部，未拍外立面，不能确定其楼栋轮廓。"
+    },
+    {
+      "evidenceId": "jn-luoshan-20261125-0100",
+      "town": "罗山街道",
+      "scope": "neighborhood-facade-style",
+      "corridorIds": [],
+      "buildingIds": [],
+      "decision": "not linked to corridors.json",
+      "reason": "官方报道定位到小区，楼栋号与拍摄坐标均缺失，不落到任何一栋。"
+    }
+  ],
+  "rule": "A sourceId is added only when its timecoded frame can be assigned to that exact road segment or individual footprint. Named-neighborhood, aerial-area, interior-only and facility-feature frames remain site observations.",
+  "sourceIdCounts": {
+    "corridors": 1145,
+    "buildings": 264,
+    "nonemptyCorridorSourceIds": 0,
+    "nonemptyBuildingSourceIds": 0,
+    "unresolvedReferences": 0,
+    "emptySourceIdRows": 1409,
+    "inferredBuildings": 114,
+    "footprintBuildings": 150
+  }
+}

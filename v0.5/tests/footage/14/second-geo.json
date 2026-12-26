@@ -1,0 +1,155 @@
+[
+ {
+  "group": 14,
+  "district": "晋江市",
+  "town": "磁灶镇",
+  "street": "js-r2-b5c14bca1d4bde",
+  "road": "未命名道路段 1d4bde",
+  "id": "js-r2-b-6ef898ef485213ab",
+  "geo": "osm-way-974394811-p01-js",
+  "x": -8159.29,
+  "z": 7814.74,
+  "seen": "实见路面局部",
+  "frames": "g15-k207-312 g15-k207-314 g15-k207-318",
+  "ring": [
+   [
+    -8186.87,
+    7816.11
+   ],
+   [
+    -8184.28,
+    7826.45
+   ],
+   [
+    -8131.72,
+    7813.37
+   ],
+   [
+    -8134.31,
+    7803.04
+   ]
+  ],
+  "viewOrigin": [
+   -7942.52,
+   7030.48
+  ],
+  "deltaXZ": [
+   -216.77,
+   784.26
+  ],
+  "distanceToOpening": 813.67,
+  "station": 833.64,
+  "projection": [
+   -8093.39,
+   7803.21
+  ],
+  "offset": 66.9,
+  "closestWallToStreet": 39.51,
+  "bearingFromOpening": 195.5,
+  "bankFromCenter": 92.53,
+  "bankFromRing": 65.49,
+  "bridge": 118.57
+ },
+ {
+  "group": 14,
+  "district": "晋江市",
+  "town": "磁灶镇",
+  "street": "js-r2-b5c14bca1d4bde",
+  "road": "未命名道路段 1d4bde",
+  "id": "js-r2-b-b507556a7c9d71ed",
+  "geo": "osm-way-974394804-p01-js",
+  "x": -8013.81,
+  "z": 7140.44,
+  "seen": "实见路面局部",
+  "frames": "g15-k207-312 g15-k207-314 g15-k207-318",
+  "ring": [
+   [
+    -8027.39,
+    7127.77
+   ],
+   [
+    -8021.84,
+    7157.16
+   ],
+   [
+    -8000.23,
+    7153.12
+   ],
+   [
+    -8005.78,
+    7123.73
+   ]
+  ],
+  "viewOrigin": [
+   -7942.52,
+   7030.48
+  ],
+  "deltaXZ": [
+   -71.29,
+   109.96
+  ],
+  "distanceToOpening": 131.05,
+  "station": 180.55,
+  "projection": [
+   -7971.86,
+   7180.38
+  ],
+  "offset": 57.92,
+  "closestWallToStreet": 39.34,
+  "bearingFromOpening": 213.0,
+  "bankFromCenter": 181.04,
+  "bankFromRing": 162.92,
+  "bridge": 577.9
+ },
+ {
+  "group": 14,
+  "district": "晋江市",
+  "town": "磁灶镇",
+  "street": "js-r2-d900460faeb778",
+  "road": "未命名道路段 aeb778",
+  "id": "js-r2-b-c05d853c35fa5c41",
+  "geo": "osm-way-974394812-p01-js",
+  "x": -8663.3,
+  "z": 8308.91,
+  "seen": "实见路面局部",
+  "frames": "g14-village4-0116 g14-village4-0118 g14-village4-0123",
+  "ring": [
+   [
+    -8673.22,
+    8304.35
+   ],
+   [
+    -8673.02,
+    8313.88
+   ],
+   [
+    -8653.37,
+    8313.48
+   ],
+   [
+    -8653.58,
+    8303.94
+   ]
+  ],
+  "viewOrigin": [
+   -9109.19,
+   8364.33
+  ],
+  "deltaXZ": [
+   445.89,
+   -55.42
+  ],
+  "distanceToOpening": 449.32,
+  "station": 447.17,
+  "projection": [
+   -8678.39,
+   8349.9
+  ],
+  "offset": 43.68,
+  "closestWallToStreet": 35.97,
+  "bearingFromOpening": 82.9,
+  "bankFromCenter": 20.93,
+  "bankFromRing": 12.29,
+  "bridge": 820.58
+ }
+]

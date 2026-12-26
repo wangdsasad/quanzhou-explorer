@@ -1,0 +1,81 @@
+[
+  {
+    "name": "泉州西街既有场景取材",
+    "summary": "央视网正片的三个带时码预览属于既有钟楼—西街场景。它们支撑低层连续街面、红瓦屋面和钟楼/远塔关系的场景检查。该证据不属于西湖社区或其他街道，本组不复制 v0.2 几何。",
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/way/166164157",
+        "title": "泉州西街（OSM 道路）",
+        "kind": "map",
+        "time": "",
+        "note": "用于确认西街街段和计算索引点，不提供建筑立面尺寸。"
+      },
+      {
+        "url": "https://tv.cctv.com/2019/03/28/VIDEBkBNq9MFrZ1MDEHrWlL7190328.shtml",
+        "title": "《记住乡愁》 第五季 20190328 第五十八集 泉州西街——海丝起点 闽南古韵",
+        "author": "央视网",
+        "kind": "preview",
+        "time": "02:12.000",
+        "note": "正片取样预览。高视点沿街轴可见连续红瓦低层街屋、树冠与远塔。没有测街宽。"
+      },
+      {
+        "url": "https://tv.cctv.com/2019/03/28/VIDEBkBNq9MFrZ1MDEHrWlL7190328.shtml",
+        "title": "《记住乡愁》 第五季 20190328 第五十八集 泉州西街——海丝起点 闽南古韵",
+        "author": "央视网",
+        "kind": "preview",
+        "time": "02:49.000",
+        "note": "钟楼在近景，红瓦屋面和远处塔影同框。只作为地标前后关系，未推成测绘朝向。"
+      },
+      {
+        "url": "https://tv.cctv.com/2019/03/28/VIDEBkBNq9MFrZ1MDEHrWlL7190328.shtml",
+        "title": "《记住乡愁》 第五季 20190328 第五十八集 泉州西街——海丝起点 闽南古韵",
+        "author": "央视网",
+        "kind": "preview",
+        "time": "03:11.000",
+        "note": "街面视角可辨连续两层临街体量、重复竖向开口、红色与浅色墙面及店铺入口。各店地块无法辨认。"
+      }
+    ],
+    "parameters": [
+      {
+        "topic": "沿街体量与屋面关系",
+        "basisTimes": [
+          "02:12.000",
+          "02:49.000",
+          "03:11.000"
+        ],
+        "observed": "高视点可见连续低层街屋、红瓦屋面、树冠和远塔；近景可见钟楼、重复竖向開口、浅色与红色墙面及店铺入口。",
+        "confidence": "qualitative",
+        "limits": "预览分辨率低，没有可靠街宽、地块宽度、檐高或精确方位。仅给既有西街/钟楼场景的相对关系参考。"
+      }
+    ]
+  },
+  {
+    "name": "中山路既有场景取材线索",
+    "summary": "两条 Bilibili 中山路元数据线索归入既有中山路/钟楼周边场景。只有标题、作者和时长，没有已看画面或可用时码，不支持立面修订。",
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/way/1551772285",
+        "title": "中山路历史文化街区（OSM）",
+        "kind": "map",
+        "time": "",
+        "note": "用于确认历史街区范围背景，视频是否拍到具体路段未知。"
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV18T411r7cH",
+        "title": "百年泉州中山路，最爱不过这里的烟火",
+        "author": "海丝泉州文旅之声",
+        "kind": "lead",
+        "time": "",
+        "note": "media/index.json 标记 metadata_only。只有标题、作者和时长，未看画面，不据此提取街景参数。"
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1HK4y1d7bW",
+        "title": "漫步 骑行｜泉州 中山路｜春季 晴天 日落后",
+        "author": "保温摩托MuffMoto",
+        "kind": "lead",
+        "time": "",
+        "note": "media/index.json 标记 metadata_only。季节和光照为标题信息，画面与路线未核验。"
+      }
+    ]
+  }
+]

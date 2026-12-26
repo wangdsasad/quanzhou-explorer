@@ -1,0 +1,625 @@
+[
+ {
+  "id": "network:rw11-144",
+  "entryCount": 5,
+  "meters": 383.944,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-146",
+  "entryCount": 4,
+  "meters": 275.72,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-295",
+  "entryCount": 1,
+  "meters": 689.223,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-299",
+  "entryCount": 1,
+  "meters": 1661.437,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-321",
+  "entryCount": 1,
+  "meters": 561.476,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-373",
+  "entryCount": 1,
+  "meters": 646.008,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-376",
+  "entryCount": 2,
+  "meters": 244.161,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-413",
+  "entryCount": 3,
+  "meters": 1467.05,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-443",
+  "entryCount": 2,
+  "meters": 74.977,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-552",
+  "entryCount": 6,
+  "meters": 335.768,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-555",
+  "entryCount": 1,
+  "meters": 1704.51,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-556",
+  "entryCount": 1,
+  "meters": 867.83,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-567",
+  "entryCount": 1,
+  "meters": 506.798,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-568",
+  "entryCount": 1,
+  "meters": 388.253,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-569",
+  "entryCount": 11,
+  "meters": 430.068,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-570",
+  "entryCount": 1,
+  "meters": 882.665,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-571",
+  "entryCount": 1,
+  "meters": 528.579,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-573",
+  "entryCount": 3,
+  "meters": 142.894,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-576",
+  "entryCount": 1,
+  "meters": 105.306,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-586",
+  "entryCount": 1,
+  "meters": 1365.674,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-588",
+  "entryCount": 1,
+  "meters": 1076.692,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-589",
+  "entryCount": 1,
+  "meters": 853.885,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-594",
+  "entryCount": 7,
+  "meters": 2180.109,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-596",
+  "entryCount": 5,
+  "meters": 1285.167,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-600",
+  "entryCount": 1,
+  "meters": 208.8,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-610",
+  "entryCount": 1,
+  "meters": 2165.444,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-615",
+  "entryCount": 10,
+  "meters": 737.361,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-637",
+  "entryCount": 5,
+  "meters": 104.773,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-639",
+  "entryCount": 1,
+  "meters": 281.546,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-641",
+  "entryCount": 1,
+  "meters": 449.674,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-644",
+  "entryCount": 1,
+  "meters": 1025.132,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-663",
+  "entryCount": 1,
+  "meters": 657.724,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-664",
+  "entryCount": 3,
+  "meters": 112.248,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-682",
+  "entryCount": 1,
+  "meters": 2381.159,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-686",
+  "entryCount": 2,
+  "meters": 58.214,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-696",
+  "entryCount": 2,
+  "meters": 795.743,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-697",
+  "entryCount": 7,
+  "meters": 664.391,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-703",
+  "entryCount": 1,
+  "meters": 176.29,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-712",
+  "entryCount": 1,
+  "meters": 318.899,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-714",
+  "entryCount": 1,
+  "meters": 348.708,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-716",
+  "entryCount": 3,
+  "meters": 127.843,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-723",
+  "entryCount": 1,
+  "meters": 1450.413,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-724",
+  "entryCount": 1,
+  "meters": 318.513,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-726",
+  "entryCount": 1,
+  "meters": 189.816,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-730",
+  "entryCount": 1,
+  "meters": 603.508,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-681",
+  "entryCount": 22,
+  "meters": 2225.824,
+  "separated": true,
+  "traffic": [
+   {
+    "baseIndex": 9398,
+    "wayId": 219408158,
+    "highway": "trunk",
+    "name": "福昆线",
+    "access": "",
+    "roadWidth": 6.5,
+    "widthIncludingSides": 8.1,
+    "clearanceFromRampsM": 1.555
+   },
+   {
+    "baseIndex": 13489,
+    "wayId": 837702220,
+    "highway": "trunk",
+    "name": "福昆线",
+    "access": "",
+    "roadWidth": 6.5,
+    "widthIncludingSides": 8.1,
+    "clearanceFromRampsM": 1.396
+   }
+  ],
+  "otherLayerDistanceM": 1630.882,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-611",
+  "entryCount": 8,
+  "meters": 538.666,
+  "separated": true,
+  "traffic": [
+   {
+    "baseIndex": 14754,
+    "wayId": 1012484037,
+    "highway": "trunk",
+    "name": "",
+    "access": "",
+    "roadWidth": 16,
+    "widthIncludingSides": 17.6,
+    "clearanceFromRampsM": 0.596
+   },
+   {
+    "baseIndex": 9424,
+    "wayId": 219411868,
+    "highway": "trunk",
+    "name": "丹东 - 东兴",
+    "access": "",
+    "roadWidth": 16,
+    "widthIncludingSides": 17.6,
+    "clearanceFromRampsM": 10.843
+   }
+  ],
+  "otherLayerDistanceM": 12277.72,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-579",
+  "entryCount": 2,
+  "meters": 92.487,
+  "separated": true,
+  "traffic": [
+   {
+    "baseIndex": 9333,
+    "wayId": 211513754,
+    "highway": "trunk",
+    "name": "",
+    "access": "",
+    "roadWidth": 16,
+    "widthIncludingSides": 17.6,
+    "clearanceFromRampsM": 9.055
+   },
+   {
+    "baseIndex": 9453,
+    "wayId": 219501672,
+    "highway": "trunk",
+    "name": "",
+    "access": "",
+    "roadWidth": 9.8,
+    "widthIncludingSides": 11.4,
+    "clearanceFromRampsM": 0.919
+   }
+  ],
+  "otherLayerDistanceM": 1586.873,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-683",
+  "entryCount": 2,
+  "meters": 176.864,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-378",
+  "entryCount": 2,
+  "meters": 92.362,
+  "separated": true,
+  "traffic": [
+   {
+    "baseIndex": 3485,
+    "wayId": 792756645,
+    "highway": "residential",
+    "name": null,
+    "access": "private",
+    "roadWidth": 6,
+    "widthIncludingSides": 7.6,
+    "clearanceFromRampsM": 2.13
+   }
+  ],
+  "otherLayerDistanceM": 2481.319,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-666",
+  "entryCount": 1,
+  "meters": 88.147,
+  "separated": true,
+  "traffic": [
+   {
+    "baseIndex": 9830,
+    "wayId": 318539052,
+    "highway": "trunk",
+    "name": "",
+    "access": "",
+    "roadWidth": 16,
+    "widthIncludingSides": 17.6,
+    "clearanceFromRampsM": 1.92
+   },
+   {
+    "baseIndex": 9112,
+    "wayId": 151874165,
+    "highway": "trunk",
+    "name": "",
+    "access": "",
+    "roadWidth": 16,
+    "widthIncludingSides": 17.6,
+    "clearanceFromRampsM": 6.438
+   }
+  ],
+  "otherLayerDistanceM": 5412.736,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-667",
+  "entryCount": 1,
+  "meters": 66.296,
+  "separated": false,
+  "traffic": [],
+  "otherLayerDistanceM": null,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-262",
+  "entryCount": 1,
+  "meters": 179.001,
+  "separated": true,
+  "traffic": [
+   {
+    "baseIndex": 2423,
+    "wayId": 622475334,
+    "highway": "trunk",
+    "name": "环岛路",
+    "access": "",
+    "roadWidth": 16,
+    "widthIncludingSides": 17.6,
+    "clearanceFromRampsM": 2.114
+   }
+  ],
+  "otherLayerDistanceM": 7.688,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-263",
+  "entryCount": 1,
+  "meters": 405.956,
+  "separated": true,
+  "traffic": [
+   {
+    "baseIndex": 2423,
+    "wayId": 622475334,
+    "highway": "trunk",
+    "name": "环岛路",
+    "access": "",
+    "roadWidth": 16,
+    "widthIncludingSides": 17.6,
+    "clearanceFromRampsM": 1.77
+   }
+  ],
+  "otherLayerDistanceM": 7.688,
+  "otherPathsNearDeck": []
+ },
+ {
+  "id": "network:rw11-662",
+  "entryCount": 1,
+  "meters": 513.098,
+  "separated": true,
+  "traffic": [
+   {
+    "baseIndex": 11211,
+    "wayId": 471136229,
+    "highway": "trunk",
+    "name": "丹东 - 东兴",
+    "access": "",
+    "roadWidth": 16,
+    "widthIncludingSides": 17.6,
+    "clearanceFromRampsM": 2.068
+   }
+  ],
+  "otherLayerDistanceM": 11738.458,
+  "otherPathsNearDeck": []
+ }
+]

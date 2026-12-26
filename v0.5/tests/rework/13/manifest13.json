@@ -1,0 +1,29 @@
+{
+ "summary": {
+  "links": 39,
+  "failedLinks": 0,
+  "doors": 2,
+  "targets": 57,
+  "passed": 57
+ },
+ "connectionsMetres": 10613.754,
+ "localProbes": 89475,
+ "twoWayProbes": 16410811,
+ "physicalFiles": {
+  "../links13.json": "2fe5d1d801bb96a0812fa5d7295d221183b20f2c78a085a208a0d7d3f6afe68f",
+  "../layers13.json": "2b6b95a598b145897c0dfed91c8fb096eb2dc1d3638c229948fefee9dfb10998",
+  "../doors13.json": "e924ea22b28c97a20758cab90f56ab32523301be1e67373f892bffadfb6409ec",
+  "../../../src/roadRouterLinks.json": "28600005d88eea5aa85ccdf85e18aeba0238b7edbead1c640e58846ce897ebe0",
+  "../../../expansion/world/arcade13.json": "fcf09c48067d610eb293265720ff97c6e3941e242fe960c2750a95f1b872b020",
+  "../../../expansion/world/layers5.json": "6d79b5a1063374d3f21ce793e9eefc34394ca8c6ad42f186b49a72dd07759ed5"
+ },
+ "sha256": {
+  "验收/主路返工/基线/remaining.json": "b6765377d52c59e22249a24a62b8568022a92b0c568a0e6f70217e5d91dfd828",
+  "tests/rework/doors13.json": "e924ea22b28c97a20758cab90f56ab32523301be1e67373f892bffadfb6409ec",
+  "tests/rework/links13.json": "2fe5d1d801bb96a0812fa5d7295d221183b20f2c78a085a208a0d7d3f6afe68f",
+  "tests/rework/layers13.json": "2b6b95a598b145897c0dfed91c8fb096eb2dc1d3638c229948fefee9dfb10998",
+  "expansion/world/arcade13.json": "fcf09c48067d610eb293265720ff97c6e3941e242fe960c2750a95f1b872b020",
+  "tests/rework/13/formal13.json": "81ef967856bbe6a60dc11a76fd97c1660c7be0e1bd6a3e26b13229ead82303e5",
+  "tests/rework/13/逐项通行.csv": "72940172e06257dd3db79d8a2fb8cc87986354e720350a1905d5290a5c5edf93"
+ }
+}

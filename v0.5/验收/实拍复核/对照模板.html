@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>网上泉州 · 立面实机对照</title>
+<style>
+*{box-sizing:border-box}html{font-family:"Microsoft Yahei","PingFang SC",sans-serif;color:#172f32;background:#f2f2ec;font-size:14px;--ink:#123c3e;--muted:#537272;--gold:#e6bd7c}body{margin:0}a{color:#14615d;text-decoration-thickness:1px;text-underline-offset:4px}button,select,input{font:inherit;color:inherit}button,select{cursor:pointer}header{display:flex;align-items:center;justify-content:space-between;padding:16px 3%;background:#133c3f;color:#f7f4ea;gap:20px}header strong{font-size:17px;font-weight:600;display:flex;align-items:center;gap:14px}header b{font:24px serif;display:inline-block;padding:5px 6px;color:#fff;background:#a43c26;border-radius:4px;box-shadow:inset 0 0 0 1px #ffd5ad}header small{color:#cee4dc}header nav{display:flex;gap:20px;align-items:center}header a{color:#f5d9a2;font-size:13px;text-decoration:none}main{display:grid;grid-template-columns:minmax(252px,20vw) 1fr;gap:2.4vw;padding:24px 3% 40px;margin:auto;max-width:1920px}aside{height:calc(100vh - 122px);position:sticky;top:20px;display:flex;flex-direction:column}aside>div{display:grid;grid-template-columns:110px 1fr;gap:6px}input,select,button{border:1px solid #ccd7ce;border-radius:7px;background:#fffefa;padding:10px 11px;min-width:0}aside>small{margin:14px 2px;display:block;color:var(--muted);font-weight:600}#list{overflow-y:auto;padding-right:4px;scrollbar-width:thin;scrollbar-color:#b7cbc2 transparent}#list button{text-align:left;display:block;width:100%;margin-bottom:4px;border-color:transparent;background:transparent;line-height:1.55}#list button:hover{background:#e1e9e0}#list button[aria-current=true]{background:#123f40;color:white}#list button small{display:block;font-size:12px;opacity:.76}#list button[aria-current=true] small{color:#f9dba5}section{min-width:0}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}#place{color:#537272;letter-spacing:.7px}h1{font-family:SimSun,"Songti SC",serif;font-size:clamp(24px,2.2vw,36px);margin:7px 0 9px}.actions{display:flex;gap:6px;align-items:center}.actions a{background:#a33c26;color:#fff;border-radius:7px;text-decoration:none;padding:10px 14px;font-weight:600}.actions button{font-size:18px;padding:8px 13px}button:hover,.actions a:hover{filter:brightness(.92)}.panes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 6px}figure{margin:0;position:relative;overflow:hidden;border-radius:8px;background:#183438}figure img{width:100%;display:block;aspect-ratio:1.6;object-fit:contain}figcaption{position:absolute;bottom:10px;left:12px;padding:5px 9px;color:#f6f8ef;border:1px solid #fff4;background:#103635e6;border-radius:5px;font-size:12px}figure:last-child figcaption{background:#8b311ef2}#caption{display:flex;gap:12px;color:#57706d;font-size:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}article{margin-top:18px;border-top:1px solid #cbd3ca;padding-top:14px;line-height:1.7}article>p{margin:4px 0 10px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:28px}h2{font-size:16px;margin:3px 0 10px}ol{padding-left:20px;color:#405d59}li{margin-bottom:5px}details{border-top:1px solid #d6dfd4;padding:9px 0}summary{cursor:pointer}summary small,article small{color:#5e706c}details p{margin:7px 0 0;font-size:13px;color:#496460}#fields strong{margin-left:12px;overflow-wrap:anywhere}#fields small{margin-left:10px}i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:5px;vertical-align:-1px;box-shadow:0 0 0 1px #0002}footer{font-size:12px;color:#537272;line-height:1.8;margin-top:22px;padding-top:12px;border-top:1px solid #cbd3ca}#loc{overflow-wrap:anywhere}#frames a{font-weight:600}#frames small{display:block}#empty{padding:20px 12px;background:#e8e9df}#list:empty+#empty{display:block}[hidden]{display:none!important}#empty{display:none}#none{margin:2em}
+@media(max-width:900px){main{display:block;padding-top:14px}aside{position:static;max-height:205px;margin-bottom:20px}aside>small{margin:6px 2px}#list{display:flex;overflow-x:auto;scroll-snap-type:x proximity;flex:none}#list button{scroll-snap-align:start;flex:0 0 202px;margin-right:3px;font-size:13px}header small,header nav a:nth-child(2){display:none}header nav{gap:10px}header strong{font-size:15px;gap:9px}.facts{gap:12px}}@media(max-width:660px){.panes,.facts{grid-template-columns:1fr}header nav a:not(:first-child){display:none}.actions{width:100%}.actions a{margin-left:auto}.top{gap:4px}.facts{gap:20px}h1{font-size:23px}.panes{margin-top:12px}aside>div{grid-template-columns:102px 1fr}}
+</style></head><body>
+<header><strong><b>泉</b> 立面实机对照 <small>网上泉州 · 第三步</small></strong><nav><a href="三地分镇街核算.csv">分镇街统计 ↗</a><a href="逐帧核对.csv">逐帧依据 ↗</a><a href="待取证街段.csv">待取证街段 ↗</a><a href="待取证楼体.csv">待取证楼体 ↗</a></nav></header>
+<main><aside><div><select id="district" aria-label="区县"><option value="">三地全部</option><option>丰泽区</option><option>鲤城区</option><option>晋江市</option></select><input id="query" type="search" placeholder="找名称、街道或编号" aria-label="搜索"></div><small id="counter"></small><nav id="list"></nav><p id="empty">没有匹配项，换个关键词试试。</p></aside>
+<section id="detail"><div class="top"><div><span id="place"></span><h1 id="name"></h1></div><div class="actions"><button id="prev" aria-label="上一项">←</button><button id="next" aria-label="下一项">→</button><a target="_blank" rel="noopener" id="goto">在游戏里查看 ↗</a></div></div>
+<div class="panes"><figure><a target="_blank" id="before"><img alt="旧版实机截图"></a><figcaption>修改前</figcaption></figure><figure><a target="_blank" id="after"><img alt="本批离线实机截图"></a><figcaption>本批实机</figcaption></figure></div>
+<div id="caption"><span id="camera"></span><a id="view" target="_blank">查看游戏内「看立面」截图 ↗</a></div>
+<article><p id="note"></p><small id="loc"></small></article><div class="facts"><article><h2 id="count"></h2><div id="fields"></div></article><article><h2>影像与定位</h2><ol id="anchors"></ol><div id="frames"></div></article></div>
+<footer id="readme"></footer></section><p id="none" hidden>没有符合当前条件的对象。</p></main>
+<script>
+const data=/*DATA*/,all=data.rows,$=id=>document.getElementById(id),esc=t=>String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let visible=all,index=0
+const count=(r)=>r.fields.filter(k=>k[5]).length
+function show(n){
+ if(!visible.length)return
+ index=(n+visible.length)%visible.length
+ const r=visible[index],links=[...$('list').children]
+ links.forEach((b,j)=>b.setAttribute('aria-current',index===j))
+ const item=links[index],bar=$('list')
+ if(item.offsetTop<bar.scrollTop||item.offsetTop+item.offsetHeight>bar.scrollTop+bar.clientHeight)bar.scrollTop=item.offsetTop-bar.offsetTop-7
+ if(bar.scrollWidth>bar.clientWidth)bar.scrollLeft=item.offsetLeft-bar.offsetLeft
+ $('place').textContent=r.district+' / '+r.town+' / '+r.kind
+ $('name').textContent=r.name
+ $('goto').href='../../../../网上泉州·百镇漫游.html#footage='+encodeURIComponent(r.id)
+ for(const [key,value] of [['before',r.old],['after',r.now]]){$(key).href=value;$(key).firstElementChild.src=value}
+ $('camera').textContent='同一取景点 · X '+r.cam[0]+' / Y '+r.cam[1]+' / Z '+r.cam[2]+' m　点击图片查看原图'
+ $('view').href=r.button
+ $('loc').textContent='模型 '+r.id+'　·　所属街段 '+r.road+'　'+r.street
+ $('note').textContent=r.note
+ $('count').textContent='已绘制参数　'+count(r)+' / '+r.fields.length
+ $('fields').innerHTML=r.fields.map(([key,v,source,desc,times,applied])=>'<details><summary>'+esc(key)+'<strong>'+(/^#[0-9A-Fa-f]{6}$/.test(v)?'<i style="background:'+v+'"></i>':'')+esc(v)+'</strong><small>'+esc(source)+(applied?'':' · 未应用')+'</small></summary><p>'+esc(times)+'　'+esc(desc)+'</p></details>').join('')
+ $('anchors').innerHTML=r.anchors.map(t=>'<li>'+esc(t)+'</li>').join('')
+ $('frames').innerHTML=r.frames.map(f=>{const url=new URL(f.url);if(/bilibili\.com$|youtube\.com$/.test(url.hostname))url.searchParams.set('t',Math.floor(f.time.split(':').reduce((n,s)=>n*60+Number(s),0)));return '<details><summary>'+esc(f.time)+'　'+esc(f.platform)+' <small>'+esc(f.date)+'</small></summary><a href="'+esc(url.href)+'" rel="noopener noreferrer" target="_blank">'+esc(f.title)+' ↗</a><p>'+esc(f.note)+'</p></details>'}).join('')
+ $('readme').textContent='两张图片均采自本机离线游戏。单条记录可能只覆盖门楼、檐口或某一段立面，同一建筑可有多个局部。颜色、比例、遮挡部分和未核实的几何尺寸仍有估算。地图卡片中点「看立面」进入上帝飞行，M 返回卡片，V 退出。原片链接需要联网，部分播放器请手动定位时码。'
+}
+function filter(){
+ const q=$('query').value.trim().toLowerCase(),d=$('district').value
+ visible=all.filter(r=>(!d||d===r.district)&&[r.name,r.road,r.id,r.town,r.district,r.street,r.note].join(' ').toLowerCase().includes(q))
+ $('detail').hidden=!visible.length;$('none').hidden=!!visible.length
+ $('counter').textContent='楼体与局部　'+visible.length+' / '+all.length+' 项'
+ $('list').innerHTML=visible.map((r,n)=>'<button data-n="'+n+'">'+esc(r.name)+'<small>'+esc(r.town)+' · '+esc(r.kind)+'</small></button>').join('')
+ show(0)
+}
+$('list').onclick=e=>{let b=e.target.closest('button');if(b)show(+b.dataset.n)}
+$('prev').onclick=()=>show(index-1);$('next').onclick=()=>show(index+1)
+$('district').onchange=filter;$('query').oninput=filter
+addEventListener('keydown',e=>{if(['INPUT','SELECT'].includes(e.target.tagName))return;if(e.key==='ArrowLeft')show(index-1);if(e.key==='ArrowRight')show(index+1)})
+filter()
+function jumpToCard(){
+ let id
+ try{id=decodeURIComponent(location.hash.slice(1))}catch{return}
+ if(!id)return
+ const idx=all.findIndex(t=>t.id===id)
+ if(idx<0)return
+ $('district').value='';$('query').value='';filter();show(idx)
+ $('list').children[idx]?.scrollIntoView({block:'nearest'})
+}
+window.addEventListener('hashchange',jumpToCard)
+jumpToCard()
+</script></body></html>

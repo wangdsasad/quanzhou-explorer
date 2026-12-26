@@ -1,0 +1,42 @@
+{
+  "streets": 1622,
+  "withModels": 478,
+  "models": 2055,
+  "osm": 123,
+  "sceneMatches": 2055,
+  "associations": 12,
+  "ourStreets": 9,
+  "roadFrames": [
+    "g13-area-28",
+    "g13-ctv-132",
+    "g13-ctv-134",
+    "g13-ctv-840",
+    "g13-farm-137",
+    "g13-farm2-15",
+    "g13-farm2-17",
+    "g13-heat-44",
+    "g13-heat-74",
+    "g13-heat-84",
+    "g13-sam-14",
+    "g13-zim-136",
+    "g13-zim3-56",
+    "g13-zim3-68"
+  ],
+  "onlyObjectAttachment": [
+    "jn-r2-road-d1c3a560306ae42a",
+    "jn-r2-road-ee542da1432c5a4a",
+    "jn-r2-road-f7fd94ac481f447d"
+  ],
+  "including15": 21,
+  "verifiedModelIds": 6,
+  "separate": [
+    "base-lot:262",
+    "base-lot:380",
+    "osm-way-1155998829-p01-jn"
+  ],
+  "fields": {
+    "estimate": 27,
+    "visible": 23
+  },
+  "sha256": "52cfcdaf9865649a05df64c319a9e2aa7be5eca1ef4664244af76c90298accf7"
+}

@@ -1,0 +1,971 @@
+{
+  "sha256": "7705b7b8b851067719bc251b6dd15814f591d917fa92f2f5808bc28466aa83f5",
+  "sources": 13,
+  "frames": 159,
+  "links": 48,
+  "seenRoad": 43,
+  "onlyBuildings": [
+    "lc-r2-osm-road-lc-8bb5bf133b6bdedd",
+    "lc-r2-osm-road-lc-d51697a96e321f93",
+    "lc-r2-osm-road-lc-2cb5c95cf1efb1bb",
+    "lc-r2-osm-road-lc-3f192653b276c5f4",
+    "lc-r2-osm-road-lc-e38e057eefd39392"
+  ],
+  "buildings": 24,
+  "hashes": [
+    {
+      "id": "g12-tm-43",
+      "path": "tests/footage/12/frames/tm-43.jpg",
+      "time": "00:00:43",
+      "sha256": "11347bd1919358a51f798c69293531d1b046ce4a0cd7cf8c8d5befcc8c0dd774"
+    },
+    {
+      "id": "g12-tm-45",
+      "path": "tests/footage/12/frames/tm-45.jpg",
+      "time": "00:00:45",
+      "sha256": "62ad3482cdb32a94efd0214cf98dba004e47da54362f9e3ceb264a193002cfe5"
+    },
+    {
+      "id": "g12-west-230",
+      "path": "tests/footage/12/frames/west-230.jpg",
+      "time": "00:03:50",
+      "sha256": "1219c9bbf21c31361228331faaec8175c799ad3c32748a46928b8b93b465cad8"
+    },
+    {
+      "id": "g12-west-201",
+      "path": "tests/footage/12/frames/west-201.jpg",
+      "time": "00:03:21",
+      "sha256": "66a680c7ed2a0fc2ce0fe3233870cd1b1fe2b92192afd79d9a5f10413bf97d2c"
+    },
+    {
+      "id": "g12-west-191",
+      "path": "tests/footage/12/frames/west-191.jpg",
+      "time": "00:03:11",
+      "sha256": "106a74451103bc1c044ae1f9f6bad78528d84faf523a8b903b56afce9d544cb8"
+    },
+    {
+      "id": "g12-west-171",
+      "path": "tests/footage/12/frames/west-171.jpg",
+      "time": "00:02:51",
+      "sha256": "dc833cd5043b9d3db66e6895bfef94e23f1e3f892d474551e03e685acfbe9dfa"
+    },
+    {
+      "id": "g12-row-229",
+      "path": "tests/footage/12/frames/row-229.jpg",
+      "time": "00:03:49",
+      "sha256": "ff2d7b14ffe41962881c94e6cd1d9d1ed96de3b0c755f4271fe60dbd46777170"
+    },
+    {
+      "id": "g12-row-131",
+      "path": "tests/footage/12/frames/row-131.jpg",
+      "time": "00:02:11",
+      "sha256": "98a503667ddc86bcc20b00e531e4ce6e61350316348186ea2ed629baca86d6d1"
+    },
+    {
+      "id": "g12-row-237",
+      "path": "tests/footage/12/frames/row-237.jpg",
+      "time": "00:03:57",
+      "sha256": "523beffd5d4b3797606dd5e2cc9778c7496c6a3c7d731efab89e6526fbccc77c"
+    },
+    {
+      "id": "g12-old-63",
+      "path": "tests/footage/12/frames/old-63.jpg",
+      "time": "00:01:03",
+      "sha256": "3153f1dcb586274a24818840ce5107d3291127dd83360d5342cc4be1640f29a2"
+    },
+    {
+      "id": "g12-old-69",
+      "path": "tests/footage/12/frames/old-69.jpg",
+      "time": "00:01:09",
+      "sha256": "ee473e6e2b58a3fc633ad56a92af1ed72a1f9f31e899644096c5eeffda58ed55"
+    },
+    {
+      "id": "g12-sq-64",
+      "path": "tests/footage/12/frames/sq-64.jpg",
+      "time": "00:01:04",
+      "sha256": "4fc8b046be1588d471ee2c0559452bf7f5304199f1625aa025cc84e299c0b096"
+    },
+    {
+      "id": "g12-sq-70",
+      "path": "tests/footage/12/frames/sq-70.jpg",
+      "time": "00:01:10",
+      "sha256": "42ec89dacb155f6bf51c3a41b5cdddbe98e3d5298ad5ded0a5c6a6d8d383215e"
+    },
+    {
+      "id": "g12-sq-71",
+      "path": "tests/footage/12/frames/sq-71.jpg",
+      "time": "00:01:11",
+      "sha256": "2787fe3b9710be089f17df70345d126960bba3aefb7613caeea70b066725f7f9"
+    },
+    {
+      "id": "g12-sq-84",
+      "path": "tests/footage/12/frames/sq-84.jpg",
+      "time": "00:01:24",
+      "sha256": "4b897b671f3774c8296ffa82a7c9205a9ad1aacbd730d39169baab885b06a844"
+    },
+    {
+      "id": "g12-row-241",
+      "path": "tests/footage/12/frames/row-241.jpg",
+      "time": "00:04:01",
+      "sha256": "71e7956e190942d9360f795f2abcfbdac8f8630cf3c121e0c8174edd30b990f9"
+    },
+    {
+      "id": "g12-west-242",
+      "path": "tests/footage/12/frames/west-242.jpg",
+      "time": "00:04:02",
+      "sha256": "6bf3532a128297b94d4bb88e524093d8fb14531fa50260b625b03b1483f668cd"
+    },
+    {
+      "id": "g12-flight-44",
+      "path": "tests/footage/12/frames/flight-44.jpg",
+      "time": "00:00:44",
+      "sha256": "41e4302ac9738a89ff57ab53a8e7c6799a20795577482c7a8edb1c7e1b933543"
+    },
+    {
+      "id": "g12-flight-45",
+      "path": "tests/footage/12/frames/flight-45.jpg",
+      "time": "00:00:45",
+      "sha256": "1b95e318b9fb2e8c35f36184d289d0f2f1b90c54680448c86571b542751cf393"
+    },
+    {
+      "id": "g12-flight-74",
+      "path": "tests/footage/12/frames/flight-74.jpg",
+      "time": "00:01:14",
+      "sha256": "9de52e97b96f9b20651efeb4211d4330952af605e6e858863433c32d9f2906d4"
+    },
+    {
+      "id": "g12-flight-77",
+      "path": "tests/footage/12/frames/flight-77.jpg",
+      "time": "00:01:17",
+      "sha256": "3ed2d9fa443b81a6cd8201af41c06bfdc69db7a280236f0181a7e6cc42a2ad6c"
+    },
+    {
+      "id": "g12-drive-70",
+      "path": "tests/footage/12/frames/drive-70.jpg",
+      "time": "00:01:10",
+      "sha256": "a7528386859d271d2cde972daac174a103a35db4763f0d62a9e1ad6bf2b9d7ac"
+    },
+    {
+      "id": "g12-drive-80",
+      "path": "tests/footage/12/frames/drive-80.jpg",
+      "time": "00:01:20",
+      "sha256": "7e78814314b7c00a919c668ebfcbb81550478fec110fd7c9128aee1e22a7d425"
+    },
+    {
+      "id": "g12-mosque-4",
+      "path": "tests/footage/12/frames/mosque-4.jpg",
+      "time": "00:00:04",
+      "sha256": "122453f6e0e194c3d1422a32b7565b3a8323f1e8bd5e27b5e3fb99c86beb9e42"
+    },
+    {
+      "id": "g12-mosque-6",
+      "path": "tests/footage/12/frames/mosque-6.jpg",
+      "time": "00:00:06",
+      "sha256": "876b6cd612c9b93eedf3cf6b79edb845568ad2c21f7a7cc4e66e37d1495a90b3"
+    },
+    {
+      "id": "g12-mosque-16",
+      "path": "tests/footage/12/frames/mosque-16.jpg",
+      "time": "00:00:16",
+      "sha256": "333200769587ba410856ba3041f5d4272ce79278993a45f01952fa327c0c0e32"
+    },
+    {
+      "id": "g12-coast-260",
+      "path": "tests/footage/12/frames/coast-260.jpg",
+      "time": "00:04:20",
+      "sha256": "0cd58513fb4b9716490c82bfbf2931e8c3e81ebc2024bd908197288af3755840"
+    },
+    {
+      "id": "g12-coast-320",
+      "path": "tests/footage/12/frames/coast-320.jpg",
+      "time": "00:05:20",
+      "sha256": "9554052415a5efdeb13607aa575a4c31fdfbd8390d3014052aa6bb4abe14504b"
+    },
+    {
+      "id": "g12-coast-380",
+      "path": "tests/footage/12/frames/coast-380.jpg",
+      "time": "00:06:20",
+      "sha256": "532ee3be6473e1bb2d656ebeb7dcd47feec6c5ac10b1fac70c84b4ae7cf97929"
+    },
+    {
+      "id": "g12-drive-40",
+      "path": "tests/footage/12/frames/drive-40.jpg",
+      "time": "00:00:40",
+      "sha256": "056077a484ca3d0a5a432e7077a038dc9c513a85dd775685f6b27fc365230c59"
+    },
+    {
+      "id": "g12-flight-37",
+      "path": "tests/footage/12/frames/flight-37.jpg",
+      "time": "00:00:37",
+      "sha256": "11fb22d5eb66d5998d3a0e0b11fd87f0e231f1d2e8ab13cba428ba1ca0690212"
+    },
+    {
+      "id": "g12-flight-41",
+      "path": "tests/footage/12/frames/flight-41.jpg",
+      "time": "00:00:41",
+      "sha256": "1367b03c8d80d85aa2c0941d47d799c5112b0c6357d21ed06492c08082aebe6b"
+    },
+    {
+      "id": "g12-city4-137",
+      "path": "tests/footage/12/frames/city4-137.jpg",
+      "time": "00:02:17",
+      "sha256": "d03ddba642cc400709113b4466cc8aada0b5a4d8415a23874e2f644a7311d952"
+    },
+    {
+      "id": "g12-city4-143",
+      "path": "tests/footage/12/frames/city4-143.jpg",
+      "time": "00:02:23",
+      "sha256": "7fec98a2e8224ea05140c61a8e2858cfc1dfb9bdad48331bc8213f3e4406672b"
+    },
+    {
+      "id": "g12-city4-156",
+      "path": "tests/footage/12/frames/city4-156.jpg",
+      "time": "00:02:36",
+      "sha256": "f64a469c0be160177a0058b78d0c076c338e96627415441a229969d6903f270e"
+    },
+    {
+      "id": "g12-city4-172",
+      "path": "tests/footage/12/frames/city4-172.jpg",
+      "time": "00:02:52",
+      "sha256": "7ab083e6dcdd908711368190eea4b74eb77791ec0ab76caef52bedf9829e3839"
+    },
+    {
+      "id": "g12-city4-193",
+      "path": "tests/footage/12/frames/city4-193.jpg",
+      "time": "00:03:13",
+      "sha256": "76dbd9012196cebebd32814d58ff27e3541913db4a80bd8c1d6c617fbb2522f3"
+    },
+    {
+      "id": "g12-city4-205",
+      "path": "tests/footage/12/frames/city4-205.jpg",
+      "time": "00:03:25",
+      "sha256": "e27cc9748292fb0bea0de8e79c009ba0404fe7c517d42f9fc01035653802c47c"
+    },
+    {
+      "id": "g12-city4-211",
+      "path": "tests/footage/12/frames/city4-211.jpg",
+      "time": "00:03:31",
+      "sha256": "6420a3c364f6112d0252ecdc026dea21da625e2ca1a6bd4a9fbdb716175a8b17"
+    },
+    {
+      "id": "g12-city4-217",
+      "path": "tests/footage/12/frames/city4-217.jpg",
+      "time": "00:03:37",
+      "sha256": "f47eb2d7794a1baccb29091aa4a57363f390992e179334992b04d540db4a6f95"
+    },
+    {
+      "id": "g12-city4-219",
+      "path": "tests/footage/12/frames/city4-219.jpg",
+      "time": "00:03:39",
+      "sha256": "4ef2e88f53e3832761c538e93df8ccd0c6059cc403b96d4d54a1baad12009764"
+    },
+    {
+      "id": "g12-city4-223",
+      "path": "tests/footage/12/frames/city4-223.jpg",
+      "time": "00:03:43",
+      "sha256": "ed7edc84f2e18d190e88306359a5ac3055d4ffbce1195c18e589e0ad4356c54d"
+    },
+    {
+      "id": "g12-line24-200",
+      "path": "tests/footage/12/frames/line24-200.jpg",
+      "time": "00:03:20",
+      "sha256": "4f865b61fca7df4c161e1d298b48ac7edd8523e645c8922b7aa5abe3a643053b"
+    },
+    {
+      "id": "g12-line24-235",
+      "path": "tests/footage/12/frames/line24-235.jpg",
+      "time": "00:03:55",
+      "sha256": "864c6bbd950fcc6a40bd245987f90b993dfed7de707e74563fd34671aeef04b6"
+    },
+    {
+      "id": "g12-line24-265",
+      "path": "tests/footage/12/frames/line24-265.jpg",
+      "time": "00:04:25",
+      "sha256": "21a1ef9a6295bba805fb992328bf9931a90179e342558437123ab9a49aa7f076"
+    },
+    {
+      "id": "g12-line24-295",
+      "path": "tests/footage/12/frames/line24-295.jpg",
+      "time": "00:04:55",
+      "sha256": "ab8b2d45842f0a98b7afb75ad4dbdfb814bcd619b9a3cbafd2478eab12b34fa4"
+    },
+    {
+      "id": "g12-line24-310",
+      "path": "tests/footage/12/frames/line24-310.jpg",
+      "time": "00:05:10",
+      "sha256": "8883fbddc16cae3d65ec6f8febc06c483f720897f65c1b0e79747cdcb9703157"
+    },
+    {
+      "id": "g12-line24-340",
+      "path": "tests/footage/12/frames/line24-340.jpg",
+      "time": "00:05:40",
+      "sha256": "ea5dc44ca30b9742ec71bcbd878a5662cd64cdd65ce1d37a059d0d202291531a"
+    },
+    {
+      "id": "g12-line24-370",
+      "path": "tests/footage/12/frames/line24-370.jpg",
+      "time": "00:06:10",
+      "sha256": "2df5867587e0d082f8e93a819a67477ce5789c77780675392eee39971889741e"
+    },
+    {
+      "id": "g12-line24-400",
+      "path": "tests/footage/12/frames/line24-400.jpg",
+      "time": "00:06:40",
+      "sha256": "5301ad02fe191ce4f2d69db955c4bf5362cdc1a8e02ff39528ba918af3955de5"
+    },
+    {
+      "id": "g12-line24-420",
+      "path": "tests/footage/12/frames/line24-420.jpg",
+      "time": "00:07:00",
+      "sha256": "73ff175676560d85a3ca4a1bda2bfa3e59eea6733e660f9ec92e4821a12abf8a"
+    },
+    {
+      "id": "g12-line24-430",
+      "path": "tests/footage/12/frames/line24-430.jpg",
+      "time": "00:07:10",
+      "sha256": "a54c84e4bb82c8e38b18070928e8eb7f4c64d20af601a23b160aff616ccad5f0"
+    },
+    {
+      "id": "g12-south24-284",
+      "path": "tests/footage/12/frames/south24-284.jpg",
+      "time": "00:04:44",
+      "sha256": "4eeeea329a06c8a50a18ad2e0cf56d430f9ffd1c4f309bce512f9d8a99185e41"
+    },
+    {
+      "id": "g12-south24-289",
+      "path": "tests/footage/12/frames/south24-289.jpg",
+      "time": "00:04:49",
+      "sha256": "d64ceee04fa8f675a7117551aed4e1e4e3b0881d93410f7e27c08c375ed35885"
+    },
+    {
+      "id": "g12-south24-292",
+      "path": "tests/footage/12/frames/south24-292.jpg",
+      "time": "00:04:52",
+      "sha256": "66500436950bea4300b61aafed79f83caae246aee17c69ae9ec95cec18d30062"
+    },
+    {
+      "id": "g12-south24-301",
+      "path": "tests/footage/12/frames/south24-301.jpg",
+      "time": "00:05:01",
+      "sha256": "173f1bf412d3319e4f8c5ddf7e7bf114233237f56c5573811aecce666030904b"
+    },
+    {
+      "id": "g12-south24-308",
+      "path": "tests/footage/12/frames/south24-308.jpg",
+      "time": "00:05:08",
+      "sha256": "469c1fc34c0653342b12a2eea30175c69e3e2a6fb6d2e503e903b97d3471c458"
+    },
+    {
+      "id": "g12-south24-360",
+      "path": "tests/footage/12/frames/south24-360.jpg",
+      "time": "00:06:00",
+      "sha256": "2cf4e7502a741230a6fc1c019833b5889b13d74dcfeec272259115a276e4b5e5"
+    },
+    {
+      "id": "g12-south24-366",
+      "path": "tests/footage/12/frames/south24-366.jpg",
+      "time": "00:06:06",
+      "sha256": "a148a60da62fef7539b10f3dd21d3f5a14a2a2ed950a7697790aed835f2ead8c"
+    },
+    {
+      "id": "g12-south24-380",
+      "path": "tests/footage/12/frames/south24-380.jpg",
+      "time": "00:06:20",
+      "sha256": "3c968f0165aa4020aaef0eb5f0d85201bda17f4c8c1fa4cb14edfd571dcb8468"
+    },
+    {
+      "id": "g12-south24-396",
+      "path": "tests/footage/12/frames/south24-396.jpg",
+      "time": "00:06:36",
+      "sha256": "83063a5e979b1713262ea36bf6b5fa888fa5a5b08f6fc99b93048e48098c4795"
+    },
+    {
+      "id": "g12-south24-408",
+      "path": "tests/footage/12/frames/south24-408.jpg",
+      "time": "00:06:48",
+      "sha256": "62210bb5de5edd1798e8f8b74f8d0ac45c8a85c77cf26182c6896e9c6998864f"
+    },
+    {
+      "id": "g12-south24-412",
+      "path": "tests/footage/12/frames/south24-412.jpg",
+      "time": "00:06:52",
+      "sha256": "0f5517c48a7cb0c926a2d47498a55d2b76516c9362898a78cab656b50c09149b"
+    },
+    {
+      "id": "g12-south24-425",
+      "path": "tests/footage/12/frames/south24-425.jpg",
+      "time": "00:07:05",
+      "sha256": "7be4c58936006ce5acac00f3ed457230252504b8b86d9c4a0f1aa4a153ea0a75"
+    },
+    {
+      "id": "g12-south24-432",
+      "path": "tests/footage/12/frames/south24-432.jpg",
+      "time": "00:07:12",
+      "sha256": "fd3728c165589527edd8eca19f59a154f394db7431c6826f9ee04ff4d157e142"
+    },
+    {
+      "id": "g12-west4-295",
+      "path": "tests/footage/12/frames/west4-295.jpg",
+      "time": "00:04:55",
+      "sha256": "9d8d629c926080398d380ddc0b87d55eea3651602c2283a21d4bd12a39d8031f"
+    },
+    {
+      "id": "g12-west4-304",
+      "path": "tests/footage/12/frames/west4-304.jpg",
+      "time": "00:05:04",
+      "sha256": "bba73f3551a26f8d66979756a174a4d14581d40e0c3a57b5d2989c43d411f181"
+    },
+    {
+      "id": "g12-west4-317",
+      "path": "tests/footage/12/frames/west4-317.jpg",
+      "time": "00:05:17",
+      "sha256": "a56d821ebe037d3a076cb2ed1b24f6f7d588e4fb3a56fbb3769964deb0bb2e05"
+    },
+    {
+      "id": "g12-west4-325",
+      "path": "tests/footage/12/frames/west4-325.jpg",
+      "time": "00:05:25",
+      "sha256": "228233b809db2dfb5e81a363efdfd7eb62256695b66c1c6ec554ea149378f3b0"
+    },
+    {
+      "id": "g12-west4-327",
+      "path": "tests/footage/12/frames/west4-327.jpg",
+      "time": "00:05:27",
+      "sha256": "a0d75dca9d0e8122b1e13908621acad801d8acbfa7faec49b59b2e0b412dabb6"
+    },
+    {
+      "id": "g12-line4-310",
+      "path": "tests/footage/12/frames/line4-310.jpg",
+      "time": "00:05:10",
+      "sha256": "3119ff13ffb191c16a180b584dbe5c2448fe2f047198227d724098fb11a03a2e"
+    },
+    {
+      "id": "g12-line40-110",
+      "path": "tests/footage/12/frames/line40-110.jpg",
+      "time": "00:01:50",
+      "sha256": "0f78d2ee3bd7aead54a3eec4958b211c659720c5f7bae50ccd3ec29c8758379f"
+    },
+    {
+      "id": "g12-line40-170",
+      "path": "tests/footage/12/frames/line40-170.jpg",
+      "time": "00:02:50",
+      "sha256": "383d5bbc152c52d4d6c0322be3db774693cd5638eb60d1a624337e32eb7082fc"
+    },
+    {
+      "id": "g12-line40-180",
+      "path": "tests/footage/12/frames/line40-180.jpg",
+      "time": "00:03:00",
+      "sha256": "dbb38503f83a03cb6c85ff69c74b9d6c84ea287645d07a23fb8335577ca4570e"
+    },
+    {
+      "id": "g12-line40-230",
+      "path": "tests/footage/12/frames/line40-230.jpg",
+      "time": "00:03:50",
+      "sha256": "1b85405988586781f05e426adce4d12b193d33a3d1feb820d7873874e7cbe02c"
+    },
+    {
+      "id": "g12-line40-240",
+      "path": "tests/footage/12/frames/line40-240.jpg",
+      "time": "00:04:00",
+      "sha256": "69b00df868050347c6758fa469e716b8ec2b50aa638c426de8e0617c190aeabd"
+    },
+    {
+      "id": "g12-line40-270",
+      "path": "tests/footage/12/frames/line40-270.jpg",
+      "time": "00:04:30",
+      "sha256": "bbeb78b02a0decbef5c06fea448d9d3372e041e0a8aad8af46f0cdf62a3aaed3"
+    },
+    {
+      "id": "g12-east40-109",
+      "path": "tests/footage/12/frames/east40-109.jpg",
+      "time": "00:01:49",
+      "sha256": "01c181968c488c7f7d3d6fa47beb8a8888ed7de16d1141e98bd71fd69ca8ae2c"
+    },
+    {
+      "id": "g12-east40-111",
+      "path": "tests/footage/12/frames/east40-111.jpg",
+      "time": "00:01:51",
+      "sha256": "340c932c6a25134bce4e603a575ba6a6d1a5e8c4bde8f87010eb4c9a265e71eb"
+    },
+    {
+      "id": "g12-east40-167",
+      "path": "tests/footage/12/frames/east40-167.jpg",
+      "time": "00:02:47",
+      "sha256": "10b4f639e34ea7a5ca9533bb6cc9f30151af90330ef1466e6ff0d032f315d05f"
+    },
+    {
+      "id": "g12-east40-173",
+      "path": "tests/footage/12/frames/east40-173.jpg",
+      "time": "00:02:53",
+      "sha256": "d6960df6ad1034ff01ccc3fce19bbd062afbcc5902753684f9e1734cd08d87b3"
+    },
+    {
+      "id": "g12-east40-175",
+      "path": "tests/footage/12/frames/east40-175.jpg",
+      "time": "00:02:55",
+      "sha256": "7ed5461d3a981d7724265b542be80e8160080f378e42e563d690f7b03800be5a"
+    },
+    {
+      "id": "g12-east40-178",
+      "path": "tests/footage/12/frames/east40-178.jpg",
+      "time": "00:02:58",
+      "sha256": "dc2496987f5ac9f654f3e3449aa6b3907e2a3897cbf921dfbff5bcc72baecb39"
+    },
+    {
+      "id": "g12-east40-182",
+      "path": "tests/footage/12/frames/east40-182.jpg",
+      "time": "00:03:02",
+      "sha256": "18d6d5b5d167fe69e249df09bd4a8c325c0cf666f070b11cf4f8fe0600253d59"
+    },
+    {
+      "id": "g12-east40-195",
+      "path": "tests/footage/12/frames/east40-195.jpg",
+      "time": "00:03:15",
+      "sha256": "532054c0813be142f2e3fa29637d7a3098a804b18fcb5c34dddc48c6592e2e82"
+    },
+    {
+      "id": "g12-east40-198",
+      "path": "tests/footage/12/frames/east40-198.jpg",
+      "time": "00:03:18",
+      "sha256": "20223de185663dc5649e02b2e20fcd3149ad0178c13b29c90f6c1cd8abe2afbb"
+    },
+    {
+      "id": "g12-east40-215",
+      "path": "tests/footage/12/frames/east40-215.jpg",
+      "time": "00:03:35",
+      "sha256": "9de5123d8d7d33102008db29106b2d27481d99a04e4afb645e35b23daa5e163d"
+    },
+    {
+      "id": "g12-east40-232",
+      "path": "tests/footage/12/frames/east40-232.jpg",
+      "time": "00:03:52",
+      "sha256": "ff49331eb8c62ec95f176867cfcb3eace8ccd8483807a889cec224b7b0470cb0"
+    },
+    {
+      "id": "g12-east40-234",
+      "path": "tests/footage/12/frames/east40-234.jpg",
+      "time": "00:03:54",
+      "sha256": "bfaa42c9435b97ee526bc948bbb0ef18e44aae60d28b58f81b6361a89e62364f"
+    },
+    {
+      "id": "g12-east40-236",
+      "path": "tests/footage/12/frames/east40-236.jpg",
+      "time": "00:03:56",
+      "sha256": "9061cddf85faec5f9c71f46fbefb9f8e8533404712f5010b854f0132db75b41d"
+    },
+    {
+      "id": "g12-east40-239",
+      "path": "tests/footage/12/frames/east40-239.jpg",
+      "time": "00:03:59",
+      "sha256": "26bc4b75ad4ae662aaaebb6b5d83d0eddceccadff90d1c9b1fcd9e3f3f5f247a"
+    },
+    {
+      "id": "g12-east40-241",
+      "path": "tests/footage/12/frames/east40-241.jpg",
+      "time": "00:04:01",
+      "sha256": "00c1d6eb3b50407260ed8bbf7648b9cb20711522bbb54e0861e307902f1954e4"
+    },
+    {
+      "id": "g12-east40-244",
+      "path": "tests/footage/12/frames/east40-244.jpg",
+      "time": "00:04:04",
+      "sha256": "00457c7d0aabf93460b35f21126cdd98273bf218d3338587c2faa5f55e7f9027"
+    },
+    {
+      "id": "g12-east40-255",
+      "path": "tests/footage/12/frames/east40-255.jpg",
+      "time": "00:04:15",
+      "sha256": "44504f01be816ecbb4f78117459bc30c264cd6d5ef01004c57847bd659d34b98"
+    },
+    {
+      "id": "g12-east40-258",
+      "path": "tests/footage/12/frames/east40-258.jpg",
+      "time": "00:04:18",
+      "sha256": "142a8814d7022132274ba1b1e104f41c3943257387581597be69e0836b0aa285"
+    },
+    {
+      "id": "g12-east40-262",
+      "path": "tests/footage/12/frames/east40-262.jpg",
+      "time": "00:04:22",
+      "sha256": "cf43914c31ef53031a9125891f03a26025acd487b93722ae04243a187417fdcb"
+    },
+    {
+      "id": "g12-east40-268",
+      "path": "tests/footage/12/frames/east40-268.jpg",
+      "time": "00:04:28",
+      "sha256": "9ff242a3c761c3fbbbbc90fc8d6ba6af4ffcc02a97eec3ae122cd967c687ccec"
+    },
+    {
+      "id": "g12-east40-273",
+      "path": "tests/footage/12/frames/east40-273.jpg",
+      "time": "00:04:33",
+      "sha256": "7164f6549597952f4deadcb4b880904aecef2113697a8d624bbdff191fe7a2c9"
+    },
+    {
+      "id": "g12-shops-255.4",
+      "path": "tests/footage/12/frames/shops-255.4.jpg",
+      "time": "00:04:15.400",
+      "sha256": "0b4e9eb9b8cc26146eb33eade0e3a92094f43ecb8ba06d1eeadf524efde1d633"
+    },
+    {
+      "id": "g12-shops-256.3",
+      "path": "tests/footage/12/frames/shops-256.3.jpg",
+      "time": "00:04:16.300",
+      "sha256": "68c35b414635b926c13d97d93b091e9f2fccb57088c4f0fc20f6276c08f52c24"
+    },
+    {
+      "id": "g12-shops-257",
+      "path": "tests/footage/12/frames/shops-257.jpg",
+      "time": "00:04:17",
+      "sha256": "9f2563840f5010c7be594ad8fa6a51af1a2b935cdfb92bfe60ab06214baac740"
+    },
+    {
+      "id": "g12-park41-151",
+      "path": "tests/footage/12/frames/park41-151.jpg",
+      "time": "00:02:31",
+      "sha256": "3a05f17dc03bd3284fdd6cb8766d5115616cb66b886603cb7730c151d7f2c25b"
+    },
+    {
+      "id": "g12-park41-155",
+      "path": "tests/footage/12/frames/park41-155.jpg",
+      "time": "00:02:35",
+      "sha256": "69677d6a2d3bb2b03bb2e63445b8d10125807e52ac877df79c537e8610585731"
+    },
+    {
+      "id": "g12-park41-171",
+      "path": "tests/footage/12/frames/park41-171.jpg",
+      "time": "00:02:51",
+      "sha256": "11a7f59c6a68b9a0f8d24f29b999ccf503b2238e4378b1f03ed3df45d1c80b6d"
+    },
+    {
+      "id": "g12-park41-179",
+      "path": "tests/footage/12/frames/park41-179.jpg",
+      "time": "00:02:59",
+      "sha256": "e6d81bc081acaa431af86ba041a5deb4a8c2c3c66878d0ba4e64b8c747d838d6"
+    },
+    {
+      "id": "g12-park41-182",
+      "path": "tests/footage/12/frames/park41-182.jpg",
+      "time": "00:03:02",
+      "sha256": "ad63a5f4e156b0a5f9efcbc289863d892665dc232a94d3ee9d1195d0ebd73cf6"
+    },
+    {
+      "id": "g12-park41-188",
+      "path": "tests/footage/12/frames/park41-188.jpg",
+      "time": "00:03:08",
+      "sha256": "d3d8acf637f183fa0a04b60e9921d13f62816276b29faf16dd432cc7d4dd39e9"
+    },
+    {
+      "id": "g12-park41-191",
+      "path": "tests/footage/12/frames/park41-191.jpg",
+      "time": "00:03:11",
+      "sha256": "5636cc4e048cdca7c2267c879b757e7aabb181fe9685ee1c020bf0bd0c185730"
+    },
+    {
+      "id": "g12-park41-194",
+      "path": "tests/footage/12/frames/park41-194.jpg",
+      "time": "00:03:14",
+      "sha256": "3190f5ee37e63390e92776c6b009f3754626fae25a62e0c3127b969d56db3282"
+    },
+    {
+      "id": "g12-park41-217",
+      "path": "tests/footage/12/frames/park41-217.jpg",
+      "time": "00:03:37",
+      "sha256": "dfc098554223b7735fb4f124e3b568061e79a1e5e9a1abab0511b8c3da1ec5a5"
+    },
+    {
+      "id": "g12-park41-220",
+      "path": "tests/footage/12/frames/park41-220.jpg",
+      "time": "00:03:40",
+      "sha256": "6e09f210d93b2d04e4382581363fdefd56c18eaade6600f042526580c9c6cf90"
+    },
+    {
+      "id": "g12-park41-278",
+      "path": "tests/footage/12/frames/park41-278.jpg",
+      "time": "00:04:38",
+      "sha256": "1891747e3af61d5f0717cd1cde2fdd4dc931d572acf1033e8eb4ad66959de282"
+    },
+    {
+      "id": "g12-park41-282",
+      "path": "tests/footage/12/frames/park41-282.jpg",
+      "time": "00:04:42",
+      "sha256": "f1f01d0d079f7d6dbce76218eccb1d8a8f1fdb6c3eef2da88e44a5953eb24ce0"
+    },
+    {
+      "id": "g12-park41-285",
+      "path": "tests/footage/12/frames/park41-285.jpg",
+      "time": "00:04:45",
+      "sha256": "2522eeb274f2da8d3468d0564111aea1abe1c7647df87ecefdc607257efdfac3"
+    },
+    {
+      "id": "g12-park41-288",
+      "path": "tests/footage/12/frames/park41-288.jpg",
+      "time": "00:04:48",
+      "sha256": "780bb9df54f76a382e4dede04a206fa420ffdf1312b7fa81115cebcdbfb91a88"
+    },
+    {
+      "id": "g12-park41-293",
+      "path": "tests/footage/12/frames/park41-293.jpg",
+      "time": "00:04:53",
+      "sha256": "e7d7efff4909083d4160b86e3c0369193f4078e893b78af521872e243efa7049"
+    },
+    {
+      "id": "g12-park41-301",
+      "path": "tests/footage/12/frames/park41-301.jpg",
+      "time": "00:05:01",
+      "sha256": "6d10927e3b56de6e7ce634d19c7360d5c8c8788705174e94beb2c9e0c9ae7bdb"
+    },
+    {
+      "id": "g12-park41-304",
+      "path": "tests/footage/12/frames/park41-304.jpg",
+      "time": "00:05:04",
+      "sha256": "db83428458c980d3976362620004f5fc2c54bb46590a4a6ff655dc504987eb25"
+    },
+    {
+      "id": "g12-park41-313",
+      "path": "tests/footage/12/frames/park41-313.jpg",
+      "time": "00:05:13",
+      "sha256": "3245327780866619121d5b1ebd1ed8788bb4aa4e5bedb011bd31ef99937e1cdf"
+    },
+    {
+      "id": "g12-park41-319",
+      "path": "tests/footage/12/frames/park41-319.jpg",
+      "time": "00:05:19",
+      "sha256": "7588bb482484a250da942f6d93b76ba56df69a7f56e629406cce6b728d63bca1"
+    },
+    {
+      "id": "g12-park41-322",
+      "path": "tests/footage/12/frames/park41-322.jpg",
+      "time": "00:05:22",
+      "sha256": "a985921a7a190ea546d3c0122284b39501dccaffa58db59be8cf67dfebae00d7"
+    },
+    {
+      "id": "g12-park41-326",
+      "path": "tests/footage/12/frames/park41-326.jpg",
+      "time": "00:05:26",
+      "sha256": "f70a79943808df0f67cd139f4e74b3307d0bee3ba4f7481ff770eda291de3f45"
+    },
+    {
+      "id": "g12-park41-332",
+      "path": "tests/footage/12/frames/park41-332.jpg",
+      "time": "00:05:32",
+      "sha256": "2a0144fce47a5508e432c28b5b0b54f00c108d1ec8bde426cece74f3f9b53827"
+    },
+    {
+      "id": "g12-park41-336",
+      "path": "tests/footage/12/frames/park41-336.jpg",
+      "time": "00:05:36",
+      "sha256": "e0b63ef9e9a94bfe5ecdf34f99371eca827ef264f5164e0e5eabd099c67d499b"
+    },
+    {
+      "id": "g12-park41-338",
+      "path": "tests/footage/12/frames/park41-338.jpg",
+      "time": "00:05:38",
+      "sha256": "cc74a3d3995d6b54a459cf44a4800176baabc17e60bfca98e7278205c3f68533"
+    },
+    {
+      "id": "g12-park41-348",
+      "path": "tests/footage/12/frames/park41-348.jpg",
+      "time": "00:05:48",
+      "sha256": "124b871461160b7c889bf07331bc8b3d1453726ed5ca15a3a317d3686d23fa7a"
+    },
+    {
+      "id": "g12-park41-352",
+      "path": "tests/footage/12/frames/park41-352.jpg",
+      "time": "00:05:52",
+      "sha256": "b7f843a1d0a75d8148a7f2c6a45f3523a51d82bb6ae96bfcb86df9b69011116e"
+    },
+    {
+      "id": "g12-park41-357",
+      "path": "tests/footage/12/frames/park41-357.jpg",
+      "time": "00:05:57",
+      "sha256": "15f87debcde3841b6db7c16d0a66ea7f6514e1f153b1ed9c19b3d50837078a7c"
+    },
+    {
+      "id": "g12-park41-362",
+      "path": "tests/footage/12/frames/park41-362.jpg",
+      "time": "00:06:02",
+      "sha256": "cf11842b2adff5ed776cad90c7a168020adf4d333e4fd238314d1d76067380fc"
+    },
+    {
+      "id": "g12-park41-364",
+      "path": "tests/footage/12/frames/park41-364.jpg",
+      "time": "00:06:04",
+      "sha256": "72bce15164d6ba9eba4f28ed3c089a0943c9fce0d5453edf401a8cb79db4c174"
+    },
+    {
+      "id": "g12-fu-2",
+      "path": "tests/footage/12/frames/fu-2.jpg",
+      "time": "00:00:02",
+      "sha256": "7208016f655f303f6ef1d35cbe0a1e23c2168a32bff3acbbfa8b790363610226"
+    },
+    {
+      "id": "g12-fu-5",
+      "path": "tests/footage/12/frames/fu-5.jpg",
+      "time": "00:00:05",
+      "sha256": "b2b3eb565f947de4bf734de5a10a2afae17ced9fd7ea4672d10a15157fc2c003"
+    },
+    {
+      "id": "g12-fu-8",
+      "path": "tests/footage/12/frames/fu-8.jpg",
+      "time": "00:00:08",
+      "sha256": "2fc4aaf32c62f81160818457436f8b812db06755242b05a0edbe0c4c9b56bd2e"
+    },
+    {
+      "id": "g12-fu-35",
+      "path": "tests/footage/12/frames/fu-35.jpg",
+      "time": "00:00:35",
+      "sha256": "66877ad33edbf456f8868e516e9be958072f1bac4a0312061ea5874dfc5e342b"
+    },
+    {
+      "id": "g12-fu-89",
+      "path": "tests/footage/12/frames/fu-89.jpg",
+      "time": "00:01:29",
+      "sha256": "f555ae1962fd637fb0981d14448fd43adba8718e614cee76b35171ec97a2b44e"
+    },
+    {
+      "id": "g12-mosque-14",
+      "path": "tests/footage/12/frames/mosque-14.jpg",
+      "time": "00:00:14",
+      "sha256": "9cccc7ad410145ccfe12e3a793d8137b1191c89b8040795005263ed28184810a"
+    },
+    {
+      "id": "g12-qhall-165",
+      "path": "tests/footage/12/frames/qhall-165.jpg",
+      "time": "00:02:45",
+      "sha256": "72e578f1f49149e95739c87573f803d00801068d865250a88d4b1dc950c1e391"
+    },
+    {
+      "id": "g12-qhall-205",
+      "path": "tests/footage/12/frames/qhall-205.jpg",
+      "time": "00:03:25",
+      "sha256": "a16562ba72388359ddda4e8ac005d6d89acbc50afbef073e0a0c37c2aac35d90"
+    },
+    {
+      "id": "g12-qhall-210",
+      "path": "tests/footage/12/frames/qhall-210.jpg",
+      "time": "00:03:30",
+      "sha256": "8bf85f3b8c317f174807747bb3f06ef6dd6a3dfc5a7608dd3c515045ab0f40e2"
+    },
+    {
+      "id": "g12-qhall-215",
+      "path": "tests/footage/12/frames/qhall-215.jpg",
+      "time": "00:03:35",
+      "sha256": "d54950f1f3a0982313eae3c99f4702e280894ca2c5c201265ae43cd90295e7c1"
+    },
+    {
+      "id": "g12-qhall-585",
+      "path": "tests/footage/12/frames/qhall-585.jpg",
+      "time": "00:09:45",
+      "sha256": "6eefb01a73127a9bbbbf06f1c55bf616520251bf51d8eaa03578fdeaaf0606e5"
+    },
+    {
+      "id": "g12-qhall-595",
+      "path": "tests/footage/12/frames/qhall-595.jpg",
+      "time": "00:09:55",
+      "sha256": "0cdf532c48b0f084a72d7c178447339f451a8d527cbb613946bb70adfc0d0f0b"
+    },
+    {
+      "id": "g12-qhall-605",
+      "path": "tests/footage/12/frames/qhall-605.jpg",
+      "time": "00:10:05",
+      "sha256": "821a9e1fffb00276cdfd294aded774017d2fea09fc167b1d5341dbd0e6d2c4e0"
+    },
+    {
+      "id": "g12-qhall-610",
+      "path": "tests/footage/12/frames/qhall-610.jpg",
+      "time": "00:10:10",
+      "sha256": "ee4d316b8177de5ff9a32d65dbba9aae93485d27c64ce2ae4f220dc9bde42d36"
+    },
+    {
+      "id": "g12-qhall-974",
+      "path": "tests/footage/12/frames/qhall-974.jpg",
+      "time": "00:16:14",
+      "sha256": "1d398276b629900ca93219c984cd15de0159fea55b8db357c2a26ffe90d8cc24"
+    },
+    {
+      "id": "g12-qhall-982",
+      "path": "tests/footage/12/frames/qhall-982.jpg",
+      "time": "00:16:22",
+      "sha256": "0b2cb5be4c542914675c8cc9501d540c25012717ca2bacb6b41f69376204835b"
+    },
+    {
+      "id": "g12-qhall-995",
+      "path": "tests/footage/12/frames/qhall-995.jpg",
+      "time": "00:16:35",
+      "sha256": "3d4606e4b8b9313115c03225b0697e80adadfd2a927520d71d9b562378e0582c"
+    },
+    {
+      "id": "g12-qwalk-600",
+      "path": "tests/footage/12/frames/qwalk-600.jpg",
+      "time": "00:10:00",
+      "sha256": "649c857d0aa215a8a424c3644799ad384f1ae318297731dc4f29393e46c7768a"
+    },
+    {
+      "id": "g12-qwalk-990",
+      "path": "tests/footage/12/frames/qwalk-990.jpg",
+      "time": "00:16:30",
+      "sha256": "43d18d0d0c6694ecd7e396fe5f92106cfb670ceb5fa0c768cd84534ca69ec1f9"
+    },
+    {
+      "id": "g12-fj-2",
+      "path": "tests/footage/12/frames/fj-2.jpg",
+      "time": "00:00:02",
+      "sha256": "e7e69b821dff156f8fac450dc0b44657e5967a5924e754cbca2b0ca09c1740fb"
+    },
+    {
+      "id": "g12-fj-15",
+      "path": "tests/footage/12/frames/fj-15.jpg",
+      "time": "00:00:15",
+      "sha256": "0729a72a8bb2d211276a129171500bf5ca150e79cb2feae5ab4632a7739abc72"
+    },
+    {
+      "id": "g12-fj-24",
+      "path": "tests/footage/12/frames/fj-24.jpg",
+      "time": "00:00:24",
+      "sha256": "772bfcb3d12f39fa3816d9aed5a9d08dcccf6986fd3fcc393ec952763909a0d5"
+    },
+    {
+      "id": "g12-fja-12",
+      "path": "tests/footage/12/frames/fja-12.jpg",
+      "time": "00:00:12",
+      "sha256": "14d1ea460ff9f45db5891630b89d457926ed39f5e9628f6c76c8d166493b9e4e"
+    },
+    {
+      "id": "g12-fja-13",
+      "path": "tests/footage/12/frames/fja-13.jpg",
+      "time": "00:00:13",
+      "sha256": "cd692116f579eddfcf1d1e2cf8695ce29ab04751a24aa058ea93a6c9f5a2737a"
+    },
+    {
+      "id": "g12-fja-14",
+      "path": "tests/footage/12/frames/fja-14.jpg",
+      "time": "00:00:14",
+      "sha256": "b476f048d4d160d3672b8c9ed031f6a8f85c2e3dca8ce408064693479a95173c"
+    },
+    {
+      "id": "g12-fja-16",
+      "path": "tests/footage/12/frames/fja-16.jpg",
+      "time": "00:00:16",
+      "sha256": "3aa08d53175662083e1a6d73692fc1feee954a346bf0c58f20f3dd547aeec1a5"
+    },
+    {
+      "id": "g12-fja-17",
+      "path": "tests/footage/12/frames/fja-17.jpg",
+      "time": "00:00:17",
+      "sha256": "7771b0da886ca94bffcf306a2f52d412ab8c383bf61061fc879cdfff85ab196f"
+    },
+    {
+      "id": "g12-fja-18",
+      "path": "tests/footage/12/frames/fja-18.jpg",
+      "time": "00:00:18",
+      "sha256": "aebac64eb735e62cdbe4fcf9cf829e24a34974651bee67550bb623f76ad2d2d1"
+    },
+    {
+      "id": "g12-fja-32",
+      "path": "tests/footage/12/frames/fja-32.jpg",
+      "time": "00:00:32",
+      "sha256": "745d13512e52c824b97f8fd85b759120eb83d4c2bb28b0bc8081dc0c0497f682"
+    }
+  ]
+}

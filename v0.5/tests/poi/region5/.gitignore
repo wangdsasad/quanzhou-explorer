@@ -1,0 +1,21 @@
+# Local intermediate datasets and Vite SSR cache. Keep the strict report,
+# geometry checks and frozen selection manifest available for independent QA.
+/.vite13/
+/.physical13.mjs
+/*.log
+/context.json
+/draft/
+/draft8/
+/eight/
+/filtered/
+/frozen/
+/reconstructed/
+/replay/
+/next/
+/reviewed/
+/eightCheck.json
+/firstCheck.json
+/integratedCheck.json
+/readyCheck.json
+/ready-adjustments.json
+/publish-adjustments.json

@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/src/style.css">
+<canvas id="radar" width="400" height="400" style="width:200px"></canvas>
+<button id="cityTab"></button><button id="streetTab"></button><button id="rideTab"></button><button id="atlasTab"></button>
+<script type="module">
+import {createExplorer} from '/src/explorer.ts'
+import {buildPOIs} from '/src/poiCatalog.ts'
+import {mergeExpansionBase} from '/src/expansion.ts'
+import {corridors} from '/src/streets.ts'
+import {createRoadRouter} from '/src/roadRouter.ts'
+const [old,base]=await Promise.all(['/west.json','/region.json'].map(url=>fetch(url).then(r=>r.json())))
+const src={old,area:mergeExpansionBase(base),corridors}
+const accepted=new Set(corridors.flatMap(c=>c.buildings.map(b=>b.id)))
+const pois=buildPOIs(src,accepted)
+const state={x:16.7,z:8.06,yaw:-1.718,air:false}
+let router
+const events=[]
+for(const b of document.querySelectorAll('button'))b.onclick=()=>events.push(b.id)
+const api=createExplorer({...src,pois,accepted,live:()=>state,
+ select(p){
+   router??=createRoadRouter(src,()=>true)
+   const result=router.route([state.x,state.z],p.door)
+   if(result.ok){state.waypoint=p;state.route=result}
+   events.push('select:'+p.name)
+   return result
+ },
+ clear(){delete state.waypoint;delete state.route;events.push('clear')},
+ close(){events.push('close')},
+ visit(p,m){events.push(m+':'+p.name)},
+ god(p){events.push('god:'+p.name)}
+})
+Object.assign(window,{api,state,events,pois})
+api.open()
+api.radar(document.getElementById('radar'))
+</script></html>

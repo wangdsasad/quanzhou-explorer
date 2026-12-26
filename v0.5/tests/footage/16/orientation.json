@@ -1,0 +1,156 @@
+{
+  "unit": "m, Hausdorff distance to the minimum oriented rectangle; not surveying precision",
+  "rows": {
+    "base-lot:162": {
+      "way": 705652319,
+      "lot": [
+        8837.17,
+        4973.99,
+        126.5,
+        62.9,
+        2.04962,
+        7.2
+      ],
+      "centreError": 0.0047,
+      "nativeVsOSM": 38.3758,
+      "negatedVsOSM": 0.0201,
+      "nativeVsScene": 0.0006
+    },
+    "base-lot:163": {
+      "way": 705652320,
+      "lot": [
+        8930.25,
+        5155.98,
+        139.5,
+        61.5,
+        -1.09715,
+        7.2
+      ],
+      "centreError": 0.0046,
+      "nativeVsOSM": 43.8395,
+      "negatedVsOSM": 0.0096,
+      "nativeVsScene": 0.0006
+    },
+    "base-lot:164": {
+      "way": 705652321,
+      "lot": [
+        9101.9,
+        5042.03,
+        109.4,
+        72.3,
+        2.04298,
+        7.2
+      ],
+      "centreError": 0.0012,
+      "nativeVsOSM": 29.3561,
+      "negatedVsOSM": 0.0036,
+      "nativeVsScene": 0.0005
+    },
+    "base-lot:165": {
+      "way": 705652322,
+      "lot": [
+        9016.47,
+        4881.85,
+        127.5,
+        62.9,
+        2.04858,
+        7.2
+      ],
+      "centreError": 0.0054,
+      "nativeVsOSM": 38.7706,
+      "negatedVsOSM": 0.0086,
+      "nativeVsScene": 0.0002
+    },
+    "base-lot:236": {
+      "way": 808631755,
+      "lot": [
+        9491.38,
+        5344.74,
+        57.7,
+        56.9,
+        1.12472,
+        93.8
+      ],
+      "centreError": 0.0031,
+      "nativeVsOSM": 11.8715,
+      "negatedVsOSM": 0.005,
+      "nativeVsScene": 0.0004
+    },
+    "base-lot:262": {
+      "way": 907046547,
+      "lot": [
+        3886.07,
+        7833.15,
+        402.2,
+        367.3,
+        0.01217,
+        7.2
+      ],
+      "centreError": 0.0051,
+      "nativeVsOSM": 4.8476,
+      "negatedVsOSM": 0.012,
+      "nativeVsScene": 0.0003
+    },
+    "base-lot:373": {
+      "way": 1113754417,
+      "lot": [
+        -13055.35,
+        21865.16,
+        37.8,
+        26.0,
+        0.39178,
+        7.2
+      ],
+      "centreError": 0.003,
+      "nativeVsOSM": 9.566,
+      "negatedVsOSM": 0.0171,
+      "nativeVsScene": 0.0004
+    },
+    "base-lot:380": {
+      "way": 1155998831,
+      "lot": [
+        -6875.6,
+        18083.75,
+        70.7,
+        15.6,
+        0.01723,
+        7.2
+      ],
+      "centreError": 0.0044,
+      "nativeVsOSM": 1.2401,
+      "negatedVsOSM": 0.0346,
+      "nativeVsScene": 0.0004
+    },
+    "base-lot:477": {
+      "way": 1244547899,
+      "lot": [
+        -13295.22,
+        22466.65,
+        19.7,
+        16.1,
+        -1.48362,
+        7.2
+      ],
+      "centreError": 0.0035,
+      "nativeVsOSM": 1.5986,
+      "negatedVsOSM": 0.0201,
+      "nativeVsScene": 0.0005
+    },
+    "base-lot:1996": {
+      "way": 1577520464,
+      "lot": [
+        -13108.95,
+        22459.49,
+        178.9,
+        135.3,
+        -2.66462,
+        7.2
+      ],
+      "centreError": 0.0018,
+      "nativeVsOSM": 44.4421,
+      "negatedVsOSM": 0.0264,
+      "nativeVsScene": 0.0003
+    }
+  },
+  "unmatched": []
+}

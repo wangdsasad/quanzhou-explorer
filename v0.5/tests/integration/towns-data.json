@@ -1,0 +1,720 @@
+{
+  "towns": 100,
+  "streets": 16012,
+  "buildings": 40439,
+  "newStreets": 11033,
+  "newBuildings": 36531,
+  "newLinks": 36533,
+  "regionalLinks": 36531,
+  "courtyardLinks": 2,
+  "crossings": {
+    "legacy": 32,
+    "added": 17,
+    "total": 49,
+    "addedParts": 19
+  },
+  "network": 338,
+  "baseRoads": 11620,
+  "coverage": [
+    {
+      "district": "丰泽区",
+      "town": "东湖街道",
+      "stage": 0,
+      "streets": 236,
+      "buildings": 198
+    },
+    {
+      "district": "丰泽区",
+      "town": "丰泽街道",
+      "stage": 0,
+      "streets": 271,
+      "buildings": 422
+    },
+    {
+      "district": "丰泽区",
+      "town": "临海街道",
+      "stage": 0,
+      "streets": 369,
+      "buildings": 167
+    },
+    {
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "stage": 0,
+      "streets": 509,
+      "buildings": 210
+    },
+    {
+      "district": "丰泽区",
+      "town": "华大街道",
+      "stage": 0,
+      "streets": 117,
+      "buildings": 53
+    },
+    {
+      "district": "丰泽区",
+      "town": "城东街道",
+      "stage": 0,
+      "streets": 204,
+      "buildings": 90
+    },
+    {
+      "district": "丰泽区",
+      "town": "泉秀街道",
+      "stage": 0,
+      "streets": 112,
+      "buildings": 112
+    },
+    {
+      "district": "鲤城区",
+      "town": "常泰街道",
+      "stage": 0,
+      "streets": 50,
+      "buildings": 322
+    },
+    {
+      "district": "鲤城区",
+      "town": "浮桥街道",
+      "stage": 0,
+      "streets": 25,
+      "buildings": 121
+    },
+    {
+      "district": "鲤城区",
+      "town": "海滨街道",
+      "stage": 0,
+      "streets": 53,
+      "buildings": 183
+    },
+    {
+      "district": "鲤城区",
+      "town": "江南街道",
+      "stage": 0,
+      "streets": 35,
+      "buildings": 148
+    },
+    {
+      "district": "鲤城区",
+      "town": "金龙街道",
+      "stage": 0,
+      "streets": 35,
+      "buildings": 139
+    },
+    {
+      "district": "鲤城区",
+      "town": "开元街道",
+      "stage": 0,
+      "streets": 83,
+      "buildings": 383
+    },
+    {
+      "district": "鲤城区",
+      "town": "鲤中街道",
+      "stage": 0,
+      "streets": 79,
+      "buildings": 318
+    },
+    {
+      "district": "晋江市",
+      "town": "青阳街道",
+      "stage": 0,
+      "streets": 173,
+      "buildings": 41
+    },
+    {
+      "district": "晋江市",
+      "town": "西园街道",
+      "stage": 0,
+      "streets": 105,
+      "buildings": 54
+    },
+    {
+      "district": "晋江市",
+      "town": "罗山街道",
+      "stage": 0,
+      "streets": 265,
+      "buildings": 27
+    },
+    {
+      "district": "晋江市",
+      "town": "新塘街道",
+      "stage": 0,
+      "streets": 111,
+      "buildings": 51
+    },
+    {
+      "district": "晋江市",
+      "town": "灵源街道",
+      "stage": 0,
+      "streets": 94,
+      "buildings": 18
+    },
+    {
+      "district": "晋江市",
+      "town": "池店镇",
+      "stage": 0,
+      "streets": 271,
+      "buildings": 25
+    },
+    {
+      "district": "晋江市",
+      "town": "西滨镇",
+      "stage": 0,
+      "streets": 20,
+      "buildings": 15
+    },
+    {
+      "district": "晋江市",
+      "town": "紫帽镇",
+      "stage": 0,
+      "streets": 106,
+      "buildings": 33
+    },
+    {
+      "district": "晋江市",
+      "town": "东石镇",
+      "stage": 0,
+      "streets": 341,
+      "buildings": 142
+    },
+    {
+      "district": "晋江市",
+      "town": "内坑镇",
+      "stage": 0,
+      "streets": 220,
+      "buildings": 116
+    },
+    {
+      "district": "晋江市",
+      "town": "永和镇",
+      "stage": 0,
+      "streets": 307,
+      "buildings": 84
+    },
+    {
+      "district": "晋江市",
+      "town": "磁灶镇",
+      "stage": 0,
+      "streets": 476,
+      "buildings": 156
+    },
+    {
+      "district": "晋江市",
+      "town": "英林镇",
+      "stage": 0,
+      "streets": 92,
+      "buildings": 147
+    },
+    {
+      "district": "晋江市",
+      "town": "龙湖镇",
+      "stage": 0,
+      "streets": 220,
+      "buildings": 133
+    },
+    {
+      "district": "丰泽区",
+      "town": "东海街道",
+      "stage": 1,
+      "streets": 556,
+      "buildings": 642
+    },
+    {
+      "district": "丰泽区",
+      "town": "清源街道",
+      "stage": 1,
+      "streets": 379,
+      "buildings": 114
+    },
+    {
+      "district": "南安市",
+      "town": "东田镇",
+      "stage": 3,
+      "streets": 61,
+      "buildings": 253
+    },
+    {
+      "district": "南安市",
+      "town": "丰州镇",
+      "stage": 3,
+      "streets": 499,
+      "buildings": 937
+    },
+    {
+      "district": "南安市",
+      "town": "乐峰镇",
+      "stage": 3,
+      "streets": 57,
+      "buildings": 242
+    },
+    {
+      "district": "南安市",
+      "town": "九都镇",
+      "stage": 3,
+      "streets": 5,
+      "buildings": 93
+    },
+    {
+      "district": "南安市",
+      "town": "仑苍镇",
+      "stage": 3,
+      "streets": 82,
+      "buildings": 365
+    },
+    {
+      "district": "南安市",
+      "town": "向阳乡",
+      "stage": 3,
+      "streets": 11,
+      "buildings": 54
+    },
+    {
+      "district": "南安市",
+      "town": "官桥镇",
+      "stage": 3,
+      "streets": 169,
+      "buildings": 462
+    },
+    {
+      "district": "南安市",
+      "town": "康美镇",
+      "stage": 3,
+      "streets": 66,
+      "buildings": 378
+    },
+    {
+      "district": "南安市",
+      "town": "柳城街道",
+      "stage": 3,
+      "streets": 112,
+      "buildings": 358
+    },
+    {
+      "district": "南安市",
+      "town": "梅山镇",
+      "stage": 3,
+      "streets": 54,
+      "buildings": 297
+    },
+    {
+      "district": "南安市",
+      "town": "水头镇",
+      "stage": 3,
+      "streets": 551,
+      "buildings": 1736
+    },
+    {
+      "district": "南安市",
+      "town": "洪梅镇",
+      "stage": 3,
+      "streets": 13,
+      "buildings": 79
+    },
+    {
+      "district": "南安市",
+      "town": "洪濑镇",
+      "stage": 3,
+      "streets": 99,
+      "buildings": 607
+    },
+    {
+      "district": "南安市",
+      "town": "溪美街道",
+      "stage": 3,
+      "streets": 62,
+      "buildings": 195
+    },
+    {
+      "district": "南安市",
+      "town": "省新镇",
+      "stage": 3,
+      "streets": 58,
+      "buildings": 209
+    },
+    {
+      "district": "南安市",
+      "town": "眉山乡",
+      "stage": 3,
+      "streets": 27,
+      "buildings": 163
+    },
+    {
+      "district": "南安市",
+      "town": "石井镇",
+      "stage": 3,
+      "streets": 610,
+      "buildings": 1825
+    },
+    {
+      "district": "南安市",
+      "town": "码头镇",
+      "stage": 3,
+      "streets": 21,
+      "buildings": 134
+    },
+    {
+      "district": "南安市",
+      "town": "罗东镇",
+      "stage": 3,
+      "streets": 42,
+      "buildings": 191
+    },
+    {
+      "district": "南安市",
+      "town": "美林街道",
+      "stage": 3,
+      "streets": 84,
+      "buildings": 244
+    },
+    {
+      "district": "南安市",
+      "town": "翔云镇",
+      "stage": 3,
+      "streets": 23,
+      "buildings": 97
+    },
+    {
+      "district": "南安市",
+      "town": "英都镇",
+      "stage": 3,
+      "streets": 57,
+      "buildings": 218
+    },
+    {
+      "district": "南安市",
+      "town": "蓬华镇",
+      "stage": 3,
+      "streets": 21,
+      "buildings": 230
+    },
+    {
+      "district": "南安市",
+      "town": "诗山镇",
+      "stage": 3,
+      "streets": 42,
+      "buildings": 130
+    },
+    {
+      "district": "南安市",
+      "town": "金淘镇",
+      "stage": 3,
+      "streets": 149,
+      "buildings": 593
+    },
+    {
+      "district": "南安市",
+      "town": "霞美镇",
+      "stage": 3,
+      "streets": 164,
+      "buildings": 680
+    },
+    {
+      "district": "惠安县",
+      "town": "东岭镇",
+      "stage": 3,
+      "streets": 100,
+      "buildings": 501
+    },
+    {
+      "district": "惠安县",
+      "town": "东桥镇",
+      "stage": 3,
+      "streets": 94,
+      "buildings": 496
+    },
+    {
+      "district": "惠安县",
+      "town": "净峰镇",
+      "stage": 3,
+      "streets": 61,
+      "buildings": 413
+    },
+    {
+      "district": "惠安县",
+      "town": "小岞镇",
+      "stage": 3,
+      "streets": 19,
+      "buildings": 183
+    },
+    {
+      "district": "惠安县",
+      "town": "山霞镇",
+      "stage": 3,
+      "streets": 113,
+      "buildings": 658
+    },
+    {
+      "district": "惠安县",
+      "town": "崇武镇",
+      "stage": 3,
+      "streets": 148,
+      "buildings": 724
+    },
+    {
+      "district": "惠安县",
+      "town": "涂寨镇",
+      "stage": 3,
+      "streets": 127,
+      "buildings": 569
+    },
+    {
+      "district": "惠安县",
+      "town": "紫山镇",
+      "stage": 3,
+      "streets": 187,
+      "buildings": 581
+    },
+    {
+      "district": "惠安县",
+      "town": "螺城镇",
+      "stage": 3,
+      "streets": 186,
+      "buildings": 660
+    },
+    {
+      "district": "惠安县",
+      "town": "螺阳镇",
+      "stage": 3,
+      "streets": 177,
+      "buildings": 601
+    },
+    {
+      "district": "惠安县",
+      "town": "辋川镇",
+      "stage": 3,
+      "streets": 226,
+      "buildings": 1129
+    },
+    {
+      "district": "惠安县",
+      "town": "黄塘镇",
+      "stage": 3,
+      "streets": 185,
+      "buildings": 551
+    },
+    {
+      "district": "晋江市",
+      "town": "安海镇",
+      "stage": 1,
+      "streets": 328,
+      "buildings": 1323
+    },
+    {
+      "district": "晋江市",
+      "town": "梅岭街道",
+      "stage": 1,
+      "streets": 152,
+      "buildings": 490
+    },
+    {
+      "district": "晋江市",
+      "town": "深沪镇",
+      "stage": 1,
+      "streets": 126,
+      "buildings": 539
+    },
+    {
+      "district": "晋江市",
+      "town": "金井镇",
+      "stage": 1,
+      "streets": 489,
+      "buildings": 1527
+    },
+    {
+      "district": "晋江市",
+      "town": "陈埭镇",
+      "stage": 1,
+      "streets": 325,
+      "buildings": 1328
+    },
+    {
+      "district": "泉州台商投资区",
+      "town": "东园镇",
+      "stage": 2,
+      "streets": 298,
+      "buildings": 945
+    },
+    {
+      "district": "泉州台商投资区",
+      "town": "张坂镇",
+      "stage": 2,
+      "streets": 219,
+      "buildings": 785
+    },
+    {
+      "district": "泉州台商投资区",
+      "town": "洛阳镇",
+      "stage": 2,
+      "streets": 135,
+      "buildings": 525
+    },
+    {
+      "district": "泉州台商投资区",
+      "town": "百崎回族乡",
+      "stage": 2,
+      "streets": 85,
+      "buildings": 317
+    },
+    {
+      "district": "泉港区",
+      "town": "前黄镇",
+      "stage": 3,
+      "streets": 75,
+      "buildings": 263
+    },
+    {
+      "district": "泉港区",
+      "town": "南埔镇",
+      "stage": 3,
+      "streets": 75,
+      "buildings": 295
+    },
+    {
+      "district": "泉港区",
+      "town": "后龙镇",
+      "stage": 3,
+      "streets": 23,
+      "buildings": 151
+    },
+    {
+      "district": "泉港区",
+      "town": "山腰街道",
+      "stage": 3,
+      "streets": 122,
+      "buildings": 486
+    },
+    {
+      "district": "泉港区",
+      "town": "峰尾镇",
+      "stage": 3,
+      "streets": 55,
+      "buildings": 232
+    },
+    {
+      "district": "泉港区",
+      "town": "涂岭镇",
+      "stage": 3,
+      "streets": 230,
+      "buildings": 549
+    },
+    {
+      "district": "泉港区",
+      "town": "界山镇",
+      "stage": 3,
+      "streets": 52,
+      "buildings": 239
+    },
+    {
+      "district": "洛江区",
+      "town": "万安街道",
+      "stage": 2,
+      "streets": 104,
+      "buildings": 139
+    },
+    {
+      "district": "洛江区",
+      "town": "双阳街道",
+      "stage": 2,
+      "streets": 36,
+      "buildings": 245
+    },
+    {
+      "district": "洛江区",
+      "town": "河市镇",
+      "stage": 2,
+      "streets": 163,
+      "buildings": 587
+    },
+    {
+      "district": "洛江区",
+      "town": "罗溪镇",
+      "stage": 2,
+      "streets": 52,
+      "buildings": 229
+    },
+    {
+      "district": "洛江区",
+      "town": "虹山乡",
+      "stage": 2,
+      "streets": 35,
+      "buildings": 194
+    },
+    {
+      "district": "洛江区",
+      "town": "马甲镇",
+      "stage": 2,
+      "streets": 66,
+      "buildings": 269
+    },
+    {
+      "district": "石狮市",
+      "town": "凤里街道",
+      "stage": 2,
+      "streets": 110,
+      "buildings": 323
+    },
+    {
+      "district": "石狮市",
+      "town": "宝盖镇",
+      "stage": 2,
+      "streets": 299,
+      "buildings": 991
+    },
+    {
+      "district": "石狮市",
+      "town": "永宁镇",
+      "stage": 2,
+      "streets": 336,
+      "buildings": 948
+    },
+    {
+      "district": "石狮市",
+      "town": "湖滨街道",
+      "stage": 2,
+      "streets": 241,
+      "buildings": 641
+    },
+    {
+      "district": "石狮市",
+      "town": "灵秀镇",
+      "stage": 2,
+      "streets": 173,
+      "buildings": 662
+    },
+    {
+      "district": "石狮市",
+      "town": "祥芝镇",
+      "stage": 2,
+      "streets": 177,
+      "buildings": 582
+    },
+    {
+      "district": "石狮市",
+      "town": "蚶江镇",
+      "stage": 2,
+      "streets": 259,
+      "buildings": 944
+    },
+    {
+      "district": "石狮市",
+      "town": "锦尚镇",
+      "stage": 2,
+      "streets": 215,
+      "buildings": 498
+    },
+    {
+      "district": "石狮市",
+      "town": "鸿山镇",
+      "stage": 2,
+      "streets": 139,
+      "buildings": 567
+    },
+    {
+      "district": "鲤城区",
+      "town": "临江街道",
+      "stage": 1,
+      "streets": 142,
+      "buildings": 126
+    }
+  ]
+}

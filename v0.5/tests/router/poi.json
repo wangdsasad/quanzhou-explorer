@@ -1,0 +1,2027 @@
+[
+ {
+  "id": "site:0",
+  "kind": "site",
+  "name": "中国闽台缘博物馆",
+  "target": [
+   -170.8479038281087,
+   -2475.6019434268587
+  ],
+  "routeMs": 6,
+  "walk": {
+   "ok": true,
+   "metres": 2772.0109598733497,
+   "steps": 9308
+  }
+ },
+ {
+  "id": "site:1",
+  "kind": "site",
+  "name": "泉州博物馆",
+  "target": [
+   -532.5774921496261,
+   -2548.949367644724
+  ],
+  "routeMs": 14,
+  "walk": {
+   "ok": true,
+   "metres": 3174.734945787178,
+   "steps": 10591
+  }
+ },
+ {
+  "id": "site:2",
+  "kind": "site",
+  "name": "西湖公园 · 刺桐阁",
+  "target": [
+   -449.83759512959904,
+   -1678.9907818500158
+  ],
+  "routeMs": 9,
+  "walk": {
+   "ok": true,
+   "metres": 2745.5273970602098,
+   "steps": 9144
+  }
+ },
+ {
+  "id": "site:3",
+  "kind": "site",
+  "name": "洛阳桥",
+  "target": [
+   8960.62821157099,
+   -4205.696765727743
+  ],
+  "routeMs": 8,
+  "walk": {
+   "ok": true,
+   "metres": 11296.834001904757,
+   "steps": 36607
+  }
+ },
+ {
+  "id": "old:0",
+  "kind": "old",
+  "name": "泉州钟楼",
+  "target": [
+   6,
+   5.98
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 11.850174227015057,
+   "steps": 45
+  }
+ },
+ {
+  "id": "old:1",
+  "kind": "old",
+  "name": "西街",
+  "target": [
+   -92,
+   -12.53
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 111.91547860983698,
+   "steps": 375
+  }
+ },
+ {
+  "id": "old:2",
+  "kind": "old",
+  "name": "小西埕",
+  "target": [
+   -227.1,
+   -105.4
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 334.68488251756145,
+   "steps": 1098
+  }
+ },
+ {
+  "id": "old:3",
+  "kind": "old",
+  "name": "开元寺 · 山门",
+  "target": [
+   -562,
+   -96.5
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 598.408244089067,
+   "steps": 1958
+  }
+ },
+ {
+  "id": "old:4",
+  "kind": "old",
+  "name": "开元寺东塔 · 镇国塔",
+  "target": [
+   -485,
+   -130
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 738.3447322287896,
+   "steps": 2414
+  }
+ },
+ {
+  "id": "old:5",
+  "kind": "old",
+  "name": "开元寺西塔 · 仁寿塔",
+  "target": [
+   -663,
+   -154
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 750.3293383511586,
+   "steps": 2451
+  }
+ },
+ {
+  "id": "fz-qingyuan",
+  "kind": "place",
+  "name": "清源山南麓石刻与山门步道",
+  "target": [
+   819.3732199999531,
+   -3565.3996259996866
+  ],
+  "routeMs": 18,
+  "walk": {
+   "ok": true,
+   "metres": 3842.519492324687,
+   "steps": 12703
+  }
+ },
+ {
+  "id": "fz-beifeng",
+  "kind": "place",
+  "name": "泉州站站前交通枢纽（街道归属待核）",
+  "target": [
+   -2721.488901999015,
+   -6595.050936999728
+  ],
+  "routeMs": 12,
+  "walk": {
+   "ok": true,
+   "metres": 8480.551663188922,
+   "steps": 27511
+  }
+ },
+ {
+  "id": "fz-beifeng-core",
+  "kind": "place",
+  "name": "北峰街道中心与北峰工业区生活街坊",
+  "target": [
+   -1587.0545059994906,
+   -1894.4181619998362
+  ],
+  "routeMs": 23,
+  "walk": {
+   "ok": true,
+   "metres": 2863.1055128059897,
+   "steps": 9315
+  }
+ },
+ {
+  "id": "fz-donghu",
+  "kind": "place",
+  "name": "东湖公园二公亭与岸边步道",
+  "target": [
+   1270.3265000012564,
+   231.87484100022974
+  ],
+  "routeMs": 4,
+  "walk": {
+   "ok": true,
+   "metres": 1538.5064396719008,
+   "steps": 5008
+  }
+ },
+ {
+  "id": "fz-fengze",
+  "kind": "place",
+  "name": "丰泽街道中心商住街坊",
+  "target": [
+   2239.5830940006354,
+   2376.472937999963
+  ],
+  "routeMs": 31,
+  "walk": {
+   "ok": true,
+   "metres": 3875.595807334974,
+   "steps": 12569
+  }
+ },
+ {
+  "id": "fz-quanxiu",
+  "kind": "place",
+  "name": "浦西商业与沿街住区",
+  "target": [
+   833.384694000754,
+   3375.1573380001296
+  ],
+  "routeMs": 4,
+  "walk": {
+   "ok": true,
+   "metres": 4239.7759856985185,
+   "steps": 13750
+  }
+ },
+ {
+  "id": "fz-huada",
+  "kind": "place",
+  "name": "华侨大学泉州校区入口与教学楼",
+  "target": [
+   5230.845906000438,
+   -2607.1418389999717
+  ],
+  "routeMs": 39,
+  "walk": {
+   "ok": true,
+   "metres": 8218.688199701934,
+   "steps": 26630
+  }
+ },
+ {
+  "id": "fz-chengdong",
+  "kind": "place",
+  "name": "中骏世界城与城东商业街区",
+  "target": [
+   6807.495352000358,
+   -752.2960329997599
+  ],
+  "routeMs": 18,
+  "walk": {
+   "ok": true,
+   "metres": 8182.006352655052,
+   "steps": 26514
+  }
+ },
+ {
+  "id": "fz-donghai",
+  "kind": "place",
+  "name": "蟳埔顺济宫与蚵壳厝街巷",
+  "target": [
+   6212.280510000825,
+   6422.589015000114
+  ],
+  "routeMs": 49,
+  "walk": {
+   "ok": true,
+   "metres": 10950.05165440312,
+   "steps": 35447
+  }
+ },
+ {
+  "id": "fz-donghai-wharf",
+  "kind": "place",
+  "name": "蟳埔渔人码头高桩泊位与岸边场景",
+  "target": [
+   5458.120702000569,
+   5147.7374600003095
+  ],
+  "routeMs": 45,
+  "walk": {
+   "ok": true,
+   "metres": 9850.93281455076,
+   "steps": 31893
+  }
+ },
+ {
+  "id": "fz-linhai",
+  "kind": "place",
+  "name": "法石—临海街道办公区街坊",
+  "target": [
+   3342.7214940005047,
+   3630.820138000336
+  ],
+  "routeMs": 10,
+  "walk": {
+   "ok": true,
+   "metres": 5902.16144745869,
+   "steps": 19125
+  }
+ },
+ {
+  "id": "jn-wudian",
+  "kind": "place",
+  "name": "五店市红砖古厝群与巷口",
+  "target": [
+   -1209.929966598993,
+   10437.61008289998
+  ],
+  "routeMs": 34,
+  "walk": {
+   "ok": true,
+   "metres": 12284.425321846,
+   "steps": 39783
+  }
+ },
+ {
+  "id": "jn-qingyang",
+  "kind": "place",
+  "name": "青阳街道中心商贸街口与旧社区",
+  "target": [
+   -966.6704819993043,
+   10772.322716999957
+  ],
+  "routeMs": 33,
+  "walk": {
+   "ok": true,
+   "metres": 12598.461215177318,
+   "steps": 40798
+  }
+ },
+ {
+  "id": "jn-meiling",
+  "kind": "place",
+  "name": "梅岭街道中心商住街坊",
+  "target": [
+   -2023.9458020001207,
+   10372.526696000179
+  ],
+  "routeMs": 29,
+  "walk": {
+   "ok": true,
+   "metres": 12051.746959684324,
+   "steps": 39028
+  }
+ },
+ {
+  "id": "jn-xiyuan",
+  "kind": "place",
+  "name": "西园街道社区巷与仓储街面",
+  "target": [
+   -4639.212173998869,
+   10423.375063000314
+  ],
+  "routeMs": 18,
+  "walk": {
+   "ok": true,
+   "metres": 13253.925969717127,
+   "steps": 42924
+  }
+ },
+ {
+  "id": "jn-luoshan",
+  "kind": "place",
+  "name": "罗山街道社区与工贸街廓",
+  "target": [
+   -2545.259511998922,
+   14421.418827000294
+  ],
+  "routeMs": 46,
+  "walk": {
+   "ok": true,
+   "metres": 16797.86722254851,
+   "steps": 54380
+  }
+ },
+ {
+  "id": "jn-xintang",
+  "kind": "place",
+  "name": "新塘街道产业社区道路",
+  "target": [
+   1382.5294140010678,
+   15976.211771000015
+  ],
+  "routeMs": 198,
+  "walk": {
+   "ok": true,
+   "metres": 20469.932705047802,
+   "steps": 66255
+  }
+ },
+ {
+  "id": "jn-lingyuan",
+  "kind": "place",
+  "name": "灵水聚落巷口与闽南古厝",
+  "target": [
+   -7735.2327259997655,
+   19405.20175100007
+  ],
+  "routeMs": 29,
+  "walk": {
+   "ok": true,
+   "metres": 23040.807431000823,
+   "steps": 74555
+  }
+ },
+ {
+  "id": "jn-chidian",
+  "kind": "place",
+  "name": "池店镇中心街巷与社区店面",
+  "target": [
+   -1226.665655999227,
+   5158.070184000198
+  ],
+  "routeMs": 13,
+  "walk": {
+   "ok": true,
+   "metres": 6512.415664843793,
+   "steps": 21123
+  }
+ },
+ {
+  "id": "jn-qiaonan",
+  "kind": "place",
+  "name": "池店桥南片区住商街面",
+  "target": [
+   -2084.83055599886,
+   3741.7015720001473
+  ],
+  "routeMs": 13,
+  "walk": {
+   "ok": true,
+   "metres": 5383.1347480647955,
+   "steps": 17460
+  }
+ },
+ {
+  "id": "jn-chendai",
+  "kind": "place",
+  "name": "陈埭鞋纺产业街与装卸厂房",
+  "target": [
+   994.612613999962,
+   9844.585799000044
+  ],
+  "routeMs": 35,
+  "walk": {
+   "ok": true,
+   "metres": 12309.962484997963,
+   "steps": 39852
+  }
+ },
+ {
+  "id": "jn-xibin",
+  "kind": "place",
+  "name": "西滨镇排洪渠与厂居边缘",
+  "target": [
+   3933.153088000228,
+   12964.538556000121
+  ],
+  "routeMs": 294,
+  "walk": {
+   "ok": true,
+   "metres": 18286.15361020665,
+   "steps": 59182
+  }
+ },
+ {
+  "id": "jn-zimao",
+  "kind": "place",
+  "name": "紫帽镇区道路与乡镇服务街面",
+  "target": [
+   -6603.535971999932,
+   5335.252939000236
+  ],
+  "routeMs": 32,
+  "walk": {
+   "ok": true,
+   "metres": 10854.37404078064,
+   "steps": 35178
+  }
+ },
+ {
+  "id": "js-cizao-kiln",
+  "kind": "place",
+  "name": "磁灶窑（金交椅山窑址）",
+  "target": [
+   -11941.604506000122,
+   6946.304638000304
+  ],
+  "routeMs": 155,
+  "walk": {
+   "ok": true,
+   "metres": 36599.60893790191,
+   "steps": 118428
+  }
+ },
+ {
+  "id": "js-neikeng-station",
+  "kind": "place",
+  "name": "晋江站与内坑站前街区",
+  "target": [
+   -13378.108905999574,
+   13087.824238000227
+  ],
+  "routeMs": 72,
+  "walk": {
+   "ok": true,
+   "metres": 23127.70748541188,
+   "steps": 74911
+  }
+ },
+ {
+  "id": "js-anhai-anping-bridge",
+  "kind": "place",
+  "name": "安平桥东段与水岸步道",
+  "target": [
+   -14338.942048319685,
+   22710.554117240023
+  ],
+  "routeMs": 140,
+  "walk": {
+   "ok": true,
+   "metres": 31736.874501526992,
+   "steps": 102667
+  }
+ },
+ {
+  "id": "js-dongshi-old-street",
+  "kind": "place",
+  "name": "东石古寨与侨乡街巷",
+  "target": [
+   -13410.435305999785,
+   27492.678138000218
+  ],
+  "routeMs": 62,
+  "walk": {
+   "ok": true,
+   "metres": 34471.477709051556,
+   "steps": 111520
+  }
+ },
+ {
+  "id": "js-yonghe-stoneworks",
+  "kind": "place",
+  "name": "永和石材加工街区",
+  "target": [
+   -2058.8179059999347,
+   24320.00993799998
+  ],
+  "routeMs": 97,
+  "walk": {
+   "ok": true,
+   "metres": 28558.121070337438,
+   "steps": 92401
+  }
+ },
+ {
+  "id": "js-yinglin-apparel",
+  "kind": "place",
+  "name": "英林服装织造街区",
+  "target": [
+   -1294.0965059998146,
+   31519.167638000083
+  ],
+  "routeMs": 106,
+  "walk": {
+   "ok": true,
+   "metres": 36727.47597285669,
+   "steps": 118816
+  }
+ },
+ {
+  "id": "js-longhu-weaving",
+  "kind": "place",
+  "name": "龙湖织造镇区",
+  "target": [
+   3795.2910940005986,
+   26412.562938000217
+  ],
+  "routeMs": 101,
+  "walk": {
+   "ok": true,
+   "metres": 31437.58419933669,
+   "steps": 101720
+  }
+ },
+ {
+  "id": "js-shenhu-port",
+  "kind": "place",
+  "name": "深沪中心渔港",
+  "target": [
+   9498.880294000728,
+   31651.55313799998
+  ],
+  "routeMs": 217,
+  "walk": {
+   "ok": true,
+   "metres": 47215.98980477611,
+   "steps": 152722
+  }
+ },
+ {
+  "id": "js-jingjing-tangdong",
+  "kind": "place",
+  "name": "塘东古厝与触角沙堤",
+  "target": [
+   -1057.4955059998765,
+   40843.047938562675
+  ],
+  "routeMs": 173,
+  "walk": {
+   "ok": true,
+   "metres": 47978.824688918576,
+   "steps": 155205
+  }
+ },
+ {
+  "id": "js-dev-wuli",
+  "kind": "place",
+  "name": "晋江经济开发区五里园厂区街坊",
+  "target": [
+   -5896.56770599928,
+   19011.588437999962
+  ],
+  "routeMs": 42,
+  "walk": {
+   "ok": true,
+   "metres": 22480.711479316724,
+   "steps": 72754
+  }
+ },
+ {
+  "id": "lc-kaiyuan-xihu",
+  "kind": "place",
+  "name": "开元街道西湖社区边缘街坊",
+  "target": [
+   -662.236609999029,
+   -1107.017623999691
+  ],
+  "routeMs": 9,
+  "walk": {
+   "ok": true,
+   "metres": 1812.408121107415,
+   "steps": 5919
+  }
+ },
+ {
+  "id": "lc-lizhong-yuanhe",
+  "kind": "place",
+  "name": "源和1916创意产业园",
+  "target": [
+   -1218.3214039993347,
+   -59.53099299984564
+  ],
+  "routeMs": 3,
+  "walk": {
+   "ok": true,
+   "metres": 1608.772488288542,
+   "steps": 5230
+  }
+ },
+ {
+  "id": "lc-haibin-xinmen",
+  "kind": "place",
+  "name": "新门街海滨街道生活商街",
+  "target": [
+   -622.4246279996282,
+   585.4372060002644
+  ],
+  "routeMs": 5,
+  "walk": {
+   "ok": true,
+   "metres": 1178.247455454608,
+   "steps": 3831
+  }
+ },
+ {
+  "id": "lc-linjiang-tianhou",
+  "kind": "place",
+  "name": "泉州天后宫",
+  "target": [
+   -232.30559200006297,
+   1900.3662610000727
+  ],
+  "routeMs": 4,
+  "walk": {
+   "ok": true,
+   "metres": 2168.730760987654,
+   "steps": 7039
+  }
+ },
+ {
+  "id": "lc-linjiang-deji",
+  "kind": "place",
+  "name": "德济门遗址",
+  "target": [
+   -257.9747739992814,
+   2002.3559339999867
+  ],
+  "routeMs": 7,
+  "walk": {
+   "ok": true,
+   "metres": 2150.1124663918326,
+   "steps": 6979
+  }
+ },
+ {
+  "id": "lc-jiangnan-south",
+  "kind": "place",
+  "name": "江南街道南部生活街坊",
+  "target": [
+   -3180.3924559991956,
+   2212.928501000297
+  ],
+  "routeMs": 21,
+  "walk": {
+   "ok": true,
+   "metres": 5269.717595802397,
+   "steps": 17096
+  }
+ },
+ {
+  "id": "lc-fuqiao-community",
+  "kind": "place",
+  "name": "浮桥街道桥头生活街坊",
+  "target": [
+   -2965.805771999474,
+   -209.957855999918
+  ],
+  "routeMs": 11,
+  "walk": {
+   "ok": true,
+   "metres": 3761.0287298654407,
+   "steps": 12211
+  }
+ },
+ {
+  "id": "lc-jinlong-industry",
+  "kind": "place",
+  "name": "金龙街道产业—居住过渡街坊",
+  "target": [
+   -4552.072321999805,
+   -169.44806399985197
+  ],
+  "routeMs": 9,
+  "walk": {
+   "ok": true,
+   "metres": 5430.308205985792,
+   "steps": 17618
+  }
+ },
+ {
+  "id": "lc-changtai-xiantang",
+  "kind": "place",
+  "name": "仙塘社区城乡产业边缘",
+  "target": [
+   -7737.253125998971,
+   -364.6752519998251
+  ],
+  "routeMs": 21,
+  "walk": {
+   "ok": true,
+   "metres": 8925.01142940176,
+   "steps": 28917
+  }
+ },
+ {
+  "id": "lc-hightech-nanhuan",
+  "kind": "place",
+  "name": "鲤城高新技术产业园区南环路片区",
+  "target": [
+   -4219.332645998929,
+   1190.1078180002582
+  ],
+  "routeMs": 7,
+  "walk": {
+   "ok": true,
+   "metres": 5270.471486443025,
+   "steps": 17094
+  }
+ },
+ {
+  "id": "fz-r2-i-110f2cb50363d544",
+  "kind": "facade",
+  "name": "通源街夜市店面 01",
+  "target": [
+   6326.057886848464,
+   -948.5734137523551
+  ],
+  "routeMs": 7,
+  "walk": {
+   "ok": true,
+   "metres": 7674.731832064261,
+   "steps": 24867
+  }
+ },
+ {
+  "id": "fz-r2-i-73c907187503f175",
+  "kind": "facade",
+  "name": "通源街夜市店面 02",
+  "target": [
+   6590.187566145884,
+   -795.1233767520533
+  ],
+  "routeMs": 6,
+  "walk": {
+   "ok": true,
+   "metres": 7963.628170275286,
+   "steps": 25800
+  }
+ },
+ {
+  "id": "fz-r2-i-6fb0ef60585d0352",
+  "kind": "facade",
+  "name": "通源街夜市店面 03",
+  "target": [
+   6380.201423445666,
+   -974.7708446798416
+  ],
+  "routeMs": 7,
+  "walk": {
+   "ok": true,
+   "metres": 7651.080576881501,
+   "steps": 24789
+  }
+ },
+ {
+  "id": "fz-r2-i-876926fa34acd832",
+  "kind": "facade",
+  "name": "通源街夜市店面 04",
+  "target": [
+   6397.1396347742975,
+   -998.8109564083736
+  ],
+  "routeMs": 5,
+  "walk": {
+   "ok": true,
+   "metres": 7666.947059828783,
+   "steps": 24846
+  }
+ },
+ {
+  "id": "fz-r2-i-1d63282d3f334f07",
+  "kind": "facade",
+  "name": "通源街夜市店面 05",
+  "target": [
+   6635.1361981935825,
+   -809.0109620337464
+  ],
+  "routeMs": 5,
+  "walk": {
+   "ok": true,
+   "metres": 7961.786433943863,
+   "steps": 25801
+  }
+ },
+ {
+  "id": "fz-r2-i-906bd6dd68aa9434",
+  "kind": "facade",
+  "name": "通源街夜市店面 06",
+  "target": [
+   6342.424307044197,
+   -1027.8869457786552
+  ],
+  "routeMs": 8,
+  "walk": {
+   "ok": true,
+   "metres": 7596.536865740146,
+   "steps": 24618
+  }
+ },
+ {
+  "id": "fz-r2-i-b20ed84053e27d2c",
+  "kind": "facade",
+  "name": "通源街夜市店面 07",
+  "target": [
+   6336.172296173448,
+   -1032.638463850692
+  ],
+  "routeMs": 5,
+  "walk": {
+   "ok": true,
+   "metres": 7588.684732325352,
+   "steps": 24593
+  }
+ },
+ {
+  "id": "js-r2-e-b350671daab1b30e",
+  "kind": "facade",
+  "name": "龙西小学教学楼（示意）",
+  "target": [
+   -2510.5386754214755,
+   32528.106248305066
+  ],
+  "routeMs": 100,
+  "walk": {
+   "ok": true,
+   "metres": 37942.87032291441,
+   "steps": 122747
+  }
+ },
+ {
+  "id": "js-r2-e-5aa03c6f391de373",
+  "kind": "facade",
+  "name": "福林村红砖洋楼（示意）",
+  "target": [
+   842.981267291907,
+   24814.772259788104
+  ],
+  "routeMs": 110,
+  "walk": {
+   "ok": true,
+   "metres": 30255.65069968734,
+   "steps": 97893
+  }
+ },
+ {
+  "id": "js-r2-e-0c18e90b0f112c28",
+  "kind": "facade",
+  "name": "东埔村弧形文化楼（示意）",
+  "target": [
+   -4205.213623582015,
+   32223.344013099522
+  ],
+  "routeMs": 105,
+  "walk": {
+   "ok": true,
+   "metres": 37596.49031175206,
+   "steps": 121633
+  }
+ },
+ {
+  "id": "js-r2-e-12f518082f371ec7",
+  "kind": "facade",
+  "name": "东埔村红瓦民居（示意）",
+  "target": [
+   -4191.195877096961,
+   32207.870409497154
+  ],
+  "routeMs": 84,
+  "walk": {
+   "ok": true,
+   "metres": 37621.19426857589,
+   "steps": 121713
+  }
+ },
+ {
+  "id": "lc-bld-osm-way-1315123272-p01-lc",
+  "kind": "facade",
+  "name": "锡兰世家",
+  "target": [
+   115.16,
+   1146.38
+  ],
+  "routeMs": 2,
+  "walk": {
+   "ok": true,
+   "metres": 1382.2879838899223,
+   "steps": 4492
+  }
+ },
+ {
+  "id": "kaiyuan:hall",
+  "kind": "old",
+  "name": "开元寺大雄宝殿",
+  "target": [
+   -564,
+   -185
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 687.4012444959935,
+   "steps": 2249
+  }
+ },
+ {
+  "id": "kaiyuan:altar",
+  "kind": "old",
+  "name": "开元寺甘露戒坛",
+  "target": [
+   -564,
+   -232
+  ],
+  "routeMs": 2,
+  "walk": {
+   "ok": true,
+   "metres": 802.3321467926825,
+   "steps": 2622
+  }
+ },
+ {
+  "id": "front:N01",
+  "kind": "old",
+  "name": "旺巴蜀门面",
+  "target": [
+   -23.618816045904783,
+   -14.12689146935644
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 49.25004256044055,
+   "steps": 172
+  }
+ },
+ {
+  "id": "front:N02",
+  "kind": "old",
+  "name": "串串香门面",
+  "target": [
+   -19.698528125192666,
+   -15.935147067102335
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 47.72745438766067,
+   "steps": 166
+  }
+ },
+ {
+  "id": "front:N03",
+  "kind": "old",
+  "name": "乐桐家茶空间",
+  "target": [
+   -16.117244484568598,
+   -18.272910789350714
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 50.263946777651924,
+   "steps": 179
+  }
+ },
+ {
+  "id": "front:N04",
+  "kind": "old",
+  "name": "钟楼西北角骑楼",
+  "target": [
+   -7.505164567242442,
+   -23.955633580368993
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 44.7820074160532,
+   "steps": 161
+  }
+ },
+ {
+  "id": "front:N05",
+  "kind": "old",
+  "name": "中山北路露台骑楼",
+  "target": [
+   -3.383431173408285,
+   -33.84324389262155
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 54.76746838193586,
+   "steps": 194
+  }
+ },
+ {
+  "id": "front:N06",
+  "kind": "old",
+  "name": "西街北侧露台骑楼",
+  "target": [
+   -35.8583955951559,
+   -15.229272953167632
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 74.71614148963901,
+   "steps": 255
+  }
+ },
+ {
+  "id": "front:N07",
+  "kind": "old",
+  "name": "西街窗罩骑楼",
+  "target": [
+   -46.81522481406379,
+   -16.885639548441674
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 80.78618195986024,
+   "steps": 273
+  }
+ },
+ {
+  "id": "front:N08",
+  "kind": "old",
+  "name": "西街铁艺阳台骑楼",
+  "target": [
+   -53.130673620046714,
+   -17.840462699892477
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 85.2733700508522,
+   "steps": 288
+  }
+ },
+ {
+  "id": "front:N09",
+  "kind": "old",
+  "name": "85°C 烘焙店",
+  "target": [
+   -59.632257900175674,
+   -18.82277836158288
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 99.45553158500663,
+   "steps": 335
+  }
+ },
+ {
+  "id": "front:N10",
+  "kind": "old",
+  "name": "西街北侧院落",
+  "target": [
+   -76.57751642133631,
+   -27.653619316796537
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 108.66465855890736,
+   "steps": 365
+  }
+ },
+ {
+  "id": "front:N11",
+  "kind": "old",
+  "name": "西街北侧商廊东段",
+  "target": [
+   -102.24851499668357,
+   -20.409447163291553
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 129.29167542716456,
+   "steps": 431
+  }
+ },
+ {
+  "id": "front:N12",
+  "kind": "old",
+  "name": "西街北侧商廊西段",
+  "target": [
+   -126.6564559563248,
+   -22.580827267170008
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 152.3124665483339,
+   "steps": 506
+  }
+ },
+ {
+  "id": "front:S00",
+  "kind": "old",
+  "name": "糖业烟酒公司钟楼商店",
+  "target": [
+   -16.110524337372496,
+   24.56534498954007
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 47.01953275066343,
+   "steps": 154
+  }
+ },
+ {
+  "id": "front:S01",
+  "kind": "old",
+  "name": "绝味鸭脖门面",
+  "target": [
+   -13.997473161443681,
+   15.116106163343472
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 33.14776952250139,
+   "steps": 109
+  }
+ },
+ {
+  "id": "front:S02",
+  "kind": "old",
+  "name": "安香炸鸡腿门面",
+  "target": [
+   -14.605243335056635,
+   10.232836369156404
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 35.44466486229674,
+   "steps": 118
+  }
+ },
+ {
+  "id": "front:S03",
+  "kind": "old",
+  "name": "钟楼扇窗骑楼",
+  "target": [
+   -17.737927642501365,
+   6.011862406374412
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 37.73572305814688,
+   "steps": 132
+  }
+ },
+ {
+  "id": "front:S04",
+  "kind": "old",
+  "name": "钟楼西南角骑楼",
+  "target": [
+   -23.024306411879287,
+   3.5265483928814234
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 46.472987866102685,
+   "steps": 162
+  }
+ },
+ {
+  "id": "front:S05",
+  "kind": "old",
+  "name": "西街南侧骑楼东段",
+  "target": [
+   -34.85125086566786,
+   1.5700064385452448
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 58.58866524757537,
+   "steps": 202
+  }
+ },
+ {
+  "id": "front:S06",
+  "kind": "old",
+  "name": "西街南侧骑楼西段",
+  "target": [
+   -56.14404298004332,
+   -1.6481513884174372
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 80.22853792108177,
+   "steps": 272
+  }
+ },
+ {
+  "id": "front:S07",
+  "kind": "old",
+  "name": "西街尖顶街屋",
+  "target": [
+   -77.24304298004331,
+   -4.847151388417437
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 101.61874280966109,
+   "steps": 342
+  }
+ },
+ {
+  "id": "front:S08",
+  "kind": "old",
+  "name": "西街凹阳台街屋",
+  "target": [
+   -86.56255267822,
+   -6.255976951548604
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 111.02092317916873,
+   "steps": 372
+  }
+ },
+ {
+  "id": "front:S09",
+  "kind": "old",
+  "name": "D COFFEE 门面",
+  "target": [
+   -98.55076221754031,
+   -8.067765875332894
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 123.11586624148796,
+   "steps": 411
+  }
+ },
+ {
+  "id": "front:S10",
+  "kind": "old",
+  "name": "西街南侧商廊中段",
+  "target": [
+   -111.47576221754031,
+   -11.214765875332894
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 135.1507911454959,
+   "steps": 450
+  }
+ },
+ {
+  "id": "front:S11",
+  "kind": "old",
+  "name": "西街南侧商廊西段",
+  "target": [
+   -127.17276221754031,
+   -13.586765875332894
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 150.98779892144356,
+   "steps": 501
+  }
+ },
+ {
+  "id": "front:E01",
+  "kind": "old",
+  "name": "钟楼百货大楼西翼",
+  "target": [
+   20.07137020908041,
+   -34.26916849997169
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 61.132350877811085,
+   "steps": 221
+  }
+ },
+ {
+  "id": "front:E02",
+  "kind": "old",
+  "name": "泉州钟楼百货大楼",
+  "target": [
+   20.325278562757532,
+   -12.726533807110409
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 22.320552419116723,
+   "steps": 73
+  }
+ },
+ {
+  "id": "front:E03",
+  "kind": "old",
+  "name": "七栩 · 钟楼百货大楼东翼",
+  "target": [
+   41.8545518048657,
+   -2.6839565231018128
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 29.25398887970343,
+   "steps": 96
+  }
+ },
+ {
+  "id": "front:E04",
+  "kind": "old",
+  "name": "东街南侧骑楼",
+  "target": [
+   46.29545953485617,
+   20.61461328349336
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 37.86332299264683,
+   "steps": 124
+  }
+ },
+ {
+  "id": "front:E05",
+  "kind": "old",
+  "name": "东街转角骑楼",
+  "target": [
+   13.886916989602675,
+   23.998955533856083
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 16.20158209047291,
+   "steps": 53
+  }
+ },
+ {
+  "id": "front:E06",
+  "kind": "old",
+  "name": "中山中路东侧骑楼",
+  "target": [
+   -2.681405959156593,
+   42.480226481410305
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 64.0624711863504,
+   "steps": 211
+  }
+ },
+ {
+  "id": "front:P01",
+  "kind": "old",
+  "name": "钟楼警务亭",
+  "target": [
+   -9.565942250744495,
+   -12.053907222365163
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 39.70910447660908,
+   "steps": 145
+  }
+ },
+ {
+  "id": "ride:hospital",
+  "kind": "old",
+  "name": "福建医科大学附属第二医院 · 鲤城院区",
+  "target": [
+   46.23391050382874,
+   -133.27231726456546
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 165.00713615415484,
+   "steps": 563
+  }
+ },
+ {
+  "id": "ride:huishi",
+  "kind": "old",
+  "name": "惠世楼",
+  "target": [
+   66.60404522882095,
+   -128.1676516255969
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 185.94269184304363,
+   "steps": 630
+  }
+ },
+ {
+  "id": "ride:weiyuan",
+  "kind": "old",
+  "name": "威远楼",
+  "target": [
+   61.095306625052345,
+   -263.46221103425023
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 308.6696672951768,
+   "steps": 1037
+  }
+ },
+ {
+  "id": "ride:xincun",
+  "kind": "old",
+  "name": "泉州市新村小学",
+  "target": [
+   125.05864434072471,
+   -342.6296082031318
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 390.89503957245,
+   "steps": 1324
+  }
+ },
+ {
+  "id": "ride:shiyan",
+  "kind": "old",
+  "name": "泉州市实验小学西门",
+  "target": [
+   182,
+   -397.8
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 491.5873537882425,
+   "steps": 1652
+  }
+ },
+ {
+  "id": "ride:park",
+  "kind": "old",
+  "name": "中山公园入口",
+  "target": [
+   119.550675779346,
+   -410.09105552207615
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 457.70679185474626,
+   "steps": 1545
+  }
+ },
+ {
+  "id": "ride:quanshan",
+  "kind": "old",
+  "name": "泉山门",
+  "target": [
+   97.31,
+   -512
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 578.8292015196996,
+   "steps": 1950
+  }
+ },
+ {
+  "id": "ride:earth",
+  "kind": "old",
+  "name": "泉山土地公宫",
+  "target": [
+   89,
+   -577
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 684.4637569805301,
+   "steps": 2303
+  }
+ },
+ {
+  "id": "ride:huaqiao",
+  "kind": "old",
+  "name": "华侨新村",
+  "target": [
+   115.8,
+   -591
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 650.8953237216601,
+   "steps": 2194
+  }
+ },
+ {
+  "id": "ride:post",
+  "kind": "old",
+  "name": "中国邮政 · 北门街",
+  "target": [
+   96.18710896808253,
+   -895.4519860099881
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 957.5890485043166,
+   "steps": 3215
+  }
+ },
+ {
+  "id": "ride:chaotian",
+  "kind": "old",
+  "name": "朝天门",
+  "target": [
+   88.32928373901318,
+   -1063.7358370383101
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 1133.8502502330673,
+   "steps": 3814
+  }
+ },
+ {
+  "id": "ride:clinic",
+  "kind": "old",
+  "name": "清源街道社区卫生服务中心",
+  "target": [
+   175.36292178517488,
+   -1440.4065762574357
+  ],
+  "routeMs": 0,
+  "walk": {
+   "ok": true,
+   "metres": 1526.397868708905,
+   "steps": 5151
+  }
+ },
+ {
+  "id": "ride:patrol",
+  "kind": "old",
+  "name": "交警鲤城大队一中队",
+  "target": [
+   184.12737216016637,
+   -1510.3081716950774
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 1594.3519241431568,
+   "steps": 5375
+  }
+ },
+ {
+  "id": "ride:market",
+  "kind": "old",
+  "name": "永相逢",
+  "target": [
+   211.76857108622139,
+   -1289.9332778872295
+  ],
+  "routeMs": 2,
+  "walk": {
+   "ok": true,
+   "metres": 1390.911348842241,
+   "steps": 4656
+  }
+ },
+ {
+  "id": "ride:puming",
+  "kind": "old",
+  "name": "普明古地",
+  "target": [
+   81.09437170313646,
+   -1276.1251137348447
+  ],
+  "routeMs": 4,
+  "walk": {
+   "ok": true,
+   "metres": 1685.4985799432545,
+   "steps": 5637
+  }
+ },
+ {
+  "id": "ride:office",
+  "kind": "old",
+  "name": "清源街道办事处",
+  "target": [
+   157.51029394616765,
+   -1882.285549990167
+  ],
+  "routeMs": 2,
+  "walk": {
+   "ok": true,
+   "metres": 2027.66185101757,
+   "steps": 6800
+  }
+ },
+ {
+  "id": "ride:vienna",
+  "kind": "old",
+  "name": "维也纳酒店",
+  "target": [
+   152.90341970587838,
+   -2101.9291970165514
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 2256.953586789208,
+   "steps": 7564
+  }
+ },
+ {
+  "id": "ride:restaurant",
+  "kind": "old",
+  "name": "万鸿大酒楼",
+  "target": [
+   54.53408737564936,
+   -2174.8051537706974
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 2323.8526093145406,
+   "steps": 7791
+  }
+ },
+ {
+  "id": "ride:spahotel",
+  "kind": "old",
+  "name": "缘泉美食水疗酒店",
+  "target": [
+   19.77169467472269,
+   -2348.2628226371166
+  ],
+  "routeMs": 2,
+  "walk": {
+   "ok": true,
+   "metres": 2537.031588872936,
+   "steps": 8492
+  }
+ },
+ {
+  "id": "ride:gateway",
+  "kind": "old",
+  "name": "西湖豪庭入口",
+  "target": [
+   168.50279207560442,
+   -1646.7178859855653
+  ],
+  "routeMs": 2,
+  "walk": {
+   "ok": true,
+   "metres": 1741.3037036624771,
+   "steps": 5847
+  }
+ },
+ {
+  "id": "ride:xihu",
+  "kind": "old",
+  "name": "西湖公园题名石",
+  "target": [
+   -86,
+   -2253
+  ],
+  "routeMs": 4,
+  "walk": {
+   "ok": true,
+   "metres": 2452.854389917705,
+   "steps": 8185
+  }
+ },
+ {
+  "id": "west:mailbox",
+  "kind": "old",
+  "name": "西街茶铺信箱",
+  "target": [
+   -138,
+   -22.56
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 161.84111268872542,
+   "steps": 536
+  }
+ },
+ {
+  "id": "museum:stele",
+  "kind": "old",
+  "name": "闽台缘博物馆题名石",
+  "target": [
+   -237.19199755816885,
+   -2387.2350309135372
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 2670.480384429173,
+   "steps": 8948
+  }
+ },
+ {
+  "id": "museum:arch",
+  "kind": "old",
+  "name": "泉州博物馆石牌坊",
+  "target": [
+   -544.001855229752,
+   -2473.8129322208
+  ],
+  "routeMs": 2,
+  "walk": {
+   "ok": true,
+   "metres": 3012.446330720934,
+   "steps": 10059
+  }
+ },
+ {
+  "id": "museum:west",
+  "kind": "old",
+  "name": "泉州博物馆西门房",
+  "target": [
+   -567.2619891613506,
+   -2488.4760208955677
+  ],
+  "routeMs": 2,
+  "walk": {
+   "ok": true,
+   "metres": 3049.8821594868773,
+   "steps": 10183
+  }
+ },
+ {
+  "id": "museum:east",
+  "kind": "old",
+  "name": "泉州博物馆东门房",
+  "target": [
+   -517.4346688275907,
+   -2480.8998643266423
+  ],
+  "routeMs": 1,
+  "walk": {
+   "ok": true,
+   "metres": 3034.4300575623492,
+   "steps": 10132
+  }
+ },
+ {
+  "id": "luoyang:zhaohui",
+  "kind": "old",
+  "name": "昭惠庙",
+  "target": [
+   9337.960017596972,
+   -4722.319073164121
+  ],
+  "routeMs": 7,
+  "walk": {
+   "ok": true,
+   "metres": 11954.642303304776,
+   "steps": 38736
+  }
+ },
+ {
+  "id": "luoyang:north-w",
+  "kind": "old",
+  "name": "洛阳桥北端西塔",
+  "target": [
+   9237.861273260512,
+   -4619.384571329941
+  ],
+  "routeMs": 7,
+  "walk": {
+   "ok": true,
+   "metres": 11795.725890046604,
+   "steps": 38218
+  }
+ },
+ {
+  "id": "luoyang:north-e",
+  "kind": "old",
+  "name": "洛阳桥北端东塔",
+  "target": [
+   9239.214615916473,
+   -4618.531070506535
+  ],
+  "routeMs": 6,
+  "walk": {
+   "ok": true,
+   "metres": 11795.829018127897,
+   "steps": 38219
+  }
+ },
+ {
+  "id": "luoyang:moon",
+  "kind": "old",
+  "name": "月光菩萨经幢",
+  "target": [
+   9104.420146642766,
+   -4429.582611402059
+  ],
+  "routeMs": 8,
+  "walk": {
+   "ok": true,
+   "metres": 11562.913379204021,
+   "steps": 37466
+  }
+ },
+ {
+  "id": "luoyang:island",
+  "kind": "old",
+  "name": "中洲北端石塔",
+  "target": [
+   8983.212709168703,
+   -4242.763588740496
+  ],
+  "routeMs": 7,
+  "walk": {
+   "ok": true,
+   "metres": 11340.222786232443,
+   "steps": 36747
+  }
+ },
+ {
+  "id": "luoyang:middle",
+  "kind": "old",
+  "name": "洛阳桥中亭",
+  "target": [
+   8967.285897521588,
+   -4223.133339868989
+  ],
+  "routeMs": 6,
+  "walk": {
+   "ok": true,
+   "metres": 11318.569905227081,
+   "steps": 36677
+  }
+ },
+ {
+  "id": "luoyang:house",
+  "kind": "old",
+  "name": "中洲石厝",
+  "target": [
+   8944.481854160023,
+   -4206.658036947225
+  ],
+  "routeMs": 7,
+  "walk": {
+   "ok": true,
+   "metres": 11301.687142196155,
+   "steps": 36622
+  }
+ },
+ {
+  "id": "luoyang:tablet",
+  "kind": "old",
+  "name": "天下第一桥碑亭",
+  "target": [
+   8950.772016215828,
+   -4189.449787143375
+  ],
+  "routeMs": 7,
+  "walk": {
+   "ok": true,
+   "metres": 11283.746247892857,
+   "steps": 36565
+  }
+ },
+ {
+  "id": "luoyang:wind",
+  "kind": "old",
+  "name": "洛阳桥镇风塔",
+  "target": [
+   8941.425070622121,
+   -4158.694550059777
+  ],
+  "routeMs": 6,
+  "walk": {
+   "ok": true,
+   "metres": 11245.79368035452,
+   "steps": 36442
+  }
+ },
+ {
+  "id": "luoyang:south-w",
+  "kind": "old",
+  "name": "洛阳桥南段六角塔",
+  "target": [
+   8895.557464003889,
+   -4081.5729434039113
+  ],
+  "routeMs": 7,
+  "walk": {
+   "ok": true,
+   "metres": 11156.979487684748,
+   "steps": 36155
+  }
+ },
+ {
+  "id": "luoyang:south-e",
+  "kind": "old",
+  "name": "洛阳桥南段东塔",
+  "target": [
+   8897.756645819825,
+   -4080.186004565876
+  ],
+  "routeMs": 5,
+  "walk": {
+   "ok": true,
+   "metres": 11156.876850783705,
+   "steps": 36153
+  }
+ }
+]

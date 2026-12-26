@@ -1,0 +1,378 @@
+{
+  "offline": false,
+  "errors": [],
+  "tests": [
+    {
+      "id": "shijing",
+      "start": [
+        -16132.945857724564,
+        33138.14297159075
+      ],
+      "dock": {
+        "ship": true,
+        "dock": true,
+        "yawError": 0
+      },
+      "planned": {
+        "ok": true,
+        "distance": 6418.662578582768,
+        "walk": 2,
+        "ferry": "shijing",
+        "after": 5
+      },
+      "landing": {
+        "x": -13541.418102804748,
+        "z": 38766.42317108818,
+        "ok": true,
+        "nav": true,
+        "steps": 5,
+        "transfers": 0,
+        "waypoint": "street:q5-c-40437f88989df466"
+      },
+      "samples": 1125,
+      "sailingSamples": 644,
+      "maxRouteError": 5.5322402934491206e-12,
+      "returnError": 0
+    },
+    {
+      "id": "nanpu",
+      "start": [
+        39315.77929862386,
+        -27975.516263639678
+      ],
+      "dock": {
+        "ship": true,
+        "dock": true,
+        "yawError": 0
+      },
+      "planned": {
+        "ok": true,
+        "distance": 3018.13330455218,
+        "walk": 2,
+        "ferry": "nanpu",
+        "after": 7
+      },
+      "landing": {
+        "x": 41299.956107023296,
+        "z": -29556.71519288266,
+        "ok": true,
+        "nav": true,
+        "steps": 7,
+        "transfers": 0,
+        "waypoint": "street:q5-c-8d055e3be1f43f04"
+      },
+      "samples": 930,
+      "sailingSamples": 600,
+      "maxRouteError": 4.1437253841212616e-12,
+      "returnError": 0
+    }
+  ],
+  "journeys": {
+    "moved": [],
+    "islands": [
+      {
+        "id": "q5-c-40437f88989df466",
+        "route": "shijing",
+        "before": 47253.50072036231,
+        "crossing": 6332.625393388425,
+        "after": 86.0371851943428,
+        "distance": 53672.16329895348
+      },
+      {
+        "id": "q5-c-68f1b72f162f3b28",
+        "route": "shijing",
+        "before": 47253.50072036231,
+        "crossing": 6332.625393388425,
+        "after": 371.2294241486976,
+        "distance": 53957.35553790783
+      },
+      {
+        "id": "q5-c-c637cd500c6d4265",
+        "route": "shijing",
+        "before": 47253.50072036231,
+        "crossing": 6332.625393388425,
+        "after": 262.6333723696176,
+        "distance": 53848.75948612875
+      },
+      {
+        "id": "q5-c-1fa7d2e3e6ecb261",
+        "route": "shijing",
+        "before": 47253.50072036231,
+        "crossing": 6332.625393388425,
+        "after": 310.66693129456274,
+        "distance": 53896.793045053695
+      },
+      {
+        "id": "q5-c-8d055e3be1f43f04",
+        "route": "nanpu",
+        "before": 92651.59277648442,
+        "crossing": 2851.0437130682835,
+        "after": 167.08959148389798,
+        "distance": 95669.72608092011
+      }
+    ],
+    "doors": [
+      {
+        "id": "base-lot:1542",
+        "door": [
+          -34.8916019,
+          1743.2714892
+        ],
+        "approach": 20.27041915323689,
+        "distance": 2084.7024641591925
+      },
+      {
+        "id": "base-lot:1543",
+        "door": [
+          -26.8066451,
+          1748.4444608
+        ],
+        "approach": 25.495179667373627,
+        "distance": 2089.927224673326
+      }
+    ],
+    "eastCheck": {
+      "ok": true,
+      "reason": "",
+      "samples": 1582,
+      "distance": 78.94227438071292
+    },
+    "layers": [
+      {
+        "id": "network:rw11-681",
+        "kind": "overpass",
+        "start": 121.8,
+        "samples": 810
+      },
+      {
+        "id": "network:rw11-611",
+        "kind": "overpass",
+        "start": 1.2,
+        "samples": 1231
+      },
+      {
+        "id": "network:rw11-579",
+        "kind": "overpass",
+        "start": 3.2,
+        "samples": 862
+      },
+      {
+        "id": "network:rw11-378",
+        "kind": "overpass",
+        "start": 1,
+        "samples": 602
+      },
+      {
+        "id": "network:rw11-666",
+        "kind": "overpass",
+        "start": 3.2,
+        "samples": 825
+      },
+      {
+        "id": "network:rw11-262",
+        "kind": "overpass",
+        "start": 102.2,
+        "samples": 701
+      },
+      {
+        "id": "network:rw11-263",
+        "kind": "overpass",
+        "start": 330,
+        "samples": 743
+      },
+      {
+        "id": "network:rw11-662",
+        "kind": "overpass",
+        "start": 1,
+        "samples": 706
+      },
+      {
+        "id": "network:rw12-689",
+        "kind": "footbridge",
+        "start": 845.9842047156668,
+        "samples": 164
+      },
+      {
+        "id": "network:rw12-645",
+        "kind": "footbridge",
+        "start": 0.2999990394693839,
+        "samples": 280
+      },
+      {
+        "id": "network:rw12-701",
+        "kind": "footbridge",
+        "start": 0.29999279803553325,
+        "samples": 133
+      },
+      {
+        "id": "network:rw12-700",
+        "kind": "footbridge",
+        "start": 529.1008653529354,
+        "samples": 136
+      },
+      {
+        "id": "network:rw12-563",
+        "kind": "footbridge",
+        "start": 0,
+        "samples": 828
+      },
+      {
+        "id": "network:rw12-564",
+        "kind": "footbridge",
+        "start": 0,
+        "samples": 495
+      },
+      {
+        "id": "network:rw12-565",
+        "kind": "footbridge",
+        "start": 0.29957377706140864,
+        "samples": 520
+      },
+      {
+        "id": "network:rw12-592",
+        "kind": "footbridge",
+        "start": 0.2990540292321162,
+        "samples": 283
+      },
+      {
+        "id": "network:rw12-636",
+        "kind": "footbridge",
+        "start": 0.27922036635724634,
+        "samples": 154
+      },
+      {
+        "id": "network:rw12-633",
+        "kind": "footbridge",
+        "start": 238.9526581985619,
+        "samples": 166
+      },
+      {
+        "id": "network:rw12-634",
+        "kind": "footbridge",
+        "start": 0.2808730940422741,
+        "samples": 151
+      },
+      {
+        "id": "network:rw12-632",
+        "kind": "overpass",
+        "start": 9.21041089872481,
+        "samples": 933
+      },
+      {
+        "id": "network:rw12-89",
+        "kind": "footbridge",
+        "start": 1.3105825232858699,
+        "samples": 134
+      },
+      {
+        "id": "network:rw12-652",
+        "kind": "footbridge",
+        "start": 0.2635765642372725,
+        "samples": 163
+      },
+      {
+        "id": "network:rw12-578",
+        "kind": "footbridge",
+        "start": 65.54793359470008,
+        "samples": 133
+      },
+      {
+        "id": "network:rw12-585",
+        "kind": "footbridge",
+        "start": 0.29474029576310645,
+        "samples": 138
+      },
+      {
+        "id": "network:rw12-684",
+        "kind": "footbridge",
+        "start": 0.2948623644673365,
+        "samples": 304
+      },
+      {
+        "id": "network:rw12-546",
+        "kind": "footbridge",
+        "start": 0.29973686378563436,
+        "samples": 280
+      },
+      {
+        "id": "network:rw12-608",
+        "kind": "footbridge",
+        "start": 0.299140806998758,
+        "samples": 568
+      },
+      {
+        "id": "network:rw12-665",
+        "kind": "footbridge",
+        "start": 0.29956012540578403,
+        "samples": 545
+      },
+      {
+        "id": "network:rw12-435",
+        "kind": "footbridge",
+        "start": 53.53014634200319,
+        "samples": 139
+      },
+      {
+        "id": "network:rw12-435",
+        "kind": "footbridge",
+        "start": 399.2341931301052,
+        "samples": 157
+      },
+      {
+        "id": "network:rw12-294",
+        "kind": "footbridge",
+        "start": 26.284097690491976,
+        "samples": 134
+      },
+      {
+        "id": "network:rw12-628",
+        "kind": "footbridge",
+        "start": 0.29858356632047034,
+        "samples": 141
+      },
+      {
+        "id": "network:rw12-587",
+        "kind": "footbridge",
+        "start": 0.29947107074198254,
+        "samples": 136
+      },
+      {
+        "id": "network:rw12-259",
+        "kind": "footbridge",
+        "start": 1.3100266786056327,
+        "samples": 416
+      },
+      {
+        "id": "network:rw12-352",
+        "kind": "footbridge",
+        "start": 1.3101512962050839,
+        "samples": 652
+      },
+      {
+        "id": "network:rw12-427",
+        "kind": "footbridge",
+        "start": 1.318080184541044,
+        "samples": 181
+      },
+      {
+        "id": "network:rw12-545",
+        "kind": "underAqueduct",
+        "start": 0,
+        "samples": 44
+      },
+      {
+        "id": "network:rw12-649",
+        "kind": "footbridge",
+        "start": 0.2999219823307797,
+        "samples": 135
+      },
+      {
+        "id": "network:rw13-3ee2d4110fca434e",
+        "kind": "footbridge",
+        "start": 0,
+        "samples": 103
+      }
+    ],
+    "walkSamples": 728302
+  }
+}

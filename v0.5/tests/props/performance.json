@@ -1,0 +1,85 @@
+{
+  "viewport": {
+    "width": 1500,
+    "height": 844
+  },
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002504) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "browser": "159.0.8154.113",
+  "runs": [
+    {
+      "name": "daylight",
+      "elapsedMs": 4017,
+      "frames": 241,
+      "fps": 60,
+      "p50Ms": 16.7,
+      "p95Ms": 16.8,
+      "p99Ms": 16.8,
+      "over33ms": 0,
+      "endDraw": 570,
+      "endTriangles": 1377264,
+      "id": 0,
+      "shots": 0,
+      "bursts": 0
+    },
+    {
+      "name": "continuous soup",
+      "elapsedMs": 6000,
+      "frames": 360,
+      "fps": 60,
+      "p50Ms": 16.7,
+      "p95Ms": 16.8,
+      "p99Ms": 16.8,
+      "over33ms": 0,
+      "endDraw": 577,
+      "endTriangles": 1393850,
+      "id": 1,
+      "shots": 51,
+      "bursts": 0
+    },
+    {
+      "name": "night",
+      "elapsedMs": 4000,
+      "frames": 240,
+      "fps": 60,
+      "p50Ms": 16.7,
+      "p95Ms": 16.8,
+      "p99Ms": 16.8,
+      "over33ms": 0,
+      "endDraw": 584,
+      "endTriangles": 1371886,
+      "id": 0,
+      "shots": 51,
+      "bursts": 0
+    },
+    {
+      "name": "sparkler",
+      "elapsedMs": 4000,
+      "frames": 240,
+      "fps": 60,
+      "p50Ms": 16.7,
+      "p95Ms": 16.8,
+      "p99Ms": 16.8,
+      "over33ms": 0,
+      "endDraw": 575,
+      "endTriangles": 1368712,
+      "id": 2,
+      "shots": 51,
+      "bursts": 0
+    },
+    {
+      "name": "fireworks",
+      "elapsedMs": 6017,
+      "frames": 361,
+      "fps": 60,
+      "p50Ms": 16.7,
+      "p95Ms": 16.8,
+      "p99Ms": 16.8,
+      "over33ms": 0,
+      "endDraw": 598,
+      "endTriangles": 1382320,
+      "id": 3,
+      "shots": 51,
+      "bursts": 4
+    }
+  ]
+}

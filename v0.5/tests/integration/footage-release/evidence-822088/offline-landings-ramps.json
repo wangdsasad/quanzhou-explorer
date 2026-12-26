@@ -1,0 +1,274 @@
+{
+  "lower": [
+    {
+      "id": "rw11-666",
+      "line": [
+        [
+          21381.49,
+          -12394.31
+        ],
+        [
+          21394.59,
+          -12396.2
+        ]
+      ],
+      "ok": true,
+      "reason": "",
+      "samples": 266,
+      "distance": 13.23563749881236
+    },
+    {
+      "id": "rw11-666",
+      "line": [
+        [
+          21394.59,
+          -12396.2
+        ],
+        [
+          21381.49,
+          -12394.31
+        ]
+      ],
+      "ok": true,
+      "reason": "",
+      "samples": 266,
+      "distance": 13.23563749881236
+    },
+    {
+      "id": "rw11-579",
+      "line": [
+        [
+          14389.16142857143,
+          -4343.048571428571
+        ],
+        [
+          14377.85,
+          -4425.13
+        ]
+      ],
+      "ok": true,
+      "reason": "",
+      "samples": 1659,
+      "distance": 82.85716222906004
+    },
+    {
+      "id": "rw11-579",
+      "line": [
+        [
+          14377.85,
+          -4425.13
+        ],
+        [
+          14389.16142857143,
+          -4343.048571428571
+        ]
+      ],
+      "ok": true,
+      "reason": "",
+      "samples": 1659,
+      "distance": 82.85716222906004
+    },
+    {
+      "id": "rw12-632",
+      "line": [
+        [
+          23199.916666666668,
+          -18210.93
+        ],
+        [
+          23264.11,
+          -18201.42
+        ]
+      ],
+      "ok": true,
+      "reason": "",
+      "samples": 1299,
+      "distance": 64.89394536044301
+    },
+    {
+      "id": "rw12-632",
+      "line": [
+        [
+          23264.11,
+          -18201.42
+        ],
+        [
+          23199.916666666668,
+          -18210.93
+        ]
+      ],
+      "ok": true,
+      "reason": "",
+      "samples": 1299,
+      "distance": 64.89394536044301
+    },
+    {
+      "id": "rw12-632",
+      "line": [
+        [
+          23352.78,
+          -18193.88
+        ],
+        [
+          23277.97,
+          -18199.27
+        ]
+      ],
+      "ok": true,
+      "reason": "",
+      "samples": 1502,
+      "distance": 75.00392123082344
+    },
+    {
+      "id": "rw12-632",
+      "line": [
+        [
+          23277.97,
+          -18199.27
+        ],
+        [
+          23352.78,
+          -18193.88
+        ]
+      ],
+      "ok": true,
+      "reason": "",
+      "samples": 1502,
+      "distance": 75.00392123082344
+    }
+  ],
+  "upper": [
+    {
+      "id": "network:rw11-579",
+      "same": true,
+      "paired": true,
+      "checks": [
+        {
+          "ok": true,
+          "reason": "",
+          "samples": 1851,
+          "distance": 92.48715897956504
+        },
+        {
+          "ok": true,
+          "reason": "",
+          "samples": 1851,
+          "distance": 92.48715897956504
+        },
+        {
+          "ok": true,
+          "reason": "",
+          "samples": 1558,
+          "distance": 77.80000000000054
+        },
+        {
+          "ok": true,
+          "reason": "",
+          "samples": 1558,
+          "distance": 77.80000000000004
+        }
+      ]
+    },
+    {
+      "id": "network:rw11-666",
+      "same": true,
+      "paired": true,
+      "checks": [
+        {
+          "ok": true,
+          "reason": "",
+          "samples": 1764,
+          "distance": 88.14689011838777
+        },
+        {
+          "ok": true,
+          "reason": "",
+          "samples": 1764,
+          "distance": 88.14689011838777
+        },
+        {
+          "ok": true,
+          "reason": "",
+          "samples": 1547,
+          "distance": 77.20000000000157
+        },
+        {
+          "ok": true,
+          "reason": "",
+          "samples": 1547,
+          "distance": 77.20000000000013
+        }
+      ]
+    },
+    {
+      "id": "network:rw12-632",
+      "same": true,
+      "paired": true,
+      "checks": [
+        {
+          "ok": true,
+          "reason": "",
+          "samples": 2536,
+          "distance": 126.73688938548754
+        },
+        {
+          "ok": true,
+          "reason": "",
+          "samples": 2536,
+          "distance": 126.736889385487
+        },
+        {
+          "ok": true,
+          "reason": "",
+          "samples": 1862,
+          "distance": 92.92896988996351
+        },
+        {
+          "ok": true,
+          "reason": "",
+          "samples": 1862,
+          "distance": 92.92896988996365
+        }
+      ]
+    }
+  ],
+  "buildings": {
+    "checked": 37087,
+    "samples": 1578372,
+    "failed": []
+  },
+  "affected": {
+    "id": "q5-i-292c048ddb71c742",
+    "path": [
+      [
+        23238.2432,
+        -18210.6301
+      ],
+      [
+        23237.4636,
+        -18205.3676
+      ]
+    ],
+    "roadId": "q5-r-2d09a1723c7c9fee",
+    "streetId": "q5-c-2d09a1723c7c9fee",
+    "sceneRoadId": "base:14533",
+    "approach": [
+      {
+        "ok": true,
+        "reason": "",
+        "samples": 108,
+        "distance": 5.319932556900688
+      },
+      {
+        "ok": true,
+        "reason": "",
+        "samples": 108,
+        "distance": 5.319932556900688
+      }
+    ],
+    "clearance": {
+      "floor": 0,
+      "blocked": false
+    }
+  }
+}

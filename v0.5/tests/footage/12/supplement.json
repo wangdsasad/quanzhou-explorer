@@ -1,0 +1,502 @@
+{
+  "videos": [
+    {
+      "id": "g12b-eastwalk",
+      "url": "https://www.bilibili.com/video/BV1kvANzyEn5/",
+      "title": "周六实拍泉州市东街 西街 人又爆满了",
+      "platform": "哔哩哔哩",
+      "publisher": "周队长-",
+      "date": "2026-03-22",
+      "access": "打开正片页按播放器起点定位，普通清晰度，暂停核对路口、站台、门面变化。发布日期不代替拍摄日期。"
+    },
+    {
+      "id": "g12b-wc",
+      "url": "https://www.bilibili.com/video/BV1tPnVzSEzX/",
+      "title": "【泉州公交·古城通江南】泉州40路POV 客运中心站-新塘·尚好家园",
+      "platform": "哔哩哔哩",
+      "publisher": "羽毛飘世界",
+      "date": "2025-09-26",
+      "access": "打开正片页按播放器起点定位，普通清晰度，暂停核对路口、站台、门面变化。发布日期不代替拍摄日期。"
+    }
+  ],
+  "frames": [
+    {
+      "id": "g12b-hgate-107.5",
+      "videoId": "g15-eastbus",
+      "time": "00:01:47.500",
+      "proof": "tests/footage/12/frames/hgate-107.5.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "从庄府巷对着区政府门柱和旗列转南。"
+    },
+    {
+      "id": "g12b-hgate-109.3",
+      "videoId": "g15-eastbus",
+      "time": "00:01:49.300",
+      "proof": "tests/footage/12/frames/hgate-109.3.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "转向后右手临街深灰窗框和浅色立柱，首层红底横檐。"
+    },
+    {
+      "id": "g12b-hgate-109.6",
+      "videoId": "g15-eastbus",
+      "time": "00:01:49.600",
+      "proof": "tests/footage/12/frames/hgate-109.6.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "紧贴门柱一侧的沿街首层，永相逢横匾下有收起的浅色卷帘、竖框与深色窗扇。"
+    },
+    {
+      "id": "g12b-hgate-110.5",
+      "videoId": "g15-eastbus",
+      "time": "00:01:50.500",
+      "proof": "tests/footage/12/frames/hgate-110.5.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "再向南见海滨楼顶和蓝色新门街路牌，右侧店面转为窄排商铺。"
+    },
+    {
+      "id": "g12b-eblock-785",
+      "videoId": "g12b-eastwalk",
+      "time": "00:13:05",
+      "proof": "tests/footage/12/frames/eblock-785.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "从钟楼东侧斑马线正对东北角百货裙楼首层快餐店。"
+    },
+    {
+      "id": "g12b-eblock-805",
+      "videoId": "g12b-eastwalk",
+      "time": "00:13:25",
+      "proof": "tests/footage/12/frames/eblock-805.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "已经横过东街，沿北侧人行道东行，店外黄黑矮栏与行道树依次排列。"
+    },
+    {
+      "id": "g12b-eblock-860",
+      "videoId": "g12b-eastwalk",
+      "time": "00:14:20",
+      "proof": "tests/footage/12/frames/eblock-860.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "过百货东端后，路左连续玻璃面和浅色竖框，上方浅灰挑檐与细红下带，路右前方为候车亭。"
+    },
+    {
+      "id": "g12b-eblock-870",
+      "videoId": "g12b-eastwalk",
+      "time": "00:14:30",
+      "proof": "tests/footage/12/frames/eblock-870.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "北侧玻璃门店转到左边，前方棕色站棚接着路树，隔街灰色首层柱廊。"
+    },
+    {
+      "id": "g12b-eblock-880",
+      "videoId": "g12b-eastwalk",
+      "time": "00:14:40",
+      "proof": "tests/footage/12/frames/eblock-880.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "北侧候车亭旁往东南看，隔街为南排暗灰色檐廊与红墙，柱间内退店面，上方成列窗格。"
+    },
+    {
+      "id": "g12b-eblock-890",
+      "videoId": "g12b-eastwalk",
+      "time": "00:14:50",
+      "proof": "tests/footage/12/frames/eblock-890.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "经过站棚，左手玻璃店面收头过渡到红底挑檐，再往东见施工围板。"
+    },
+    {
+      "id": "g12b-eblock-935",
+      "videoId": "g12b-eastwalk",
+      "time": "00:15:35",
+      "proof": "tests/footage/12/frames/eblock-935.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "沿街到钟楼街面警务站，前面十字口东北及东南端为两栋红色弧面楼。"
+    },
+    {
+      "id": "g12b-ecross-882",
+      "videoId": "g12b-eastwalk",
+      "time": "00:14:42",
+      "proof": "tests/footage/12/frames/ecross-882.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "从棕色站棚西端向南排，树后红墙的浅色窗框、灰色带状压檐与首层柱间门面共存。"
+    },
+    {
+      "id": "g12b-wc-132",
+      "videoId": "g12b-wc",
+      "time": "00:02:12",
+      "proof": "tests/footage/12/frames/wc-132.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "西行穿过县后街路口，画面左为十字口西南侧转角，东侧墙有竖向分格，转到北面后有横向浅带，黄顶候车亭在转角里面。"
+    },
+    {
+      "id": "g12b-wc-133",
+      "videoId": "g12b-wc",
+      "time": "00:02:13",
+      "proof": "tests/footage/12/frames/wc-133.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "已过斑马线，左侧黄顶站棚和右侧蓝白警务站牌一前一后，往钟楼直行。"
+    },
+    {
+      "id": "g12b-ecross-913",
+      "videoId": "g12b-eastwalk",
+      "time": "00:15:13",
+      "proof": "tests/footage/12/frames/ecross-913.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "沿北侧警务站前人行道向东看，右侧黄顶候车亭背后是路口西侧的局部上层，正前另见红色街角楼。"
+    },
+    {
+      "id": "g12b-ecross-916",
+      "videoId": "g12b-eastwalk",
+      "time": "00:15:16",
+      "proof": "tests/footage/12/frames/ecross-916.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "近侧站棚正上方，角楼临东街一侧的上层窗间有红色竖带和浅灰水平窗下墙，首层被遮蔽。"
+    }
+  ],
+  "streets": [
+    {
+      "streetId": "lc-r2-osm-road-lc-09c531060f3f21eb",
+      "frameIds": [
+        "g12b-hgate-110.5"
+      ],
+      "anchors": [
+        "庄府巷正对区政府旗列和两根白球门柱，左转后本楼在右",
+        "永相逢门头和 OSM 5613702364 同址，后续新门街路牌与海滨楼在正前方"
+      ],
+      "note": "核定镜头经过的局部路面，不外推全段。"
+    },
+    {
+      "streetId": "lc-r2-osm-road-lc-09c531060f3f21eb",
+      "frameIds": [
+        "g12b-hgate-109.6",
+        "g12b-hgate-109.3",
+        "g12b-hgate-107.5"
+      ],
+      "anchors": [
+        "庄府巷正对区政府旗列和两根白球门柱，左转后本楼在右",
+        "永相逢门头和 OSM 5613702364 同址，后续新门街路牌与海滨楼在正前方"
+      ],
+      "note": "仅补证本栋局部或周边环境，未以该组帧另计道路。",
+      "attachmentOnly": true
+    },
+    {
+      "streetId": "lc-r2-osm-road-lc-43c5c4add9133b50",
+      "frameIds": [
+        "g12b-eblock-860",
+        "g12b-eblock-805",
+        "g12b-eblock-870",
+        "g12b-eblock-890"
+      ],
+      "anchors": [
+        "自钟楼东斑马线横过街道至快餐店，向东走完黄黑护栏后为下一排，西侧专模止于约 x=64",
+        "原钟楼北侧站点 14167006574 位于 (99.92,15.30)，站棚西端正对玻璃门面，东端接红檐及施工围板"
+      ],
+      "note": "核定镜头经过的局部路面，不外推全段。"
+    },
+    {
+      "streetId": "lc-r2-osm-road-lc-43c5c4add9133b50",
+      "frameIds": [
+        "g12b-eblock-785"
+      ],
+      "anchors": [
+        "自钟楼东斑马线横过街道至快餐店，向东走完黄黑护栏后为下一排，西侧专模止于约 x=64",
+        "原钟楼北侧站点 14167006574 位于 (99.92,15.30)，站棚西端正对玻璃门面，东端接红檐及施工围板"
+      ],
+      "note": "仅补证本栋局部或周边环境，未以该组帧另计道路。",
+      "attachmentOnly": true
+    },
+    {
+      "streetId": "lc-r2-osm-road-lc-e8867adc66f6334d",
+      "frameIds": [
+        "g12b-ecross-882",
+        "g12b-eblock-880",
+        "g12b-eblock-870"
+      ],
+      "anchors": [
+        "从北侧候车亭横过车道看南排，在南侧候车亭以西出现一排平直檐廊",
+        "向东尽头有路口红色弧角楼，近侧灰色带状檐下为连续立柱，避开东西两端转角"
+      ],
+      "note": "核定镜头经过的局部路面，不外推全段。"
+    },
+    {
+      "streetId": "lc-r2-osm-road-lc-e8867adc66f6334d",
+      "frameIds": [
+        "g12b-eblock-935"
+      ],
+      "anchors": [
+        "从北侧候车亭横过车道看南排，在南侧候车亭以西出现一排平直檐廊",
+        "向东尽头有路口红色弧角楼，近侧灰色带状檐下为连续立柱，避开东西两端转角"
+      ],
+      "note": "仅补证本栋局部或周边环境，未以该组帧另计道路。",
+      "attachmentOnly": true
+    },
+    {
+      "streetId": "lc-r2-osm-road-lc-e8867adc66f6334d",
+      "frameIds": [
+        "g12b-ecross-916",
+        "g12b-ecross-913",
+        "g12b-wc-132",
+        "g12b-wc-133"
+      ],
+      "anchors": [
+        "南侧钟楼候车亭节点 8566824318 距本轮廓北边约五米，近侧黄顶棚背后露出转角上层",
+        "步行东向与公交西向交叉比对，黄顶站棚在县后街横口西侧，北侧正对警务站；十字口东侧的大弧楼未取样"
+      ],
+      "note": "核定镜头经过的局部路面，不外推全段。"
+    }
+  ],
+  "buildings": [
+    {
+      "buildingId": "lc-bld-osm-way-1582797669-p01-lc",
+      "streetId": "lc-r2-osm-road-lc-09c531060f3f21eb",
+      "frameIds": [
+        "g12b-hgate-109.6",
+        "g12b-hgate-109.3",
+        "g12b-hgate-107.5",
+        "g12b-hgate-110.5"
+      ],
+      "anchors": [
+        "庄府巷正对区政府旗列和两根白球门柱，左转后本楼在右",
+        "永相逢门头和 OSM 5613702364 同址，后续新门街路牌与海滨楼在正前方"
+      ],
+      "region": [
+        0.0,
+        0.14751,
+        0.59806,
+        0.77969
+      ],
+      "note": "只核靠区政府一侧的首层和横檐，不重现文字、标志及窗贴，不据此计算上层。",
+      "params": {
+        "ground": {
+          "frameIds": [
+            "g12b-hgate-109.6",
+            "g12b-hgate-109.3"
+          ],
+          "value": "浅色卷帘及立柱分隔的玻璃门面",
+          "note": "可见横向帘片、窄立柱、玻璃上缘暗框，非整间封墙。",
+          "method": "visible"
+        },
+        "eave": {
+          "frameIds": [
+            "g12b-hgate-109.3",
+            "g12b-hgate-109.6"
+          ],
+          "value": "浅框包红底连续横檐",
+          "note": "连续两帧辨认厚边和下沿挑出。",
+          "method": "visible"
+        },
+        "trim": {
+          "frameIds": [
+            "g12b-hgate-109.6"
+          ],
+          "value": "#D0524B",
+          "note": "横匾右端暗红底，原截图矩形 (310, 97, 376, 137) 各通道中值，仅作光照下估计。",
+          "method": "estimate"
+        },
+        "doorColor": {
+          "frameIds": [
+            "g12b-hgate-109.6"
+          ],
+          "value": "#D2CACA",
+          "note": "收起的浅色帘片，原截图矩形 (215, 279, 296, 322) 各通道中值，仅作光照下估计。",
+          "method": "estimate"
+        }
+      },
+      "face": {
+        "edge": 1
+      }
+    },
+    {
+      "buildingId": "lc-bld-osm-way-1509403880-p01-lc",
+      "streetId": "lc-r2-osm-road-lc-43c5c4add9133b50",
+      "frameIds": [
+        "g12b-eblock-860",
+        "g12b-eblock-785",
+        "g12b-eblock-805",
+        "g12b-eblock-870",
+        "g12b-eblock-890"
+      ],
+      "anchors": [
+        "自钟楼东斑马线横过街道至快餐店，向东走完黄黑护栏后为下一排，西侧专模止于约 x=64",
+        "原钟楼北侧站点 14167006574 位于 (99.92,15.30)，站棚西端正对玻璃门面，东端接红檐及施工围板"
+      ],
+      "region": [
+        0.27802,
+        0.02874,
+        0.55819,
+        0.4636
+      ],
+      "note": "只取北侧站棚对应的首层中段，避免将玻璃和灯饰铺满整栋。树冠以上及两端未核。",
+      "params": {
+        "ground": {
+          "frameIds": [
+            "g12b-eblock-860",
+            "g12b-eblock-870"
+          ],
+          "value": "玻璃面后退，浅色竖框间有细红横线",
+          "note": "取车站对面一层的局部玻璃与立框，不录原商业字样。",
+          "method": "visible"
+        },
+        "eave": {
+          "frameIds": [
+            "g12b-eblock-860",
+            "g12b-eblock-890"
+          ],
+          "value": "浅色外挑平檐，下面有窄红带",
+          "note": "近侧卷帘和东边的红招是相邻铺面，不扩展到两侧。",
+          "method": "visible"
+        },
+        "trim": {
+          "frameIds": [
+            "g12b-eblock-860"
+          ],
+          "value": "#8B8A85",
+          "note": "店面浅色竖边，原截图矩形 (310, 126, 322, 184) 各通道中值，仅作光照下估计。",
+          "method": "estimate"
+        }
+      },
+      "face": {
+        "edge": 0
+      }
+    },
+    {
+      "buildingId": "lc-bld-osm-way-1509435149-p01-lc",
+      "streetId": "lc-r2-osm-road-lc-e8867adc66f6334d",
+      "frameIds": [
+        "g12b-ecross-882",
+        "g12b-eblock-880",
+        "g12b-eblock-870",
+        "g12b-eblock-935"
+      ],
+      "anchors": [
+        "从北侧候车亭横过车道看南排，在南侧候车亭以西出现一排平直檐廊",
+        "向东尽头有路口红色弧角楼，近侧灰色带状檐下为连续立柱，避开东西两端转角"
+      ],
+      "region": [
+        0.53341,
+        0.01533,
+        0.99892,
+        0.46935
+      ],
+      "note": "只取朝北中段的灰檐、楼上局部红色墙面和浅色窗饰。树冠遮住楼顶，未数层数及窗列。",
+      "params": {
+        "ground": {
+          "frameIds": [
+            "g12b-ecross-882",
+            "g12b-eblock-880"
+          ],
+          "value": "连续方柱间内退首层橱窗",
+          "note": "相邻店面在同一直檐下，方柱在玻璃面前。",
+          "method": "visible"
+        },
+        "eave": {
+          "frameIds": [
+            "g12b-ecross-882",
+            "g12b-eblock-880"
+          ],
+          "value": "灰色宽横檐，上层局部红墙与浅色窗边",
+          "note": "只核站点对街一段，未据此使用商业标志。",
+          "method": "visible"
+        },
+        "wall": {
+          "frameIds": [
+            "g12b-ecross-882"
+          ],
+          "value": "#967F7D",
+          "note": "上层窗洞之间红褐墙面，原截图矩形 (716, 35, 730, 53) 各通道中值，仅作光照下估计。",
+          "method": "estimate"
+        },
+        "trim": {
+          "frameIds": [
+            "g12b-ecross-882"
+          ],
+          "value": "#6A675B",
+          "note": "首层灰色檐带，原截图矩形 (696, 147, 716, 153) 各通道中值，仅作光照下估计。",
+          "method": "estimate"
+        }
+      },
+      "face": {
+        "edge": 4
+      }
+    },
+    {
+      "buildingId": "lc-bld-osm-way-1509435150-p01-lc",
+      "streetId": "lc-r2-osm-road-lc-e8867adc66f6334d",
+      "frameIds": [
+        "g12b-ecross-916",
+        "g12b-ecross-913",
+        "g12b-wc-132",
+        "g12b-wc-133"
+      ],
+      "anchors": [
+        "南侧钟楼候车亭节点 8566824318 距本轮廓北边约五米，近侧黄顶棚背后露出转角上层",
+        "步行东向与公交西向交叉比对，黄顶站棚在县后街横口西侧，北侧正对警务站；十字口东侧的大弧楼未取样"
+      ],
+      "region": [
+        0.83082,
+        0.0,
+        0.99784,
+        0.34483
+      ],
+      "note": "仅北面最靠站棚一跨的上部灰色窗下带和红色窗间墙。未见整层高度，不能复制到侧面或首层。",
+      "params": {
+        "wall": {
+          "frameIds": [
+            "g12b-ecross-916"
+          ],
+          "value": "#A0786C",
+          "note": "画面右端上层窄竖向红色墙面，原截图矩形 (777, 105, 784, 128) 各通道中值，仅作光照下估计。",
+          "method": "estimate"
+        },
+        "trim": {
+          "frameIds": [
+            "g12b-ecross-916"
+          ],
+          "value": "#BEBCBB",
+          "note": "近角上层浅灰横向窗下墙，原截图矩形 (791, 101, 805, 114) 各通道中值，仅作光照下估计。",
+          "method": "estimate"
+        },
+        "eave": {
+          "frameIds": [
+            "g12b-ecross-913",
+            "g12b-ecross-916"
+          ],
+          "value": "红色竖向窗间墙与浅灰水平窗下带相交",
+          "note": "只核候车亭上沿以上的小段，未拿公交亭黄色顶棚作为楼檐。",
+          "method": "visible"
+        }
+      },
+      "face": {
+        "edge": 8
+      }
+    }
+  ]
+}

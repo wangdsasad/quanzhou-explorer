@@ -1,0 +1,275 @@
+[
+  {
+    "id": "js-cizao-kiln",
+    "name": "磁灶窑（金交椅山窑址）",
+    "district": "晋江市",
+    "town": "磁灶镇",
+    "lon": 118.46837,
+    "lat": 24.85289,
+    "yaw": 0,
+    "door": [0, 31],
+    "radius": 58,
+    "summary": "以金交椅山宋元龙窑遗址和坡地窑场为锚点，呈现山坡窑炉、作坊台地与当代遗址廊道的组合。模型是可漫游的场景概括，不是考古复原图。",
+    "style": {
+      "features": ["顺坡布置的龙窑遗址", "红瓦保护廊道", "作坊台地与低矮植被"],
+      "footprint_m": [68, 58],
+      "height_m": [3, 15],
+      "palette": ["土褐", "窑砖红", "灰石", "坡地绿"],
+      "basis": "OSM/Mapcarta 金交椅山窑址节点；公开考古介绍记录四条龙窑和坡地作坊。屋面节奏与小构件按低模概括。",
+      "confidence": "地图锚点高；整体坡向和廊道形态中；细部尺寸为程序化估算"
+    },
+    "sources": [
+      {"url": "https://mapcarta.com/zh/W1577520501", "title": "磁灶窑系金交椅山窑址地图", "kind": "map", "time": "", "note": "基于 OpenStreetMap 的遗址点位，坐标 118.46837 E, 24.85289 N。"},
+      {"url": "https://vs.cns.com.cn/video/detailTemp/94406.html?id=94406", "title": "探访福建晋江磁灶金交椅山古窑址：陶瓷文化延续千年", "kind": "lead", "time": "", "note": "公开视频详情页可检索到。未能直接播放或核对时码，未作为已看画面。"},
+      {"url": "https://www.jinjiangfeiyi.com/place-detail?id=23", "title": "磁灶窑陶瓷烧制技艺传习所", "kind": "text", "time": "", "note": "介绍窑址主题展示馆与陶瓷烧制技艺传习空间。"},
+      {"url": "https://www.fjdaily.com/app/content/2022-06/22/content_1494141.html", "title": "撒花！福建省新增多个考古遗址公园", "kind": "photo", "time": "", "note": "公開报道的配图搜索预览指向坡地遗址与红瓦步道，未据此估算精确尺寸。"}
+    ]
+  },
+  {
+    "id": "js-neikeng-station",
+    "name": "晋江站与内坑站前街区",
+    "district": "晋江市",
+    "town": "内坑镇",
+    "lon": 118.45415,
+    "lat": 24.79741,
+    "yaw": 0,
+    "door": [0, 27],
+    "radius": 66,
+    "summary": "以内坑镇境内的晋江站为定位点，表现铁路站房、站台雨棚、接驳道路和外围工贸街区。站房比例和朝向尚无现场机位核验。",
+    "style": {
+      "features": ["大跨站房入口", "多跨站台雨棚", "铁路与接驳车道", "低层工贸沿街面"],
+      "footprint_m": [74, 52],
+      "height_m": [4, 18],
+      "palette": ["浅灰", "玻璃蓝", "闽南红砖点缀", "站台混凝土灰"],
+      "basis": "OSM/Mapcarta 将晋江站标在内坑镇，模型采用常见铁路站房空间构成。Bilibili 公共视频仅核对到标题、作者和时长元数据，不能据此修订站房或街道样式。",
+      "confidence": "站点坐标高；站房形体中低；周边街区仅示意；视频场景未核实"
+    },
+    "sources": [
+      {"url": "https://mapcarta.com/29388946", "title": "Jinjiang Railway Station Map", "kind": "map", "time": "", "note": "列明其位于内坑镇，坐标 118.45415 E, 24.79741 N。"},
+      {"url": "https://www.jinjiang.gov.cn/yxjj/gkjj/xzqh/", "title": "行政区划", "kind": "text", "time": "", "note": "晋江市民政局行政区划表，用于核对内坑镇行政归属。"},
+      {"url": "https://www.jinjiang.gov.cn/xxgk/zfxxgkzl/zjdgk/13/zfxxgkml/202103/t20210325_2530009.htm", "title": "永和镇情况简介", "kind": "text", "time": "", "note": "用于核对相邻镇路网联系，不能替代内坑站场现场资料。"},
+      {"url": "https://www.bilibili.com/video/BV16cx4zoEHX", "title": "傍晚实拍晋江市内坑镇街景", "kind": "lead", "time": "", "note": "作者：周队长-。联网组仅核对到标题与 1055 秒时长元数据，街景内容和时码均未确认，因此未据此改变站房或沿街几何。"}
+    ]
+  },
+  {
+    "id": "js-anhai-anping-bridge",
+    "name": "安平桥东段与水岸步道",
+    "district": "晋江市",
+    "town": "安海镇",
+    "lon": 118.444638684,
+    "lat": 24.710294988,
+    "yaw": 1.814155178,
+    "door": [0, 0],
+    "radius": 82,
+    "summary": "将局部桥段对齐到带 bridge 标签的 OSM 折线，门点落在平桥面，短桥段两端以同高程坡道接向岸面。桥长在模型中大幅缩尺，实际折线用于方向和锚点校正。",
+    "style": {
+      "features": ["开放式连续石桥面", "纵向长石板及错缝横接", "叠砌石墩与开放跨间", "方柱单横栏", "桥头草地与雕塑组"],
+      "footprint_m": [44, 104],
+      "height_m": [0, 4],
+      "palette": ["浅灰粗面石材", "中浅灰石板", "低饱和青灰水面", "草地与石雕灰"],
+      "basis": "模型锚点为投影到 OSM bridge-tagged 折线段 (-14301.83,22701.34)—(-14502.37,22751.13) 的最近点 (-14338.942,22710.554)，yaw=1.814155178 按折线切向计算，局部 +Z 朝东偏北约 14 度。泉州台 00:00:01 支持窄直桥面与两侧水面关系；00:01:00 是岸上侧视，可见叠砌石墩和低横栏；00:01:15 为沿桥轴线的长板铺装和错缝；00:01:30 为近岸草地、雕塑和远桥，不作为林荫引桥证据。亭位、绝对桥端和石板精确尺寸不从这些透视帧推断。",
+      "confidence": "OSM 折线投影锚点和航向高；石桥可见构件中；纵向石板尺寸、桥端选段和桥头雕塑具体位置为低置信度示意"
+    },
+    "sources": [
+      {"url": "https://mapcarta.com/W630814415", "title": "Anping Bridge Map", "kind": "map", "time": "", "note": "安平桥景区节点坐标 118.44467 E, 24.71018 N。"},
+      {"url": "https://www.jinjiang.gov.cn/xxgk/zfxxgkzl/ml/06/202307/t20230719_2905809.htm", "title": "关于审定安平桥生态公园水利风景区规划范围的批复", "kind": "text", "time": "", "note": "列出景区东南西北边界参照道路与坐标，交叉核验桥周范围。"},
+      {"url": "https://www.youtube.com/watch?v=XKZ_dNdwZU4", "title": "4K实拍：晉江安海安平橋", "kind": "lead", "time": "", "note": "公开视频检索页显示实拍标题。没有直接查看播放画面，未记录时码。"},
+      {"url": "https://www.bilibili.com/video/BV1z4421F75W/", "title": "泉州安平桥：一座中古世纪的世界最长梁式石桥", "kind": "lead", "time": "", "note": "Bilibili 公开视频页文字提及方形、单边船形与双边船形桥墩。未直接播放或核对画面时码。"},
+      {"url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXDm8KCwpzDiMOdwoLDjHFw.html", "title": "〖走读泉州·安海〗千年古韵 盛世安海", "kind": "frame", "time": "00:00:01", "note": "来源：泉州广播电视台。实看正片快照为无人机高斜俯视，镜头大致沿桥轴线望向远岸，窄直浅灰桥面居中，水面分列两侧，远端可见桥头低矮树冠和城市天际线。罗盘方位未知，单帧不用于量跨数。"},
+      {"url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXDm8KCwpzDiMOdwoLDjHFw.html", "title": "〖走读泉州·安海〗千年古韵 盛世安海", "kind": "frame", "time": "00:01:00", "note": "来源：泉州广播电视台。实看正片快照中采访者站在岸边，身后侧视石桥可见叠砌石墩和低矮横栏。画面不支持可靠的栏高或单跨尺寸估算。"},
+      {"url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXDm8KCwpzDiMOdwoLDjHFw.html", "title": "〖走读泉州·安海〗千年古韵 盛世安海", "kind": "frame", "time": "00:01:15", "note": "来源：泉州广播电视台。实看正片快照为沿桥轴线的广角全景，清楚看到纵向长条石板、错缝和分段横向接缝，桥侧为方柱单横栏。不是鞋履近景，不从画面推算铺装厚度或精确板长。"},
+      {"url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXDm8KCwpzDiMOdwoLDjHFw.html", "title": "〖走读泉州·安海〗千年古韵 盛世安海", "kind": "frame", "time": "00:01:30", "note": "来源：泉州广播电视台。实看正片快照为近岸草地、雕塑群和游人，远处可见桥体。该帧不是林荫引桥，不用于补画树列或具体桥头方位。"},
+      {"url": "https://tv.cctv.com/2017/01/10/VIDEoL0ypOIqeEzzZDwxMr88170110.shtml", "title": "《记住乡愁 第三季》 20170110 第六集 安海镇——闽南侨乡 善行天下", "kind": "preview", "time": "10:00.000", "note": "作者/发布：央视网。联网组抽样画面可见临水的粗糙浅灰桥边石面。本条只作为石材粗糙度与浅灰色调依据，不推断桥宽、桥墩间距或全桥长度。"},
+      {"url": "https://tv.cctv.com/2017/01/10/VIDEoL0ypOIqeEzzZDwxMr88170110.shtml", "title": "《记住乡愁 第三季》 20170110 第六集 安海镇——闽南侨乡 善行天下", "kind": "preview", "time": "29:10.000", "note": "作者/发布：央视网。联网组抽样画面可见水面、小船、低岸和暖色晚光，未出现桥体。本模型仅将其用于低饱和水岸氛围配色，未据此增加桥墩、桥栏或岸线几何。"}
+    ]
+  },
+  {
+    "id": "js-dongshi-old-street",
+    "name": "东石古寨与侨乡街巷",
+    "district": "晋江市",
+    "town": "东石镇",
+    "lon": 118.45383,
+    "lat": 24.66734,
+    "yaw": 0,
+    "door": [0, 24],
+    "radius": 55,
+    "summary": "以东石镇中心点位为锚，表现古寨及老街中传统闽南红砖、灰石基座、窄巷和祠堂式屋脊。具体古寨院墙轮廓尚待现场画面核实。",
+    "style": {
+      "features": ["红砖与石构民居", "祠堂式高屋脊", "窄巷街廓", "侨乡商铺界面"],
+      "footprint_m": [61, 46],
+      "height_m": [3, 11],
+      "palette": ["红砖", "白灰", "青石", "灰瓦"],
+      "basis": "OSM/Mapcarta 东石镇坐标；东石镇政府列出东石古寨、白沙古战场和沿海聚落文化。建筑尺度为类型化估算。",
+      "confidence": "镇中心坐标高；古寨建筑细部中低；巷道布局为示意"
+    },
+    "sources": [
+      {"url": "https://mapcarta.com/15970184", "title": "Dongshi Map - Town", "kind": "map", "time": "", "note": "东石镇节点坐标 118.45383 E, 24.66734 N。"},
+      {"url": "https://www.jinjiang.gov.cn/xxgk/zfxxgkzl/zjdgk/12/zfxxgkml/202104/t20210408_2540798.htm", "title": "东石镇镇情简介", "kind": "text", "time": "", "note": "记载东石沿海、背山面水以及东石古寨等文物点。"},
+      {"url": "https://www.youtube.com/watch?v=A5rFQHaqutU", "title": "4K实拍：福建晋江东石古寨街景", "kind": "lead", "time": "", "note": "公开视频搜索页列出古寨、祠堂及街景路线。未播放原片，未核对任一时码。"},
+      {"url": "https://mzzj.quanzhou.gov.cn/mzzc/qzmzxcfm/201601/t20160106_2313536.htm", "title": "晋江市东石镇郭岑回族村", "kind": "photo", "time": "", "note": "泉州市民族宗教事务局公开的东石村街巷照片来源，所示为郭岑村，不能直接代表古寨立面。"}
+    ]
+  },
+  {
+    "id": "js-yonghe-stoneworks",
+    "name": "永和石材加工街区",
+    "district": "晋江市",
+    "town": "永和镇",
+    "lon": 118.5662,
+    "lat": 24.696,
+    "yaw": 0,
+    "door": [0, 26],
+    "radius": 64,
+    "summary": "以公开镇域坐标为近似锚点，按永和石材之乡及石材加工产业记录搭建石材展场、锯切棚、板材架和货车通道。具体工厂并非现场复刻。",
+    "style": {
+      "features": ["大跨度切割棚", "竖向板材架", "抛光石材样板墙", "装卸车道"],
+      "footprint_m": [74, 58],
+      "height_m": [3, 12],
+      "palette": ["花岗岩白", "灰黑石", "工业蓝灰", "锈红"],
+      "basis": "晋江市政府镇情材料记载永和石材产业与工业园；坐标参考镇域公开地名坐标。加工设备按行业常见形式概括。",
+      "confidence": "镇区锚点中；产业类型高；设备与厂房尺寸为程序化估算"
+    },
+    "sources": [
+      {"url": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E5%92%8C%E9%95%87_%28%E6%99%8B%E6%B1%9F%E5%B8%82%29", "title": "永和镇（晋江市）", "kind": "map", "time": "", "note": "公开条目给出镇坐标 24°41′46″N, 118°33′58″E；仅作近似镇域锚点。"},
+      {"url": "https://www.jinjiang.gov.cn/xxgk/zfxxgkzl/zjdgk/13/zfxxgkml/202103/t20210325_2530009.htm", "title": "永和镇情况简介", "kind": "text", "time": "", "note": "记录石材、鞋服纺织和绿色建材等产业，以及镇域主干路。"},
+      {"url": "https://www.jinjiang.gov.cn/xxgk/zfxxgkzl/bmzfxxgk/sthjj/zfxxgkml/202411/P020241114745359054310.pdf#page=24", "title": "永和镇历史遗留废弃矿山生态修复项目环境影响报告表", "kind": "text", "time": "", "note": "公开照片定位点及周边地貌文字，位置不用于本模型的镇中心几何。"}
+    ]
+  },
+  {
+    "id": "js-yinglin-apparel",
+    "name": "英林服装织造街区",
+    "district": "晋江市",
+    "town": "英林镇",
+    "lon": 118.57377,
+    "lat": 24.63099,
+    "yaw": 0,
+    "door": [0, 24],
+    "radius": 62,
+    "summary": "用英林镇中心点位锚定服装产业街区，组合小型厂房、门店、遮雨檐和货运巷道。企业品牌立面、车间尺度及具体街道方向未核实。",
+    "style": {
+      "features": ["服装加工厂房", "临街成衣门店", "外置雨棚", "小型装卸院落"],
+      "footprint_m": [72, 54],
+      "height_m": [4, 14],
+      "palette": ["灰白涂料", "深蓝招牌底", "红砖", "浅灰金属屋面"],
+      "basis": "OSM/Mapcarta 英林镇点位；晋江市政府资料与英林镇规划记载服装产业。厂房细节按行业常见形态估算。",
+      "confidence": "镇坐标高；产业门类高；建筑立面为类型化示意"
+    },
+    "sources": [
+      {"url": "https://mapcarta.com/16188100", "title": "Yinglin Map - Town", "kind": "map", "time": "", "note": "英林镇节点坐标 118.57377 E, 24.63099 N。"},
+      {"url": "https://www.jinjiang.gov.cn/szf/jgsz/xzjgzn/202512/t20251230_3247925.htm", "title": "晋江市英林镇人民政府主要职责及内设机构职能", "kind": "text", "time": "", "note": "含镇政府地址和工作职责，不用于推断具体企业外观。"},
+      {"url": "https://www.youtube.com/watch?v=VGbSutR6HrQ", "title": "老闽南：晋江地名 英林", "kind": "lead", "time": "", "note": "公开视频检索页可见标题和发布信息，未直接播放、未抽取时码。"},
+      {"url": "https://sthjj.quanzhou.gov.cn/hjgl/hbsp/hpslqkgk/202503/P020250318572837405787.pdf#page=8", "title": "晋江市英林镇总体规划（2011—2030）评审成果", "kind": "text", "time": "", "note": "规划摘要描述中部密集道路和居住、商业、工业用地。"}
+    ]
+  },
+  {
+    "id": "js-longhu-weaving",
+    "name": "龙湖织造镇区",
+    "district": "晋江市",
+    "town": "龙湖镇",
+    "lon": 118.62415,
+    "lat": 24.6771,
+    "yaw": 0,
+    "door": [0, 25],
+    "radius": 65,
+    "summary": "按龙湖镇中心点位和化纤纺织、服装拉链产业公开材料搭建多跨织造厂房、沿街辅料铺和宿舍。模型不挪用镇南约数公里外龙湖水面作为本锚点实景。",
+    "style": {
+      "features": ["多跨轻型厂房", "织造车间采光带", "服装辅料门店", "工住混合街面"],
+      "footprint_m": [74, 57],
+      "height_m": [4, 15],
+      "palette": ["浅灰混凝土", "金属蓝灰", "砖红", "玻璃青"],
+      "basis": "OSM/Mapcarta 龙湖镇节点；镇政府介绍龙湖为纺织、服装拉链产业镇。屋顶采光带和门店组合是类型化表达。",
+      "confidence": "镇坐标高；产业类型高；厂房具体布局低"
+    },
+    "sources": [
+      {"url": "https://mapcarta.com/15914308", "title": "Longhu Map - Town", "kind": "map", "time": "", "note": "龙湖镇节点坐标 118.62415 E, 24.6771 N。"},
+      {"url": "https://www.jinjiang.gov.cn/xxgk/zfxxgkzl/zjdgk/16/zfxxgkml/202103/t20210325_2530142.htm", "title": "龙湖镇简介及特色", "kind": "text", "time": "", "note": "记录镇域纺织、服装拉链产业与沿海交通。"},
+      {"url": "https://www.jinjiang.gov.cn/yxjj/szjj/jsjs/202305/t20230504_2875841.htm", "title": "晋山晋水：龙湖", "kind": "text", "time": "", "note": "龙湖水面与岸线资料，实际水面位于镇区节点以南数公里，不与本锚点混画。"}
+    ]
+  },
+  {
+    "id": "js-shenhu-port",
+    "name": "深沪中心渔港",
+    "district": "晋江市",
+    "town": "深沪镇",
+    "lon": 118.68061,
+    "lat": 24.62984,
+    "yaw": 0,
+    "door": [0, 29],
+    "radius": 76,
+    "summary": "以深沪港公开地图点位表现长直块石防波堤、浅灰作业面、内侧泊船、红顶堤头构筑物和远岸街区。时码样本属于深沪相关专题，不能锁定单一泊位。",
+    "style": {
+      "features": ["长直块石防波堤", "浅灰宽作业面与白色纵标", "内侧蓝色渔船列", "蓝白舱室、桅杆与缆绳", "橙红救生圈", "红顶堤头构筑物与远岸楼群"],
+      "footprint_m": [82, 68],
+      "height_m": [2, 20],
+      "palette": ["海水蓝绿", "浅灰混凝土", "深浅蓝船身", "白色舱室", "橙红安全设备", "红色小屋顶"],
+      "basis": "OSM/Mapcarta 深沪码头点位及晋江市渔港资料提供港区背景。泉州台 00:00:05、00:00:22 可见宽硬化作业面、船列、蓝白舱室、桅杆、缆绳和橙红救生设备。央视网深沪相关专题 10:20 可见蓝船身与横向架杆，10:55 可见长直块石防波堤、浅灰铺面、内侧泊船、堤头小红屋顶及远岸密集楼群。机位与泊位未精确定位，不据单帧复刻全港边界或船型尺度。",
+      "confidence": "港口锚点与功能高；可见材质及构件中；单帧泊位归属、船型尺寸、建筑位置和港池边界为低置信度示意"
+    },
+    "sources": [
+      {"url": "https://mapcarta.com/W622475353", "title": "Shenhu Port Map", "kind": "map", "time": "", "note": "深沪码头节点坐标 118.68061 E, 24.62984 N。"},
+      {"url": "https://www.jinjiang.gov.cn/xxgk/zfxxgkzl/zjdgk/17/zfxxgkml/202403/t20240321_3017494.htm", "title": "深沪中心渔港船舶活动水污染应急预案", "kind": "text", "time": "", "note": "记载港口位于深沪镇后山社区北侧、深沪湾南湾口内。"},
+      {"url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202502/t20250221_3142402.htm", "title": "深沪渔港通过国家中心渔港等级认定", "kind": "text", "time": "", "note": "核对渔港功能及等级。"},
+      {"url": "https://search.bilibili.com/all?keyword=%E6%99%8B%E6%B1%9F%E6%B7%B1%E6%B2%AA", "title": "Bilibili 公开检索：晋江深沪", "kind": "lead", "time": "", "note": "检索结果列出深沪小镇游览、公交 POV 与 citywalk 线索。页面搜索结果未作为任何实拍画面证据。"},
+      {"url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/qzdt/qzyw/202307/t20230712_2903189.htm", "title": "连片打造陆海经济枢纽 做大做强做优泉州海洋经济", "kind": "photo", "time": "", "note": "泉州市政府公开页面含深沪港航拍图；只作港池与防波堤的大体类型线索。"},
+      {"url": "https://wxqz2.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoHCmcKEwobDiMOcwoLDjHFw.html", "title": "〖防御台风“海葵”〗晋江深沪国家中心渔港：渔船回港渔港封闭 海警部门加强台风防御工作", "kind": "frame", "time": "00:00:05", "note": "来源：泉州广播电视台。实看正片快照中记者位于港区混凝土作业面，左侧为成排渔船，右侧有白色地面线向远处延伸。作业面另一侧边界没有完整入镜，宽度不作精确还原。"},
+      {"url": "https://wxqz2.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoHCmcKEwobDiMOcwoLDjHFw.html", "title": "〖防御台风“海葵”〗晋江深沪国家中心渔港：渔船回港渔港封闭 海警部门加强台风防御工作", "kind": "frame", "time": "00:00:22", "note": "来源：泉州广播电视台。实看正片快照可见蓝色钢质船身、蓝白上层舱室、深色烟囱、桅杆、缆绳和橙红救生圈。近距离侧拍无法代表船型尺寸分布或具体泊位。"},
+      {"url": "https://tv.cctv.com/2026/05/13/VIDE5aPAZPRhGr4mLkFLjRla260513.shtml", "title": "《地理·中国》 20260513 探寻家常“海味”3", "kind": "preview", "time": "10:20.000", "note": "作者/发布：央视网。深沪相关专题抽样画面可见蓝色船身和上方横向架杆。此处只作船身配色与横杆关系参考，不据此估船长、船宽或泊位位置。"},
+      {"url": "https://tv.cctv.com/2026/05/13/VIDE5aPAZPRhGr4mLkFLjRla260513.shtml", "title": "《地理·中国》 20260513 探寻家常“海味”3", "kind": "preview", "time": "10:55.000", "note": "作者/发布：央视网。深沪相关专题抽样画面为高空斜视长直块石防波堤、浅灰铺装、内侧泊船、堤头小红屋顶和岸上密集楼群。单帧不能锁定具体泊位，也不能确认所有可见船只都属于此港。"}
+    ]
+  },
+  {
+    "id": "js-jingjing-tangdong",
+    "name": "塘东古厝与触角沙堤",
+    "district": "晋江市",
+    "town": "金井镇",
+    "lon": 118.57632,
+    "lat": 24.5466,
+    "yaw": -1.5707963,
+    "door": [0, 21],
+    "radius": 78,
+    "summary": "以塘东村 OSM 节点为锚，组合红砖古厝、局部石砖混砌墙、浅色开敞铺地和一段有顶通廊，并保留缩尺触角沙堤。单栋墙面和通廊并非全村统一样式。",
+    "style": {
+      "features": ["高屋脊红砖古厝", "局部不规则石块与红褐砖石拼墙", "深色门洞", "浅色开敞铺地", "白色方柱有顶通廊", "向海延伸的浅色沙脊"],
+      "footprint_m": [88, 76],
+      "height_m": [3, 13],
+      "palette": ["闽南砖红", "灰白石", "灰瓦", "沙白", "海蓝"],
+      "basis": "OSM/Mapcarta 塘东村节点；晋江市政府资料记录红砖古厝与滨海区位。央视网《记住乡愁第二季》12:00 支持浅色开敞铺地，15:00 可见不规则块石与红褐砖石拼墙及深色门洞边缘，18:00 可见浅墙、白色方柱和深色顶棚通廊。三个时码均未定位到村内具体建筑，模型只各取一处局部表达，不外推为统一立面。",
+      "confidence": "村庄锚点高；墙体与通廊样式有时码佐证；单栋归属、尺寸、柱距、海岸朝向和沙堤局部形态中低"
+    },
+    "sources": [
+      {"url": "https://mapcarta.com/16210962", "title": "Tangdongcun Map - Village", "kind": "map", "time": "", "note": "塘东村节点坐标 118.57632 E, 24.5466 N。"},
+      {"url": "https://www.jinjiang.gov.cn/yxjj/szjj/jsjs/202012/t20201211_2476956.htm", "title": "晋山晋水：塘东村", "kind": "text", "time": "", "note": "记载红砖古厝、石构民居和村庄滨海区位。"},
+      {"url": "https://www.jinjiang.gov.cn/xxgk/zfxxgkzl/ml/03/202412/t20241211_3116144.htm", "title": "金井镇塘东村村庄规划（2024—2035年）批复", "kind": "text", "time": "", "note": "核对村庄规划定位及古村、滨海功能分区。"},
+      {"url": "https://fjjj.wenming.cn/wmcj/wmcz/201810/t20181008_2942893.html", "title": "福建晋江塘东村：海上沙堤 美若玉带", "kind": "photo", "time": "", "note": "公开图文含无人机拍摄沙堤照片的说明；本组未取得可验证视频时码。"},
+      {"url": "https://www.sohu.com/a/393768_103913", "title": "福建金井塘东村：带您开始一段闽南原乡生态游", "kind": "photo", "time": "", "note": "公开图文照片搜索预览展示村巷红砖建筑，具体拍摄朝向和尺度不可据此核定。"},
+      {"url": "https://www.douyin.com/video/7719880852185044570", "title": "海上生明月 沙堤唱乡音", "kind": "lead", "time": "", "note": "抖音公开页面文本称拍摄地点为塘东触角沙滩。页面未提供可核对的播放时码，未将文字描述记为已看画面。"},
+      {"url": "https://tv.cctv.com/2016/05/03/VIDEJJs5wVwL7AkJXHZGKRDt160503.shtml", "title": "《记住乡愁第二季》 20160502 第二十七集 塘东村——忠义传家", "kind": "preview", "time": "12:00.000", "note": "作者/发布：央视网。塘东村专题实看抽样帧见村民和儿童聚集于浅色铺装开敞场地。只用于公共空间铺面与聚集尺度关系，不能估街道宽度。"},
+      {"url": "https://tv.cctv.com/2016/05/03/VIDEJJs5wVwL7AkJXHZGKRDt160503.shtml", "title": "《记住乡愁第二季》 20160502 第二十七集 塘东村——忠义传家", "kind": "preview", "time": "15:00.000", "note": "作者/发布：央视网。塘东村专题实看抽样帧见不规则块石与红褐砖石拼接墙面及深色门洞边缘。墙体完整宽高未入镜，模型仅用作局部混砌样式。"},
+      {"url": "https://tv.cctv.com/2016/05/03/VIDEJJs5wVwL7AkJXHZGKRDt160503.shtml", "title": "《记住乡愁第二季》 20160502 第二十七集 塘东村——忠义传家", "kind": "preview", "time": "18:00.000", "note": "作者/发布：央视网。塘东村专题实看抽样帧见浅色墙面、白色方柱和深色顶棚组成的有顶通廊，多名成年人通过。未识别到具体栋号，不推断柱距、通廊长度或其在村内的精确位置。"}
+    ]
+  },
+  {
+    "id": "js-dev-wuli",
+    "name": "晋江经济开发区五里园厂区街坊",
+    "district": "晋江市",
+    "town": "晋江经济开发区（五里园，跨镇片区）",
+    "lon": 118.52821,
+    "lat": 24.74395,
+    "yaw": 0,
+    "door": [0, 29],
+    "radius": 80,
+    "summary": "按官方环评材料中五里园兴丁路 5 号坐标标定开发区样例，表现规则工业街坊、厂房、服务楼、绿化带和货运道路。该片区跨镇，不计为第十个镇。",
+    "style": {
+      "features": ["规则厂房街坊", "大跨度工业屋面", "货运主路", "行道树与雨水绿带", "沿街服务楼"],
+      "footprint_m": [88, 74],
+      "height_m": [5, 22],
+      "palette": ["浅灰厂房", "灰蓝金属屋面", "道路灰", "绿带绿"],
+      "basis": "晋江市官方环评材料提供五里园兴丁路 5 号坐标；园区规划文字说明工业用地、网格路网和多类产业。街坊仅为典型样例。",
+      "confidence": "单点坐标高；园区功能高；本模型街坊布局与建筑高度为示意"
+    },
+    "sources": [
+      {"url": "https://www.jinjiang.gov.cn/xxgk/zdxxgk/hjbh/jsxmyxpj/202201/P020220107622947090216.pdf#page=2", "title": "晋江经济开发区（五里园）项目环评材料", "kind": "map", "time": "", "note": "兴丁路 5 号坐标 24°44′38.203″N, 118°31′41.556″E，换算后约 118.52821 E, 24.74395 N。"},
+      {"url": "https://www.jinjiang.gov.cn/xxgk/zfxxgkzl/bmzfxxgk/sthjj/zfxxgkml/202005/P020200525613527968264.pdf#page=12", "title": "晋江经济开发区（五里园）概况", "kind": "text", "time": "", "note": "说明园区跨灵源、安海、永和交界及主干路、工业类型。"},
+      {"url": "https://www.jinjiang.gov.cn/xxgk/zfxxgkzl/zjdgk/19/zfxxgkml/202503/t20250303_3144857.htm", "title": "晋江五里高新园工业邻里中心招商运营公告", "kind": "text", "time": "", "note": "描述园区道路、医院、公交和邻里中心关系，未作为目标厂房实测依据。"}
+    ]
+  }
+]

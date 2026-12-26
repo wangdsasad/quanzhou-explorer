@@ -1,0 +1,173 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>三地实拍核查地图 · 网上泉州</title>
+<style>
+:root{--ink:#14393c;--teal:#006b65;--red:#ac422d;--soft:#596c6a;--rule:#d5ddd5;--wash:#f6f5ef}
+*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font:14px/1.55 'Microsoft YaHei',sans-serif}
+button,select,input,a{color:inherit;font:inherit}button,select,input{border:1px solid var(--rule);border-radius:6px;background:white;padding:8px 10px;min-width:0}
+button,select,a{cursor:pointer}button:hover,a:hover{color:var(--teal);background:#edf5f2}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #dc9042;outline-offset:-2px}a{text-decoration:none}
+header{display:flex;align-items:center;justify-content:space-between;height:64px;padding:0 25px;color:#fff;background:#113b3c}header div,nav{display:flex;align-items:center;gap:16px}header b{font:24px 'KaiTi',serif;background:#a23e2b;border:1px solid #eed092;padding:3px 5px;border-radius:4px}header strong{font-size:18px}header small{opacity:.8}nav a{color:#f2dbaf}nav a:hover{color:white;text-decoration:underline;background:none}
+main{display:grid;height:calc(100dvh - 64px);grid-template-columns:312px minmax(0,1fr) 323px}aside,article{min-height:0;min-width:0;background:#fcfcf8;padding:18px;display:flex;flex-direction:column}
+aside{border-right:1px solid var(--rule)}article{overflow:auto;border-left:1px solid var(--rule)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}#q{margin:8px 0 14px;width:100%}
+#chips{display:grid;gap:5px;grid-template-columns:repeat(2,1fr)}#chips button{font-size:12px;display:flex;align-items:center;padding:7px 6px;gap:4px}#chips b{margin-left:auto;font-size:13px}i{display:inline-block;border-radius:50%;background:var(--color);width:8px;height:8px;flex-shrink:0}
+#chips .on{background:#e0efeb;border-color:#16877e;color:#005751}.title{display:flex;justify-content:space-between;align-items:center;margin:15px 0 8px;font-size:13px;color:var(--soft)}
+.title button{background:none;border:none;padding:2px;color:var(--teal)}#list{flex:1;overflow:auto;min-height:0}#list button{display:flex;gap:8px;width:100%;border:0;border-radius:0;border-top:1px solid #e2e7dd;padding:10px 7px;text-align:left;background:transparent;align-items:baseline}
+#list button:hover{background:#eef1e9}#list button.active{background:var(--ink);color:white;border-radius:5px}#list span{flex:1;overflow:hidden}#list small{display:block;opacity:.76;margin-top:2px}#list button.more{justify-content:center;color:var(--teal);font-weight:bold}
+#map{position:relative;overflow:hidden;background:#eaece3;min-height:0}canvas{display:block;touch-action:none;cursor:grab;width:100%;height:100%}canvas:active{cursor:grabbing}
+#hint,.controls,#scale,#tip{position:absolute;z-index:1}#hint{pointer-events:none;left:15px;top:15px;max-width:calc(100% - 78px);background:#fffffff0;border:1px solid #cbd3c7;border-radius:6px;padding:9px 12px;font-size:12px;color:#38504d}
+#hint strong{color:var(--ink);display:block;font-size:14px}.controls{right:13px;top:15px;display:grid;gap:5px}.controls button{width:42px;height:40px;font-size:19px;background:#fffffff5;padding:0;box-shadow:0 2px 5px #15232312}
+.controls button:last-child{font-size:12px}#scale{left:16px;bottom:17px;text-align:center;border:solid var(--ink);border-width:0 1px 2px;font-weight:bold;background:#ffffff9c;font-size:11px;pointer-events:none}
+#tip{max-width:245px;pointer-events:none;background:var(--ink);color:white;padding:6px 10px;border-radius:4px;font-size:12px}#north{position:absolute;right:17px;bottom:17px;background:#ffffffc9;border-radius:34px;height:38px;width:38px;text-align:center;line-height:17px;font:bold 12px/16px sans-serif;pointer-events:none;padding:2px}
+h1{font: bold 23px/1.4 'STSong','SimSun',serif;margin:6px 0 8px;overflow-wrap:anywhere}h2{font-size:15px;margin:20px 0 6px}p{margin:7px 0 10px}.sub{color:var(--soft);font-size:12px}.mono{display:block;word-break:break-all;font:11px/1.5 Consolas,monospace;color:var(--soft);margin:4px 0 6px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:bold;margin:6px 0}.action,.open{display:inline-block;padding:9px 12px;border-radius:6px;font-weight:bold;font-size:13px}.action{background:var(--red);color:white}.action:hover{color:white;background:#87301f}.open{background:#e5eeea;color:#175957}.info{padding-top:12px;margin-top:16px;border-top:1px solid var(--rule)}
+article section{margin-bottom:9px}details{border-top:1px solid var(--rule);font-size:13px;padding:10px 0;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:600}.meter{height:7px;border-radius:10px;background:#dce3da;overflow:hidden;margin:4px 0 10px}.meter span{display:block;height:100%;background:#197b70}article .area{display:block;width:100%;text-align:left;padding:13px;margin:5px 0}article .area span{float:right;font-variant-numeric:tabular-nums}.census{font:bold 32px Georgia,serif;letter-spacing:-.5px;color:#00665e;margin-top:8px}.census small{font-size:19px;color:var(--soft)}article .area small{display:block;color:var(--soft);margin-top:5px}
+@media(max-width:1080px){main{grid-template-columns:276px minmax(0,1fr) 278px}aside,article{padding:12px}header small{display:none}#hint span{display:none}}
+
+</style></head>
+<body>
+<header><div><b>泉</b><strong>三地实拍核查地图</strong><small>网上泉州 · 第三步</small></div><nav><a href="立面实机对照.html">立面前后对照 ↗</a><a href="三地分镇街核算.csv">分镇街统计 ↗</a><a href="../../../../网上泉州·百镇漫游.html">进入游戏 ↗</a></nav></header>
+<main><aside><div class="pair"><select id="area" aria-label="地区"></select><select id="town" aria-label="镇街"></select></div>
+<input type="search" id="q" placeholder="搜街名、楼名或模型编号" aria-label="搜索实拍"><div id="chips"></div><div class="title"><strong id="num"></strong><button id="clear">清除筛选</button></div><div id="list"></div></aside>
+<div id="map"><canvas id="screen" aria-label="拖动平移，滚轮缩放，选择街段查看证据"></canvas><div id="north">▲<br>北</div><div id="hint"><strong>标点为游戏入口，实拍仅覆盖局部</strong><span>滚轮缩放 · 拖动平移 · 点击线段查看楼体与影像</span></div><div id="scale"></div><div class="controls"><button id="plus" aria-label="放大">＋</button><button id="minus" aria-label="缩小">−</button><button id="fit">全览</button></div><div id="tip" hidden></div></div><article id="detail"></article></main>
+<script>const source=/*SOURCES*/;const $=k=>document.getElementById(k),esc=t=>String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const game='../../../../网上泉州·百镇漫游.html',openGame=(id,mode='footage')=>game+'#'+mode+'='+encodeURIComponent(id),screenEl=$('screen'),g=screenEl.getContext('2d'),fmt=n=>n.toLocaleString('en-US')
+const distr=['丰泽区','鲤城区','晋江市'],dot=k=>'<i style="--color:'+colors[k]+'"></i>',colors=['#a5aca6','#08796d','#b16a1e','#6f609b','#ba3e26','#1a4347'],kinds=['缺证','可见路面','仅归属','仅旧版','有单楼','全部'],names=['尚无实拍关联','实拍可见路面局部','仅见建筑，按街段归属','只有旧版关联','本批有楼体参数','所有街段']
+let W,H,D,Z=1,X=0,Y=0,criterion=5,focus=null,selected=null,rows=[],layer=[],limit=75,hot=[],tick=0
+for(const s of source){
+ s.nm=s.u||s.n;s.body=s.b.filter(b=>b.n).length;s.color=s.body?4:s.k
+ s.key=[s.t,s.n,s.i,s.u,...s.b.flatMap(b=>[b.n,b.i])].join(' ').toLowerCase()
+ const xx=s.p.map(p=>p[0]),yy=s.p.map(p=>p[1]);s.box=[Math.min(...xx),Math.min(...yy),Math.max(...xx),Math.max(...yy)]
+}
+const region=(s)=>!$('area').value||s.d===$('area').value
+function options(id,label,items){$(id).innerHTML='<option value="">'+label+'</option>'+items.map(t=>'<option>'+esc(t)+'</option>').join('')}
+options('area','三地全部',distr)
+function towns(){options('town','全部镇街',[...new Set(source.filter(region).map(r=>r.t))].sort((a,b)=>a.localeCompare(b,'zh-CN')))}
+towns()
+function project(t){return [(t[0]-X)*Z+W/2,(t[1]-Y)*Z+H/2]}
+function path(ps){let p=project(ps[0]);g.moveTo(p[0],p[1]);for(let i=1;i<ps.length;i++){p=project(ps[i]);g.lineTo(p[0],p[1])}}
+function fit(a){
+ if(!a.length)a=source
+ const l=[Infinity,Infinity,-Infinity,-Infinity]
+ for(const t of a)for(let j=0;j<4;j++)l[j]=j<2?Math.min(l[j],t.box[j]):Math.max(l[j],t.box[j])
+ if(a.length===1){const t=a[0];for(const p of [t.a,...t.b.flatMap(k=>k.r.flat())]){l[0]=Math.min(l[0],p[0]);l[1]=Math.min(l[1],p[1]);l[2]=Math.max(l[2],p[0]);l[3]=Math.max(l[3],p[1])}}
+ Z=Math.min(5,Math.max(.002,Math.min((W-65)/Math.max(25,l[2]-l[0]),(H-118)/Math.max(32,l[3]-l[1]))*.94))
+ X=(l[2]+l[0])/2;Y=(l[3]+l[1])/2-13/Z;redraw()
+}
+function zoom(m,w=W/2,h=H/2){const z=Math.max(.002,Math.min(25,Z*m));X+=(w-W/2)*(1/Z-1/z);Y+=(h-H/2)*(1/Z-1/z);Z=z;redraw()}
+function resetSize(){
+ const parent=$('map');W=parent.clientWidth;H=parent.clientHeight;D=Math.min(2,window.devicePixelRatio||1)
+ screenEl.width=Math.round(W*D);screenEl.height=Math.round(H*D);g.setTransform(D,0,0,D,0,0);redraw()
+}
+function redraw(){if(!tick)tick=requestAnimationFrame(()=>{tick=0;paint()})}
+function paint(){
+ const inView=s=>s.box[0]<X+W/2/Z+40&&s.box[1]<Y+H/2/Z+40&&s.box[2]>X-W/2/Z-40&&s.box[3]>Y-H/2/Z-40
+ const unit=[1,2,5,10,20,50,100,200,500,1000,2000,5000,10000,20000,50000].find(d=>d*Z>49)||50000
+ $('scale').style.width=(unit*Z)+'px';$('scale').textContent=unit>=1000?(unit/1000)+' km':unit+' m'
+ g.clearRect(0,0,W,H);g.lineJoin='round';g.lineCap='round';let step=unit*Z*2
+ g.beginPath()
+ for(let i=project([0,0])[0]%step;i<W;i+=step){g.moveTo(i,0);g.lineTo(i,H)}
+ for(let i=project([0,0])[1]%step;i<H;i+=step){g.moveTo(0,i);g.lineTo(W,i)}
+ g.lineWidth=.7;g.strokeStyle='#dce0d6';g.stroke()
+ g.beginPath();for(const s of source)if(inView(s))path(s.p);g.lineWidth=Math.min(10,Math.max(.85,Z*2.6));g.strokeStyle='#cbd0c7';g.stroke()
+ hot=rows.filter(t=>t===focus||inView(t))
+ for(let k of [0,3,2,1,4]){
+  g.strokeStyle=colors[k];g.lineWidth=k?Math.min(8,Math.max(1.75,Z*2.5)):Math.min(6,Math.max(.6,Z*2))
+  g.beginPath();for(const s of hot)if(s.color===k)path(s.p);g.stroke()
+ }
+ if(focus){g.beginPath();path(focus.p);g.strokeStyle='#fffaf1';g.lineWidth=8;g.stroke();g.lineWidth=4;g.strokeStyle='#143d41';g.stroke()}
+ if(Z>.13||focus)for(const s of hot){
+   if(s!==focus&&Z<=.13)continue
+   for(const b of s.b)for(const ring of b.r){
+     if(!ring.length)continue
+     g.beginPath();path(ring);g.closePath();g.fillStyle=b===selected?'#ae311a':b.n?'#bd5236':b.z?'#829b94':'#c6c2b3';g.fill()
+     g.lineWidth=b===selected?2:1;g.strokeStyle=b===selected?'#fff':b.n?'#873621':b.z?'#647d75':'#999484';g.stroke()
+   }
+ }
+ for(let k of [3,2,1,4])for(const s of hot)if(s.color===k){
+  const [x,y]=project(s.a);g.beginPath();g.arc(x,y,k===4?4:3,0,7);g.fillStyle=colors[k];g.fill();g.strokeStyle='#fff';g.lineWidth=1;g.stroke()
+ }
+ if(Z<.045&&!focus){
+   g.font='bold 13px "Microsoft YaHei",sans-serif';g.textAlign='center';g.lineWidth=4;g.strokeStyle='#f9faf3';g.fillStyle='#304e4b'
+   for(const d of distr){const w=hot.filter(r=>r.d===d);if(!w.length)continue
+    const [x,y]=project([0,1].map(j=>w.reduce((a,b)=>a+b.a[j],0)/w.length));g.strokeText(d,x,y-6);g.fillText(d,x,y-6)}
+ }
+ if(focus){
+   const p=selected?(selected.r.length?selected.r[0].reduce((xy,t)=>xy.map((v,j)=>v+t[j]/selected.r[0].length),[0,0]):[selected.x,selected.y]):focus.a
+   const [x,y]=project(p);g.beginPath();g.arc(x,y,8,0,7);g.strokeStyle='#ffffff';g.lineWidth=5;g.stroke();g.strokeStyle='#a93926';g.lineWidth=2.7;g.stroke();g.fillStyle='#a93926';g.beginPath();g.arc(x,y,3,0,7);g.fill()
+ }
+}
+function overview(){
+ let a=rows.filter(r=>r.k).length,b=rows.filter(r=>r.body).length
+ const main=rows.length===source.length?'三地实拍进度':'当前筛选'
+ $('detail').innerHTML='<section><div class="sub">'+main+'</div><div class="census">'+fmt(a)+' <small>/ '+fmt(rows.length)+' 段</small></div><div class="meter"><span style="width:'+a*100/Math.max(1,rows.length)+'%"></span></div><p>有实拍关联的街段中，'+b+' 段有本批楼体或局部参数。选中一段可逐栋查看。</p></section>'+distr.map((d,i)=>{
+   const l=rows.filter(t=>t.d===d),n=l.filter(t=>t.k).length
+   return l.length?'<button class="area" data-region="'+i+'"><b>'+d+'</b><span>'+fmt(n)+' / '+fmt(l.length)+' 段</span><small>有楼体参数 '+l.filter(t=>t.body).length+' 段 · 待取证 '+fmt(l.length-n)+' 段</small></button>':''
+ }).join('')+'<div class="info"><b>如何读图</b><p>红点表示该街段有楼体或局部参数，可能只拍到门廊、侧墙或屋面。彩线标出所属街段的原路径，不能推断整段都有实拍。</p><p class="sub">“有单楼”是交叉筛选，包含可见路面和仅归属两类中的部分街段。原有的村级推定关联保留在“仅旧版”。</p><p class="sub">放大后可见沿街模型轮廓。深绿为原有轮廓，灰褐为游戏推估，红色为本批有参数的楼体。只显示游戏已加载的三地范围，不能用于现实导航。</p></div>'
+}
+function info(s){
+ const bs=s.b.slice().sort((a,b)=>!!b.n-!!a.n||b.z-a.z)
+ $('detail').innerHTML='<section><div class="sub">'+esc(s.d+' / '+s.t)+'</div><h1>'+esc(s.nm)+'</h1><div class="pill">'+dot(s.k)+names[s.k]+'</div><span class="mono">'+esc(s.i)+'</span><div><a class="action" target="_blank" href="'+openGame(s.i,ids.has(s.i)?'footage':'street')+'">游戏定位 ↗</a> <button id="back">概览</button></div></section><div class="info">'+esc(s.c||(!s.k?'该街段暂无可定位到实装路面的正片。':'旧版保留原来的位置判断，本批未增加独立确认。'))+'</div>'+(s.v.length?'<details><summary>查看定位依据</summary><ul>'+s.v.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></details>':'')+'<h2>本批有参数 '+s.body+' 项</h2><p class="sub">沿街模型 '+bs.filter(t=>t.z<2).length+' 个，另列独立轮廓和专模部位 '+bs.filter(t=>t.z===2).length+' 项。</p>'+bs.map((b,n)=>
+ '<details '+(b.n&&n===0?'open':'')+'><summary>'+(b.n?esc(b.n):b.z?'轮廓模型 '+(n+1):'推估模型 '+(n+1))+'</summary><span class="mono">'+esc(b.i)+'</span><p>'+esc(b.note||(b.o?'原有影像为位置推估。':b.z?'缺少该栋可交叉定位的正片。':'位置为游戏推估，须先确认楼体。'))+'</p><button class="open" data-locate="'+s.b.indexOf(b)+'">放大楼位</button> '+(b.n?'<a class="action" target="_blank" href="立面实机对照.html#'+encodeURIComponent(b.i)+'">前后对照 ↗</a><p><a class="open" target="_blank" href="'+openGame(b.i)+'">游戏内复查 '+b.w+' 项参数 ↗</a></p>':'')+'</details>').join('')
+ $('back').onclick=()=>{focus=null;selected=null;fit(rows);overview();list()}
+ $('detail').scrollTop=0
+}
+const ids=new Set(source.filter(s=>s.k===1||s.k===2).map(s=>s.i))
+function choose(r){
+ if(!r)return;focus=r;selected=null;info(r);fit([r]);list()
+ const b=$('list').querySelector('.active')
+ if(b&&W>580)$('list').scrollTop=Math.max(0,b.offsetTop-$('list').offsetTop-80)
+}
+function list(){
+ $('list').innerHTML=rows.slice(0,limit).map((r,i)=>'<button data-i="'+i+'" class="'+(r===focus?'active':'')+'">'+dot(r.color)+'<span>'+esc(r.nm)+'<small>'+esc(r.t)+' · '+(r.body?r.body+' 个楼体或局部':kinds[r.k])+' · '+r.i.slice(-6)+'</small></span></button>').join('')+(rows.length>limit?'<button class="more">再显示 75 段</button>':'')
+}
+function filter(){
+ const q=$('q').value.toLowerCase().trim()
+ layer=source.filter(s=>region(s)&&(!$('town').value||$('town').value===s.t)&&(!q||s.key.includes(q)))
+ const test=(s,k)=>k===5||k===4&&s.body||s.k===k
+ $('chips').innerHTML=[5,4,1,2,3,0].map(k=>'<button class="'+(k===criterion?'on':'')+'" data-k="'+k+'">'+dot(k)+kinds[k]+'<b>'+fmt(layer.filter(s=>test(s,k)).length)+'</b></button>').join('')
+ rows=layer.filter(s=>test(s,criterion)).sort((a,b)=>b.body-a.body||!!b.k-!!a.k||a.t.localeCompare(b.t,'zh-CN')||a.nm.localeCompare(b.nm,'zh-CN'))
+ $('num').textContent=fmt(rows.length)+' 段 · '+fmt(rows.reduce((n,r)=>n+r.body,0))+' 项楼体及局部'
+ limit=75;focus=null;selected=null;list();overview();fit(rows)
+ $('list').scrollTop=$('list').scrollLeft=0;$('detail').scrollTop=0
+ if(rows.length===1)choose(rows[0])
+}
+$('area').onchange=()=>{towns();filter()};$('town').onchange=filter;$('q').oninput=filter
+$('chips').onclick=e=>{const b=e.target.closest('button');if(b){criterion=+b.dataset.k;filter()}}
+$('clear').onclick=()=>{criterion=5;$('q').value=$('area').value='';towns();filter()}
+$('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.classList.contains('more')){limit+=75;list()}else choose(rows[+b.dataset.i])}
+$('detail').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return
+ if(b.dataset.region!=null){$('area').value=distr[+b.dataset.region];towns();filter()}
+ if(b.dataset.locate!=null&&focus){
+  const t=selected=focus.b[+b.dataset.locate]
+  const pts=t.r.length?t.r.flat():[[t.x,t.y]],x=pts.map(p=>p[0]),y=pts.map(p=>p[1])
+  fit([{a:pts[0],box:[Math.min(...x),Math.min(...y),Math.max(...x),Math.max(...y)],b:[t]}]);Z=Math.min(16,Z*1.26);redraw()
+ }
+}
+$('plus').onclick=()=>zoom(1.7);$('minus').onclick=()=>zoom(1/1.7);$('fit').onclick=()=>{focus=selected=null;fit(rows);overview();list()}
+let drag=null
+function near(x,y){
+ let best=144,item
+ const consider=(d,s)=>{if(d<best){item=s;best=d}}
+ for(const t of hot){
+  const [a,b]=project(t.a);consider((x-a)**2+(y-b)**2-(t.k?8:0),t)
+  for(let i=1;i<t.p.length;i++){
+   const [l,u]=project(t.p[i-1]),[r,v]=project(t.p[i]),dx=r-l,dy=v-u
+   const z=Math.max(0,Math.min(1,((x-l)*dx+(y-u)*dy)/(dx*dx+dy*dy||1)))
+   consider((x-l-dx*z)**2+(y-u-dy*z)**2+(t.k?0:3),t)
+  }
+ }
+ return item
+}
+screenEl.onwheel=e=>{e.preventDefault();zoom(e.deltaY<0?1.33:.75,e.offsetX,e.offsetY);$('tip').hidden=true}
+screenEl.onpointerdown=e=>{drag=[e.offsetX,e.offsetY,X,Y];screenEl.setPointerCapture(e.pointerId);$('tip').hidden=true}
+screenEl.onpointermove=e=>{
+ const x=e.offsetX,y=e.offsetY
+ if(drag){X=drag[2]-(x-drag[0])/Z;Y=drag[3]-(y-drag[1])/Z;redraw();return}
+ const hit=near(x,y),tip=$('tip');tip.hidden=!hit
+ if(hit){tip.style.left=Math.min(W-244,x+12)+'px';tip.style.top=Math.max(2,y-57)+'px';tip.textContent=hit.t+' · '+hit.nm+' / '+kinds[hit.color]}
+}
+screenEl.onpointerleave=()=>$('tip').hidden=true
+screenEl.onpointercancel=()=>drag=null
+screenEl.onpointerup=e=>{if(!drag)return;if(Math.hypot(e.offsetX-drag[0],e.offsetY-drag[1])<4){const r=near(e.offsetX,e.offsetY);if(r)choose(r)}drag=null}
+resetSize();filter();window.addEventListener('resize',()=>{resetSize();fit(focus?[focus]:rows)})
+</script></body></html>

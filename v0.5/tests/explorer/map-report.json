@@ -1,0 +1,2269 @@
+{
+  "summary": {
+    "source": "sceneGeometry.json",
+    "ready": true,
+    "buildingParts": 52784,
+    "buildingIds": 52709,
+    "roadParts": 25726,
+    "roadIds": 25167,
+    "linkCount": 33203,
+    "detourCount": 7,
+    "invalidBuildings": 0,
+    "invalidRoads": 0,
+    "invalidLinks": 0,
+    "duplicateLinks": [],
+    "unmatchedLinks": [],
+    "reviewedBuildings": 556,
+    "reviewedStreets": 90,
+    "inferredSpans": 32,
+    "crossingStreets": 32,
+    "unmatchedCrossingStreets": [],
+    "missingGeometry": [],
+    "missingLinks": [
+      "base-lot:1542",
+      "base-lot:1543"
+    ],
+    "towns": 100,
+    "stages": [
+      28,
+      8,
+      19,
+      45
+    ],
+    "pois": 135,
+    "streets": 16012,
+    "menu": 16147,
+    "missingStreets": []
+  },
+  "scan": {
+    "count": 16012,
+    "current": 8081356.741242742,
+    "displayed": 8081356.741242742,
+    "gaps": [],
+    "ms": 2439.199999999255,
+    "verified": 100
+  },
+  "labels": [
+    {
+      "title": "丰泽区",
+      "rect": [
+        867.4441651740707,
+        362.2096177833851,
+        954.6946534553207,
+        394.2096177833851
+      ],
+      "keys": [
+        "丰泽区/北峰街道",
+        "丰泽区/城东街道",
+        "丰泽区/东湖街道",
+        "丰泽区/丰泽街道",
+        "丰泽区/华大街道",
+        "丰泽区/临海街道",
+        "丰泽区/泉秀街道",
+        "丰泽区/东海街道",
+        "丰泽区/清源街道"
+      ]
+    },
+    {
+      "title": "晋江市",
+      "rect": [
+        759.1817128205896,
+        440.01114085744183,
+        855.6826893830896,
+        472.01114085744183
+      ],
+      "keys": [
+        "晋江市/池店镇",
+        "晋江市/磁灶镇",
+        "晋江市/东石镇",
+        "晋江市/灵源街道",
+        "晋江市/龙湖镇",
+        "晋江市/罗山街道",
+        "晋江市/内坑镇",
+        "晋江市/青阳街道",
+        "晋江市/西滨镇",
+        "晋江市/西园街道",
+        "晋江市/新塘街道",
+        "晋江市/英林镇",
+        "晋江市/永和镇",
+        "晋江市/紫帽镇",
+        "晋江市/安海镇",
+        "晋江市/陈埭镇",
+        "晋江市/金井镇",
+        "晋江市/梅岭街道",
+        "晋江市/深沪镇"
+      ]
+    },
+    {
+      "title": "鲤城区",
+      "rect": [
+        684.9848033903334,
+        371.31121715967356,
+        772.2352916715834,
+        403.31121715967356
+      ],
+      "keys": [
+        "鲤城区/常泰街道",
+        "鲤城区/浮桥街道",
+        "鲤城区/海滨街道",
+        "鲤城区/江南街道",
+        "鲤城区/金龙街道",
+        "鲤城区/开元街道",
+        "鲤城区/鲤中街道",
+        "鲤城区/临江街道"
+      ]
+    },
+    {
+      "title": "洛江区",
+      "rect": [
+        798.9096110745143,
+        205.33071882326126,
+        886.1600993557643,
+        237.33071882326126
+      ],
+      "keys": [
+        "洛江区/河市镇",
+        "洛江区/虹山乡",
+        "洛江区/罗溪镇",
+        "洛江区/马甲镇",
+        "洛江区/双阳街道",
+        "洛江区/万安街道"
+      ]
+    },
+    {
+      "title": "台商区",
+      "rect": [
+        864.2339067897883,
+        408.8413639979079,
+        951.4843950710383,
+        440.8413639979079
+      ],
+      "keys": [
+        "泉州台商投资区/百崎回族乡",
+        "泉州台商投资区/东园镇",
+        "泉州台商投资区/洛阳镇",
+        "泉州台商投资区/张坂镇"
+      ]
+    },
+    {
+      "title": "石狮市",
+      "rect": [
+        821.1319972002033,
+        506.2478656656548,
+        908.3824854814533,
+        538.2478656656548
+      ],
+      "keys": [
+        "石狮市/宝盖镇",
+        "石狮市/凤里街道",
+        "石狮市/蚶江镇",
+        "石狮市/鸿山镇",
+        "石狮市/湖滨街道",
+        "石狮市/锦尚镇",
+        "石狮市/灵秀镇",
+        "石狮市/祥芝镇",
+        "石狮市/永宁镇"
+      ]
+    },
+    {
+      "title": "惠安县",
+      "rect": [
+        957.4332038264522,
+        295.1159016189721,
+        1053.9341803889522,
+        327.1159016189721
+      ],
+      "keys": [
+        "惠安县/崇武镇",
+        "惠安县/东岭镇",
+        "惠安县/东桥镇",
+        "惠安县/黄塘镇",
+        "惠安县/净峰镇",
+        "惠安县/螺城镇",
+        "惠安县/螺阳镇",
+        "惠安县/山霞镇",
+        "惠安县/涂寨镇",
+        "惠安县/辋川镇",
+        "惠安县/小岞镇",
+        "惠安县/紫山镇"
+      ]
+    },
+    {
+      "title": "南安市",
+      "rect": [
+        649.7523348964995,
+        243.20435585030714,
+        746.2533114589995,
+        275.20435585030714
+      ],
+      "keys": [
+        "南安市/东田镇",
+        "南安市/丰州镇",
+        "南安市/官桥镇",
+        "南安市/洪濑镇",
+        "南安市/洪梅镇",
+        "南安市/金淘镇",
+        "南安市/九都镇",
+        "南安市/康美镇",
+        "南安市/乐峰镇",
+        "南安市/柳城街道",
+        "南安市/仑苍镇",
+        "南安市/罗东镇",
+        "南安市/码头镇",
+        "南安市/眉山乡",
+        "南安市/梅山镇",
+        "南安市/美林街道",
+        "南安市/蓬华镇",
+        "南安市/省新镇",
+        "南安市/诗山镇",
+        "南安市/石井镇",
+        "南安市/水头镇",
+        "南安市/溪美街道",
+        "南安市/霞美镇",
+        "南安市/翔云镇",
+        "南安市/向阳乡",
+        "南安市/英都镇"
+      ]
+    },
+    {
+      "title": "泉港区",
+      "rect": [
+        965.8825697245865,
+        188.92321780640083,
+        1053.1330580058366,
+        220.92321780640083
+      ],
+      "keys": [
+        "泉港区/峰尾镇",
+        "泉港区/后龙镇",
+        "泉港区/界山镇",
+        "泉港区/南埔镇",
+        "泉港区/前黄镇",
+        "泉港区/山腰街道",
+        "泉港区/涂岭镇"
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "width": 375,
+      "height": 667,
+      "buttons": 4
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "buttons": 4
+    },
+    {
+      "width": 1200,
+      "height": 750,
+      "buttons": 4
+    }
+  ],
+  "visits": [],
+  "errors": [],
+  "checks": [],
+  "towns": [
+    {
+      "key": "丰泽区/北峰街道",
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 509,
+      "named": 33,
+      "buildings": 3,
+      "bounds": [
+        -4557.47,
+        -8430.16,
+        1215.26,
+        -1854.81
+      ],
+      "x": -1984.17,
+      "z": -3772.04,
+      "entryId": "fz-r2-c893d55ce6a862"
+    },
+    {
+      "key": "丰泽区/城东街道",
+      "district": "丰泽区",
+      "town": "城东街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 204,
+      "named": 13,
+      "buildings": 2,
+      "bounds": [
+        3281.85,
+        -3255.2,
+        8680.28,
+        2114.93
+      ],
+      "x": 6019.56,
+      "z": -934.55,
+      "entryId": "fz-r2-1ca947f24b05c7"
+    },
+    {
+      "key": "丰泽区/东湖街道",
+      "district": "丰泽区",
+      "town": "东湖街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 236,
+      "named": 19,
+      "buildings": 0,
+      "bounds": [
+        1012.88,
+        -2193.35,
+        3519.77,
+        1296.5
+      ],
+      "x": 2040.95,
+      "z": 411.65,
+      "entryId": "fz-r2-bb43090061d518"
+    },
+    {
+      "key": "丰泽区/丰泽街道",
+      "district": "丰泽区",
+      "town": "丰泽街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 271,
+      "named": 17,
+      "buildings": 1,
+      "bounds": [
+        299.38,
+        974.75,
+        2659.45,
+        2987.15
+      ],
+      "x": 1956.33,
+      "z": 1949.75,
+      "entryId": "fz-r2-bd070d7e6d5e14"
+    },
+    {
+      "key": "丰泽区/华大街道",
+      "district": "丰泽区",
+      "town": "华大街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 117,
+      "named": 11,
+      "buildings": 3,
+      "bounds": [
+        2999.62,
+        -4522.85,
+        6858.07,
+        -1038.32
+      ],
+      "x": 5177.15,
+      "z": -2002.63,
+      "entryId": "fz-r2-898359e8b112a4"
+    },
+    {
+      "key": "丰泽区/临海街道",
+      "district": "丰泽区",
+      "town": "临海街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 369,
+      "named": 32,
+      "buildings": 0,
+      "bounds": [
+        2011.88,
+        673.42,
+        7968.83,
+        4650.74
+      ],
+      "x": 4643.51,
+      "z": 3209.05,
+      "entryId": "fz-r2-110a20a22cf74e"
+    },
+    {
+      "key": "丰泽区/泉秀街道",
+      "district": "丰泽区",
+      "town": "泉秀街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 112,
+      "named": 8,
+      "buildings": 0,
+      "bounds": [
+        -279.7,
+        2084.91,
+        2564.18,
+        4377.7
+      ],
+      "x": 1255.64,
+      "z": 3631.68,
+      "entryId": "fz-r2-fc759a6a5cdfc9"
+    },
+    {
+      "key": "晋江市/池店镇",
+      "district": "晋江市",
+      "town": "池店镇",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 271,
+      "named": 43,
+      "buildings": 0,
+      "bounds": [
+        -6408.12,
+        2226.26,
+        1609.16,
+        8380.51
+      ],
+      "x": -1729.029,
+      "z": 5259.761,
+      "entryId": "jn-r2-road-a39fb8117e517425"
+    },
+    {
+      "key": "晋江市/磁灶镇",
+      "district": "晋江市",
+      "town": "磁灶镇",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 476,
+      "named": 0,
+      "buildings": 0,
+      "bounds": [
+        -14939.67,
+        6159.5,
+        -5872.31,
+        16052.43
+      ],
+      "x": -9810.41,
+      "z": 10787.95,
+      "entryId": "js-r2-b5192232176561"
+    },
+    {
+      "key": "晋江市/东石镇",
+      "district": "晋江市",
+      "town": "东石镇",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 341,
+      "named": 4,
+      "buildings": 0,
+      "bounds": [
+        -14424.41,
+        22756.13,
+        -4373.35,
+        34096.67
+      ],
+      "x": -11692.34,
+      "z": 28354.38,
+      "entryId": "js-r2-f26c62b6d0248d"
+    },
+    {
+      "key": "晋江市/灵源街道",
+      "district": "晋江市",
+      "town": "灵源街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 94,
+      "named": 9,
+      "buildings": 0,
+      "bounds": [
+        -8990.27,
+        16605.49,
+        -3292.34,
+        22022.87
+      ],
+      "x": -7111.079,
+      "z": 18448.636,
+      "entryId": "jn-r2-road-ed73f9454526ac62"
+    },
+    {
+      "key": "晋江市/龙湖镇",
+      "district": "晋江市",
+      "town": "龙湖镇",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 220,
+      "named": 1,
+      "buildings": 0,
+      "bounds": [
+        -2727.27,
+        21293.64,
+        7083.52,
+        32849.54
+      ],
+      "x": 849.74,
+      "z": 24802.49,
+      "entryId": "js-r2-a5f6bbe3e5e185"
+    },
+    {
+      "key": "晋江市/罗山街道",
+      "district": "晋江市",
+      "town": "罗山街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 265,
+      "named": 13,
+      "buildings": 0,
+      "bounds": [
+        -6861.86,
+        13153.81,
+        -70.8,
+        19328.81
+      ],
+      "x": -2630.414,
+      "z": 15513.257,
+      "entryId": "jn-r2-road-b1c3866c20c91547"
+    },
+    {
+      "key": "晋江市/内坑镇",
+      "district": "晋江市",
+      "town": "内坑镇",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 220,
+      "named": 0,
+      "buildings": 0,
+      "bounds": [
+        -17013.91,
+        9773.43,
+        -7733.31,
+        19055.55
+      ],
+      "x": -13211.59,
+      "z": 14828.88,
+      "entryId": "js-r2-75271942a94564"
+    },
+    {
+      "key": "晋江市/青阳街道",
+      "district": "晋江市",
+      "town": "青阳街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 173,
+      "named": 26,
+      "buildings": 0,
+      "bounds": [
+        -4699.2,
+        10067.5,
+        1295.11,
+        14665.23
+      ],
+      "x": -813.402,
+      "z": 12603.035,
+      "entryId": "jn-r2-road-b9897fc46bc5b9c0"
+    },
+    {
+      "key": "晋江市/西滨镇",
+      "district": "晋江市",
+      "town": "西滨镇",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 20,
+      "named": 0,
+      "buildings": 0,
+      "bounds": [
+        3351.67,
+        11864.31,
+        5328.94,
+        14627.12
+      ],
+      "x": 4017.094,
+      "z": 13520.85,
+      "entryId": "jn-r2-road-94b2c05d95382fd5"
+    },
+    {
+      "key": "晋江市/西园街道",
+      "district": "晋江市",
+      "town": "西园街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 105,
+      "named": 8,
+      "buildings": 0,
+      "bounds": [
+        -7380.96,
+        7302.91,
+        -2657.31,
+        14975.3
+      ],
+      "x": -4440.538,
+      "z": 10302.439,
+      "entryId": "jn-r2-road-f198630dfb59e311"
+    },
+    {
+      "key": "晋江市/新塘街道",
+      "district": "晋江市",
+      "town": "新塘街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 111,
+      "named": 2,
+      "buildings": 0,
+      "bounds": [
+        -874.08,
+        13108.16,
+        3935.34,
+        18728.91
+      ],
+      "x": 1896.832,
+      "z": 17188.169,
+      "entryId": "jn-r2-road-abf0c5653d883569"
+    },
+    {
+      "key": "晋江市/英林镇",
+      "district": "晋江市",
+      "town": "英林镇",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 92,
+      "named": 2,
+      "buildings": 0,
+      "bounds": [
+        -5261.63,
+        30295.43,
+        751.99,
+        36507.58
+      ],
+      "x": -2499.98,
+      "z": 32505.37,
+      "entryId": "js-r2-7a8d6d97f84ddc"
+    },
+    {
+      "key": "晋江市/永和镇",
+      "district": "晋江市",
+      "town": "永和镇",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 307,
+      "named": 6,
+      "buildings": 0,
+      "bounds": [
+        -6455.47,
+        18252.37,
+        1893.75,
+        30625.13
+      ],
+      "x": -3648.35,
+      "z": 22993.68,
+      "entryId": "js-r2-0b1e1e9061f360"
+    },
+    {
+      "key": "晋江市/紫帽镇",
+      "district": "晋江市",
+      "town": "紫帽镇",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 106,
+      "named": 2,
+      "buildings": 0,
+      "bounds": [
+        -10844.72,
+        1286.58,
+        -4962.42,
+        6569.14
+      ],
+      "x": -9846.465,
+      "z": 3183.501,
+      "entryId": "jn-r2-road-79dab373066a4d8f"
+    },
+    {
+      "key": "鲤城区/常泰街道",
+      "district": "鲤城区",
+      "town": "常泰街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 50,
+      "named": 6,
+      "buildings": 0,
+      "bounds": [
+        -8808.61,
+        -1897.11,
+        -5113.99,
+        1306.01
+      ],
+      "x": -7231.31,
+      "z": 550.56,
+      "entryId": "lc-r2-osm-road-lc-10794e8162edfc28"
+    },
+    {
+      "key": "鲤城区/浮桥街道",
+      "district": "鲤城区",
+      "town": "浮桥街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 25,
+      "named": 22,
+      "buildings": 0,
+      "bounds": [
+        -6998.86,
+        -3083.86,
+        -2370.24,
+        268.47
+      ],
+      "x": -4047.7,
+      "z": -1377.85,
+      "entryId": "lc-r2-osm-road-lc-54adc83c1078fad5"
+    },
+    {
+      "key": "鲤城区/海滨街道",
+      "district": "鲤城区",
+      "town": "海滨街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 53,
+      "named": 38,
+      "buildings": 7,
+      "bounds": [
+        -2161.03,
+        -249.79,
+        507.29,
+        1802.66
+      ],
+      "x": -338.59,
+      "z": 476.99,
+      "entryId": "lc-r2-osm-road-lc-d51697a96e321f93"
+    },
+    {
+      "key": "鲤城区/江南街道",
+      "district": "鲤城区",
+      "town": "江南街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 35,
+      "named": 26,
+      "buildings": 0,
+      "bounds": [
+        -4445.61,
+        258.59,
+        -901.38,
+        4234.03
+      ],
+      "x": -2918.68,
+      "z": 1401.77,
+      "entryId": "lc-r2-osm-road-lc-2bb18559a9c570ab"
+    },
+    {
+      "key": "鲤城区/金龙街道",
+      "district": "鲤城区",
+      "town": "金龙街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 35,
+      "named": 20,
+      "buildings": 0,
+      "bounds": [
+        -5555.26,
+        -1125.29,
+        -3211.35,
+        1879.73
+      ],
+      "x": -4434.36,
+      "z": 192.21,
+      "entryId": "lc-r2-osm-road-lc-76c43cc01e70b433"
+    },
+    {
+      "key": "鲤城区/开元街道",
+      "district": "鲤城区",
+      "town": "开元街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 83,
+      "named": 50,
+      "buildings": 46,
+      "bounds": [
+        -1141.3,
+        -1452.05,
+        1204.51,
+        111.32
+      ],
+      "x": -131.13,
+      "z": -472.14,
+      "entryId": "lc-r2-osm-road-lc-94866a100224e3d8"
+    },
+    {
+      "key": "鲤城区/鲤中街道",
+      "district": "鲤城区",
+      "town": "鲤中街道",
+      "stage": 0,
+      "estimated": false,
+      "verified": true,
+      "streets": 79,
+      "named": 51,
+      "buildings": 49,
+      "bounds": [
+        -1676.75,
+        -924.03,
+        1212.46,
+        1568.68
+      ],
+      "x": 115.41,
+      "z": 482.29,
+      "entryId": "lc-r2-osm-road-lc-5faecc6f96df0c83"
+    },
+    {
+      "key": "丰泽区/东海街道",
+      "district": "丰泽区",
+      "town": "东海街道",
+      "stage": 1,
+      "estimated": false,
+      "verified": true,
+      "streets": 556,
+      "named": 114,
+      "buildings": 578,
+      "bounds": [
+        4936.64,
+        3001.05,
+        9881.8709,
+        6962.49
+      ],
+      "x": 8267.0619,
+      "z": 5193.8018,
+      "entryId": "q5-c-fc4967ec0e81ebb5"
+    },
+    {
+      "key": "丰泽区/清源街道",
+      "district": "丰泽区",
+      "town": "清源街道",
+      "stage": 1,
+      "estimated": false,
+      "verified": true,
+      "streets": 379,
+      "named": 65,
+      "buildings": 68,
+      "bounds": [
+        -2066.1,
+        -6340.97,
+        4556.47,
+        -486.56
+      ],
+      "x": 308.0338,
+      "z": -2255.2554,
+      "entryId": "q5-c-b0011be708516090"
+    },
+    {
+      "key": "晋江市/安海镇",
+      "district": "晋江市",
+      "town": "安海镇",
+      "stage": 1,
+      "estimated": false,
+      "verified": true,
+      "streets": 328,
+      "named": 51,
+      "buildings": 1264,
+      "bounds": [
+        -16767.28,
+        16005.91,
+        -4902.13,
+        27959.61
+      ],
+      "x": -12385.5198,
+      "z": 21336.7664,
+      "entryId": "q5-c-ae07afc0d1d268a1"
+    },
+    {
+      "key": "晋江市/陈埭镇",
+      "district": "晋江市",
+      "town": "陈埭镇",
+      "stage": 1,
+      "estimated": false,
+      "verified": true,
+      "streets": 325,
+      "named": 39,
+      "buildings": 1282,
+      "bounds": [
+        -777.54,
+        4790.49,
+        5525.13,
+        13866.68
+      ],
+      "x": 2266.5523,
+      "z": 9166.7749,
+      "entryId": "q5-c-a25cb92c08c36197"
+    },
+    {
+      "key": "晋江市/金井镇",
+      "district": "晋江市",
+      "town": "金井镇",
+      "stage": 1,
+      "estimated": false,
+      "verified": true,
+      "streets": 489,
+      "named": 11,
+      "buildings": 1495,
+      "bounds": [
+        -3043.6,
+        32807.93,
+        6134.13,
+        44589.18
+      ],
+      "x": 2012.3729,
+      "z": 40093.1314,
+      "entryId": "q5-c-1ea3f25e52427a83"
+    },
+    {
+      "key": "晋江市/梅岭街道",
+      "district": "晋江市",
+      "town": "梅岭街道",
+      "stage": 1,
+      "estimated": false,
+      "verified": true,
+      "streets": 152,
+      "named": 27,
+      "buildings": 403,
+      "bounds": [
+        -4552.94,
+        7818.79,
+        -3.84,
+        12695.43
+      ],
+      "x": -1844.1064,
+      "z": 10229.1213,
+      "entryId": "q5-c-60832cd8127780d0"
+    },
+    {
+      "key": "晋江市/深沪镇",
+      "district": "晋江市",
+      "town": "深沪镇",
+      "stage": 1,
+      "estimated": false,
+      "verified": true,
+      "streets": 126,
+      "named": 17,
+      "buildings": 507,
+      "bounds": [
+        2202.18,
+        28773.95,
+        9707.86,
+        37161.39
+      ],
+      "x": 7206.8392,
+      "z": 33505.3113,
+      "entryId": "q5-c-e0edfa6ebe0afdda"
+    },
+    {
+      "key": "鲤城区/临江街道",
+      "district": "鲤城区",
+      "town": "临江街道",
+      "stage": 1,
+      "estimated": false,
+      "verified": true,
+      "streets": 142,
+      "named": 55,
+      "buildings": 80,
+      "bounds": [
+        -875.99,
+        1033.65,
+        347.59,
+        2660.99
+      ],
+      "x": -91.5208,
+      "z": 1807.9531,
+      "entryId": "q5-c-c4c0d7f9378d838e"
+    },
+    {
+      "key": "洛江区/河市镇",
+      "district": "洛江区",
+      "town": "河市镇",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 163,
+      "named": 12,
+      "buildings": 508,
+      "bounds": [
+        -2099.01,
+        -23539.22,
+        9683.75,
+        -10196.7731
+      ],
+      "x": 3703.9382,
+      "z": -14843.6724,
+      "entryId": "q5-c-725fa28e0abc8abf"
+    },
+    {
+      "key": "洛江区/虹山乡",
+      "district": "洛江区",
+      "town": "虹山乡",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 35,
+      "named": 6,
+      "buildings": 112,
+      "bounds": [
+        -579.98,
+        -42384.4,
+        1723.24,
+        -37709.76
+      ],
+      "x": 332.3884,
+      "z": -40088.5234,
+      "entryId": "q5-c-e25625b29a6b93cf"
+    },
+    {
+      "key": "洛江区/罗溪镇",
+      "district": "洛江区",
+      "town": "罗溪镇",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 52,
+      "named": 16,
+      "buildings": 198,
+      "bounds": [
+        -1294.81,
+        -42837.51,
+        4433.51,
+        -28971.03
+      ],
+      "x": 2995.5238,
+      "z": -35962.1647,
+      "entryId": "q5-c-422dfdecf386a21a"
+    },
+    {
+      "key": "洛江区/马甲镇",
+      "district": "洛江区",
+      "town": "马甲镇",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 66,
+      "named": 3,
+      "buildings": 206,
+      "bounds": [
+        -1468.22,
+        -29806.9,
+        11699.74,
+        -18205.44
+      ],
+      "x": 3097.2939,
+      "z": -22779.5998,
+      "entryId": "q5-c-64cdef451966f3a0"
+    },
+    {
+      "key": "洛江区/双阳街道",
+      "district": "洛江区",
+      "town": "双阳街道",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 36,
+      "named": 2,
+      "buildings": 213,
+      "bounds": [
+        1215.26,
+        -11562.33,
+        7181,
+        -5634.84
+      ],
+      "x": 3341.2042,
+      "z": -8608.1792,
+      "entryId": "q5-c-784a4373151ed3cf"
+    },
+    {
+      "key": "洛江区/万安街道",
+      "district": "洛江区",
+      "town": "万安街道",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 104,
+      "named": 10,
+      "buildings": 88,
+      "bounds": [
+        5269.38,
+        -7114.23,
+        9023.58,
+        -1670.55
+      ],
+      "x": 8376.9682,
+      "z": -4239.5273,
+      "entryId": "q5-c-6ff234d707ceee7c"
+    },
+    {
+      "key": "泉州台商投资区/百崎回族乡",
+      "district": "泉州台商投资区",
+      "town": "百崎回族乡",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 85,
+      "named": 9,
+      "buildings": 264,
+      "bounds": [
+        11203.11,
+        2040.37,
+        16016.88,
+        6241.29
+      ],
+      "x": 13756.2738,
+      "z": 2921.4473,
+      "entryId": "q5-c-7acb0eba2dcb9c69"
+    },
+    {
+      "key": "泉州台商投资区/东园镇",
+      "district": "泉州台商投资区",
+      "town": "东园镇",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 298,
+      "named": 23,
+      "buildings": 913,
+      "bounds": [
+        11280.63,
+        -4521.12,
+        18853.99,
+        7327.24
+      ],
+      "x": 15239.184,
+      "z": 910.9223,
+      "entryId": "q5-c-2c443ed19abd9f30"
+    },
+    {
+      "key": "泉州台商投资区/洛阳镇",
+      "district": "泉州台商投资区",
+      "town": "洛阳镇",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 135,
+      "named": 9,
+      "buildings": 465,
+      "bounds": [
+        4601.03,
+        -11476.8,
+        16068.7,
+        2531.71
+      ],
+      "x": 11670.5,
+      "z": -690.725,
+      "entryId": "q5-c-d0186131f44159ec"
+    },
+    {
+      "key": "泉州台商投资区/张坂镇",
+      "district": "泉州台商投资区",
+      "town": "张坂镇",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 219,
+      "named": 31,
+      "buildings": 732,
+      "bounds": [
+        16566.21,
+        -4928.97,
+        26872.68,
+        6088.27
+      ],
+      "x": 21396.3309,
+      "z": 1821.259,
+      "entryId": "q5-c-3046379d9469fbea"
+    },
+    {
+      "key": "石狮市/宝盖镇",
+      "district": "石狮市",
+      "town": "宝盖镇",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 299,
+      "named": 26,
+      "buildings": 933,
+      "bounds": [
+        3788.7,
+        14605.58,
+        9236.53,
+        23061.53
+      ],
+      "x": 6723.3256,
+      "z": 18815.2879,
+      "entryId": "q5-c-0d8e0df30621fd89"
+    },
+    {
+      "key": "石狮市/凤里街道",
+      "district": "石狮市",
+      "town": "凤里街道",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 110,
+      "named": 19,
+      "buildings": 270,
+      "bounds": [
+        2642.63,
+        17827.75,
+        5096.75,
+        20870.14
+      ],
+      "x": 3891.8096,
+      "z": 19531.664,
+      "entryId": "q5-c-c742cb1165988063"
+    },
+    {
+      "key": "石狮市/蚶江镇",
+      "district": "石狮市",
+      "town": "蚶江镇",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 259,
+      "named": 28,
+      "buildings": 905,
+      "bounds": [
+        5584.3,
+        11262.56,
+        13998.01,
+        20640.88
+      ],
+      "x": 9957.5831,
+      "z": 15834.6319,
+      "entryId": "q5-c-05e632409b53510e"
+    },
+    {
+      "key": "石狮市/鸿山镇",
+      "district": "石狮市",
+      "town": "鸿山镇",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 139,
+      "named": 10,
+      "buildings": 514,
+      "bounds": [
+        11637.9,
+        16678.07,
+        18827.57,
+        20994.37
+      ],
+      "x": 15220.8559,
+      "z": 19278.638,
+      "entryId": "q5-c-9a9eb58adea487bd"
+    },
+    {
+      "key": "石狮市/湖滨街道",
+      "district": "石狮市",
+      "town": "湖滨街道",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 241,
+      "named": 21,
+      "buildings": 571,
+      "bounds": [
+        3592.35,
+        18482.56,
+        6679.3,
+        21466.62
+      ],
+      "x": 5460.1619,
+      "z": 20004.5675,
+      "entryId": "q5-c-d5330f68d10fb1af"
+    },
+    {
+      "key": "石狮市/锦尚镇",
+      "district": "石狮市",
+      "town": "锦尚镇",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 215,
+      "named": 12,
+      "buildings": 445,
+      "bounds": [
+        11230.89,
+        18846.96,
+        15958.21,
+        24409.03
+      ],
+      "x": 13366.7999,
+      "z": 21753.9804,
+      "entryId": "q5-c-2a299eaae53efc61"
+    },
+    {
+      "key": "石狮市/灵秀镇",
+      "district": "石狮市",
+      "town": "灵秀镇",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 173,
+      "named": 15,
+      "buildings": 611,
+      "bounds": [
+        -564.08,
+        17093.47,
+        4239.35,
+        22901.63
+      ],
+      "x": 2653.6237,
+      "z": 20484.1154,
+      "entryId": "q5-c-93ae43ab2eec8a16"
+    },
+    {
+      "key": "石狮市/祥芝镇",
+      "district": "石狮市",
+      "town": "祥芝镇",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 177,
+      "named": 11,
+      "buildings": 550,
+      "bounds": [
+        10531.68,
+        14714.18,
+        19360.55,
+        17753.49
+      ],
+      "x": 17198.6119,
+      "z": 16503.3623,
+      "entryId": "q5-c-9f2ad74757c0da82"
+    },
+    {
+      "key": "石狮市/永宁镇",
+      "district": "石狮市",
+      "town": "永宁镇",
+      "stage": 2,
+      "estimated": false,
+      "verified": true,
+      "streets": 336,
+      "named": 20,
+      "buildings": 882,
+      "bounds": [
+        6966.04,
+        20638.45,
+        14232.27,
+        27381.42
+      ],
+      "x": 11277.8893,
+      "z": 23091.1142,
+      "entryId": "q5-c-0e819eb0e3621dd7"
+    },
+    {
+      "key": "惠安县/崇武镇",
+      "district": "惠安县",
+      "town": "崇武镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 148,
+      "named": 0,
+      "buildings": 671,
+      "bounds": [
+        30752.05,
+        598.41,
+        39625.1,
+        4474.24
+      ],
+      "x": 34191.7345,
+      "z": 3102.2105,
+      "entryId": "q5-c-9ac9405f3ec6b451"
+    },
+    {
+      "key": "惠安县/东岭镇",
+      "district": "惠安县",
+      "town": "东岭镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 100,
+      "named": 9,
+      "buildings": 448,
+      "bounds": [
+        26951.71,
+        -9377.99,
+        34915.6,
+        -3375.64
+      ],
+      "x": 29718.326,
+      "z": -8129.3315,
+      "entryId": "q5-c-d997540e97213bda"
+    },
+    {
+      "key": "惠安县/东桥镇",
+      "district": "惠安县",
+      "town": "东桥镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 94,
+      "named": 6,
+      "buildings": 443,
+      "bounds": [
+        27488.19,
+        -14845.23,
+        37872.32,
+        -8217.11
+      ],
+      "x": 31312.4366,
+      "z": -9006.8849,
+      "entryId": "q5-c-1daaf4e3f289305f"
+    },
+    {
+      "key": "惠安县/黄塘镇",
+      "district": "惠安县",
+      "town": "黄塘镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 185,
+      "named": 2,
+      "buildings": 498,
+      "bounds": [
+        5519.87,
+        -17595.73,
+        16241.85,
+        -7849.54
+      ],
+      "x": 13424.6312,
+      "z": -10433.9702,
+      "entryId": "q5-c-9cff89de883242a2"
+    },
+    {
+      "key": "惠安县/净峰镇",
+      "district": "惠安县",
+      "town": "净峰镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 61,
+      "named": 3,
+      "buildings": 360,
+      "bounds": [
+        33698.75,
+        -15550.17,
+        43462.91,
+        -4315.23
+      ],
+      "x": 38122.8503,
+      "z": -9292.5403,
+      "entryId": "q5-c-c1d9b31fa3b93c9f"
+    },
+    {
+      "key": "惠安县/螺城镇",
+      "district": "惠安县",
+      "town": "螺城镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 186,
+      "named": 19,
+      "buildings": 577,
+      "bounds": [
+        17431.75,
+        -18838.94,
+        23857.01,
+        -10832.51
+      ],
+      "x": 21002.881,
+      "z": -13610.1582,
+      "entryId": "q5-c-ac05398d0fc51e5e"
+    },
+    {
+      "key": "惠安县/螺阳镇",
+      "district": "惠安县",
+      "town": "螺阳镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 177,
+      "named": 9,
+      "buildings": 537,
+      "bounds": [
+        16626.83,
+        -14015.38,
+        24102.06,
+        -3086.15
+      ],
+      "x": 19660.8643,
+      "z": -10859.4917,
+      "entryId": "q5-c-c810c6c2b9682784"
+    },
+    {
+      "key": "惠安县/山霞镇",
+      "district": "惠安县",
+      "town": "山霞镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 113,
+      "named": 2,
+      "buildings": 599,
+      "bounds": [
+        26017.16,
+        -4637.97,
+        31759.97,
+        2592.86
+      ],
+      "x": 28769.4975,
+      "z": -879.5675,
+      "entryId": "q5-c-c5c725afff4bcd77"
+    },
+    {
+      "key": "惠安县/涂寨镇",
+      "district": "惠安县",
+      "town": "涂寨镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 127,
+      "named": 4,
+      "buildings": 535,
+      "bounds": [
+        21649.21,
+        -12943.65,
+        29676.71,
+        -3279.98
+      ],
+      "x": 26743.3486,
+      "z": -5290.4942,
+      "entryId": "q5-c-f378715766724193"
+    },
+    {
+      "key": "惠安县/辋川镇",
+      "district": "惠安县",
+      "town": "辋川镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 226,
+      "named": 0,
+      "buildings": 1076,
+      "bounds": [
+        20069.99,
+        -22180.87,
+        34134.71,
+        -12187.34
+      ],
+      "x": 27871.8292,
+      "z": -16452.5733,
+      "entryId": "q5-c-bcd5205f3cc1f3bd"
+    },
+    {
+      "key": "惠安县/小岞镇",
+      "district": "惠安县",
+      "town": "小岞镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 19,
+      "named": 0,
+      "buildings": 129,
+      "bounds": [
+        39478.81,
+        -6002.37,
+        44287.76,
+        -2810.31
+      ],
+      "x": 41037.5539,
+      "z": -4749.4396,
+      "entryId": "q5-c-f02ecc1a7e2ddfce"
+    },
+    {
+      "key": "惠安县/紫山镇",
+      "district": "惠安县",
+      "town": "紫山镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 187,
+      "named": 1,
+      "buildings": 521,
+      "bounds": [
+        8819.75,
+        -24296.37,
+        19280.86,
+        -11128.87
+      ],
+      "x": 14397.3655,
+      "z": -15900.7474,
+      "entryId": "q5-c-0af2610b639e9b44"
+    },
+    {
+      "key": "南安市/东田镇",
+      "district": "南安市",
+      "town": "东田镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 61,
+      "named": 16,
+      "buildings": 188,
+      "bounds": [
+        -34949.25,
+        -2813.68,
+        -25192.99,
+        3409.05
+      ],
+      "x": -29305.2882,
+      "z": 47.0496,
+      "entryId": "q5-c-fa27d7ce42b92064"
+    },
+    {
+      "key": "南安市/丰州镇",
+      "district": "南安市",
+      "town": "丰州镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 499,
+      "named": 40,
+      "buildings": 884,
+      "bounds": [
+        -13819.3,
+        -11227.19,
+        -1684.73,
+        -3578.91
+      ],
+      "x": -5831.8779,
+      "z": -4752.1602,
+      "entryId": "q5-c-13988eaa1fea942e"
+    },
+    {
+      "key": "南安市/官桥镇",
+      "district": "南安市",
+      "town": "官桥镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 169,
+      "named": 6,
+      "buildings": 394,
+      "bounds": [
+        -22571.45,
+        5853.16,
+        -15199.88,
+        16566.67
+      ],
+      "x": -16853.7395,
+      "z": 11323.7306,
+      "entryId": "q5-c-1dbe1dc3ff8d0fe3"
+    },
+    {
+      "key": "南安市/洪濑镇",
+      "district": "南安市",
+      "town": "洪濑镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 99,
+      "named": 26,
+      "buildings": 533,
+      "bounds": [
+        -10405.17,
+        -20962.02,
+        -521.09,
+        -9877.32
+      ],
+      "x": -7038.2378,
+      "z": -16125.0633,
+      "entryId": "q5-c-f6ba1df7d0696ddd"
+    },
+    {
+      "key": "南安市/洪梅镇",
+      "district": "南安市",
+      "town": "洪梅镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 13,
+      "named": 0,
+      "buildings": 47,
+      "bounds": [
+        -7011.01,
+        -25823.28,
+        -4360.92,
+        -19712.46
+      ],
+      "x": -5780.5441,
+      "z": -21654.3953,
+      "entryId": "q5-c-6690fbed8b6df904"
+    },
+    {
+      "key": "南安市/金淘镇",
+      "district": "南安市",
+      "town": "金淘镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 149,
+      "named": 13,
+      "buildings": 512,
+      "bounds": [
+        -28469.52,
+        -26992.94,
+        -17859.85,
+        -19506.18
+      ],
+      "x": -23684.9609,
+      "z": -22608.6743,
+      "entryId": "q5-c-4885ac18b8c31ca8"
+    },
+    {
+      "key": "南安市/九都镇",
+      "district": "南安市",
+      "town": "九都镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 5,
+      "named": 0,
+      "buildings": 35,
+      "bounds": [
+        -14219,
+        -33271.24,
+        -12837.2,
+        -29136.16
+      ],
+      "x": -13411.3824,
+      "z": -32052.9305,
+      "entryId": "q5-c-595b8192e951cb14"
+    },
+    {
+      "key": "南安市/康美镇",
+      "district": "南安市",
+      "town": "康美镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 66,
+      "named": 10,
+      "buildings": 325,
+      "bounds": [
+        -15605.57,
+        -17805.04,
+        -8391.94,
+        -10353.59
+      ],
+      "x": -10740.674,
+      "z": -14189.6829,
+      "entryId": "q5-c-007d6b437369c799"
+    },
+    {
+      "key": "南安市/乐峰镇",
+      "district": "南安市",
+      "town": "乐峰镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 57,
+      "named": 8,
+      "buildings": 192,
+      "bounds": [
+        -5586.09,
+        -32859.3,
+        -3012.66,
+        -30193.27
+      ],
+      "x": -4101.4155,
+      "z": -31203.9483,
+      "entryId": "q5-c-29faca8ab9c93b9e"
+    },
+    {
+      "key": "南安市/柳城街道",
+      "district": "南安市",
+      "town": "柳城街道",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 112,
+      "named": 29,
+      "buildings": 305,
+      "bounds": [
+        -20365.11,
+        -5773.18,
+        -13935.5,
+        2269.75
+      ],
+      "x": -16727.7588,
+      "z": -4564.2538,
+      "entryId": "q5-c-1e66d696aee4f0d1"
+    },
+    {
+      "key": "南安市/仑苍镇",
+      "district": "南安市",
+      "town": "仑苍镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 82,
+      "named": 5,
+      "buildings": 305,
+      "bounds": [
+        -32198.27,
+        -14771.12,
+        -27593.67,
+        -9623.84
+      ],
+      "x": -29742.1375,
+      "z": -11710.0664,
+      "entryId": "q5-c-2685097a96ea68f2"
+    },
+    {
+      "key": "南安市/罗东镇",
+      "district": "南安市",
+      "town": "罗东镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 42,
+      "named": 3,
+      "buildings": 137,
+      "bounds": [
+        -12580.47,
+        -28281.82,
+        -8112.21,
+        -25230.53
+      ],
+      "x": -10314.754,
+      "z": -25463.6132,
+      "entryId": "q5-c-c4ca986ed7b19975"
+    },
+    {
+      "key": "南安市/码头镇",
+      "district": "南安市",
+      "town": "码头镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 21,
+      "named": 6,
+      "buildings": 76,
+      "bounds": [
+        -26781.76,
+        -31855.31,
+        -20116.56,
+        -26432.01
+      ],
+      "x": -22198.4788,
+      "z": -29818.5098,
+      "entryId": "q5-c-fe9648182a991da1"
+    },
+    {
+      "key": "南安市/眉山乡",
+      "district": "南安市",
+      "town": "眉山乡",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 27,
+      "named": 3,
+      "buildings": 127,
+      "bounds": [
+        -35318.48,
+        -21075.13,
+        -26197.55,
+        -15892.71
+      ],
+      "x": -28772.0604,
+      "z": -19382.5799,
+      "entryId": "q5-c-f195b10b0a6765db"
+    },
+    {
+      "key": "南安市/梅山镇",
+      "district": "南安市",
+      "town": "梅山镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 54,
+      "named": 6,
+      "buildings": 225,
+      "bounds": [
+        -18136.07,
+        -24503.29,
+        -8487.65,
+        -19776.63
+      ],
+      "x": -11939.1574,
+      "z": -23201.9515,
+      "entryId": "q5-c-f99a1a1fcf8026f8"
+    },
+    {
+      "key": "南安市/美林街道",
+      "district": "南安市",
+      "town": "美林街道",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 84,
+      "named": 19,
+      "buildings": 199,
+      "bounds": [
+        -22178.77,
+        -9674.36,
+        -14292.4,
+        -5799.69
+      ],
+      "x": -19938.2222,
+      "z": -6579.9977,
+      "entryId": "q5-c-f4592fc901261107"
+    },
+    {
+      "key": "南安市/蓬华镇",
+      "district": "南安市",
+      "town": "蓬华镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 21,
+      "named": 2,
+      "buildings": 146,
+      "bounds": [
+        -41385.1,
+        -32952.27,
+        -38984.72,
+        -30323.39
+      ],
+      "x": -40338.0246,
+      "z": -31757.7916,
+      "entryId": "q5-c-ce601c370819c6a3"
+    },
+    {
+      "key": "南安市/省新镇",
+      "district": "南安市",
+      "town": "省新镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 58,
+      "named": 1,
+      "buildings": 177,
+      "bounds": [
+        -23376.18,
+        -16931.44,
+        -18536.14,
+        -10846.59
+      ],
+      "x": -20486.03,
+      "z": -16599.75,
+      "entryId": "q5-c-54795f66526d175c"
+    },
+    {
+      "key": "南安市/诗山镇",
+      "district": "南安市",
+      "town": "诗山镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 42,
+      "named": 6,
+      "buildings": 83,
+      "bounds": [
+        -33014.99,
+        -31279.23,
+        -29428.86,
+        -28408.72
+      ],
+      "x": -30977.1576,
+      "z": -29860.841,
+      "entryId": "q5-c-340aab117cbe1721"
+    },
+    {
+      "key": "南安市/石井镇",
+      "district": "南安市",
+      "town": "石井镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 610,
+      "named": 46,
+      "buildings": 1765,
+      "bounds": [
+        -26401.92,
+        25167.5,
+        -13217.17,
+        38884.79
+      ],
+      "x": -20738.6083,
+      "z": 33425.3199,
+      "entryId": "q5-c-c4ac5ba755d75150"
+    },
+    {
+      "key": "南安市/水头镇",
+      "district": "南安市",
+      "town": "水头镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 551,
+      "named": 50,
+      "buildings": 1683,
+      "bounds": [
+        -27259.81,
+        14944.75,
+        -14493.45,
+        27338.87
+      ],
+      "x": -17531.5645,
+      "z": 22364.7121,
+      "entryId": "q5-c-2b80ef99e1ffee4b"
+    },
+    {
+      "key": "南安市/溪美街道",
+      "district": "南安市",
+      "town": "溪美街道",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 62,
+      "named": 12,
+      "buildings": 125,
+      "bounds": [
+        -24514.43,
+        -6588.25,
+        -20405.19,
+        -4221.22
+      ],
+      "x": -21195.1379,
+      "z": -4818.4183,
+      "entryId": "q5-c-68dad31c511d4408"
+    },
+    {
+      "key": "南安市/霞美镇",
+      "district": "南安市",
+      "town": "霞美镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 164,
+      "named": 16,
+      "buildings": 635,
+      "bounds": [
+        -16994.25,
+        -7038.96,
+        -6921.34,
+        2436.32
+      ],
+      "x": -12329.7782,
+      "z": -549.8484,
+      "entryId": "q5-c-6dec1a3c949f3e4b"
+    },
+    {
+      "key": "南安市/翔云镇",
+      "district": "南安市",
+      "town": "翔云镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 23,
+      "named": 3,
+      "buildings": 44,
+      "bounds": [
+        -44169.89,
+        -7346.42,
+        -40726.49,
+        456.56
+      ],
+      "x": -42611.2504,
+      "z": -5714.0561,
+      "entryId": "q5-c-ae914616dc8edd14"
+    },
+    {
+      "key": "南安市/向阳乡",
+      "district": "南安市",
+      "town": "向阳乡",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 11,
+      "named": 0,
+      "buildings": 23,
+      "bounds": [
+        -14779.86,
+        -41364.07,
+        -8657.69,
+        -37535.94
+      ],
+      "x": -10844.5799,
+      "z": -39656.3901,
+      "entryId": "q5-c-c9e744e11b3934f8"
+    },
+    {
+      "key": "南安市/英都镇",
+      "district": "南安市",
+      "town": "英都镇",
+      "stage": 3,
+      "estimated": true,
+      "verified": true,
+      "streets": 57,
+      "named": 14,
+      "buildings": 168,
+      "bounds": [
+        -36478.82,
+        -7513.16,
+        -32886.79,
+        -1776.59
+      ],
+      "x": -33948.01,
+      "z": -6044.055,
+      "entryId": "q5-c-817938ee95d3edeb"
+    },
+    {
+      "key": "泉港区/峰尾镇",
+      "district": "泉港区",
+      "town": "峰尾镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 55,
+      "named": 1,
+      "buildings": 200,
+      "bounds": [
+        33187.77,
+        -24825.14,
+        38723.91,
+        -21214.79
+      ],
+      "x": 34069.383,
+      "z": -23692.7022,
+      "entryId": "q5-c-8b7cdecb6878928f"
+    },
+    {
+      "key": "泉港区/后龙镇",
+      "district": "泉港区",
+      "town": "后龙镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 23,
+      "named": 0,
+      "buildings": 98,
+      "bounds": [
+        32498.12,
+        -29305.86,
+        39242.77,
+        -24627.68
+      ],
+      "x": 35466.7205,
+      "z": -26927.2928,
+      "entryId": "q5-c-585116b06c6acbe8"
+    },
+    {
+      "key": "泉港区/界山镇",
+      "district": "泉港区",
+      "town": "界山镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 52,
+      "named": 0,
+      "buildings": 207,
+      "bounds": [
+        25159.08,
+        -35769.55,
+        34796.8,
+        -31230.21
+      ],
+      "x": 28474.563,
+      "z": -33720.94,
+      "entryId": "q5-c-f00da97414a04d35"
+    },
+    {
+      "key": "泉港区/南埔镇",
+      "district": "泉港区",
+      "town": "南埔镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 75,
+      "named": 9,
+      "buildings": 251,
+      "bounds": [
+        28305.42,
+        -32604.14,
+        41430.77,
+        -27066.19
+      ],
+      "x": 33383.6211,
+      "z": -29871.2708,
+      "entryId": "q5-c-4dfe463a7a2eb4d9"
+    },
+    {
+      "key": "泉港区/前黄镇",
+      "district": "泉港区",
+      "town": "前黄镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 75,
+      "named": 8,
+      "buildings": 216,
+      "bounds": [
+        24427.39,
+        -29177.78,
+        32573.96,
+        -21587.25
+      ],
+      "x": 30342.3088,
+      "z": -25456.8154,
+      "entryId": "q5-c-35c214b08fd8bc08"
+    },
+    {
+      "key": "泉港区/山腰街道",
+      "district": "泉港区",
+      "town": "山腰街道",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 122,
+      "named": 5,
+      "buildings": 403,
+      "bounds": [
+        24306.54,
+        -25394.87,
+        34030.38,
+        -19273.18
+      ],
+      "x": 32146.275,
+      "z": -23663.7866,
+      "entryId": "q5-c-d7b9a43ff535f300"
+    },
+    {
+      "key": "泉港区/涂岭镇",
+      "district": "泉港区",
+      "town": "涂岭镇",
+      "stage": 3,
+      "estimated": false,
+      "verified": true,
+      "streets": 230,
+      "named": 22,
+      "buildings": 490,
+      "bounds": [
+        12401.02,
+        -33426.03,
+        28943.15,
+        -20988.02
+      ],
+      "x": 22548.8636,
+      "z": -28002.7994,
+      "entryId": "q5-c-bf9ac11db4964e5d"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+ "baseline": 14835,
+ "current": 14846,
+ "missing": [],
+ "added": [
+  "osm-way-1558157858-p01-lc",
+  "osm-way-1553601529-p01-lc",
+  "osm-way-1585707776-p01-fz",
+  "osm-way-1561752327-p01-fz",
+  "osm-way-1552102283-p01-lc",
+  "osm-way-1561752408-p01-fz",
+  "osm-way-1565066723-p01-lc",
+  "osm-way-1562677580-p01-fz",
+  "osm-way-1467921626-p01-js",
+  "osm-way-1559137699-p01-lc",
+  "osm-way-1556515162-p01-lc"
+ ],
+ "requested": 556,
+ "connected": 554,
+ "probes25": 161459,
+ "probes16": 251674,
+ "probes31": 130501,
+ "reverse": 225442,
+ "direct": 260,
+ "detours": 294,
+ "pending": [
+  {
+   "id": "base-lot:1542",
+   "reason": "候选外墙与路面间未找到连续通路。原始轮廓 way/1562019504 在完整围合内，至街区外缘最短 10.286 米，未核实穿楼通道"
+  },
+  {
+   "id": "base-lot:1543",
+   "reason": "外墙全周无连续入口净空。原始轮廓 way/1562019505 周长 33.807 米，与 1546、1547、1548、1554 全周共墙，未核实门洞"
+  }
+ ],
+ "missingOnMap": [],
+ "staleGeometry": [],
+ "offWall": [],
+ "offRoad": []
+}

@@ -1,0 +1,236 @@
+{
+  "groups": [
+    {
+      "group": 12,
+      "status": "submitted",
+      "sha": "9bdbc124d7612ea3dc114e7e0785cb7461901d8715be4aa7f792d59246a90c99",
+      "changes": [
+        {
+          "kind": "videos",
+          "id": "g12b-eastwalk",
+          "action": "existing"
+        },
+        {
+          "kind": "videos",
+          "id": "g12b-wc",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-hgate-107.5",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-hgate-109.3",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-hgate-109.6",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-hgate-110.5",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-eblock-785",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-eblock-805",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-eblock-860",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-eblock-870",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-eblock-880",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-eblock-890",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-eblock-935",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-ecross-882",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-wc-132",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-wc-133",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-ecross-913",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-ecross-916",
+          "action": "new"
+        },
+        {
+          "kind": "streets",
+          "id": "lc-r2-osm-road-lc-09c531060f3f21eb",
+          "action": "existing"
+        },
+        {
+          "kind": "streets",
+          "id": "lc-r2-osm-road-lc-09c531060f3f21eb",
+          "action": "existing"
+        },
+        {
+          "kind": "streets",
+          "id": "lc-r2-osm-road-lc-43c5c4add9133b50",
+          "action": "existing"
+        },
+        {
+          "kind": "streets",
+          "id": "lc-r2-osm-road-lc-43c5c4add9133b50",
+          "action": "existing"
+        },
+        {
+          "kind": "streets",
+          "id": "lc-r2-osm-road-lc-e8867adc66f6334d",
+          "action": "existing"
+        },
+        {
+          "kind": "streets",
+          "id": "lc-r2-osm-road-lc-e8867adc66f6334d",
+          "action": "existing"
+        },
+        {
+          "kind": "streets",
+          "id": "lc-r2-osm-road-lc-e8867adc66f6334d",
+          "action": "additional evidence",
+          "frameIds": [
+            "g12b-ecross-916",
+            "g12b-ecross-913",
+            "g12b-wc-132",
+            "g12b-wc-133"
+          ]
+        },
+        {
+          "kind": "buildings",
+          "id": "lc-bld-osm-way-1582797669-p01-lc",
+          "action": "existing"
+        },
+        {
+          "kind": "buildings",
+          "id": "lc-bld-osm-way-1509403880-p01-lc",
+          "action": "existing"
+        },
+        {
+          "kind": "buildings",
+          "id": "lc-bld-osm-way-1509435149-p01-lc",
+          "action": "existing"
+        },
+        {
+          "kind": "buildings",
+          "id": "lc-bld-osm-way-1509435150-p01-lc",
+          "action": "new",
+          "name": "东街南排 · 黄顶候车亭后北面上层一跨",
+          "street": "lc-r2-osm-road-lc-e8867adc66f6334d",
+          "parameters": [
+            "wall",
+            "trim",
+            "eave"
+          ],
+          "frameIds": [
+            "g12b-ecross-916",
+            "g12b-ecross-913",
+            "g12b-wc-132",
+            "g12b-wc-133"
+          ]
+        }
+      ]
+    }
+  ],
+  "before": {
+    "sources": 67,
+    "frames": 520,
+    "linked": 515,
+    "associated": 152,
+    "road": 142,
+    "attachment": 10,
+    "objects": 62,
+    "models": 29,
+    "parameters": {
+      "visible": 124,
+      "estimate": 114,
+      "scaled": 0
+    },
+    "counts": [
+      152,
+      62,
+      238,
+      15
+    ]
+  },
+  "after": {
+    "sources": 68,
+    "frames": 524,
+    "linked": 519,
+    "associated": 152,
+    "road": 142,
+    "attachment": 10,
+    "objects": 63,
+    "models": 30,
+    "parameters": {
+      "visible": 125,
+      "estimate": 116,
+      "scaled": 0
+    },
+    "counts": [
+      152,
+      63,
+      241,
+      15
+    ]
+  },
+  "duplicateTimes": [],
+  "original": {
+    "11.json": "9815e1ecf0efed41a673ab68f71e2c1bbc4db51048547adcbb3faf1c014d0708",
+    "12.json": "bde4ead058587817cef9af389f652870759968ad2f9521a4afce08f1eed70525",
+    "13.json": "ae48781769cd66617b657ce1175fcbed155ef55fde6ee189dc1c0bdfe83cac08",
+    "14.json": "d4e02338adc96c1150f7b9dc26baac8dd4d1f0399aaeace8f54b59ba841ac264",
+    "15.json": "c796450b3619f047312e3fffead47f9e7f13766597f74dc67738f39505ecbea6",
+    "16.json": "189f7dfdc4c09ace67670d5a93d3a3d1aa26eb43ee5e511be1f73a58e816a86b",
+    "17.json": "92e8631e79fbf42fc21bfed8ff26e81b70c737426bd53414b712f068e56e869b"
+  },
+  "proposed": {
+    "11.json": "9815e1ecf0efed41a673ab68f71e2c1bbc4db51048547adcbb3faf1c014d0708",
+    "12.json": "7be7d75405bf75f0f497e7ae74fc10693ee74b252d36231a3edf7c2984e90e4f",
+    "13.json": "ae48781769cd66617b657ce1175fcbed155ef55fde6ee189dc1c0bdfe83cac08",
+    "14.json": "d4e02338adc96c1150f7b9dc26baac8dd4d1f0399aaeace8f54b59ba841ac264",
+    "15.json": "c796450b3619f047312e3fffead47f9e7f13766597f74dc67738f39505ecbea6",
+    "16.json": "189f7dfdc4c09ace67670d5a93d3a3d1aa26eb43ee5e511be1f73a58e816a86b",
+    "17.json": "92e8631e79fbf42fc21bfed8ff26e81b70c737426bd53414b712f068e56e869b"
+  }
+}

@@ -1,0 +1,4925 @@
+[
+ {
+  "id": "q5-c-18eaabccd129dbb9",
+  "town": "官桥镇",
+  "district": "南安市",
+  "wayId": 1019261177,
+  "entry": [
+   -17077.3431,
+   11296.6588
+  ],
+  "detached": true,
+  "nearest": 125.82,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 647,
+  "nearestCandidate": 111.06
+ },
+ {
+  "id": "q5-c-31cc68d742f76ffe",
+  "town": "官桥镇",
+  "district": "南安市",
+  "wayId": 1178252166,
+  "entry": [
+   -17498.2673,
+   15949.8204
+  ],
+  "detached": true,
+  "nearest": 165.69,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 376,
+  "nearestCandidate": 75.54
+ },
+ {
+  "id": "q5-c-8f63f6f4a56aa05c",
+  "town": "官桥镇",
+  "district": "南安市",
+  "wayId": 1518742844,
+  "entry": [
+   -17508.3693,
+   15953.543
+  ],
+  "detached": true,
+  "nearest": 157.23,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 376,
+  "nearestCandidate": 75.54
+ },
+ {
+  "id": "q5-c-00dafa4c3653ff9e",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1344991222,
+  "entry": [
+   -26347.8524,
+   24891.8994
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-603887f9e5752b93",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1344991222,
+  "entry": [
+   -26967.4101,
+   24216.2272
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 680,
+  "nearestCandidate": 3234.82
+ },
+ {
+  "id": "q5-c-010318b4dc4ef82a",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794370,
+  "entry": [
+   -24665.5064,
+   24708.7744
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 689,
+  "nearestCandidate": 1304.55
+ },
+ {
+  "id": "q5-c-014348f31b214629",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1240730931,
+  "entry": [
+   -15989.0712,
+   17854.0173
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 403,
+  "nearestCandidate": 526.97
+ },
+ {
+  "id": "q5-c-1124d3c6af55f232",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794340,
+  "entry": [
+   -25963.3697,
+   25024.0369
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-1604002e16f1e1bc",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794347,
+  "entry": [
+   -25773.4287,
+   24827.7425
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-1880c4ad1a196836",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794339,
+  "entry": [
+   -26016.5624,
+   24796.7515
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-28d2a531b509cc5b",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794349,
+  "entry": [
+   -25897.41,
+   24851.06
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-29524ef7878ef254",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794365,
+  "entry": [
+   -24901.5975,
+   24764.9052
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 689,
+  "nearestCandidate": 1304.55
+ },
+ {
+  "id": "q5-c-2e73cab498566901",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794363,
+  "entry": [
+   -24805.4272,
+   24664.9726
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 689,
+  "nearestCandidate": 1304.55
+ },
+ {
+  "id": "q5-c-2ea8387f27f226dc",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1014375678,
+  "entry": [
+   -14514.4559,
+   23281.3602
+  ],
+  "detached": true,
+  "nearest": 239.79,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 146,
+  "nearestCandidate": 12.9
+ },
+ {
+  "id": "q5-c-3adea70c58fcf8dc",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794344,
+  "entry": [
+   -26309.3259,
+   24895.0153
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-42f0a36438f6a61d",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794353,
+  "entry": [
+   -26013.3278,
+   25039.6481
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-4fdd63f582da9d7f",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1415672454,
+  "entry": [
+   -17253.805,
+   23343.135
+  ],
+  "detached": true,
+  "nearest": 126.25,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 694,
+  "nearestCandidate": 110.77
+ },
+ {
+  "id": "q5-c-56c25f09be2ae260",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1014375676,
+  "entry": [
+   -14705.084,
+   23270.4373
+  ],
+  "detached": true,
+  "nearest": 199.27,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 146,
+  "nearestCandidate": 12.9
+ },
+ {
+  "id": "q5-c-59c062162db1b7ea",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794377,
+  "entry": [
+   -25134.12,
+   24741.89
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 690,
+  "nearestCandidate": 1737.71
+ },
+ {
+  "id": "q5-c-6f16ac0c34b3fef9",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 733147002,
+  "entry": [
+   -16860.9646,
+   17943.0397
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 402,
+  "nearestCandidate": 210.76
+ },
+ {
+  "id": "q5-c-70c950377d77083e",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794362,
+  "entry": [
+   -26333.995,
+   25073.395
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-71b9e26c72f7e35a",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794335,
+  "entry": [
+   -26049.9894,
+   24774.2277
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-721b52d25f3edb9d",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794346,
+  "entry": [
+   -26188.0559,
+   24958.401
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-7e9c429cb395a5b1",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1240730931,
+  "entry": [
+   -16345.1927,
+   17986.1773
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 402,
+  "nearestCandidate": 210.76
+ },
+ {
+  "id": "q5-c-8474e2f2e381b5da",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 472327486,
+  "entry": [
+   -14830.4283,
+   23520.2396
+  ],
+  "detached": true,
+  "nearest": 372.5,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 146,
+  "nearestCandidate": 12.9
+ },
+ {
+  "id": "q5-c-87125d1da25b5701",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794345,
+  "entry": [
+   -26125.7422,
+   24724.4374
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-8c68fd8588021322",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794331,
+  "entry": [
+   -26334.7825,
+   24530.2738
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-8c6a198f94333fdd",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794360,
+  "entry": [
+   -26343.7807,
+   25015.3952
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-9df267bf3806b64d",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794374,
+  "entry": [
+   -25123.125,
+   24753.2758
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 690,
+  "nearestCandidate": 1737.71
+ },
+ {
+  "id": "q5-c-a3965eda3769be10",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794361,
+  "entry": [
+   -26315.745,
+   24960.34
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-abb461ace0928d83",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414798309,
+  "entry": [
+   -23067.4332,
+   25064.9501
+  ],
+  "detached": true,
+  "nearest": 247.81,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 692,
+  "nearestCandidate": 112.36
+ },
+ {
+  "id": "q5-c-b3716a8e97286700",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794368,
+  "entry": [
+   -24809.4746,
+   24725.8535
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 689,
+  "nearestCandidate": 1304.55
+ },
+ {
+  "id": "q5-c-ba79305cf3d2bb45",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794359,
+  "entry": [
+   -26285.7213,
+   24993.153
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-bc305f5ac798b3c8",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794371,
+  "entry": [
+   -24725.1449,
+   24773.5522
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 689,
+  "nearestCandidate": 1304.55
+ },
+ {
+  "id": "q5-c-c6192903f21d3502",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794369,
+  "entry": [
+   -24701.7098,
+   24795.7277
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 689,
+  "nearestCandidate": 1304.55
+ },
+ {
+  "id": "q5-c-ca83b61230f02d09",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794351,
+  "entry": [
+   -25887.7184,
+   24884.963
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-cd786a1e0eee5ca7",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794336,
+  "entry": [
+   -25697.5961,
+   24974.8175
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-d1a58bcefa98650f",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1014375677,
+  "entry": [
+   -14838.5049,
+   23395.7097
+  ],
+  "detached": true,
+  "nearest": 250.49,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 146,
+  "nearestCandidate": 12.9
+ },
+ {
+  "id": "q5-c-d4a721a4dbd23f76",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794372,
+  "entry": [
+   -24928.415,
+   24844.58
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 689,
+  "nearestCandidate": 1304.55
+ },
+ {
+  "id": "q5-c-d84f0831380e8c5c",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794348,
+  "entry": [
+   -25900.8263,
+   24905.8013
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-db4876fe94751a8b",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794358,
+  "entry": [
+   -26309.7262,
+   24993.3379
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-dc5b766459e76d9a",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1344991223,
+  "entry": [
+   -26103.48,
+   25076.075
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-dc699d9c44be3431",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794357,
+  "entry": [
+   -26318.27,
+   25018.24
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-de5f0f29e9eebe27",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794367,
+  "entry": [
+   -24934.2957,
+   24675.1419
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 689,
+  "nearestCandidate": 1304.55
+ },
+ {
+  "id": "q5-c-e6148189c6bf01c5",
+  "town": "水头镇",
+  "district": "南安市",
+  "wayId": 1414794350,
+  "entry": [
+   -25892.58,
+   24867.85
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 681,
+  "nearestCandidate": 2110.49
+ },
+ {
+  "id": "q5-c-280845427600b376",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 465816574,
+  "entry": [
+   -22781.7911,
+   32639.1461
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 557,
+  "nearestCandidate": 247.85
+ },
+ {
+  "id": "q5-c-303c12082376ef77",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 1332602643,
+  "entry": [
+   -24966.4953,
+   34098.405
+  ],
+  "detached": true,
+  "nearest": 375.54,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 620,
+  "nearestCandidate": 211.04
+ },
+ {
+  "id": "q5-c-40437f88989df466",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 1189632838,
+  "entry": [
+   -13498.4251,
+   38807.6371
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "闭合海岸线内的离岛",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 658,
+  "nearestCandidate": 5900.6
+ },
+ {
+  "id": "q5-c-6076a7d405575119",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 833923846,
+  "entry": [
+   -24677.7262,
+   34129.8851
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 620,
+  "nearestCandidate": 211.04
+ },
+ {
+  "id": "q5-c-62843307cea6e0c6",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 702177010,
+  "entry": [
+   -15884.5692,
+   31240.5807
+  ],
+  "detached": true,
+  "nearest": 120.93,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 609,
+  "nearestCandidate": 110.47
+ },
+ {
+  "id": "q5-c-65250a3a1c517cad",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 469683210,
+  "entry": [
+   -22387.3827,
+   32823.9589
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 557,
+  "nearestCandidate": 247.85
+ },
+ {
+  "id": "q5-c-68f1b72f162f3b28",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 1189632840,
+  "entry": [
+   -13289.6578,
+   38627.0943
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "闭合海岸线内的离岛",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 658,
+  "nearestCandidate": 5900.6
+ },
+ {
+  "id": "q5-c-8998ffdf8c948191",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 702177009,
+  "entry": [
+   -15886.7914,
+   31208.3161
+  ],
+  "detached": true,
+  "nearest": 141.34,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 609,
+  "nearestCandidate": 110.47
+ },
+ {
+  "id": "q5-c-8c8dbc1c57a0703a",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 833923843,
+  "entry": [
+   -25096.6867,
+   34052.3072
+  ],
+  "detached": true,
+  "nearest": 237.42,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 620,
+  "nearestCandidate": 211.04
+ },
+ {
+  "id": "q5-c-8f861042bc62c0d7",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 833923847,
+  "entry": [
+   -24889.5927,
+   33956.504
+  ],
+  "detached": true,
+  "nearest": 431,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 620,
+  "nearestCandidate": 211.04
+ },
+ {
+  "id": "q5-c-b85f33cce7c2d539",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 983051698,
+  "entry": [
+   -16665.1438,
+   28626.9633
+  ],
+  "detached": true,
+  "nearest": 35.19,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 645,
+  "nearestCandidate": 18.07
+ },
+ {
+  "id": "q5-c-c49ed8e794b91668",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 833923845,
+  "entry": [
+   -24836.4929,
+   34213.7809
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 620,
+  "nearestCandidate": 211.04
+ },
+ {
+  "id": "q5-c-c637cd500c6d4265",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 1189632839,
+  "entry": [
+   -13341.6838,
+   38626.6504
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "闭合海岸线内的离岛",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 658,
+  "nearestCandidate": 5900.6
+ },
+ {
+  "id": "q5-c-ce385cc3b9ebedcb",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 469683211,
+  "entry": [
+   -22392.2835,
+   32125.9357
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 558,
+  "nearestCandidate": 231.63
+ },
+ {
+  "id": "q5-c-e7b0a68aefdb79be",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 988825470,
+  "entry": [
+   -22134.4306,
+   33157.0242
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 557,
+  "nearestCandidate": 247.85
+ },
+ {
+  "id": "q5-c-1fa7d2e3e6ecb261",
+  "town": "石井镇",
+  "district": "南安市",
+  "wayId": 1189632841,
+  "entry": [
+   -13340.7601,
+   38788.9638
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "闭合海岸线内的离岛",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 658,
+  "nearestCandidate": 5900.6
+ },
+ {
+  "id": "q5-c-06d98e302c2f8f4a",
+  "town": "翔云镇",
+  "district": "南安市",
+  "wayId": 638089510,
+  "entry": [
+   -42169.2549,
+   329.3315
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 507,
+  "nearestCandidate": 2292.13
+ },
+ {
+  "id": "q5-c-02fb09da7cecf578",
+  "town": "英都镇",
+  "district": "南安市",
+  "wayId": 367812136,
+  "entry": [
+   -34993.3897,
+   -5219.291
+  ],
+  "detached": true,
+  "nearest": 137.94,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 551,
+  "nearestCandidate": 120.73
+ },
+ {
+  "id": "q5-c-bb161501b02e549f",
+  "town": "英都镇",
+  "district": "南安市",
+  "wayId": 367812136,
+  "entry": [
+   -35225.5987,
+   -5108.6251
+  ],
+  "detached": true,
+  "nearest": 368.91,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 551,
+  "nearestCandidate": 120.73
+ },
+ {
+  "id": "q5-c-00beb7b39bc9626e",
+  "town": "诗山镇",
+  "district": "南安市",
+  "wayId": 1352274488,
+  "entry": [
+   -29967.275,
+   -29577.945
+  ],
+  "detached": true,
+  "nearest": 350.84,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 686,
+  "nearestCandidate": 11.62
+ },
+ {
+  "id": "q5-c-39d61b76879ca7da",
+  "town": "诗山镇",
+  "district": "南安市",
+  "wayId": 1426810315,
+  "entry": [
+   -29859.3947,
+   -29842.8156
+  ],
+  "detached": true,
+  "nearest": 372.63,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 701,
+  "nearestCandidate": 319.63
+ },
+ {
+  "id": "q5-c-39db62ea009866f9",
+  "town": "诗山镇",
+  "district": "南安市",
+  "wayId": 1352274489,
+  "entry": [
+   -29984.9968,
+   -29356.6614
+  ],
+  "detached": true,
+  "nearest": 236.21,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 686,
+  "nearestCandidate": 11.62
+ },
+ {
+  "id": "q5-c-418b3c5e904c84f1",
+  "town": "诗山镇",
+  "district": "南安市",
+  "wayId": 1559013013,
+  "entry": [
+   -30466.3742,
+   -31260.4979
+  ],
+  "detached": true,
+  "nearest": 353.04,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 730,
+  "nearestCandidate": 331.21
+ },
+ {
+  "id": "q5-c-443283bb4082c096",
+  "town": "诗山镇",
+  "district": "南安市",
+  "wayId": 1426810314,
+  "entry": [
+   -32173.4641,
+   -29151.2117
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 700,
+  "nearestCandidate": 571.82
+ },
+ {
+  "id": "q5-c-c10d5d0b449ee2a1",
+  "town": "诗山镇",
+  "district": "南安市",
+  "wayId": 1426810315,
+  "entry": [
+   -29640.7163,
+   -29819.4861
+  ],
+  "detached": true,
+  "nearest": 470.83,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 702,
+  "nearestCandidate": 443.11
+ },
+ {
+  "id": "q5-c-04c479ec28586bd5",
+  "town": "东岭镇",
+  "district": "惠安县",
+  "wayId": 536906293,
+  "entry": [
+   33896.2512,
+   -6495.6795
+  ],
+  "detached": true,
+  "nearest": 353.78,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 567,
+  "nearestCandidate": 288.38
+ },
+ {
+  "id": "q5-c-7b5fa1066dd973b1",
+  "town": "东岭镇",
+  "district": "惠安县",
+  "wayId": 1323090781,
+  "entry": [
+   33050.8872,
+   -5079.7458
+  ],
+  "detached": true,
+  "nearest": 285.49,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 671,
+  "nearestCandidate": 102.55
+ },
+ {
+  "id": "q5-c-8fd5f8da1ca116b3",
+  "town": "东岭镇",
+  "district": "惠安县",
+  "wayId": 1423800351,
+  "entry": [
+   33929.495,
+   -7664.36
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 696,
+  "nearestCandidate": 753.01
+ },
+ {
+  "id": "q5-c-a4c3da857c69d897",
+  "town": "东岭镇",
+  "district": "惠安县",
+  "wayId": 1521075515,
+  "entry": [
+   33732.5564,
+   -7711.671
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 696,
+  "nearestCandidate": 753.01
+ },
+ {
+  "id": "q5-c-a87e1ad1e54e955c",
+  "town": "东岭镇",
+  "district": "惠安县",
+  "wayId": 1521075512,
+  "entry": [
+   33733.7039,
+   -8564.4861
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 697,
+  "nearestCandidate": 658.35
+ },
+ {
+  "id": "q5-c-aeff65cf31bb792f",
+  "town": "东岭镇",
+  "district": "惠安县",
+  "wayId": 1521075540,
+  "entry": [
+   33605.5419,
+   -8334.6273
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 697,
+  "nearestCandidate": 658.35
+ },
+ {
+  "id": "q5-c-9faf3895502bc691",
+  "town": "东桥镇",
+  "district": "惠安县",
+  "wayId": 1521075503,
+  "entry": [
+   32626.445,
+   -9784.91
+  ],
+  "detached": true,
+  "nearest": 170.34,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 724,
+  "nearestCandidate": 168.15
+ },
+ {
+  "id": "q5-c-2ce4e858e0ba973d",
+  "town": "净峰镇",
+  "district": "惠安县",
+  "wayId": 1521075512,
+  "entry": [
+   34087.5491,
+   -8710.4493
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 697,
+  "nearestCandidate": 658.35
+ },
+ {
+  "id": "q5-c-39b43bee293e0097",
+  "town": "净峰镇",
+  "district": "惠安县",
+  "wayId": 1423800352,
+  "entry": [
+   34517.4582,
+   -8079.793
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 697,
+  "nearestCandidate": 658.35
+ },
+ {
+  "id": "q5-c-9ac095777f5cfab3",
+  "town": "净峰镇",
+  "district": "惠安县",
+  "wayId": 1521075542,
+  "entry": [
+   34072.5305,
+   -8518.1627
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 697,
+  "nearestCandidate": 658.35
+ },
+ {
+  "id": "q5-c-a6c6271f8848dfa1",
+  "town": "净峰镇",
+  "district": "惠安县",
+  "wayId": 1521075513,
+  "entry": [
+   34259.9937,
+   -8652.4919
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 697,
+  "nearestCandidate": 658.35
+ },
+ {
+  "id": "q5-c-b93ac9806fe2dca0",
+  "town": "净峰镇",
+  "district": "惠安县",
+  "wayId": 1521075540,
+  "entry": [
+   33835.1195,
+   -8300.3976
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 697,
+  "nearestCandidate": 658.35
+ },
+ {
+  "id": "q5-c-45310c7af1e826cf",
+  "town": "山霞镇",
+  "district": "惠安县",
+  "wayId": 1521075525,
+  "entry": [
+   31470.4833,
+   -401.8652
+  ],
+  "detached": true,
+  "nearest": 222.38,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 726,
+  "nearestCandidate": 57.9
+ },
+ {
+  "id": "q5-c-82c2c80962e6498a",
+  "town": "山霞镇",
+  "district": "惠安县",
+  "wayId": 1446580582,
+  "entry": [
+   31369.7697,
+   -1994.544
+  ],
+  "detached": true,
+  "nearest": 285.16,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 703,
+  "nearestCandidate": 171.87
+ },
+ {
+  "id": "q5-c-ea453502f3a09cf0",
+  "town": "山霞镇",
+  "district": "惠安县",
+  "wayId": 1492576355,
+  "entry": [
+   26995.56,
+   2568.315
+  ],
+  "detached": true,
+  "nearest": 320.9,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 712,
+  "nearestCandidate": 311.98
+ },
+ {
+  "id": "q5-c-5f3738f33fd13eb3",
+  "town": "崇武镇",
+  "district": "惠安县",
+  "wayId": 472419761,
+  "entry": [
+   37397.7398,
+   4221.7299
+  ],
+  "detached": true,
+  "nearest": 172.67,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 563,
+  "nearestCandidate": 72.27
+ },
+ {
+  "id": "q5-c-bbf9b2fa099ad18d",
+  "town": "崇武镇",
+  "district": "惠安县",
+  "wayId": 472419761,
+  "entry": [
+   37242.1104,
+   4299.8956
+  ],
+  "detached": true,
+  "nearest": 194.11,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 564,
+  "nearestCandidate": 182.2
+ },
+ {
+  "id": "q5-c-c89a0f0850cc2028",
+  "town": "崇武镇",
+  "district": "惠安县",
+  "wayId": 472419761,
+  "entry": [
+   37102.3105,
+   4406.8365
+  ],
+  "detached": true,
+  "nearest": 337.03,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 565,
+  "nearestCandidate": 264.73
+ },
+ {
+  "id": "q5-c-cdf35855d5419164",
+  "town": "涂寨镇",
+  "district": "惠安县",
+  "wayId": 1335334543,
+  "entry": [
+   27186.8175,
+   -7938.6926
+  ],
+  "detached": true,
+  "nearest": 115.08,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 675,
+  "nearestCandidate": 105.88
+ },
+ {
+  "id": "q5-c-e12faedd4293b6ea",
+  "town": "螺城镇",
+  "district": "惠安县",
+  "wayId": 1520635983,
+  "entry": [
+   21981.6743,
+   -13379.9683
+  ],
+  "detached": true,
+  "nearest": 192.35,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 720,
+  "nearestCandidate": 153.18
+ },
+ {
+  "id": "q5-c-030dbcda6341918d",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 614022486,
+  "entry": [
+   18551.9784,
+   -8499.7598
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 589,
+  "nearestCandidate": 410.07
+ },
+ {
+  "id": "q5-c-037f33890ec01bd0",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 536917241,
+  "entry": [
+   22257.476,
+   -12911.9957
+  ],
+  "detached": true,
+  "nearest": 392.18,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 569,
+  "nearestCandidate": 271.13
+ },
+ {
+  "id": "q5-c-083185edb1129b5a",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 536917249,
+  "entry": [
+   22254.28,
+   -12766.435
+  ],
+  "detached": true,
+  "nearest": 484.19,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 570,
+  "nearestCandidate": 473.08
+ },
+ {
+  "id": "q5-c-11d1ce91f106da7d",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 219395924,
+  "entry": [
+   21313.204,
+   -9908.7128
+  ],
+  "detached": true,
+  "nearest": 224.81,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 540,
+  "nearestCandidate": 178.76
+ },
+ {
+  "id": "q5-c-15f50cef8dc46fda",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 536917248,
+  "entry": [
+   22222.685,
+   -13020.51
+  ],
+  "detached": true,
+  "nearest": 312.92,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 569,
+  "nearestCandidate": 271.13
+ },
+ {
+  "id": "q5-c-37fa700aba5fb0d0",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 536917258,
+  "entry": [
+   21339.054,
+   -11636.8037
+  ],
+  "detached": true,
+  "nearest": 401.77,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 571,
+  "nearestCandidate": 401.66
+ },
+ {
+  "id": "q5-c-3afa54469966e789",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 614022485,
+  "entry": [
+   18536.5102,
+   -8082.1964
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 588,
+  "nearestCandidate": 547.21
+ },
+ {
+  "id": "q5-c-4da128acf0794774",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 614022484,
+  "entry": [
+   18068.223,
+   -8202.6819
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 586,
+  "nearestCandidate": 786.51
+ },
+ {
+  "id": "q5-c-6818342359e20d9b",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 536917238,
+  "entry": [
+   22203,
+   -13083.18
+  ],
+  "detached": true,
+  "nearest": 278.75,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 569,
+  "nearestCandidate": 271.13
+ },
+ {
+  "id": "q5-c-7884c7e55d9bcbbb",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 536917239,
+  "entry": [
+   22417.6883,
+   -12999.1014
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 569,
+  "nearestCandidate": 271.13
+ },
+ {
+  "id": "q5-c-7a53db4d1d5421f4",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 536917237,
+  "entry": [
+   22461.6099,
+   -13106.5649
+  ],
+  "detached": true,
+  "nearest": 410.05,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 568,
+  "nearestCandidate": 388.12
+ },
+ {
+  "id": "q5-c-8e3fa0d105672297",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 945718544,
+  "entry": [
+   21802.6494,
+   -9920.5159
+  ],
+  "detached": true,
+  "nearest": 334.29,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 625,
+  "nearestCandidate": 223.28
+ },
+ {
+  "id": "q5-c-8e5c589efc9fec7f",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 536917244,
+  "entry": [
+   22298.94,
+   -13131.985
+  ],
+  "detached": true,
+  "nearest": 371.87,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 569,
+  "nearestCandidate": 271.13
+ },
+ {
+  "id": "q5-c-9971a43caac9dfb3",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 536917240,
+  "entry": [
+   22382.6038,
+   -13144.4571
+  ],
+  "detached": true,
+  "nearest": 424.11,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 569,
+  "nearestCandidate": 271.13
+ },
+ {
+  "id": "q5-c-9cca63e4f7f114b3",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 614022614,
+  "entry": [
+   19515.2191,
+   -5392.486
+  ],
+  "detached": true,
+  "nearest": 365.54,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 592,
+  "nearestCandidate": 18.51
+ },
+ {
+  "id": "q5-c-ac389caf1ec6c598",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 1256758499,
+  "entry": [
+   21488.4091,
+   -12227.4887
+  ],
+  "detached": true,
+  "nearest": 153.84,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 666,
+  "nearestCandidate": 19.23
+ },
+ {
+  "id": "q5-c-b507f7b4fb7e805b",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 536917246,
+  "entry": [
+   22302.6394,
+   -13050.9138
+  ],
+  "detached": true,
+  "nearest": 382.41,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 569,
+  "nearestCandidate": 271.13
+ },
+ {
+  "id": "q5-c-b782e308f06ae890",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 536917245,
+  "entry": [
+   22308.7144,
+   -13036.4984
+  ],
+  "detached": true,
+  "nearest": 391.32,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 569,
+  "nearestCandidate": 271.13
+ },
+ {
+  "id": "q5-c-bf81849cde732963",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 614022545,
+  "entry": [
+   17376.2605,
+   -8216.7445
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 591,
+  "nearestCandidate": 1086.4
+ },
+ {
+  "id": "q5-c-ca6fd21df9ec84e0",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 614022495,
+  "entry": [
+   17978.0313,
+   -8789.3105
+  ],
+  "detached": true,
+  "nearest": 296.18,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 590,
+  "nearestCandidate": 262.86
+ },
+ {
+  "id": "q5-c-cad44aaaec371003",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 536917247,
+  "entry": [
+   22319.3807,
+   -12997.5683
+  ],
+  "detached": true,
+  "nearest": 411.91,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 569,
+  "nearestCandidate": 271.13
+ },
+ {
+  "id": "q5-c-cba37ee1b39dd442",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 536917243,
+  "entry": [
+   22409.415,
+   -13052.87
+  ],
+  "detached": true,
+  "nearest": 483.77,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 569,
+  "nearestCandidate": 271.13
+ },
+ {
+  "id": "q5-c-cdf8211d51c9402e",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 1256758504,
+  "entry": [
+   21737.4995,
+   -12146.9768
+  ],
+  "detached": true,
+  "nearest": 394.14,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 667,
+  "nearestCandidate": 370.91
+ },
+ {
+  "id": "q5-c-ce8d102ecbead6c3",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 536917242,
+  "entry": [
+   22323.2107,
+   -12919.6603
+  ],
+  "detached": true,
+  "nearest": 445.38,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 569,
+  "nearestCandidate": 271.13
+ },
+ {
+  "id": "q5-c-dbbb21d111ef5714",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 1323917467,
+  "entry": [
+   23027.5384,
+   -13465.3748
+  ],
+  "detached": true,
+  "nearest": 222.73,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 672,
+  "nearestCandidate": 173.92
+ },
+ {
+  "id": "q5-c-f9c2ccf5c06e097e",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 614226016,
+  "entry": [
+   17055.7163,
+   -7764.7236
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 595,
+  "nearestCandidate": 1532.83
+ },
+ {
+  "id": "q5-c-22e0a5e54208815c",
+  "town": "辋川镇",
+  "district": "惠安县",
+  "wayId": 965332814,
+  "entry": [
+   22748.1303,
+   -20349.7883
+  ],
+  "detached": true,
+  "nearest": 358.49,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 637,
+  "nearestCandidate": 53.09
+ },
+ {
+  "id": "q5-c-3d4670dfe64daa55",
+  "town": "辋川镇",
+  "district": "惠安县",
+  "wayId": 965332805,
+  "entry": [
+   23102.6802,
+   -18762.3826
+  ],
+  "detached": true,
+  "nearest": 243.94,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 636,
+  "nearestCandidate": 586.94
+ },
+ {
+  "id": "q5-c-46c436637cfdd108",
+  "town": "辋川镇",
+  "district": "惠安县",
+  "wayId": 1552235619,
+  "entry": [
+   23021.855,
+   -17174.125
+  ],
+  "detached": true,
+  "nearest": 250.9,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 727,
+  "nearestCandidate": 246.22
+ },
+ {
+  "id": "q5-c-529f23e128e4f9fd",
+  "town": "辋川镇",
+  "district": "惠安县",
+  "wayId": 965332812,
+  "entry": [
+   21928.1,
+   -20619.6018
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 637,
+  "nearestCandidate": 53.09
+ },
+ {
+  "id": "q5-c-855dc46318396f25",
+  "town": "辋川镇",
+  "district": "惠安县",
+  "wayId": 965332810,
+  "entry": [
+   22629.6545,
+   -20031.6961
+  ],
+  "detached": true,
+  "nearest": 181.14,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 637,
+  "nearestCandidate": 53.09
+ },
+ {
+  "id": "q5-c-b3c1321387456e97",
+  "town": "辋川镇",
+  "district": "惠安县",
+  "wayId": 965332803,
+  "entry": [
+   23741.3522,
+   -18605.8764
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 633,
+  "nearestCandidate": 645.16
+ },
+ {
+  "id": "q5-c-be1cc0e6221e27dc",
+  "town": "辋川镇",
+  "district": "惠安县",
+  "wayId": 965332804,
+  "entry": [
+   23128.4359,
+   -18549.5052
+  ],
+  "detached": true,
+  "nearest": 141.84,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 635,
+  "nearestCandidate": 362.18
+ },
+ {
+  "id": "q5-c-c140ff7bfe9cdc03",
+  "town": "辋川镇",
+  "district": "惠安县",
+  "wayId": 965332813,
+  "entry": [
+   22208.9173,
+   -20745.4976
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 637,
+  "nearestCandidate": 53.09
+ },
+ {
+  "id": "q5-c-cd8f4a9674361482",
+  "town": "辋川镇",
+  "district": "惠安县",
+  "wayId": 965332803,
+  "entry": [
+   24161.5387,
+   -18424.3462
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 634,
+  "nearestCandidate": 782.52
+ },
+ {
+  "id": "q5-c-df7cfec293f026e3",
+  "town": "辋川镇",
+  "district": "惠安县",
+  "wayId": 965332802,
+  "entry": [
+   23369.5027,
+   -18193.215
+  ],
+  "detached": true,
+  "nearest": 105.71,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 632,
+  "nearestCandidate": 162.23
+ },
+ {
+  "id": "q5-c-e077c054d93733ed",
+  "town": "辋川镇",
+  "district": "惠安县",
+  "wayId": 965332811,
+  "entry": [
+   22444.8725,
+   -20224.9161
+  ],
+  "detached": true,
+  "nearest": 418.49,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 637,
+  "nearestCandidate": 53.09
+ },
+ {
+  "id": "q5-c-1116d321632d4da0",
+  "town": "深沪镇",
+  "district": "晋江市",
+  "wayId": 405553554,
+  "entry": [
+   8156.0285,
+   32453.4585
+  ],
+  "detached": true,
+  "nearest": 309.53,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 88,
+  "nearestCandidate": 245.07
+ },
+ {
+  "id": "q5-c-63d50e9d43779f41",
+  "town": "深沪镇",
+  "district": "晋江市",
+  "wayId": 472311022,
+  "entry": [
+   8468.4746,
+   32051.1487
+  ],
+  "detached": true,
+  "nearest": 207.22,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 143,
+  "nearestCandidate": 156.65
+ },
+ {
+  "id": "q5-c-95e524bac66903d5",
+  "town": "深沪镇",
+  "district": "晋江市",
+  "wayId": 622475382,
+  "entry": [
+   7192.95,
+   36159.12
+  ],
+  "detached": true,
+  "nearest": 145.68,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 265,
+  "nearestCandidate": 102.9
+ },
+ {
+  "id": "q5-c-ba14d4b85badb5a6",
+  "town": "深沪镇",
+  "district": "晋江市",
+  "wayId": 622475365,
+  "entry": [
+   8145.845,
+   34491.62
+  ],
+  "detached": true,
+  "nearest": 128.13,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 264,
+  "nearestCandidate": 125.7
+ },
+ {
+  "id": "q5-c-ba31957d9bc104f0",
+  "town": "深沪镇",
+  "district": "晋江市",
+  "wayId": 405553554,
+  "entry": [
+   8080.5099,
+   32409.1676
+  ],
+  "detached": true,
+  "nearest": 389.1,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 89,
+  "nearestCandidate": 372.11
+ },
+ {
+  "id": "q5-c-c913f8b3f17df7c5",
+  "town": "深沪镇",
+  "district": "晋江市",
+  "wayId": 622475341,
+  "entry": [
+   8735.0949,
+   31705.679
+  ],
+  "detached": true,
+  "nearest": 165.58,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 262,
+  "nearestCandidate": 137.16
+ },
+ {
+  "id": "q5-c-d963a0907c9bb647",
+  "town": "深沪镇",
+  "district": "晋江市",
+  "wayId": 622475460,
+  "entry": [
+   3379.6242,
+   33391.1839
+  ],
+  "detached": true,
+  "nearest": 419.31,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 268,
+  "nearestCandidate": 208.59
+ },
+ {
+  "id": "q5-c-e5ac9eb55c918b1b",
+  "town": "深沪镇",
+  "district": "晋江市",
+  "wayId": 622475343,
+  "entry": [
+   8764.265,
+   31345.395
+  ],
+  "detached": true,
+  "nearest": 490.04,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 263,
+  "nearestCandidate": 375.67
+ },
+ {
+  "id": "q5-c-c1b9a0aa14b85548",
+  "town": "金井镇",
+  "district": "晋江市",
+  "wayId": 1125225828,
+  "entry": [
+   5098.1348,
+   37945.252
+  ],
+  "detached": true,
+  "nearest": 450.86,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 373,
+  "nearestCandidate": 385.97
+ },
+ {
+  "id": "q5-c-50ba3adb9f42d7af",
+  "town": "陈埭镇",
+  "district": "晋江市",
+  "wayId": 1517126349,
+  "entry": [
+   4013.4873,
+   11871.3651
+  ],
+  "detached": true,
+  "nearest": 134.27,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 443,
+  "nearestCandidate": 29.91
+ },
+ {
+  "id": "q5-c-2c55f6f7a6717019",
+  "town": "张坂镇",
+  "district": "泉州台商投资区",
+  "wayId": 1057576190,
+  "entry": [
+   24761.5557,
+   5260.4662
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 651,
+  "nearestCandidate": 718.5
+ },
+ {
+  "id": "q5-c-496db80568b1f257",
+  "town": "张坂镇",
+  "district": "泉州台商投资区",
+  "wayId": 1057576190,
+  "entry": [
+   24804.355,
+   5217.3823
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 652,
+  "nearestCandidate": 1305.89
+ },
+ {
+  "id": "q5-c-592929073faf52d6",
+  "town": "张坂镇",
+  "district": "泉州台商投资区",
+  "wayId": 1514445932,
+  "entry": [
+   23724.8954,
+   4815.5057
+  ],
+  "detached": true,
+  "nearest": 181.59,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 573,
+  "nearestCandidate": 92.22
+ },
+ {
+  "id": "q5-c-621b5371caa2dace",
+  "town": "张坂镇",
+  "district": "泉州台商投资区",
+  "wayId": 1057576190,
+  "entry": [
+   24409.4484,
+   5089.9951
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 651,
+  "nearestCandidate": 718.5
+ },
+ {
+  "id": "q5-c-690b72becf3393c0",
+  "town": "张坂镇",
+  "district": "泉州台商投资区",
+  "wayId": 538349974,
+  "entry": [
+   24302.196,
+   5479.1127
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 573,
+  "nearestCandidate": 92.22
+ },
+ {
+  "id": "q5-c-e84abc0c19c904ac",
+  "town": "张坂镇",
+  "district": "泉州台商投资区",
+  "wayId": 1057576189,
+  "entry": [
+   24335.3966,
+   5394.146
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 573,
+  "nearestCandidate": 92.22
+ },
+ {
+  "id": "q5-c-2aa9742b8717c5bc",
+  "town": "洛阳镇",
+  "district": "泉州台商投资区",
+  "wayId": 538427286,
+  "entry": [
+   13983.6576,
+   -4983.4697
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 579,
+  "nearestCandidate": 12.24
+ },
+ {
+  "id": "q5-c-3ef9879f0acbbf44",
+  "town": "洛阳镇",
+  "district": "泉州台商投资区",
+  "wayId": 614225998,
+  "entry": [
+   12556.4137,
+   -5815.5443
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 594,
+  "nearestCandidate": 8.57
+ },
+ {
+  "id": "q5-c-492da3b5fa3664ce",
+  "town": "洛阳镇",
+  "district": "泉州台商投资区",
+  "wayId": 538427285,
+  "entry": [
+   13087.7603,
+   -4063.9602
+  ],
+  "detached": true,
+  "nearest": 162.09,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 578,
+  "nearestCandidate": 81.12
+ },
+ {
+  "id": "q5-c-5538bd16f09fdbc0",
+  "town": "洛阳镇",
+  "district": "泉州台商投资区",
+  "wayId": 614225999,
+  "entry": [
+   12821.2963,
+   -7083.2644
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 594,
+  "nearestCandidate": 8.57
+ },
+ {
+  "id": "q5-c-61324f3a87810b31",
+  "town": "洛阳镇",
+  "district": "泉州台商投资区",
+  "wayId": 1238660692,
+  "entry": [
+   14155.8877,
+   -5387.3677
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 579,
+  "nearestCandidate": 12.24
+ },
+ {
+  "id": "q5-c-85e653510bc2c5a6",
+  "town": "洛阳镇",
+  "district": "泉州台商投资区",
+  "wayId": 1347925079,
+  "entry": [
+   12441.0967,
+   -5049.0319
+  ],
+  "detached": true,
+  "nearest": 420.35,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 683,
+  "nearestCandidate": 158.71
+ },
+ {
+  "id": "q5-c-a831ea291be97998",
+  "town": "洛阳镇",
+  "district": "泉州台商投资区",
+  "wayId": 1557397338,
+  "entry": [
+   12802.5751,
+   -5125.4882
+  ],
+  "detached": true,
+  "nearest": 396.15,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 683,
+  "nearestCandidate": 158.71
+ },
+ {
+  "id": "q5-c-bd68c2a31337d655",
+  "town": "洛阳镇",
+  "district": "泉州台商投资区",
+  "wayId": 1336525215,
+  "entry": [
+   12605.5078,
+   -6799.1467
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 594,
+  "nearestCandidate": 8.57
+ },
+ {
+  "id": "q5-c-d928395682c990e2",
+  "town": "洛阳镇",
+  "district": "泉州台商投资区",
+  "wayId": 614226005,
+  "entry": [
+   11785.9401,
+   -6876.001
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 594,
+  "nearestCandidate": 8.57
+ },
+ {
+  "id": "q5-c-e0ed33c5ec8ddce4",
+  "town": "洛阳镇",
+  "district": "泉州台商投资区",
+  "wayId": 1238660694,
+  "entry": [
+   14932.015,
+   -4800.25
+  ],
+  "detached": true,
+  "nearest": 496.84,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 663,
+  "nearestCandidate": 352.56
+ },
+ {
+  "id": "q5-c-e54c408480603f28",
+  "town": "洛阳镇",
+  "district": "泉州台商投资区",
+  "wayId": 1269228884,
+  "entry": [
+   11996.0558,
+   -5169.2343
+  ],
+  "detached": true,
+  "nearest": 191.58,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 594,
+  "nearestCandidate": 8.57
+ },
+ {
+  "id": "q5-c-e7a2df3e1acc7d97",
+  "town": "洛阳镇",
+  "district": "泉州台商投资区",
+  "wayId": 1269228806,
+  "entry": [
+   12257.5222,
+   -5452.9606
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 594,
+  "nearestCandidate": 8.57
+ },
+ {
+  "id": "q5-c-f4b9a5aeca76150c",
+  "town": "洛阳镇",
+  "district": "泉州台商投资区",
+  "wayId": 614226004,
+  "entry": [
+   12125.9997,
+   -6308.504
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 594,
+  "nearestCandidate": 8.57
+ },
+ {
+  "id": "q5-c-fda5b25d67549ecb",
+  "town": "洛阳镇",
+  "district": "泉州台商投资区",
+  "wayId": 538378422,
+  "entry": [
+   15740.265,
+   -4969.07
+  ],
+  "detached": true,
+  "nearest": 120.71,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 576,
+  "nearestCandidate": 74.83
+ },
+ {
+  "id": "q5-c-165fa27fcc0b44b4",
+  "town": "前黄镇",
+  "district": "泉港区",
+  "wayId": 386508577,
+  "entry": [
+   29204.1696,
+   -26369.6215
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 553,
+  "nearestCandidate": 680.81
+ },
+ {
+  "id": "q5-c-8952f9bc22d082d7",
+  "town": "前黄镇",
+  "district": "泉港区",
+  "wayId": 824107881,
+  "entry": [
+   24725.7194,
+   -25148.0135
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 618,
+  "nearestCandidate": 130.96
+ },
+ {
+  "id": "q5-c-9bdad42e024df428",
+  "town": "前黄镇",
+  "district": "泉港区",
+  "wayId": 824107875,
+  "entry": [
+   25198.6009,
+   -24706.8762
+  ],
+  "detached": true,
+  "nearest": 195.98,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 618,
+  "nearestCandidate": 130.96
+ },
+ {
+  "id": "q5-c-045241897a99a442",
+  "town": "南埔镇",
+  "district": "泉港区",
+  "wayId": 1520824004,
+  "entry": [
+   38093.965,
+   -32226.32
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 611,
+  "nearestCandidate": 489.3
+ },
+ {
+  "id": "q5-c-054bfedbd39c3034",
+  "town": "南埔镇",
+  "district": "泉港区",
+  "wayId": 754141041,
+  "entry": [
+   38872.756,
+   -30641.3115
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 610,
+  "nearestCandidate": 1017.14
+ },
+ {
+  "id": "q5-c-27bed8b64f59d3ea",
+  "town": "南埔镇",
+  "district": "泉港区",
+  "wayId": 1520824006,
+  "entry": [
+   38076.7171,
+   -31822.8484
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 611,
+  "nearestCandidate": 489.3
+ },
+ {
+  "id": "q5-c-3a35828e059ccdd7",
+  "town": "南埔镇",
+  "district": "泉港区",
+  "wayId": 754141042,
+  "entry": [
+   37815.6488,
+   -31274.5796
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 611,
+  "nearestCandidate": 489.3
+ },
+ {
+  "id": "q5-c-4755f146f5dd1e00",
+  "town": "南埔镇",
+  "district": "泉港区",
+  "wayId": 1520824007,
+  "entry": [
+   38340.8584,
+   -32126.723
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 611,
+  "nearestCandidate": 489.3
+ },
+ {
+  "id": "q5-c-67aba90d1256b069",
+  "town": "南埔镇",
+  "district": "泉港区",
+  "wayId": 1520824001,
+  "entry": [
+   37303.2536,
+   -31420.7183
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 611,
+  "nearestCandidate": 489.3
+ },
+ {
+  "id": "q5-c-89744a6697ea2602",
+  "town": "南埔镇",
+  "district": "泉港区",
+  "wayId": 1520824003,
+  "entry": [
+   37765.0554,
+   -31866.9883
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 611,
+  "nearestCandidate": 489.3
+ },
+ {
+  "id": "q5-c-93621d9ce99efe82",
+  "town": "南埔镇",
+  "district": "泉港区",
+  "wayId": 1520824002,
+  "entry": [
+   37280.6575,
+   -31425.0377
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 611,
+  "nearestCandidate": 489.3
+ },
+ {
+  "id": "q5-c-e079a81bf6737757",
+  "town": "南埔镇",
+  "district": "泉港区",
+  "wayId": 1521075482,
+  "entry": [
+   38987.1114,
+   -29723.01
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 723,
+  "nearestCandidate": 1418.58
+ },
+ {
+  "id": "q5-c-f40942b48bedb0a6",
+  "town": "南埔镇",
+  "district": "泉港区",
+  "wayId": 1520824005,
+  "entry": [
+   38069.9885,
+   -31803.0343
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 611,
+  "nearestCandidate": 489.3
+ },
+ {
+  "id": "q5-c-8d055e3be1f43f04",
+  "town": "南埔镇",
+  "district": "泉港区",
+  "wayId": 770978291,
+  "entry": [
+   41345.4688,
+   -29681.2059
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "闭合海岸线内的离岛",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 612,
+  "nearestCandidate": 2472.48
+ },
+ {
+  "id": "q5-c-90eb8bcfd28f136f",
+  "town": "山腰街道",
+  "district": "泉港区",
+  "wayId": 599195284,
+  "entry": [
+   29592.4115,
+   -20901.5962
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 585,
+  "nearestCandidate": 972.59
+ },
+ {
+  "id": "q5-c-9e1ba7acae6f8f12",
+  "town": "山腰街道",
+  "district": "泉港区",
+  "wayId": 599195284,
+  "entry": [
+   29265.6031,
+   -21513.596
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 584,
+  "nearestCandidate": 659.36
+ },
+ {
+  "id": "q5-c-00da45e9befd0bab",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 1481686907,
+  "entry": [
+   23931.9114,
+   -24791.2647
+  ],
+  "detached": true,
+  "nearest": 422.52,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 615,
+  "nearestCandidate": 370.99
+ },
+ {
+  "id": "q5-c-048349a1ba4521b2",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 1233985479,
+  "entry": [
+   25486.5064,
+   -29220.5352
+  ],
+  "detached": true,
+  "nearest": 260.14,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 660,
+  "nearestCandidate": 172.58
+ },
+ {
+  "id": "q5-c-17128fa709d1c455",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 1481686911,
+  "entry": [
+   23959.1866,
+   -24742.5257
+  ],
+  "detached": true,
+  "nearest": 445.79,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 615,
+  "nearestCandidate": 370.99
+ },
+ {
+  "id": "q5-c-1b0c44ca53f5916a",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 824107158,
+  "entry": [
+   22579.6571,
+   -25688.9597
+  ],
+  "detached": true,
+  "nearest": 287.27,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 616,
+  "nearestCandidate": 256
+ },
+ {
+  "id": "q5-c-3596a6de9d9d30a8",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 386508587,
+  "entry": [
+   26932.4168,
+   -31259.4719
+  ],
+  "detached": true,
+  "nearest": 425.1,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 555,
+  "nearestCandidate": 232.07
+ },
+ {
+  "id": "q5-c-377e4240d2c3b2bd",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 1481686904,
+  "entry": [
+   23987.815,
+   -24974.775
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 615,
+  "nearestCandidate": 370.99
+ },
+ {
+  "id": "q5-c-3f108b803cfe1adc",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 1481686908,
+  "entry": [
+   23974.658,
+   -24883.0363
+  ],
+  "detached": true,
+  "nearest": 485.12,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 615,
+  "nearestCandidate": 370.99
+ },
+ {
+  "id": "q5-c-50f3c4bd1d497d2a",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 386508580,
+  "entry": [
+   26207.4516,
+   -30412.8626
+  ],
+  "detached": true,
+  "nearest": 411.18,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 552,
+  "nearestCandidate": 148.3
+ },
+ {
+  "id": "q5-c-6484a78354537e14",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 386508600,
+  "entry": [
+   26273.9578,
+   -30228.2355
+  ],
+  "detached": true,
+  "nearest": 240.72,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 552,
+  "nearestCandidate": 148.3
+ },
+ {
+  "id": "q5-c-6ebc14f12e01219d",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 1520796641,
+  "entry": [
+   23537.014,
+   -25167.1656
+  ],
+  "detached": true,
+  "nearest": 435.36,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 722,
+  "nearestCandidate": 311.22
+ },
+ {
+  "id": "q5-c-70d67df2b3c3b1cd",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 965335205,
+  "entry": [
+   22995.1627,
+   -24177.32
+  ],
+  "detached": true,
+  "nearest": 257.23,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 639,
+  "nearestCandidate": 141.7
+ },
+ {
+  "id": "q5-c-7436f9aa4eaa18ff",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 824107153,
+  "entry": [
+   23934.0423,
+   -24733.331
+  ],
+  "detached": true,
+  "nearest": 420.53,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 615,
+  "nearestCandidate": 370.99
+ },
+ {
+  "id": "q5-c-7ca48455936cf34c",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 1520796642,
+  "entry": [
+   23596.9545,
+   -25239.3793
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 722,
+  "nearestCandidate": 311.22
+ },
+ {
+  "id": "q5-c-80cf1b5229e6b1f1",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 1481686903,
+  "entry": [
+   23966.65,
+   -25012.565
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 615,
+  "nearestCandidate": 370.99
+ },
+ {
+  "id": "q5-c-852aeb239d247d8f",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 386508576,
+  "entry": [
+   26028.4216,
+   -30090.88
+  ],
+  "detached": true,
+  "nearest": 381.63,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 552,
+  "nearestCandidate": 148.3
+ },
+ {
+  "id": "q5-c-87765252abd1b5d6",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 1481686909,
+  "entry": [
+   23959.54,
+   -24783.745
+  ],
+  "detached": true,
+  "nearest": 448.97,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 615,
+  "nearestCandidate": 370.99
+ },
+ {
+  "id": "q5-c-882068dba30784da",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 965335207,
+  "entry": [
+   23637.6248,
+   -24745.4922
+  ],
+  "detached": true,
+  "nearest": 124.8,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 641,
+  "nearestCandidate": 17.58
+ },
+ {
+  "id": "q5-c-ad651b9b24fe77eb",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 386508601,
+  "entry": [
+   26182.8815,
+   -30314.8265
+  ],
+  "detached": true,
+  "nearest": 364.22,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 552,
+  "nearestCandidate": 148.3
+ },
+ {
+  "id": "q5-c-c746c2ab8a1a28a3",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 1481686905,
+  "entry": [
+   23973.2462,
+   -24929.6874
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 615,
+  "nearestCandidate": 370.99
+ },
+ {
+  "id": "q5-c-ca07ff7b8966e328",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 1481686906,
+  "entry": [
+   23966.7535,
+   -24843.6839
+  ],
+  "detached": true,
+  "nearest": 466.7,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 615,
+  "nearestCandidate": 370.99
+ },
+ {
+  "id": "q5-c-cec456140eec643b",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 1520796640,
+  "entry": [
+   23412.0203,
+   -25129.8282
+  ],
+  "detached": true,
+  "nearest": 385.64,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 722,
+  "nearestCandidate": 311.22
+ },
+ {
+  "id": "q5-c-d40a52b68c4c6f49",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 824107165,
+  "entry": [
+   23656.3708,
+   -26952.5553
+  ],
+  "detached": true,
+  "nearest": 165.92,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 617,
+  "nearestCandidate": 116.89
+ },
+ {
+  "id": "q5-c-d5ca32a63135843b",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 824107164,
+  "entry": [
+   23940.7965,
+   -24879.3639
+  ],
+  "detached": true,
+  "nearest": 451.84,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 615,
+  "nearestCandidate": 370.99
+ },
+ {
+  "id": "q5-c-d77d1bca84c491ca",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 824107168,
+  "entry": [
+   22917.0974,
+   -26097.3971
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 616,
+  "nearestCandidate": 256
+ },
+ {
+  "id": "q5-c-dbf70f6f240f5da3",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 386508589,
+  "entry": [
+   26766.8482,
+   -31781.768
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 556,
+  "nearestCandidate": 757.84
+ },
+ {
+  "id": "q5-c-e536feb237bc40a8",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 386508607,
+  "entry": [
+   25980.1923,
+   -30345.9231
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 552,
+  "nearestCandidate": 148.3
+ },
+ {
+  "id": "q5-c-eb54100d3e19d4c9",
+  "town": "涂岭镇",
+  "district": "泉港区",
+  "wayId": 386508575,
+  "entry": [
+   26016.7113,
+   -30263.9533
+  ],
+  "detached": true,
+  "nearest": 490.82,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 552,
+  "nearestCandidate": 148.3
+ },
+ {
+  "id": "q5-c-d4ec56aee1f00cb5",
+  "town": "界山镇",
+  "district": "泉港区",
+  "wayId": 980742789,
+  "entry": [
+   28109.4951,
+   -35767.2452
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 644,
+  "nearestCandidate": 514.19
+ },
+ {
+  "id": "q5-c-618f977b6fbdefd9",
+  "town": "河市镇",
+  "district": "洛江区",
+  "wayId": 1348173512,
+  "entry": [
+   5976.5663,
+   -16397.274
+  ],
+  "detached": true,
+  "nearest": 48.45,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 684,
+  "nearestCandidate": 20.39
+ },
+ {
+  "id": "q5-c-93d4550e7637ed77",
+  "town": "河市镇",
+  "district": "洛江区",
+  "wayId": 360003038,
+  "entry": [
+   7516.7586,
+   -19693.5466
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 546,
+  "nearestCandidate": 18.2
+ },
+ {
+  "id": "q5-c-a34a468cdd3c1d3c",
+  "town": "河市镇",
+  "district": "洛江区",
+  "wayId": 700995234,
+  "entry": [
+   9201.77,
+   -23263.0433
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 608,
+  "nearestCandidate": 38.15
+ },
+ {
+  "id": "q5-c-5587bd24513ff262",
+  "town": "马甲镇",
+  "district": "洛江区",
+  "wayId": 700995234,
+  "entry": [
+   9833.8695,
+   -23625.0285
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 608,
+  "nearestCandidate": 38.15
+ },
+ {
+  "id": "q5-c-86c1581a30f2a0ce",
+  "town": "马甲镇",
+  "district": "洛江区",
+  "wayId": 1243687146,
+  "entry": [
+   -196.9654,
+   -21915.3541
+  ],
+  "detached": true,
+  "nearest": 69.24,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 665,
+  "nearestCandidate": 44.75
+ },
+ {
+  "id": "q5-c-b3a7f5f79c333461",
+  "town": "马甲镇",
+  "district": "洛江区",
+  "wayId": 700995234,
+  "entry": [
+   9759.6611,
+   -23393.155
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 608,
+  "nearestCandidate": 38.15
+ },
+ {
+  "id": "q5-c-438eddf95e8da2be",
+  "town": "永宁镇",
+  "district": "石狮市",
+  "wayId": 1085567519,
+  "entry": [
+   12110.3307,
+   25061.6177
+  ],
+  "detached": true,
+  "nearest": 176.19,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 656,
+  "nearestCandidate": 121.44
+ },
+ {
+  "id": "q5-c-61e09e6fa2b2086f",
+  "town": "永宁镇",
+  "district": "石狮市",
+  "wayId": 1539005312,
+  "entry": [
+   7992.9182,
+   24681.951
+  ],
+  "detached": true,
+  "nearest": 321.26,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 601,
+  "nearestCandidate": 178.06
+ },
+ {
+  "id": "q5-c-d4b9c16559d5acad",
+  "town": "永宁镇",
+  "district": "石狮市",
+  "wayId": 622445917,
+  "entry": [
+   11642.1015,
+   25173.7579
+  ],
+  "detached": true,
+  "nearest": 212.45,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 600,
+  "nearestCandidate": 171.78
+ },
+ {
+  "id": "q5-c-f84c28152d3f4139",
+  "town": "永宁镇",
+  "district": "石狮市",
+  "wayId": 1539005311,
+  "entry": [
+   7948.6118,
+   24768.8439
+  ],
+  "detached": true,
+  "nearest": 354.89,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 601,
+  "nearestCandidate": 178.06
+ },
+ {
+  "id": "q5-c-fbf81716afdd45d1",
+  "town": "永宁镇",
+  "district": "石狮市",
+  "wayId": 768510438,
+  "entry": [
+   7904.6216,
+   24853.1302
+  ],
+  "detached": true,
+  "nearest": 408.01,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 601,
+  "nearestCandidate": 178.06
+ },
+ {
+  "id": "q5-c-fd74d255b48ee307",
+  "town": "永宁镇",
+  "district": "石狮市",
+  "wayId": 622445941,
+  "entry": [
+   7761.83,
+   24959.56
+  ],
+  "detached": true,
+  "nearest": 337.29,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 601,
+  "nearestCandidate": 178.06
+ },
+ {
+  "id": "q5-c-6064e7df15aedb31",
+  "town": "祥芝镇",
+  "district": "石狮市",
+  "wayId": 472301303,
+  "entry": [
+   18605.2649,
+   15481.0733
+  ],
+  "detached": true,
+  "nearest": 252.16,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 561,
+  "nearestCandidate": 157
+ },
+ {
+  "id": "q5-c-80bc8ad825c4d6b4",
+  "town": "祥芝镇",
+  "district": "石狮市",
+  "wayId": 1234246100,
+  "entry": [
+   18839.3506,
+   15347.2958
+  ],
+  "detached": true,
+  "nearest": 416.77,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 661,
+  "nearestCandidate": 319.54
+ },
+ {
+  "id": "q5-c-a364929bd5fb2a27",
+  "town": "祥芝镇",
+  "district": "石狮市",
+  "wayId": 1234246101,
+  "entry": [
+   18494.1777,
+   14974.1235
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 662,
+  "nearestCandidate": 482.37
+ },
+ {
+  "id": "q5-c-d603a97224b0a370",
+  "town": "祥芝镇",
+  "district": "石狮市",
+  "wayId": 1503250813,
+  "entry": [
+   17605.1664,
+   15916.4873
+  ],
+  "detached": true,
+  "nearest": 124.55,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 714,
+  "nearestCandidate": 113.44
+ },
+ {
+  "id": "q5-c-6dc7a0fee4ade84d",
+  "town": "蚶江镇",
+  "district": "石狮市",
+  "wayId": 1503565120,
+  "entry": [
+   12540.5277,
+   12964.5748
+  ],
+  "detached": true,
+  "nearest": 107.19,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 716,
+  "nearestCandidate": 83.48
+ },
+ {
+  "id": "q5-c-8e64043a4623bc26",
+  "town": "蚶江镇",
+  "district": "石狮市",
+  "wayId": 1503565121,
+  "entry": [
+   12725.3438,
+   12415.7198
+  ],
+  "detached": true,
+  "nearest": 206.22,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 716,
+  "nearestCandidate": 83.48
+ },
+ {
+  "id": "q5-c-c2b4031649286482",
+  "town": "蚶江镇",
+  "district": "石狮市",
+  "wayId": 1503565119,
+  "entry": [
+   12531.5656,
+   12965.2332
+  ],
+  "detached": true,
+  "nearest": 114.67,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 716,
+  "nearestCandidate": 83.48
+ },
+ {
+  "id": "q5-c-22473eebba4adac6",
+  "town": "锦尚镇",
+  "district": "石狮市",
+  "wayId": 1240472757,
+  "entry": [
+   13876.0397,
+   23105.8601
+  ],
+  "detached": true,
+  "nearest": 150.19,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 664,
+  "nearestCandidate": 25
+ },
+ {
+  "id": "q5-c-68d7a91ab7f735fd",
+  "town": "锦尚镇",
+  "district": "石狮市",
+  "wayId": 1240472756,
+  "entry": [
+   13843.015,
+   23204.275
+  ],
+  "detached": true,
+  "nearest": 146.33,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 664,
+  "nearestCandidate": 25
+ },
+ {
+  "id": "q5-c-a9a1d92430bd5721",
+  "town": "锦尚镇",
+  "district": "石狮市",
+  "wayId": 1240472755,
+  "entry": [
+   13880.3562,
+   23223.5838
+  ],
+  "detached": true,
+  "nearest": 113.07,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 664,
+  "nearestCandidate": 25
+ },
+ {
+  "id": "q5-c-135216fbe2f5cec5",
+  "town": "鸿山镇",
+  "district": "石狮市",
+  "wayId": 621988486,
+  "entry": [
+   16619.865,
+   20678.755
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 596,
+  "nearestCandidate": 211.13
+ },
+ {
+  "id": "q5-c-4c604dd9869ab786",
+  "town": "鸿山镇",
+  "district": "石狮市",
+  "wayId": 621988485,
+  "entry": [
+   16485.7031,
+   20695.1016
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 596,
+  "nearestCandidate": 211.13
+ },
+ {
+  "id": "q5-c-62f814c89a771bc3",
+  "town": "鸿山镇",
+  "district": "石狮市",
+  "wayId": 621988487,
+  "entry": [
+   16655.46,
+   20714.66
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 596,
+  "nearestCandidate": 211.13
+ },
+ {
+  "id": "q5-c-c12ad7bdbb65d4ee",
+  "town": "鸿山镇",
+  "district": "石狮市",
+  "wayId": 1347458487,
+  "entry": [
+   17334.9823,
+   20306.463
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 682,
+  "nearestCandidate": 566.83
+ },
+ {
+  "id": "q5-c-e200286f9993aeae",
+  "town": "鸿山镇",
+  "district": "石狮市",
+  "wayId": 621988488,
+  "entry": [
+   16260.8869,
+   20567.0844
+  ],
+  "detached": true,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 596,
+  "nearestCandidate": 211.13
+ },
+ {
+  "id": "q5-c-faa2f761e82de24d",
+  "town": "鸿山镇",
+  "district": "石狮市",
+  "wayId": 621493052,
+  "entry": [
+   16643.4565,
+   20550.8399
+  ],
+  "detached": true,
+  "nearest": 439.62,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 596,
+  "nearestCandidate": 211.13
+ },
+ {
+  "id": "jn-r2-road-367e8b3c95690c24",
+  "town": "青阳街道",
+  "district": "晋江市",
+  "entry": [
+   -555.259,
+   13440.352
+  ],
+  "detached": false,
+  "nearest": 141.74,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 378,
+  "nearestCandidate": 62.14
+ },
+ {
+  "id": "jn-r2-road-56eafd4220106b99",
+  "town": "西滨镇",
+  "district": "晋江市",
+  "entry": [
+   4258.442,
+   11974.304
+  ],
+  "detached": false,
+  "nearest": 377.91,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 443,
+  "nearestCandidate": 29.91
+ },
+ {
+  "id": "jn-r2-road-87bf9db74d07ea41",
+  "town": "紫帽镇",
+  "district": "晋江市",
+  "entry": [
+   -7384.119,
+   6130.002
+  ],
+  "detached": false,
+  "nearest": 370.37,
+  "reason": "附近缺少已核实的短连接",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 315,
+  "nearestCandidate": 252.45
+ },
+ {
+  "id": "jn-r2-road-9b2d9f0404a4ddea",
+  "town": "青阳街道",
+  "district": "晋江市",
+  "entry": [
+   -652.462,
+   13406.481
+  ],
+  "detached": false,
+  "nearest": 115.78,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 378,
+  "nearestCandidate": 62.14
+ },
+ {
+  "id": "jn-r2-road-acab9e305a8c1332",
+  "town": "紫帽镇",
+  "district": "晋江市",
+  "entry": [
+   -6770.661,
+   6359.772
+  ],
+  "detached": false,
+  "nearest": 282.85,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 435,
+  "nearestCandidate": 175.21
+ },
+ {
+  "id": "js-r2-0255b730da2b7d",
+  "town": "英林镇",
+  "district": "晋江市",
+  "entry": [
+   -5115.56,
+   34104.04
+  ],
+  "detached": false,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 413,
+  "nearestCandidate": 463.42
+ },
+ {
+  "id": "js-r2-122fd7a59af27b",
+  "town": "东石镇",
+  "district": "晋江市",
+  "entry": [
+   -8443.02,
+   32497.06
+  ],
+  "detached": false,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 144,
+  "nearestCandidate": 78.72
+ },
+ {
+  "id": "js-r2-1acbc6182ab17f",
+  "town": "英林镇",
+  "district": "晋江市",
+  "entry": [
+   -5059.68,
+   34169.38
+  ],
+  "detached": false,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 413,
+  "nearestCandidate": 463.42
+ },
+ {
+  "id": "js-r2-3dcd82e060e708",
+  "town": "东石镇",
+  "district": "晋江市",
+  "entry": [
+   -7934,
+   32428.55
+  ],
+  "detached": false,
+  "nearest": 98.17,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 144,
+  "nearestCandidate": 78.72
+ },
+ {
+  "id": "js-r2-5dd9cddd3622e1",
+  "town": "东石镇",
+  "district": "晋江市",
+  "entry": [
+   -8114.34,
+   32449.28
+  ],
+  "detached": false,
+  "nearest": 279.47,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 144,
+  "nearestCandidate": 78.72
+ },
+ {
+  "id": "js-r2-69457641f7b4cd",
+  "town": "东石镇",
+  "district": "晋江市",
+  "entry": [
+   -7730.78,
+   32655.2
+  ],
+  "detached": false,
+  "nearest": 268.16,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 144,
+  "nearestCandidate": 78.72
+ },
+ {
+  "id": "js-r2-74d04720ca97e6",
+  "town": "东石镇",
+  "district": "晋江市",
+  "entry": [
+   -8257.17,
+   32268.28
+  ],
+  "detached": false,
+  "nearest": 417.62,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 144,
+  "nearestCandidate": 78.72
+ },
+ {
+  "id": "js-r2-7fb311693ac944",
+  "town": "磁灶镇",
+  "district": "晋江市",
+  "entry": [
+   -9481.15,
+   6531.74
+  ],
+  "detached": false,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 299,
+  "nearestCandidate": 262.43
+ },
+ {
+  "id": "js-r2-8efcab38ef25ae",
+  "town": "东石镇",
+  "district": "晋江市",
+  "entry": [
+   -6487.64,
+   31844.13
+  ],
+  "detached": false,
+  "nearest": 211.18,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 294,
+  "nearestCandidate": 79.21
+ },
+ {
+  "id": "js-r2-b7b72d0540f0e2",
+  "town": "东石镇",
+  "district": "晋江市",
+  "entry": [
+   -6788.21,
+   32607.06
+  ],
+  "detached": false,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 295,
+  "nearestCandidate": 686.55
+ },
+ {
+  "id": "js-r2-bc972ba4e1a916",
+  "town": "磁灶镇",
+  "district": "晋江市",
+  "entry": [
+   -14376.17,
+   9815.85
+  ],
+  "detached": false,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 321,
+  "nearestCandidate": 557.33
+ },
+ {
+  "id": "js-r2-d5707650681f78",
+  "town": "东石镇",
+  "district": "晋江市",
+  "entry": [
+   -5711.2,
+   33783.92
+  ],
+  "detached": false,
+  "nearest": null,
+  "reason": "最近候选穿越受限道路",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 413,
+  "nearestCandidate": 463.42
+ },
+ {
+  "id": "q5-c-74282e6bff29b874",
+  "town": "东海街道",
+  "district": "丰泽区",
+  "wayId": 796440695,
+  "entry": [
+   7994.56,
+   4430.685
+  ],
+  "detached": false,
+  "nearest": 59.06,
+  "reason": "尚无通过实走的连续路线",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 119,
+  "nearestCandidate": 53.22
+ },
+ {
+  "id": "q5-c-a3d6c958640afbc2",
+  "town": "东海街道",
+  "district": "丰泽区",
+  "wayId": 471782943,
+  "entry": [
+   8040.9976,
+   4451.0931
+  ],
+  "detached": false,
+  "nearest": 48.03,
+  "reason": "尚无通过实走的连续路线",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 119,
+  "nearestCandidate": 53.22
+ },
+ {
+  "id": "q5-c-3ee2d4110fca434e",
+  "town": "清源街道",
+  "district": "丰泽区",
+  "wayId": 1590199529,
+  "entry": [
+   -350.1558,
+   -1659.3819
+  ],
+  "detached": false,
+  "nearest": 8.97,
+  "reason": "尚无通过实走的连续路线",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 25,
+  "nearestCandidate": 3.68
+ },
+ {
+  "id": "q5-c-eda9c15d47339ac3",
+  "town": "清源街道",
+  "district": "丰泽区",
+  "wayId": 1590199527,
+  "entry": [
+   -366.1522,
+   -1652.9405
+  ],
+  "detached": false,
+  "nearest": 12.29,
+  "reason": "尚无通过实走的连续路线",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 25,
+  "nearestCandidate": 3.68
+ },
+ {
+  "id": "q5-c-56479d76aa273f03",
+  "town": "紫山镇",
+  "district": "惠安县",
+  "wayId": 965332784,
+  "entry": [
+   16700.8483,
+   -19031.8014
+  ],
+  "detached": false,
+  "nearest": 371.35,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 628,
+  "nearestCandidate": 412.39
+ },
+ {
+  "id": "q5-c-3ca9627856af1d3f",
+  "town": "螺阳镇",
+  "district": "惠安县",
+  "wayId": 614022485,
+  "entry": [
+   18943.0145,
+   -7588.6673
+  ],
+  "detached": false,
+  "nearest": 164.21,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 587,
+  "nearestCandidate": 542.08
+ },
+ {
+  "id": "q5-c-6fd325a1440766db",
+  "town": "金井镇",
+  "district": "晋江市",
+  "wayId": 1102864723,
+  "entry": [
+   -750.143,
+   39582.3973
+  ],
+  "detached": false,
+  "nearest": 131.66,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 259,
+  "nearestCandidate": 33.78
+ },
+ {
+  "id": "q5-c-9b0dd3833fec4de6",
+  "town": "金井镇",
+  "district": "晋江市",
+  "wayId": 622475292,
+  "entry": [
+   -942.1641,
+   39385.4388
+  ],
+  "detached": false,
+  "nearest": 147.52,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 259,
+  "nearestCandidate": 33.78
+ },
+ {
+  "id": "q5-c-e11ed93d8f34f813",
+  "town": "金井镇",
+  "district": "晋江市",
+  "wayId": 1028869915,
+  "entry": [
+   -767.1578,
+   39472.1087
+  ],
+  "detached": false,
+  "nearest": 40.02,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 259,
+  "nearestCandidate": 33.78
+ },
+ {
+  "id": "q5-c-2eae8320624558aa",
+  "town": "陈埭镇",
+  "district": "晋江市",
+  "wayId": 1071438120,
+  "entry": [
+   5188.1046,
+   7610.712
+  ],
+  "detached": false,
+  "nearest": 231.05,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 352,
+  "nearestCandidate": 57.28
+ },
+ {
+  "id": "q5-c-e3ae4bdc508950a9",
+  "town": "陈埭镇",
+  "district": "晋江市",
+  "wayId": 1446208569,
+  "entry": [
+   1272.9678,
+   12298.6664
+  ],
+  "detached": false,
+  "nearest": 204,
+  "reason": "渠段待核",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 427,
+  "nearestCandidate": 10.18
+ },
+ {
+  "id": "q5-c-2e0d7fa4b9d7d10a",
+  "town": "河市镇",
+  "district": "洛江区",
+  "wayId": 1542805480,
+  "entry": [
+   6370.2449,
+   -17058.7402
+  ],
+  "detached": false,
+  "nearest": 128.43,
+  "reason": "渡槽下层待核",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 545,
+  "nearestCandidate": 1.88
+ },
+ {
+  "id": "q5-c-cff641462abe78c4",
+  "town": "河市镇",
+  "district": "洛江区",
+  "wayId": 360003038,
+  "entry": [
+   6799.3605,
+   -18149.6287
+  ],
+  "detached": false,
+  "nearest": null,
+  "reason": "渡槽下层待核",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 545,
+  "nearestCandidate": 1.88
+ },
+ {
+  "id": "q5-c-200d9a024f8c16aa",
+  "town": "罗溪镇",
+  "district": "洛江区",
+  "wayId": 1050474656,
+  "entry": [
+   3084.2535,
+   -32271.4265
+  ],
+  "detached": false,
+  "nearest": 127.9,
+  "reason": "最近候选穿水",
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "branch": 649,
+  "nearestCandidate": 135.46
+ }
+]

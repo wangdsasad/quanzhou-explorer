@@ -1,0 +1,807 @@
+{
+ "pbf": "fujian-latest.osm.pbf",
+ "sha256": "ee576f8ffe80cbc9d81b842bd42d73ec2462c17c2cacd76d548d1a0d7e4ff607",
+ "records": [
+  {
+   "id": "network:rw12-689",
+   "start": 845.9842047156668,
+   "kind": "footbridge",
+   "source": "水头镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [],
+   "waters": [
+    {
+     "way": 880078230,
+     "alongM": 0.443,
+     "tags": {
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 16.203,
+   "sameMappedWay": false
+  },
+  {
+   "id": "network:rw12-645",
+   "start": 0.2999990394693839,
+   "kind": "footbridge",
+   "source": "石井镇 · 沿既有道路轴线（OSM 983051698），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 983051698,
+     "alongM": 27.673,
+     "tags": {
+      "highway": "unclassified",
+      "surface": "asphalt"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 1082552628,
+     "alongM": 0.24,
+     "tags": {
+      "waterway": "river"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 27.673,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-701",
+   "start": 0.29999279803553325,
+   "kind": "footbridge",
+   "source": "诗山镇 · 沿既有道路轴线（OSM 1426810315），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 1426810315,
+     "alongM": 13.181,
+     "tags": {
+      "highway": "residential"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 71532052,
+     "alongM": 0.24,
+     "tags": {
+      "boat": "no",
+      "source": "bing",
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 13.181,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-700",
+   "start": 529.1008653529354,
+   "kind": "footbridge",
+   "source": "诗山镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [],
+   "waters": [
+    {
+     "way": 1098755712,
+     "alongM": 0.254,
+     "tags": {
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 13.337,
+   "sameMappedWay": false
+  },
+  {
+   "id": "network:rw12-563",
+   "start": 0,
+   "kind": "footbridge",
+   "source": "崇武镇 · 沿既有道路轴线（OSM 472419761），原轴沿岸游戏推估栈桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 472419761,
+     "alongM": 82.467,
+     "tags": {
+      "highway": "service"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 100974986,
+     "alongM": 3.245,
+     "tags": {
+      "natural": "coastline",
+      "source": "bing"
+     }
+    },
+    {
+     "way": 1069521762,
+     "alongM": 7.24,
+     "tags": {
+      "natural": "coastline",
+      "source": "bing"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 82.467,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-564",
+   "start": 0,
+   "kind": "footbridge",
+   "source": "崇武镇 · 沿既有道路轴线（OSM 472419761），原轴沿岸游戏推估栈桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 472419761,
+     "alongM": 49.147,
+     "tags": {
+      "highway": "service"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 1069521762,
+     "alongM": 8.814,
+     "tags": {
+      "natural": "coastline",
+      "source": "bing"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 49.147,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-565",
+   "start": 0.29957377706140864,
+   "kind": "footbridge",
+   "source": "崇武镇 · 沿既有道路轴线（OSM 472419761），原轴沿岸游戏推估栈桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 472419761,
+     "alongM": 51.737,
+     "tags": {
+      "highway": "service"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 1069521762,
+     "alongM": 0.931,
+     "tags": {
+      "natural": "coastline",
+      "source": "bing"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 51.737,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-592",
+   "start": 0.2990540292321162,
+   "kind": "footbridge",
+   "source": "螺阳镇 · 沿既有道路轴线（OSM 614022614），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 614022614,
+     "alongM": 28.108,
+     "tags": {
+      "highway": "unclassified"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 151874297,
+     "alongM": 0.246,
+     "tags": {
+      "boat": "no",
+      "name": "林辋溪",
+      "source": "bing",
+      "waterway": "river"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 28.108,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-636",
+   "start": 0.27922036635724634,
+   "kind": "footbridge",
+   "source": "辋川镇 · 沿既有道路轴线（OSM 965332805），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 965332805,
+     "alongM": 15.04,
+     "tags": {
+      "highway": "residential",
+      "source": "maxar"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 1552290799,
+     "alongM": 0.365,
+     "tags": {
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 15.04,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-633",
+   "start": 238.9526581985619,
+   "kind": "footbridge",
+   "source": "辋川镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [],
+   "waters": [
+    {
+     "way": 1552290799,
+     "alongM": 0.45,
+     "tags": {
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 16.289,
+   "sameMappedWay": false
+  },
+  {
+   "id": "network:rw12-634",
+   "start": 0.2808730940422741,
+   "kind": "footbridge",
+   "source": "辋川镇 · 沿既有道路轴线（OSM 965332803），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 965332803,
+     "alongM": 14.892,
+     "tags": {
+      "highway": "residential",
+      "source": "maxar"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 792750907,
+     "alongM": 0.355,
+     "tags": {
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 14.892,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-632",
+   "start": 9.21041089872481,
+   "kind": "overpass",
+   "source": "辋川镇 · 按已映射道路和地形接续，跨越隔离车道的游戏推估人行天桥，现实结构与通行待核。",
+   "highways": [],
+   "waters": [],
+   "surfaces": [],
+   "metres": 92.929,
+   "sameMappedWay": false
+  },
+  {
+   "id": "network:rw12-89",
+   "start": 1.3105825232858699,
+   "kind": "footbridge",
+   "source": "深沪镇 · 沿既有道路轴线（OSM 405553554），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 405553554,
+     "alongM": 13.182,
+     "tags": {
+      "highway": "residential",
+      "source": "Mapbox"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 622475336,
+     "alongM": 0.24,
+     "tags": {
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 13.182,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-652",
+   "start": 0.2635765642372725,
+   "kind": "footbridge",
+   "source": "张坂镇 · 沿既有道路轴线（OSM 1057576190），原轴沿岸游戏推估栈桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 1057576190,
+     "alongM": 15.994,
+     "tags": {
+      "highway": "residential"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 198568418,
+     "alongM": 1.023,
+     "tags": {
+      "natural": "coastline"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 15.994,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-578",
+   "start": 65.54793359470008,
+   "kind": "footbridge",
+   "source": "洛阳镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [],
+   "waters": [
+    {
+     "way": 538378413,
+     "alongM": 0.241,
+     "tags": {
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 13.188,
+   "sameMappedWay": false
+  },
+  {
+   "id": "network:rw12-585",
+   "start": 0.29474029576310645,
+   "kind": "footbridge",
+   "source": "山腰街道 · 沿既有道路轴线（OSM 599195284），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 599195284,
+     "alongM": 13.394,
+     "tags": {
+      "highway": "track",
+      "name": "cs"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 1323915735,
+     "alongM": 0.244,
+     "tags": {
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 13.394,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-684",
+   "start": 0.2948623644673365,
+   "kind": "footbridge",
+   "source": "河市镇 · 沿既有道路轴线（OSM 1348173512），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 1348173512,
+     "alongM": 30.002,
+     "tags": {
+      "highway": "unclassified"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 360003099,
+     "alongM": 0.271,
+     "tags": {
+      "source": "bing",
+      "waterway": "river"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 30.002,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-546",
+   "start": 0.29973686378563436,
+   "kind": "footbridge",
+   "source": "河市镇 · 沿既有道路轴线（OSM 360003038），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 360003038,
+     "alongM": 27.799,
+     "tags": {
+      "highway": "tertiary",
+      "source": "bing"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 360003099,
+     "alongM": 0.242,
+     "tags": {
+      "source": "bing",
+      "waterway": "river"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 27.799,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-608",
+   "start": 0.299140806998758,
+   "kind": "footbridge",
+   "source": "河市镇 · 沿既有道路轴线（OSM 700995234），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 700995234,
+     "alongM": 56.618,
+     "tags": {
+      "highway": "unclassified"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 360003099,
+     "alongM": 0.245,
+     "tags": {
+      "source": "bing",
+      "waterway": "river"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 56.618,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-665",
+   "start": 0.29956012540578403,
+   "kind": "footbridge",
+   "source": "马甲镇 · 沿既有道路轴线（OSM 1243687146），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 1243687146,
+     "alongM": 54.358,
+     "tags": {
+      "highway": "tertiary"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 360057084,
+     "alongM": 0.24,
+     "tags": {
+      "source": "bing",
+      "waterway": "river"
+     }
+    }
+   ],
+   "surfaces": [
+    {
+     "type": "relation",
+     "id": 1116833,
+     "tags": {
+      "alt_name": "乌潭水库",
+      "code": "BGD52100772",
+      "name": "惠女水库",
+      "name:en": "Huinu Reservoir",
+      "name:zh": "惠女水库",
+      "name:zh-Latn-pinyin": "huìnǚ shuǐkù",
+      "natural": "water",
+      "water": "reservoir",
+      "wikidata": "Q11073355"
+     },
+     "metres": 44.675
+    }
+   ],
+   "metres": 54.358,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-435",
+   "start": 53.53014634200319,
+   "kind": "footbridge",
+   "source": "紫帽镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [],
+   "waters": [
+    {
+     "way": 772105511,
+     "alongM": 0.266,
+     "tags": {
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 13.573,
+   "sameMappedWay": false
+  },
+  {
+   "id": "network:rw12-435",
+   "start": 399.2341931301052,
+   "kind": "footbridge",
+   "source": "紫帽镇 · 按已映射道路和地形接续，游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [],
+   "waters": [
+    {
+     "way": 1180529486,
+     "alongM": 0.387,
+     "tags": {
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 15.373,
+   "sameMappedWay": false
+  },
+  {
+   "id": "network:rw12-294",
+   "start": 26.284097690491976,
+   "kind": "footbridge",
+   "source": "东石镇 · 沿既有道路轴线，游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 1239037223,
+     "alongM": 13.224,
+     "tags": {
+      "highway": "residential"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 807197192,
+     "alongM": 0.243,
+     "tags": {
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 13.224,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-628",
+   "start": 0.29858356632047034,
+   "kind": "footbridge",
+   "source": "紫山镇 · 沿既有道路轴线（OSM 965332784），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 965332784,
+     "alongM": 13.692,
+     "tags": {
+      "highway": "residential",
+      "source": "maxar"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 1554143138,
+     "alongM": 0.248,
+     "tags": {
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 13.692,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-587",
+   "start": 0.29947107074198254,
+   "kind": "footbridge",
+   "source": "螺阳镇 · 沿既有道路轴线（OSM 614022485），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 614022485,
+     "alongM": 13.227,
+     "tags": {
+      "highway": "tertiary"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 1426777022,
+     "alongM": 0.243,
+     "tags": {
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 13.227,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-259",
+   "start": 1.3100266786056327,
+   "kind": "footbridge",
+   "source": "金井镇 · 沿既有道路轴线，游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 1028869915,
+     "alongM": 41.348,
+     "tags": {
+      "highway": "residential"
+     }
+    }
+   ],
+   "waters": [],
+   "surfaces": [
+    {
+     "type": "way",
+     "id": 1547850741,
+     "tags": {
+      "natural": "water",
+      "water": "river"
+     },
+     "metres": 31.667
+    }
+   ],
+   "metres": 41.348,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-352",
+   "start": 1.3101512962050839,
+   "kind": "footbridge",
+   "source": "陈埭镇 · 沿既有道路轴线（OSM 1071438120），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 1071438120,
+     "alongM": 64.858,
+     "tags": {
+      "highway": "residential"
+     }
+    }
+   ],
+   "waters": [],
+   "surfaces": [
+    {
+     "type": "way",
+     "id": 1084554418,
+     "tags": {
+      "intermittent": "yes",
+      "natural": "water",
+      "water": "basin"
+     },
+     "metres": 55.178
+    }
+   ],
+   "metres": 64.858,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-427",
+   "start": 1.318080184541044,
+   "kind": "footbridge",
+   "source": "陈埭镇 · 沿既有道路轴线（OSM 1446208569），游戏推估过水步桥，梧垵溪 328910076 为 canal，仅按连续道路线低置信推估，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 1446208569,
+     "alongM": 17.745,
+     "tags": {
+      "highway": "unclassified"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 328910076,
+     "alongM": 0.242,
+     "tags": {
+      "name": "梧垵溪",
+      "waterway": "canal"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 17.745,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-545",
+   "start": 0,
+   "kind": "underAqueduct",
+   "source": "河市镇 · 沿既有道路轴线（OSM 1542805480），水道 360003093 标注 bridge=aqueduct、layer=1，游戏推估上槽下路，净空待核，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 1542805480,
+     "alongM": 4.282,
+     "tags": {
+      "highway": "tertiary",
+      "source": "bing"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 360003093,
+     "alongM": 0.24,
+     "tags": {
+      "bridge": "aqueduct",
+      "layer": "1",
+      "source": "bing",
+      "waterway": "ditch"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 4.282,
+   "sameMappedWay": true
+  },
+  {
+   "id": "network:rw12-649",
+   "start": 0.2999219823307797,
+   "kind": "footbridge",
+   "source": "罗溪镇 · 沿既有道路轴线（OSM 1050474656），游戏推估过水步桥，现实结构与通行待核。",
+   "highways": [
+    {
+     "way": 1050474656,
+     "alongM": 13.187,
+     "tags": {
+      "highway": "unclassified"
+     }
+    }
+   ],
+   "waters": [
+    {
+     "way": 360056448,
+     "alongM": 0.24,
+     "tags": {
+      "source": "bing",
+      "waterway": "stream"
+     }
+    }
+   ],
+   "surfaces": [],
+   "metres": 13.187,
+   "sameMappedWay": true
+  }
+ ]
+}

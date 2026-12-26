@@ -1,0 +1,1481 @@
+[
+ {
+  "id": "fz-r2-8743295cd4c8e8",
+  "name": "通源街",
+  "town": "城东街道",
+  "entry": [
+   6591.5,
+   -789.03
+  ],
+  "target": [
+   6591.5,
+   -789.03
+  ],
+  "routeMs": 79,
+  "changed": false,
+  "original": {
+   "samples": 808,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 808,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 7964.776973075058,
+   "steps": 25804
+  },
+  "district": "丰泽区",
+  "roadId": "osm-road-fz-530cd2738232e5f3",
+  "buildingCount": 2,
+  "clearEntry": true,
+  "pathVertices": 198
+ },
+ {
+  "id": "fz-r2-bba9c1507f2ce1",
+  "name": "通源街",
+  "town": "城东街道",
+  "entry": [
+   6379.33,
+   -975.16
+  ],
+  "target": [
+   6379.33,
+   -975.16
+  ],
+  "routeMs": 10,
+  "changed": false,
+  "original": {
+   "samples": 815,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 815,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 7650.3489372268605,
+   "steps": 24787
+  },
+  "district": "丰泽区",
+  "roadId": "osm-road-fz-7b7c99ae11ceb3e5",
+  "buildingCount": 2,
+  "clearEntry": true,
+  "pathVertices": 193
+ },
+ {
+  "id": "fz-r2-de192b820bb704",
+  "name": "通源街",
+  "town": "城东街道",
+  "entry": [
+   6635.72,
+   -808.76
+  ],
+  "target": [
+   6635.72,
+   -808.76
+  ],
+  "routeMs": 9,
+  "changed": false,
+  "original": {
+   "samples": 893,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 893,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 7962.591853292575,
+   "steps": 25804
+  },
+  "district": "丰泽区",
+  "roadId": "osm-road-fz-73b65eb3dd867f22",
+  "buildingCount": 6,
+  "clearEntry": true,
+  "pathVertices": 207
+ },
+ {
+  "id": "jn-r2-road-367e8b3c95690c24",
+  "name": "未命名小径段·31a53a99",
+  "town": "青阳街道",
+  "entry": [
+   -555.259,
+   13440.352
+  ],
+  "target": [
+   -555.259,
+   13440.352
+  ],
+  "routeMs": 361,
+  "changed": false,
+  "original": {
+   "samples": 132,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 132,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-jn-4378814b31a53a99",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "jn-r2-road-56eafd4220106b99",
+  "name": "未命名住宅道路段·fda768d2",
+  "town": "西滨镇",
+  "entry": [
+   4258.442,
+   11974.304
+  ],
+  "target": [
+   4258.442,
+   11974.304
+  ],
+  "routeMs": 467,
+  "changed": false,
+  "original": {
+   "samples": 366,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 366,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-jn-cee06d59fda768d2",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "jn-r2-road-87bf9db74d07ea41",
+  "name": "未命名住宅道路段·24919f93",
+  "town": "紫帽镇",
+  "entry": [
+   -7384.119,
+   6130.002
+  ],
+  "target": [
+   -7384.119,
+   6130.002
+  ],
+  "routeMs": 436,
+  "changed": false,
+  "original": {
+   "samples": 780,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 780,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-jn-91b59b4d24919f93",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "jn-r2-road-9b2d9f0404a4ddea",
+  "name": "未命名小径段·11e6a1d8",
+  "town": "青阳街道",
+  "entry": [
+   -652.462,
+   13406.481
+  ],
+  "target": [
+   -652.462,
+   13406.481
+  ],
+  "routeMs": 316,
+  "changed": false,
+  "original": {
+   "samples": 112,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 112,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-jn-1511d38811e6a1d8",
+  "buildingCount": 2,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "jn-r2-road-acab9e305a8c1332",
+  "name": "未命名住宅道路段·19fa1c90",
+  "town": "紫帽镇",
+  "entry": [
+   -6770.661,
+   6359.772
+  ],
+  "target": [
+   -6770.661,
+   6359.772
+  ],
+  "routeMs": 348,
+  "changed": false,
+  "original": {
+   "samples": 437,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 437,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-jn-7699005119fa1c90",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "js-r2-0255b730da2b7d",
+  "name": "未命名道路段 da2b7d",
+  "town": "英林镇",
+  "entry": [
+   -5115.56,
+   34104.04
+  ],
+  "target": [
+   -5115.56,
+   34104.04
+  ],
+  "routeMs": 333,
+  "changed": false,
+  "original": {
+   "samples": 22,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 22,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-js-3bda7e74e7792bf4",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "js-r2-122fd7a59af27b",
+  "name": "未命名道路段 9af27b",
+  "town": "东石镇",
+  "entry": [
+   -8443.02,
+   32497.06
+  ],
+  "target": [
+   -8443.02,
+   32497.06
+  ],
+  "routeMs": 264,
+  "changed": false,
+  "original": {
+   "samples": 530,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 530,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-js-04a731eb0d386863",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "js-r2-1acbc6182ab17f",
+  "name": "未命名道路段 2ab17f",
+  "town": "英林镇",
+  "entry": [
+   -5059.68,
+   34169.38
+  ],
+  "target": [
+   -5059.68,
+   34169.38
+  ],
+  "routeMs": 241,
+  "changed": false,
+  "original": {
+   "samples": 190,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 190,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-js-3c39dba16f313520",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "js-r2-3dcd82e060e708",
+  "name": "未命名道路段 60e708",
+  "town": "东石镇",
+  "entry": [
+   -7934,
+   32428.55
+  ],
+  "target": [
+   -7934,
+   32428.55
+  ],
+  "routeMs": 289,
+  "changed": false,
+  "original": {
+   "samples": 120,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 120,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-js-02aace11636e4316",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "js-r2-5dd9cddd3622e1",
+  "name": "未命名道路段 3622e1",
+  "town": "东石镇",
+  "entry": [
+   -8114.34,
+   32449.28
+  ],
+  "target": [
+   -8114.34,
+   32449.28
+  ],
+  "routeMs": 257,
+  "changed": false,
+  "original": {
+   "samples": 400,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 400,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-js-eac43cdd8b80fb92",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "js-r2-69457641f7b4cd",
+  "name": "未命名道路段 f7b4cd",
+  "town": "东石镇",
+  "entry": [
+   -7730.78,
+   32655.2
+  ],
+  "target": [
+   -7730.78,
+   32655.2
+  ],
+  "routeMs": 247,
+  "changed": false,
+  "original": {
+   "samples": 605,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 605,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-js-dbdc236027fd2eec",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "js-r2-74d04720ca97e6",
+  "name": "未命名道路段 ca97e6",
+  "town": "东石镇",
+  "entry": [
+   -8257.17,
+   32268.28
+  ],
+  "target": [
+   -8257.17,
+   32268.28
+  ],
+  "routeMs": 262,
+  "changed": false,
+  "original": {
+   "samples": 126,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 126,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-js-9997c70d25c2cd97",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "js-r2-7fb311693ac944",
+  "name": "未命名道路段 3ac944",
+  "town": "磁灶镇",
+  "entry": [
+   -9481.15,
+   6531.74
+  ],
+  "target": [
+   -9481.15,
+   6531.74
+  ],
+  "routeMs": 246,
+  "changed": false,
+  "original": {
+   "samples": 1064,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1064,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-js-bd145a55062f922e",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "js-r2-8efcab38ef25ae",
+  "name": "未命名道路段 ef25ae",
+  "town": "东石镇",
+  "entry": [
+   -6487.64,
+   31844.13
+  ],
+  "target": [
+   -6487.64,
+   31844.13
+  ],
+  "routeMs": 306,
+  "changed": false,
+  "original": {
+   "samples": 2365,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 2365,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-js-82ab8f017bd51e94",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "js-r2-b7b72d0540f0e2",
+  "name": "未命名道路段 40f0e2",
+  "town": "东石镇",
+  "entry": [
+   -6788.21,
+   32607.06
+  ],
+  "target": [
+   -6788.21,
+   32607.06
+  ],
+  "routeMs": 252,
+  "changed": false,
+  "original": {
+   "samples": 427,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 427,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-js-552048efb6755c5a",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "js-r2-bc972ba4e1a916",
+  "name": "未命名道路段 e1a916",
+  "town": "磁灶镇",
+  "entry": [
+   -14376.17,
+   9815.85
+  ],
+  "target": [
+   -14376.17,
+   9815.85
+  ],
+  "routeMs": 365,
+  "changed": false,
+  "original": {
+   "samples": 442,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 442,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-js-67473a022064a57c",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "js-r2-d5707650681f78",
+  "name": "未命名道路段 681f78",
+  "town": "东石镇",
+  "entry": [
+   -5711.2,
+   33783.92
+  ],
+  "target": [
+   -5711.2,
+   33783.92
+  ],
+  "routeMs": 270,
+  "changed": false,
+  "original": {
+   "samples": 1358,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1358,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "roadId": "osm-road-js-391aba2ca1ef9908",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-74282e6bff29b874",
+  "name": "未命名道路 · 796440695",
+  "town": "东海街道",
+  "entry": [
+   7994.56,
+   4430.685
+  ],
+  "target": [
+   7994.56,
+   4430.685
+  ],
+  "routeMs": 334,
+  "changed": false,
+  "original": {
+   "samples": 90,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 90,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "丰泽区",
+  "wayId": 796440695,
+  "roadId": "q5-r-74282e6bff29b874",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-858e7f8db5912b4e",
+  "name": "未命名步道 · 538404443",
+  "town": "东海街道",
+  "entry": [
+   8683.3548,
+   5373.0838
+  ],
+  "target": [
+   8683.3548,
+   5373.0838
+  ],
+  "routeMs": 189,
+  "changed": false,
+  "original": {
+   "samples": 58,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 58,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 11691.557206775868,
+   "steps": 37852
+  },
+  "district": "丰泽区",
+  "wayId": 538404443,
+  "roadId": "q5-r-858e7f8db5912b4e",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 262
+ },
+ {
+  "id": "q5-c-9ada1e6bd7d6e33e",
+  "name": "未命名支路 · 471782941",
+  "town": "东海街道",
+  "entry": [
+   7963.7698,
+   4657.5934
+  ],
+  "target": [
+   7963.7698,
+   4657.5934
+  ],
+  "routeMs": 290,
+  "changed": false,
+  "original": {
+   "samples": 94,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 94,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 12627.389684972908,
+   "steps": 40878
+  },
+  "district": "丰泽区",
+  "wayId": 471782941,
+  "roadId": "q5-r-9ada1e6bd7d6e33e",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 302
+ },
+ {
+  "id": "q5-c-a37ed0d33265e353",
+  "name": "未命名步道 · 538404444",
+  "town": "东海街道",
+  "entry": [
+   8817.3974,
+   5183.6139
+  ],
+  "target": [
+   8817.3974,
+   5183.6139
+  ],
+  "routeMs": 15,
+  "changed": false,
+  "original": {
+   "samples": 333,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 333,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 11893.226425879304,
+   "steps": 38504
+  },
+  "district": "丰泽区",
+  "wayId": 538404444,
+  "roadId": "q5-r-a37ed0d33265e353",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 269
+ },
+ {
+  "id": "q5-c-a3d6c958640afbc2",
+  "name": "未命名道路 · 471782943",
+  "town": "东海街道",
+  "entry": [
+   8040.9976,
+   4451.0931
+  ],
+  "target": [
+   8040.9976,
+   4451.0931
+  ],
+  "routeMs": 351,
+  "changed": false,
+  "original": {
+   "samples": 88,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 88,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "丰泽区",
+  "wayId": 471782943,
+  "roadId": "q5-r-a3d6c958640afbc2",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-cf2478caf60abc71",
+  "name": "未命名支路 · 471782942",
+  "town": "东海街道",
+  "entry": [
+   8107.6007,
+   4792.7186
+  ],
+  "target": [
+   8107.6007,
+   4792.7186
+  ],
+  "routeMs": 197,
+  "changed": false,
+  "original": {
+   "samples": 88,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 88,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 10964.170520578911,
+   "steps": 35496
+  },
+  "district": "丰泽区",
+  "wayId": 471782942,
+  "roadId": "q5-r-cf2478caf60abc71",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 264
+ },
+ {
+  "id": "q5-c-e5d05aa8d8d58a35",
+  "name": "未命名道路 · 471782943",
+  "town": "东海街道",
+  "entry": [
+   7899.1101,
+   4651.9357
+  ],
+  "target": [
+   7899.1101,
+   4651.9357
+  ],
+  "routeMs": 154,
+  "changed": false,
+  "original": {
+   "samples": 31,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 31,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 10780.131039063264,
+   "steps": 34892
+  },
+  "district": "丰泽区",
+  "wayId": 471782943,
+  "roadId": "q5-r-e5d05aa8d8d58a35",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 245
+ },
+ {
+  "id": "q5-c-e872904e26680b02",
+  "name": "未命名支路 · 471782940",
+  "town": "东海街道",
+  "entry": [
+   8112.6786,
+   4825.1512
+  ],
+  "target": [
+   8112.6786,
+   4825.1512
+  ],
+  "routeMs": 172,
+  "changed": false,
+  "original": {
+   "samples": 55,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 55,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 10940.588751986175,
+   "steps": 35420
+  },
+  "district": "丰泽区",
+  "wayId": 471782940,
+  "roadId": "q5-r-e872904e26680b02",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 263
+ },
+ {
+  "id": "q5-c-3ee2d4110fca434e",
+  "name": "未命名步道 · 1590199529",
+  "town": "清源街道",
+  "entry": [
+   -350.1558,
+   -1659.3819
+  ],
+  "target": [
+   -350.1558,
+   -1659.3819
+  ],
+  "routeMs": 309,
+  "changed": false,
+  "original": {
+   "samples": 20,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 20,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "丰泽区",
+  "wayId": 1590199529,
+  "roadId": "q5-r-3ee2d4110fca434e",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-eda9c15d47339ac3",
+  "name": "未命名步道 · 1590199527",
+  "town": "清源街道",
+  "entry": [
+   -366.1522,
+   -1652.9405
+  ],
+  "target": [
+   -366.1522,
+   -1652.9405
+  ],
+  "routeMs": 299,
+  "changed": false,
+  "original": {
+   "samples": 33,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 33,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "丰泽区",
+  "wayId": 1590199527,
+  "roadId": "q5-r-eda9c15d47339ac3",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-56479d76aa273f03",
+  "name": "未命名居住街巷 · 965332784",
+  "town": "紫山镇",
+  "entry": [
+   16700.8483,
+   -19031.8014
+  ],
+  "target": [
+   16700.8483,
+   -19031.8014
+  ],
+  "routeMs": 414,
+  "changed": false,
+  "original": {
+   "samples": 754,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 754,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "惠安县",
+  "wayId": 965332784,
+  "roadId": "q5-r-56479d76aa273f03",
+  "buildingCount": 8,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-3ca9627856af1d3f",
+  "name": "未命名道路 · 614022485",
+  "town": "螺阳镇",
+  "entry": [
+   18943.0145,
+   -7588.6673
+  ],
+  "target": [
+   18943.0145,
+   -7588.6673
+  ],
+  "routeMs": 428,
+  "changed": false,
+  "original": {
+   "samples": 345,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 345,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "惠安县",
+  "wayId": 614022485,
+  "roadId": "q5-r-3ca9627856af1d3f",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-2c0acbf8a287872e",
+  "name": "未命名乡间道 · 330786937",
+  "town": "安海镇",
+  "entry": [
+   -15163.7087,
+   19884.4551
+  ],
+  "target": [
+   -15163.7087,
+   19884.4551
+  ],
+  "routeMs": 181,
+  "changed": false,
+  "original": {
+   "samples": 96,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 96,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 30804.260300799182,
+   "steps": 99726
+  },
+  "district": "晋江市",
+  "wayId": 330786937,
+  "roadId": "q5-r-2c0acbf8a287872e",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 660
+ },
+ {
+  "id": "q5-c-32248128811da506",
+  "name": "未命名乡间道 · 330786937",
+  "town": "安海镇",
+  "entry": [
+   -15098.0623,
+   19937.65
+  ],
+  "target": [
+   -15098.0623,
+   19937.65
+  ],
+  "routeMs": 75,
+  "changed": false,
+  "original": {
+   "samples": 59,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 59,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 30719.34515483912,
+   "steps": 99449
+  },
+  "district": "晋江市",
+  "wayId": 330786937,
+  "roadId": "q5-r-32248128811da506",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 656
+ },
+ {
+  "id": "q5-c-502f87056e57e6bc",
+  "name": "未命名乡间道 · 330786937",
+  "town": "安海镇",
+  "entry": [
+   -15248.1698,
+   19828.4782
+  ],
+  "target": [
+   -15248.1698,
+   19828.4782
+  ],
+  "routeMs": 79,
+  "changed": false,
+  "original": {
+   "samples": 74,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 74,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 30906.980619356273,
+   "steps": 100060
+  },
+  "district": "晋江市",
+  "wayId": 330786937,
+  "roadId": "q5-r-502f87056e57e6bc",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 665
+ },
+ {
+  "id": "q5-c-461426470652efbb",
+  "name": "未命名支路 · 1332626971",
+  "town": "深沪镇",
+  "entry": [
+   6199.046,
+   35112.3537
+  ],
+  "target": [
+   6199.046,
+   35112.3537
+  ],
+  "routeMs": 304,
+  "changed": false,
+  "original": {
+   "samples": 63,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 63,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 42113.601626325704,
+   "steps": 136229
+  },
+  "district": "晋江市",
+  "wayId": 1332626971,
+  "roadId": "q5-r-461426470652efbb",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 760
+ },
+ {
+  "id": "q5-c-3bbdd07b41e238e6",
+  "name": "未命名居住街巷 · 585619580",
+  "town": "金井镇",
+  "entry": [
+   -368.7809,
+   41828.3579
+  ],
+  "target": [
+   -368.7809,
+   41828.3579
+  ],
+  "routeMs": 233,
+  "changed": false,
+  "original": {
+   "samples": 28,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 28,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 48315.35729355944,
+   "steps": 156298
+  },
+  "district": "晋江市",
+  "wayId": 585619580,
+  "roadId": "q5-r-3bbdd07b41e238e6",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 892
+ },
+ {
+  "id": "q5-c-6fd325a1440766db",
+  "name": "未命名居住街巷 · 1102864723",
+  "town": "金井镇",
+  "entry": [
+   -750.143,
+   39582.3973
+  ],
+  "target": [
+   -750.143,
+   39582.3973
+  ],
+  "routeMs": 415,
+  "changed": false,
+  "original": {
+   "samples": 535,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 535,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "wayId": 1102864723,
+  "roadId": "q5-r-6fd325a1440766db",
+  "buildingCount": 6,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-9b0dd3833fec4de6",
+  "name": "未命名居住街巷 · 622475292",
+  "town": "金井镇",
+  "entry": [
+   -942.1641,
+   39385.4388
+  ],
+  "target": [
+   -942.1641,
+   39385.4388
+  ],
+  "routeMs": 432,
+  "changed": false,
+  "original": {
+   "samples": 297,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 297,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "wayId": 622475292,
+  "roadId": "q5-r-9b0dd3833fec4de6",
+  "buildingCount": 3,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-e11ed93d8f34f813",
+  "name": "未命名居住街巷 · 1028869915",
+  "town": "金井镇",
+  "entry": [
+   -767.1578,
+   39472.1087
+  ],
+  "target": [
+   -767.1578,
+   39472.1087
+  ],
+  "routeMs": 611,
+  "changed": false,
+  "original": {
+   "samples": 82,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 82,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "wayId": 1028869915,
+  "roadId": "q5-r-e11ed93d8f34f813",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-2eae8320624558aa",
+  "name": "未命名居住街巷 · 1071438120",
+  "town": "陈埭镇",
+  "entry": [
+   5188.1046,
+   7610.712
+  ],
+  "target": [
+   5188.1046,
+   7610.712
+  ],
+  "routeMs": 281,
+  "changed": false,
+  "original": {
+   "samples": 406,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 406,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "wayId": 1071438120,
+  "roadId": "q5-r-2eae8320624558aa",
+  "buildingCount": 4,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-e3ae4bdc508950a9",
+  "name": "未命名道路 · 1446208569",
+  "town": "陈埭镇",
+  "entry": [
+   1272.9678,
+   12298.6664
+  ],
+  "target": [
+   1272.9678,
+   12298.6664
+  ],
+  "routeMs": 309,
+  "changed": false,
+  "original": {
+   "samples": 600,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 600,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "wayId": 1446208569,
+  "roadId": "q5-r-e3ae4bdc508950a9",
+  "buildingCount": 4,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-2e0d7fa4b9d7d10a",
+  "name": "未命名道路 · 1542805480",
+  "town": "河市镇",
+  "entry": [
+   6370.2449,
+   -17058.7402
+  ],
+  "target": [
+   6370.2449,
+   -17058.7402
+  ],
+  "routeMs": 448,
+  "changed": false,
+  "original": {
+   "samples": 264,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 264,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "洛江区",
+  "wayId": 1542805480,
+  "roadId": "q5-r-2e0d7fa4b9d7d10a",
+  "buildingCount": 2,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-cff641462abe78c4",
+  "name": "未命名道路 · 360003038",
+  "town": "河市镇",
+  "entry": [
+   6799.3605,
+   -18149.6287
+  ],
+  "target": [
+   6799.3605,
+   -18149.6287
+  ],
+  "routeMs": 314,
+  "changed": false,
+  "original": {
+   "samples": 2244,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 2244,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "洛江区",
+  "wayId": 360003038,
+  "roadId": "q5-r-cff641462abe78c4",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-200d9a024f8c16aa",
+  "name": "未命名道路 · 1050474656",
+  "town": "罗溪镇",
+  "entry": [
+   3084.2535,
+   -32271.4265
+  ],
+  "target": [
+   3084.2535,
+   -32271.4265
+  ],
+  "routeMs": 326,
+  "changed": false,
+  "original": {
+   "samples": 290,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 290,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "洛江区",
+  "wayId": 1050474656,
+  "roadId": "q5-r-200d9a024f8c16aa",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 0
+ }
+]

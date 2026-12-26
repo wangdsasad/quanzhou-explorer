@@ -1,0 +1,229 @@
+{
+ "summary": {
+  "verified": 56,
+  "drawn": 56,
+  "near": 56,
+  "fields": 213,
+  "corrected": 15,
+  "samples": 445282,
+  "buildings": 56669,
+  "roads": 26299,
+  "streets": 16012,
+  "links": 37087
+ },
+ "faces": [
+  {
+   "id": "base-lot:236",
+   "part": 0,
+   "edge": 4,
+   "osm": "808631755",
+   "angle": 51.1167,
+   "setbacks": [],
+   "collisionSamples": 6311
+  },
+  {
+   "id": "base-lot:162",
+   "part": 0,
+   "edge": 0,
+   "osm": "705652319",
+   "angle": 54.869,
+   "setbacks": [],
+   "collisionSamples": 16374
+  },
+  {
+   "id": "base-lot:163",
+   "part": 0,
+   "edge": 1,
+   "osm": "705652320",
+   "angle": 54.276,
+   "setbacks": [],
+   "collisionSamples": 17462
+  },
+  {
+   "id": "base-lot:164",
+   "part": 0,
+   "edge": 4,
+   "osm": "705652321",
+   "angle": 54.1084,
+   "setbacks": [
+    "base:3535"
+   ],
+   "collisionSamples": 15912
+  },
+  {
+   "id": "base-lot:165",
+   "part": 0,
+   "edge": 8,
+   "osm": "705652322",
+   "angle": 54.7501,
+   "setbacks": [],
+   "collisionSamples": 16708
+  },
+  {
+   "id": "base-lot:30",
+   "part": 0,
+   "edge": 5,
+   "osm": "relation/7709239",
+   "angle": 55.3926,
+   "setbacks": [],
+   "collisionSamples": 31196
+  },
+  {
+   "id": "base-lot:29",
+   "part": 0,
+   "edge": 1,
+   "osm": "relation/7709238",
+   "angle": 54.0063,
+   "setbacks": [],
+   "collisionSamples": 30617
+  },
+  {
+   "id": "base-lot:237",
+   "part": 0,
+   "edge": 2,
+   "osm": "808631756",
+   "angle": 63.7364,
+   "setbacks": [],
+   "collisionSamples": 17405
+  },
+  {
+   "id": "base-lot:262",
+   "part": 1,
+   "edge": 1,
+   "osm": "907046547",
+   "angle": 1.3948,
+   "setbacks": [
+    "base:4860"
+   ],
+   "collisionSamples": 246687
+  },
+  {
+   "id": "base-lot:380",
+   "part": 0,
+   "edge": 16,
+   "osm": "1155998831",
+   "angle": 1.9745,
+   "setbacks": [],
+   "collisionSamples": 3145
+  },
+  {
+   "id": "base-lot:477",
+   "part": 0,
+   "edge": 2,
+   "osm": "1244547899",
+   "angle": 9.9894,
+   "setbacks": [],
+   "collisionSamples": 1283
+  },
+  {
+   "id": "base-lot:1996",
+   "part": 0,
+   "edge": 3,
+   "osm": "1577520464",
+   "angle": 54.6573,
+   "setbacks": [],
+   "collisionSamples": 38550
+  },
+  {
+   "id": "base-lot:373",
+   "part": 0,
+   "edge": 4,
+   "osm": "1113754417",
+   "angle": 44.8945,
+   "setbacks": [
+    "base:499"
+   ],
+   "collisionSamples": 2943
+  },
+  {
+   "id": "base-lot:658",
+   "part": 0,
+   "edge": 0,
+   "osm": "1466716177",
+   "angle": 10.0906,
+   "setbacks": [],
+   "collisionSamples": 342
+  },
+  {
+   "id": "base-lot:657",
+   "part": 0,
+   "edge": 7,
+   "osm": "1466716176",
+   "angle": 9.9436,
+   "setbacks": [
+    "base-lot:656"
+   ],
+   "collisionSamples": 347
+  }
+ ],
+ "files": {
+  "tests/flight/export-sha256.json": "5b1f73df8b49a9057c6ae2c40adc21ec40444fd6d9486ecf47dbf9616c1dd2e4",
+  "tests/flight/reworkById.json": "76ed9093aa654b7d55c6c6929f19b2f5381fe5b1118815279c7e69348ffe2917",
+  "tests/flight/scene-check.json": "c6ca0db38d3908e14eda76892eeb87ab20c141b28fbd9165b1929e1d710949a3",
+  "tests/footage/17/comparison.json": "5c68f58c3a6c84b7480ca2f8a5e0fb6dc51a27096b05f06e4771f49094aa404d",
+  "tests/footage/17/physics.json": "66df308839226a1268029b812632401782d0af61b752acc63984e4c7e73d9ba6",
+  "tests/footage/17/preflight.json": "66df308839226a1268029b812632401782d0af61b752acc63984e4c7e73d9ba6",
+  "tests/footage/17/review.json": "4074de4757001e018b0e5c42afd4ea309e738175c8f952e6f8f9f71f9ccc49da",
+  "tests/footage/17/views/base-lot-162.jpg": "0fade670311272a6a1b2423107ea24cc440bddde691b86656911450d168f999f",
+  "tests/footage/17/views/base-lot-163.jpg": "c0fa29d416110d6050e69c62c5a3bd1087f7e5573b921cce8f5f35538c840964",
+  "tests/footage/17/views/base-lot-164.jpg": "99ceadb09b86ed075b778fb97122f023496f8f4ae0c84cf46e9d06be3e203f1a",
+  "tests/footage/17/views/base-lot-165.jpg": "3cc1394b4e1948321c07c982b7e3f7d9a5942f3ee26684bdbd643e04a4069525",
+  "tests/footage/17/views/base-lot-1996.jpg": "5124774a73c546cd78a8362ed1a0680da14bf65fd4f7ffe69b4e696fa4d81262",
+  "tests/footage/17/views/base-lot-236.jpg": "f043ee99ebbb90a42fe7cf3d686ee5f18b49ea4a9a29391b69eb22263ea2074a",
+  "tests/footage/17/views/base-lot-237.jpg": "e655530fedd7e8e8d637c5137d309845b3c77776da0ec7dd8e094b317d485b64",
+  "tests/footage/17/views/base-lot-262.jpg": "50e913846cb6118b5d614eeb2e66fb3ae92de6905cf59b46103af7481b103f3d",
+  "tests/footage/17/views/base-lot-29.jpg": "708d86d5cc4ad3be7b1c53719ed51b1e1bcbeabe5a6b001db7e209357f62f6b4",
+  "tests/footage/17/views/base-lot-30.jpg": "bc1da8ad755380b3251f924204cd741330b0d8a67c1ec247aef01fd52bdad5d6",
+  "tests/footage/17/views/base-lot-373.jpg": "b89463f6f41f96183185d3428ac99779f9f58120c90ffde06ede7a379a1bf7f7",
+  "tests/footage/17/views/base-lot-380.jpg": "c85cfa8054b9ad43d65fe79c5189316f08d49733e6c514fec531e314b155a57e",
+  "tests/footage/17/views/base-lot-477.jpg": "508073a2dfe4622556bc91eaa667e280a5c54a2444146de49f356b2ea953dfbf",
+  "tests/footage/17/views/base-lot-657.jpg": "36770b76e16d0a86faa564be2fc494ec6cf3f3e5b20242b42ba7b0d4f3682da8",
+  "tests/footage/17/views/base-lot-658.jpg": "49cd6ab973927b8161d067f76b5b1c3bc8c71a997e646e2962a8dac1844a8e66",
+  "tests/footage/17/views/front-E01.jpg": "bdc2231eea29e18e03f1c36ee30d0323456b4345f46637c9b3dcc4be5db42b93",
+  "tests/footage/17/views/front-E02.jpg": "74399d1cecd732cba822b0875960caae8600ef8cdf147f6ab59aa8d7257be8ec",
+  "tests/footage/17/views/front-E05.jpg": "d5c32aa5be9f77c64e6b54dbd92cc726e2c1d8263ae864331f407da67b3f39e9",
+  "tests/footage/17/views/front-E06.jpg": "6fb40e691d5cb2a7f60ccee49a71dbb0c0a7bc44a32065fe83d57241565c387e",
+  "tests/footage/17/views/front-N03.jpg": "243ccecb07632126735972f6beb940c856ae20c3b1eec602eeff97201bace432",
+  "tests/footage/17/views/front-N06.jpg": "30a78892906bacbaf01dbd986643d54e23e020c141a99480c2eeb956b4b30c14",
+  "tests/footage/17/views/front-P01.jpg": "e9985c7139bf31487c4faf030252f9e962a2c94827bf9f99eaa46d9e1282054c",
+  "tests/footage/17/views/front-S02.jpg": "01c9272c63a7e82d21560a6b065b10a9e135f487c2c8eb2b14a1b15e222303dd",
+  "tests/footage/17/views/front-S03.jpg": "bd3673eb762b51d9238c4eb749e57bd9355d2e3905bbceb2c7ca2f60043e93eb",
+  "tests/footage/17/views/front-S05.jpg": "d6a24bafae47c15674bbaa1f537d263b6237c4a54f875e17077e42c15cd8e60a",
+  "tests/footage/17/views/front-S06.jpg": "757e67a26e92810b6b5805840b5c513b820953dffbd855b51046897caaf96cea",
+  "tests/footage/17/views/fz-r2-b-1c7c40a41fb914d3.jpg": "4d93d01bec1fe37569a0d6327c36c76e29800fe47c4f0d3a47b4a37bf3f2c886",
+  "tests/footage/17/views/fz-r2-b-63f06c04c6d820f4.jpg": "b858a943edcf2ca978713aa87d5c2790e54278f3b67a10b5a046e952c4e54b8e",
+  "tests/footage/17/views/fz-r2-b-c6b954b2a0aed6bf.jpg": "3ae4b5fa434548cac21e2de516e647c04db229a3d4ad41473b8c86bc4f779d15",
+  "tests/footage/17/views/fz-r2-b-dec216bccbfc936e.jpg": "67576be4eb0ddb1d78ba6ab8151e5b00a6012d26dae1b88314103788cfb978fa",
+  "tests/footage/17/views/fz-r2-b-e5f931cbda6ceba5.jpg": "b33b8f6660c0fd29bf48a0e3fdf58ab03f6f83fa3308d237c722af015edabe20",
+  "tests/footage/17/views/fz-r2-b-f349472607adf9e3.jpg": "34a6fd92eabaf0140ca24a5d399a8b0cbb51d157679e91e05c638f6f996c270c",
+  "tests/footage/17/views/jn-r2-building-osm-way-1155998828-p01-jn.jpg": "914b31bb2358ddb7d0f89622910fdd9a9786827abb9732fd9647064265b29191",
+  "tests/footage/17/views/jn-r2-building-osm-way-1217925579-p01-jn.jpg": "a22c7a2dce57f54a8a7c529b66a143e3a2f8072cb3c454f52715b1186110649f",
+  "tests/footage/17/views/jn-r2-building-osm-way-1217925592-p01-jn.jpg": "91a2d1d46f3d3a7f9b4a5758cbe7d3c2c42cd464af0b431dbcfb6208a7cf6f30",
+  "tests/footage/17/views/jn-r2-building-osm-way-1217925593-p01-jn.jpg": "42d50251ca8060ea0a3816a5396f37465e3af47b1650bd6360e6b165c9cb9a37",
+  "tests/footage/17/views/jn-r2-building-osm-way-129207259-p01-jn.jpg": "0ed4ddf34f1c3a579d92254d8a8f06f4a7ed2e2cf7c381a7678a056be825848a",
+  "tests/footage/17/views/jn-r2-building-osm-way-1352092086-p01-jn.jpg": "afe5015fcdbd46ca0fd41e5b016bc344a54f75c35fbfa6e3e4d2dafba60d4f15",
+  "tests/footage/17/views/jn-r2-building-osm-way-1355176874-p01-jn.jpg": "2cfcc515cd0fc1f465124e020004dc13f50e85b99fac12344aa9ada9c94fb9df",
+  "tests/footage/17/views/js-neikeng-station.jpg": "f1828a89917a4c74a33a71c9d251555a490b17fb902621cb06cb31abfe09692a",
+  "tests/footage/17/views/lc-bld-osm-way-1309514759-p01-lc.jpg": "b8ad8c616c7ff1536a0c718e3d9c58ccc6f6d1d29fe99137c77e5c7b44deaf8b",
+  "tests/footage/17/views/lc-bld-osm-way-1309514760-p01-lc.jpg": "4c8bb43d761183aca39685e936e655e4b69f25f416693da3ce470212a51ac86d",
+  "tests/footage/17/views/lc-bld-osm-way-1315123272-p01-lc.jpg": "c3ebec83919f7272b8a023bf20c02995d23bf2b64403c85793c031d14a66f0f0",
+  "tests/footage/17/views/lc-bld-osm-way-1315123275-p01-lc.jpg": "f2756f0ea08bda3ff43fb13e2d8da63846b812141ad1e3e1f862681bb885e06f",
+  "tests/footage/17/views/lc-bld-osm-way-1553601480-p01-lc.jpg": "b11af0baedb268c17eef15d20c1d4c596d0f52287184c2d97582655567419321",
+  "tests/footage/17/views/lc-bld-osm-way-1558341680-p01-lc.jpg": "d01550a47801497160724941b37b19d198dd1c5b0c3b11138e49e8e55f69f27c",
+  "tests/footage/17/views/lc-bld-osm-way-1558341681-p01-lc.jpg": "ff4b235d44e4f761909735334a0ba32cf6963a22488db4be01b535b8eab89ba0",
+  "tests/footage/17/views/lc-bld-osm-way-294973996-p01-lc.jpg": "4c3c89da3ef439183b755276ec2a2204a5267b8f7bb3807410ad7c3e508cee2d",
+  "tests/footage/17/views/lc-bld-osm-way-463338027-p01-lc.jpg": "b9cb9fdf3ea17c9d294a8f2b47b3c6d5f463bf37438a283beb3dc4b36b806d5d",
+  "tests/footage/17/views/old-0.jpg": "c03b3b1524f6fc2fe611eab2a4cdb5f663970bff0a9761e4767144b97ad2281a",
+  "tests/footage/17/views/osm-way-1155998829-p01-jn.jpg": "eb928b73a51ed6773e7577aa5e8e2fb02ed8db03a3753d221a0ec09611813708",
+  "tests/footage/17/views/osm-way-1558341682-p01-lc.jpg": "c0f482766844e0503179731a60ac7b960c5248184924afdf697cec2713965a33",
+  "tests/footage/17/views/osm-way-1558341683-p01-lc.jpg": "f2b6b0b3558e991199900d4321fdc16ec0988ab730cd60e64e523a9b30622261",
+  "tests/footage/17/views/osm-way-1558341684-p01-lc.jpg": "bc9c113d600ef577ee175b44d49f53c6c48fc66688cb553a072b5d83f4ee15c6",
+  "tests/footage/17/views/osm-way-1558341685-p01-lc.jpg": "c2d6cbc0a61bfec943e1edf1f78badb957c41a2cb62c7f2026226b4bccd6cf11",
+  "tests/footage/17/views/q5-i-13b1b31ef62d5122.jpg": "c3595cd7b632acd9cc10282727dd4c3be25236f4a056d6f1ba083b0be97a92ec"
+ },
+ "artifacts": {
+  "expansion/world/sceneGeometry.json": "695a0f535beaed37a96853f479628d70e860af0ff92928e09d72a08bd91f6ff2",
+  "src/sceneLinks5.json": "af7af43d569be7b9a944416605553939bf0026eb5c77eecf6de4e802f86b6604",
+  "src/sceneLinksData.json": "753e0f7a45cf8c1011915febd5bef7d4a1b2024ddf4741170c88dd58d5ca0560"
+ }
+}

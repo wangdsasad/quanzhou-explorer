@@ -1,0 +1,51 @@
+﻿对象,ID,街段,单独统计,参数,值,方法,帧,说明
+梧林朝东楼主楼,jn-r2-building-osm-way-1217925592-p01-jn,jn-r2-road-d1c3a560306ae42a,False,wall,#C7AF9D,estimate,g13-east-24,"二层中窗右侧浅暖灰墙段，原帧左上为原点，像素框 (746, 348, 767, 383) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+梧林朝东楼主楼,jn-r2-building-osm-way-1217925592-p01-jn,jn-r2-road-d1c3a560306ae42a,False,roofType,parapet,visible,g13-east-24 g13-east-26,二层平露台边缘整段透空栏板，上层转角弧形栏杆。
+梧林朝东楼主楼,jn-r2-building-osm-way-1217925592-p01-jn,jn-r2-road-d1c3a560306ae42a,False,eave,projecting,visible,g13-east-26,最右局部三层和下方露台均有水平外挑边。
+梧林朝东楼主楼,jn-r2-building-osm-way-1217925592-p01-jn,jn-r2-road-d1c3a560306ae42a,False,bays,5,visible,g13-east-24 g13-east-26,下层从左至右可辨拱门、窗、窗、门、窗五轴，不计院门。
+梧林朝东楼主楼,jn-r2-building-osm-way-1217925592-p01-jn,jn-r2-road-d1c3a560306ae42a,False,windowColumns,4,visible,g13-east-24,二层四列竖窗，第四轴为通阳台的门洞，不计作窗。
+梧林朝东楼主楼,jn-r2-building-osm-way-1217925592-p01-jn,jn-r2-road-d1c3a560306ae42a,False,windowCenters,"[0.092, 0.278, 0.486, 0.826]",estimate,g13-east-24,二层墙范围约 x=521–1186，窗中心约 x=582、706、844、1070。
+梧林朝东楼主楼,jn-r2-building-osm-way-1217925592-p01-jn,jn-r2-road-d1c3a560306ae42a,False,windowWidthRatio,0.23,estimate,g13-east-24,窗洞约 30 像素，邻轴中心距约 130 像素。
+梧林朝东楼西南窄翼,jn-r2-building-osm-way-1217925593-p01-jn,jn-r2-road-d1c3a560306ae42a,False,wall,#B9A392,estimate,g13-east-24,"窄翼弧形窗额右侧浅色墙面，原帧左上为原点，像素框 (125, 346, 158, 391) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+梧林朝东楼西南窄翼,jn-r2-building-osm-way-1217925593-p01-jn,jn-r2-road-d1c3a560306ae42a,False,floors,2,visible,g13-east-24 g13-east-26,下层拱门，上层窗及小栏，栏板之上为敞亭。
+梧林朝东楼西南窄翼,jn-r2-building-osm-way-1217925593-p01-jn,jn-r2-road-d1c3a560306ae42a,False,roofType,parapet,visible,g13-east-26,临街二层顶部连续透空栏板，上方另有局部敞亭。
+梧林朝东楼西南窄翼,jn-r2-building-osm-way-1217925593-p01-jn,jn-r2-road-d1c3a560306ae42a,False,eave,projecting,visible,g13-east-24,敞亭顶板与临街二层屋面下沿都向外突出。
+梧林朝东楼西南窄翼,jn-r2-building-osm-way-1217925593-p01-jn,jn-r2-road-d1c3a560306ae42a,False,windowColumns,2,visible,g13-east-24 g13-east-26,窄翼二层两窗可辨，左窗弧额，右窗下有短栏。窄翼与主楼短边之比约 0.38，画面左缘剩余宽度不足一列。
+池店山姆会员商店,jn-r2-building-osm-way-1352092086-p01-jn,jn-r2-road-17adef58bf548598,False,wall,#C9CFD5,estimate,g13-sam-14,"短边右侧海报与菱标之间白色墙板，原帧左上为原点，像素框 (478, 399, 511, 451) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+池店山姆会员商店,jn-r2-building-osm-way-1352092086-p01-jn,jn-r2-road-17adef58bf548598,False,roofType,flat,visible,g13-sam-14,屋面平台分布方形机房与绿色区域，未见坡脊。
+池店山姆会员商店,jn-r2-building-osm-way-1352092086-p01-jn,jn-r2-road-17adef58bf548598,False,roof,#B3B4B9,estimate,g13-sam-14,"长边女儿墙内侧浅灰平台局部，不含绿化与机房，原帧左上为原点，像素框 (938, 298, 969, 308) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+池店山姆会员商店,jn-r2-building-osm-way-1352092086-p01-jn,jn-r2-road-17adef58bf548598,False,ground,wall,visible,g13-sam-14,短边底部为连续深色实墙，局部小门不作成排店铺。
+池店山姆会员商店,jn-r2-building-osm-way-1352092086-p01-jn,jn-r2-road-17adef58bf548598,False,material,metal,estimate,g13-sam-14,白色竖向起伏与反光重复出现，估为金属压型板，未验证具体材种。
+池店山姆会员商店,jn-r2-building-osm-way-1352092086-p01-jn,jn-r2-road-17adef58bf548598,False,trim,#5F6369,estimate,g13-sam-14,"白色竖板下方深灰基座，原帧左上为原点，像素框 (413, 469, 448, 490) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+梧林修养楼（枪楼）,jn-r2-building-osm-way-1355176874-p01-jn,jn-r2-road-d1c3a560306ae42a,False,floors,3,visible,g13-shop-108 g13-shop-212 g13-lantern-32,从地面至顶栏共三次尖饰窗额重复，中间两道外挑层板。
+梧林修养楼（枪楼）,jn-r2-building-osm-way-1355176874-p01-jn,jn-r2-road-d1c3a560306ae42a,False,windowColumns,1,visible,g13-shop-108 g13-shop-212,两可见面均每层各一个居中竖窗，不把外侧廊柱间空隙算作窗。
+梧林修养楼（枪楼）,jn-r2-building-osm-way-1355176874-p01-jn,jn-r2-road-d1c3a560306ae42a,False,windowCenters,[0.5],estimate,g13-shop-108,二层窗中心 x≈1027，内墙范围 x≈854–1200。
+梧林修养楼（枪楼）,jn-r2-building-osm-way-1355176874-p01-jn,jn-r2-road-d1c3a560306ae42a,False,windowWidthRatio,0.15,estimate,g13-shop-108,二层窗洞宽约 50 像素，除去两侧廊柱后的墙宽约 346 像素。
+梧林修养楼（枪楼）,jn-r2-building-osm-way-1355176874-p01-jn,jn-r2-road-d1c3a560306ae42a,False,roofType,parapet,visible,g13-lantern-32 g13-shop-212,方形平顶可见围栏及四角凸出压顶。
+梧林修养楼（枪楼）,jn-r2-building-osm-way-1355176874-p01-jn,jn-r2-road-d1c3a560306ae42a,False,eave,projecting,visible,g13-lantern-32 g13-shop-212,廊顶板外挑，圆角与顶檐条带外凸。
+梧林修养楼（枪楼）,jn-r2-building-osm-way-1355176874-p01-jn,jn-r2-road-d1c3a560306ae42a,False,wall,#7D584E,estimate,g13-lantern-32,"日间上层窗右侧赭色墙面，廊下阴影偏暗，原帧左上为原点，像素框 (728, 224, 752, 259) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+梧林修养楼（枪楼）,jn-r2-building-osm-way-1355176874-p01-jn,jn-r2-road-d1c3a560306ae42a,False,trim,#554C4E,estimate,g13-lantern-32,"三层下方灰色檐板阴影区，原帧左上为原点，像素框 (662, 317, 688, 329) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+晋江国际鞋纺城一期,base-lot:262,q5-c-14ef17913b76d1b6,True,wall,#EFC094,estimate,g13-area-28,"西面 A 区上方浅赭色墙板，原帧左上为原点，像素框 (696, 635, 786, 654) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+晋江国际鞋纺城一期,base-lot:262,q5-c-14ef17913b76d1b6,True,trim,#AB574B,estimate,g13-area-28,"A 区下部铁红色饰板，原帧左上为原点，像素框 (477, 677, 525, 710) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+晋江国际鞋纺城一期,base-lot:262,q5-c-14ef17913b76d1b6,True,glass,#747F89,estimate,g13-phase-139,"市场主入口左侧灰蓝方格连廊表皮，原帧左上为原点，像素框 (633, 491, 681, 562) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+晋江国际鞋纺城一期,base-lot:262,q5-c-14ef17913b76d1b6,True,roofType,flat,visible,g13-area-28 g13-textile-116,两次航拍可见低层商铺成排平顶及上方成组板面。
+晋江国际鞋纺城一期,base-lot:262,q5-c-14ef17913b76d1b6,True,roof,#96A1B8,estimate,g13-textile-116,"低层大厅顶部蓝灰板面，原帧左上为原点，像素框 (304, 354, 368, 362) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+晋江国际鞋纺城一期,base-lot:262,q5-c-14ef17913b76d1b6,True,eave,band,visible,g13-area-28 g13-phase-139,中部连廊上方有浅色连续水平压边。
+罗山 SM 国际广场,jn-r2-building-osm-way-129207259-p01-jn,jn-r2-road-ee542da1432c5a4a,False,wall,#F4F4EF,estimate,g13-early-74,"转角上方有浅斜缝的白色墙板，原帧左上为原点，像素框 (345, 76, 420, 168) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+罗山 SM 国际广场,jn-r2-building-osm-way-129207259-p01-jn,jn-r2-road-ee542da1432c5a4a,False,panes,9,visible,g13-early-172,左转角短横窗带 9 格，原图 y=427 可见竖梃 x≈385、401、417、433、448、463、477、491、505、517，右缘透视压缩。
+罗山 SM 国际广场,jn-r2-building-osm-way-129207259-p01-jn,jn-r2-road-ee542da1432c5a4a,False,windowRows,2,visible,g13-early-74,左缘转角窗带 y≈226–312，中部银白横梃 y≈269，上蓝下深两排，仅核窗带，不指建筑层数。
+罗山 SM 国际广场,jn-r2-building-osm-way-129207259-p01-jn,jn-r2-road-ee542da1432c5a4a,False,glass,#1E4461,estimate,g13-early-172,"转角短横窗带左起第二块蓝色玻璃，原帧左上为原点，像素框 (404, 422, 412, 434) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+罗山 SM 国际广场,jn-r2-building-osm-way-129207259-p01-jn,jn-r2-road-ee542da1432c5a4a,False,trim,#D0AB87,estimate,g13-early-74,"展板左边缘米黄色框板，原帧左上为原点，像素框 (542, 135, 558, 264) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+罗山 SM 国际广场,jn-r2-building-osm-way-129207259-p01-jn,jn-r2-road-ee542da1432c5a4a,False,eave,flat,visible,g13-early-74 g13-early-172,两可见墙面上沿平直，无显著挑出的瓦檐。
+罗山 SM 国际广场,jn-r2-building-osm-way-129207259-p01-jn,jn-r2-road-ee542da1432c5a4a,False,roofType,parapet,estimate,g13-early-172,转角白色围护高出右边竖广告框，上缘呈一级台阶，判为女儿墙。
+晋江足球训练中心西看台,jn-r2-building-osm-way-1155998828-p01-jn,jn-r2-road-f7fd94ac481f447d,False,eave,arc,visible,g13-pitch-67 g13-pitch-40,横跨看台的檐口中段隆起，南北两端下落。
+晋江足球训练中心西看台,jn-r2-building-osm-way-1155998828-p01-jn,jn-r2-road-f7fd94ac481f447d,False,ground,columns,visible,g13-pitch-67 g13-pitch-40,遮棚下有连续独立柱，座席坡面分段，非住宅开窗。
+晋江足球训练中心西看台,jn-r2-building-osm-way-1155998828-p01-jn,jn-r2-road-f7fd94ac481f447d,False,trim,#CAC1B9,estimate,g13-pitch-67,"拱形罩棚明亮上缘中央部位，原帧左上为原点，像素框 (559, 304, 605, 308) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+晋江足球训练中心东看台,osm-way-1155998829-p01-jn,jn-r2-road-f7fd94ac481f447d,True,wall,#CC8A65,estimate,g13-pitch-69,"东看台可见橙色水平百叶中段，原帧左上为原点，像素框 (945, 683, 993, 712) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+晋江足球训练中心东看台,osm-way-1155998829-p01-jn,jn-r2-road-f7fd94ac481f447d,True,trim,#F6F1F0,estimate,g13-pitch-69,"曲线外包围带上沿，原帧左上为原点，像素框 (903, 572, 933, 585) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+晋江足球训练中心东看台,osm-way-1155998829-p01-jn,jn-r2-road-f7fd94ac481f447d,True,roof,#D8D0D1,estimate,g13-pitch-69,"浅灰色密肋罩棚中部，原帧左上为原点，像素框 (757, 502, 812, 527) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+晋江足球训练中心东看台,osm-way-1155998829-p01-jn,jn-r2-road-f7fd94ac481f447d,True,eave,arc,visible,g13-pitch-69,靠外檐线沿东侧弧形轮廓转弯。
+晋江足球训练中心东看台,osm-way-1155998829-p01-jn,jn-r2-road-f7fd94ac481f447d,True,roofType,metal,estimate,g13-pitch-69,棚面呈通长细密条肋与灰白反光，估为金属板罩棚。
+晋江足球训练中心南端露天看台,base-lot:380,jn-r2-road-f7fd94ac481f447d,True,eave,none,visible,g13-pitch-76,座席直接露天，顶部无外挑檐。
+晋江足球训练中心南端露天看台,base-lot:380,jn-r2-road-f7fd94ac481f447d,True,wall,#4E4F4F,estimate,g13-pitch-76,"大屏右侧背墙，原帧左上为原点，像素框 (558, 370, 596, 389) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+晋江足球训练中心南端露天看台,base-lot:380,jn-r2-road-f7fd94ac481f447d,True,trim,#424B50,estimate,g13-pitch-76,"显示屏左侧灰色立柱，原帧左上为原点，像素框 (217, 263, 240, 295) 取 RGB 分通道中位数，受曝光与白平衡影响。"

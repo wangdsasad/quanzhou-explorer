@@ -1,0 +1,89 @@
+[
+ {
+  "id": "network:rw11-681",
+  "length": 80.79999999999639,
+  "usedBy": [
+   "q5-c-00dafa4c3653ff9e",
+   "q5-c-1124d3c6af55f232",
+   "q5-c-1604002e16f1e1bc",
+   "q5-c-1880c4ad1a196836",
+   "q5-c-28d2a531b509cc5b",
+   "q5-c-3adea70c58fcf8dc",
+   "q5-c-42f0a36438f6a61d",
+   "q5-c-70c950377d77083e",
+   "q5-c-71b9e26c72f7e35a",
+   "q5-c-721b52d25f3edb9d",
+   "q5-c-87125d1da25b5701",
+   "q5-c-8c68fd8588021322",
+   "q5-c-8c6a198f94333fdd",
+   "q5-c-a3965eda3769be10",
+   "q5-c-ba79305cf3d2bb45",
+   "q5-c-ca83b61230f02d09",
+   "q5-c-cd786a1e0eee5ca7",
+   "q5-c-d84f0831380e8c5c",
+   "q5-c-db4876fe94751a8b",
+   "q5-c-dc5b766459e76d9a",
+   "q5-c-dc699d9c44be3431",
+   "q5-c-e6148189c6bf01c5"
+  ]
+ },
+ {
+  "id": "network:rw11-611",
+  "length": 122.89999999999712,
+  "usedBy": [
+   "q5-c-045241897a99a442",
+   "q5-c-27bed8b64f59d3ea",
+   "q5-c-3a35828e059ccdd7",
+   "q5-c-4755f146f5dd1e00",
+   "q5-c-67aba90d1256b069",
+   "q5-c-89744a6697ea2602",
+   "q5-c-93621d9ce99efe82",
+   "q5-c-f40942b48bedb0a6"
+  ]
+ },
+ {
+  "id": "network:rw11-579",
+  "length": 85.99999999999959,
+  "usedBy": [
+   "q5-c-2aa9742b8717c5bc",
+   "q5-c-61324f3a87810b31"
+  ]
+ },
+ {
+  "id": "network:rw11-378",
+  "length": 60.00000000000105,
+  "usedBy": [
+   "jn-r2-road-367e8b3c95690c24",
+   "jn-r2-road-9b2d9f0404a4ddea"
+  ]
+ },
+ {
+  "id": "network:rw11-666",
+  "length": 82.19999999999966,
+  "usedBy": [
+   "q5-c-ac389caf1ec6c598",
+   "q5-c-cdf8211d51c9402e"
+  ]
+ },
+ {
+  "id": "network:rw11-262",
+  "length": 69.89999999999893,
+  "usedBy": [
+   "q5-c-c913f8b3f17df7c5"
+  ]
+ },
+ {
+  "id": "network:rw11-263",
+  "length": 74.0000000000017,
+  "usedBy": [
+   "q5-c-e5ac9eb55c918b1b"
+  ]
+ },
+ {
+  "id": "network:rw11-662",
+  "length": 70.30000000000032,
+  "usedBy": [
+   "q5-c-a364929bd5fb2a27"
+  ]
+ }
+]

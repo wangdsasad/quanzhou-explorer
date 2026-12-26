@@ -1,0 +1,135 @@
+#soupShop[data-station=result] .shop-back{height:87%;background-position:center 65%;filter:brightness(.91) blur(1.4px)}
+#soupShop[data-station=result] .soup-world{--deck:71%}
+#soupShop[data-station=result] #guestPortrait{height:81%;top:1.2%;left:30%}
+#soupShop[data-present=taste] #guestPortrait{animation:welcome .32s ease-out}
+@keyframes welcome{from{opacity:.62;transform:translateX(-50%) translateY(.7em)}}
+#response{left:41%;max-width:19.5%;top:28%;font-size:1.15em;padding:.55em .83em;z-index:2;border-color:#fff9eb;animation:comeIn .25s ease-out}
+#response:before{content:'';position:absolute;bottom:22%;right:100%;border:.55em solid transparent;border-right-color:#f6f4e8}
+.result-place{inset:0;pointer-events:none}
+#soupShop[data-present=taste] :is(#bill,#paid){display:none}
+#soupShop[data-present=taste] #confirmOrder{opacity:.76;pointer-events:none}
+#soupShop[data-present=taste] .serving-tray{animation:push-tray .58s cubic-bezier(.18,.86,.31,1) both}
+#soupShop[data-present=taste] #servedFood{animation:plate-food .42s .09s cubic-bezier(.22,.65,.31,1) both}
+#soupShop[data-present=taste] #soupBowl{animation:place-bowl .56s cubic-bezier(.25,.8,.35,1) both}
+@keyframes push-tray{from{translate:0 26vh;scale:1.16}78%{translate:0 -1vh;scale:.99}to{translate:0 0;scale:1}}
+@keyframes plate-food{from{opacity:0;translate:12vw -12vh;rotate:14deg}to{opacity:1;translate:0 0;rotate:0deg}}
+@keyframes place-bowl{from{translate:18vw 12vh;rotate:5deg;scale:1.07}55%{translate:2vw -3vh;rotate:-3deg}to{translate:0 0;rotate:0deg;scale:1}}
+@media(min-aspect-ratio:11/10){
+ #soupShop[data-present=taste] #guestPortrait{animation:guest-close-up 1.58s both;transform-origin:50% 26%}
+ #soupShop[data-present=taste] .result-place,#soupShop[data-present=taste] #soupBowl{animation-name:push-order;animation-duration:1.58s;animation-fill-mode:both}
+ #soupShop[data-present=taste] #soupBowl{animation-name:bowl-close-up}
+ @keyframes guest-close-up{
+  0%{translate:24vw 0;scale:.92}
+  26%,75%{translate:20vw 0;scale:1}
+  to{translate:0 0;scale:1}
+ }
+ @keyframes push-order{0%,75%{translate:20vw 0}to{translate:0 0}}
+ @keyframes bowl-close-up{
+  from{translate:46vw 12vh;rotate:6deg;scale:.82}
+  22%{translate:21vw -2vh;rotate:-3deg;scale:1.025}
+  34%,75%{translate:20vw 0;rotate:0deg;scale:1}
+  to{translate:0 0;rotate:0deg;scale:1}
+ }
+}
+.serving-tray{position:absolute;inset:70% 47% 9% 8%;box-shadow:inset 0 0 0 .42em #d4a476,inset 0 0 .4em .69em #6035168c,0 .65em #704628,0 .9em 1em #2c150e66;border-radius:1.35em}
+#soupShop[data-station=result] #soupBowl{width:min(23vw,42vh);top:74%;left:23%;transform:translate(-50%,-50%) scale(var(--portion))}
+#servedFood{position:absolute;inset:13% 6% 12% 57%;background:linear-gradient(168deg,#cab79a,#fffbf1,#efe1c9 84%);transform:rotate(-8deg);box-shadow:inset 0 0 .25em .22em #fff6df,0 .4em #bb9778,0 .59em .45em #44240e73;border-radius:14% 14% 20% 20%}
+#servedFood .food-cutout{inset:-24% 3% 2%;width:94%;height:122%;transform:rotate(6deg)}
+#bill{position:absolute;right:var(--pad);top:12.5%;height:70.7%;width:35.5%;display:flex;flex-direction:column;padding:1.15em 1.35em;animation:comeIn .23s ease-out;font-size:clamp(13px,min(1.43vw,2.54vh),28px)}
+@keyframes comeIn{from{opacity:.12;translate:0 .5em}}
+.bill-heading{display:flex;align-items:center;padding-bottom:.75em;gap:.72em;border-bottom:1px solid #1d443e66}
+.bill-heading h2{font:700 1.55em/1.2 KaiTi,serif;letter-spacing:.03em;margin-right:auto}
+.bill-heading>b{font-size:1.08em}
+.bill-grade{display:flex;justify-content:center;align-items:center;font-size:3.4em;line-height:1.45;font-weight:800;gap:.15em}
+.bill-grade small{font-size:.51em;margin-top:.39em}
+.bill-grade .seal{font:700 .37em/1.1 Arial;width:1.42em;height:1.42em;transform:rotate(10deg);align-self:flex-start;margin-top:.72em}
+.bill-points{flex:auto;display:grid;grid-template-rows:repeat(4,1fr);padding-bottom:.6em;margin-bottom:.5em;border-bottom:1px solid #36575280}
+.bill-points>div,.bill-cost,.receipt-total{display:flex;align-items:center}
+.bill-points span{width:6em}
+.bill-points b{text-align:right;width:3.9em}
+.bill-points i{background:#c1c7b7;border-radius:1em;height:.66em;flex:1;overflow:hidden}
+.bill-points i i{display:block;background:linear-gradient(90deg,#145448,#15705a);animation:fillPoints .48s ease-out;transform-origin:left}
+@keyframes fillPoints{from{transform:scaleX(0)}}
+.bill-cost{justify-content:space-between;line-height:1.84}
+.receipt-total{margin-top:.8em;padding:.48em .78em;color:var(--paper);background:#143c35;border-radius:.62em;font-size:1.04em;gap:.68em}
+.receipt-total span{display:flex}
+.receipt-total svg{width:1.77em;height:1.77em}
+.receipt-total strong{margin-left:auto;font-size:1.9em;color:#ffdc86}
+@media(min-aspect-ratio:11/10) and (max-aspect-ratio:3/2){
+ #orderSlip{width:25.5%}
+ #bill{width:38%}
+ .activity-toolbar{max-height:54px}
+ .soup-pans{transform:none}
+}
+@media(min-aspect-ratio:2/1), (max-height:620px) and (orientation:landscape){
+ #orderSlip{padding:.45em .75em .54em;line-height:1.25;width:24%;font-size:clamp(10px,min(1.36vw,2.5vh),19px)}
+ .ticket-top{flex-direction:row;justify-content:space-between;align-items:center;padding-bottom:.32em}
+ .ticket-top strong{font-size:1.12em}
+ .ticket-detail,.ticket-fry{margin-top:.28em}
+ #ticketItems,.ticket-fry{margin-top:.25em;padding-top:.2em;gap:.12em .62em}
+ .ticket-detail b{margin-bottom:.12em}
+ .soup-world{--end:90.7%}
+ .sizes{height:17%;padding:2px}
+ .sizes button{padding-inline:2px}
+ .portion{padding-bottom:1%}
+ #bill{font-size:clamp(10px,min(1.62vw,2.7vh),22px);padding:.8em 1.1em;top:11%;height:75%}
+ .bill-heading{padding-bottom:.42em}
+ .bill-grade{font-size:2.7em}
+ .bill-cost{line-height:1.57}
+ .receipt-total{margin-top:.5em;padding:.36em .68em}
+}
+@media(min-aspect-ratio:11/10) and (max-height:420px){
+ #orderSlip{width:32%;line-height:1.17;padding:.35em .62em}
+ #orderSlip .ticket-top{padding-bottom:.22em}
+ #orderSlip .ticket-top strong{font-size:1.06em}
+ #orderSlip .ticket-detail>div{display:flex;flex-wrap:wrap;column-gap:.74em}
+ .ticket-detail svg,.ticket-fry svg{display:none}
+ #ticketItems{width:100%;gap:.14em .54em}
+ #ticketItems span{white-space:nowrap}
+ .ticket-fry{padding-top:.32em}
+}
+@media(max-aspect-ratio:11/10){
+ .soup-world{--deck:39.5%;--rail:36.5%;--end:92%}
+ .shop-back{height:51%;background-position:40% center}
+ #guestPortrait{height:24.5%;top:17.2%;left:23%}
+ .glass-guard{height:6%}
+ #orderSlip{font-size:clamp(10px,min(3vw,1.66vh),19px);top:12.3%;width:51.4%;padding:.62em .66em;line-height:1.31}
+ .ticket-top{flex-direction:row;align-items:center;justify-content:space-between;padding-bottom:.44em}
+ .ticket-top strong{font-size:1.07em}
+ .ticket-detail,.ticket-fry{gap:.46em;margin-top:.36em}
+ .ticket-detail svg,.ticket-fry svg{width:1.4em;height:1.4em}
+ #ticketItems{gap:.27em .56em}
+ .ticket-fry{padding-top:.44em}
+ .soup-pans{inset:0 0 28% 0;transform:none;box-shadow:0 0 0 2px #777}
+ .food-pan b{font-size:clamp(9px,2.6vw,16px);padding:.14em .22em;bottom:3.5%}
+ .portion{inset:74% 0 0 0;align-items:flex-end;justify-content:center;padding:0 6% 0 0;gap:.44em}
+ .sizes{width:56%;height:42%;padding:.2em}
+ #portionCount{width:56%;text-align:center;font-size:.9em}
+ #soupBowl{top:84%;left:19.8%;width:min(34vw,18.2vh)}
+ #editTools button{padding:0 .51em}
+ #editTools svg{display:none}
+ .soup-pans button[aria-pressed=true]:before{font-size:.82em}
+ #shopToast{bottom:9.2%;width:max-content}
+ #soupShop[data-station=result] .soup-world{--deck:41%}
+ #soupShop[data-station=result] .activity-menu{display:flex}
+ #soupShop[data-station=result] #guestPortrait{left:28%;top:12%;height:31%}
+ #soupShop[data-station=result] .shop-back{height:56%}
+ #soupShop[data-station=result] #soupBowl{top:43%;left:34%;width:min(38vw,19vh)}
+ #response{top:21%;left:54%;max-width:42%;font-size:1.08em}
+ .serving-tray{inset:41% 12% 48% 12%}
+ #bill{top:54%;width:94%;right:3%;height:37%;font-size:clamp(10px,min(3.5vw,1.7vh),21px);padding:.87em 1.2em}
+ .bill-heading{padding-bottom:.4em}
+ .bill-heading h2{font-size:1.31em}
+ .bill-grade{position:absolute;top:25%;left:3%;width:34%;font-size:2.52em}
+ .bill-grade .seal{position:absolute;top:84%;margin-top:0}
+ .bill-points{margin-left:38%;padding-bottom:.26em;margin-bottom:.4em}
+ .bill-points span{width:5.4em}
+ .bill-points b{width:3.55em}
+ .bill-cost{line-height:1.45}
+ .receipt-total{margin-top:.4em;padding:.24em .67em}
+ .receipt-total strong{font-size:1.45em}
+ #paid{padding:0 .72em}
+}
+@media(prefers-reduced-motion:reduce){
+ .activity-shell *{animation:none!important;transition:none!important}
+}

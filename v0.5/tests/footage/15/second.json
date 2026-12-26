@@ -1,0 +1,121 @@
+[
+  {
+    "id": "fz-r2-b-5bb4fc799b905a62",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 497.1 米，西南侧，中心距东辅路口 280.7 米。浔丰路以东的第一处八折点轮廓。通源街去程的右侧树冠连续，返程信号口左侧被车内立杆和路树分割。街角移动营业点与东边手机店都不足以定位这栋的正面。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/original32-336.jpg、tests/footage/15/return32-64.jpg、tests/footage/15/original324-150.5.jpg。second-geometry.json 序号 01"
+  },
+  {
+    "id": "fz-r2-b-1a7d92a1772284aa",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 526.3 米，西南侧，中心距东辅路口 251.6 米。与东南相邻的 03 都是相近宽深、同朝向的折面楼。通源街路口只露近处檐面，从东辅路口望来又与 03、04 前后重叠，未得到区分两栋的开间或分缝。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/original32-338.jpg、tests/footage/15/return32-64.jpg、tests/footage/15/k308-49.5.jpg。second-geometry.json 序号 02"
+  },
+  {
+    "id": "fz-r2-b-80dc8224580d0786",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 551.1 米，西南侧，中心距东辅路口 227.0 米。处在西南排中间，西北是 02、东南是 04。东辅路右侧只露绿带和街口路缘，另一方向通源街交叉口近侧的彩色门楣在大路边，未见 03 与 04 的交接线。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/original32-340.jpg、tests/footage/15/return32-66.jpg、tests/footage/15/k308-49.7.jpg。second-geometry.json 序号 03"
+  },
+  {
+    "id": "fz-r2-b-51bea898a5f69e36",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 573.3 米，西南侧，中心距东辅路口 204.9 米。西南排末端的六折点轮廓。其前方到东辅路之间还隔西辅路和高速。两个东辅路镜头右侧见行道树、护栏及灯杆，无法识别这栋的退角或朝路窗列。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/original32-340.jpg、tests/footage/15/k308-49.9.jpg、tests/footage/15/turn308-40.75.jpg。second-geometry.json 序号 04"
+  },
+  {
+    "id": "fz-r2-b-f1cd548f205f78ea",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 545.8 米，东北侧，中心距东辅路口 231.9 米。与 01–04 隔路相对的约 96 米长条轮廓。东辅路口至中心的平面连线未穿其他楼，但视线在公交右侧，右框和绿带遮住横街纵深。通源街信号口也未见连续长边和两端，不能套用近侧整排商号。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/original32-338.jpg、tests/footage/15/return32-64.jpg、tests/footage/15/turn308-41.25.jpg。second-geometry.json 序号 05"
+  },
+  {
+    "id": "fz-r2-b-58ec86f86b6af3f6",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 956.4 米，东北侧，中心距东辅路口 185.3 米。后段西北第一处小轮廓，紧邻同朝向的 08。沿东辅路看去，先有 9033、9034 两处底图轮廓，左边只见近处树下的招牌，找不到两栋的分界或独立屋顶。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/k308-49.2.jpg、tests/footage/15/k308-49.7.jpg、tests/footage/15/turn308-40.75.jpg。second-geometry.json 序号 06"
+  },
+  {
+    "id": "fz-r2-b-7669d15b52dc4416",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 995.1 米，东北侧，中心距东辅路口 220.0 米。后段最靠街的目标，东辅路口至中心的俯视连线无其他楼体相交。实际公交沿东辅路直行，左端只露交叉口近侧，未向左转入浔江路，缺少这处独立前排楼与巷口的同框关系。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/k308-49.7.jpg、tests/footage/15/turn308-40.75.jpg、tests/footage/15/turn308-41.25.jpg。second-geometry.json 序号 07"
+  },
+  {
+    "id": "fz-r2-b-565eb16e59d32916",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 970.2 米，东北侧，中心距东辅路口 198.8 米。06 东南约 14 米，二者短边宽度近似。东辅路口斜看先过 06 再到本楼，正片未显示可区分的前后墙界，近侧店面无关联门牌。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/k308-49.5.jpg、tests/footage/15/k308-49.9.jpg、tests/footage/15/turn308-41.25.jpg。second-geometry.json 序号 08"
+  },
+  {
+    "id": "fz-r2-b-1728c461d8a3f167",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 1033.9 米，东北侧，中心距东辅路口 260.4 米。处于 07 后方、10 西北侧，与 11 的沿路投影只差约半米。路口左缘的招牌和树冠无法判断前后两排，未见 09 转角和相邻间隙。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/k308-49.2.jpg、tests/footage/15/k308-49.7.jpg、tests/footage/15/turn308-40.75.jpg。second-geometry.json 序号 09"
+  },
+  {
+    "id": "fz-r2-b-f4c613965d327e74",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 1049.2 米，东北侧，中心距东辅路口 275.4 米。同一排 09 的东南邻楼，路口至中心斜线前有 07 和 09。过灯后左侧高层被行道树遮住底部，没有单独显露 10 的屋面或窗带。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/k308-49.5.jpg、tests/footage/15/turn308-41.25.jpg、tests/footage/15/turn308-42.jpg。second-geometry.json 序号 10"
+  },
+  {
+    "id": "fz-r2-b-fcb58d1c7e798308",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 1034.3 米，东北侧，中心距东辅路口 263.9 米。与 09 在近乎相同的沿路位置，向东北后退约 15 米。从东辅路口看与 06、08 叠合，近处红色商号无法跨两排定位到本楼。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/k308-49.7.jpg、tests/footage/15/k308-50.jpg、tests/footage/15/turn308-40.75.jpg。second-geometry.json 序号 11"
+  },
+  {
+    "id": "fz-r2-b-2f45f41d0d5321bd",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 1050.1 米，东北侧，中心距东辅路口 279.1 米。沿线介于 11 和 13，中排矩形与前排 10 的投影相近。东辅路角度前有 08 和 11，白色车辆及树列后未分出本楼左右边界。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/k308-49.5.jpg、tests/footage/15/turn308-40.75.jpg、tests/footage/15/turn308-41.25.jpg。second-geometry.json 序号 12"
+  },
+  {
+    "id": "fz-r2-b-8aac7150d28380b5",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 1064.8 米，东北侧，中心距东辅路口 293.6 米。中排的东南一处，11、12 与之方向相近，且与更深的 15 沿路投影近乎相同。驶过路口后只能见到主路两侧，没看到可拆分三栋的连续街面。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/k308-49.9.jpg、tests/footage/15/turn308-41.25.jpg、tests/footage/15/turn308-42.75.jpg。second-geometry.json 序号 13"
+  },
+  {
+    "id": "fz-r2-b-95d31d5c9e2ce97d",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 1047.0 米，东北侧，中心距东辅路口 280.2 米。最深一排的西北端，离浔江路的垂距约 61 米。通源街返程在更北处转向，东辅路视角又经过 06 和 08，缺与 15 相接的独有转角。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/k308-49.3.jpg、tests/footage/15/turn308-40.75.jpg、tests/footage/15/return32-58.jpg。second-geometry.json 序号 14"
+  },
+  {
+    "id": "fz-r2-b-43311985125b98e1",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 1064.6 米，东北侧，中心距东辅路口 297.0 米。与 13 几乎同一沿路断面，位于 13 后方约 15 米。斜向投影叠有 11、14，正片没有俯拍或巷内镜头区分外排与内排。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/k308-49.6.jpg、tests/footage/15/turn308-41.25.jpg、tests/footage/15/return32-58.jpg。second-geometry.json 序号 15"
+  },
+  {
+    "id": "fz-r2-b-2fa91f4efe99a5ab",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 1079.4 米，东北侧，中心距东辅路口 310.8 米。位于 15 东南、17 西北。路口斜向连线跨过 11、12、15 等多个轮廓，车窗左侧仅能认出主路高层，不能将高层的窗列贴至内排小楼。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/k308-49.7.jpg、tests/footage/15/turn308-41.25.jpg、tests/footage/15/turn308-42.jpg。second-geometry.json 序号 16"
+  },
+  {
+    "id": "fz-r2-b-69a04c4833c66938",
+    "street": "fz-r2-1ca947f24b05c7",
+    "verdict": "缺证",
+    "reason": "从北迎宾大道起沿线 1099.7 米，东北侧，中心距东辅路口 329.7 米。最远端矩形，至东辅路口已经超过 320 米。左侧的横街尚未展开镜头就已通过，斜线又跨中排三处轮廓，无证据定位末栋与其后方巷道。",
+    "source": "BV1DP4y1t7tY 148–153.5 秒、BV1Ea411Y7Uv 328.4–340 秒。tests/footage/15/k308-49.9.jpg、tests/footage/15/turn308-41.25.jpg、tests/footage/15/turn308-42.75.jpg。second-geometry.json 序号 17"
+  }
+]

@@ -1,0 +1,35 @@
+{
+ "links": {
+  "building": {
+   "count": 37087,
+   "painted": 36888,
+   "meters": 125075.296,
+   "rejected": [],
+   "excluded": 0
+  },
+  "router": {
+   "count": 338,
+   "painted": 294,
+   "meters": 59324.881,
+   "rejected": [],
+   "excluded": 0
+  },
+  "street": {
+   "count": 21,
+   "painted": 6,
+   "meters": 578.013,
+   "rejected": [],
+   "excluded": 0
+  },
+  "originalFaults": 1193,
+  "originalStillBlocked": 163,
+  "runtimeBlocked": 0,
+  "pieces": 51261,
+  "mapGaps": 0,
+  "legacyLinks": 554,
+  "newLinks": 36533,
+  "unverified": 0
+ },
+ "interrupted": [],
+ "unverified": []
+}

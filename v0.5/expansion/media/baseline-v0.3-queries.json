@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "purpose": "Read-only discovery prompts. Search results are leads until a timecoded frame has been inspected.",
+  "verified_runs": [
+    {
+      "platform": "bilibili",
+      "query": "泉州 丰泽 东海 浔埔 实拍",
+      "backend": "bili-cli",
+      "result_count": 8,
+      "status": "ok"
+    },
+    {
+      "platform": "bilibili",
+      "query": "晋江 陈埭 鞋都 实拍 街景",
+      "backend": "bili-cli",
+      "result_count": 8,
+      "status": "ok"
+    },
+    {
+      "platform": "bilibili",
+      "query": "泉州 鲤城 中山路 骑楼 实拍 行走",
+      "backend": "bili-cli",
+      "result_count": 8,
+      "status": "ok"
+    },
+    {
+      "platform": "bilibili",
+      "query": "晋江 青阳 五店市 街区 实拍",
+      "backend": "bili-cli",
+      "result_count": 8,
+      "status": "ok"
+    },
+    {
+      "platform": "xiaohongshu",
+      "query": "晋江 五店市 街区 实拍 视频",
+      "backend": "public-web",
+      "result_count": 8,
+      "status": "ok_unrelated_results"
+    },
+    {
+      "platform": "xiaohongshu",
+      "query": "site:xiaohongshu.com/explore 晋江 五店市 视频 2024",
+      "backend": "public-web",
+      "result_count": 3,
+      "status": "ok_unrelated_results"
+    },
+    {
+      "platform": "web",
+      "query": "site:tv.cctv.com 泉州 丰泽 蟳埔 浔埔村 视频",
+      "backend": "exa",
+      "result_count": 6,
+      "status": "ok"
+    },
+    {
+      "platform": "web",
+      "query": "site:tv.cctv.com 晋江 五店市 安海 泉州 视频 实拍",
+      "backend": "exa",
+      "result_count": 5,
+      "status": "ok"
+    }
+  ],
+  "next_queries": {
+    "fz": [
+      "泉州 丰泽 清源山 北峰 街景 实拍",
+      "泉州 丰泽 城东 华大 街道 骑行",
+      "泉州 丰泽 东海 临海 滨江 街景",
+      "泉州 丰泽 浔埔村 蚝壳厝 街巷"
+    ],
+    "lc": [
+      "泉州 鲤城 西街 骑楼 走路实拍",
+      "泉州 鲤城 天后宫 德济门 周边 街景",
+      "泉州 鲤城 江南 浮桥 笋江 街景"
+    ],
+    "jn": [
+      "晋江 青阳 五店市 街巷 步行",
+      "晋江 陈埭 鞋都 工业街区 实拍",
+      "晋江 池店 城市干道 街景"
+    ],
+    "js": [
+      "晋江 安海 安平桥 镇区 街景",
+      "晋江 磁灶 内坑 村镇街景",
+      "晋江 深沪 金井 海边 渔港 街景",
+      "晋江 东石 永和 英林 龙湖 街景"
+    ]
+  }
+}

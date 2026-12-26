@@ -1,0 +1,59 @@
+{
+ "reference": {
+  "id": "n10826939320",
+  "p": [
+   604.79,
+   24713.66
+  ],
+  "name": "福林村",
+  "place": "village"
+ },
+ "referenceScope": "村节点，不是楼址",
+ "nearbySceneRings": [
+  {
+   "id": "js-r2-e-5aa03c6f391de373",
+   "street": "js-r2-a5f6bbe3e5e185",
+   "basis": "inferred",
+   "footprintId": null,
+   "toVillageNode": 252.05
+  },
+  {
+   "id": "js-r2-i-352856fe9b3e26da",
+   "street": "js-r2-151c26ceffd407",
+   "basis": "inferred",
+   "footprintId": null,
+   "toVillageNode": 486.37
+  },
+  {
+   "id": "js-r2-i-4f7568c7bf903dfb",
+   "street": "js-r2-151c26ceffd407",
+   "basis": "inferred",
+   "footprintId": null,
+   "toVillageNode": 479.17
+  },
+  {
+   "id": "js-r2-i-8bfb508898639d24",
+   "street": "js-r2-151c26ceffd407",
+   "basis": "inferred",
+   "footprintId": null,
+   "toVillageNode": 477.06
+  },
+  {
+   "id": "js-r2-i-b7187989392557fc",
+   "street": "js-r2-151c26ceffd407",
+   "basis": "inferred",
+   "footprintId": null,
+   "toVillageNode": 490.72
+  }
+ ],
+ "candidateId": "js-r2-e-5aa03c6f391de373",
+ "candidateToNode": 258.56,
+ "candidateToWay": {
+  "622475500": 174.22,
+  "1431073728": 21.5
+ },
+ "nearestBuildingWayToVillageNode": {
+  "id": 1290343523,
+  "distance": 1371.01
+ }
+}

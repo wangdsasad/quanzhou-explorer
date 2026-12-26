@@ -1,0 +1,70 @@
+[
+  {
+    "file": "../网上泉州.html",
+    "sha256": "ACD8E5D776B3AFECDB6BE64A338BBE02642071A49C1A03311D316880792D90E8"
+  },
+  {
+    "file": "../网上泉州·三地漫游.html",
+    "sha256": "6F5AE758676EF12715DB8209209EBA812E59FAE18C35C46296277559FE0432AA"
+  },
+  {
+    "file": "src/roadRouterLinks.json",
+    "sha256": "BA60AB0F1D68995E766D200A6A83CB7B129D23BB5AC83C51C69C035C08226BA9"
+  },
+  {
+    "file": "src/sceneLinksData.json",
+    "sha256": "C5E5CE199007A763D67078F19E9A90D840EE90569F10E8C5F7B03BA45190CF7A"
+  },
+  {
+    "file": "src/sceneLinks.ts",
+    "sha256": "9238A46B3581A079568BCD8289EA3C403FC7861561FD09D9546AEA335408E13D"
+  },
+  {
+    "file": "src/roadRouter.ts",
+    "sha256": "88B948D05979E0B673B715E5D7725F9501A4A074CB9D7F3C8409821DF04E0A49"
+  },
+  {
+    "file": "src/roadRouterData.ts",
+    "sha256": "FEC2C5E038CBAC8B0F245D76BA0CB1A207513A223F2C593947EEA867A9C09AD1"
+  },
+  {
+    "file": "src/roadRouterGraph.ts",
+    "sha256": "4A07EC446A7FCD49FF2B5AEC97EDEB168BB5E3601977AEBA7AD143E1AF5D390F"
+  },
+  {
+    "file": "expansion/world/buildingLinks.json",
+    "sha256": "B3CC61E6D1B6820CCE96E5F25EA2E18150FAC7F56D3F83202BB34EBA067D3D80"
+  },
+  {
+    "file": "expansion/world/sceneGeometry.json",
+    "sha256": "58010EE59EA7130B8AB2CE7E0BE68168CB388851F67EC92851ED27D9FBD2A704"
+  },
+  {
+    "file": "expansion/world/entranceFootprints.json",
+    "sha256": "B806B614E25F7AC25BB00D676B92355D783988B359D87FCF2198AD03BEE15F77"
+  },
+  {
+    "file": "expansion/world/surfaceWater.json",
+    "sha256": "87A4A048901B8D3969FAB27A4CABBF1094FDCFBB054A81C7588F70556B513036"
+  },
+  {
+    "file": "expansion/world/waterCrossings.json",
+    "sha256": "F2C07F03670DC2B7BAF4D6610AC7B1F922FA7AECEFB1F173582374794D4CED6E"
+  },
+  {
+    "file": "expansion/world/waterCuts.json",
+    "sha256": "4295DA196E1D15A49ADD1FA373BA31F630FEF5E750A4F8F52C2ABBF41B07011C"
+  },
+  {
+    "file": "expansion/world/cornerDetours.json",
+    "sha256": "227F719D11BFB1C3775D34D687D73C5B931A49009ACB6AFF014D21D46106A2D4"
+  },
+  {
+    "file": "expansion/world/siteDetours.json",
+    "sha256": "6E07D0B9FAC83C5AA2C9CC97BF68FFD2AB08DE1BD16D13520BAFC7584DF7AAAC"
+  },
+  {
+    "file": "expansion/world/waterDetours.json",
+    "sha256": "13CAFA8BEBF0CA23E3C3F8C5E4F9A8032B355F941C976F2D0FDC51556E329DB0"
+  }
+]

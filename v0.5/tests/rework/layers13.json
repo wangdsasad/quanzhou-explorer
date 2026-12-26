@@ -1,0 +1,28 @@
+[
+ {
+  "id": "network:rw13-3ee2d4110fca434e",
+  "points": [
+   [
+    -372.8,
+    -1660.3
+   ],
+   [
+    -375.83446306031857,
+    -1669.943610389649
+   ]
+  ],
+  "width": 1.8,
+  "streetIds": [
+   "q5-c-3ee2d4110fca434e",
+   "q5-c-eda9c15d47339ac3"
+  ],
+  "source": "清源街道 · 连接 OSM 步道与对岸步道的游戏推估步桥，实际桥型与通行权待核。",
+  "separated": true,
+  "structureId": "network:rw13-3ee2d4110fca434e",
+  "kind": "footbridge",
+  "start": 0,
+  "end": 10.10975704019556,
+  "rise": 0.48,
+  "ramp": 3.2
+ }
+]

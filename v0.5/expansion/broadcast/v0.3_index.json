@@ -1,0 +1,271 @@
+[
+  {
+    "group": "js",
+    "placeId": "js-anhai-anping-bridge",
+    "town": "安海镇",
+    "url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXDm8KCwpzDiMOdwoLDjHFw.html",
+    "title": "〖走读泉州·安海〗千年古韵 盛世安海",
+    "kind": "frame",
+    "time": "00:00:01",
+    "note": "实看正片快照。无人机高斜俯视，镜头大致沿安平桥纵向望向远岸，窄直桥面处于画面中央，水面分列两侧，桥头有低矮树冠和城市天际线。画面不能确定罗盘方位。",
+    "params": {
+      "camera": "沿桥轴线的高斜俯视，绝对朝向未知",
+      "deck_width_m_est": [
+        3,
+        5
+      ],
+      "confidence": "low",
+      "visible": "浅灰石质窄桥面，远处可见重复跨孔或支承节奏，端部接绿化岸线",
+      "model_use": "用作长直石桥与水面、桥头树带的相对关系参考；不按单帧透视推断现状跨数"
+    }
+  },
+  {
+    "group": "js",
+    "placeId": "js-anhai-anping-bridge",
+    "town": "安海镇",
+    "url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXDm8KCwpzDiMOdwoLDjHFw.html",
+    "title": "〖走读泉州·安海〗千年古韵 盛世安海",
+    "kind": "frame",
+    "time": "00:01:00",
+    "note": "实看正片快照。采访者站在近岸一侧，镜头侧向拍桥，身后可见水面、叠砌石墩和低矮横栏；画面不是桥面纵向机位。",
+    "params": {
+      "camera": "近岸机位侧向取景，罗盘方位未知",
+      "piers": "叠砌石墩沿桥向重复出现",
+      "rail": "低矮横栏，栏高和分段尺寸未估",
+      "model_use": "桥侧石墩和低横栏的相对关系，不从人物侧视透视反推精确尺寸"
+    }
+  },
+  {
+    "group": "js",
+    "placeId": "js-anhai-anping-bridge",
+    "town": "安海镇",
+    "url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXDm8KCwpzDiMOdwoLDjHFw.html",
+    "title": "〖走读泉州·安海〗千年古韵 盛世安海",
+    "kind": "frame",
+    "time": "00:01:15",
+    "note": "实看正片快照。沿桥轴线拍摄的广角全景，可见长条纵向石板、错缝铺设和分段横向接缝；两侧为方柱及单横栏，画面没有鞋履特写。",
+    "params": {
+      "camera": "桥面中心沿桥轴线向远处取景",
+      "deck_surface": "灰色长条石板纵向铺设，块缝错开，间隔出现横向分段接缝",
+      "rail": "两侧方柱支承一根横向栏杆",
+      "dimensions": "不估桥宽及石板长宽，画面缺少可校准标尺",
+      "model_use": "按纵向铺板、错缝和横向分段接缝建模，栏杆采用方柱单横杆关系"
+    }
+  },
+  {
+    "group": "js",
+    "placeId": "js-anhai-anping-bridge",
+    "town": "安海镇",
+    "url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXDm8KCwpzDiMOdwoLDjHFw.html",
+    "title": "〖走读泉州·安海〗千年古韵 盛世安海",
+    "kind": "frame",
+    "time": "00:01:30",
+    "note": "实看正片快照。近岸草地上有雕塑群和游客，远处可见桥体跨水；画面不是林荫引桥，也不能从草地和人群位置推出精确桥头平面。",
+    "params": {
+      "camera": "近岸平视或略高机位，桥体位于远景",
+      "foreground": "草地、雕塑群、游客活动空间",
+      "background": "水面与远处桥体",
+      "model_use": "仅作近岸公共空间和远景桥体关系，不添加林荫引桥"
+    }
+  },
+  {
+    "group": "jn",
+    "placeId": "jn-wudian",
+    "town": "晋江市梅岭街道",
+    "url": "https://control-center.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXDnsKCwqzCpsKVwoLDnHFw.html",
+    "title": "两岸媒体人齐聚泉州 探寻海峡两岸融合发展的泉州故事",
+    "kind": "frame",
+    "time": "00:01:30",
+    "note": "实看正片快照。近斜视一段红砖或红色砖饰立面，见灰色窗框、窄竖向窗栅、圆形浮雕装饰及深色瓦檐。报道文字称采访团到访五店市，但该帧没有可读地名牌，地点归属为报道上下文推定。",
+    "params": {
+      "camera": "沿立面斜向仰视，建筑转角和完整高度未入镜",
+      "facade": "红砖或红色砖饰，灰色窗套，窄竖窗栅，圆形墙饰，深色瓦檐",
+      "confidence": "medium-low",
+      "dimensions": "画面无可靠标尺，不估层高；仅能确认当前可见的一层立面带",
+      "model_use": "用于红砖墙面、灰窗套和瓦檐组合，具体建筑归属需现场照片复核"
+    }
+  },
+  {
+    "group": "jn",
+    "placeId": "jn-wudian",
+    "town": "晋江市梅岭街道",
+    "url": "https://control-center.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXDnsKCwqzCpsKVwoLDnHFw.html",
+    "title": "两岸媒体人齐聚泉州 探寻海峡两岸融合发展的泉州故事",
+    "kind": "frame",
+    "time": "00:03:00",
+    "note": "实看正片快照。游客站在红砖外墙的街边門面前，背景能看到深色入口、灰色石質門套和連續瓦檐，店招含现代连锁品牌标识。文章明确列出五店市采风，但该帧未出现五店市地名标牌，建筑位置按报道上下文归属。",
+    "params": {
+      "camera": "人眼高度的斜向街景，建筑立面位于画面左后方",
+      "frontage_height_m_est": [
+        3,
+        5
+      ],
+      "confidence": "low",
+      "estimate_basis": "以成年游客身高作粗略比例，镜头斜角及遮挡较大",
+      "street_relation": "传统红砖外墙与当代零售店招共存，步行人群贴近立面通行",
+      "model_use": "表现传统街区活化后的混合业态，不把店招作为历史立面固定构件"
+    }
+  },
+  {
+    "group": "js",
+    "placeId": "js-shenhu-port",
+    "town": "深沪镇",
+    "url": "https://wxqz2.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoHCmcKEwobDiMOcwoLDjHFw.html",
+    "title": "〖防御台风“海葵”〗晋江深沪国家中心渔港：渔船回港渔港封闭 海警部门加强台风防御工作",
+    "kind": "frame",
+    "time": "00:00:05",
+    "note": "实看正片快照。记者站在港区混凝土作业面上，左侧为成排渔船，右侧沿一条白色地面线延伸至远方；近景作业面看起来宽阔，图像没有完整显示另一侧边界。",
+    "params": {
+      "camera": "港区地面正向纵深取景，绝对方位未知",
+      "apron_width_m_est": [
+        8,
+        12
+      ],
+      "confidence": "low",
+      "estimate_basis": "记者身高与可见地面宽度作粗略对比，右边界不完整",
+      "surface": "浅灰混凝土硬化面，白色纵向标线，船舶沿左侧停靠",
+      "model_use": "宽阔硬化港区与泊船边线关系，避免据此锁定全港准确宽度"
+    },
+    "recheckStatus": "2026-12-24复核时，文章HTML未公开MP4地址，无法重新生成快照；该frame此前已实际检查，当前可复查性不保证。"
+  },
+  {
+    "group": "js",
+    "placeId": "js-shenhu-port",
+    "town": "深沪镇",
+    "url": "https://wxqz2.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoHCmcKEwobDiMOcwoLDjHFw.html",
+    "title": "〖防御台风“海葵”〗晋江深沪国家中心渔港：渔船回港渔港封闭 海警部门加强台风防御工作",
+    "kind": "frame",
+    "time": "00:00:22",
+    "note": "实看正片快照。多艘蓝色钢质渔船并排靠泊，蓝白上层舱室、深色烟囱、桅杆、缆绳和橙红救生圈可辨；镜头贴近船侧，不能代表船型尺寸分布。",
+    "params": {
+      "camera": "近距离侧拍船列，岸线方向横贯画面",
+      "boat_color": "蓝色船体、蓝白上层结构，局部红橙安全设备",
+      "visible_fittings": "缆绳、桅杆、烟囱及舷窗",
+      "dimensions": "未估船长或吃水，画面没有可校准的完整船体",
+      "model_use": "用于港池泊船密度、船体配色和轮廓细节"
+    },
+    "recheckStatus": "2026-12-24复核时，文章HTML未公开MP4地址，无法重新生成快照；该frame此前已实际检查，当前可复查性不保证。"
+  },
+  {
+    "group": "fz",
+    "placeId": "fz-donghai",
+    "town": "东海街道蟳埔渔人码头",
+    "url": "https://wxqz2.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoHCmcKEwobDjMKWwoLDjHFw.html",
+    "title": "〖防御台风“海葵”〗丰泽严阵以待全力备战台风“海葵”",
+    "kind": "frame",
+    "time": "00:00:06",
+    "note": "实看正片快照。出镜记者位于渔人码头，背景可见蓝白渔船、船舷和系泊设施，字幕确认地点为蟳埔码头。取景为人眼高度，港池岸线没有完整入镜。",
+    "params": {
+      "camera": "码头地面正向取景，面向泊船，罗盘方位未知",
+      "visible": "蓝白船体、浅灰混凝土岸面、系泊缆绳和港口设备",
+      "dimensions": "没有完整岸线或可校准尺度，不作数值估算",
+      "model_use": "支持蟳埔渔人码头的渔业使用场景，不支持蟳埔古厝或顺济宫立面"
+    },
+    "recheckStatus": "2026-12-24复核时，文章HTML未公开MP4地址，无法重新生成快照；该frame此前已实际检查，当前可复查性不保证。"
+  },
+  {
+    "group": "fz",
+    "placeId": "fz-donghai",
+    "town": "东海街道蟳埔渔人码头",
+    "url": "https://wxqz2.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoHCmcKEwobDjMKWwoLDjHFw.html",
+    "title": "〖防御台风“海葵”〗丰泽严阵以待全力备战台风“海葵”",
+    "kind": "frame",
+    "time": "00:00:38",
+    "note": "实看正片快照。画面是混凝土高桩码头侧面，可辨35号、36号泊位牌、护栏、车辆和棕榈；该帧不是沿岸船列及高层建筑全景。",
+    "params": {
+      "camera": "从岸面侧向拍摄混凝土高桩码头，方位未知",
+      "visible": "35号与36号泊位标识、护栏、车辆和棕榈",
+      "structure": "高桩码头侧缘和硬化岸面",
+      "dimensions": "标牌可确认泊位编号，不能据此估泊位宽度或码头总长",
+      "model_use": "只用于码头侧缘、交通停放和棕榈环境；不拿该镜头证明沿岸船列或高层天际线"
+    },
+    "recheckStatus": "2026-12-24验收复看校正画面为35/36号泊位一侧的高桩码头；本次页面HTML未公开MP4地址，未重复生成快照。"
+  },
+  {
+    "group": "fz",
+    "placeId": "fz-qingyuan",
+    "town": "清源街道清源山",
+    "url": "https://wxqz2.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwqzCssKWwoPCpnFw.html",
+    "title": "男子爬清源山摔伤动弹不得！消防医护接力担架转运",
+    "kind": "frame",
+    "time": "00:00:44",
+    "note": "实看正片快照。救援人员沿一段灰色硬化山径抬担架前行，两侧有棕红色栏杆，右侧近景是浅灰色方形垃圾桶，路旁为茂密植被。报道文字定位为清源山弥陀岩往南台岩方向中段。",
+    "params": {
+      "camera": "沿步道迎向救援队的人眼高度机位，罗盘方向未知",
+      "clear_path_width_m_est": [
+        1.7,
+        2.4
+      ],
+      "confidence": "low",
+      "estimate_basis": "以担架及并排行走救援人员作比例，边缘被栏杆和人物遮挡",
+      "path_surface": "浅灰混凝土或石质硬化面",
+      "rail": "连续棕红色雙侧栏杆，木材或仿木材料，具体材质不能由画面确认",
+      "model_use": "局部登山步道构件关系，不能外推为全山步道标准"
+    },
+    "recheckStatus": "2026-12-24复核时，文章HTML未公开MP4地址，无法重新生成快照；该frame此前已实际检查，当前可复查性不保证。"
+  },
+  {
+    "group": "lc",
+    "town": "临江街道·天后宫与德济门广场交界（具体站位待确认）",
+    "url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwobCqsOdwoTCpnFw.html",
+    "title": "〖泉州有东西·漫游慢生活〗节日“不打烊” 古城添亮色 中学生志愿服务队国庆假期服务游客",
+    "kind": "frame",
+    "time": "00:00:20",
+    "note": "实看正片快照。人群和电动车位于石铺廣場，左側有低黑欄圍出的石質區，右後方為深紅色瓦頂傳統建築，遠處是兩層街屋。報道文字提及天后宮和中山南路等志願點，但單幀沒有地名牌，不能斷定所拍位置就是德濟門遺址。",
+    "params": {
+      "camera": "廣場高度平視，朝向傳統建築與街屋，羅盤方向未知",
+      "plaza": "灰色方形石鋪面，局部低黑色金屬圍欄",
+      "street_edge": "遠處連續兩層街屋，首層有店面",
+      "confidence": "low",
+      "model_use": "只作天后宮—德濟門周邊廣場和街屋關係的線索，不作遺址本體尺寸依據"
+    }
+  },
+  {
+    "group": "lc",
+    "placeId": "lc-linjiang-tianhou",
+    "town": "臨江街道天后宮周邊",
+    "url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwobCqsOdwoTCpnFw.html",
+    "title": "〖泉州有东西·漫游慢生活〗节日“不打烊” 古城添亮色 中学生志愿服务队国庆假期服务游客",
+    "kind": "frame",
+    "time": "00:01:05",
+    "note": "實看正片快照。背景為紅牆院落和一段帶深色木構底面的連續瓦檐，檐下懸紅燈籠，牆體開間重複；地面為灰色石鋪場地，有成年人提供尺度。報道文字提及天后宮志願服務，畫面沒有獨立地名字幕，宮廟歸屬仍需現場照片交叉核對。",
+    "params": {
+      "camera": "院落內平視，正對紅牆和簷廊，方位未知",
+      "wall_color": "暗紅色牆面，灰白色基座或門框",
+      "eaves": "連續深色瓦檐與木構底面，檐下懸掛圓形紅燈籠",
+      "bay_spacing_m_est": [
+        2.5,
+        3.5
+      ],
+      "confidence": "low",
+      "paving_m_est": [
+        0.5,
+        0.8
+      ],
+      "estimate_basis": "按可見成年人比例估計，透視和活動遮擋明顯",
+      "model_use": "參考紅牆、連續簷廊與灰色石院組合，不鎖定院落完整平面"
+    }
+  },
+  {
+    "group": "lc",
+    "town": "海濱街道笋浯社區",
+    "url": "https://wxqz2.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoHCmcKEwobDiMOcwoPCpnFw.html",
+    "title": "〖防御台风“海葵”〗闻“风”而动 筑牢社区“安全防线”",
+    "kind": "frame",
+    "time": "00:01:36",
+    "note": "实看正片快照。窄巷纵深处有电动车、手推车和沿街住店；左侧浅灰小方砖贴面，右侧粗石块或仿石墙面，门窗尺寸和外机外挑不一，电线跨巷。报道采访对象为海滨街道笋浯社区，并提及笋江公园周边巡查，画面并非公园本体。",
+    "params": {
+      "camera": "巷道中心平视，视线沿巷延伸，绝对朝向未知",
+      "alley_width_m_est": [
+        3,
+        5
+      ],
+      "confidence": "low",
+      "estimate_basis": "以电动车、手推车和成年人作粗略对照，透视与停放物遮挡",
+      "building_height_visible": "约三至五层高的混合街屋轮廓，局部被树木和近景遮挡",
+      "facade": "浅灰小面砖、粗石质墙面、卷帘门、外置空调和跨巷线缆",
+      "model_use": "社区生活巷尺度和混合立面参考，不代表笋江公园沿岸建筑"
+    },
+    "recheckStatus": "2026-12-24复核时，文章HTML未公开MP4地址，无法重新生成快照；该frame此前已实际检查，当前可复查性不保证。"
+  }
+]

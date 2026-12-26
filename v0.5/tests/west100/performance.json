@@ -1,0 +1,53 @@
+{
+  "viewport": {
+    "width": 1500,
+    "height": 844
+  },
+  "browser": "159.0.8154.113",
+  "runs": [
+    {
+      "version": "before",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002504) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "bytes": 33653974,
+      "readyMs": 4432,
+      "from": 123.50056747580575,
+      "to": 23.372216117250055,
+      "elapsed": 21533,
+      "frames": 1291,
+      "fps": 59.95448845957351,
+      "medianMs": 16.69999999999891,
+      "p95Ms": 16.799999999999272,
+      "p99Ms": 16.80000000000291,
+      "over33ms": 0,
+      "avgDraw": 521.4338747099767,
+      "avgTris": 1180236.8167053363,
+      "views": {
+        "count": 12,
+        "meanDraw": 394.9166666666667,
+        "meanTris": 1107726.25
+      }
+    },
+    {
+      "version": "after",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002504) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "bytes": 35346983,
+      "readyMs": 4052,
+      "from": 123.50054274656294,
+      "to": 23.449381311963016,
+      "elapsed": 21516.4,
+      "frames": 1291,
+      "fps": 60.00074361882077,
+      "medianMs": 16.69999999999891,
+      "p95Ms": 16.799999999999272,
+      "p99Ms": 16.80000000000291,
+      "over33ms": 0,
+      "avgDraw": 533.6658932714618,
+      "avgTris": 1169443.090487239,
+      "views": {
+        "count": 12,
+        "meanDraw": 408.3333333333333,
+        "meanTris": 1104987.4166666667
+      }
+    }
+  ]
+}

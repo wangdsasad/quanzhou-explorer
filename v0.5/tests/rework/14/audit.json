@@ -1,0 +1,39 @@
+{
+ "ui": {
+  "checked": 100,
+  "passed": 100,
+  "failed": []
+ },
+ "links": {
+  "checked": 338,
+  "passed": 338,
+  "failed": []
+ },
+ "water": {
+  "checked": 49,
+  "passed": 49,
+  "failed": []
+ },
+ "buildings": {
+  "checked": 37087,
+  "passed": 37087,
+  "failed": []
+ },
+ "fallback": {
+  "checked": 22,
+  "passed": 22,
+  "failed": []
+ },
+ "network": {
+  "total": 16012,
+  "passed": 16012,
+  "tree": 15990,
+  "vertices": 247185,
+  "edges": 278168,
+  "steps": 34895762,
+  "failed": [],
+  "previous": 15752,
+  "returned": 260,
+  "removed": []
+ }
+}

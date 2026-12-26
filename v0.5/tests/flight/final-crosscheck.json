@@ -1,0 +1,58 @@
+{
+ "scene": "b025e380babde86db48e93a11b6077900138e385faaff9c78a7c3f9951dda2c0",
+ "browser": "123b925f820d5e51b151d6b589a466433900f0afcde85408ad1e0f3a3d7555e5",
+ "router": "a93aa5e075488349e6773cbb64e891b594e18c820d4d902fd8547137ff61b293",
+ "manifest": "05f593db42484dcaeee98b60c2cbdc2d3d8c99aec0a4e5e79f7bcd28a64a399f",
+ "browserModified": "2026-12-26T09:18:34.624Z",
+ "routerModified": "2026-12-26T09:12:13.563Z",
+ "matchingHashes": 12,
+ "artifacts": 3,
+ "streets": 16012,
+ "parts": 51261,
+ "triangles": 485507,
+ "roads": 26299,
+ "landings": 37425,
+ "buildings": 37087,
+ "routerLinks": 338,
+ "spans": 49,
+ "layers": 39,
+ "layerProbes": 7555,
+ "towns": 72,
+ "rampChecks": [
+  {
+   "id": "network:rw11-579",
+   "kind": "overpass",
+   "start": 3.2,
+   "end": 81,
+   "map": true,
+   "miss": 0,
+   "samples": 390,
+   "ok": true
+  },
+  {
+   "id": "network:rw11-666",
+   "kind": "overpass",
+   "start": 3.2,
+   "end": 80.4,
+   "map": true,
+   "miss": 0,
+   "samples": 388,
+   "ok": true
+  },
+  {
+   "id": "network:rw12-632",
+   "kind": "overpass",
+   "start": 13.263259414274955,
+   "end": 106.19222930424363,
+   "map": true,
+   "miss": 0,
+   "samples": 467,
+   "ok": true
+  }
+ ],
+ "voyages": [
+  "shijing",
+  "nanpu"
+ ],
+ "ok": true
+}

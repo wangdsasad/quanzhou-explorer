@@ -1,0 +1,293 @@
+{
+  "id": "jn-r2-building-osm-way-1355176874-p01-jn",
+  "field": "wall",
+  "oldSha": "c8b417a21418e25d6ff4d80341743ad33b863e6b06a9dc74b9cc53a7b4bb7358",
+  "newSha": "17ceb2326e0e71d3db990543219d60658158f6ae9651a0315f79b26e56f866f1",
+  "before": {
+    "buildingId": "jn-r2-building-osm-way-1355176874-p01-jn",
+    "streetId": "jn-r2-road-d1c3a560306ae42a",
+    "frameIds": [
+      "g13-shop-108",
+      "g13-shop-212",
+      "g13-lantern-32"
+    ],
+    "anchors": [
+      "OSM way/1355176874 名称为枪楼，实机约 6.6 × 4.8 米单体。探店节目进入枪楼体验馆前后分别有日、夜外景。",
+      "两处外景的每面单列尖饰小窗、转角成对细柱、二层围栏圆饰一致。元宵白天从广场侧还能核到高出红砖厝的顶层外廊。"
+    ],
+    "note": "梧林修养楼（枪楼）。框为 108 秒日暮正面，两侧面均为居中单窗。夜景及次年元宵片仅复核构造，彩灯、节庆气模与临时装饰均不入模。原高 7.2 米，三层只作立面分隔。",
+    "params": {
+      "floors": {
+        "value": 3,
+        "method": "visible",
+        "frameIds": [
+          "g13-shop-108",
+          "g13-shop-212",
+          "g13-lantern-32"
+        ],
+        "note": "从地面至顶栏共三次尖饰窗额重复，中间两道外挑层板。"
+      },
+      "windowColumns": {
+        "value": 1,
+        "method": "visible",
+        "frameIds": [
+          "g13-shop-108",
+          "g13-shop-212"
+        ],
+        "note": "两可见面均每层各一个居中竖窗，不把外侧廊柱间空隙算作窗。"
+      },
+      "windowCenters": {
+        "value": [
+          0.5
+        ],
+        "method": "estimate",
+        "frameIds": [
+          "g13-shop-108"
+        ],
+        "note": "二层窗中心 x≈1027，内墙范围 x≈854–1200。"
+      },
+      "windowWidthRatio": {
+        "value": 0.15,
+        "method": "estimate",
+        "frameIds": [
+          "g13-shop-108"
+        ],
+        "note": "二层窗洞宽约 50 像素，除去两侧廊柱后的墙宽约 346 像素。"
+      },
+      "roofType": {
+        "value": "parapet",
+        "method": "visible",
+        "frameIds": [
+          "g13-lantern-32",
+          "g13-shop-212"
+        ],
+        "note": "方形平顶可见围栏及四角凸出压顶。"
+      },
+      "eave": {
+        "value": "projecting",
+        "method": "visible",
+        "frameIds": [
+          "g13-lantern-32",
+          "g13-shop-212"
+        ],
+        "note": "廊顶板外挑，圆角与顶檐条带外凸。"
+      },
+      "wall": {
+        "value": "#7D584E",
+        "method": "estimate",
+        "frameIds": [
+          "g13-lantern-32"
+        ],
+        "note": "日间上层窗右侧赭色墙面，廊下阴影偏暗，原帧左上为原点，像素框 (728, 224, 752, 259) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+      },
+      "trim": {
+        "value": "#554C4E",
+        "method": "estimate",
+        "frameIds": [
+          "g13-lantern-32"
+        ],
+        "note": "三层下方灰色檐板阴影区，原帧左上为原点，像素框 (662, 317, 688, 329) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+      }
+    },
+    "region": [
+      0.36,
+      0,
+      0.688,
+      1
+    ],
+    "name": "梧林修养楼（枪楼）"
+  },
+  "after": {
+    "buildingId": "jn-r2-building-osm-way-1355176874-p01-jn",
+    "streetId": "jn-r2-road-d1c3a560306ae42a",
+    "frameIds": [
+      "g13-shop-108",
+      "g13-shop-212",
+      "g13-lantern-32",
+      "g13-culture-143",
+      "g13-culture-140"
+    ],
+    "anchors": [
+      "OSM way/1355176874 名称为枪楼，实机约 6.6 × 4.8 米单体。探店节目进入枪楼体验馆前后分别有日、夜外景。",
+      "两处外景的每面单列尖饰小窗、转角成对细柱、二层围栏圆饰一致。元宵白天从广场侧还能核到高出红砖厝的顶层外廊。"
+    ],
+    "note": "梧林修养楼（枪楼）。框为 108 秒日暮正面，两侧面均为居中单窗。夜景及次年元宵片仅复核构造，彩灯、节庆气模与临时装饰均不入模。原高 7.2 米，三层只作立面分隔。",
+    "params": {
+      "floors": {
+        "value": 3,
+        "method": "visible",
+        "frameIds": [
+          "g13-shop-108",
+          "g13-shop-212",
+          "g13-lantern-32"
+        ],
+        "note": "从地面至顶栏共三次尖饰窗额重复，中间两道外挑层板。"
+      },
+      "windowColumns": {
+        "value": 1,
+        "method": "visible",
+        "frameIds": [
+          "g13-shop-108",
+          "g13-shop-212"
+        ],
+        "note": "两可见面均每层各一个居中竖窗，不把外侧廊柱间空隙算作窗。"
+      },
+      "windowCenters": {
+        "value": [
+          0.5
+        ],
+        "method": "estimate",
+        "frameIds": [
+          "g13-shop-108"
+        ],
+        "note": "二层窗中心 x≈1027，内墙范围 x≈854–1200。"
+      },
+      "windowWidthRatio": {
+        "value": 0.15,
+        "method": "estimate",
+        "frameIds": [
+          "g13-shop-108"
+        ],
+        "note": "二层窗洞宽约 50 像素，除去两侧廊柱后的墙宽约 346 像素。"
+      },
+      "roofType": {
+        "value": "parapet",
+        "method": "visible",
+        "frameIds": [
+          "g13-lantern-32",
+          "g13-shop-212"
+        ],
+        "note": "方形平顶可见围栏及四角凸出压顶。"
+      },
+      "eave": {
+        "value": "projecting",
+        "method": "visible",
+        "frameIds": [
+          "g13-lantern-32",
+          "g13-shop-212"
+        ],
+        "note": "廊顶板外挑，圆角与顶檐条带外凸。"
+      },
+      "wall": {
+        "value": "#D6B29E",
+        "method": "estimate",
+        "frameIds": [
+          "g13-culture-143",
+          "g13-culture-140",
+          "g13-lantern-32"
+        ],
+        "note": "日间墙面估色取晋江电视台 02:23 画面中央枪楼，1280×720 左上为原点。顶层窗左墙心框 (673,108,688,121) 的 RGB 中位数为 (214,178,158)。02:20 枪楼在偏右侧，二层窗左 (884,165,899,181) 交叉核对。仅为漫射光下图像估计。旧色 #7D584E 源于元宵片 g13-lantern-32 的顶廊深阴影，取样框 (728,224,752,259)，保留作阴影参考。"
+      },
+      "trim": {
+        "value": "#554C4E",
+        "method": "estimate",
+        "frameIds": [
+          "g13-lantern-32"
+        ],
+        "note": "三层下方灰色檐板阴影区，原帧左上为原点，像素框 (662, 317, 688, 329) 取 RGB 分通道中位数，受曝光与白平衡影响。"
+      }
+    },
+    "region": [
+      0.36,
+      0,
+      0.688,
+      1
+    ],
+    "name": "梧林修养楼（枪楼）"
+  },
+  "regions": {
+    "g13-culture-143": [
+      0.5,
+      0.04,
+      0.61,
+      0.42
+    ],
+    "g13-culture-140": [
+      0.666,
+      0.04,
+      0.775,
+      0.37
+    ]
+  },
+  "frames": [
+    {
+      "id": "g13-shop-108",
+      "videoId": "g13-shop",
+      "time": "00:01:48",
+      "kind": "frame",
+      "note": "日暮从红砖墙夹巷看梧林枪楼。三层竖向单列尖饰小窗，二、三层转角立柱和灰色围栏。",
+      "proof": "tests/footage/13/frames/shop-108.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "g13-shop-212",
+      "videoId": "g13-shop",
+      "time": "00:03:32",
+      "kind": "frame",
+      "note": "同一节目转角夜景。每面单列小窗，转角廊柱、顶端浅色栏板与弧形挑出部位连续可辨。夜灯不取色。",
+      "proof": "tests/footage/13/frames/shop-212.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "g13-lantern-32",
+      "videoId": "g13-lantern",
+      "time": "00:00:32",
+      "kind": "frame",
+      "note": "元宵白天镜头，修养楼上层角柱与窗额、层间圆饰、平顶围栏可见。右侧为低矮燕尾红砖墙和石柱门廊。",
+      "proof": "tests/footage/13/frames/lantern-32.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "g13-culture-143",
+      "videoId": "g13-culture",
+      "time": "00:02:23",
+      "kind": "frame",
+      "note": "枪楼位于中间，前场两侧分列独立红砖厝。左侧可见门上亮色天井盖与山墙灯笼架，右侧可见双排脊、中央门与相邻带廊楼。",
+      "proof": "tests/footage/13/frames/culture-143.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "g13-culture-140",
+      "videoId": "g13-culture",
+      "time": "00:02:20",
+      "kind": "frame",
+      "note": "横移开始时枪楼偏右，左下大平顶、近处两层小楼与枪楼前低矮院落之间有明显空隙。",
+      "proof": "tests/footage/13/frames/culture-140.jpg",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "videos": [
+    {
+      "id": "g13-shop",
+      "platform": "晋江市人民政府 · 晋江要闻",
+      "publisher": "晋江电视台",
+      "title": "记者探店梧林新空间",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202301/t20230127_2840715.htm",
+      "date": "2023-01-27",
+      "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。"
+    },
+    {
+      "id": "g13-lantern",
+      "platform": "晋江市人民政府 · 晋江要闻",
+      "publisher": "晋江电视台",
+      "title": "元宵到梧林感受系列民俗活动",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202402/t20240222_3007076.htm",
+      "date": "2024-02-22",
+      "access": "打开晋江要闻原页，用页内播放器暂停并定位至记录的时间。核验图由 Chrome 在视频 seeked 后按原分辨率截取，未保存原片或音轨。"
+    },
+    {
+      "id": "g13-culture",
+      "platform": "晋江市人民政府 · 晋江要闻",
+      "publisher": "晋江电视台",
+      "title": "梧林传统村落：打造晋江“产城人文”融合发展示范",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202302/t20230215_2847333.htm",
+      "date": "2023-02-15",
+      "access": "打开晋江要闻原页。用页内播放器暂停并拖至所列时码，等候画面更新，按本地检验图对照。"
+    }
+  ]
+}

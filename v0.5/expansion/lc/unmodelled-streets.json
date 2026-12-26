@@ -1,0 +1,3434 @@
+[
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-09ee2357002e5c7f",
+    "name": "少林路",
+    "lengthM": 272.11,
+    "highway": "secondary",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-12155fd0e6f72158",
+    "name": "未标名街段 e6f72158",
+    "lengthM": 125.39,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-155a646eabc36cd0",
+    "name": "未标名街段 abc36cd0",
+    "lengthM": 203.01,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-1d499d780631c67c",
+    "name": "未标名街段 0631c67c",
+    "lengthM": 183.07,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-211854cb8f27b658",
+    "name": "未标名街段 8f27b658",
+    "lengthM": 281.19,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-21a010a541e48d61",
+    "name": "未标名街段 41e48d61",
+    "lengthM": 148.46,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-276ddeb22dc32744",
+    "name": "未标名街段 2dc32744",
+    "lengthM": 151.86,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-2c40731f3009bc94",
+    "name": "未标名街段 3009bc94",
+    "lengthM": 154.58,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-3b79723c98048189",
+    "name": "未标名街段 98048189",
+    "lengthM": 257.86,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-630b88ce0432f2ba",
+    "name": "未标名街段 0432f2ba",
+    "lengthM": 188.47,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-7adbfb82878f1af8",
+    "name": "城北路",
+    "lengthM": 262.8,
+    "highway": "secondary",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-840b35f5409513ac",
+    "name": "未标名街段 409513ac",
+    "lengthM": 294.05,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-8789c294df0c079f",
+    "name": "未标名街段 df0c079f",
+    "lengthM": 126.33,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-87e9f7912ebcbff4",
+    "name": "未标名街段 2ebcbff4",
+    "lengthM": 186.34,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-96ad6a785a06a032",
+    "name": "未标名街段 5a06a032",
+    "lengthM": 133.25,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-b12ad7e5343c66cc",
+    "name": "未标名街段 343c66cc",
+    "lengthM": 132.45,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-b3d979f4664243f6",
+    "name": "未标名街段 664243f6",
+    "lengthM": 205.35,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-c687286f04b13ae2",
+    "name": "未标名街段 04b13ae2",
+    "lengthM": 241.79,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-d3f128a63929f175",
+    "name": "未标名街段 3929f175",
+    "lengthM": 145.84,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-d5f503664aa2a76d",
+    "name": "北门街",
+    "lengthM": 430.03,
+    "highway": "tertiary",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-d7642d31d4442b56",
+    "name": "未标名街段 d4442b56",
+    "lengthM": 276.21,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-ee675029b490235d",
+    "name": "未标名街段 b490235d",
+    "lengthM": 223.48,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-f80e427c87bd4f47",
+    "name": "未标名街段 87bd4f47",
+    "lengthM": 130.9,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "开元街道",
+    "roadId": "osm-road-lc-fc91b7e066680710",
+    "name": "未标名街段 66680710",
+    "lengthM": 185.08,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-09bb8ff16fcbfadf",
+    "name": "未标名街段 6fcbfadf",
+    "lengthM": 155.76,
+    "highway": "path",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-126ede64fe2f4772",
+    "name": "未标名街段 fe2f4772",
+    "lengthM": 151.06,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-1a5b0b572d4ba1a6",
+    "name": "未标名街段 2d4ba1a6",
+    "lengthM": 293.39,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-1ac683b476c3c8b5",
+    "name": "未标名街段 76c3c8b5",
+    "lengthM": 188.96,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-244c185cc090d294",
+    "name": "未标名街段 c090d294",
+    "lengthM": 171.98,
+    "highway": "path",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-28f3e529f4413676",
+    "name": "未标名街段 f4413676",
+    "lengthM": 129.82,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-4aa025c40d56f0b4",
+    "name": "未标名街段 0d56f0b4",
+    "lengthM": 254.2,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-4b20b3873a7da957",
+    "name": "未标名街段 3a7da957",
+    "lengthM": 138.76,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-50db880e219156c2",
+    "name": "未标名街段 219156c2",
+    "lengthM": 136.63,
+    "highway": "pedestrian",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-63e903208b23ee9a",
+    "name": "未标名街段 8b23ee9a",
+    "lengthM": 241.75,
+    "highway": "path",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-6f57a73bfee32c41",
+    "name": "未标名街段 fee32c41",
+    "lengthM": 288.28,
+    "highway": "pedestrian",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-706e3c6ff3537356",
+    "name": "未标名街段 f3537356",
+    "lengthM": 312.76,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-73c2f48245dda363",
+    "name": "未标名街段 45dda363",
+    "lengthM": 156.32,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-745d9d2db3c1946e",
+    "name": "未标名街段 b3c1946e",
+    "lengthM": 289.71,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-751d123276aef757",
+    "name": "未标名街段 76aef757",
+    "lengthM": 142.97,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-75ff11e4d3c91cf1",
+    "name": "未标名街段 d3c91cf1",
+    "lengthM": 164.64,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-7a24f95aa8902908",
+    "name": "未标名街段 a8902908",
+    "lengthM": 156.87,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-82151b79d5adb95d",
+    "name": "中闽百汇商场小路",
+    "lengthM": 185.89,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-8a2ae3882f54e758",
+    "name": "未标名街段 2f54e758",
+    "lengthM": 228.03,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-9c38eff09b1eed35",
+    "name": "未标名街段 9b1eed35",
+    "lengthM": 142.07,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-9e70cedf5ce628a7",
+    "name": "未标名街段 5ce628a7",
+    "lengthM": 272.45,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-9fcd3a297fa8a388",
+    "name": "未标名街段 7fa8a388",
+    "lengthM": 128.59,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-b85e910967b8a036",
+    "name": "未标名街段 67b8a036",
+    "lengthM": 133.78,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-bb754f9ff5c6b1c7",
+    "name": "未标名街段 f5c6b1c7",
+    "lengthM": 389.51,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-c0f17757e0201627",
+    "name": "未标名街段 e0201627",
+    "lengthM": 273.32,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-c1a7626fc3e3ce3c",
+    "name": "未标名街段 c3e3ce3c",
+    "lengthM": 235.24,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-c2930f3e42e71f81",
+    "name": "未标名街段 42e71f81",
+    "lengthM": 148.22,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-cbd26a1c59065750",
+    "name": "未标名街段 59065750",
+    "lengthM": 357.07,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-cc3e2b65b4f7ca8a",
+    "name": "未标名街段 b4f7ca8a",
+    "lengthM": 320.96,
+    "highway": "pedestrian",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-e12e737a036cb474",
+    "name": "未标名街段 036cb474",
+    "lengthM": 230,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-f913d707dcf8c966",
+    "name": "未标名街段 dcf8c966",
+    "lengthM": 238.43,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "鲤中街道",
+    "roadId": "osm-road-lc-fee42761fbaccbdc",
+    "name": "未标名街段 fbaccbdc",
+    "lengthM": 130.62,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-006092d2d8a48d58",
+    "name": "未标名街段 d8a48d58",
+    "lengthM": 137.31,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-00b5e56155a47623",
+    "name": "未标名街段 55a47623",
+    "lengthM": 192.05,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-051758d6902b0fee",
+    "name": "未标名街段 902b0fee",
+    "lengthM": 216.25,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-09ad3f9cf91f0c2e",
+    "name": "未标名街段 f91f0c2e",
+    "lengthM": 367.95,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-09b751373aedfbc6",
+    "name": "未标名街段 3aedfbc6",
+    "lengthM": 135.86,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-0b8bcd12da6be09c",
+    "name": "未标名街段 da6be09c",
+    "lengthM": 461.82,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-0e4bdcbac656140e",
+    "name": "未标名街段 c656140e",
+    "lengthM": 145.68,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-125dd611673a8a30",
+    "name": "未标名街段 673a8a30",
+    "lengthM": 420.31,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-1298266ab948ef55",
+    "name": "未标名街段 b948ef55",
+    "lengthM": 245.03,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-18005583bb927767",
+    "name": "未标名街段 bb927767",
+    "lengthM": 176.81,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-191d473f839b31d8",
+    "name": "未标名街段 839b31d8",
+    "lengthM": 181.75,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-1b8e34afb77179fa",
+    "name": "未标名街段 b77179fa",
+    "lengthM": 190.19,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-2a0c94271a2e47ad",
+    "name": "未标名街段 1a2e47ad",
+    "lengthM": 148.61,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-2ca1dfbde81d0a37",
+    "name": "未标名街段 e81d0a37",
+    "lengthM": 435.51,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-32960962fd7b99bf",
+    "name": "未标名街段 fd7b99bf",
+    "lengthM": 182.3,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-36da5264bb48be63",
+    "name": "未标名街段 bb48be63",
+    "lengthM": 223.27,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-375205312e57ce02",
+    "name": "未标名街段 2e57ce02",
+    "lengthM": 157.25,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-38f02e98732d5e8c",
+    "name": "未标名街段 732d5e8c",
+    "lengthM": 133.47,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-3ca489b03057a01d",
+    "name": "未标名街段 3057a01d",
+    "lengthM": 353.95,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-3e364fd0042b82a9",
+    "name": "未标名街段 042b82a9",
+    "lengthM": 129.12,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-41255094f7c4d742",
+    "name": "未标名街段 f7c4d742",
+    "lengthM": 404.33,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-48035cbfb3d6bdaa",
+    "name": "未标名街段 b3d6bdaa",
+    "lengthM": 161.26,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-4f35eadd23ad86a8",
+    "name": "未标名街段 23ad86a8",
+    "lengthM": 163.08,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-57b19d88ddb9fd5c",
+    "name": "未标名街段 ddb9fd5c",
+    "lengthM": 173.82,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-61c6968714f837b3",
+    "name": "未标名街段 14f837b3",
+    "lengthM": 233.79,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-64829ce89125ae57",
+    "name": "未标名街段 9125ae57",
+    "lengthM": 434.78,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-65587cc83c7afc32",
+    "name": "未标名街段 3c7afc32",
+    "lengthM": 165.62,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-68d209349c0175e8",
+    "name": "未标名街段 9c0175e8",
+    "lengthM": 159.79,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-697e3d72e00b7cf5",
+    "name": "未标名街段 e00b7cf5",
+    "lengthM": 199.89,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-731c6ba4ed607112",
+    "name": "未标名街段 ed607112",
+    "lengthM": 221.95,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-732d34169b94ddbf",
+    "name": "未标名街段 9b94ddbf",
+    "lengthM": 482.91,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-73b7cc8c028ea212",
+    "name": "未标名街段 028ea212",
+    "lengthM": 178.07,
+    "highway": "footway",
+    "reason": "OSM 标记为负一层的步行线整体落在运行时建筑矩形内，没有安全入口；保留为未渲染缺口"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-7921d33c20644319",
+    "name": "未标名街段 20644319",
+    "lengthM": 230.24,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-7a96dea0811ff982",
+    "name": "未标名街段 811ff982",
+    "lengthM": 145.07,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-7c7ec190796151ef",
+    "name": "未标名街段 796151ef",
+    "lengthM": 241.93,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-7ee0cf1861d45bc3",
+    "name": "未标名街段 61d45bc3",
+    "lengthM": 249.01,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-83231a107f345b48",
+    "name": "未标名街段 7f345b48",
+    "lengthM": 618.36,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-89cf17778bb350ca",
+    "name": "未标名街段 8bb350ca",
+    "lengthM": 249.79,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-8b1768b7c6afbe9a",
+    "name": "未标名街段 c6afbe9a",
+    "lengthM": 210.88,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-8f0a67e3790a346d",
+    "name": "未标名街段 790a346d",
+    "lengthM": 600.33,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-8f153ec2f04078c5",
+    "name": "未标名街段 f04078c5",
+    "lengthM": 142.32,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-8fafd1f03cd30fdb",
+    "name": "未标名街段 3cd30fdb",
+    "lengthM": 563.27,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-9139ef45fcce1dcc",
+    "name": "未标名街段 fcce1dcc",
+    "lengthM": 264.96,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-93e669ad86f93c8c",
+    "name": "未标名街段 86f93c8c",
+    "lengthM": 141.45,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-944cbfd95e43a2ff",
+    "name": "未标名街段 5e43a2ff",
+    "lengthM": 282.94,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-95240afd5b908a74",
+    "name": "未标名街段 5b908a74",
+    "lengthM": 133.73,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-958782cb54b4bc13",
+    "name": "未标名街段 54b4bc13",
+    "lengthM": 138.03,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-9599553de4064a8c",
+    "name": "未标名街段 e4064a8c",
+    "lengthM": 138.78,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-9c6b50515cec922e",
+    "name": "未标名街段 5cec922e",
+    "lengthM": 418.39,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-9ddb9deb445df06b",
+    "name": "未标名街段 445df06b",
+    "lengthM": 326.05,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-a007e9d09132503e",
+    "name": "未标名街段 9132503e",
+    "lengthM": 133.52,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-a2c634f7b3e14269",
+    "name": "未标名街段 b3e14269",
+    "lengthM": 186.02,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-a56362e84f45759b",
+    "name": "未标名街段 4f45759b",
+    "lengthM": 480.46,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-a9d401d839e12e36",
+    "name": "未标名街段 39e12e36",
+    "lengthM": 166.56,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-abbe5451f4968db4",
+    "name": "未标名街段 f4968db4",
+    "lengthM": 200.67,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-ae71672626e77f03",
+    "name": "未标名街段 26e77f03",
+    "lengthM": 282.13,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-b62f95bf0fd5aa27",
+    "name": "未标名街段 0fd5aa27",
+    "lengthM": 207.6,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-b74ea7f2e271f5cf",
+    "name": "未标名街段 e271f5cf",
+    "lengthM": 245.28,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-bc49c23279bfcd8b",
+    "name": "未标名街段 79bfcd8b",
+    "lengthM": 171.52,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-bf4ed9ea483d3b9f",
+    "name": "未标名街段 483d3b9f",
+    "lengthM": 214.62,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-c32e980e6e7d1e21",
+    "name": "未标名街段 6e7d1e21",
+    "lengthM": 142.62,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-c3fb5da156548231",
+    "name": "未标名街段 56548231",
+    "lengthM": 130.17,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-cbffd089bfef0122",
+    "name": "未标名街段 bfef0122",
+    "lengthM": 224.62,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-d4797bb27341291a",
+    "name": "未标名街段 7341291a",
+    "lengthM": 125.96,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-d5768c9022968f6a",
+    "name": "未标名街段 22968f6a",
+    "lengthM": 173.61,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-d5b2d971f1f6a72b",
+    "name": "未标名街段 f1f6a72b",
+    "lengthM": 127.52,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-d64b782769be6220",
+    "name": "未标名街段 69be6220",
+    "lengthM": 206.58,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-d89ec71f181859d0",
+    "name": "未标名街段 181859d0",
+    "lengthM": 136.26,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-de07589172c1ddaa",
+    "name": "未标名街段 72c1ddaa",
+    "lengthM": 182.63,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-df42f965b8d902d4",
+    "name": "未标名街段 b8d902d4",
+    "lengthM": 419.6,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-e0e71c59c0c8a3fb",
+    "name": "未标名街段 c0c8a3fb",
+    "lengthM": 128.93,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-e227aab7ffc85f3f",
+    "name": "未标名街段 ffc85f3f",
+    "lengthM": 138.41,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-e45880c543ffb51b",
+    "name": "未标名街段 43ffb51b",
+    "lengthM": 672.71,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-eac43194f0027336",
+    "name": "未标名街段 f0027336",
+    "lengthM": 247.19,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-ed8c4a2aafba114d",
+    "name": "新门街",
+    "lengthM": 1274.08,
+    "highway": "secondary",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-ee3e56b224a8956c",
+    "name": "未标名街段 24a8956c",
+    "lengthM": 139.6,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-f5745f585c6d5278",
+    "name": "未标名街段 5c6d5278",
+    "lengthM": 153.52,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-f6d047529fd16961",
+    "name": "未标名街段 9fd16961",
+    "lengthM": 289.78,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-f89058e60af35272",
+    "name": "未标名街段 0af35272",
+    "lengthM": 126.37,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "海滨街道",
+    "roadId": "osm-road-lc-fb03615081015eb0",
+    "name": "未标名街段 81015eb0",
+    "lengthM": 260.21,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-0077b1376f13344b",
+    "name": "未标名街段 6f13344b",
+    "lengthM": 239.56,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-00a0716905182d1d",
+    "name": "未标名街段 05182d1d",
+    "lengthM": 779.68,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-00a213d15a0a5c69",
+    "name": "未标名街段 5a0a5c69",
+    "lengthM": 232.02,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-0347fc5ae0dd5f18",
+    "name": "未标名街段 e0dd5f18",
+    "lengthM": 2315.31,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-03d44927121d449d",
+    "name": "未标名街段 121d449d",
+    "lengthM": 182.84,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-0499bf9957f738e4",
+    "name": "未标名街段 57f738e4",
+    "lengthM": 281.44,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-0629e3b846953525",
+    "name": "未标名街段 46953525",
+    "lengthM": 208.99,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-0b5a8e0ba7b9aa18",
+    "name": "未标名街段 a7b9aa18",
+    "lengthM": 185.25,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-0cfb871cdf461be2",
+    "name": "未标名街段 df461be2",
+    "lengthM": 134.39,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-0d5318ab5de57582",
+    "name": "未标名街段 5de57582",
+    "lengthM": 132.4,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-10a60b075486e60d",
+    "name": "未标名街段 5486e60d",
+    "lengthM": 180.65,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-13e30a5a6bd02fca",
+    "name": "未标名街段 6bd02fca",
+    "lengthM": 142.29,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-1581b1b94f73b88b",
+    "name": "未标名街段 4f73b88b",
+    "lengthM": 199.71,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-1a5142e37011e0c5",
+    "name": "未标名街段 7011e0c5",
+    "lengthM": 135.15,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-2109e1571d6b4871",
+    "name": "未标名街段 1d6b4871",
+    "lengthM": 184.15,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-266a7671f0ee34a5",
+    "name": "未标名街段 f0ee34a5",
+    "lengthM": 244.36,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-290c2c85d69c1cee",
+    "name": "未标名街段 d69c1cee",
+    "lengthM": 132.13,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-2d4851d3d7da4b24",
+    "name": "未标名街段 d7da4b24",
+    "lengthM": 441.39,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-2ed594073a5aecf2",
+    "name": "未标名街段 3a5aecf2",
+    "lengthM": 1062.46,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-2ee4a90c7b0f02d5",
+    "name": "未标名街段 7b0f02d5",
+    "lengthM": 404.59,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-2fe70b1629b93b8f",
+    "name": "未标名街段 29b93b8f",
+    "lengthM": 473.37,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-3001f64e1e016f8f",
+    "name": "未标名街段 1e016f8f",
+    "lengthM": 346.85,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-3007752ce2c0087c",
+    "name": "未标名街段 e2c0087c",
+    "lengthM": 239.55,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-30b3209645ec32f1",
+    "name": "未标名街段 45ec32f1",
+    "lengthM": 202.41,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-339088cd3afd068f",
+    "name": "未标名街段 3afd068f",
+    "lengthM": 194.96,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-3b959d60408b1b3c",
+    "name": "未标名街段 408b1b3c",
+    "lengthM": 151.6,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-3c936aef2929cb49",
+    "name": "未标名街段 2929cb49",
+    "lengthM": 617.03,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-3db1cfb399b5944b",
+    "name": "未标名街段 99b5944b",
+    "lengthM": 130.9,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-44872988b9fdf4ef",
+    "name": "未标名街段 b9fdf4ef",
+    "lengthM": 272.89,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-499659d105222e58",
+    "name": "未标名街段 05222e58",
+    "lengthM": 279.99,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-4f2ed06bcbdf9ab4",
+    "name": "未标名街段 cbdf9ab4",
+    "lengthM": 238.63,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-4ffe2e12a7f94a0d",
+    "name": "未标名街段 a7f94a0d",
+    "lengthM": 240.04,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-515b8fffed6c7387",
+    "name": "未标名街段 ed6c7387",
+    "lengthM": 200.47,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-51c9c6a8f9402a00",
+    "name": "未标名街段 f9402a00",
+    "lengthM": 126.09,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-55277d2f63ff0e5e",
+    "name": "未标名街段 63ff0e5e",
+    "lengthM": 320.22,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-56861e6d362a958c",
+    "name": "未标名街段 362a958c",
+    "lengthM": 543.39,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-56aaed8f753087e6",
+    "name": "未标名街段 753087e6",
+    "lengthM": 145.66,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-5914735baf1a699d",
+    "name": "未标名街段 af1a699d",
+    "lengthM": 126.33,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-597a87260c1bc444",
+    "name": "未标名街段 0c1bc444",
+    "lengthM": 457.87,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-5b41ee5cddfae681",
+    "name": "未标名街段 ddfae681",
+    "lengthM": 146.77,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-5d661bc55742bd50",
+    "name": "未标名街段 5742bd50",
+    "lengthM": 188.09,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-62a74490bb5e245c",
+    "name": "未标名街段 bb5e245c",
+    "lengthM": 478.06,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-6332b4dc68290706",
+    "name": "未标名街段 68290706",
+    "lengthM": 368.02,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-6754320bec11c76a",
+    "name": "未标名街段 ec11c76a",
+    "lengthM": 150.07,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-6e68ae86fc6554ed",
+    "name": "未标名街段 fc6554ed",
+    "lengthM": 236.59,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-6f3b18509d88cf82",
+    "name": "未标名街段 9d88cf82",
+    "lengthM": 177.07,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-70089dbeb8190e61",
+    "name": "未标名街段 b8190e61",
+    "lengthM": 729.17,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-706bb7c70f85daf5",
+    "name": "未标名街段 0f85daf5",
+    "lengthM": 466.44,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-74848ee4534f43d5",
+    "name": "未标名街段 534f43d5",
+    "lengthM": 150.55,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-75fd9aa5239a0f53",
+    "name": "未标名街段 239a0f53",
+    "lengthM": 305.07,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-7886e9e87dc11287",
+    "name": "未标名街段 7dc11287",
+    "lengthM": 190.72,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-7b1297d170247df7",
+    "name": "未标名街段 70247df7",
+    "lengthM": 175.22,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-7dfde8b208d1cff7",
+    "name": "未标名街段 08d1cff7",
+    "lengthM": 970.24,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-7f533f04a7be50c6",
+    "name": "未标名街段 a7be50c6",
+    "lengthM": 227.23,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-808947f1f58d5e0a",
+    "name": "未标名街段 f58d5e0a",
+    "lengthM": 129.35,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-82a7b058fe5389cc",
+    "name": "未标名街段 fe5389cc",
+    "lengthM": 141.81,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-82b1aec05d472bbe",
+    "name": "未标名街段 5d472bbe",
+    "lengthM": 357.66,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-8969c73755f70b99",
+    "name": "未标名街段 55f70b99",
+    "lengthM": 449.93,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-9236b399febf480a",
+    "name": "未标名街段 febf480a",
+    "lengthM": 359.11,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-9238c4bdeb071745",
+    "name": "未标名街段 eb071745",
+    "lengthM": 239.89,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-925064c23bdb4d82",
+    "name": "未标名街段 3bdb4d82",
+    "lengthM": 151.24,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-97fccf244b1dc586",
+    "name": "未标名街段 4b1dc586",
+    "lengthM": 211.57,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-9c4ffebfe584e41f",
+    "name": "未标名街段 e584e41f",
+    "lengthM": 243.2,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-9c7b99a9dd182a07",
+    "name": "未标名街段 dd182a07",
+    "lengthM": 169.18,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-a0be51d7c58a432f",
+    "name": "未标名街段 c58a432f",
+    "lengthM": 169.19,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-a545a39649e814fb",
+    "name": "未标名街段 49e814fb",
+    "lengthM": 305.53,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-a6573e0880045749",
+    "name": "未标名街段 80045749",
+    "lengthM": 206.71,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-a8bd4d850b6fc8bb",
+    "name": "未标名街段 0b6fc8bb",
+    "lengthM": 235.44,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-aaedc821228a0aec",
+    "name": "未标名街段 228a0aec",
+    "lengthM": 215.84,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-ad9bf2502af43bcd",
+    "name": "未标名街段 2af43bcd",
+    "lengthM": 147.46,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-affb7b54c045f0d8",
+    "name": "未标名街段 c045f0d8",
+    "lengthM": 515.19,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-b093a963a270e76b",
+    "name": "未标名街段 a270e76b",
+    "lengthM": 303.27,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-b14fd0d2180271ee",
+    "name": "未标名街段 180271ee",
+    "lengthM": 143.5,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-b48673fa4dda6b52",
+    "name": "未标名街段 4dda6b52",
+    "lengthM": 197.67,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-b580d77bb8ca27c2",
+    "name": "未标名街段 b8ca27c2",
+    "lengthM": 151.85,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-ba9353e591613bdd",
+    "name": "未标名街段 91613bdd",
+    "lengthM": 271.9,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-bd66185f5507e80f",
+    "name": "未标名街段 5507e80f",
+    "lengthM": 756.49,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-be88290e27a2f40a",
+    "name": "未标名街段 27a2f40a",
+    "lengthM": 937.83,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-bfae1a7f86a406d4",
+    "name": "未标名街段 86a406d4",
+    "lengthM": 227.11,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-c3688fcb00e00986",
+    "name": "未标名街段 00e00986",
+    "lengthM": 212.87,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-c4a792d9e788fdb9",
+    "name": "未标名街段 e788fdb9",
+    "lengthM": 562.27,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-c719dd9868e69d96",
+    "name": "未标名街段 68e69d96",
+    "lengthM": 501.09,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-c85951eb51fc28a5",
+    "name": "未标名街段 51fc28a5",
+    "lengthM": 144.62,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-c8a6b8dec0b2e0c2",
+    "name": "未标名街段 c0b2e0c2",
+    "lengthM": 312.33,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-c98fd8d6777a966e",
+    "name": "未标名街段 777a966e",
+    "lengthM": 203.54,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-caa952f961a98572",
+    "name": "未标名街段 61a98572",
+    "lengthM": 745.34,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-ceb5acc32339fc48",
+    "name": "未标名街段 2339fc48",
+    "lengthM": 161.94,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-cf62f0532269c5e3",
+    "name": "未标名街段 2269c5e3",
+    "lengthM": 276.54,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-cfb0d88ed7c91ca7",
+    "name": "未标名街段 d7c91ca7",
+    "lengthM": 310.49,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-cfd12cf0d22eadec",
+    "name": "未标名街段 d22eadec",
+    "lengthM": 214.03,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-d43d1449970ec2c8",
+    "name": "未标名街段 970ec2c8",
+    "lengthM": 148.52,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-d6bb84c4fcec1184",
+    "name": "未标名街段 fcec1184",
+    "lengthM": 134.55,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-d7bdcda2dbc2f57e",
+    "name": "未标名街段 dbc2f57e",
+    "lengthM": 683.46,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-d85104030ca2da39",
+    "name": "未标名街段 0ca2da39",
+    "lengthM": 385.65,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-dca3541feaa40a1e",
+    "name": "未标名街段 eaa40a1e",
+    "lengthM": 421.57,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-dff71f28ab55a6c3",
+    "name": "未标名街段 ab55a6c3",
+    "lengthM": 135.68,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-e13ba98f18419010",
+    "name": "未标名街段 18419010",
+    "lengthM": 145,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-e2f3e2dc4f7226cb",
+    "name": "未标名街段 4f7226cb",
+    "lengthM": 203.29,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-e56a6ba16524f07e",
+    "name": "未标名街段 6524f07e",
+    "lengthM": 392.3,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-e5f9056034a2786c",
+    "name": "未标名街段 34a2786c",
+    "lengthM": 669.06,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-e9da714eb2e3d9fc",
+    "name": "未标名街段 b2e3d9fc",
+    "lengthM": 218.98,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-ea02442271ccc955",
+    "name": "未标名街段 71ccc955",
+    "lengthM": 555.08,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-eed484b14884f262",
+    "name": "未标名街段 4884f262",
+    "lengthM": 238.05,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-f6005581b712fa19",
+    "name": "未标名街段 b712fa19",
+    "lengthM": 163.68,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-f7dcec06cb6eb2de",
+    "name": "未标名街段 cb6eb2de",
+    "lengthM": 153.4,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-f89f0d3c44d03962",
+    "name": "未标名街段 44d03962",
+    "lengthM": 126.79,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "江南街道",
+    "roadId": "osm-road-lc-ff8fe4b685487b82",
+    "name": "未标名街段 85487b82",
+    "lengthM": 355.17,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-01f9fd324076e361",
+    "name": "未标名街段 4076e361",
+    "lengthM": 142.15,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-02e2b8ec7504c3cc",
+    "name": "笋江路",
+    "lengthM": 297.83,
+    "highway": "secondary",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-08f4d2d414a46a62",
+    "name": "未标名街段 14a46a62",
+    "lengthM": 233.42,
+    "highway": "path",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-095df387138a0ae2",
+    "name": "未标名街段 138a0ae2",
+    "lengthM": 129.55,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-09a3d90f8384f855",
+    "name": "未标名街段 8384f855",
+    "lengthM": 318.71,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-09ae8eec73baf896",
+    "name": "未标名街段 73baf896",
+    "lengthM": 156.49,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-0bf5ba53d9987cdf",
+    "name": "未标名街段 d9987cdf",
+    "lengthM": 321.18,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-1141f147c24b1bb1",
+    "name": "未标名街段 c24b1bb1",
+    "lengthM": 1579.75,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-134f25c07e72b1d7",
+    "name": "未标名街段 7e72b1d7",
+    "lengthM": 370.81,
+    "highway": "track",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-15603a003420d824",
+    "name": "未标名街段 3420d824",
+    "lengthM": 290.11,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-1988e6fcc1b5872a",
+    "name": "未标名街段 c1b5872a",
+    "lengthM": 439.29,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-1ff885a1b9554ef2",
+    "name": "未标名街段 b9554ef2",
+    "lengthM": 192.26,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-247304b7b495ecd6",
+    "name": "未标名街段 b495ecd6",
+    "lengthM": 209.82,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-26009c03af3c0868",
+    "name": "未标名街段 af3c0868",
+    "lengthM": 556.6,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-28e99a3760a3a8f5",
+    "name": "未标名街段 60a3a8f5",
+    "lengthM": 139.46,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-294c8e05ab490ff3",
+    "name": "未标名街段 ab490ff3",
+    "lengthM": 490.34,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-30f2e535677a0c6d",
+    "name": "未标名街段 677a0c6d",
+    "lengthM": 205.9,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-363e90d54ba6637e",
+    "name": "未标名街段 4ba6637e",
+    "lengthM": 324.87,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-424e7a3148521c74",
+    "name": "未标名街段 48521c74",
+    "lengthM": 370.26,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-442db192cf12e8fd",
+    "name": "未标名街段 cf12e8fd",
+    "lengthM": 233.42,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-480ab452620cb9b2",
+    "name": "繁荣大道",
+    "lengthM": 732.62,
+    "highway": "secondary",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-49e1c1c3c63aae3f",
+    "name": "未标名街段 c63aae3f",
+    "lengthM": 758.65,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-4b3a141dc6fe37e0",
+    "name": "未标名街段 c6fe37e0",
+    "lengthM": 223.76,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-4b82a982a8fbff75",
+    "name": "未标名街段 a8fbff75",
+    "lengthM": 147.09,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-4ffe703c44f49933",
+    "name": "未标名街段 44f49933",
+    "lengthM": 246.27,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-54b6f0152c05ecb7",
+    "name": "未标名街段 2c05ecb7",
+    "lengthM": 140.85,
+    "highway": "track",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-55f64908fd5062e4",
+    "name": "未标名街段 fd5062e4",
+    "lengthM": 134.33,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-56eadfd7dc13031b",
+    "name": "未标名街段 dc13031b",
+    "lengthM": 150.28,
+    "highway": "track",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-5715130a677b9506",
+    "name": "未标名街段 677b9506",
+    "lengthM": 259.94,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-5c38501887c8cc8c",
+    "name": "未标名街段 87c8cc8c",
+    "lengthM": 237.95,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-600923ca8fb08cc5",
+    "name": "未标名街段 8fb08cc5",
+    "lengthM": 204.57,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-621b226717f0e5dd",
+    "name": "未标名街段 17f0e5dd",
+    "lengthM": 541.48,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-6348c0f768ec579d",
+    "name": "未标名街段 68ec579d",
+    "lengthM": 359.38,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-6432c9c9290b151f",
+    "name": "未标名街段 290b151f",
+    "lengthM": 890.91,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-6bc1bcc77c62d6c1",
+    "name": "未标名街段 7c62d6c1",
+    "lengthM": 567.15,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-6e57a90f8890b400",
+    "name": "未标名街段 8890b400",
+    "lengthM": 353.99,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-6f6ee08b6d31b123",
+    "name": "未标名街段 6d31b123",
+    "lengthM": 127.64,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-6f7d71fc187289a8",
+    "name": "未标名街段 187289a8",
+    "lengthM": 361.45,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-717d35c760f9c842",
+    "name": "未标名街段 60f9c842",
+    "lengthM": 329.7,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-794c49580b20d6b9",
+    "name": "未标名街段 0b20d6b9",
+    "lengthM": 254.84,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-79c9f44a4a5d2713",
+    "name": "未标名街段 4a5d2713",
+    "lengthM": 151.59,
+    "highway": "track",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-79fa30c29001cae5",
+    "name": "未标名街段 9001cae5",
+    "lengthM": 308.31,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-7d40c4e0968c61ca",
+    "name": "未标名街段 968c61ca",
+    "lengthM": 165.53,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-8c65386fb74eb8f5",
+    "name": "未标名街段 b74eb8f5",
+    "lengthM": 313.47,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-93210664c202db47",
+    "name": "未标名街段 c202db47",
+    "lengthM": 289.83,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-938d99153b5e5674",
+    "name": "未标名街段 3b5e5674",
+    "lengthM": 598.22,
+    "highway": "track",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-98f0f706314b5fe3",
+    "name": "未标名街段 314b5fe3",
+    "lengthM": 189.93,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-98fc9471fb492b51",
+    "name": "未标名街段 fb492b51",
+    "lengthM": 344.58,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-9f9a17706445955a",
+    "name": "笋江路",
+    "lengthM": 210.66,
+    "highway": "secondary",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-a70b6cd7169c2d11",
+    "name": "未标名街段 169c2d11",
+    "lengthM": 285.84,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-a7780846eddd0558",
+    "name": "未标名街段 eddd0558",
+    "lengthM": 147,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-a81ba0a6be44faa1",
+    "name": "未标名街段 be44faa1",
+    "lengthM": 179.92,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-a8904fc0b869921c",
+    "name": "未标名街段 b869921c",
+    "lengthM": 564.87,
+    "highway": "track",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-ac712267e0738b74",
+    "name": "未标名街段 e0738b74",
+    "lengthM": 191.73,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-acc528a5f6a8d355",
+    "name": "未标名街段 f6a8d355",
+    "lengthM": 379.3,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-bed596ee57eaf7b8",
+    "name": "未标名街段 57eaf7b8",
+    "lengthM": 140,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-c116a8a13a6079f3",
+    "name": "未标名街段 3a6079f3",
+    "lengthM": 352.2,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-c7239370fed39aa5",
+    "name": "未标名街段 fed39aa5",
+    "lengthM": 1095.97,
+    "highway": "track",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-c8898c229fbfdfa3",
+    "name": "未标名街段 9fbfdfa3",
+    "lengthM": 319.09,
+    "highway": "track",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-c9e3c63d35a608fe",
+    "name": "金鲤大道",
+    "lengthM": 1138.85,
+    "highway": "secondary",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-cabce70069d99e68",
+    "name": "未标名街段 69d99e68",
+    "lengthM": 254.56,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-ced72d02fda988ed",
+    "name": "未标名街段 fda988ed",
+    "lengthM": 138.53,
+    "highway": "cycleway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-d7104b88d4a5bc12",
+    "name": "未标名街段 d4a5bc12",
+    "lengthM": 144.68,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-d9d6d04a91d628b9",
+    "name": "未标名街段 91d628b9",
+    "lengthM": 160.8,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-dce94fee99640ff0",
+    "name": "未标名街段 99640ff0",
+    "lengthM": 211.86,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-e17aa2bca81bb70e",
+    "name": "未标名街段 a81bb70e",
+    "lengthM": 125.13,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-e442f3c923bc48e5",
+    "name": "未标名街段 23bc48e5",
+    "lengthM": 138.57,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-e6b380a9a848674b",
+    "name": "未标名街段 a848674b",
+    "lengthM": 162.41,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-e70b91c4f5d277fb",
+    "name": "未标名街段 f5d277fb",
+    "lengthM": 800.3,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-ec6cd70801129212",
+    "name": "未标名街段 01129212",
+    "lengthM": 215.36,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-ed361dbad5f066ea",
+    "name": "未标名街段 d5f066ea",
+    "lengthM": 143.69,
+    "highway": "track",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-eea693530a7159cc",
+    "name": "未标名街段 0a7159cc",
+    "lengthM": 136.1,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-f172b0d591f17785",
+    "name": "未标名街段 91f17785",
+    "lengthM": 379.42,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-f4ee675913f675d0",
+    "name": "未标名街段 13f675d0",
+    "lengthM": 713.43,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-f6381ed0f17d8b71",
+    "name": "未标名街段 f17d8b71",
+    "lengthM": 731.62,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "浮桥街道",
+    "roadId": "osm-road-lc-fe8aded2b25f30a7",
+    "name": "繁荣大道",
+    "lengthM": 868.52,
+    "highway": "secondary",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-07501ee6d7d3e3ac",
+    "name": "未标名街段 d7d3e3ac",
+    "lengthM": 223.74,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-09d36ba40ad7678c",
+    "name": "未标名街段 0ad7678c",
+    "lengthM": 127.37,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-0dc49beb7d208555",
+    "name": "未标名街段 7d208555",
+    "lengthM": 248.6,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-101916fef1f70e3d",
+    "name": "未标名街段 f1f70e3d",
+    "lengthM": 143.87,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-10e0bd3a6249b36a",
+    "name": "未标名街段 6249b36a",
+    "lengthM": 1421.84,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-120ec6833c793c90",
+    "name": "未标名街段 3c793c90",
+    "lengthM": 214.64,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-15ffa164f0edf774",
+    "name": "未标名街段 f0edf774",
+    "lengthM": 585.37,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-1897306d740ce599",
+    "name": "未标名街段 740ce599",
+    "lengthM": 280.34,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-1939825055413422",
+    "name": "未标名街段 55413422",
+    "lengthM": 287.55,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-1b74f32287b951e0",
+    "name": "未标名街段 87b951e0",
+    "lengthM": 181.86,
+    "highway": "path",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-1e963807e218287e",
+    "name": "未标名街段 e218287e",
+    "lengthM": 718.33,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-20acecf7eff662c0",
+    "name": "未标名街段 eff662c0",
+    "lengthM": 257.63,
+    "highway": "path",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-21f663d8bb015356",
+    "name": "未标名街段 bb015356",
+    "lengthM": 244.97,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-21fe8a03ae694e1b",
+    "name": "未标名街段 ae694e1b",
+    "lengthM": 223.69,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-223c28f63022dbee",
+    "name": "未标名街段 3022dbee",
+    "lengthM": 352.25,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-22bea4653d7241fd",
+    "name": "未标名街段 3d7241fd",
+    "lengthM": 158.45,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-23d99348f644094f",
+    "name": "未标名街段 f644094f",
+    "lengthM": 210.71,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-24043827a7b65d2f",
+    "name": "未标名街段 a7b65d2f",
+    "lengthM": 250.9,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-26d233deb671b2ec",
+    "name": "未标名街段 b671b2ec",
+    "lengthM": 165.36,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-27e8c8926a38fc7e",
+    "name": "未标名街段 6a38fc7e",
+    "lengthM": 198.53,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-2e5002a25f219259",
+    "name": "未标名街段 5f219259",
+    "lengthM": 271.86,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-323b7fccf61a5d0f",
+    "name": "未标名街段 f61a5d0f",
+    "lengthM": 200.45,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-3251a7951a2bd31f",
+    "name": "未标名街段 1a2bd31f",
+    "lengthM": 1497.63,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-330d7c573032dae4",
+    "name": "未标名街段 3032dae4",
+    "lengthM": 149.61,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-344c62a4deca1227",
+    "name": "未标名街段 deca1227",
+    "lengthM": 533.26,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-35c28f4785c85636",
+    "name": "未标名街段 85c85636",
+    "lengthM": 227.34,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-3778f9dc7e161634",
+    "name": "未标名街段 7e161634",
+    "lengthM": 162.26,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-39bc5aaf3c91e190",
+    "name": "未标名街段 3c91e190",
+    "lengthM": 240.89,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-3d0a71af99c8ebbb",
+    "name": "未标名街段 99c8ebbb",
+    "lengthM": 399.74,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-3e59448a5f740008",
+    "name": "未标名街段 5f740008",
+    "lengthM": 406.21,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-3f0fdeb71be3d1ca",
+    "name": "未标名街段 1be3d1ca",
+    "lengthM": 195.54,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-40e6140d154d298d",
+    "name": "未标名街段 154d298d",
+    "lengthM": 177.75,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-430b33b9ddbeb1bc",
+    "name": "未标名街段 ddbeb1bc",
+    "lengthM": 147.6,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-43922a9711e07a82",
+    "name": "未标名街段 11e07a82",
+    "lengthM": 163.97,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-45f5e37b27a9f967",
+    "name": "未标名街段 27a9f967",
+    "lengthM": 368.88,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-4c42b857bcc29b6a",
+    "name": "未标名街段 bcc29b6a",
+    "lengthM": 296.67,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-4e668bd451ed1173",
+    "name": "未标名街段 51ed1173",
+    "lengthM": 1378.09,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-4ed7f228193aee4f",
+    "name": "未标名街段 193aee4f",
+    "lengthM": 193.12,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-53f34f932e5f50ee",
+    "name": "未标名街段 2e5f50ee",
+    "lengthM": 158.19,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-55a67f1687b2d71f",
+    "name": "未标名街段 87b2d71f",
+    "lengthM": 165.57,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-56f426966bac7f2e",
+    "name": "未标名街段 6bac7f2e",
+    "lengthM": 410.6,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-5ea1bacac25d3001",
+    "name": "未标名街段 c25d3001",
+    "lengthM": 152.76,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-612c29c84a355c6f",
+    "name": "未标名街段 4a355c6f",
+    "lengthM": 467.32,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-643cdec40faba0e9",
+    "name": "未标名街段 0faba0e9",
+    "lengthM": 156.6,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-645ffb8d25289709",
+    "name": "未标名街段 25289709",
+    "lengthM": 227.91,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-678dda2e238d4324",
+    "name": "未标名街段 238d4324",
+    "lengthM": 211.67,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-6ace82aa31dce141",
+    "name": "未标名街段 31dce141",
+    "lengthM": 143.41,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-6c37ed24de900120",
+    "name": "未标名街段 de900120",
+    "lengthM": 483.4,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-7a26ef907971176a",
+    "name": "未标名街段 7971176a",
+    "lengthM": 161.31,
+    "highway": "path",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-8096636e2c929957",
+    "name": "未标名街段 2c929957",
+    "lengthM": 240.54,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-826eaf420778fa5e",
+    "name": "未标名街段 0778fa5e",
+    "lengthM": 196.8,
+    "highway": "path",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-840c8d637d40350f",
+    "name": "未标名街段 7d40350f",
+    "lengthM": 505.55,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-850e50a922bc1f45",
+    "name": "未标名街段 22bc1f45",
+    "lengthM": 357.64,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-86c8380ed84bf937",
+    "name": "未标名街段 d84bf937",
+    "lengthM": 141.48,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-8d29a07afe7a47a6",
+    "name": "未标名街段 fe7a47a6",
+    "lengthM": 151.15,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-8d5534de854b0084",
+    "name": "未标名街段 854b0084",
+    "lengthM": 508.1,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-8fd002fceb3c283e",
+    "name": "未标名街段 eb3c283e",
+    "lengthM": 149.22,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-90787f42bef8aba5",
+    "name": "未标名街段 bef8aba5",
+    "lengthM": 146.43,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-90ace7288b4c78ae",
+    "name": "未标名街段 8b4c78ae",
+    "lengthM": 213.33,
+    "highway": "path",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-976207d6b681776d",
+    "name": "未标名街段 b681776d",
+    "lengthM": 222.23,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-9bed1f29c0dcd3a4",
+    "name": "未标名街段 c0dcd3a4",
+    "lengthM": 322.18,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-9d8efbe13d8af879",
+    "name": "未标名街段 3d8af879",
+    "lengthM": 285.54,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-9f95fde8499784b4",
+    "name": "未标名街段 499784b4",
+    "lengthM": 256.12,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-a76146befd8a8d07",
+    "name": "未标名街段 fd8a8d07",
+    "lengthM": 165.64,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-a7f424e8e3c7b661",
+    "name": "未标名街段 e3c7b661",
+    "lengthM": 177.46,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-a8f8efbc9744125c",
+    "name": "未标名街段 9744125c",
+    "lengthM": 215.05,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-aa9d465675cfe652",
+    "name": "未标名街段 75cfe652",
+    "lengthM": 286.91,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-b2955853e99adfe1",
+    "name": "未标名街段 e99adfe1",
+    "lengthM": 364.04,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-b3aa94d02e706732",
+    "name": "未标名街段 2e706732",
+    "lengthM": 164.05,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-b9f5ec61ffc6656d",
+    "name": "未标名街段 ffc6656d",
+    "lengthM": 150.34,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-c19a190980c03754",
+    "name": "未标名街段 80c03754",
+    "lengthM": 640.97,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-c36144fa796bbc9e",
+    "name": "未标名街段 796bbc9e",
+    "lengthM": 170.79,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-c3b4b1ff47be8a38",
+    "name": "未标名街段 47be8a38",
+    "lengthM": 205.84,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-c71aab84e4cba865",
+    "name": "未标名街段 e4cba865",
+    "lengthM": 215.52,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-c80b684aae6128d3",
+    "name": "未标名街段 ae6128d3",
+    "lengthM": 338.91,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-c866e96f76987a72",
+    "name": "未标名街段 76987a72",
+    "lengthM": 1063.27,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-cf3903ffd0f70cc4",
+    "name": "未标名街段 d0f70cc4",
+    "lengthM": 362.81,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-d7211dc16e813a37",
+    "name": "未标名街段 6e813a37",
+    "lengthM": 294.19,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-d8340d3204d5c548",
+    "name": "未标名街段 04d5c548",
+    "lengthM": 164.99,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-d951db8d0df9d4ae",
+    "name": "未标名街段 0df9d4ae",
+    "lengthM": 217.71,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-dbc462911299b254",
+    "name": "未标名街段 1299b254",
+    "lengthM": 226.14,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-ddab915502e046a6",
+    "name": "未标名街段 02e046a6",
+    "lengthM": 180.92,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-e0adedb561885dec",
+    "name": "未标名街段 61885dec",
+    "lengthM": 334.75,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-e26880e4f19baf22",
+    "name": "未标名街段 f19baf22",
+    "lengthM": 345.86,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-e972d1b82f6fb196",
+    "name": "未标名街段 2f6fb196",
+    "lengthM": 132.04,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-eb2cda14d7da63db",
+    "name": "未标名街段 d7da63db",
+    "lengthM": 139.41,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-ee0e1ccd2cadff45",
+    "name": "未标名街段 2cadff45",
+    "lengthM": 368.89,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-ee40b2ab09b734ed",
+    "name": "未标名街段 09b734ed",
+    "lengthM": 294.4,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-f1247debcd76cfd3",
+    "name": "未标名街段 cd76cfd3",
+    "lengthM": 153.25,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-f25ce6aa95a65f37",
+    "name": "未标名街段 95a65f37",
+    "lengthM": 1787.76,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-f46932ca7032bd8b",
+    "name": "未标名街段 7032bd8b",
+    "lengthM": 276.24,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-f521d82cea5684c2",
+    "name": "未标名街段 ea5684c2",
+    "lengthM": 748.4,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-f7f69a94fb541de9",
+    "name": "未标名街段 fb541de9",
+    "lengthM": 715.7,
+    "highway": "living_street",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-fa5024e7d7ebabc4",
+    "name": "未标名街段 d7ebabc4",
+    "lengthM": 261.5,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-faa7e0d610209264",
+    "name": "未标名街段 10209264",
+    "lengthM": 346.42,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-fd06a942f25006a1",
+    "name": "未标名街段 f25006a1",
+    "lengthM": 167.51,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-fe10d41b945f5e38",
+    "name": "未标名街段 945f5e38",
+    "lengthM": 136.29,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-fe35df55f02f72e6",
+    "name": "未标名街段 f02f72e6",
+    "lengthM": 349.49,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "金龙街道",
+    "roadId": "osm-road-lc-ffd625a8e28121fa",
+    "name": "未标名街段 e28121fa",
+    "lengthM": 512.54,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "常泰街道",
+    "roadId": "osm-road-lc-3050e8c6444a8e9f",
+    "name": "未标名街段 444a8e9f",
+    "lengthM": 970.81,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "常泰街道",
+    "roadId": "osm-road-lc-3345848dbd265a52",
+    "name": "未标名街段 bd265a52",
+    "lengthM": 1435.41,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "常泰街道",
+    "roadId": "osm-road-lc-5991928ef5e24e6a",
+    "name": "未标名街段 f5e24e6a",
+    "lengthM": 624.12,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "常泰街道",
+    "roadId": "osm-road-lc-9b7782e952429696",
+    "name": "未标名街段 52429696",
+    "lengthM": 164.87,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "常泰街道",
+    "roadId": "osm-road-lc-aef4190eeff48dcb",
+    "name": "未标名街段 eff48dcb",
+    "lengthM": 856.29,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "常泰街道",
+    "roadId": "osm-road-lc-b40b81cc35194642",
+    "name": "未标名街段 35194642",
+    "lengthM": 1077.77,
+    "highway": "unclassified",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "常泰街道",
+    "roadId": "osm-road-lc-c66a519b14c39dd5",
+    "name": "未标名街段 14c39dd5",
+    "lengthM": 160.59,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "常泰街道",
+    "roadId": "osm-road-lc-da15e3443f5339a9",
+    "name": "未标名街段 3f5339a9",
+    "lengthM": 156.37,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "常泰街道",
+    "roadId": "osm-road-lc-e0a42eba849ac64e",
+    "name": "未标名街段 849ac64e",
+    "lengthM": 140.97,
+    "highway": "service",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "常泰街道",
+    "roadId": "osm-road-lc-e26cc81d31c5a0c0",
+    "name": "未标名街段 31c5a0c0",
+    "lengthM": 172.39,
+    "highway": "footway",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  },
+  {
+    "town": "常泰街道",
+    "roadId": "osm-road-lc-ff5cad292ddc0330",
+    "name": "未标名街段 2ddc0330",
+    "lengthM": 309.22,
+    "highway": "residential",
+    "reason": "无对应建筑轮廓或逐时画面；保留在街段缺口清册，不进入渲染街景"
+  }
+]

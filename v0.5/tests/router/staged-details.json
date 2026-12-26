@@ -1,0 +1,1656 @@
+[
+ {
+  "id": "network:q5-path-bf0b5005a72ddd30",
+  "g": 174,
+  "h": -1,
+  "length": 4.577528183924288,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-37b1b69f34fcf8fb",
+  "g": 654,
+  "h": -1,
+  "length": 4.604501407749312,
+  "towns": [
+   "水头镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-af28a5a1750fc1d5",
+  "g": 176,
+  "h": -1,
+  "length": 4.7298411780456595,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-6bccb0d05a1fae90",
+  "g": 83,
+  "h": -1,
+  "length": 4.9001234890219365,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-42f50b004d60d5c4",
+  "g": 728,
+  "h": -1,
+  "length": 5.056876760709965,
+  "towns": [
+   "紫山镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-8c8e73546e76d43a",
+  "g": 180,
+  "h": -1,
+  "length": 5.0615376976752975,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-5e9eff1f4199c3f0",
+  "g": 169,
+  "h": -1,
+  "length": 5.064186373082411,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-d2bdfb0c64f7b69b",
+  "g": 168,
+  "h": -1,
+  "length": 5.072806438329425,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-15fda882ee038550",
+  "g": 167,
+  "h": -1,
+  "length": 5.145734689786538,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-27c2901066b21d95",
+  "g": 361,
+  "h": -1,
+  "length": 5.334045601810949,
+  "towns": [
+   "安海镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-4b775d132d26fa1a",
+  "g": 362,
+  "h": 361,
+  "length": 4.872496075719391,
+  "towns": [
+   "安海镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-01f8c122aa2b8684",
+  "g": 115,
+  "h": -1,
+  "length": 5.435298705127407,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-6205ae0c11e8a358",
+  "g": 222,
+  "h": -1,
+  "length": 6.05063442606374,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-9d005aaad7dd96e5",
+  "g": 691,
+  "h": -1,
+  "length": 6.349196575328692,
+  "towns": [
+   "水头镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-219510d25221d32d",
+  "g": 448,
+  "h": -1,
+  "length": 6.526797758131121,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-f8dc81b0aefb36c3",
+  "g": 746,
+  "h": -1,
+  "length": 6.622820165769297,
+  "towns": [
+   "清源街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-4cdc13fef8ce4bdb",
+  "g": 227,
+  "h": -1,
+  "length": 7.128412054287061,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-983458621c4f5b19",
+  "g": 187,
+  "h": -1,
+  "length": 7.441852732350287,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-b82e4b9e34abfb14",
+  "g": 225,
+  "h": -1,
+  "length": 7.583015679319776,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-1bf2c992fc79ee7f",
+  "g": 223,
+  "h": -1,
+  "length": 7.591030741455844,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-2bd9f983e59a9779",
+  "g": 230,
+  "h": -1,
+  "length": 7.738355010621839,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-3ceff19e8e3204ce",
+  "g": 477,
+  "h": -1,
+  "length": 7.788016435524255,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-d09bc14bd3edfab0",
+  "g": 220,
+  "h": -1,
+  "length": 7.898234814008088,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-1ddd81b6c30a86ec",
+  "g": 707,
+  "h": -1,
+  "length": 8.043824719150377,
+  "towns": [
+   "罗东镇"
+  ],
+  "count": 3
+ },
+ {
+  "id": "network:q5-path-59c2fe45945fcbb3",
+  "g": 231,
+  "h": -1,
+  "length": 8.494246489099536,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-661b63f8006c3b70",
+  "g": 226,
+  "h": -1,
+  "length": 8.527653934916566,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-1bc9fe8679b2b013",
+  "g": 224,
+  "h": -1,
+  "length": 9.039480023536358,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-27014022ffb4fa01",
+  "g": 228,
+  "h": -1,
+  "length": 9.622169277529226,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-0b29268d07475a71",
+  "g": 221,
+  "h": -1,
+  "length": 10.053032862947648,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-48b180d91c06ed42",
+  "g": 669,
+  "h": -1,
+  "length": 10.098438738675446,
+  "towns": [
+   "水头镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-1d9ca0b3a384024f",
+  "g": 229,
+  "h": -1,
+  "length": 10.117821549299672,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-33c2cfd8e543e4dc",
+  "g": 166,
+  "h": -1,
+  "length": 10.283656839922093,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-20961c19aa3152bd",
+  "g": 478,
+  "h": -1,
+  "length": 10.855191255457608,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-ed54950cd9c64ea8",
+  "g": 704,
+  "h": -1,
+  "length": 11.11317618909452,
+  "towns": [
+   "石井镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-06b6321d2d00951f",
+  "g": 203,
+  "h": -1,
+  "length": 11.839708687112703,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-739003c0224d9488",
+  "g": 597,
+  "h": -1,
+  "length": 11.929141969786318,
+  "towns": [
+   "锦尚镇"
+  ],
+  "count": 3
+ },
+ {
+  "id": "network:q5-path-5ad42b89d48e5ca0",
+  "g": 109,
+  "h": -1,
+  "length": 11.967368051645872,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-2bf1ec294f2c6cfe",
+  "g": 135,
+  "h": -1,
+  "length": 12.27503706593052,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-a96ffc7ff02d91c9",
+  "g": 711,
+  "h": -1,
+  "length": 12.374049371008086,
+  "towns": [
+   "山霞镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-569758f34d73f2c8",
+  "g": 200,
+  "h": -1,
+  "length": 12.74751427983599,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-2c708cb09cedc08b",
+  "g": 280,
+  "h": -1,
+  "length": 13.395754126203277,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-5b7d1961d1773c05",
+  "g": 422,
+  "h": -1,
+  "length": 13.494208996165323,
+  "towns": [
+   "金井镇"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-2097b39e5d210900",
+  "g": 198,
+  "h": -1,
+  "length": 13.619431182688544,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 8
+ },
+ {
+  "id": "network:q5-path-26651712ddd4e8c4",
+  "g": 624,
+  "h": -1,
+  "length": 13.640153325767425,
+  "towns": [
+   "螺阳镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-41bcbe443a76efcc",
+  "g": 574,
+  "h": -1,
+  "length": 13.97535786541696,
+  "towns": [
+   "山霞镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-a3985971ec37012a",
+  "g": 64,
+  "h": -1,
+  "length": 13.979745473667695,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-0ee943d66072fc10",
+  "g": 66,
+  "h": -1,
+  "length": 14.084514769555923,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-3000b72afc51c731",
+  "g": 559,
+  "h": -1,
+  "length": 14.80039450619291,
+  "towns": [
+   "宝盖镇"
+  ],
+  "count": 8
+ },
+ {
+  "id": "network:q5-path-a992dfa190e79e08",
+  "g": 242,
+  "h": -1,
+  "length": 15.103334755659542,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-48ebea3cb5c23d18",
+  "g": 476,
+  "h": -1,
+  "length": 15.662592139216544,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-c41087df8cb0d22b",
+  "g": 732,
+  "h": -1,
+  "length": 15.678859311274422,
+  "towns": [
+   "丰州镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-1b8fe71017620ee4",
+  "g": 643,
+  "h": -1,
+  "length": 15.818925744377133,
+  "towns": [
+   "河市镇",
+   "马甲镇"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-0839a5b96565e2c6",
+  "g": 744,
+  "h": -1,
+  "length": 16.12813807371455,
+  "towns": [
+   "清源街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-513ebfaf59cefec7",
+  "g": 575,
+  "h": -1,
+  "length": 16.20729649165761,
+  "towns": [
+   "东园镇"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-e6cd986d2b2b0169",
+  "g": 189,
+  "h": -1,
+  "length": 16.28217116590237,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-3d9cb4fc159d0e23",
+  "g": 679,
+  "h": -1,
+  "length": 16.445421401929284,
+  "towns": [
+   "石井镇"
+  ],
+  "count": 3
+ },
+ {
+  "id": "network:q5-path-576a34344f4158cf",
+  "g": 270,
+  "h": -1,
+  "length": 16.565426313062673,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-06f1b64a5c494742",
+  "g": 209,
+  "h": -1,
+  "length": 16.978981595185235,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-1e292c8f2b4ca41f",
+  "g": 219,
+  "h": 209,
+  "length": 8.914974370056909,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-107b11021902800a",
+  "g": 273,
+  "h": -1,
+  "length": 17.00876599451409,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-15a9db5d8c4ebf12",
+  "g": 201,
+  "h": 273,
+  "length": 11.405179662726535,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 4
+ },
+ {
+  "id": "network:q5-path-3c37469c7a3c81f8",
+  "g": 303,
+  "h": -1,
+  "length": 17.274766998563166,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 11
+ },
+ {
+  "id": "network:q5-path-5c21e770b3febeda",
+  "g": 461,
+  "h": -1,
+  "length": 19.057108135836955,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-f6948ff32a795755",
+  "g": 751,
+  "h": -1,
+  "length": 19.20522254902858,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-2c10f1e903923ad2",
+  "g": 614,
+  "h": -1,
+  "length": 19.451071949896576,
+  "towns": [
+   "涂岭镇"
+  ],
+  "count": 7
+ },
+ {
+  "id": "network:q5-path-dd38f48d1f969164",
+  "g": 274,
+  "h": -1,
+  "length": 19.99300687865632,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-3d08d83be8f562d2",
+  "g": 38,
+  "h": -1,
+  "length": 19.996325601913938,
+  "towns": [
+   "万安街道"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-4709de93e3fc2492",
+  "g": 312,
+  "h": -1,
+  "length": 20.159675096588543,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-dd751e55fe7f5918",
+  "g": 745,
+  "h": -1,
+  "length": 20.161244810077182,
+  "towns": [
+   "清源街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-a6975a610ae5c39e",
+  "g": 91,
+  "h": -1,
+  "length": 20.45209829461656,
+  "towns": [
+   "陈埭镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-59d5f5ed9fabe5e3",
+  "g": 537,
+  "h": -1,
+  "length": 20.539080677542913,
+  "towns": [
+   "洛阳镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-ad0b5f52c1ce1477",
+  "g": 444,
+  "h": -1,
+  "length": 20.643254688727765,
+  "towns": [
+   "陈埭镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-1f15a7ec9fff8abd",
+  "g": 82,
+  "h": -1,
+  "length": 20.858956178468972,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-3d21989a8aab8978",
+  "g": 642,
+  "h": -1,
+  "length": 21.138162240852225,
+  "towns": [
+   "河市镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-9341a700877e2161",
+  "g": 653,
+  "h": -1,
+  "length": 21.53632630249969,
+  "towns": [
+   "水头镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-e0fa863dbb062f4b",
+  "g": 750,
+  "h": -1,
+  "length": 22.018477749608365,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-bb09ac9235a70cb6",
+  "g": 502,
+  "h": -1,
+  "length": 22.07152077676503,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-0aeb557cfef826de",
+  "g": 503,
+  "h": 502,
+  "length": 20.310916141157776,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-3a7e9ad2c4953326",
+  "g": 580,
+  "h": -1,
+  "length": 22.272408076195063,
+  "towns": [
+   "东园镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-0645727bff720aac",
+  "g": 197,
+  "h": -1,
+  "length": 22.71791614677417,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 5
+ },
+ {
+  "id": "network:q5-path-07812feb7a52b291",
+  "g": 542,
+  "h": -1,
+  "length": 23.050245825563785,
+  "towns": [
+   "百崎回族乡"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-0b64bc44c2b19446",
+  "g": 445,
+  "h": -1,
+  "length": 23.303790191897747,
+  "towns": [
+   "陈埭镇"
+  ],
+  "count": 3
+ },
+ {
+  "id": "network:q5-path-1c59aa44682b5a11",
+  "g": 708,
+  "h": -1,
+  "length": 23.45966200769461,
+  "towns": [
+   "永宁镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-1adca75a8fe864f9",
+  "g": 748,
+  "h": -1,
+  "length": 23.727528646068446,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-561879a0aa440ba5",
+  "g": 749,
+  "h": 748,
+  "length": 9.780810546506816,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-a3b0120ba908e3c2",
+  "g": 71,
+  "h": 749,
+  "length": 13.450925438365681,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-e9c5ac0cefe4ac47",
+  "g": 70,
+  "h": 71,
+  "length": 18.559566239623265,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-6c711622e714a2ed",
+  "g": 482,
+  "h": -1,
+  "length": 24.06342123975138,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-9937647b7f2b1f93",
+  "g": 301,
+  "h": -1,
+  "length": 24.32667032063642,
+  "towns": [
+   "金井镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-6c43003032aef8a5",
+  "g": 359,
+  "h": -1,
+  "length": 26.45857889995155,
+  "towns": [
+   "金井镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-055b42c1b9af078f",
+  "g": 73,
+  "h": -1,
+  "length": 26.53907446200814,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-583fe345eba7e0d6",
+  "g": 355,
+  "h": -1,
+  "length": 27.091983163167463,
+  "towns": [
+   "金井镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-c021e22837cf4e4d",
+  "g": 583,
+  "h": -1,
+  "length": 28.07864310929187,
+  "towns": [
+   "崇武镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-c03a7a181c18cb8f",
+  "g": 425,
+  "h": -1,
+  "length": 28.090701106146543,
+  "towns": [
+   "安海镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-5b47640efb82d67f",
+  "g": 322,
+  "h": -1,
+  "length": 29.136614837476316,
+  "towns": [
+   "安海镇"
+  ],
+  "count": 3
+ },
+ {
+  "id": "network:q5-path-2628463a26835c65",
+  "g": 344,
+  "h": -1,
+  "length": 29.43520550628062,
+  "towns": [
+   "丰州镇"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-b4151e494b8cb019",
+  "g": 729,
+  "h": -1,
+  "length": 29.667347611419615,
+  "towns": [
+   "紫山镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-089ff6b659c2212e",
+  "g": 449,
+  "h": -1,
+  "length": 30.291741292438083,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-0c4cee01fd787ccf",
+  "g": 26,
+  "h": -1,
+  "length": 30.590437736884795,
+  "towns": [
+   "清源街道"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-b6d8c96a34990e32",
+  "g": 421,
+  "h": -1,
+  "length": 31.18009636667788,
+  "towns": [
+   "金井镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-8c0f4e121c22d6c8",
+  "g": 417,
+  "h": 421,
+  "length": 21.405783040308904,
+  "towns": [
+   "金井镇"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-8d5e1fb33c4bf2eb",
+  "g": 451,
+  "h": -1,
+  "length": 31.3389443387441,
+  "towns": [
+   "陈埭镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-b0b4bfed6d9c78a9",
+  "g": 81,
+  "h": -1,
+  "length": 33.244179476528785,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-c6464d9d526302d7",
+  "g": 431,
+  "h": 81,
+  "length": 16.865375176674927,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-7f39b347594728c7",
+  "g": 249,
+  "h": 81,
+  "length": 21.16445326691271,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-70ebe6b2dd46eac2",
+  "g": 130,
+  "h": -1,
+  "length": 33.66567873667019,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-3c239394061fb20f",
+  "g": 121,
+  "h": -1,
+  "length": 33.7555168518311,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-29d0f1b0cbd5c1dc",
+  "g": 392,
+  "h": -1,
+  "length": 34.05656706451554,
+  "towns": [
+   "水头镇",
+   "安海镇"
+  ],
+  "count": 11
+ },
+ {
+  "id": "network:q5-path-a845ac4f344f063f",
+  "g": 446,
+  "h": -1,
+  "length": 34.50916135725957,
+  "towns": [
+   "丰州镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-457c16dc040c32a9",
+  "g": 343,
+  "h": 446,
+  "length": 32.30278013088925,
+  "towns": [
+   "丰州镇"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-277d206593e8ea3d",
+  "g": 599,
+  "h": -1,
+  "length": 38.17362026936464,
+  "towns": [
+   "永宁镇"
+  ],
+  "count": 4
+ },
+ {
+  "id": "network:q5-path-3090d308463883d6",
+  "g": 193,
+  "h": 280,
+  "length": 38.42729117375375,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-b85fb209e96f37de",
+  "g": 191,
+  "h": 193,
+  "length": 35.94467554450928,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-5622a5f487cc0469",
+  "g": 456,
+  "h": -1,
+  "length": 39.28912161973198,
+  "towns": [
+   "梅岭街道"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-04c9c89ae9bd65fa",
+  "g": 457,
+  "h": 456,
+  "length": 35.616649456096994,
+  "towns": [
+   "梅岭街道"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-c8629fc03b4fc74b",
+  "g": 706,
+  "h": -1,
+  "length": 39.87880890898843,
+  "towns": [
+   "石井镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-6f5423a089419c05",
+  "g": 124,
+  "h": -1,
+  "length": 41.780311592257526,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-3ca512fadfc15347",
+  "g": 100,
+  "h": 124,
+  "length": 39.32781453678145,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 3
+ },
+ {
+  "id": "network:q5-path-36b1fcafde093cb0",
+  "g": 747,
+  "h": -1,
+  "length": 42.025070382538665,
+  "towns": [
+   "梅岭街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-485e238591f43ea2",
+  "g": 364,
+  "h": 322,
+  "length": 42.180798205207026,
+  "towns": [
+   "安海镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-538674db986e3569",
+  "g": 430,
+  "h": 461,
+  "length": 44.35890214611637,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-8502c1f964cb29ee",
+  "g": 37,
+  "h": -1,
+  "length": 45.01470336404349,
+  "towns": [
+   "万安街道"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-0758c5741a0699ee",
+  "g": 581,
+  "h": -1,
+  "length": 45.274016789595976,
+  "towns": [
+   "张坂镇"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-43ab7503243e680e",
+  "g": 87,
+  "h": -1,
+  "length": 47.78213159749165,
+  "towns": [
+   "深沪镇"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-9afc8329e6061e33",
+  "g": 293,
+  "h": -1,
+  "length": 48.920473245141615,
+  "towns": [
+   "陈埭镇"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-b9c944857abd31e8",
+  "g": 132,
+  "h": -1,
+  "length": 51.968450301490186,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-2ef1c305c358a3c9",
+  "g": 670,
+  "h": -1,
+  "length": 52.7153845078186,
+  "towns": [
+   "辋川镇"
+  ],
+  "count": 9
+ },
+ {
+  "id": "network:q5-path-js-r2-ba25a0302ba190",
+  "g": 411,
+  "h": -1,
+  "length": 53.661346586051216,
+  "towns": [
+   "东石镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-a1c8da5d7c1fbbdd",
+  "g": 122,
+  "h": 121,
+  "length": 54.87365552248386,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-bfe9a377fac4579c",
+  "g": 137,
+  "h": 109,
+  "length": 55.52481715854661,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-0a98399d8396d55f",
+  "g": 725,
+  "h": -1,
+  "length": 57.427973687995255,
+  "towns": [
+   "东桥镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-0042a60c1788022b",
+  "g": 248,
+  "h": -1,
+  "length": 58.4441651814108,
+  "towns": [
+   "临江街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-8ecde3197582b7b3",
+  "g": 454,
+  "h": -1,
+  "length": 58.46229585767896,
+  "towns": [
+   "梅岭街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-09bb112478bc8029",
+  "g": 638,
+  "h": -1,
+  "length": 59.27670335859056,
+  "towns": [
+   "涂岭镇"
+  ],
+  "count": 4
+ },
+ {
+  "id": "network:q5-path-8908f85065fa85d4",
+  "g": 326,
+  "h": -1,
+  "length": 60.318632589593584,
+  "towns": [
+   "陈埭镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-009b67d5729a93db",
+  "g": 646,
+  "h": -1,
+  "length": 61.97770257725067,
+  "towns": [
+   "石井镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-9a7622c40188d476",
+  "g": 710,
+  "h": -1,
+  "length": 64.12116343299043,
+  "towns": [
+   "永宁镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-0a20cc987bbd8ddd",
+  "g": 577,
+  "h": -1,
+  "length": 64.42635161087385,
+  "towns": [
+   "黄塘镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-59047805cdf35972",
+  "g": 678,
+  "h": -1,
+  "length": 66.98759731057608,
+  "towns": [
+   "黄塘镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-a6c42e7a8916220a",
+  "g": 673,
+  "h": -1,
+  "length": 70.322108187968,
+  "towns": [
+   "石井镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-54896e468ea81e09",
+  "g": 291,
+  "h": 454,
+  "length": 71.20143253280565,
+  "towns": [
+   "梅岭街道"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-6c1e43c5897bbd4c",
+  "g": 695,
+  "h": -1,
+  "length": 71.93310573025215,
+  "towns": [
+   "水头镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-240e8f181208f859",
+  "g": 705,
+  "h": -1,
+  "length": 73.43088891952037,
+  "towns": [
+   "石井镇"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-js-r2-26bf9e0a762e6d",
+  "g": 335,
+  "h": -1,
+  "length": 73.63155460335136,
+  "towns": [
+   "东石镇"
+  ],
+  "count": 4
+ },
+ {
+  "id": "network:q5-path-ba4923c4c2ffb77c",
+  "g": 640,
+  "h": 614,
+  "length": 73.98244289177386,
+  "towns": [
+   "涂岭镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-aa716a9f89333b46",
+  "g": 424,
+  "h": -1,
+  "length": 74.81978996716077,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-18654a2ae56618b8",
+  "g": 709,
+  "h": -1,
+  "length": 75.06533335995827,
+  "towns": [
+   "锦尚镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-73e9fe8a027b7f8d",
+  "g": 685,
+  "h": -1,
+  "length": 78.62280219955915,
+  "towns": [
+   "柳城街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-d0a1927b6e842540",
+  "g": 147,
+  "h": -1,
+  "length": 78.77484371496502,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-439c42d70d31691a",
+  "g": 46,
+  "h": -1,
+  "length": 81.83489334666518,
+  "towns": [
+   "安海镇"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-c81752b66a981ef7",
+  "g": 674,
+  "h": -1,
+  "length": 82.35637505439297,
+  "towns": [
+   "东岭镇",
+   "东桥镇",
+   "涂寨镇"
+  ],
+  "count": 7
+ },
+ {
+  "id": "network:q5-path-js-r2-722e105960db9b",
+  "g": 432,
+  "h": 335,
+  "length": 82.82903475337011,
+  "towns": [
+   "东石镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-b01d3abcf165d853",
+  "g": 543,
+  "h": -1,
+  "length": 82.85431971393015,
+  "towns": [
+   "黄塘镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-js-r2-00f70ee9fab796",
+  "g": 412,
+  "h": -1,
+  "length": 85.20776079677022,
+  "towns": [
+   "东石镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-c946e9eee5884ae4",
+  "g": 560,
+  "h": -1,
+  "length": 85.83567789678168,
+  "towns": [
+   "祥芝镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-8a9550c5b7339bbf",
+  "g": 90,
+  "h": -1,
+  "length": 85.9834874328289,
+  "towns": [
+   "深沪镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-78ead94ffc8c2935",
+  "g": 356,
+  "h": -1,
+  "length": 87.24588915651387,
+  "towns": [
+   "深沪镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-631495f2b2fa7054",
+  "g": 549,
+  "h": -1,
+  "length": 87.61350905944907,
+  "towns": [
+   "省新镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-57cee29286d9a3d8",
+  "g": 623,
+  "h": -1,
+  "length": 89.77826908556511,
+  "towns": [
+   "螺阳镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-36c2d5950b709d43",
+  "g": 127,
+  "h": -1,
+  "length": 92.31888540229004,
+  "towns": [
+   "东海街道"
+  ],
+  "count": 2
+ },
+ {
+  "id": "network:q5-path-692c328fb033a864",
+  "g": 538,
+  "h": -1,
+  "length": 92.8588552945178,
+  "towns": [
+   "螺阳镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-02ed3ddb8c0a8187",
+  "g": 544,
+  "h": -1,
+  "length": 95.53283145625385,
+  "towns": [
+   "石井镇"
+  ],
+  "count": 43
+ },
+ {
+  "id": "network:q5-path-65012633c2f90817",
+  "g": 717,
+  "h": 544,
+  "length": 13.014894976183438,
+  "towns": [
+   "石井镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-6ce11a57ce54fd42",
+  "g": 582,
+  "h": -1,
+  "length": 97.23971661069771,
+  "towns": [
+   "崇武镇"
+  ],
+  "count": 1
+ },
+ {
+  "id": "network:q5-path-28e225e8a78a414c",
+  "g": 598,
+  "h": -1,
+  "length": 97.5194289000327,
+  "towns": [
+   "永宁镇"
+  ],
+  "count": 1
+ }
+]

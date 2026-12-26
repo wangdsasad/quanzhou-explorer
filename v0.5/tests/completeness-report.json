@@ -1,0 +1,9 @@
+{
+  "corridors": 4979,
+  "buildings": 3908,
+  "evidence": 42,
+  "coveredTowns": 28,
+  "missingTowns": [],
+  "corridorErrors": [],
+  "errorsByCategory": {}
+}

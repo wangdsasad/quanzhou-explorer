@@ -1,0 +1,5 @@
+# v0.5 verifies scene data and source files by SHA-256 before export.
+v0.5/** -text
+网上泉州·百镇漫游.html -text
+v0.3/expansion/geo/base.json text eol=crlf
+v0.3/src/geometry.ts text eol=crlf

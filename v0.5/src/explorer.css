@@ -1,0 +1,332 @@
+#explorer{
+  --ex-gold:#ffd18b;--ex-muted:#a5b5bb;--ex-line:#ffffff18;--ex-bg:#111d23f7;
+  --ex-edge:clamp(14px,2vw,32px);--ex-width:clamp(310px,24vw,370px);
+  position:fixed;inset:0;margin:0;padding:0;border:none;border-radius:0;width:100%;height:100%;max-width:none;max-height:none;
+  overflow:hidden;background:#1d292e;color:#f2f5f3;font:14px/1.45 "Microsoft YaHei UI","PingFang SC",sans-serif;
+  isolation:isolate;user-select:none;overscroll-behavior:none;color-scheme:dark
+}
+#explorer:not([open]),#explorer [hidden]{display:none!important}
+#explorer::backdrop{background:#18242a}
+#explorer *{box-sizing:border-box}
+#explorer svg{display:block;width:19px;height:19px;flex:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none}
+#explorer button{border:none;color:inherit;background:transparent;font:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;padding:0;white-space:nowrap;border-radius:7px}
+#explorer button:hover{background:#ffffff12;color:#fff}
+#explorer :focus-visible{outline:2px solid var(--ex-gold);outline-offset:-2px}
+#explorerMap{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;outline:none!important}
+#explorer .ex-rail,#explorer .ex-tools>div:not(.ex-north),#explorer .ex-exit,#explorer .ex-gps{
+  background:var(--ex-bg);border:1px solid #d9ebf12e;box-shadow:0 6px 22px #06101747,0 1px 6px #09131733;border-radius:12px
+}
+#explorer .ex-rail{position:absolute;left:var(--ex-edge);top:var(--ex-edge);bottom:var(--ex-edge);width:var(--ex-width);display:flex;flex-direction:column;overflow:hidden;z-index:2;border-radius:16px}
+#explorer .ex-rail>*{flex:none}
+#explorer .ex-header,#explorer .ex-search,#explorer .ex-title,#explorer .ex-heading,#explorer .ex-bottom,#explorer .ex-actions,#explorer .ex-gps{display:flex;align-items:center}
+#explorer .ex-header{gap:12px;padding:21px 19px 18px}
+#explorer .ex-header .ex-emblem{width:44px;height:44px;color:var(--ex-gold);stroke-width:2}
+#explorer .ex-header strong{font-size:22px;letter-spacing:.13em;line-height:1.2}
+#explorer .ex-header small{display:block;font:600 10px/1 Arial,sans-serif;letter-spacing:.32em;color:var(--ex-gold);margin-top:5px}
+#explorer [data-action=fold]{display:none;margin-left:auto;width:36px;height:36px}
+#explorer .ex-search{margin:0 16px;gap:9px;padding:0 11px;border-radius:8px;border:1px solid #b8ced72b;background:#243238;color:#b7c8cc;height:42px}
+#explorer .ex-search:focus-within{border-color:var(--ex-gold)}
+#explorer .ex-search input{width:100%;min-width:0;height:100%;font:inherit;color:#f9fcff;background:none;border:none;padding:0;outline:0}
+#explorer .ex-search input::placeholder{color:#a1b1b8}
+#explorer .ex-search input::-webkit-search-cancel-button{display:none}
+#explorer .ex-search button{width:28px;height:28px}
+#explorer .ex-tabs,#explorer .ex-links{display:grid;grid-template-columns:repeat(4,1fr) 34px;gap:4px;padding:12px 16px 15px;color:#b9c9cc;border-bottom:1px solid var(--ex-line);font-size:13px}
+#explorer .ex-tabs button{height:32px}
+#explorer .ex-tabs button[aria-pressed=true]{background:var(--ex-gold);color:#212827;font-weight:700}
+#explorer .ex-filter{position:relative;display:grid;place-items:center;border-radius:7px;background:#ffffff0c}
+#explorer .ex-filter:hover,#explorer .ex-filter:focus-within,#explorer .ex-filter.ex-active{background:#ffd18b24;color:var(--ex-gold)}
+#explorer .ex-filter select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+#explorer .ex-heading{padding:16px 20px 9px;justify-content:space-between;color:#c5d2d5;font-size:13px;font-weight:600;letter-spacing:.06em}
+#explorer .ex-heading small{color:var(--ex-muted);font-size:12px;font-weight:400;letter-spacing:normal}
+#explorer .ex-rail .ex-list{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 9px 9px;scrollbar-width:thin;scrollbar-color:#53636a transparent}
+#explorer .ex-list [data-row]{width:100%;text-align:left;gap:10px;padding:11px 10px;border-radius:9px}
+#explorer .ex-list [data-row].ex-active{background:#ffd18b19;color:var(--ex-gold)}
+#explorer .ex-icon{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:color-mix(in srgb,var(--ex-color) 10%,transparent);color:var(--ex-color)}
+#explorer [data-row] div,#explorer .ex-title>div{min-width:0;flex:auto}
+#explorer [data-row] strong,#explorer [data-row] small,#explorer .ex-title small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#explorer [data-row] strong{font-size:14px;font-weight:600}
+#explorer [data-row] small,#explorer .ex-title small{font-size:12px;color:var(--ex-muted);margin-top:3px}
+#explorer [data-row] span{font:12px Arial,sans-serif;color:#acbfc5}
+#explorer [data-row]>svg{width:14px;height:14px;color:#819397}
+#explorer .ex-empty{text-align:center;color:var(--ex-muted);padding:25px 0}
+#explorer .ex-empty button{color:var(--ex-gold);padding:8px;margin:8px auto}
+#explorer .ex-links{grid-template-columns:repeat(4,1fr);padding:10px 8px 12px;border-top:1px solid var(--ex-line);border-bottom:none;gap:0}
+#explorer .ex-links button{padding:8px 0;gap:5px;font-size:12px}
+#explorer .ex-links svg{width:16px;height:16px;color:#dce6e4}
+#explorer .ex-card{padding:16px;background:linear-gradient(105deg,#263236,#1b292f);border-bottom:1px solid #ffda992e;max-height:60%;overflow:auto;scrollbar-width:thin}
+#explorer .ex-title{gap:10px}
+#explorer .ex-title strong{font-size:17px;line-height:1.32;overflow-wrap:anywhere}
+#explorer .ex-title button{width:30px;height:30px;flex:none}
+#explorer .ex-card p{font:13px/1.65 "Microsoft YaHei UI",sans-serif;color:#d2dedf;margin:12px 0 7px;max-height:5em;overflow:auto;scrollbar-width:thin}
+#explorer .ex-message{font-size:12px;color:var(--ex-gold);margin-bottom:12px}
+#explorer .ex-message[data-error=true]{color:#ffae99}
+#explorer .ex-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+#explorer .ex-actions button{height:37px;font-size:13px;background:#ffffff0e;border:1px solid var(--ex-line)}
+#explorer .ex-actions button:first-child{color:#242a2a;background:var(--ex-gold);font-weight:700}
+#explorer .ex-actions button:last-child{color:#95e8de}
+#explorer .ex-actions button:hover{filter:brightness(1.1);box-shadow:inset 0 0 0 1px #fff8}
+#explorer .ex-actions svg{width:16px;height:16px}
+#explorer .ex-exit{position:absolute;right:var(--ex-edge);top:var(--ex-edge);border-radius:9px}
+#explorer .ex-exit button{padding:0 15px;height:42px;font-size:13px;gap:8px}
+#explorer .ex-tools{position:absolute;right:var(--ex-edge);bottom:calc(var(--ex-edge) + 40px);display:grid;gap:10px;color:#ebf3f4}
+#explorer .ex-tools>div:not(.ex-north){padding:3px;border-radius:10px}
+#explorer .ex-tools button{width:40px;height:40px}
+#explorer .ex-tools button+button{border-top:1px solid var(--ex-line);border-top-left-radius:0;border-top-right-radius:0}
+#explorer .ex-tools [data-action=locate]{color:#69e6de}
+#explorer .ex-north{display:grid;justify-items:center;gap:2px;font:bold 12px Arial;color:#fff;text-shadow:0 1px 5px #0b151a;filter:drop-shadow(0 0 3px #122127);margin-bottom:6px}
+#explorer .ex-north svg{width:24px;height:26px}
+#explorer .ex-bottom{pointer-events:none;position:absolute;bottom:var(--ex-edge);left:calc(var(--ex-width) + var(--ex-edge) * 2);right:var(--ex-edge);justify-content:space-between;gap:15px;color:#e0ebea;font-size:12px;text-shadow:0 1px 3px #061014,0 0 4px #061014}
+#explorer .ex-scale{display:grid;gap:3px;justify-items:center;font:600 12px Arial;min-width:50px}
+#explorer .ex-scale i{height:6px;border:2px solid #f0f6f3;border-top:0;filter:drop-shadow(0 1px 1px #101d25)}
+#explorer .ex-tips{background:#101b21cd;padding:8px 16px;border-radius:18px}
+#explorer .ex-bottom small{font:11px Arial;color:#d8e1df}
+#explorer .ex-gps{position:absolute;left:calc(var(--ex-width) + var(--ex-edge) * 2);top:var(--ex-edge);max-width:calc(100% - var(--ex-width) - 220px);color:#e1c9ff;padding:3px;gap:3px;border-color:#c7a1ff80}
+#explorer .ex-gps button{height:36px;padding:0 10px;min-width:0}
+#explorer .ex-gps span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+@media(max-width:1000px){#explorer .ex-tips{display:none}}
+@media(max-height:650px){
+  #explorer{--ex-edge:10px}
+  #explorer .ex-header{padding:9px 15px}
+  #explorer .ex-header strong{font-size:17px}
+  #explorer .ex-header .ex-emblem{height:35px}
+  #explorer .ex-tabs{padding:7px 14px}
+  #explorer .ex-links{padding:3px 6px}
+  #explorer.ex-chosen .ex-heading,#explorer.ex-chosen .ex-list{display:none}
+  #explorer.ex-chosen .ex-card{flex:1;max-height:none}
+}
+@media(max-width:720px) and (orientation:portrait),(max-width:600px){
+  #explorer{--ex-edge:10px}
+  #explorer .ex-rail{top:auto;right:10px;width:auto;max-height:72%;bottom:max(10px,env(safe-area-inset-bottom));border-radius:15px}
+  #explorer .ex-header{padding:9px 14px 6px;gap:7px}
+  #explorer .ex-header .ex-emblem{width:28px;height:28px}
+  #explorer .ex-header strong{font-size:16px}
+  #explorer .ex-header small{display:inline-block;letter-spacing:.16em;font-size:9px;margin-left:9px}
+  #explorer [data-action=fold]{display:flex;height:29px;transform:rotate(180deg)}
+  #explorer.ex-expanded [data-action=fold]{transform:none}
+  #explorer .ex-search{height:40px;margin:0 12px}
+  #explorer .ex-search input{font-size:16px}
+  #explorer .ex-tabs{padding:8px 12px 10px;border:none}
+  #explorer:not(.ex-expanded) :is(.ex-heading,.ex-list,.ex-links),#explorer.ex-chosen:not(.ex-expanded) :is(.ex-header,.ex-search,.ex-tabs){display:none}
+  #explorer.ex-expanded .ex-rail{height:68%}
+  #explorer.ex-expanded .ex-card{display:none}
+  #explorer.ex-expanded .ex-heading{display:flex;padding:7px 17px}
+  #explorer.ex-expanded .ex-list{display:block}
+  #explorer .ex-links{padding:6px}
+  #explorer .ex-card{padding:12px;max-height:45vh!important;flex:initial!important}
+  #explorer .ex-card p{margin:7px 0;max-height:3.3em}
+  #explorer .ex-message{margin-bottom:8px}
+  #explorer .ex-tools{bottom:calc(var(--ex-sheet-pad,156px) + 32px);gap:6px}
+  #explorer.ex-tight .ex-north,#explorer.ex-expanded .ex-tools>div{display:none}
+  #explorer.ex-tight .ex-tools button{height:30px}
+  #explorer .ex-tools button{width:36px;height:36px}
+  #explorer .ex-exit button{font-size:0;gap:0;padding:0 11px;height:40px}
+  #explorer .ex-bottom{left:13px;right:13px;bottom:var(--ex-sheet-pad,156px)}
+  #explorer .ex-bottom small{font-size:10px}
+  #explorer .ex-gps{left:10px;max-width:calc(100% - 76px);font-size:12px}
+  #explorer .ex-gps button{height:34px}
+}
+@media(max-height:495px) and (orientation:landscape){
+  #explorer{--ex-width:265px;--ex-edge:7px}
+  #explorer .ex-header,#explorer .ex-north,#explorer .ex-bottom small{display:none}
+  #explorer .ex-search{margin:8px 10px 0;height:34px}
+  #explorer.ex-chosen :is(.ex-search,.ex-tabs){display:none}
+  #explorer .ex-tools{bottom:18px}
+  #explorer .ex-gps{max-width:calc(100% - var(--ex-width) - 148px)}
+}
+#explorer .ex-building-id{display:block;margin-top:9px;font:12px/1.45 Consolas,monospace;overflow-wrap:anywhere;user-select:text;color:#a9ded5}
+#explorer .ex-card[data-building-id]:not([data-building-id=""]) p{margin-top:4px;overflow-wrap:anywhere}
+
+#explorer .ex-key,#explorer .ex-warning{display:flex;align-items:center;gap:15px;font-size:12px;color:#b8c9cc;margin:0 0 8px}
+#explorer .ex-warning{color:#ffd18b}
+#explorer .ex-key span::before{content:'';display:inline-block;width:8px;height:8px;margin-right:5px;background:#ffd18b;border-radius:50%}
+#explorer .ex-key span+span::before{background:#65e4d3}
+
+#explorer .ex-detour{display:grid;grid-template-columns:1fr 1fr;margin:12px 0 8px;padding:9px 11px;background:#101c23a6;border-radius:8px;color:#b4c6cc;font-size:12px}
+#explorer .ex-detour div+div{border-left:1px solid var(--ex-line);padding-left:14px}
+#explorer .ex-detour strong{display:block;font-size:16px;line-height:1.4;color:#f4f6f8;font-variant-numeric:tabular-nums}
+#explorer .ex-detour div+div strong,#explorer .ex-detour-key{color:#ffbf78}
+#explorer .ex-detour-key{font-size:12px;display:flex;gap:6px;align-items:center}
+#explorer .ex-detour-key:before{content:'';display:block;width:27px;border-top:2px dashed currentColor}
+#explorer .ex-detour-card p{margin-top:5px;max-height:none}
+@media(max-width:720px) and (orientation:portrait),(max-width:600px){
+  #explorer .ex-detour{margin-top:6px;padding:5px 10px}
+  #explorer .ex-detour-card p{font-size:12px;line-height:1.48;margin-bottom:5px}
+  #explorer .ex-card.ex-detour-card{max-height:51vh!important}
+}
+
+#explorer .ex-crossing{margin-top:12px;padding:10px 11px;background:#15323a;border:1px solid #32616a;border-radius:8px;color:#d0e9ec;font:12px/1.6 "Microsoft YaHei UI",sans-serif}
+#explorer .ex-crossing strong{display:block;color:#94eee0;font-size:14px;font-variant-numeric:tabular-nums;margin-bottom:2px}
+#explorer .ex-spans{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+#explorer .ex-spans button{padding:5px 7px;gap:5px;border:1px solid #538087;border-radius:5px;color:#cef7ee;font-size:11px}
+#explorer .ex-spans svg{width:14px;height:14px}
+@media(max-width:720px) and (orientation:portrait),(max-width:600px){
+  #explorer .ex-card:has(.ex-crossing){max-height:54vh!important}
+  #explorer .ex-crossing{margin-top:8px;padding:7px 9px}
+  #explorer .ex-spans button{font-size:12px}
+}
+
+/* Reserve the action grid before allocating space to any long description. */
+#explorer .ex-rail .ex-card{display:flex;flex-direction:column;min-height:0;overflow:hidden;flex:0 1 auto}
+#explorer .ex-card .ex-title,#explorer .ex-card .ex-actions{flex:none}
+#explorer .ex-details{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#53636a transparent}
+#explorer .ex-card .ex-details p{max-height:none;overflow:visible}
+#explorer .ex-card .ex-actions{padding-top:5px}
+#explorer .ex-card .ex-message{margin-bottom:5px}
+#explorer .ex-spans{display:grid;grid-template-columns:repeat(auto-fit,minmax(108px,1fr))}
+#explorer .ex-spans button{min-width:0;padding:6px 3px;gap:3px}
+#explorer .ex-spans button:only-child{justify-self:start;padding:6px 10px}
+@media(max-height:830px) and (min-width:721px){
+  #explorer.ex-chosen .ex-rail:has(.ex-crossing,.ex-detour) :is(.ex-list,.ex-heading){display:none}
+  #explorer.ex-chosen .ex-rail:has(.ex-crossing,.ex-detour) .ex-card{max-height:none;flex:1 1 auto}
+}
+@media(max-height:650px) and (min-width:601px){
+  #explorer.ex-chosen .ex-rail .ex-card{flex:1 1 auto;max-height:none;padding:11px}
+}
+@media(max-height:500px) and (orientation:landscape){
+  #explorer .ex-title strong{font-size:15px}
+  #explorer .ex-card .ex-title{gap:6px}
+  #explorer .ex-card .ex-actions button{height:33px}
+  #explorer .ex-spans{grid-template-columns:repeat(auto-fit,minmax(95px,1fr))}
+  #explorer .ex-spans button{font-size:10px}
+}
+
+
+/* The town directory and the place results share one scrollable sheet. */
+#explorer [data-action=towns]{margin-left:auto;flex:none;gap:5px;padding:8px 10px;border:1px solid #d8b47760;background:#f4c68110;color:var(--ex-gold);font-size:13px;font-weight:600}
+#explorer [data-action=towns] svg{width:16px;height:16px}
+#explorer [data-action=towns]:is(:hover,[aria-pressed=true]){background:var(--ex-gold);color:#1b2a2e}
+#explorer [data-action=fold]{margin-left:0}
+#explorer .ex-stages,#explorer .ex-local{display:grid;margin:11px 15px 0;gap:4px;color:#bfcecf;font-size:13px}
+#explorer .ex-stages{grid-template-columns:repeat(5,minmax(0,1fr));padding:4px;background:#08161b90;border-radius:9px}
+#explorer .ex-stages button,#explorer .ex-local button{height:33px;min-width:0}
+#explorer :is(.ex-stages,.ex-local) button[aria-pressed=true]{background:#30494a;color:#89eee1;font-weight:600}
+#explorer .ex-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#explorer .ex-district{padding:0 6px 14px}
+#explorer [data-district]{width:100%;padding:9px 4px;justify-content:flex-start;gap:6px;color:#f5d6a3;font-size:14px}
+#explorer [data-district] small{margin-left:auto;color:#b3c4c5;font-size:12px}
+#explorer [data-district] svg,#explorer [data-action=moreTowns] svg{width:14px;height:14px}
+#explorer [data-town]{min-width:0;min-height:40px;background:#233239;padding:8px 9px;justify-content:space-between;border:1px solid #ffffff09;gap:4px}
+#explorer [data-town] b{font-weight:500;font-size:13px;text-align:left;white-space:normal;overflow-wrap:anywhere}
+#explorer [data-town] small{color:#88c9c1;font:12px Arial,sans-serif}
+#explorer [data-town] sup{color:var(--ex-gold);font-size:10px}
+#explorer [data-town]:hover{border-color:#80c9b8;background:#263f43}
+#explorer .ex-note{font-size:12px;color:#9bafb4;padding:0 10px 7px;line-height:1.6}
+#explorer .ex-suggest{padding:4px 7px}
+#explorer [data-action=moreTowns],#explorer [data-action=allDistricts]{color:#93dfd3;font-size:13px;padding:6px 7px}
+#explorer .ex-local{margin:7px 15px 8px;gap:3px}
+#explorer .ex-local>div{display:flex;gap:5px;align-items:center}
+#explorer .ex-local button{padding:0 8px}
+#explorer .ex-local button:not([data-action=reset]){flex:auto}
+#explorer .ex-local button[data-action=recenter]{justify-content:flex-start;padding-left:2px;color:#8ce1d3;font-size:15px}
+#explorer .ex-local small{color:#abc0c5;font-size:12px;overflow:hidden;text-overflow:ellipsis}
+#explorer .ex-local [data-action=entry]{color:var(--ex-gold);background:#ffd18b10}
+#explorer .ex-local [data-action=entry] svg{width:16px;height:16px}
+#explorer.ex-in-town .ex-heading{padding-top:9px;border-top:1px solid var(--ex-line)}
+@media(max-width:720px) and (orientation:portrait),(max-width:600px){
+  #explorer .ex-stages{margin:7px 12px}
+  #explorer [data-action=towns]{padding:6px 9px}
+  #explorer.ex-chosen:not(.ex-expanded) :is(.ex-stages,.ex-local){display:none}
+  #explorer.ex-browse.ex-expanded .ex-rail{height:58%}
+  #explorer:not(.ex-expanded) .ex-local [data-action=recenter]{font-size:14px}
+  #explorer.ex-in-town:not(.ex-expanded) .ex-search{display:none}
+}
+@media(max-width:385px){
+  #explorer .ex-header small{display:none}
+  #explorer .ex-local button{font-size:12px;padding:0 5px}
+}
+@media(max-height:495px) and (orientation:landscape){
+  #explorer:not(.ex-chosen) .ex-header{display:flex;padding:6px 10px 0}
+  #explorer .ex-header :is(.ex-emblem,small){display:none}
+  #explorer [data-action=towns]{padding:5px 9px}
+  #explorer.ex-chosen .ex-local{display:none}
+  #explorer .ex-local,#explorer .ex-stages{margin:4px 9px 5px;font-size:12px}
+  #explorer .ex-heading{padding:5px 11px}
+  #explorer .ex-links{padding:1px}
+}
+
+
+#explorer .ex-local .ex-start{margin-top:4px;border-top:1px solid var(--ex-line);padding-top:7px}
+#explorer .ex-start button[data-action=entry]{flex:1;justify-content:flex-start;text-align:left;height:46px}
+#explorer .ex-start :is(span,small,b){display:block;min-width:0;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#explorer .ex-start [data-action=entry] small{font-size:11px;color:#e2c496}
+#explorer .ex-start button:is([data-action=entryGod],[data-action=entryRoute]){flex:0 0 auto;font-size:12px;gap:4px;padding:0 6px;color:#96e6dc;background:#77cfc30e}
+#explorer .ex-start button[data-action=entryRoute]{background:var(--ex-gold);color:#16242b;font-weight:600}
+#explorer .ex-start button svg{width:15px;height:15px}
+#explorer.ex-chosen .ex-local .ex-start{display:none}
+#explorer [data-action=towns]{transition:none}
+@media(max-height:540px) and (orientation:landscape){
+  #explorer.ex-in-town .ex-header,#explorer.ex-in-town .ex-links{display:none}
+  #explorer .ex-local .ex-start{margin-top:0;padding-top:3px}
+}
+
+
+#explorer .ex-route-note{color:#bbd2d2;font-size:12px;line-height:1.4;margin-top:2px;flex:none}
+@media(max-height:500px) and (orientation:landscape){
+  #explorer .ex-route-note{font-size:11px}
+}
+
+#explorer .ex-card[data-stream=true] .ex-crossing{display:grid;grid-template-columns:1fr 1fr;gap:5px;align-items:center}
+#explorer .ex-card[data-stream=true] .ex-crossing :is(strong,div:not(.ex-spans)){grid-column:1/-1}
+#explorer .ex-card[data-stream=true] .ex-crossing strong{margin:0}
+#explorer .ex-card[data-stream=true] .ex-spans{margin-top:0;grid-template-columns:1fr}
+#explorer .ex-card[data-stream=true] .ex-spans [data-span],#explorer [data-bank]{padding:6px 3px;gap:4px;width:100%;height:32px;justify-content:center}
+#explorer [data-bank]{font-size:12px;color:#b8e5e1;background:#7fe0d412}
+#explorer [data-bank] svg{width:13px;height:13px}
+@media(max-width:720px){
+  #explorer .ex-card[data-stream=true] .ex-crossing{gap:3px;padding:6px 8px}
+  #explorer .ex-card[data-stream=true] .ex-building-id{margin-top:4px}
+}
+
+/* Review list and multimodal itinerary. Keep navigation controls outside the scroller. */
+#explorer .ex-rework-link{width:calc(100% - 12px);padding:9px 10px;margin:3px 6px 6px;justify-content:flex-start;gap:8px;color:#93e3da;border:1px solid #52928955;background:#233538;font-size:13px}
+#explorer .ex-rework-link small{margin-left:auto;color:#c0d1d0;font-size:12px}
+#explorer .ex-rework-link svg{width:16px;height:16px}
+#explorer .ex-review{display:flex;align-items:center;gap:1px;margin:8px 10px;padding:4px 0;border-bottom:1px solid var(--ex-line)}
+#explorer .ex-review button{flex:1 1 auto;min-width:0;font-size:12px;height:34px;color:#b9c9cc}
+#explorer .ex-review button[aria-pressed=true]{background:#30494a;color:#8fefde;font-weight:600}
+#explorer .ex-review [data-action=reset] svg{height:15px;width:15px}
+#explorer .ex-stepper{display:flex;align-items:center;justify-content:space-between;flex:none;font-size:12px;border-top:1px solid var(--ex-line);margin:6px 0 0;padding-top:3px;font-variant-numeric:tabular-nums;color:#97e1d5}
+#explorer .ex-stepper button{height:29px;width:43px;background:#ffffff09}
+#explorer .ex-stepper svg{height:16px}
+#explorer .ex-journey{display:grid;gap:3px;margin:8px 0;padding:8px;background:#0d1e26aa;border-radius:8px}
+#explorer .ex-journey>div,#explorer .ex-journey>button{display:flex;align-items:center;justify-content:space-between;font-size:12px;gap:6px}
+#explorer .ex-journey>div{padding:0 6px 4px;color:#f7e0b7}
+#explorer .ex-journey>div button{font-size:12px;padding:3px 7px;background:#ffffff0c}
+#explorer .ex-journey button[data-leg]{padding:7px 5px;color:#dcc4ff;background:#b58deb0b;min-width:0;text-align:left}
+#explorer .ex-journey button[data-mode=ferry]{color:#7ae8ff;background:#478ba724}
+#explorer .ex-journey [data-leg] span{flex:auto;min-width:0;text-overflow:ellipsis;overflow:hidden}
+#explorer .ex-journey svg{width:15px;height:15px}
+#explorer .ex-journey [data-leg] b{font-weight:500;font-variant-numeric:tabular-nums}
+#explorer .ex-journey small{color:#b6c7c9;font-size:12px;padding:4px 5px}
+#explorer :is([data-layer],[data-service],[data-action=connections]){justify-content:flex-start;background:#16353c;color:#8ce9f7;font-size:12px;padding:9px 10px;gap:8px;width:100%;margin:8px 0 4px;white-space:normal;text-align:left}
+#explorer [data-service] small{display:block;color:#aacad0;margin-top:2px;font-size:11px}
+#explorer [data-service] span{flex:auto}
+#explorer :is([data-layer],[data-action=connections]){color:#ffd799;background:#ffbc690e}
+#explorer :is([data-layer],[data-service],[data-action=connections]) svg:last-child{margin-left:auto;width:15px}
+#explorer.ex-chosen .ex-rail:has(.ex-journey) :is(.ex-heading,.ex-list){display:none}
+#explorer.ex-chosen .ex-rail .ex-card:has(.ex-journey){flex:1 1 auto;max-height:none}
+@media(max-width:720px) and (orientation:portrait),(max-width:600px){
+  #explorer.ex-chosen:not(.ex-expanded) .ex-review{display:none}
+  #explorer.ex-expanded.ex-chosen .ex-rail:has(.ex-journey) .ex-heading{display:flex}
+  #explorer.ex-expanded.ex-chosen .ex-rail:has(.ex-journey) .ex-list{display:block}
+  #explorer.ex-chosen:not(.ex-expanded) .ex-card:has(.ex-journey){max-height:55vh!important}
+  #explorer .ex-journey{gap:2px;padding:4px;margin:6px 0}
+  #explorer .ex-journey button[data-leg]{padding:5px}
+  #explorer .ex-journey small{padding:3px 4px;line-height:1.35}
+  #explorer .ex-stepper{margin:3px 0 0}
+  #explorer .ex-journey>div{padding-bottom:1px}
+}
+@media(max-height:500px) and (orientation:landscape){
+  #explorer.ex-chosen .ex-review{display:none}
+  #explorer .ex-review{margin:3px 6px;padding-bottom:2px}
+  #explorer .ex-journey{padding:3px;margin:4px 0}
+  #explorer .ex-journey button[data-leg]{padding:5px 2px}
+  #explorer .ex-stepper button{height:26px}
+}
+
+
+#explorer .ex-more{padding:3px 0;margin-bottom:4px}
+#explorer .ex-more summary{cursor:pointer;color:#b6d8d6;font-size:12px;line-height:1.8}
+#explorer [data-onboard=true] .ex-actions{grid-template-columns:1fr}
+#explorer [data-onboard=true] .ex-actions button:not([data-action=route],[data-action=clear]){display:none}
+

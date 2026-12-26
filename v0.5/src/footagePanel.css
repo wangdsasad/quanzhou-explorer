@@ -1,0 +1,15 @@
+.fp-review{color:#173a31;margin:12px 0 16px;padding:12px 13px;border:1px solid #c0d0bf;border-left:3px solid #17594b;border-radius:7px;background:#f9f7ee;overflow-wrap:anywhere}
+#streetDetails .fp-review h4{margin:0 0 8px;color:#17594b;font-size:15px}
+#streetDetails .fp-review p{margin:5px 0;line-height:1.55;white-space:normal;max-height:none;overflow:visible}
+.fp-review details{border-top:1px solid #a9b9a9;padding:6px 0}
+.fp-review summary{cursor:pointer;min-height:31px;line-height:1.45;padding:6px 0;color:#85412b}
+.fp-review small{display:block;margin:5px 0;font-size:12px;line-height:1.5;color:#445d52}
+.fp-review a{display:inline-block;padding:7px 0;color:#85412b;text-decoration:underline;text-underline-offset:3px}
+.fp-review .fp-param{border-radius:5px;background:#e1eadd;padding:8px 10px;margin:4px 0}
+.fp-review i{display:inline-block;width:12px;height:12px;border-radius:3px;border:1px solid #fff7;margin-right:6px;vertical-align:-1px}
+
+.fp-state{display:block;font-size:12px;letter-spacing:.04em;color:#17594b;margin:0 0 5px}
+
+#streetDetails .fp-review .fp-view{display:inline-block;width:auto;margin:3px 0;padding:8px 16px;min-height:38px;background:#17594b;color:#fff;border-radius:5px;font-weight:700;cursor:pointer}
+
+#streetDetails .fp-review :is(b,summary,small,a,.fp-state){font-size:13px;line-height:1.5}#streetDetails .fp-review summary{font-weight:700}#streetDetails .fp-review .fp-param p{font-size:12px}

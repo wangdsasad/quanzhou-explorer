@@ -1,0 +1,664 @@
+{
+ "summary": {
+  "segments": 11033,
+  "unique": 9587,
+  "found": 9587,
+  "maxDeviation": 0.0102,
+  "errors": 0,
+  "byBasis": {
+   "boundary": 51,
+   "place": 21
+  }
+ },
+ "towns": [
+  {
+   "district": "丰泽区",
+   "town": "清源街道",
+   "basis": "boundary",
+   "ways": 332,
+   "segments": 379,
+   "km": 107.45,
+   "bad": 0
+  },
+  {
+   "district": "丰泽区",
+   "town": "东海街道",
+   "basis": "boundary",
+   "ways": 447,
+   "segments": 556,
+   "km": 181.58,
+   "bad": 0
+  },
+  {
+   "district": "鲤城区",
+   "town": "临江街道",
+   "basis": "boundary",
+   "ways": 96,
+   "segments": 142,
+   "km": 15.07,
+   "bad": 0
+  },
+  {
+   "district": "晋江市",
+   "town": "梅岭街道",
+   "basis": "boundary",
+   "ways": 132,
+   "segments": 152,
+   "km": 62.52,
+   "bad": 0
+  },
+  {
+   "district": "晋江市",
+   "town": "陈埭镇",
+   "basis": "boundary",
+   "ways": 292,
+   "segments": 325,
+   "km": 194.74,
+   "bad": 0
+  },
+  {
+   "district": "晋江市",
+   "town": "安海镇",
+   "basis": "boundary",
+   "ways": 288,
+   "segments": 328,
+   "km": 217.42,
+   "bad": 0
+  },
+  {
+   "district": "晋江市",
+   "town": "深沪镇",
+   "basis": "boundary",
+   "ways": 116,
+   "segments": 126,
+   "km": 94.57,
+   "bad": 0
+  },
+  {
+   "district": "晋江市",
+   "town": "金井镇",
+   "basis": "boundary",
+   "ways": 450,
+   "segments": 489,
+   "km": 234.44,
+   "bad": 0
+  },
+  {
+   "district": "洛江区",
+   "town": "万安街道",
+   "basis": "boundary",
+   "ways": 94,
+   "segments": 104,
+   "km": 59.1,
+   "bad": 0
+  },
+  {
+   "district": "洛江区",
+   "town": "双阳街道",
+   "basis": "boundary",
+   "ways": 31,
+   "segments": 36,
+   "km": 54.07,
+   "bad": 0
+  },
+  {
+   "district": "洛江区",
+   "town": "罗溪镇",
+   "basis": "boundary",
+   "ways": 45,
+   "segments": 52,
+   "km": 49.47,
+   "bad": 0
+  },
+  {
+   "district": "洛江区",
+   "town": "马甲镇",
+   "basis": "boundary",
+   "ways": 61,
+   "segments": 66,
+   "km": 72.9,
+   "bad": 0
+  },
+  {
+   "district": "洛江区",
+   "town": "河市镇",
+   "basis": "boundary",
+   "ways": 155,
+   "segments": 163,
+   "km": 108.12,
+   "bad": 0
+  },
+  {
+   "district": "洛江区",
+   "town": "虹山乡",
+   "basis": "boundary",
+   "ways": 35,
+   "segments": 35,
+   "km": 20.94,
+   "bad": 0
+  },
+  {
+   "district": "泉州台商投资区",
+   "town": "张坂镇",
+   "basis": "boundary",
+   "ways": 191,
+   "segments": 219,
+   "km": 191.59,
+   "bad": 0
+  },
+  {
+   "district": "泉州台商投资区",
+   "town": "洛阳镇",
+   "basis": "boundary",
+   "ways": 123,
+   "segments": 135,
+   "km": 112.46,
+   "bad": 0
+  },
+  {
+   "district": "泉州台商投资区",
+   "town": "东园镇",
+   "basis": "boundary",
+   "ways": 268,
+   "segments": 298,
+   "km": 197.9,
+   "bad": 0
+  },
+  {
+   "district": "泉州台商投资区",
+   "town": "百崎回族乡",
+   "basis": "boundary",
+   "ways": 76,
+   "segments": 85,
+   "km": 59.11,
+   "bad": 0
+  },
+  {
+   "district": "石狮市",
+   "town": "湖滨街道",
+   "basis": "boundary",
+   "ways": 230,
+   "segments": 241,
+   "km": 76.58,
+   "bad": 0
+  },
+  {
+   "district": "石狮市",
+   "town": "凤里街道",
+   "basis": "boundary",
+   "ways": 101,
+   "segments": 110,
+   "km": 40.44,
+   "bad": 0
+  },
+  {
+   "district": "石狮市",
+   "town": "灵秀镇",
+   "basis": "boundary",
+   "ways": 165,
+   "segments": 173,
+   "km": 111.27,
+   "bad": 0
+  },
+  {
+   "district": "石狮市",
+   "town": "宝盖镇",
+   "basis": "boundary",
+   "ways": 284,
+   "segments": 299,
+   "km": 161.09,
+   "bad": 0
+  },
+  {
+   "district": "石狮市",
+   "town": "蚶江镇",
+   "basis": "boundary",
+   "ways": 247,
+   "segments": 259,
+   "km": 185.13,
+   "bad": 0
+  },
+  {
+   "district": "石狮市",
+   "town": "永宁镇",
+   "basis": "boundary",
+   "ways": 330,
+   "segments": 336,
+   "km": 153.51,
+   "bad": 0
+  },
+  {
+   "district": "石狮市",
+   "town": "祥芝镇",
+   "basis": "boundary",
+   "ways": 168,
+   "segments": 177,
+   "km": 92.32,
+   "bad": 0
+  },
+  {
+   "district": "石狮市",
+   "town": "鸿山镇",
+   "basis": "boundary",
+   "ways": 134,
+   "segments": 139,
+   "km": 85.47,
+   "bad": 0
+  },
+  {
+   "district": "石狮市",
+   "town": "锦尚镇",
+   "basis": "boundary",
+   "ways": 204,
+   "segments": 215,
+   "km": 96.18,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "溪美街道",
+   "basis": "place",
+   "ways": 56,
+   "segments": 62,
+   "km": 22.11,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "柳城街道",
+   "basis": "place",
+   "ways": 101,
+   "segments": 112,
+   "km": 56.94,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "美林街道",
+   "basis": "place",
+   "ways": 72,
+   "segments": 84,
+   "km": 38.38,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "省新镇",
+   "basis": "place",
+   "ways": 41,
+   "segments": 58,
+   "km": 32.25,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "东田镇",
+   "basis": "place",
+   "ways": 55,
+   "segments": 61,
+   "km": 29.89,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "英都镇",
+   "basis": "place",
+   "ways": 50,
+   "segments": 57,
+   "km": 25.63,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "翔云镇",
+   "basis": "place",
+   "ways": 22,
+   "segments": 23,
+   "km": 13.45,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "金淘镇",
+   "basis": "place",
+   "ways": 137,
+   "segments": 149,
+   "km": 60.47,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "诗山镇",
+   "basis": "place",
+   "ways": 36,
+   "segments": 42,
+   "km": 16.79,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "蓬华镇",
+   "basis": "place",
+   "ways": 17,
+   "segments": 21,
+   "km": 15.59,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "码头镇",
+   "basis": "place",
+   "ways": 15,
+   "segments": 21,
+   "km": 16.41,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "九都镇",
+   "basis": "place",
+   "ways": 4,
+   "segments": 5,
+   "km": 8.3,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "乐峰镇",
+   "basis": "place",
+   "ways": 51,
+   "segments": 57,
+   "km": 20.84,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "罗东镇",
+   "basis": "place",
+   "ways": 35,
+   "segments": 42,
+   "km": 21.7,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "梅山镇",
+   "basis": "place",
+   "ways": 46,
+   "segments": 54,
+   "km": 33.05,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "洪濑镇",
+   "basis": "boundary",
+   "ways": 94,
+   "segments": 99,
+   "km": 105.91,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "洪梅镇",
+   "basis": "place",
+   "ways": 9,
+   "segments": 13,
+   "km": 10.61,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "康美镇",
+   "basis": "place",
+   "ways": 44,
+   "segments": 66,
+   "km": 48.8,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "丰州镇",
+   "basis": "boundary",
+   "ways": 486,
+   "segments": 499,
+   "km": 183.26,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "霞美镇",
+   "basis": "boundary",
+   "ways": 163,
+   "segments": 164,
+   "km": 123.85,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "官桥镇",
+   "basis": "place",
+   "ways": 153,
+   "segments": 169,
+   "km": 62.29,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "水头镇",
+   "basis": "boundary",
+   "ways": 539,
+   "segments": 551,
+   "km": 266.7,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "石井镇",
+   "basis": "boundary",
+   "ways": 603,
+   "segments": 610,
+   "km": 315.52,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "眉山乡",
+   "basis": "place",
+   "ways": 22,
+   "segments": 27,
+   "km": 21.89,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "向阳乡",
+   "basis": "place",
+   "ways": 4,
+   "segments": 11,
+   "km": 12.6,
+   "bad": 0
+  },
+  {
+   "district": "南安市",
+   "town": "仑苍镇",
+   "basis": "place",
+   "ways": 60,
+   "segments": 82,
+   "km": 40.43,
+   "bad": 0
+  },
+  {
+   "district": "惠安县",
+   "town": "螺城镇",
+   "basis": "boundary",
+   "ways": 180,
+   "segments": 186,
+   "km": 94.25,
+   "bad": 0
+  },
+  {
+   "district": "惠安县",
+   "town": "螺阳镇",
+   "basis": "boundary",
+   "ways": 153,
+   "segments": 177,
+   "km": 103.0,
+   "bad": 0
+  },
+  {
+   "district": "惠安县",
+   "town": "黄塘镇",
+   "basis": "boundary",
+   "ways": 174,
+   "segments": 185,
+   "km": 127.9,
+   "bad": 0
+  },
+  {
+   "district": "惠安县",
+   "town": "紫山镇",
+   "basis": "boundary",
+   "ways": 170,
+   "segments": 187,
+   "km": 132.78,
+   "bad": 0
+  },
+  {
+   "district": "惠安县",
+   "town": "辋川镇",
+   "basis": "boundary",
+   "ways": 217,
+   "segments": 226,
+   "km": 171.26,
+   "bad": 0
+  },
+  {
+   "district": "惠安县",
+   "town": "涂寨镇",
+   "basis": "boundary",
+   "ways": 114,
+   "segments": 127,
+   "km": 89.29,
+   "bad": 0
+  },
+  {
+   "district": "惠安县",
+   "town": "东岭镇",
+   "basis": "boundary",
+   "ways": 91,
+   "segments": 100,
+   "km": 71.47,
+   "bad": 0
+  },
+  {
+   "district": "惠安县",
+   "town": "东桥镇",
+   "basis": "boundary",
+   "ways": 82,
+   "segments": 94,
+   "km": 96.54,
+   "bad": 0
+  },
+  {
+   "district": "惠安县",
+   "town": "崇武镇",
+   "basis": "boundary",
+   "ways": 144,
+   "segments": 148,
+   "km": 87.55,
+   "bad": 0
+  },
+  {
+   "district": "惠安县",
+   "town": "山霞镇",
+   "basis": "boundary",
+   "ways": 108,
+   "segments": 113,
+   "km": 89.07,
+   "bad": 0
+  },
+  {
+   "district": "惠安县",
+   "town": "小岞镇",
+   "basis": "boundary",
+   "ways": 18,
+   "segments": 19,
+   "km": 20.43,
+   "bad": 0
+  },
+  {
+   "district": "惠安县",
+   "town": "净峰镇",
+   "basis": "boundary",
+   "ways": 61,
+   "segments": 61,
+   "km": 54.86,
+   "bad": 0
+  },
+  {
+   "district": "泉港区",
+   "town": "山腰街道",
+   "basis": "boundary",
+   "ways": 107,
+   "segments": 122,
+   "km": 73.11,
+   "bad": 0
+  },
+  {
+   "district": "泉港区",
+   "town": "后龙镇",
+   "basis": "boundary",
+   "ways": 22,
+   "segments": 23,
+   "km": 24.95,
+   "bad": 0
+  },
+  {
+   "district": "泉港区",
+   "town": "峰尾镇",
+   "basis": "boundary",
+   "ways": 52,
+   "segments": 55,
+   "km": 30.92,
+   "bad": 0
+  },
+  {
+   "district": "泉港区",
+   "town": "前黄镇",
+   "basis": "boundary",
+   "ways": 68,
+   "segments": 75,
+   "km": 47.42,
+   "bad": 0
+  },
+  {
+   "district": "泉港区",
+   "town": "涂岭镇",
+   "basis": "boundary",
+   "ways": 223,
+   "segments": 230,
+   "km": 182.2,
+   "bad": 0
+  },
+  {
+   "district": "泉港区",
+   "town": "南埔镇",
+   "basis": "boundary",
+   "ways": 74,
+   "segments": 75,
+   "km": 70.26,
+   "bad": 0
+  },
+  {
+   "district": "泉港区",
+   "town": "界山镇",
+   "basis": "boundary",
+   "ways": 52,
+   "segments": 52,
+   "km": 39.56,
+   "bad": 0
+  }
+ ],
+ "failures": []
+}

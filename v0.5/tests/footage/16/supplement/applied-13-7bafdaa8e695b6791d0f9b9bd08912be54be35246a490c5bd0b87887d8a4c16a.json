@@ -1,0 +1,114 @@
+{
+  "groups": [
+    {
+      "group": 13,
+      "status": "submitted",
+      "sha": "7bafdaa8e695b6791d0f9b9bd08912be54be35246a490c5bd0b87887d8a4c16a",
+      "changes": [
+        {
+          "kind": "videos",
+          "id": "g13-culture",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g13-culture-143",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g13-culture-140",
+          "action": "new"
+        },
+        {
+          "kind": "streets",
+          "id": "jn-r2-road-d1c3a560306ae42a",
+          "action": "additional evidence",
+          "frameIds": [
+            "g13-culture-143",
+            "g13-culture-140"
+          ]
+        },
+        {
+          "kind": "buildings",
+          "id": "jn-r2-building-osm-way-1217925588-p01-jn",
+          "action": "new",
+          "name": "梧林 · 枪楼南侧独立院落临巷长墙",
+          "street": "jn-r2-road-d1c3a560306ae42a",
+          "parameters": [
+            "material",
+            "wall",
+            "roofType",
+            "roof",
+            "eave"
+          ],
+          "frameIds": [
+            "g13-culture-143",
+            "g13-culture-140"
+          ]
+        }
+      ]
+    }
+  ],
+  "before": {
+    "sources": 64,
+    "frames": 512,
+    "linked": 507,
+    "associated": 152,
+    "road": 142,
+    "attachment": 10,
+    "objects": 59,
+    "models": 26,
+    "parameters": {
+      "visible": 114,
+      "estimate": 110,
+      "scaled": 0
+    },
+    "counts": [
+      152,
+      59,
+      224,
+      15
+    ]
+  },
+  "after": {
+    "sources": 65,
+    "frames": 514,
+    "linked": 509,
+    "associated": 152,
+    "road": 142,
+    "attachment": 10,
+    "objects": 60,
+    "models": 27,
+    "parameters": {
+      "visible": 117,
+      "estimate": 112,
+      "scaled": 0
+    },
+    "counts": [
+      152,
+      60,
+      229,
+      15
+    ]
+  },
+  "duplicateTimes": [],
+  "original": {
+    "11.json": "9815e1ecf0efed41a673ab68f71e2c1bbc4db51048547adcbb3faf1c014d0708",
+    "12.json": "bde4ead058587817cef9af389f652870759968ad2f9521a4afce08f1eed70525",
+    "13.json": "52cfcdaf9865649a05df64c319a9e2aa7be5eca1ef4664244af76c90298accf7",
+    "14.json": "d4e02338adc96c1150f7b9dc26baac8dd4d1f0399aaeace8f54b59ba841ac264",
+    "15.json": "c796450b3619f047312e3fffead47f9e7f13766597f74dc67738f39505ecbea6",
+    "16.json": "189f7dfdc4c09ace67670d5a93d3a3d1aa26eb43ee5e511be1f73a58e816a86b",
+    "17.json": "92e8631e79fbf42fc21bfed8ff26e81b70c737426bd53414b712f068e56e869b"
+  },
+  "proposed": {
+    "11.json": "9815e1ecf0efed41a673ab68f71e2c1bbc4db51048547adcbb3faf1c014d0708",
+    "12.json": "bde4ead058587817cef9af389f652870759968ad2f9521a4afce08f1eed70525",
+    "13.json": "c8b417a21418e25d6ff4d80341743ad33b863e6b06a9dc74b9cc53a7b4bb7358",
+    "14.json": "d4e02338adc96c1150f7b9dc26baac8dd4d1f0399aaeace8f54b59ba841ac264",
+    "15.json": "c796450b3619f047312e3fffead47f9e7f13766597f74dc67738f39505ecbea6",
+    "16.json": "189f7dfdc4c09ace67670d5a93d3a3d1aa26eb43ee5e511be1f73a58e816a86b",
+    "17.json": "92e8631e79fbf42fc21bfed8ff26e81b70c737426bd53414b712f068e56e869b"
+  }
+}

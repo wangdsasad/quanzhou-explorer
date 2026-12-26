@@ -1,0 +1,206 @@
+[
+ {
+  "id": "q5-c-42f50b004d60d5c4",
+  "name": "未命名乡间道 · 1557397330",
+  "town": "紫山镇",
+  "entry": [
+   12119.0962,
+   -18068.3364
+  ],
+  "target": [
+   12119.0962,
+   -18068.3364
+  ],
+  "routeMs": 87,
+  "changed": false,
+  "original": {
+   "samples": 171,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 171,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 28895.63863409221,
+   "steps": 93524
+  },
+  "district": "惠安县",
+  "wayId": 1557397330,
+  "roadId": "q5-r-42f50b004d60d5c4",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 598
+ },
+ {
+  "id": "q5-c-c41087df8cb0d22b",
+  "name": "未命名支路 · 1564894825",
+  "town": "丰州镇",
+  "entry": [
+   -5089.9681,
+   -4161.6505
+  ],
+  "target": [
+   -5089.9681,
+   -4161.6505
+  ],
+  "routeMs": 10,
+  "changed": false,
+  "original": {
+   "samples": 94,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 94,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 7602.687004664308,
+   "steps": 24666
+  },
+  "district": "南安市",
+  "wayId": 1564894825,
+  "roadId": "q5-r-c41087df8cb0d22b",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 253
+ },
+ {
+  "id": "q5-c-5c21e770b3febeda",
+  "name": "未命名支路 · 1562019540",
+  "town": "临江街道",
+  "entry": [
+   239.893,
+   1705.9872
+  ],
+  "target": [
+   239.893,
+   1705.9872
+  ],
+  "routeMs": 7,
+  "changed": false,
+  "original": {
+   "samples": 17,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 17,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 2361.115440031122,
+   "steps": 7670
+  },
+  "district": "鲤城区",
+  "wayId": 1562019540,
+  "roadId": "q5-r-5c21e770b3febeda",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 106
+ },
+ {
+  "id": "q5-c-cf7bcdd624979e3f",
+  "name": "未命名支路 · 1561390811",
+  "town": "临江街道",
+  "entry": [
+   244.5114,
+   1712.671
+  ],
+  "target": [
+   244.5114,
+   1712.671
+  ],
+  "routeMs": 6,
+  "changed": false,
+  "original": {
+   "samples": 21,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 21,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 2364.003991156126,
+   "steps": 7680
+  },
+  "district": "鲤城区",
+  "wayId": 1561390811,
+  "roadId": "q5-r-cf7bcdd624979e3f",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 105
+ },
+ {
+  "id": "q5-c-b4151e494b8cb019",
+  "name": "未命名乡间道 · 1557397331",
+  "town": "紫山镇",
+  "entry": [
+   12346.5203,
+   -18103.8436
+  ],
+  "target": [
+   12346.5203,
+   -18103.8436
+  ],
+  "routeMs": 30,
+  "changed": false,
+  "original": {
+   "samples": 50,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 50,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 27828.675516350402,
+   "steps": 90075
+  },
+  "district": "惠安县",
+  "wayId": 1557397331,
+  "roadId": "q5-r-b4151e494b8cb019",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 576
+ },
+ {
+  "id": "q5-c-b01d3abcf165d853",
+  "name": "未命名道路 · 330764167",
+  "town": "黄塘镇",
+  "entry": [
+   11034.5261,
+   -16562.803
+  ],
+  "target": [
+   11034.5261,
+   -16562.803
+  ],
+  "routeMs": 123,
+  "changed": false,
+  "original": {
+   "samples": 221,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 221,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 26307.879327464867,
+   "steps": 85154
+  },
+  "district": "惠安县",
+  "wayId": 330764167,
+  "roadId": "q5-r-b01d3abcf165d853",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 548
+ }
+]

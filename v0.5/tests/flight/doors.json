@@ -1,0 +1,665 @@
+{
+ "summary": {
+  "streets": 11033,
+  "buildings": 36531,
+  "links": 36533,
+  "towns": 72,
+  "errors": 0,
+  "onPavement": 36531,
+  "margin": 0.9994308329607371,
+  "maxRoadOffset": 0.00006974337727208704,
+  "minDoorDistance": 1.199325846422841,
+  "maxDoorDistance": 1.20063714666134
+ },
+ "towns": [
+  {
+   "town": "丰泽区/东海街道",
+   "streets": 556,
+   "buildings": 642,
+   "verified": 642,
+   "maxRoadOffset": 0.00006552508256419342,
+   "minDoorDistance": 1.199421385909861,
+   "maxDoorDistance": 1.2005439969110052
+  },
+  {
+   "town": "丰泽区/清源街道",
+   "streets": 379,
+   "buildings": 114,
+   "verified": 114,
+   "maxRoadOffset": 0.00005483692879134369,
+   "minDoorDistance": 1.1995233944583799,
+   "maxDoorDistance": 1.200580712340041
+  },
+  {
+   "town": "南安市/东田镇",
+   "streets": 61,
+   "buildings": 253,
+   "verified": 253,
+   "maxRoadOffset": 0.00006320794400750326,
+   "minDoorDistance": 1.1995157166664445,
+   "maxDoorDistance": 1.200493975172463
+  },
+  {
+   "town": "南安市/丰州镇",
+   "streets": 499,
+   "buildings": 937,
+   "verified": 937,
+   "maxRoadOffset": 0.0000663122865729332,
+   "minDoorDistance": 1.1994008863605483,
+   "maxDoorDistance": 1.2004972926373911
+  },
+  {
+   "town": "南安市/乐峰镇",
+   "streets": 57,
+   "buildings": 242,
+   "verified": 242,
+   "maxRoadOffset": 0.00006331836156014747,
+   "minDoorDistance": 1.199534383862661,
+   "maxDoorDistance": 1.2004995265393354
+  },
+  {
+   "town": "南安市/九都镇",
+   "streets": 5,
+   "buildings": 93,
+   "verified": 93,
+   "maxRoadOffset": 0.000056534255896378656,
+   "minDoorDistance": 1.1995159190068265,
+   "maxDoorDistance": 1.2004576163905845
+  },
+  {
+   "town": "南安市/仑苍镇",
+   "streets": 82,
+   "buildings": 365,
+   "verified": 365,
+   "maxRoadOffset": 0.00006520059892689725,
+   "minDoorDistance": 1.1994659214908296,
+   "maxDoorDistance": 1.2005395143148736
+  },
+  {
+   "town": "南安市/向阳乡",
+   "streets": 11,
+   "buildings": 54,
+   "verified": 54,
+   "maxRoadOffset": 0.00005527069059416597,
+   "minDoorDistance": 1.1995628479512987,
+   "maxDoorDistance": 1.2005489281669297
+  },
+  {
+   "town": "南安市/官桥镇",
+   "streets": 169,
+   "buildings": 462,
+   "verified": 462,
+   "maxRoadOffset": 0.00006477094992585963,
+   "minDoorDistance": 1.1994658351371252,
+   "maxDoorDistance": 1.200461413735551
+  },
+  {
+   "town": "南安市/康美镇",
+   "streets": 66,
+   "buildings": 378,
+   "verified": 378,
+   "maxRoadOffset": 0.00006937456768508846,
+   "minDoorDistance": 1.1994097756390112,
+   "maxDoorDistance": 1.2005272247122096
+  },
+  {
+   "town": "南安市/柳城街道",
+   "streets": 112,
+   "buildings": 358,
+   "verified": 358,
+   "maxRoadOffset": 0.00006133408764388254,
+   "minDoorDistance": 1.1994525817917743,
+   "maxDoorDistance": 1.2004938929331344
+  },
+  {
+   "town": "南安市/梅山镇",
+   "streets": 54,
+   "buildings": 297,
+   "verified": 297,
+   "maxRoadOffset": 0.0000663964158667711,
+   "minDoorDistance": 1.1995065876823607,
+   "maxDoorDistance": 1.2004717614152973
+  },
+  {
+   "town": "南安市/水头镇",
+   "streets": 551,
+   "buildings": 1736,
+   "verified": 1736,
+   "maxRoadOffset": 0.0000676199944103019,
+   "minDoorDistance": 1.199328221237488,
+   "maxDoorDistance": 1.2006287684942036
+  },
+  {
+   "town": "南安市/洪梅镇",
+   "streets": 13,
+   "buildings": 79,
+   "verified": 79,
+   "maxRoadOffset": 0.00005939446809095347,
+   "minDoorDistance": 1.1995054984199458,
+   "maxDoorDistance": 1.2003547183971452
+  },
+  {
+   "town": "南安市/洪濑镇",
+   "streets": 99,
+   "buildings": 607,
+   "verified": 607,
+   "maxRoadOffset": 0.00006553236220290628,
+   "minDoorDistance": 1.1995194064980461,
+   "maxDoorDistance": 1.2005133276949376
+  },
+  {
+   "town": "南安市/溪美街道",
+   "streets": 62,
+   "buildings": 195,
+   "verified": 195,
+   "maxRoadOffset": 0.00006325528652321645,
+   "minDoorDistance": 1.1994484167674968,
+   "maxDoorDistance": 1.2004701017105797
+  },
+  {
+   "town": "南安市/省新镇",
+   "streets": 58,
+   "buildings": 209,
+   "verified": 209,
+   "maxRoadOffset": 0.00006359568236275676,
+   "minDoorDistance": 1.1994999019027341,
+   "maxDoorDistance": 1.2004351591879265
+  },
+  {
+   "town": "南安市/眉山乡",
+   "streets": 27,
+   "buildings": 163,
+   "verified": 163,
+   "maxRoadOffset": 0.00006625212279761507,
+   "minDoorDistance": 1.1995337567494477,
+   "maxDoorDistance": 1.200499283314972
+  },
+  {
+   "town": "南安市/石井镇",
+   "streets": 610,
+   "buildings": 1825,
+   "verified": 1825,
+   "maxRoadOffset": 0.00006607394858357343,
+   "minDoorDistance": 1.1993862595324691,
+   "maxDoorDistance": 1.2005912077827996
+  },
+  {
+   "town": "南安市/码头镇",
+   "streets": 21,
+   "buildings": 134,
+   "verified": 134,
+   "maxRoadOffset": 0.00006732432727222803,
+   "minDoorDistance": 1.1995008849721243,
+   "maxDoorDistance": 1.2005252492379888
+  },
+  {
+   "town": "南安市/罗东镇",
+   "streets": 42,
+   "buildings": 191,
+   "verified": 191,
+   "maxRoadOffset": 0.00005971532463826914,
+   "minDoorDistance": 1.199505385485963,
+   "maxDoorDistance": 1.2004976017206819
+  },
+  {
+   "town": "南安市/美林街道",
+   "streets": 84,
+   "buildings": 244,
+   "verified": 244,
+   "maxRoadOffset": 0.00006303597761338049,
+   "minDoorDistance": 1.1994291339525487,
+   "maxDoorDistance": 1.2005340894678262
+  },
+  {
+   "town": "南安市/翔云镇",
+   "streets": 23,
+   "buildings": 97,
+   "verified": 97,
+   "maxRoadOffset": 0.00006343731810572107,
+   "minDoorDistance": 1.1995139222280438,
+   "maxDoorDistance": 1.2004740101921774
+  },
+  {
+   "town": "南安市/英都镇",
+   "streets": 57,
+   "buildings": 218,
+   "verified": 218,
+   "maxRoadOffset": 0.0000662850391396132,
+   "minDoorDistance": 1.1994708332909292,
+   "maxDoorDistance": 1.2005067690433375
+  },
+  {
+   "town": "南安市/蓬华镇",
+   "streets": 21,
+   "buildings": 230,
+   "verified": 230,
+   "maxRoadOffset": 0.00006661451625805591,
+   "minDoorDistance": 1.1994911003755142,
+   "maxDoorDistance": 1.2004576110414864
+  },
+  {
+   "town": "南安市/诗山镇",
+   "streets": 42,
+   "buildings": 130,
+   "verified": 130,
+   "maxRoadOffset": 0.00006296097996863061,
+   "minDoorDistance": 1.1995206225481407,
+   "maxDoorDistance": 1.2005228527114225
+  },
+  {
+   "town": "南安市/金淘镇",
+   "streets": 149,
+   "buildings": 593,
+   "verified": 593,
+   "maxRoadOffset": 0.00006900558868778901,
+   "minDoorDistance": 1.1994869733543039,
+   "maxDoorDistance": 1.2005606956621515
+  },
+  {
+   "town": "南安市/霞美镇",
+   "streets": 164,
+   "buildings": 680,
+   "verified": 680,
+   "maxRoadOffset": 0.00006743419490257194,
+   "minDoorDistance": 1.199372869895048,
+   "maxDoorDistance": 1.2005715030234767
+  },
+  {
+   "town": "惠安县/东岭镇",
+   "streets": 100,
+   "buildings": 501,
+   "verified": 501,
+   "maxRoadOffset": 0.00006974337727208704,
+   "minDoorDistance": 1.1994158676330289,
+   "maxDoorDistance": 1.2005739994887967
+  },
+  {
+   "town": "惠安县/东桥镇",
+   "streets": 94,
+   "buildings": 496,
+   "verified": 496,
+   "maxRoadOffset": 0.00006914624927680612,
+   "minDoorDistance": 1.1994554297279347,
+   "maxDoorDistance": 1.2005335324997806
+  },
+  {
+   "town": "惠安县/净峰镇",
+   "streets": 61,
+   "buildings": 413,
+   "verified": 413,
+   "maxRoadOffset": 0.00006364896334647059,
+   "minDoorDistance": 1.199431795580879,
+   "maxDoorDistance": 1.200545088641341
+  },
+  {
+   "town": "惠安县/小岞镇",
+   "streets": 19,
+   "buildings": 183,
+   "verified": 183,
+   "maxRoadOffset": 0.0000669781794392524,
+   "minDoorDistance": 1.1994819024370116,
+   "maxDoorDistance": 1.2004890704738536
+  },
+  {
+   "town": "惠安县/山霞镇",
+   "streets": 113,
+   "buildings": 658,
+   "verified": 658,
+   "maxRoadOffset": 0.00006603340373949478,
+   "minDoorDistance": 1.199495909576589,
+   "maxDoorDistance": 1.200540840554504
+  },
+  {
+   "town": "惠安县/崇武镇",
+   "streets": 148,
+   "buildings": 724,
+   "verified": 724,
+   "maxRoadOffset": 0.00006793197906406067,
+   "minDoorDistance": 1.1994088569314245,
+   "maxDoorDistance": 1.200590762865417
+  },
+  {
+   "town": "惠安县/涂寨镇",
+   "streets": 127,
+   "buildings": 569,
+   "verified": 569,
+   "maxRoadOffset": 0.00006540581324397662,
+   "minDoorDistance": 1.199415228314072,
+   "maxDoorDistance": 1.2005287840272656
+  },
+  {
+   "town": "惠安县/紫山镇",
+   "streets": 187,
+   "buildings": 581,
+   "verified": 581,
+   "maxRoadOffset": 0.0000633368467402175,
+   "minDoorDistance": 1.199462943138545,
+   "maxDoorDistance": 1.2005428182350457
+  },
+  {
+   "town": "惠安县/螺城镇",
+   "streets": 186,
+   "buildings": 660,
+   "verified": 660,
+   "maxRoadOffset": 0.00006528881058390161,
+   "minDoorDistance": 1.1994953745807073,
+   "maxDoorDistance": 1.2006141136871398
+  },
+  {
+   "town": "惠安县/螺阳镇",
+   "streets": 177,
+   "buildings": 601,
+   "verified": 601,
+   "maxRoadOffset": 0.00006660254118366133,
+   "minDoorDistance": 1.1993592430865359,
+   "maxDoorDistance": 1.2006002664015665
+  },
+  {
+   "town": "惠安县/辋川镇",
+   "streets": 226,
+   "buildings": 1129,
+   "verified": 1129,
+   "maxRoadOffset": 0.00006878272160471384,
+   "minDoorDistance": 1.1993895254799787,
+   "maxDoorDistance": 1.200560266592472
+  },
+  {
+   "town": "惠安县/黄塘镇",
+   "streets": 185,
+   "buildings": 551,
+   "verified": 551,
+   "maxRoadOffset": 0.00006819445165559359,
+   "minDoorDistance": 1.199349907883927,
+   "maxDoorDistance": 1.2005685142971572
+  },
+  {
+   "town": "晋江市/安海镇",
+   "streets": 328,
+   "buildings": 1323,
+   "verified": 1323,
+   "maxRoadOffset": 0.00006455115793915084,
+   "minDoorDistance": 1.1994000558096074,
+   "maxDoorDistance": 1.20063714666134
+  },
+  {
+   "town": "晋江市/梅岭街道",
+   "streets": 152,
+   "buildings": 490,
+   "verified": 490,
+   "maxRoadOffset": 0.00006112423395610116,
+   "minDoorDistance": 1.1994611760863259,
+   "maxDoorDistance": 1.2006002637953102
+  },
+  {
+   "town": "晋江市/深沪镇",
+   "streets": 126,
+   "buildings": 539,
+   "verified": 539,
+   "maxRoadOffset": 0.00006619672708634063,
+   "minDoorDistance": 1.199507309578061,
+   "maxDoorDistance": 1.2005359510184201
+  },
+  {
+   "town": "晋江市/金井镇",
+   "streets": 489,
+   "buildings": 1527,
+   "verified": 1527,
+   "maxRoadOffset": 0.0000675208531046187,
+   "minDoorDistance": 1.1993714395346646,
+   "maxDoorDistance": 1.2005601203010015
+  },
+  {
+   "town": "晋江市/陈埭镇",
+   "streets": 325,
+   "buildings": 1328,
+   "verified": 1328,
+   "maxRoadOffset": 0.00006667628684423705,
+   "minDoorDistance": 1.1994213164644039,
+   "maxDoorDistance": 1.2005793475512958
+  },
+  {
+   "town": "泉州台商投资区/东园镇",
+   "streets": 298,
+   "buildings": 945,
+   "verified": 945,
+   "maxRoadOffset": 0.00006538973133321898,
+   "minDoorDistance": 1.199325846422841,
+   "maxDoorDistance": 1.2005400801472765
+  },
+  {
+   "town": "泉州台商投资区/张坂镇",
+   "streets": 219,
+   "buildings": 785,
+   "verified": 785,
+   "maxRoadOffset": 0.00006522235710117023,
+   "minDoorDistance": 1.1994642940710563,
+   "maxDoorDistance": 1.2005263981482186
+  },
+  {
+   "town": "泉州台商投资区/洛阳镇",
+   "streets": 135,
+   "buildings": 525,
+   "verified": 525,
+   "maxRoadOffset": 0.00006391749706656932,
+   "minDoorDistance": 1.1994585984090689,
+   "maxDoorDistance": 1.200569195469791
+  },
+  {
+   "town": "泉州台商投资区/百崎回族乡",
+   "streets": 85,
+   "buildings": 317,
+   "verified": 317,
+   "maxRoadOffset": 0.00006214620282168453,
+   "minDoorDistance": 1.1994185988427546,
+   "maxDoorDistance": 1.20049321214859
+  },
+  {
+   "town": "泉港区/前黄镇",
+   "streets": 75,
+   "buildings": 263,
+   "verified": 263,
+   "maxRoadOffset": 0.000058103959017974885,
+   "minDoorDistance": 1.1995099166779732,
+   "maxDoorDistance": 1.2005087993863728
+  },
+  {
+   "town": "泉港区/南埔镇",
+   "streets": 75,
+   "buildings": 295,
+   "verified": 295,
+   "maxRoadOffset": 0.00006183805614031401,
+   "minDoorDistance": 1.199393983768684,
+   "maxDoorDistance": 1.200560643663874
+  },
+  {
+   "town": "泉港区/后龙镇",
+   "streets": 23,
+   "buildings": 151,
+   "verified": 151,
+   "maxRoadOffset": 0.00005807724346585337,
+   "minDoorDistance": 1.199510045238318,
+   "maxDoorDistance": 1.2004576719939997
+  },
+  {
+   "town": "泉港区/山腰街道",
+   "streets": 122,
+   "buildings": 486,
+   "verified": 486,
+   "maxRoadOffset": 0.00006687146939687048,
+   "minDoorDistance": 1.199477152192488,
+   "maxDoorDistance": 1.2005292565129801
+  },
+  {
+   "town": "泉港区/峰尾镇",
+   "streets": 55,
+   "buildings": 232,
+   "verified": 232,
+   "maxRoadOffset": 0.00006817801323737869,
+   "minDoorDistance": 1.1994954003169613,
+   "maxDoorDistance": 1.2004712071365577
+  },
+  {
+   "town": "泉港区/涂岭镇",
+   "streets": 230,
+   "buildings": 549,
+   "verified": 549,
+   "maxRoadOffset": 0.00006297685332904808,
+   "minDoorDistance": 1.1995502559682707,
+   "maxDoorDistance": 1.200485208840427
+  },
+  {
+   "town": "泉港区/界山镇",
+   "streets": 52,
+   "buildings": 239,
+   "verified": 239,
+   "maxRoadOffset": 0.0000603146523865263,
+   "minDoorDistance": 1.1994908609429242,
+   "maxDoorDistance": 1.2005729429335437
+  },
+  {
+   "town": "洛江区/万安街道",
+   "streets": 104,
+   "buildings": 139,
+   "verified": 139,
+   "maxRoadOffset": 0.000054406845134829565,
+   "minDoorDistance": 1.1994916960223285,
+   "maxDoorDistance": 1.2004965334709172
+  },
+  {
+   "town": "洛江区/双阳街道",
+   "streets": 36,
+   "buildings": 245,
+   "verified": 245,
+   "maxRoadOffset": 0.00006593609513260978,
+   "minDoorDistance": 1.1995148076940656,
+   "maxDoorDistance": 1.2004352396608822
+  },
+  {
+   "town": "洛江区/河市镇",
+   "streets": 163,
+   "buildings": 587,
+   "verified": 587,
+   "maxRoadOffset": 0.000060411849743819344,
+   "minDoorDistance": 1.1994655849204496,
+   "maxDoorDistance": 1.2005288377821761
+  },
+  {
+   "town": "洛江区/罗溪镇",
+   "streets": 52,
+   "buildings": 229,
+   "verified": 229,
+   "maxRoadOffset": 0.00006865983315654679,
+   "minDoorDistance": 1.199458282635206,
+   "maxDoorDistance": 1.2005073460293583
+  },
+  {
+   "town": "洛江区/虹山乡",
+   "streets": 35,
+   "buildings": 194,
+   "verified": 194,
+   "maxRoadOffset": 0.00006598352949354776,
+   "minDoorDistance": 1.1994871407643817,
+   "maxDoorDistance": 1.2005155795839035
+  },
+  {
+   "town": "洛江区/马甲镇",
+   "streets": 66,
+   "buildings": 269,
+   "verified": 269,
+   "maxRoadOffset": 0.00006416998466628732,
+   "minDoorDistance": 1.1994602690723388,
+   "maxDoorDistance": 1.2006161046966672
+  },
+  {
+   "town": "石狮市/凤里街道",
+   "streets": 110,
+   "buildings": 323,
+   "verified": 323,
+   "maxRoadOffset": 0.00006497398361770061,
+   "minDoorDistance": 1.199466060594696,
+   "maxDoorDistance": 1.2004861001999214
+  },
+  {
+   "town": "石狮市/宝盖镇",
+   "streets": 299,
+   "buildings": 991,
+   "verified": 991,
+   "maxRoadOffset": 0.00006447918405713088,
+   "minDoorDistance": 1.1994140549353312,
+   "maxDoorDistance": 1.200624203309068
+  },
+  {
+   "town": "石狮市/永宁镇",
+   "streets": 336,
+   "buildings": 948,
+   "verified": 948,
+   "maxRoadOffset": 0.00006821872886258588,
+   "minDoorDistance": 1.1994311316494881,
+   "maxDoorDistance": 1.2005313865092955
+  },
+  {
+   "town": "石狮市/湖滨街道",
+   "streets": 241,
+   "buildings": 641,
+   "verified": 641,
+   "maxRoadOffset": 0.00006416131400874225,
+   "minDoorDistance": 1.1994650882735856,
+   "maxDoorDistance": 1.2005265206227818
+  },
+  {
+   "town": "石狮市/灵秀镇",
+   "streets": 173,
+   "buildings": 662,
+   "verified": 662,
+   "maxRoadOffset": 0.00006428280409529471,
+   "minDoorDistance": 1.1994372135955114,
+   "maxDoorDistance": 1.2005300244023167
+  },
+  {
+   "town": "石狮市/祥芝镇",
+   "streets": 177,
+   "buildings": 582,
+   "verified": 582,
+   "maxRoadOffset": 0.00006569293781127141,
+   "minDoorDistance": 1.199450746813304,
+   "maxDoorDistance": 1.2005559385620541
+  },
+  {
+   "town": "石狮市/蚶江镇",
+   "streets": 259,
+   "buildings": 944,
+   "verified": 944,
+   "maxRoadOffset": 0.00006524369483498112,
+   "minDoorDistance": 1.1994746333155577,
+   "maxDoorDistance": 1.2006106743793548
+  },
+  {
+   "town": "石狮市/锦尚镇",
+   "streets": 215,
+   "buildings": 498,
+   "verified": 498,
+   "maxRoadOffset": 0.00006519948105967813,
+   "minDoorDistance": 1.1994296633059376,
+   "maxDoorDistance": 1.2006283186672855
+  },
+  {
+   "town": "石狮市/鸿山镇",
+   "streets": 139,
+   "buildings": 567,
+   "verified": 567,
+   "maxRoadOffset": 0.00006168395984115626,
+   "minDoorDistance": 1.1994626919586342,
+   "maxDoorDistance": 1.2005444132269503
+  },
+  {
+   "town": "鲤城区/临江街道",
+   "streets": 142,
+   "buildings": 126,
+   "verified": 126,
+   "maxRoadOffset": 0.00006203167493221048,
+   "minDoorDistance": 1.199588549250865,
+   "maxDoorDistance": 1.2004140784626598
+  }
+ ],
+ "errors": []
+}

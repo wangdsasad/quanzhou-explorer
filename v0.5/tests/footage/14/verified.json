@@ -1,0 +1,234 @@
+{
+ "sha256": "d4e02338adc96c1150f7b9dc26baac8dd4d1f0399aaeace8f54b59ba841ac264",
+ "videos": 16,
+ "frames": 43,
+ "associations": 19,
+ "direct": 17,
+ "attachment": 2,
+ "fieldMethods": {
+  "estimate": 19,
+  "visible": 15
+ },
+ "spatial": [
+  {
+   "id": "q5-i-13b1b31ef62d5122",
+   "name": "安海三里街兴安路侧商铺局部",
+   "fields": 7,
+   "profile": "arches",
+   "applied": [
+    "wall",
+    "trim",
+    "glass",
+    "windowColumns",
+    "windowCenters",
+    "eave",
+    "ground"
+   ],
+   "originalEdge": 2,
+   "renderedFace": {
+    "edge": 2,
+    "x": -13241.510578967995,
+    "z": 22369.726167772,
+    "yaw": -0.8513653999999421,
+    "width": 14.039999999999827
+   }
+  },
+  {
+   "id": "base-lot:477",
+   "name": "安海水心禅寺白塔侧瓦檐",
+   "fields": 3,
+   "profile": "temple",
+   "applied": [
+    "roof",
+    "wall",
+    "eave"
+   ],
+   "originalEdge": 2,
+   "renderedFace": {
+    "edge": 2,
+    "x": -13287.190900000001,
+    "z": 22465.9505,
+    "yaw": 1.65797164526687,
+    "width": 19.725504888849663,
+    "part": 0
+   },
+   "osm": "1244547899",
+   "retreat": [],
+   "maxErrorMeters": 0.0005385164792693825,
+   "front": [
+    [
+     -13286.332,
+     22475.776
+    ],
+    [
+     -13288.05,
+     22456.125
+    ]
+   ]
+  },
+  {
+   "id": "base-lot:1996",
+   "name": "安海大润发临通道外墙",
+   "fields": 2,
+   "profile": "grey",
+   "applied": [
+    "wall",
+    "material"
+   ],
+   "originalEdge": 1,
+   "renderedFace": {
+    "edge": 3,
+    "x": -13129.8573,
+    "z": 22398.868199999997,
+    "yaw": -2.6120453994896202,
+    "width": 160.56018803638767,
+    "part": 0
+   },
+   "osm": "1577520464",
+   "retreat": [],
+   "maxErrorMeters": 0.00042426406828387464,
+   "front": [
+    [
+     -13060.573,
+     22358.315
+    ],
+    [
+     -13199.142,
+     22439.421
+    ]
+   ]
+  },
+  {
+   "id": "base-lot:373",
+   "name": "安海石井书院门廊",
+   "fields": 6,
+   "profile": "academy",
+   "applied": [
+    "roof",
+    "wall",
+    "trim",
+    "bays",
+    "ground",
+    "eave"
+   ],
+   "originalEdge": 3,
+   "renderedFace": {
+    "edge": 4,
+    "x": -13073.611799999999,
+    "z": 21870.39815,
+    "yaw": -1.1758942671399204,
+    "width": 21.702661672015573,
+    "part": 0
+   },
+   "osm": "1113754417",
+   "retreat": [
+    "base:499"
+   ],
+   "maxErrorMeters": 0.0006403124220556318,
+   "front": [
+    [
+     -13077.786,
+     21860.382
+    ],
+    [
+     -13069.437,
+     21880.414
+    ]
+   ]
+  },
+  {
+   "id": "js-neikeng-station",
+   "name": "内坑晋江站站房",
+   "fields": 9,
+   "profile": "railway",
+   "applied": [
+    "roof",
+    "trim",
+    "glass",
+    "wall",
+    "roofType",
+    "windowColumns",
+    "windowCenters",
+    "eave",
+    "ground"
+   ],
+   "originalEdge": 2,
+   "renderedFace": {
+    "edge": 2,
+    "x": -13378.108905999574,
+    "z": 13065.824238000227,
+    "yaw": 0,
+    "width": 42
+   }
+  },
+  {
+   "id": "base-lot:658",
+   "name": "安海龙山寺前场东侧楼阁",
+   "fields": 5,
+   "profile": "eastPavilion",
+   "applied": [
+    "wall",
+    "trim",
+    "roof",
+    "material",
+    "eave"
+   ],
+   "originalEdge": 1,
+   "renderedFace": {
+    "edge": 0,
+    "x": -12640.960899999998,
+    "z": 21056.612699999998,
+    "yaw": -0.08804924236626195,
+    "width": 6.297796598811215,
+    "part": 0
+   },
+   "osm": "1466716177",
+   "retreat": [],
+   "maxErrorMeters": 0.0005000000004656613,
+   "front": [
+    [
+     -12644.098,
+     21056.336
+    ],
+    [
+     -12637.824,
+     21056.89
+    ]
+   ]
+  },
+  {
+   "id": "base-lot:657",
+   "name": "安海龙山寺前场西侧楼阁上檐",
+   "fields": 2,
+   "profile": "westPavilion",
+   "applied": [
+    "roof",
+    "eave"
+   ],
+   "originalEdge": 3,
+   "renderedFace": {
+    "edge": 7,
+    "x": -12669.7971,
+    "z": 21053.339399999997,
+    "yaw": -0.08617241944021715,
+    "width": 6.306801677554354,
+    "part": 0
+   },
+   "osm": "1466716176",
+   "retreat": [
+    "base-lot:656"
+   ],
+   "maxErrorMeters": 0.0007071067826168239,
+   "front": [
+    [
+     -12672.939,
+     21053.068
+    ],
+    [
+     -12666.655,
+     21053.611
+    ]
+   ]
+  }
+ ]
+}

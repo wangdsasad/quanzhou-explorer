@@ -1,0 +1,82 @@
+[
+  {
+    "group": "11",
+    "kind": "段",
+    "required": 2753,
+    "count": 2753,
+    "absent": [],
+    "other": [],
+    "duplicates": [],
+    "mismatch": []
+  },
+  {
+    "group": "11",
+    "kind": "楼",
+    "required": 1567,
+    "count": 1567,
+    "absent": [],
+    "other": [],
+    "duplicates": [],
+    "mismatch": []
+  },
+  {
+    "group": "12",
+    "kind": "段",
+    "required": 502,
+    "count": 502,
+    "absent": [],
+    "other": [],
+    "duplicates": [],
+    "mismatch": []
+  },
+  {
+    "group": "12",
+    "kind": "楼",
+    "required": 1195,
+    "count": 1195,
+    "absent": [],
+    "other": [],
+    "duplicates": [],
+    "mismatch": []
+  },
+  {
+    "group": "13",
+    "kind": "段",
+    "required": 1622,
+    "count": 1622,
+    "absent": [],
+    "other": [],
+    "duplicates": [],
+    "mismatch": []
+  },
+  {
+    "group": "13",
+    "kind": "楼",
+    "required": 2055,
+    "count": 2055,
+    "absent": [],
+    "other": [],
+    "duplicates": [],
+    "mismatch": []
+  },
+  {
+    "group": "14",
+    "kind": "段",
+    "required": 2599,
+    "count": 2599,
+    "absent": [],
+    "other": [],
+    "duplicates": [],
+    "mismatch": []
+  },
+  {
+    "group": "14",
+    "kind": "楼",
+    "required": 4155,
+    "count": 4155,
+    "absent": [],
+    "other": [],
+    "duplicates": [],
+    "mismatch": []
+  }
+]

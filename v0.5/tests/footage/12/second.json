@@ -1,0 +1,86 @@
+[
+  {
+    "id": "lc-bld-osm-way-1526307223-p01-lc",
+    "street": "lc-r2-osm-road-lc-03f116beaa9dd44d",
+    "verdict": "缺证",
+    "reason": "新华路东侧开元寺内的约 12 米见方体块，西边 3 距轴线 15.9 米；寺西出口节点 8380362590 在其南侧约 33 米。车内只能见院墙、公交亭和树梢。西门门洞对应另一处 905707012，不把西门套入本栋。",
+    "source": "https://www.bilibili.com/video/BV1jS4y1S79Q/ 02:54–02:58，frames/xnext-174.jpg、frames/xnext-176.jpg；https://www.bilibili.com/video/BV1aP4y1t7cL/ 04:52，frames/xn-292.jpg；https://www.bilibili.com/video/BV1X64y1R7Y4/ 00:04，frames/twotower-4.jpg。"
+  },
+  {
+    "id": "lc-bld-osm-way-1526307226-p01-lc",
+    "street": "lc-r2-osm-road-lc-03f116beaa9dd44d",
+    "verdict": "缺证",
+    "reason": "位于寺西门以北，长边 3 约 55.4 米平行新华路，南端与前一小体块隔约 18 米。车辆北行沿院墙拍摄，长条屋体在院内，树冠覆盖且公交车遮住下沿；无人机斜看寺院也未同时分辨出两端山墙，不能把连续外墙当作此楼外立面。",
+    "source": "https://www.bilibili.com/video/BV1jS4y1S79Q/ 02:59–03:03，frames/park41-179.jpg、frames/xnext-180.jpg、frames/xnext-183.jpg；https://www.bilibili.com/video/BV1aP4y1t7cL/ 04:54，frames/xn-294.jpg；https://www.bilibili.com/video/BV1X64y1R7Y4/ 00:12，frames/twotower-12.jpg。"
+  },
+  {
+    "id": "lc-bld-osm-way-1582797669-p01-lc",
+    "street": "lc-r2-osm-road-lc-09c531060f3f21eb",
+    "verdict": "可提取",
+    "reason": "由东向西接近区政府后左转向南，镜头右手在区政府门柱以南、海滨楼以前。永相逢节点 (-403.61,572.84) 在唯一凹形轮廓内部，临街东南面约 30.9 米。 实机轮廓边 1。只核靠区政府一侧的首层和横檐，不重现文字、标志及窗贴，不据此计算上层。",
+    "source": "https://www.bilibili.com/video/BV1z8u369EBV/ · 00:01:49.600 tests/footage/12/frames/hgate-109.6.jpg、00:01:49.300 tests/footage/12/frames/hgate-109.3.jpg、00:01:47.500 tests/footage/12/frames/hgate-107.5.jpg、00:01:50.500 tests/footage/12/frames/hgate-110.5.jpg"
+  },
+  {
+    "id": "lc-bld-osm-way-1512085433-p01-lc",
+    "street": "lc-r2-osm-road-lc-0bc4a611091a815f",
+    "verdict": "缺证",
+    "reason": "西街北侧，台魁巷与裴巷之间。南端边 0 宽仅 4.4 米，进深 33 米，位于宽楼西侧。央视帧朝寺前段，北侧为寺墙和树行，未把这条窄轮廓从相邻楼中分出。新航拍向东越东塔后，北排屋脊相连，无法定位到单一窄口。",
+    "source": "https://tv.cctv.com/2019/03/28/VIDEBkBNq9MFrZ1MDEHrWlL7190328.shtml 03:21、03:57，frames/west-201.jpg、frames/row-237.jpg。https://www.bilibili.com/video/BV1X64y1R7Y4/ 00:32、00:38，frames/twotower-32.jpg、frames/twotower-38.jpg。"
+  },
+  {
+    "id": "lc-bld-osm-way-1510172056-p01-lc",
+    "street": "lc-r2-osm-road-lc-0bc4a611091a815f",
+    "verdict": "缺证",
+    "reason": "同在西街北侧，但本楼朝南边 0 宽 29.0 米，距轴线约 21.6 米，比西邻窄条再后退约 8.5 米。镜头中的一线连续铺面不足以定位后退楼体，航拍斜视也未见能区分它与再北侧 1510172058 的院界。",
+    "source": "https://tv.cctv.com/2019/03/28/VIDEBkBNq9MFrZ1MDEHrWlL7190328.shtml 03:21、03:57，frames/west-201.jpg、frames/row-237.jpg。https://www.bilibili.com/video/BV1X64y1R7Y4/ 00:35、00:42，frames/twotower-35.jpg、frames/twotower-42.jpg。"
+  },
+  {
+    "id": "lc-bld-osm-way-1558895229-p01-lc",
+    "street": "lc-r2-osm-road-lc-1abcd8cc44327616",
+    "verdict": "缺证",
+    "reason": "泉州市第三实验小学范围 1556351311 南排，东西长约 58 米，向路是 13.9 米的东端边 1，距轴线约 21 米。省五建站西侧镜头在树下拍到路边檐牌，校外立面遮住校内东端，未见能对应这栋长楼南北端的连续轮廓。",
+    "source": "https://www.bilibili.com/video/BV1jS4y1S79Q/ 02:30–02:32，frames/xnext-150.jpg、frames/park41-151.jpg、frames/xnext-152.jpg；https://www.bilibili.com/video/BV1aP4y1t7cL/ 04:38–04:40，frames/xn-278.jpg、frames/xn-280.jpg。"
+  },
+  {
+    "id": "lc-bld-osm-way-1558895230-p01-lc",
+    "street": "lc-r2-osm-road-lc-1abcd8cc44327616",
+    "verdict": "缺证",
+    "reason": "第三实验小学校内较短的一栋，中心比南排长楼向北约 27 米，东边 1 长约 23.5 米，距轴线约 22 米。公交左前方停靠车辆和车窗支架遮挡，驾驶镜头仅见树后校外门脸，无法排除南北相邻校舍及沿街体块。",
+    "source": "https://www.bilibili.com/video/BV1jS4y1S79Q/ 02:32–02:35，frames/xnext-152.jpg、frames/xnext-154.jpg、frames/park41-155.jpg；https://www.bilibili.com/video/BV1aP4y1t7cL/ 04:40–04:42，frames/xn-280.jpg、frames/xn-282.jpg。"
+  },
+  {
+    "id": "lc-bld-osm-way-1558895282-p01-lc",
+    "street": "lc-r2-osm-road-lc-1abcd8cc44327616",
+    "verdict": "缺证",
+    "reason": "新华路东侧约 57 米长的折角楼，临街只露西端约 8 米的短边 5，背后长翼向东退入。省五建站以南路口先后出现多处横招和施工围挡，画面不能把开口、树后墙面与东伸后翼连起来，不能将右侧整排商铺都算进短边。",
+    "source": "https://www.bilibili.com/video/BV1jS4y1S79Q/ 02:29–02:31，frames/xnext-149.jpg、frames/xnext-150.jpg、frames/park41-151.jpg；https://www.bilibili.com/video/BV1aP4y1t7cL/ 04:37.5–04:39，frames/ax2-277.5.jpg、frames/ax2-278.5.jpg、frames/ax2-279.jpg。"
+  },
+  {
+    "id": "lc-bld-osm-way-1558895254-p01-lc",
+    "street": "lc-r2-osm-road-lc-1abcd8cc44327616",
+    "verdict": "缺证",
+    "reason": "在西街交叉口以南约 70 米、新华路西侧，朝路边 2 约 19.6 米。左手 1558895253 相邻处有连续檐棚，树干和车内支架挡住正面，转至路口时目标已在身后；航拍逆光无法确定与北侧街角楼的间隔。",
+    "source": "https://www.bilibili.com/video/BV1jS4y1S79Q/ 02:47–02:50，frames/xnext-167.jpg、frames/xnext-169.jpg、frames/xnext-170.jpg；https://www.bilibili.com/video/BV1aP4y1t7cL/ 04:47–04:49，frames/ax2-287.jpg、frames/ax2-287.5.jpg、frames/ax2-289.jpg；https://www.bilibili.com/video/BV1SJ4m1s7NL/ 00:44，frames/flight-44.jpg。"
+  },
+  {
+    "id": "lc-bld-osm-way-1509403880-p01-lc",
+    "street": "lc-r2-osm-road-lc-43c5c4add9133b50",
+    "verdict": "可提取",
+    "reason": "北排轮廓临街从 (68.36,3.84) 至 (128.16,17.5)，钟楼公交站投影在中段。快餐店在西侧独立专模，仅作起点，不能当成本栋。 实机轮廓边 0。只取北侧站棚对应的首层中段，避免将玻璃和灯饰铺满整栋。树冠以上及两端未核。",
+    "source": "https://www.bilibili.com/video/BV1kvANzyEn5/ · 00:14:20 tests/footage/12/frames/eblock-860.jpg、00:13:05 tests/footage/12/frames/eblock-785.jpg、00:13:25 tests/footage/12/frames/eblock-805.jpg、00:14:30 tests/footage/12/frames/eblock-870.jpg、00:14:50 tests/footage/12/frames/eblock-890.jpg"
+  },
+  {
+    "id": "lc-bld-osm-way-1509435149-p01-lc",
+    "street": "lc-r2-osm-road-lc-e8867adc66f6334d",
+    "verdict": "可提取",
+    "reason": "南排临街平直边自 (72.11,25.48) 至 (146.81,42.75)，在北侧站点正对面，东侧折角和南侧站棚之前。钟楼 E04 在约 x=54 处已止，不取该段。 实机轮廓边 4。只取朝北中段的灰檐、楼上局部红色墙面和浅色窗饰。树冠遮住楼顶，未数层数及窗列。",
+    "source": "https://www.bilibili.com/video/BV1kvANzyEn5/ · 00:14:42 tests/footage/12/frames/ecross-882.jpg、00:14:40 tests/footage/12/frames/eblock-880.jpg、00:14:30 tests/footage/12/frames/eblock-870.jpg、00:15:35 tests/footage/12/frames/eblock-935.jpg"
+  },
+  {
+    "id": "lc-bld-osm-way-1509435150-p01-lc",
+    "street": "lc-r2-osm-road-lc-e8867adc66f6334d",
+    "verdict": "可提取",
+    "reason": "沿东街向东时近侧站棚正后方为此弧形短楼，横口另一侧是 1510168190。反向车内见过斑马线后角楼连接黄顶站棚，与警务站相对，排除前一栋长直排。 实机轮廓边 8。仅北面最靠站棚一跨的上部灰色窗下带和红色窗间墙。未见整层高度，不能复制到侧面或首层。",
+    "source": "https://www.bilibili.com/video/BV1kvANzyEn5/ / https://www.bilibili.com/video/BV1tPnVzSEzX/ · 00:15:16 tests/footage/12/frames/ecross-916.jpg、00:15:13 tests/footage/12/frames/ecross-913.jpg、00:02:12 tests/footage/12/frames/wc-132.jpg、00:02:13 tests/footage/12/frames/wc-133.jpg"
+  }
+]

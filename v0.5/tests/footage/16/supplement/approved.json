@@ -1,0 +1,24 @@
+{
+  "digests": {
+    "11.json": "af75fc237cc503e7ade05c84742fc0ab1ea53fc6e2309933de8731da393e4249",
+    "12.json": "7be7d75405bf75f0f497e7ae74fc10693ee74b252d36231a3edf7c2984e90e4f",
+    "13.json": "ae48781769cd66617b657ce1175fcbed155ef55fde6ee189dc1c0bdfe83cac08",
+    "14.json": "d4e02338adc96c1150f7b9dc26baac8dd4d1f0399aaeace8f54b59ba841ac264",
+    "15.json": "c796450b3619f047312e3fffead47f9e7f13766597f74dc67738f39505ecbea6",
+    "16.json": "189f7dfdc4c09ace67670d5a93d3a3d1aa26eb43ee5e511be1f73a58e816a86b",
+    "17.json": "92e8631e79fbf42fc21bfed8ff26e81b70c737426bd53414b712f068e56e869b"
+  },
+  "counts": [
+    152,
+    64,
+    243,
+    15
+  ],
+  "details": [
+    142,
+    10,
+    530,
+    69,
+    31
+  ]
+}

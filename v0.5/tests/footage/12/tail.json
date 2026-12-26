@@ -1,0 +1,124 @@
+{
+  "videos": [
+    {
+      "id": "g12b-wc",
+      "url": "https://www.bilibili.com/video/BV1tPnVzSEzX/",
+      "title": "【泉州公交·古城通江南】泉州40路POV 客运中心站-新塘·尚好家园",
+      "platform": "哔哩哔哩",
+      "publisher": "羽毛飘世界",
+      "date": "2025-09-26",
+      "access": "打开正片页按播放器起点定位，普通清晰度，暂停核对路口、站台、门面变化。发布日期不代替拍摄日期。"
+    }
+  ],
+  "frames": [
+    {
+      "id": "g12b-wc-132",
+      "videoId": "g12b-wc",
+      "time": "00:02:12",
+      "proof": "tests/footage/12/frames/wc-132.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "西行穿过县后街路口，画面左为十字口西南侧转角，东侧墙有竖向分格，转到北面后有横向浅带，黄顶候车亭在转角里面。"
+    },
+    {
+      "id": "g12b-wc-133",
+      "videoId": "g12b-wc",
+      "time": "00:02:13",
+      "proof": "tests/footage/12/frames/wc-133.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "已过斑马线，左侧黄顶站棚和右侧蓝白警务站牌一前一后，往钟楼直行。"
+    },
+    {
+      "id": "g12b-ecross-913",
+      "videoId": "g12b-eastwalk",
+      "time": "00:15:13",
+      "proof": "tests/footage/12/frames/ecross-913.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "沿北侧警务站前人行道向东看，右侧黄顶候车亭背后是路口西侧的局部上层，正前另见红色街角楼。"
+    },
+    {
+      "id": "g12b-ecross-916",
+      "videoId": "g12b-eastwalk",
+      "time": "00:15:16",
+      "proof": "tests/footage/12/frames/ecross-916.jpg",
+      "width": 928,
+      "height": 522,
+      "kind": "frame",
+      "note": "近侧站棚正上方，角楼临东街一侧的上层窗间有红色竖带和浅灰水平窗下墙，首层被遮蔽。"
+    }
+  ],
+  "streets": [
+    {
+      "streetId": "lc-r2-osm-road-lc-e8867adc66f6334d",
+      "frameIds": [
+        "g12b-ecross-916",
+        "g12b-ecross-913",
+        "g12b-wc-132",
+        "g12b-wc-133"
+      ],
+      "anchors": [
+        "南侧钟楼候车亭节点 8566824318 距本轮廓北边约五米，近侧黄顶棚背后露出转角上层",
+        "步行东向与公交西向交叉比对，黄顶站棚在县后街横口西侧，北侧正对警务站；十字口东侧的大弧楼未取样"
+      ],
+      "note": "核定镜头经过的局部路面，不外推全段。"
+    }
+  ],
+  "buildings": [
+    {
+      "buildingId": "lc-bld-osm-way-1509435150-p01-lc",
+      "streetId": "lc-r2-osm-road-lc-e8867adc66f6334d",
+      "frameIds": [
+        "g12b-ecross-916",
+        "g12b-ecross-913",
+        "g12b-wc-132",
+        "g12b-wc-133"
+      ],
+      "anchors": [
+        "南侧钟楼候车亭节点 8566824318 距本轮廓北边约五米，近侧黄顶棚背后露出转角上层",
+        "步行东向与公交西向交叉比对，黄顶站棚在县后街横口西侧，北侧正对警务站；十字口东侧的大弧楼未取样"
+      ],
+      "region": [
+        0.83082,
+        0.0,
+        0.99784,
+        0.34483
+      ],
+      "note": "仅北面最靠站棚一跨的上部灰色窗下带和红色窗间墙。未见整层高度，不能复制到侧面或首层。",
+      "params": {
+        "wall": {
+          "frameIds": [
+            "g12b-ecross-916"
+          ],
+          "value": "#A0786C",
+          "note": "画面右端上层窄竖向红色墙面，原截图矩形 (777, 105, 784, 128) 各通道中值，仅作光照下估计。",
+          "method": "estimate"
+        },
+        "trim": {
+          "frameIds": [
+            "g12b-ecross-916"
+          ],
+          "value": "#BEBCBB",
+          "note": "近角上层浅灰横向窗下墙，原截图矩形 (791, 101, 805, 114) 各通道中值，仅作光照下估计。",
+          "method": "estimate"
+        },
+        "eave": {
+          "frameIds": [
+            "g12b-ecross-913",
+            "g12b-ecross-916"
+          ],
+          "value": "红色竖向窗间墙与浅灰水平窗下带相交",
+          "note": "只核候车亭上沿以上的小段，未拿公交亭黄色顶棚作为楼檐。",
+          "method": "visible"
+        }
+      },
+      "face": {
+        "edge": 8
+      }
+    }
+  ]
+}

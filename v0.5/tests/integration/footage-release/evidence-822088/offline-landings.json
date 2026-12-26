@@ -1,0 +1,72 @@
+{
+  "results": [
+    {
+      "id": "building:base-lot:1542",
+      "name": "底图楼 · 1542",
+      "shown": "底图楼 · 1542",
+      "district": "鲤城 · 临江",
+      "overflow": false,
+      "metres": 0,
+      "yawError": 0
+    },
+    {
+      "id": "building:base-lot:1543",
+      "name": "底图楼 · 1543",
+      "shown": "底图楼 · 1543",
+      "district": "鲤城 · 临江",
+      "overflow": false,
+      "metres": 0,
+      "yawError": 0
+    },
+    {
+      "id": "dock:shijing:0",
+      "name": "石井海岛渡运 · 大陆侧",
+      "shown": "石井海岛渡运 · 大陆侧",
+      "district": "南安 · 石井",
+      "overflow": false,
+      "metres": 0,
+      "yawError": 0,
+      "ship": true
+    },
+    {
+      "id": "dock:shijing:1",
+      "name": "石井海岛渡运 · 岛侧",
+      "shown": "石井海岛渡运 · 岛侧",
+      "district": "南安 · 石井",
+      "overflow": false,
+      "metres": 0,
+      "yawError": 0,
+      "ship": true
+    },
+    {
+      "id": "dock:nanpu:0",
+      "name": "南埔海岛渡运 · 大陆侧",
+      "shown": "南埔海岛渡运 · 大陆侧",
+      "district": "泉港 · 南埔",
+      "overflow": false,
+      "metres": 0,
+      "yawError": 0,
+      "ship": true
+    },
+    {
+      "id": "dock:nanpu:1",
+      "name": "南埔海岛渡运 · 岛侧",
+      "shown": "南埔海岛渡运 · 岛侧",
+      "district": "泉港 · 南埔",
+      "overflow": false,
+      "metres": 0,
+      "yawError": 0,
+      "ship": true
+    },
+    {
+      "id": "q5-i-292c048ddb71c742",
+      "x": 23238.2432,
+      "z": -18210.6301,
+      "floor": 0,
+      "error": 0,
+      "expected": 0,
+      "walkable": true
+    }
+  ],
+  "errors": []
+}

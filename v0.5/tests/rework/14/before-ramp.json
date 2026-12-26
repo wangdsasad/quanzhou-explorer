@@ -1,0 +1,242 @@
+[
+ {
+  "id": "network:rw11-681",
+  "near": 0,
+  "issues": []
+ },
+ {
+  "id": "network:rw11-611",
+  "near": 1,
+  "issues": []
+ },
+ {
+  "id": "network:rw11-579",
+  "near": 5,
+  "issues": [
+   {
+    "a": [
+     14389.16142857143,
+     -4343.048571428571
+    ],
+    "b": [
+     14377.85,
+     -4425.13
+    ],
+    "at": [
+     14381.463979591837,
+     -4398.905142029785
+    ],
+    "h": 1.363414545859981,
+    "z": 0
+   }
+  ]
+ },
+ {
+  "id": "network:rw11-378",
+  "near": 1,
+  "issues": []
+ },
+ {
+  "id": "network:rw11-666",
+  "near": 4,
+  "issues": []
+ },
+ {
+  "id": "network:rw11-262",
+  "near": 1,
+  "issues": []
+ },
+ {
+  "id": "network:rw11-263",
+  "near": 2,
+  "issues": []
+ },
+ {
+  "id": "network:rw11-662",
+  "near": 1,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-689",
+  "near": 0,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-645",
+  "near": 5,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-701",
+  "near": 4,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-700",
+  "near": 0,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-563",
+  "near": 2,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-564",
+  "near": 3,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-565",
+  "near": 4,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-592",
+  "near": 5,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-636",
+  "near": 6,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-633",
+  "near": 0,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-634",
+  "near": 4,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-632",
+  "near": 2,
+  "issues": [
+   {
+    "a": [
+     23199.916666666668,
+     -18210.93
+    ],
+    "b": [
+     23264.11,
+     -18201.42
+    ],
+    "at": [
+     23241.57908866995,
+     -18204.757869458128
+    ],
+    "h": 3.433223752416604,
+    "z": 0
+   },
+   {
+    "a": [
+     23352.78,
+     -18193.88
+    ],
+    "b": [
+     23277.97,
+     -18199.27
+    ],
+    "at": [
+     23304.129573560767,
+     -18197.3852238806
+    ],
+    "h": 2.736703786601478,
+    "z": 0
+   }
+  ]
+ },
+ {
+  "id": "network:rw12-89",
+  "near": 2,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-652",
+  "near": 4,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-578",
+  "near": 1,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-585",
+  "near": 4,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-684",
+  "near": 4,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-546",
+  "near": 4,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-608",
+  "near": 3,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-665",
+  "near": 4,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-435",
+  "near": 0,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-435",
+  "near": 0,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-294",
+  "near": 0,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-628",
+  "near": 4,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-587",
+  "near": 4,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-259",
+  "near": 3,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-352",
+  "near": 4,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-427",
+  "near": 2,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-649",
+  "near": 5,
+  "issues": []
+ },
+ {
+  "id": "network:rw13-3ee2d4110fca434e",
+  "near": 9,
+  "issues": []
+ }
+]

@@ -1,0 +1,884 @@
+[
+ {
+  "id": "q5-c-603887f9e5752b93",
+  "branch": 680,
+  "town": "水头镇",
+  "entry": [
+   -26967.4101,
+   24216.2272
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 51871.357381829046,
+   "samples": 137033,
+   "wet": 6706,
+   "up": 5.8
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-010318b4dc4ef82a",
+  "branch": 689,
+  "town": "水头镇",
+  "entry": [
+   -24665.5064,
+   24708.7744
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 48663.79604762801,
+   "samples": 128533,
+   "wet": 6719,
+   "up": 1.62
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-29524ef7878ef254",
+  "branch": 689,
+  "town": "水头镇",
+  "entry": [
+   -24901.5975,
+   24764.9052
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 48964.55702156492,
+   "samples": 129330,
+   "wet": 6719,
+   "up": 1.62
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-2e73cab498566901",
+  "branch": 689,
+  "town": "水头镇",
+  "entry": [
+   -24805.4272,
+   24664.9726
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 48843.612877497864,
+   "samples": 129011,
+   "wet": 6719,
+   "up": 1.62
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-59c062162db1b7ea",
+  "branch": 690,
+  "town": "水头镇",
+  "entry": [
+   -25134.12,
+   24741.89
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 49137.29167402689,
+   "samples": 129784,
+   "wet": 6719,
+   "up": 1.62
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-9df267bf3806b64d",
+  "branch": 690,
+  "town": "水头镇",
+  "entry": [
+   -25123.125,
+   24753.2758
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 49138.981914034695,
+   "samples": 129791,
+   "wet": 6719,
+   "up": 1.62
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-b3716a8e97286700",
+  "branch": 689,
+  "town": "水头镇",
+  "entry": [
+   -24809.4746,
+   24725.8535
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 48785.610224472846,
+   "samples": 128857,
+   "wet": 6719,
+   "up": 1.62
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-bc305f5ac798b3c8",
+  "branch": 689,
+  "town": "水头镇",
+  "entry": [
+   -24725.1449,
+   24773.5522
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 48669.449816748274,
+   "samples": 128549,
+   "wet": 6719,
+   "up": 1.62
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-c6192903f21d3502",
+  "branch": 689,
+  "town": "水头镇",
+  "entry": [
+   -24701.7098,
+   24795.7277
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 48623.764815317765,
+   "samples": 128428,
+   "wet": 6719,
+   "up": 1.62
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-d4a721a4dbd23f76",
+  "branch": 689,
+  "town": "水头镇",
+  "entry": [
+   -24928.415,
+   24844.58
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 49052.11333573882,
+   "samples": 129560,
+   "wet": 6719,
+   "up": 1.62
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-de5f0f29e9eebe27",
+  "branch": 689,
+  "town": "水头镇",
+  "entry": [
+   -24934.2957,
+   24675.1419
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 48930.09947940695,
+   "samples": 129240,
+   "wet": 6719,
+   "up": 1.62
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-b85f33cce7c2d539",
+  "branch": 645,
+  "town": "石井镇",
+  "entry": [
+   -16665.1438,
+   28626.9633
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 40028.34548994619,
+   "samples": 105713,
+   "wet": 6918,
+   "up": 1.62
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-39d61b76879ca7da",
+  "branch": 701,
+  "town": "诗山镇",
+  "entry": [
+   -29859.3947,
+   -29842.8156
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 52870.36225938282,
+   "samples": 139629,
+   "wet": 294,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-443283bb4082c096",
+  "branch": 700,
+  "town": "诗山镇",
+  "entry": [
+   -32173.4641,
+   -29151.2117
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 55003.59939327804,
+   "samples": 145253,
+   "wet": 338,
+   "up": 0.8199999999999913
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-c10d5d0b449ee2a1",
+  "branch": 702,
+  "town": "诗山镇",
+  "entry": [
+   -29640.7163,
+   -29819.4861
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 52645.803800298214,
+   "samples": 139034,
+   "wet": 284,
+   "up": 0
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-5f3738f33fd13eb3",
+  "branch": 563,
+  "town": "崇武镇",
+  "entry": [
+   37397.7398,
+   4221.7299
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 50559.827846009845,
+   "samples": 133504,
+   "wet": 2443,
+   "up": 2.6
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-bbf9b2fa099ad18d",
+  "branch": 564,
+  "town": "崇武镇",
+  "entry": [
+   37242.1104,
+   4299.8956
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 50741.6046630946,
+   "samples": 133985,
+   "wet": 2546,
+   "up": 2.6
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-c89a0f0850cc2028",
+  "branch": 565,
+  "town": "崇武镇",
+  "entry": [
+   37102.3105,
+   4406.8365
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 50918.93154268235,
+   "samples": 134453,
+   "wet": 2657,
+   "up": 2.6
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-9cca63e4f7f114b3",
+  "branch": 592,
+  "town": "螺阳镇",
+  "entry": [
+   19515.2191,
+   -5392.486
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 43174.15684338069,
+   "samples": 114035,
+   "wet": 2263,
+   "up": 2.6
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-3d4670dfe64daa55",
+  "branch": 636,
+  "town": "辋川镇",
+  "entry": [
+   23102.6802,
+   -18762.3826
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 41202.96625814298,
+   "samples": 108842,
+   "wet": 686,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-b3c1321387456e97",
+  "branch": 633,
+  "town": "辋川镇",
+  "entry": [
+   23741.3522,
+   -18605.8764
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 37756.67791871653,
+   "samples": 99739,
+   "wet": 688,
+   "up": 5.8
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-be1cc0e6221e27dc",
+  "branch": 635,
+  "town": "辋川镇",
+  "entry": [
+   23128.4359,
+   -18549.5052
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 36983.28714851315,
+   "samples": 97694,
+   "wet": 671,
+   "up": 0
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-cd8f4a9674361482",
+  "branch": 634,
+  "town": "辋川镇",
+  "entry": [
+   24161.5387,
+   -18424.3462
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 38223.33863582555,
+   "samples": 100973,
+   "wet": 702,
+   "up": 5.8
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-df7cfec293f026e3",
+  "branch": 632,
+  "town": "辋川镇",
+  "entry": [
+   23369.5027,
+   -18193.215
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 36969.002333412434,
+   "samples": 97658,
+   "wet": 671,
+   "up": 5.8
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-ba31957d9bc104f0",
+  "branch": 89,
+  "town": "深沪镇",
+  "entry": [
+   8080.5099,
+   32409.1676
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 46247.74728299537,
+   "samples": 122128,
+   "wet": 1532,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-2c55f6f7a6717019",
+  "branch": 651,
+  "town": "张坂镇",
+  "entry": [
+   24761.5557,
+   5260.4662
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 36786.17432221472,
+   "samples": 97186,
+   "wet": 2433,
+   "up": 2.6
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-496db80568b1f257",
+  "branch": 652,
+  "town": "张坂镇",
+  "entry": [
+   24804.355,
+   5217.3823
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 36847.01549084014,
+   "samples": 97347,
+   "wet": 2450,
+   "up": 2.6
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-621b5371caa2dace",
+  "branch": 651,
+  "town": "张坂镇",
+  "entry": [
+   24409.4484,
+   5089.9951
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 36733.865825228764,
+   "samples": 97049,
+   "wet": 2433,
+   "up": 2.6
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-492da3b5fa3664ce",
+  "branch": 578,
+  "town": "洛阳镇",
+  "entry": [
+   13087.7603,
+   -4063.9602
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 27785.766209749905,
+   "samples": 73465,
+   "wet": 2022,
+   "up": 2.6
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-165fa27fcc0b44b4",
+  "branch": 553,
+  "town": "前黄镇",
+  "entry": [
+   29204.1696,
+   -26369.6215
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 83015.1645186627,
+   "samples": 219490,
+   "wet": 1036,
+   "up": 0
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-90eb8bcfd28f136f",
+  "branch": 585,
+  "town": "山腰街道",
+  "entry": [
+   29592.4115,
+   -20901.5962
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 91748.180571896,
+   "samples": 242542,
+   "wet": 1143,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-618f977b6fbdefd9",
+  "branch": 684,
+  "town": "河市镇",
+  "entry": [
+   5976.5663,
+   -16397.274
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 20831.46669237029,
+   "samples": 55188,
+   "wet": 209,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-93d4550e7637ed77",
+  "branch": 546,
+  "town": "河市镇",
+  "entry": [
+   7516.7586,
+   -19693.5466
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 34541.57554904354,
+   "samples": 91281,
+   "wet": 1018,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-a34a468cdd3c1d3c",
+  "branch": 608,
+  "town": "河市镇",
+  "entry": [
+   9201.77,
+   -23263.0433
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 37525.884363639234,
+   "samples": 99170,
+   "wet": 1094,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-5587bd24513ff262",
+  "branch": 608,
+  "town": "马甲镇",
+  "entry": [
+   9833.8695,
+   -23625.0285
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 39088.28789942278,
+   "samples": 103302,
+   "wet": 1094,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-86c1581a30f2a0ce",
+  "branch": 665,
+  "town": "马甲镇",
+  "entry": [
+   -196.9654,
+   -21915.3541
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 28152.994322852534,
+   "samples": 74515,
+   "wet": 546,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-b3a7f5f79c333461",
+  "branch": 608,
+  "town": "马甲镇",
+  "entry": [
+   9759.6611,
+   -23393.155
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 38726.75716060271,
+   "samples": 102347,
+   "wet": 1094,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "jn-r2-road-acab9e305a8c1332",
+  "branch": 435,
+  "town": "紫帽镇",
+  "entry": [
+   -6770.661,
+   6359.772
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 11184.166615261642,
+   "samples": 29607,
+   "wet": 1125,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "js-r2-8efcab38ef25ae",
+  "branch": 294,
+  "town": "东石镇",
+  "entry": [
+   -6487.64,
+   31844.13
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 37482.85094496331,
+   "samples": 98993,
+   "wet": 1885,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-56479d76aa273f03",
+  "branch": 628,
+  "town": "紫山镇",
+  "entry": [
+   16700.8483,
+   -19031.8014
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 38459.30582954872,
+   "samples": 101635,
+   "wet": 679,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-3ca9627856af1d3f",
+  "branch": 587,
+  "town": "螺阳镇",
+  "entry": [
+   18943.0145,
+   -7588.6673
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 45949.40966181396,
+   "samples": 121335,
+   "wet": 777,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-6fd325a1440766db",
+  "branch": 259,
+  "town": "金井镇",
+  "entry": [
+   -750.143,
+   39582.3973
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 47368.522256947654,
+   "samples": 125101,
+   "wet": 1780,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-9b0dd3833fec4de6",
+  "branch": 259,
+  "town": "金井镇",
+  "entry": [
+   -942.1641,
+   39385.4388
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 47492.810285519125,
+   "samples": 125429,
+   "wet": 1780,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-e11ed93d8f34f813",
+  "branch": 259,
+  "town": "金井镇",
+  "entry": [
+   -767.1578,
+   39472.1087
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 47224.69584972978,
+   "samples": 124722,
+   "wet": 1780,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-2eae8320624558aa",
+  "branch": 352,
+  "town": "陈埭镇",
+  "entry": [
+   5188.1046,
+   7610.712
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 12086.099483266433,
+   "samples": 31961,
+   "wet": 1154,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-e3ae4bdc508950a9",
+  "branch": 427,
+  "town": "陈埭镇",
+  "entry": [
+   1272.9678,
+   12298.6664
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 14858.184465318383,
+   "samples": 39271,
+   "wet": 1123,
+   "up": 0.82
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-2e0d7fa4b9d7d10a",
+  "branch": 545,
+  "town": "河市镇",
+  "entry": [
+   6370.2449,
+   -17058.7402
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 21493.80516896173,
+   "samples": 56937,
+   "wet": 160,
+   "up": 0
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-cff641462abe78c4",
+  "branch": 545,
+  "town": "河市镇",
+  "entry": [
+   6799.3605,
+   -18149.6287
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 22774.609663217096,
+   "samples": 60325,
+   "wet": 213,
+   "up": 0
+  },
+  "ok": true
+ },
+ {
+  "id": "q5-c-200d9a024f8c16aa",
+  "branch": 649,
+  "town": "罗溪镇",
+  "entry": [
+   3084.2535,
+   -32271.4265
+  ],
+  "route": true,
+  "walked": {
+   "ok": true,
+   "metres": 38845.816661078105,
+   "samples": 102716,
+   "wet": 197,
+   "up": 0.82
+  },
+  "ok": true
+ }
+]

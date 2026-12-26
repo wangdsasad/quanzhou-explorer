@@ -1,0 +1,139 @@
+{
+ "videos": [
+  {
+   "id": "g11-more-m2",
+   "title": "【QZ-15】【4K】泉州公交微2路，海峡体育中心首末站→泉州五中城东校区 前方展望（POV）",
+   "platform": "哔哩哔哩",
+   "publisher": "LiNGC陵溪，摄影 Seio-KA",
+   "date": "2022-01-30",
+   "url": "https://www.bilibili.com/video/BV1Fa411271M/",
+   "district": "丰泽区",
+   "access": "打开原片，普通清晰度在所列时间暂停。检验帧仅供本地对照，不在游戏内展示。"
+  }
+ ],
+ "frames": [
+  {
+   "id": "g11-more-m2-204",
+   "videoId": "g11-more-m2",
+   "time": "00:03:24.000",
+   "kind": "frame",
+   "note": "通源街向西北过横道，右前短楼与其后长楼之间留有空地。",
+   "proof": "tests/footage/11/second/BV1Fa411271M/204.jpg",
+   "width": 668,
+   "height": 376
+  },
+  {
+   "id": "g11-more-m2-206",
+   "videoId": "g11-more-m2",
+   "time": "00:03:26.000",
+   "kind": "frame",
+   "note": "隔着空地看长楼东南侧，可见水平窗间墙和暖色竖条，墙脚有树。",
+   "proof": "tests/footage/11/second/BV1Fa411271M/206.jpg",
+   "width": 668,
+   "height": 376
+  },
+  {
+   "id": "g11-more-m2-207p5",
+   "videoId": "g11-more-m2",
+   "time": "00:03:27.500",
+   "kind": "frame",
+   "note": "虎都站前，画面右上可见六排重复窄窗，屋下树木遮挡首层。",
+   "proof": "tests/footage/11/second/BV1Fa411271M/207.5.jpg",
+   "width": 668,
+   "height": 376
+  },
+  {
+   "id": "g11-more-m2-208p5",
+   "videoId": "g11-more-m2",
+   "time": "00:03:28.500",
+   "kind": "frame",
+   "note": "近处右侧长墙和暖色竖条，前方低楼单独成体。",
+   "proof": "tests/footage/11/second/BV1Fa411271M/208.5.jpg",
+   "width": 668,
+   "height": 376
+  },
+  {
+   "id": "g11-more-m2-211p5",
+   "videoId": "g11-more-m2",
+   "time": "00:03:31.500",
+   "kind": "frame",
+   "note": "越过长楼后才经过园区拱门，门柱不属于前一楼。",
+   "proof": "tests/footage/11/second/BV1Fa411271M/211.5.jpg",
+   "width": 668,
+   "height": 376
+  },
+  {
+   "id": "g11-more-m2-214",
+   "videoId": "g11-more-m2",
+   "time": "00:03:34.000",
+   "kind": "frame",
+   "note": "园门后下一处路口横道，远处白楼独立。",
+   "proof": "tests/footage/11/second/BV1Fa411271M/214.jpg",
+   "width": 668,
+   "height": 376
+  }
+ ],
+ "streets": [
+  {
+   "streetId": "fz-r2-de192b820bb704",
+   "frameIds": [
+    "g11-more-m2-204",
+    "g11-more-m2-206",
+    "g11-more-m2-207p5",
+    "g11-more-m2-208p5",
+    "g11-more-m2-211p5",
+    "g11-more-m2-214"
+   ],
+   "anchors": [
+    "微 2 路沿通源街往东辅路，先过辉达大厦一侧横道和空地，再过虎都园门，最后到下一横道。",
+    "way/1583240267 虎都工业园东南角的退界与 way/1583240679 长边吻合。两路口间空地西缘只有这座长轴垂直于街的条楼，朝来车方向为实机环边 1。"
+   ],
+   "note": "2022 年 1 月 1 日通源街西北行，核定两处横道之间虎都站一侧，与原东辅路口镜头相接。"
+  }
+ ],
+ "buildings": [
+  {
+   "buildingId": "fz-r2-b-777a2c14766e7415",
+   "streetId": "fz-r2-de192b820bb704",
+   "frameIds": [
+    "g11-more-m2-207p5",
+    "g11-more-m2-206",
+    "g11-more-m2-208p5"
+   ],
+   "anchors": [
+    "微 2 路沿通源街往东辅路，先过辉达大厦一侧横道和空地，再过虎都园门，最后到下一横道。",
+    "way/1583240267 虎都工业园东南角的退界与 way/1583240679 长边吻合。两路口间空地西缘只有这座长轴垂直于街的条楼，朝来车方向为实机环边 1。"
+   ],
+   "name": "通源街284号地块·2022年东南侧立面",
+   "face": {
+    "edge": 1
+   },
+   "region": [
+    0.69611,
+    0.14096,
+    0.97006,
+    0.37766
+   ],
+   "note": "仅核 2022 年历史侧面，未确认现酒店装修。阴影下见六排窄窗，树木遮挡底部，不外推层数、入口或建筑高度。",
+   "params": {
+    "wall": {
+     "value": "#585451",
+     "method": "estimate",
+     "frameIds": [
+      "g11-more-m2-207p5"
+     ],
+     "note": "207.5 秒，668×376 图中左上角 (481,98) 宽 73 高 4 的窗间墙 RGB 中位数，受背光影响，非材料本色。"
+    },
+    "windowHeightRatio": {
+     "value": 0.47,
+     "method": "estimate",
+     "frameIds": [
+      "g11-more-m2-207p5",
+      "g11-more-m2-208p5"
+     ],
+     "note": "207.5 秒长侧左部，窗带中心约在 y=64、79、94、109、123、138，间隔约 15 像素，暗窗高约 7 像素。仅估窗高相对层间距。"
+    }
+   }
+  }
+ ]
+}

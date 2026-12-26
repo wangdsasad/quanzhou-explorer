@@ -1,0 +1,131 @@
+{
+  "action": "already identical, read only",
+  "report": [
+    {
+      "file": "src/actors.ts",
+      "original": "85fe70143ace27effb6ecbe3ab32743085c754fcc28c59bfdf6e49077231430a",
+      "before": "773393828809957e38ee1e1d1ca39c89d67503594060797091228729f98bce07",
+      "incoming": "773393828809957e38ee1e1d1ca39c89d67503594060797091228729f98bce07",
+      "synced": true,
+      "destTime": "2026-12-26T07:56:02.346Z",
+      "shared": false
+    },
+    {
+      "file": "src/costumes.ts",
+      "original": "d485bfe0c3d509ef9b3a66c267fa57498ee46e5be321ee10935d68f55d001ea3",
+      "before": "58e743d333b224bcbf1000961193d09173f41e2e70b9d38b4ed2a2e56ccf6fa4",
+      "incoming": "58e743d333b224bcbf1000961193d09173f41e2e70b9d38b4ed2a2e56ccf6fa4",
+      "synced": true,
+      "destTime": "2026-12-26T07:56:02.345Z",
+      "shared": false
+    },
+    {
+      "file": "src/activities/feedback.ts",
+      "original": "8fe37d843e5375371c1ae733aefcdfcced8e90edb6dd627b8e85d3af0b3ebf79",
+      "before": "5f210b6164cf3251490a3246d863e660cb35f49c7edcb23be7e650399b00dd13",
+      "incoming": "5f210b6164cf3251490a3246d863e660cb35f49c7edcb23be7e650399b00dd13",
+      "synced": true,
+      "destTime": "2026-12-26T08:02:55.979Z",
+      "shared": false
+    },
+    {
+      "file": "src/activities/shell.css",
+      "original": "1fddff20f34c3e02627fdd61e47b7c7e4ed4a3d767b331f699642989852e1994",
+      "before": "d63ad621bea8e220ca4a37b45a76573535f5528e0524247470a3f3d9de42e641",
+      "incoming": "d63ad621bea8e220ca4a37b45a76573535f5528e0524247470a3f3d9de42e641",
+      "synced": true,
+      "destTime": "2026-12-26T07:56:08.059Z",
+      "shared": false
+    },
+    {
+      "file": "src/dessert/game.ts",
+      "original": "eb061447de3d14340b10d3d7ae0e3c8d0783bad1793c868fb184d4742c307608",
+      "before": "6b0de2173087b1d547f6d9d8edd9d37ea4d2ded8ac1cefc396a582a0ef0104ea",
+      "incoming": "6b0de2173087b1d547f6d9d8edd9d37ea4d2ded8ac1cefc396a582a0ef0104ea",
+      "synced": true,
+      "destTime": "2026-12-26T07:56:02.346Z",
+      "shared": false
+    },
+    {
+      "file": "src/dessert/food.ts",
+      "original": "0314215df9e77c2da58e582fbd13ce295b447d28371e8685e3bd36d1e5e6c26d",
+      "before": "fba93cd8e8e1e59b233a7eb214db0dbe9054299d3c5992b4430d11b9e58bf12c",
+      "incoming": "fba93cd8e8e1e59b233a7eb214db0dbe9054299d3c5992b4430d11b9e58bf12c",
+      "synced": true,
+      "destTime": "2026-12-26T07:58:36.361Z",
+      "shared": false
+    },
+    {
+      "file": "src/dessert/view.ts",
+      "original": "96b4dad385489e63f4d2808323be7f863009821ce901b9609013b74b2ced0646",
+      "before": "73c6cce0f331a104f9c831cb0352767936c96f183793185ce87cc5e1701327ba",
+      "incoming": "73c6cce0f331a104f9c831cb0352767936c96f183793185ce87cc5e1701327ba",
+      "synced": true,
+      "destTime": "2026-12-26T08:01:53.117Z",
+      "shared": false
+    },
+    {
+      "file": "src/dessert/kit.ts",
+      "original": "ecf80749a86ec21fd9da738d1a5aad70f585ce174aaee1749d039f75c3db6471",
+      "before": "0513f1097b840213ce6d0c7c5be072ab5f336947f5f44a8414ff6ee7c6c054c3",
+      "incoming": "0513f1097b840213ce6d0c7c5be072ab5f336947f5f44a8414ff6ee7c6c054c3",
+      "synced": true,
+      "destTime": "2026-12-26T08:01:53.118Z",
+      "shared": false
+    },
+    {
+      "file": "src/dessert/shop.css",
+      "original": "59d785c6042c2754b5d35bb8028076173d82dab7a6f20d2d1752c14c815979c1",
+      "before": "b5507d7ca025480ba6eca1ba49b56a73c3c4e9810ce2898f540be78b3d42ecd9",
+      "incoming": "b5507d7ca025480ba6eca1ba49b56a73c3c4e9810ce2898f540be78b3d42ecd9",
+      "synced": true,
+      "destTime": "2026-12-26T08:01:53.119Z",
+      "shared": false
+    },
+    {
+      "file": "src/dessert/index.ts",
+      "original": "73d80da051851b150564ca3ee7447313f163a2400fbb47a862310ccefff75f65",
+      "before": "c6c9d1552a21895e3f9437a3707c2fcce9e19f66b24ba30f180439af90cbac06",
+      "incoming": "c6c9d1552a21895e3f9437a3707c2fcce9e19f66b24ba30f180439af90cbac06",
+      "synced": true,
+      "destTime": "2026-12-26T08:02:24.629Z",
+      "shared": false
+    },
+    {
+      "file": "src/dessert/motion.ts",
+      "original": null,
+      "before": "4b53d11e679e230d77f1b38d8f5a58e767c1100828f54a01ea3ccb32c9896e34",
+      "incoming": "4b53d11e679e230d77f1b38d8f5a58e767c1100828f54a01ea3ccb32c9896e34",
+      "synced": true,
+      "destTime": "2026-12-26T08:02:55.980Z",
+      "shared": false
+    },
+    {
+      "file": "src/dessert/bowl.ts",
+      "original": "9d6a9975c3448de59174bfe18f0982499ec8e81cdc53dce4d388e73002444e2e",
+      "before": "b5902804b01fecbcb7b64cf56ef261f807e39ffc839f8b6e356dc886c354ff46",
+      "incoming": "b5902804b01fecbcb7b64cf56ef261f807e39ffc839f8b6e356dc886c354ff46",
+      "synced": true,
+      "destTime": "2026-12-26T08:02:55.980Z",
+      "shared": false
+    },
+    {
+      "file": "src/dessert/actionArt.ts",
+      "original": null,
+      "before": "df257e2561e937420d2c9807acfdf707a1b989252fb81975ad997cf71405155f",
+      "incoming": "df257e2561e937420d2c9807acfdf707a1b989252fb81975ad997cf71405155f",
+      "synced": true,
+      "destTime": "2026-12-26T08:02:55.981Z",
+      "shared": false
+    },
+    {
+      "file": "src/dessert/result.css",
+      "original": "54ecfd52a289504f5a74cf7a143a8ad716347aec7657d5d21d5ff2d532a4cfb4",
+      "before": "eeb7417687b1201a421d96147c9a29472b1b3ed44cfbe1a5d31839f2f25619e1",
+      "incoming": "eeb7417687b1201a421d96147c9a29472b1b3ed44cfbe1a5d31839f2f25619e1",
+      "synced": true,
+      "destTime": "2026-12-26T08:09:22.312Z",
+      "shared": false
+    }
+  ]
+}

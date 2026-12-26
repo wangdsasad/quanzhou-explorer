@@ -1,0 +1,56 @@
+#ferryConsole{position:absolute;bottom:var(--bottom);left:50%;transform:translateX(-50%);width:min(360px,94vw);border-color:#9cdbcdb0;overflow:hidden;box-shadow:0 5px 22px #0b202643;font-size:14px;line-height:1.35}
+#ferryConsole .fc-body,#ferryConsole .fc-actions{display:flex;align-items:center;gap:10px;padding:10px 13px}
+#ferryConsole .fc-body>svg{width:32px;height:32px;color:var(--mint);stroke-width:2}
+#ferryConsole .fc-body>div{flex:1;min-width:0}
+#ferryName,#ferryStatus{display:block}
+#ferryName{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+#ferryStatus{font-size:12px;color:var(--mint);margin-top:3px;font-variant-numeric:tabular-nums}
+#ferryConsole button{display:flex;align-items:center;justify-content:center;gap:6px;font-weight:600;border-radius:6px;min-height:39px;padding:0 11px;background:#ffffff16}
+#ferryConsole .fc-actions{padding:7px;gap:5px}
+#ferryConsole .fc-actions button{flex:1;white-space:nowrap}
+#ferryConsole #ferryPhoto{flex:0 0 40px;padding:0}
+#ferryConsole button:hover{background:#3d6866}
+#ferryConsole #ferryBoard,#ferryConsole #ferryLeave,#ferryConsole #ferryRate{background:var(--gold);color:var(--ink)}
+#ferryConsole button:disabled{opacity:.55;cursor:default}
+#ferryConsole kbd{color:inherit;border-color:#26453766}
+.fc-progress{height:3px;background:#a8dfd53a}
+.fc-progress i{display:block;height:100%;transform-origin:left;background:var(--mint)}
+#hud[data-ferry=dock] .fc-actions,#hud[data-ferry=dock] .fc-progress,
+#hud[data-ferry]:not([data-ferry=dock]) #ferryBoard,
+#hud[data-ferry]:not([data-ferry=dock]) :is(#tools,#props,#context,#rideConsole),
+#hud[data-ferry=dock] #tips{display:none!important}
+#hud[data-ferry=dock] #ferryConsole{bottom:calc(var(--bottom) + 55px)}
+@media(max-width:900px){
+ #ferryConsole{left:auto;right:var(--edge);transform:none;width:min(335px,calc(100vw - 192px))}
+ #ferryConsole .fc-body{gap:7px;padding:9px}
+ #ferryConsole button{padding:0 7px;min-height:41px;font-size:13px}
+ #ferryConsole kbd{display:none}
+ #hud[data-ferry=dock] #ferryConsole{bottom:calc(var(--bottom) + 102px)}
+}
+@media(max-width:560px){
+ #ferryConsole{width:calc(100vw - 160px);min-width:150px}
+ #ferryConsole .fc-body>svg{display:none}
+ #ferryConsole .fc-body{flex-wrap:wrap}
+ #ferryConsole .fc-body>div{flex-basis:100%}
+ #ferryConsole .fc-actions{display:grid;grid-template-columns:1fr 1fr}
+ #ferryConsole #ferryBoard{width:100%}
+ #ferryConsole #ferryPhoto{width:auto}
+ #hud[data-ferry=dock] #ferryConsole{bottom:calc(var(--bottom) + 141px)}
+ #hud[data-ferry=dock] :is(#props,#openDessert,#fromClock){display:none!important}
+}
+@media(max-height:480px){
+ #hud[data-ferry=dock] #ferryConsole{bottom:calc(var(--bottom) + 47px);max-width:295px}
+ #hud[data-ferry=dock] :is(#props,#openDessert,#fromClock){display:none!important}
+}
+
+@media(max-width:560px){
+ #hud[data-near-entrance] #location{gap:6px;letter-spacing:0;flex-shrink:0}
+ #hud[data-near-entrance] #location-name{font-size:14px;max-width:none}
+ #hud[data-near-entrance] #location small{white-space:nowrap;font-size:13px}
+ #hud[data-near-entrance] header{gap:7px;max-width:none;width:max-content}
+ #hud[data-near-entrance] #time{padding:0 9px}
+}
+@media(max-width:370px){
+ #hud[data-near-entrance] #time{display:none}
+ #hud[data-near-entrance] header{padding-right:10px}
+}

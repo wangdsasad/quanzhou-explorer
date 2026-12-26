@@ -1,0 +1,199 @@
+{
+  "id": "jn-r2-road-8a69216a4a204286",
+  "selected": {
+    "id": "pin:-3790.76,7371.99",
+    "name": "自定义路标",
+    "category": "路标",
+    "district": "",
+    "town": "",
+    "x": -3790.7563316455694,
+    "z": 7371.990394936709,
+    "kind": "street",
+    "door": [
+      -3790.7563316455694,
+      7371.990394936709
+    ],
+    "description": "已标记地图位置，可选择导航或从空中查看。"
+  },
+  "result": {
+    "x": -3790.7563316455694,
+    "z": 7371.990394936709,
+    "tracking": false,
+    "explorer": false,
+    "location": "晋江 · 池店\n九十九溪 · 跨水路面",
+    "task": "前往其他地点",
+    "prompt": "E骑车",
+    "caption": "网上泉州",
+    "clock": false,
+    "updated": true
+  },
+  "ground": [
+    {
+      "name": "mesh",
+      "y": 1.7384907071750495,
+      "kind": "mesh",
+      "link": false,
+      "parents": [
+        "head",
+        "chest"
+      ],
+      "flags": {},
+      "roofCandidate": false,
+      "meshId": 5866,
+      "faceIndex": 174,
+      "material": "MeshLambertMaterial",
+      "color": "#211d1c"
+    },
+    {
+      "name": "mesh",
+      "y": 1.6502477685592871,
+      "kind": "mesh",
+      "link": false,
+      "parents": [
+        "head",
+        "chest"
+      ],
+      "flags": {},
+      "roofCandidate": false,
+      "meshId": 5866,
+      "faceIndex": 352,
+      "material": "MeshLambertMaterial",
+      "color": "#211d1c"
+    },
+    {
+      "name": "mesh",
+      "y": 1.522252696705464,
+      "kind": "mesh",
+      "link": false,
+      "parents": [
+        "chest"
+      ],
+      "flags": {},
+      "roofCandidate": false,
+      "meshId": 5864,
+      "faceIndex": 483,
+      "material": "MeshLambertMaterial",
+      "color": "#d99c76"
+    },
+    {
+      "name": "mesh",
+      "y": 1.4262333013813988,
+      "kind": "mesh",
+      "link": false,
+      "parents": [
+        "chest"
+      ],
+      "flags": {},
+      "roofCandidate": false,
+      "meshId": 5864,
+      "faceIndex": 622,
+      "material": "MeshLambertMaterial",
+      "color": "#e4cba4"
+    },
+    {
+      "name": "mesh",
+      "y": 1.4217323586911816,
+      "kind": "mesh",
+      "link": false,
+      "parents": [
+        "chest"
+      ],
+      "flags": {},
+      "roofCandidate": false,
+      "meshId": 5864,
+      "faceIndex": 550,
+      "material": "MeshLambertMaterial",
+      "color": "#1e4542"
+    },
+    {
+      "name": "road",
+      "y": 0.06499999761558684,
+      "kind": "road",
+      "link": false,
+      "parents": [
+        "泉州 · 百镇漫游"
+      ],
+      "flags": {
+        "inferredCrossing": true
+      },
+      "roofCandidate": false,
+      "meshId": 12185,
+      "faceIndex": 14,
+      "material": "MeshLambertMaterial",
+      "color": "#c7bda8"
+    },
+    {
+      "name": "mesh",
+      "y": 0.06400000303983688,
+      "kind": "mesh",
+      "link": false,
+      "parents": [
+        "泉州 · 百镇漫游"
+      ],
+      "flags": {},
+      "roofCandidate": false,
+      "meshId": 12185,
+      "faceIndex": 6,
+      "material": "MeshLambertMaterial",
+      "color": "#898a80"
+    },
+    {
+      "name": "mesh",
+      "y": 0.03400000184774399,
+      "kind": "mesh",
+      "link": false,
+      "parents": [],
+      "flags": {},
+      "roofCandidate": false,
+      "meshId": 5904,
+      "faceIndex": 0,
+      "material": "MeshBasicMaterial",
+      "color": "#ffffff"
+    },
+    {
+      "name": "mesh",
+      "y": -0.01600000000163691,
+      "kind": "mesh",
+      "link": false,
+      "parents": [
+        "泉州 · 百镇漫游"
+      ],
+      "flags": {},
+      "roofCandidate": false,
+      "meshId": 217,
+      "faceIndex": 3860,
+      "material": "MeshPhongMaterial",
+      "color": "#5b9787"
+    },
+    {
+      "name": "grass",
+      "y": -0.048000000001636914,
+      "kind": "grass",
+      "link": false,
+      "parents": [
+        "泉州 · 百镇漫游"
+      ],
+      "flags": {},
+      "roofCandidate": false,
+      "meshId": 1994,
+      "faceIndex": 129,
+      "material": "MeshLambertMaterial",
+      "color": "#8cab65"
+    },
+    {
+      "name": "grass",
+      "y": -0.07000000000163692,
+      "kind": "grass",
+      "link": false,
+      "parents": [
+        "泉州 · 百镇漫游"
+      ],
+      "flags": {},
+      "roofCandidate": false,
+      "meshId": 88,
+      "faceIndex": 1722,
+      "material": "MeshLambertMaterial",
+      "color": "#99a77b"
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+ "coverage": {
+  "counts": {
+   "保留原线": 10,
+   "地标园路纠偏": 4,
+   "连续道路推估": 32,
+   "明示地下涵洞": 42,
+   "绕湖或同岸接点": 3
+  },
+  "sourceRows": 91,
+  "baseline": 90,
+  "originalFaults": 1193,
+  "probes": 491104,
+  "crossings": 32,
+  "mapSamples": 1796,
+  "overWater": 1476,
+  "outside": 2747,
+  "escaped": 0,
+  "adjacent": 106
+ },
+ "stats": {
+  "count": 4979,
+  "samples": 1856305,
+  "faults": 0,
+  "blocked": [],
+  "entry": []
+ },
+ "result": [
+  {
+   "id": "inferred:306824148:1388.256",
+   "mapSamples": 30,
+   "waterUnderDeck": true,
+   "wet": 20,
+   "centerBlocked": 0,
+   "outside": 30,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1103899586:78.587",
+   "mapSamples": 239,
+   "waterUnderDeck": true,
+   "wet": 229,
+   "centerBlocked": 0,
+   "outside": 454,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1564800993:184.805",
+   "mapSamples": 28,
+   "waterUnderDeck": true,
+   "wet": 18,
+   "centerBlocked": 0,
+   "outside": 38,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1457433219:909.038",
+   "mapSamples": 28,
+   "waterUnderDeck": true,
+   "wet": 18,
+   "centerBlocked": 0,
+   "outside": 36,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:663542374:1084.502",
+   "mapSamples": 28,
+   "waterUnderDeck": true,
+   "wet": 18,
+   "centerBlocked": 0,
+   "outside": 36,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1457433219:2012.935",
+   "mapSamples": 28,
+   "waterUnderDeck": true,
+   "wet": 18,
+   "centerBlocked": 0,
+   "outside": 36,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:363724496:137.625",
+   "mapSamples": 33,
+   "waterUnderDeck": true,
+   "wet": 23,
+   "centerBlocked": 0,
+   "outside": 12,
+   "escaped": 0,
+   "adjacent": 10
+  },
+  {
+   "id": "inferred:1067869413:283.273",
+   "mapSamples": 28,
+   "waterUnderDeck": true,
+   "wet": 18,
+   "centerBlocked": 0,
+   "outside": 38,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1067869413:722.872",
+   "mapSamples": 28,
+   "waterUnderDeck": true,
+   "wet": 18,
+   "centerBlocked": 0,
+   "outside": 36,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1185232530:507.921",
+   "mapSamples": 35,
+   "waterUnderDeck": true,
+   "wet": 25,
+   "centerBlocked": 0,
+   "outside": 0,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1561388899:96.018",
+   "mapSamples": 28,
+   "waterUnderDeck": true,
+   "wet": 18,
+   "centerBlocked": 0,
+   "outside": 36,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1185232529:1028.936",
+   "mapSamples": 33,
+   "waterUnderDeck": true,
+   "wet": 23,
+   "centerBlocked": 0,
+   "outside": 18,
+   "escaped": 0,
+   "adjacent": 16
+  },
+  {
+   "id": "inferred:204533608:613.621",
+   "mapSamples": 50,
+   "waterUnderDeck": true,
+   "wet": 40,
+   "centerBlocked": 0,
+   "outside": 40,
+   "escaped": 0,
+   "adjacent": 40
+  },
+  {
+   "id": "inferred:1184677799:817.58",
+   "mapSamples": 29,
+   "waterUnderDeck": true,
+   "wet": 19,
+   "centerBlocked": 0,
+   "outside": 38,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:650129777:222.925",
+   "mapSamples": 50,
+   "waterUnderDeck": true,
+   "wet": 40,
+   "centerBlocked": 0,
+   "outside": 80,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1090938933:54.584",
+   "mapSamples": 272,
+   "waterUnderDeck": true,
+   "wet": 262,
+   "centerBlocked": 0,
+   "outside": 522,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1090938933:249.02",
+   "mapSamples": 230,
+   "waterUnderDeck": true,
+   "wet": 220,
+   "centerBlocked": 0,
+   "outside": 440,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:663542380:813.66",
+   "mapSamples": 28,
+   "waterUnderDeck": true,
+   "wet": 18,
+   "centerBlocked": 0,
+   "outside": 36,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1107056542:232.071",
+   "mapSamples": 50,
+   "waterUnderDeck": true,
+   "wet": 40,
+   "centerBlocked": 0,
+   "outside": 82,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:663542375:774.119",
+   "mapSamples": 28,
+   "waterUnderDeck": true,
+   "wet": 18,
+   "centerBlocked": 0,
+   "outside": 36,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:204533607:504.766",
+   "mapSamples": 50,
+   "waterUnderDeck": true,
+   "wet": 40,
+   "centerBlocked": 0,
+   "outside": 40,
+   "escaped": 0,
+   "adjacent": 40
+  },
+  {
+   "id": "inferred:590137458:656.136",
+   "mapSamples": 29,
+   "waterUnderDeck": true,
+   "wet": 19,
+   "centerBlocked": 0,
+   "outside": 30,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:328903127:183.173",
+   "mapSamples": 50,
+   "waterUnderDeck": true,
+   "wet": 40,
+   "centerBlocked": 0,
+   "outside": 82,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:833213314:504.337",
+   "mapSamples": 28,
+   "waterUnderDeck": true,
+   "wet": 18,
+   "centerBlocked": 0,
+   "outside": 36,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1457433218:261.604",
+   "mapSamples": 28,
+   "waterUnderDeck": true,
+   "wet": 18,
+   "centerBlocked": 0,
+   "outside": 36,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1457433217:162.312",
+   "mapSamples": 28,
+   "waterUnderDeck": true,
+   "wet": 18,
+   "centerBlocked": 0,
+   "outside": 36,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:472159278:730.534",
+   "mapSamples": 52,
+   "waterUnderDeck": true,
+   "wet": 42,
+   "centerBlocked": 0,
+   "outside": 85,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:328910075:102.058",
+   "mapSamples": 50,
+   "waterUnderDeck": true,
+   "wet": 40,
+   "centerBlocked": 0,
+   "outside": 80,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1112176447:46.188",
+   "mapSamples": 50,
+   "waterUnderDeck": true,
+   "wet": 40,
+   "centerBlocked": 0,
+   "outside": 82,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:471396012:443.813",
+   "mapSamples": 50,
+   "waterUnderDeck": true,
+   "wet": 40,
+   "centerBlocked": 0,
+   "outside": 80,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:471396013:524.491",
+   "mapSamples": 50,
+   "waterUnderDeck": true,
+   "wet": 40,
+   "centerBlocked": 0,
+   "outside": 80,
+   "escaped": 0,
+   "adjacent": 0
+  },
+  {
+   "id": "inferred:1457433218:871.822",
+   "mapSamples": 28,
+   "waterUnderDeck": true,
+   "wet": 18,
+   "centerBlocked": 0,
+   "outside": 36,
+   "escaped": 0,
+   "adjacent": 0
+  }
+ ]
+}

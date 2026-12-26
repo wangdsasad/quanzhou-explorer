@@ -1,0 +1,230 @@
+{
+ "id": "network:rw11-666",
+ "original": "q5-c-db571c290dd916d2",
+ "previous": [
+  [
+   21461.086513824168,
+   -12387.87569889915
+  ],
+  [
+   21437.153014564257,
+   -12389.661087701601
+  ],
+  [
+   21403.047778118886,
+   -12392.205266745093
+  ],
+  [
+   21379.11427885898,
+   -12393.990655547545
+  ]
+ ],
+ "oldEntry": [
+  21415.4677,
+  -12412.2468
+ ],
+ "traffic": [
+  [
+   29.2,
+   49.3
+  ],
+  [
+   38.8,
+   59.4
+  ]
+ ],
+ "profile": {
+  "id": "network:rw11-666",
+  "points": [
+   [
+    21461.086513824168,
+    -12387.87569889915
+   ],
+   [
+    21442.139160243405,
+    -12389.28913170109
+   ],
+   [
+    21403.047778118886,
+    -12392.205266745093
+   ],
+   [
+    21384.100424538126,
+    -12393.618699547034
+   ]
+  ],
+  "width": 1.6,
+  "kind": "overpass",
+  "heights": [
+   0,
+   5.8,
+   5.8,
+   0
+  ],
+  "start": 3.2,
+  "end": 80.4,
+  "rise": 5.8,
+  "ramp": 19,
+  "structureId": "network:rw11-666"
+ },
+ "lower": [
+  {
+   "step": 0.01,
+   "reverse": false,
+   "samples": 12215,
+   "highest": 0,
+   "maxStep": 0,
+   "deckRays": 0,
+   "covered": 12215
+  },
+  {
+   "step": 0.2,
+   "reverse": false,
+   "samples": 616,
+   "highest": 0,
+   "maxStep": 0,
+   "deckRays": 0,
+   "covered": 616
+  },
+  {
+   "step": 0.31,
+   "reverse": false,
+   "samples": 400,
+   "highest": 0,
+   "maxStep": 0,
+   "deckRays": 0,
+   "covered": 400
+  },
+  {
+   "step": 0.4,
+   "reverse": false,
+   "samples": 310,
+   "highest": 0,
+   "maxStep": 0,
+   "deckRays": 0,
+   "covered": 310
+  },
+  {
+   "step": 0.01,
+   "reverse": true,
+   "samples": 12215,
+   "highest": 0,
+   "maxStep": 0,
+   "deckRays": 0,
+   "covered": 12215
+  },
+  {
+   "step": 0.2,
+   "reverse": true,
+   "samples": 616,
+   "highest": 0,
+   "maxStep": 0,
+   "deckRays": 0,
+   "covered": 616
+  },
+  {
+   "step": 0.31,
+   "reverse": true,
+   "samples": 400,
+   "highest": 0,
+   "maxStep": 0,
+   "deckRays": 0,
+   "covered": 400
+  },
+  {
+   "step": 0.4,
+   "reverse": true,
+   "samples": 310,
+   "highest": 0,
+   "maxStep": 0,
+   "deckRays": 0,
+   "covered": 310
+  }
+ ],
+ "upper": [
+  {
+   "step": 0.01,
+   "reverse": false,
+   "samples": 8816,
+   "highest": 5.8,
+   "maxStep": 0.0030525238845919844,
+   "deckRays": 7720,
+   "covered": 8816
+  },
+  {
+   "step": 0.2,
+   "reverse": false,
+   "samples": 442,
+   "highest": 5.8,
+   "maxStep": 0.06101586856295693,
+   "deckRays": 0,
+   "covered": 442
+  },
+  {
+   "step": 0.31,
+   "reverse": false,
+   "samples": 286,
+   "highest": 5.8,
+   "maxStep": 0.09441402819768419,
+   "deckRays": 0,
+   "covered": 286
+  },
+  {
+   "step": 0.4,
+   "reverse": false,
+   "samples": 222,
+   "highest": 5.8,
+   "maxStep": 0.12175564722279919,
+   "deckRays": 0,
+   "covered": 222
+  },
+  {
+   "step": 0.01,
+   "reverse": true,
+   "samples": 8816,
+   "highest": 5.8,
+   "maxStep": 0.0030525238845919844,
+   "deckRays": 7720,
+   "covered": 8816
+  },
+  {
+   "step": 0.2,
+   "reverse": true,
+   "samples": 442,
+   "highest": 5.8,
+   "maxStep": 0.06101586856295693,
+   "deckRays": 0,
+   "covered": 442
+  },
+  {
+   "step": 0.31,
+   "reverse": true,
+   "samples": 286,
+   "highest": 5.8,
+   "maxStep": 0.09441402819768419,
+   "deckRays": 0,
+   "covered": 286
+  },
+  {
+   "step": 0.4,
+   "reverse": true,
+   "samples": 222,
+   "highest": 5.8,
+   "maxStep": 0.12175564722279919,
+   "deckRays": 0,
+   "covered": 222
+  }
+ ],
+ "oldRoute": {
+  "id": "network:rw11-666",
+  "samples": 442,
+  "miss": 0,
+  "gaps": 0
+ },
+ "hashes": {
+  "expansion/world/layers5.json": "091f4ff1bc0de5923edd51eed832f96a5bcf7c81f16ddf7f200df4aaa9c0fc0a",
+  "expansion/world/sceneGeometry.json": "b025e380babde86db48e93a11b6077900138e385faaff9c78a7c3f9951dda2c0",
+  "src/sceneLinks5.json": "af7af43d569be7b9a944416605553939bf0026eb5c77eecf6de4e802f86b6604",
+  "src/sceneLinksData.json": "753e0f7a45cf8c1011915febd5bef7d4a1b2024ddf4741170c88dd58d5ca0560"
+ }
+}

@@ -1,0 +1,87 @@
+{
+  "candidate": true,
+  "sha": "822088fc3365a6e648ff8023030a6d28c6e0f839c3733f2fd594804b0f3a406d",
+  "started": "2026-12-26T10:01:47.346Z",
+  "checks": [
+    {
+      "id": "footage",
+      "started": "2026-12-26T10:01:47.402Z",
+      "elapsedMs": 61098,
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "id": "towns",
+      "started": "2026-12-26T10:02:48.566Z",
+      "elapsedMs": 41522,
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "id": "labels",
+      "started": "2026-12-26T10:03:30.129Z",
+      "elapsedMs": 15220,
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "id": "ferry",
+      "started": "2026-12-26T10:03:45.393Z",
+      "elapsedMs": 85108,
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "id": "world",
+      "started": "2026-12-26T10:05:10.540Z",
+      "elapsedMs": 460,
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "id": "townData",
+      "started": "2026-12-26T10:05:11.035Z",
+      "elapsedMs": 941,
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "id": "transport",
+      "started": "2026-12-26T10:05:12.013Z",
+      "elapsedMs": 495,
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "id": "motion",
+      "started": "2026-12-26T10:05:12.546Z",
+      "elapsedMs": 232,
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "id": "coverage",
+      "started": "2026-12-26T10:05:12.814Z",
+      "elapsedMs": 627,
+      "passed": false,
+      "exitCode": 1
+    },
+    {
+      "id": "offline",
+      "started": "2026-12-26T10:05:13.475Z",
+      "elapsedMs": 26767,
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "id": "web",
+      "started": "2026-12-26T10:05:40.278Z",
+      "elapsedMs": 65266,
+      "passed": true,
+      "exitCode": 0
+    }
+  ],
+  "finished": "2026-12-26T10:06:45.545Z",
+  "technicalPassed": true,
+  "coveragePassed": false
+}

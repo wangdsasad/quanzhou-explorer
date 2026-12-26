@@ -1,0 +1,314 @@
+[
+ {
+  "id": "network:rw11-681",
+  "start": 121.8,
+  "end": 202.6,
+  "near": 0,
+  "samples": 0,
+  "issues": []
+ },
+ {
+  "id": "network:rw11-611",
+  "start": 1.2,
+  "end": 124.1,
+  "near": 1,
+  "samples": 3022,
+  "issues": []
+ },
+ {
+  "id": "network:rw11-579",
+  "start": 3.2,
+  "end": 81,
+  "near": 5,
+  "samples": 10018,
+  "issues": []
+ },
+ {
+  "id": "network:rw11-378",
+  "start": 1,
+  "end": 61,
+  "near": 1,
+  "samples": 3116,
+  "issues": []
+ },
+ {
+  "id": "network:rw11-666",
+  "start": 3.2,
+  "end": 80.4,
+  "near": 3,
+  "samples": 4088,
+  "issues": []
+ },
+ {
+  "id": "network:rw11-262",
+  "start": 102.2,
+  "end": 172.1,
+  "near": 1,
+  "samples": 2440,
+  "issues": []
+ },
+ {
+  "id": "network:rw11-263",
+  "start": 330,
+  "end": 404,
+  "near": 2,
+  "samples": 3628,
+  "issues": []
+ },
+ {
+  "id": "network:rw11-662",
+  "start": 1,
+  "end": 71.3,
+  "near": 1,
+  "samples": 3052,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-689",
+  "start": 845.9842047156668,
+  "end": 862.1876564730363,
+  "near": 0,
+  "samples": 0,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-645",
+  "start": 0.2999990394693839,
+  "end": 27.97270340906946,
+  "near": 5,
+  "samples": 5794,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-701",
+  "start": 0.29999279803553325,
+  "end": 13.480851494255667,
+  "near": 4,
+  "samples": 2041,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-700",
+  "start": 529.1008653529354,
+  "end": 542.437560765911,
+  "near": 0,
+  "samples": 0,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-563",
+  "start": 0,
+  "end": 82.46670909659133,
+  "near": 2,
+  "samples": 2040,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-564",
+  "start": 0,
+  "end": 49.14670706285486,
+  "near": 3,
+  "samples": 1631,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-565",
+  "start": 0.29957377706140864,
+  "end": 52.03642511695461,
+  "near": 4,
+  "samples": 2563,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-592",
+  "start": 0.2990540292321162,
+  "end": 28.406747019343225,
+  "near": 5,
+  "samples": 10018,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-636",
+  "start": 0.27922036635724634,
+  "end": 15.318995937320498,
+  "near": 6,
+  "samples": 7056,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-633",
+  "start": 238.9526581985619,
+  "end": 255.24213800277712,
+  "near": 0,
+  "samples": 0,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-634",
+  "start": 0.2808730940422741,
+  "end": 15.172779594646467,
+  "near": 4,
+  "samples": 3383,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-632",
+  "start": 13.263259414274955,
+  "end": 106.19222930424363,
+  "near": 2,
+  "samples": 5118,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-89",
+  "start": 1.3105825232858699,
+  "end": 14.49252436812997,
+  "near": 2,
+  "samples": 3909,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-652",
+  "start": 0.2635765642372725,
+  "end": 16.258050510125916,
+  "near": 4,
+  "samples": 2090,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-578",
+  "start": 65.54793359470008,
+  "end": 78.73554815544163,
+  "near": 1,
+  "samples": 938,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-585",
+  "start": 0.29474029576310645,
+  "end": 13.688561215740886,
+  "near": 4,
+  "samples": 2793,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-684",
+  "start": 0.2948623644673365,
+  "end": 30.296729700665516,
+  "near": 4,
+  "samples": 6773,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-546",
+  "start": 0.29973686378563436,
+  "end": 28.09876079594108,
+  "near": 4,
+  "samples": 1972,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-608",
+  "start": 0.299140806998758,
+  "end": 56.91708312947705,
+  "near": 3,
+  "samples": 3665,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-665",
+  "start": 0.29956012540578403,
+  "end": 54.65711384538301,
+  "near": 4,
+  "samples": 1499,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-435",
+  "start": 53.53014634200319,
+  "end": 67.10301447025611,
+  "near": 0,
+  "samples": 0,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-435",
+  "start": 399.2341931301052,
+  "end": 414.606813374718,
+  "near": 0,
+  "samples": 0,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-294",
+  "start": 26.284097690491976,
+  "end": 39.507993913534804,
+  "near": 0,
+  "samples": 0,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-628",
+  "start": 0.29858356632047034,
+  "end": 13.990490060723683,
+  "near": 4,
+  "samples": 2719,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-587",
+  "start": 0.29947107074198254,
+  "end": 13.52655394740098,
+  "near": 4,
+  "samples": 6448,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-259",
+  "start": 1.3100266786056327,
+  "end": 42.65767717575182,
+  "near": 3,
+  "samples": 6195,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-352",
+  "start": 1.3101512962050839,
+  "end": 66.16795382315915,
+  "near": 4,
+  "samples": 15267,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-427",
+  "start": 1.318080184541044,
+  "end": 19.06267095692537,
+  "near": 2,
+  "samples": 2238,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-545",
+  "start": 0,
+  "end": 4.282115999996842,
+  "near": 4,
+  "samples": 1008,
+  "issues": []
+ },
+ {
+  "id": "network:rw12-649",
+  "start": 0.2999219823307797,
+  "end": 13.486430765968596,
+  "near": 5,
+  "samples": 4498,
+  "issues": []
+ },
+ {
+  "id": "network:rw13-3ee2d4110fca434e",
+  "start": 0,
+  "end": 10.10975704019556,
+  "near": 9,
+  "samples": 2622,
+  "issues": []
+ }
+]

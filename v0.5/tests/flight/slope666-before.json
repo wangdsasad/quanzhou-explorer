@@ -1,0 +1,56 @@
+{
+ "row": {
+  "id": "network:rw11-666",
+  "width": 1.6,
+  "points": [
+   [
+    21464.27764705882,
+    -12387.637647058824
+   ],
+   [
+    21376.375,
+    -12394.195
+   ]
+  ],
+  "streetIds": [
+   "q5-c-ac389caf1ec6c598"
+  ],
+  "source": "螺阳镇 · 在受限车道两侧干地设坡道，游戏推估人行天桥及接路步道，现实通行待核。",
+  "separated": true,
+  "structureId": "network:rw11-666",
+  "kind": "overpass",
+  "start": 3.2,
+  "end": 85.4,
+  "rise": 5.8,
+  "ramp": 24,
+  "deck": [
+   [
+    21461.086513824168,
+    -12387.87569889915
+   ],
+   [
+    21437.153014564257,
+    -12389.661087701601
+   ],
+   [
+    21403.047778118886,
+    -12392.205266745093
+   ],
+   [
+    21379.11427885898,
+    -12393.990655547545
+   ]
+  ],
+  "heights": [
+   0,
+   5.8,
+   5.8,
+   0
+  ]
+ },
+ "hashes": {
+  "expansion/world/sceneGeometry.json": "0aabcf8a45a3166f4391330dc26a0745c7c42b7f3f81bbe0a5d8c1ebd6c40361",
+  "src/sceneLinks5.json": "af7af43d569be7b9a944416605553939bf0026eb5c77eecf6de4e802f86b6604",
+  "src/sceneLinksData.json": "e61ec71380727989f52f59251c015a4cc7ed0e538b65bd5e9185dddfef2ff284"
+ }
+}

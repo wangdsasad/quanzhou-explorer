@@ -1,0 +1,869 @@
+{
+  "lc-bld-osm-way-1526307223-p01-lc": {
+    "street": "lc-r2-osm-road-lc-03f116beaa9dd44d",
+    "road": "新华路",
+    "center": [
+      -665.33,
+      -270.07
+    ],
+    "ring": [
+      [
+        -672.49,
+        -265.64
+      ],
+      [
+        -660.99,
+        -262.87
+      ],
+      [
+        -658.17,
+        -274.51
+      ],
+      [
+        -669.66,
+        -277.28
+      ]
+    ],
+    "axisPoint": [
+      -686.6,
+      -274.9
+    ],
+    "dist": 15.78,
+    "side": "左",
+    "station": 250.1,
+    "length": 404.0,
+    "edges": [
+      [
+        0,
+        11.8,
+        21.7
+      ],
+      [
+        1,
+        12.0,
+        27.7
+      ],
+      [
+        2,
+        11.8,
+        21.9
+      ],
+      [
+        3,
+        12.0,
+        15.9
+      ]
+    ],
+    "prior": [
+      "tests/footage/12/frames/flight-44.jpg",
+      "tests/footage/12/frames/flight-45.jpg",
+      "tests/footage/12/frames/park41-171.jpg",
+      "tests/footage/12/frames/park41-179.jpg",
+      "tests/footage/12/frames/park41-182.jpg"
+    ]
+  },
+  "lc-bld-osm-way-1526307226-p01-lc": {
+    "street": "lc-r2-osm-road-lc-03f116beaa9dd44d",
+    "road": "新华路",
+    "center": [
+      -655.18,
+      -323.14
+    ],
+    "ring": [
+      [
+        -667.38,
+        -297.65
+      ],
+      [
+        -656.67,
+        -294.95
+      ],
+      [
+        -642.97,
+        -348.63
+      ],
+      [
+        -653.68,
+        -351.33
+      ]
+    ],
+    "axisPoint": [
+      -674.7,
+      -327.5
+    ],
+    "dist": 13.73,
+    "side": "左",
+    "station": 196.1,
+    "length": 404.0,
+    "edges": [
+      [
+        0,
+        11.0,
+        19.3
+      ],
+      [
+        1,
+        55.4,
+        25.6
+      ],
+      [
+        2,
+        11.0,
+        20.8
+      ],
+      [
+        3,
+        55.4,
+        14.5
+      ]
+    ],
+    "prior": [
+      "tests/footage/12/frames/flight-44.jpg",
+      "tests/footage/12/frames/flight-45.jpg",
+      "tests/footage/12/frames/park41-171.jpg",
+      "tests/footage/12/frames/park41-179.jpg",
+      "tests/footage/12/frames/park41-182.jpg"
+    ]
+  },
+  "lc-bld-osm-way-1582797669-p01-lc": {
+    "street": "lc-r2-osm-road-lc-09c531060f3f21eb",
+    "road": "濠沟墘",
+    "center": [
+      -409.1,
+      570.7
+    ],
+    "ring": [
+      [
+        -430.23,
+        578.85
+      ],
+      [
+        -399.7,
+        591.2
+      ],
+      [
+        -387.97,
+        562.56
+      ],
+      [
+        -417.92,
+        550.44
+      ],
+      [
+        -422.03,
+        560.5
+      ],
+      [
+        -412.05,
+        564.54
+      ],
+      [
+        -413.87,
+        568.99
+      ],
+      [
+        -424.46,
+        564.71
+      ]
+    ],
+    "axisPoint": [
+      -384.1,
+      581.1
+    ],
+    "dist": 10.52,
+    "side": "右",
+    "station": 28.5,
+    "length": 171.8,
+    "edges": [
+      [
+        0,
+        32.9,
+        27.0
+      ],
+      [
+        1,
+        30.9,
+        10.6
+      ],
+      [
+        2,
+        32.3,
+        26.9
+      ],
+      [
+        3,
+        10.9,
+        43.0
+      ],
+      [
+        4,
+        10.8,
+        37.6
+      ],
+      [
+        5,
+        4.8,
+        32.2
+      ],
+      [
+        6,
+        11.4,
+        37.9
+      ],
+      [
+        7,
+        15.3,
+        43.5
+      ]
+    ],
+    "prior": [
+      "tests/footage/12/frames/line40-230.jpg",
+      "tests/footage/12/frames/east40-232.jpg",
+      "tests/footage/12/frames/east40-234.jpg",
+      "tests/footage/15/east-110.jpg",
+      "tests/footage/15/east-111.jpg"
+    ]
+  },
+  "lc-bld-osm-way-1512085433-p01-lc": {
+    "street": "lc-r2-osm-road-lc-0bc4a611091a815f",
+    "road": "西街",
+    "center": [
+      -338.56,
+      -82.6
+    ],
+    "ring": [
+      [
+        -343.15,
+        -66.41
+      ],
+      [
+        -338.75,
+        -65.78
+      ],
+      [
+        -333.97,
+        -98.78
+      ],
+      [
+        -338.38,
+        -99.42
+      ]
+    ],
+    "axisPoint": [
+      -343.3,
+      -53.2
+    ],
+    "dist": 13.08,
+    "side": "右",
+    "station": 138.5,
+    "length": 521.7,
+    "edges": [
+      [
+        0,
+        4.4,
+        13.1
+      ],
+      [
+        1,
+        33.3,
+        29.8
+      ],
+      [
+        2,
+        4.5,
+        46.5
+      ],
+      [
+        3,
+        33.4,
+        29.7
+      ]
+    ],
+    "prior": [
+      "tests/footage/12/frames/west-201.jpg",
+      "tests/footage/12/frames/row-237.jpg",
+      "tests/footage/12/frames/flight-45.jpg"
+    ]
+  },
+  "lc-bld-osm-way-1510172056-p01-lc": {
+    "street": "lc-r2-osm-road-lc-0bc4a611091a815f",
+    "road": "西街",
+    "center": [
+      -319.81,
+      -83.96
+    ],
+    "ring": [
+      [
+        -336.17,
+        -74.16
+      ],
+      [
+        -307.57,
+        -69.38
+      ],
+      [
+        -303.44,
+        -93.77
+      ],
+      [
+        -332.05,
+        -98.55
+      ]
+    ],
+    "axisPoint": [
+      -325.2,
+      -50.3
+    ],
+    "dist": 21.62,
+    "side": "右",
+    "station": 120.2,
+    "length": 521.7,
+    "edges": [
+      [
+        0,
+        29.0,
+        21.7
+      ],
+      [
+        1,
+        24.7,
+        34.0
+      ],
+      [
+        2,
+        29.0,
+        46.5
+      ],
+      [
+        3,
+        24.7,
+        34.2
+      ]
+    ],
+    "prior": [
+      "tests/footage/12/frames/west-201.jpg",
+      "tests/footage/12/frames/row-237.jpg",
+      "tests/footage/12/frames/flight-45.jpg"
+    ]
+  },
+  "lc-bld-osm-way-1558895229-p01-lc": {
+    "street": "lc-r2-osm-road-lc-1abcd8cc44327616",
+    "road": "新华路",
+    "center": [
+      -847.68,
+      206.78
+    ],
+    "ring": [
+      [
+        -877.57,
+        207.52
+      ],
+      [
+        -820.72,
+        219.63
+      ],
+      [
+        -817.79,
+        206.04
+      ],
+      [
+        -874.65,
+        193.94
+      ]
+    ],
+    "axisPoint": [
+      -798.8,
+      217.7
+    ],
+    "dist": 21.01,
+    "side": "右",
+    "station": 351.3,
+    "length": 418.2,
+    "edges": [
+      [
+        0,
+        58.1,
+        50.1
+      ],
+      [
+        1,
+        13.9,
+        21.1
+      ],
+      [
+        2,
+        58.1,
+        50.2
+      ],
+      [
+        3,
+        13.9,
+        79.2
+      ]
+    ],
+    "prior": [
+      "tests/footage/12/frames/flight-44.jpg",
+      "tests/footage/12/frames/flight-45.jpg",
+      "tests/footage/12/frames/park41-151.jpg",
+      "tests/footage/12/frames/park41-155.jpg"
+    ]
+  },
+  "lc-bld-osm-way-1558895230-p01-lc": {
+    "street": "lc-r2-osm-road-lc-1abcd8cc44327616",
+    "road": "新华路",
+    "center": [
+      -820.79,
+      180.12
+    ],
+    "ring": [
+      [
+        -831.17,
+        189.97
+      ],
+      [
+        -816.31,
+        193.02
+      ],
+      [
+        -810.41,
+        170.26
+      ],
+      [
+        -825.27,
+        167.45
+      ]
+    ],
+    "axisPoint": [
+      -791.8,
+      186.6
+    ],
+    "dist": 21.74,
+    "side": "右",
+    "station": 319.4,
+    "length": 418.2,
+    "edges": [
+      [
+        0,
+        15.2,
+        30.1
+      ],
+      [
+        1,
+        23.5,
+        22.1
+      ],
+      [
+        2,
+        15.1,
+        29.3
+      ],
+      [
+        3,
+        23.3,
+        37.3
+      ]
+    ],
+    "prior": [
+      "tests/footage/12/frames/flight-44.jpg",
+      "tests/footage/12/frames/flight-45.jpg",
+      "tests/footage/12/frames/park41-151.jpg",
+      "tests/footage/12/frames/park41-155.jpg"
+    ]
+  },
+  "lc-bld-osm-way-1558895282-p01-lc": {
+    "street": "lc-r2-osm-road-lc-1abcd8cc44327616",
+    "road": "新华路",
+    "center": [
+      -774.41,
+      270.63
+    ],
+    "ring": [
+      [
+        -805.03,
+        277.01
+      ],
+      [
+        -748.59,
+        288.18
+      ],
+      [
+        -743.8,
+        264.25
+      ],
+      [
+        -792.82,
+        254.55
+      ],
+      [
+        -796.04,
+        270.64
+      ],
+      [
+        -803.46,
+        269.18
+      ]
+    ],
+    "axisPoint": [
+      -809.0,
+      262.3
+    ],
+    "dist": 7.0,
+    "side": "左",
+    "station": 397.0,
+    "length": 418.2,
+    "edges": [
+      [
+        0,
+        57.5,
+        36.0
+      ],
+      [
+        1,
+        24.4,
+        64.3
+      ],
+      [
+        2,
+        50.0,
+        38.9
+      ],
+      [
+        3,
+        16.4,
+        14.2
+      ],
+      [
+        4,
+        7.6,
+        10.8
+      ],
+      [
+        5,
+        8.0,
+        7.2
+      ]
+    ],
+    "prior": [
+      "tests/footage/12/frames/flight-44.jpg",
+      "tests/footage/12/frames/flight-45.jpg",
+      "tests/footage/12/frames/park41-151.jpg",
+      "tests/footage/12/frames/park41-155.jpg"
+    ]
+  },
+  "lc-bld-osm-way-1558895254-p01-lc": {
+    "street": "lc-r2-osm-road-lc-1abcd8cc44327616",
+    "road": "新华路",
+    "center": [
+      -755.06,
+      -60.78
+    ],
+    "ring": [
+      [
+        -770.8,
+        -64.93
+      ],
+      [
+        -765.2,
+        -48.11
+      ],
+      [
+        -747.17,
+        -54.04
+      ],
+      [
+        -744.87,
+        -73.47
+      ]
+    ],
+    "axisPoint": [
+      -736.5,
+      -56.4
+    ],
+    "dist": 9.83,
+    "side": "右",
+    "station": 70.1,
+    "length": 418.2,
+    "edges": [
+      [
+        0,
+        17.7,
+        30.7
+      ],
+      [
+        1,
+        19.0,
+        17.9
+      ],
+      [
+        2,
+        19.6,
+        10.9
+      ],
+      [
+        3,
+        27.3,
+        23.7
+      ]
+    ],
+    "prior": [
+      "tests/footage/12/frames/flight-44.jpg",
+      "tests/footage/12/frames/flight-45.jpg",
+      "tests/footage/12/frames/park41-151.jpg",
+      "tests/footage/12/frames/park41-155.jpg"
+    ]
+  },
+  "lc-bld-osm-way-1509403880-p01-lc": {
+    "street": "lc-r2-osm-road-lc-43c5c4add9133b50",
+    "road": "东街",
+    "center": [
+      99.52,
+      5.21
+    ],
+    "ring": [
+      [
+        68.36,
+        3.84
+      ],
+      [
+        128.16,
+        17.5
+      ],
+      [
+        130.69,
+        6.58
+      ],
+      [
+        70.89,
+        -7.08
+      ]
+    ],
+    "axisPoint": [
+      95.7,
+      22.7
+    ],
+    "dist": 11.96,
+    "side": "右",
+    "station": 345.6,
+    "length": 464.5,
+    "edges": [
+      [
+        0,
+        61.3,
+        12.3
+      ],
+      [
+        1,
+        11.2,
+        17.6
+      ],
+      [
+        2,
+        61.3,
+        23.5
+      ],
+      [
+        3,
+        11.2,
+        18.2
+      ]
+    ],
+    "prior": [
+      "tests/footage/12/frames/flight-74.jpg",
+      "tests/footage/12/frames/drive-70.jpg"
+    ]
+  },
+  "lc-bld-osm-way-1509435149-p01-lc": {
+    "street": "lc-r2-osm-road-lc-e8867adc66f6334d",
+    "road": "东街",
+    "center": [
+      106.8,
+      45.48
+    ],
+    "ring": [
+      [
+        66.79,
+        48.21
+      ],
+      [
+        125.98,
+        61.9
+      ],
+      [
+        128.09,
+        52.88
+      ],
+      [
+        143.6,
+        56.47
+      ],
+      [
+        146.81,
+        42.75
+      ],
+      [
+        72.11,
+        25.48
+      ]
+    ],
+    "axisPoint": [
+      110.1,
+      29.9
+    ],
+    "dist": 3.67,
+    "side": "右",
+    "station": 127.6,
+    "length": 622.7,
+    "edges": [
+      [
+        0,
+        60.8,
+        27.5
+      ],
+      [
+        1,
+        9.3,
+        23.4
+      ],
+      [
+        2,
+        15.9,
+        18.9
+      ],
+      [
+        3,
+        14.1,
+        12.0
+      ],
+      [
+        4,
+        76.7,
+        4.3
+      ],
+      [
+        5,
+        23.3,
+        15.3
+      ]
+    ],
+    "prior": [
+      "tests/footage/12/frames/flight-74.jpg",
+      "tests/footage/12/frames/flight-77.jpg",
+      "tests/footage/12/frames/drive-70.jpg"
+    ]
+  },
+  "lc-bld-osm-way-1509435150-p01-lc": {
+    "street": "lc-r2-osm-road-lc-e8867adc66f6334d",
+    "road": "东街",
+    "center": [
+      153.58,
+      57.48
+    ],
+    "ring": [
+      [
+        144.11,
+        59.96
+      ],
+      [
+        147.59,
+        61.23
+      ],
+      [
+        148.68,
+        64.15
+      ],
+      [
+        159.94,
+        66.19
+      ],
+      [
+        161.38,
+        61.82
+      ],
+      [
+        161.23,
+        57.31
+      ],
+      [
+        159.44,
+        53.79
+      ],
+      [
+        156.46,
+        51.11
+      ],
+      [
+        152.32,
+        49.3
+      ],
+      [
+        147,
+        48.07
+      ]
+    ],
+    "axisPoint": [
+      157.3,
+      40.0
+    ],
+    "dist": 10.09,
+    "side": "右",
+    "station": 175.8,
+    "length": 622.7,
+    "edges": [
+      [
+        0,
+        3.7,
+        22.6
+      ],
+      [
+        1,
+        3.1,
+        24.1
+      ],
+      [
+        2,
+        11.4,
+        25.3
+      ],
+      [
+        3,
+        4.6,
+        22.8
+      ],
+      [
+        4,
+        4.5,
+        18.3
+      ],
+      [
+        5,
+        3.9,
+        14.6
+      ],
+      [
+        6,
+        4.0,
+        12.1
+      ],
+      [
+        7,
+        4.5,
+        10.6
+      ],
+      [
+        8,
+        5.5,
+        10.1
+      ],
+      [
+        9,
+        12.2,
+        16.2
+      ]
+    ],
+    "prior": [
+      "tests/footage/12/frames/flight-74.jpg",
+      "tests/footage/12/frames/flight-77.jpg",
+      "tests/footage/12/frames/drive-70.jpg"
+    ]
+  }
+}

@@ -1,0 +1,2658 @@
+[
+ {
+  "id": "q5-c-e15563c6c8c8cf1f",
+  "name": "温陵北路",
+  "town": "清源街道",
+  "entry": [
+   1590.7904,
+   -1111.3811
+  ],
+  "target": [
+   1590.7904,
+   -1111.3811
+  ],
+  "routeMs": 18,
+  "changed": false,
+  "original": {
+   "samples": 299,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 299,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 2403.5493695077903,
+   "steps": 7819
+  },
+  "district": "丰泽区",
+  "stage": 1,
+  "pick": 4,
+  "streetCount": 379,
+  "wayId": 1500968483,
+  "roadId": "q5-r-e15563c6c8c8cf1f",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 112
+ },
+ {
+  "id": "q5-c-5ecb104513daab20",
+  "name": "未命名步行街 · 1562532851",
+  "town": "东海街道",
+  "entry": [
+   6562.3754,
+   6960.1617
+  ],
+  "target": [
+   6562.3754,
+   6960.1617
+  ],
+  "routeMs": 100,
+  "changed": false,
+  "original": {
+   "samples": 881,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 881,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 11722.840334878061,
+   "steps": 37950
+  },
+  "district": "丰泽区",
+  "stage": 1,
+  "pick": 4,
+  "streetCount": 556,
+  "wayId": 1562532851,
+  "roadId": "q5-r-5ecb104513daab20",
+  "buildingCount": 4,
+  "clearEntry": true,
+  "pathVertices": 282
+ },
+ {
+  "id": "q5-c-a3b0120ba908e3c2",
+  "name": "万寿路",
+  "town": "临江街道",
+  "entry": [
+   -304.6912,
+   2175.7559
+  ],
+  "target": [
+   -304.6912,
+   2175.7559
+  ],
+  "routeMs": 20,
+  "changed": false,
+  "original": {
+   "samples": 121,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 121,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 2879.630205218567,
+   "steps": 9370
+  },
+  "district": "鲤城区",
+  "stage": 1,
+  "pick": 4,
+  "streetCount": 142,
+  "wayId": 303607742,
+  "roadId": "q5-r-a3b0120ba908e3c2",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 140
+ },
+ {
+  "id": "q5-c-af78e6a2bbbeb246",
+  "name": "未命名居住街巷 · 834946673",
+  "town": "梅岭街道",
+  "entry": [
+   -2959.6435,
+   8692.4935
+  ],
+  "target": [
+   -2959.6435,
+   8692.4935
+  ],
+  "routeMs": 48,
+  "changed": false,
+  "original": {
+   "samples": 278,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 278,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 10998.712717330285,
+   "steps": 35625
+  },
+  "district": "晋江市",
+  "stage": 1,
+  "pick": 4,
+  "streetCount": 152,
+  "wayId": 834946673,
+  "roadId": "q5-r-af78e6a2bbbeb246",
+  "buildingCount": 3,
+  "clearEntry": true,
+  "pathVertices": 276
+ },
+ {
+  "id": "q5-c-4425e12f1d38b631",
+  "name": "未命名居住街巷 · 1164304928",
+  "town": "陈埭镇",
+  "entry": [
+   5304.0114,
+   10628.5761
+  ],
+  "target": [
+   5304.0114,
+   10628.5761
+  ],
+  "routeMs": 607,
+  "changed": false,
+  "original": {
+   "samples": 332,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 332,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "晋江市",
+  "stage": 1,
+  "pick": 4,
+  "streetCount": 325,
+  "wayId": 1164304928,
+  "roadId": "q5-r-4425e12f1d38b631",
+  "buildingCount": 4,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-66be2f3445de5778",
+  "name": "未命名道路 · 733147004",
+  "town": "安海镇",
+  "entry": [
+   -7535.3485,
+   22612.4593
+  ],
+  "target": [
+   -7535.3485,
+   22612.4593
+  ],
+  "routeMs": 112,
+  "changed": false,
+  "original": {
+   "samples": 472,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 472,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 26662.81939170681,
+   "steps": 86266
+  },
+  "district": "晋江市",
+  "stage": 1,
+  "pick": 4,
+  "streetCount": 328,
+  "wayId": 733147004,
+  "roadId": "q5-r-66be2f3445de5778",
+  "buildingCount": 3,
+  "clearEntry": true,
+  "pathVertices": 503
+ },
+ {
+  "id": "q5-c-23f1c00f0b50e5ec",
+  "name": "未命名居住街巷 · 622475377",
+  "town": "深沪镇",
+  "entry": [
+   7388.0493,
+   37125.9031
+  ],
+  "target": [
+   7388.0493,
+   37125.9031
+  ],
+  "routeMs": 260,
+  "changed": false,
+  "original": {
+   "samples": 606,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 606,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 45067.31650397654,
+   "steps": 145770
+  },
+  "district": "晋江市",
+  "stage": 1,
+  "pick": 4,
+  "streetCount": 126,
+  "wayId": 622475377,
+  "roadId": "q5-r-23f1c00f0b50e5ec",
+  "buildingCount": 6,
+  "clearEntry": true,
+  "pathVertices": 797
+ },
+ {
+  "id": "q5-c-5ce52fe927b2aa01",
+  "name": "未命名居住街巷 · 1023520176",
+  "town": "金井镇",
+  "entry": [
+   -2331.6608,
+   44137.628
+  ],
+  "target": [
+   -2331.6608,
+   44137.628
+  ],
+  "routeMs": 335,
+  "changed": false,
+  "original": {
+   "samples": 1563,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1563,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 51953.30498780806,
+   "steps": 168061
+  },
+  "district": "晋江市",
+  "stage": 1,
+  "pick": 4,
+  "streetCount": 489,
+  "wayId": 1023520176,
+  "roadId": "q5-r-5ce52fe927b2aa01",
+  "buildingCount": 17,
+  "clearEntry": true,
+  "pathVertices": 945
+ },
+ {
+  "id": "q5-c-e2ca89c951ba2532",
+  "name": "未命名居住街巷 · 538349862",
+  "town": "万安街道",
+  "entry": [
+   8077.7293,
+   -1740.8935
+  ],
+  "target": [
+   8077.7293,
+   -1740.8935
+  ],
+  "routeMs": 46,
+  "changed": false,
+  "original": {
+   "samples": 221,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 221,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 9873.173735777273,
+   "steps": 31992
+  },
+  "district": "洛江区",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 104,
+  "wayId": 538349862,
+  "roadId": "q5-r-e2ca89c951ba2532",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 247
+ },
+ {
+  "id": "q5-c-4e37fb7761e1656e",
+  "name": "未命名道路 · 1234339276",
+  "town": "双阳街道",
+  "entry": [
+   1390.8049,
+   -9572.6496
+  ],
+  "target": [
+   1390.8049,
+   -9572.6496
+  ],
+  "routeMs": 13,
+  "changed": false,
+  "original": {
+   "samples": 3513,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 3513,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 10847.676909135176,
+   "steps": 35355
+  },
+  "district": "洛江区",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 36,
+  "wayId": 1234339276,
+  "roadId": "q5-r-4e37fb7761e1656e",
+  "buildingCount": 6,
+  "clearEntry": true,
+  "pathVertices": 616
+ },
+ {
+  "id": "q5-c-a2f27bdcdb9f68b7",
+  "name": "X332 · 未命名道路 · 359868185",
+  "town": "罗溪镇",
+  "entry": [
+   3450.6213,
+   -38694.0703
+  ],
+  "target": [
+   3450.6213,
+   -38694.0703
+  ],
+  "routeMs": 62,
+  "changed": false,
+  "original": {
+   "samples": 3785,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 3785,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 47096.439794493526,
+   "steps": 152598
+  },
+  "district": "洛江区",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 52,
+  "wayId": 359868185,
+  "roadId": "q5-r-a2f27bdcdb9f68b7",
+  "buildingCount": 14,
+  "clearEntry": true,
+  "pathVertices": 1250
+ },
+ {
+  "id": "q5-c-d938d065ebf631d9",
+  "name": "未命名居住街巷 · 360003060",
+  "town": "马甲镇",
+  "entry": [
+   3254.0138,
+   -28410.8109
+  ],
+  "target": [
+   3254.0138,
+   -28410.8109
+  ],
+  "routeMs": 33,
+  "changed": false,
+  "original": {
+   "samples": 1292,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1292,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 32690.43016710152,
+   "steps": 105985
+  },
+  "district": "洛江区",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 66,
+  "wayId": 360003060,
+  "roadId": "q5-r-d938d065ebf631d9",
+  "buildingCount": 13,
+  "clearEntry": true,
+  "pathVertices": 970
+ },
+ {
+  "id": "q5-c-1dcacc2d59cc563a",
+  "name": "未命名居住街巷 · 1425960171",
+  "town": "河市镇",
+  "entry": [
+   -1096.5715,
+   -16567.2476
+  ],
+  "target": [
+   -1096.5715,
+   -16567.2476
+  ],
+  "routeMs": 42,
+  "changed": false,
+  "original": {
+   "samples": 2169,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 2169,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 21258.010940006752,
+   "steps": 69025
+  },
+  "district": "洛江区",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 163,
+  "wayId": 1425960171,
+  "roadId": "q5-r-1dcacc2d59cc563a",
+  "buildingCount": 23,
+  "clearEntry": true,
+  "pathVertices": 787
+ },
+ {
+  "id": "q5-c-283dffc2c1ccc253",
+  "name": "X304 · 未命名道路 · 360002968",
+  "town": "虹山乡",
+  "entry": [
+   878.3679,
+   -42089.4344
+  ],
+  "target": [
+   878.3679,
+   -42089.4344
+  ],
+  "routeMs": 97,
+  "changed": false,
+  "original": {
+   "samples": 710,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 710,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 52669.255415695545,
+   "steps": 170664
+  },
+  "district": "洛江区",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 35,
+  "wayId": 360002968,
+  "roadId": "q5-r-283dffc2c1ccc253",
+  "buildingCount": 3,
+  "clearEntry": true,
+  "pathVertices": 1411
+ },
+ {
+  "id": "q5-c-496db80568b1f257",
+  "name": "未命名居住街巷 · 1057576190",
+  "town": "张坂镇",
+  "entry": [
+   24804.355,
+   5217.3823
+  ],
+  "target": [
+   24804.355,
+   5217.3823
+  ],
+  "routeMs": 507,
+  "changed": false,
+  "original": {
+   "samples": 71,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 71,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "泉州台商投资区",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 219,
+  "wayId": 1057576190,
+  "roadId": "q5-r-496db80568b1f257",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-193b1ec569a512af",
+  "name": "未命名道路 · 405698663",
+  "town": "洛阳镇",
+  "entry": [
+   14918.8419,
+   -7903.4419
+  ],
+  "target": [
+   14918.8419,
+   -7903.4419
+  ],
+  "routeMs": 116,
+  "changed": false,
+  "original": {
+   "samples": 112,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 112,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 25307.9785592031,
+   "steps": 81887
+  },
+  "district": "泉州台商投资区",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 135,
+  "wayId": 405698663,
+  "roadId": "q5-r-193b1ec569a512af",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 476
+ },
+ {
+  "id": "q5-c-3bad8a5504d1d95b",
+  "name": "未命名道路 · 261273130",
+  "town": "东园镇",
+  "entry": [
+   18598.2403,
+   -3180.5633
+  ],
+  "target": [
+   18598.2403,
+   -3180.5633
+  ],
+  "routeMs": 173,
+  "changed": false,
+  "original": {
+   "samples": 234,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 234,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 43136.03223795418,
+   "steps": 139541
+  },
+  "district": "泉州台商投资区",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 298,
+  "wayId": 261273130,
+  "roadId": "q5-r-3bad8a5504d1d95b",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 764
+ },
+ {
+  "id": "q5-c-20a2b35197fa844c",
+  "name": "未命名支路 · 1330846731",
+  "town": "百崎回族乡",
+  "entry": [
+   11358.2978,
+   3775.4412
+  ],
+  "target": [
+   11358.2978,
+   3775.4412
+  ],
+  "routeMs": 143,
+  "changed": false,
+  "original": {
+   "samples": 905,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 905,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 25443.107205190074,
+   "steps": 82370
+  },
+  "district": "泉州台商投资区",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 85,
+  "wayId": 1330846731,
+  "roadId": "q5-r-20a2b35197fa844c",
+  "buildingCount": 3,
+  "clearEntry": true,
+  "pathVertices": 560
+ },
+ {
+  "id": "q5-c-bcddc15c3bf018b2",
+  "name": "香江路",
+  "town": "湖滨街道",
+  "entry": [
+   5006.525,
+   18501.92
+  ],
+  "target": [
+   5006.525,
+   18501.92
+  ],
+  "routeMs": 408,
+  "changed": false,
+  "original": {
+   "samples": 183,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 183,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 23397.17428202186,
+   "steps": 75706
+  },
+  "district": "石狮市",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 241,
+  "wayId": 266819422,
+  "roadId": "q5-r-bcddc15c3bf018b2",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 458
+ },
+ {
+  "id": "q5-c-ce241bfd16610582",
+  "name": "未命名居住街巷 · 768783338",
+  "town": "凤里街道",
+  "entry": [
+   3046.555,
+   19690.485
+  ],
+  "target": [
+   3046.555,
+   19690.485
+  ],
+  "routeMs": 157,
+  "changed": false,
+  "original": {
+   "samples": 104,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 104,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 24411.281549153966,
+   "steps": 78991
+  },
+  "district": "石狮市",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 110,
+  "wayId": 768783338,
+  "roadId": "q5-r-ce241bfd16610582",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 492
+ },
+ {
+  "id": "q5-c-7a07fea28554c4c3",
+  "name": "未命名居住街巷 · 1467724609",
+  "town": "灵秀镇",
+  "entry": [
+   2007.2448,
+   22874.8775
+  ],
+  "target": [
+   2007.2448,
+   22874.8775
+  ],
+  "routeMs": 134,
+  "changed": false,
+  "original": {
+   "samples": 425,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 425,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 28016.032787462562,
+   "steps": 90660
+  },
+  "district": "石狮市",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 173,
+  "wayId": 1467724609,
+  "roadId": "q5-r-7a07fea28554c4c3",
+  "buildingCount": 4,
+  "clearEntry": true,
+  "pathVertices": 546
+ },
+ {
+  "id": "q5-c-15d823aa3c0031da",
+  "name": "未命名居住街巷 · 771309058",
+  "town": "宝盖镇",
+  "entry": [
+   6663.1435,
+   15163.941
+  ],
+  "target": [
+   6663.1435,
+   15163.941
+  ],
+  "routeMs": 170,
+  "changed": false,
+  "original": {
+   "samples": 192,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 192,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 23665.97437188452,
+   "steps": 76600
+  },
+  "district": "石狮市",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 299,
+  "wayId": 771309058,
+  "roadId": "q5-r-15d823aa3c0031da",
+  "buildingCount": 2,
+  "clearEntry": true,
+  "pathVertices": 479
+ },
+ {
+  "id": "q5-c-cfe490e3f33de781",
+  "name": "未命名居住街巷 · 470596466",
+  "town": "蚶江镇",
+  "entry": [
+   5684.23,
+   15311.09
+  ],
+  "target": [
+   5684.23,
+   15311.09
+  ],
+  "routeMs": 118,
+  "changed": false,
+  "original": {
+   "samples": 105,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 105,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 21314.013357073836,
+   "steps": 68981
+  },
+  "district": "石狮市",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 259,
+  "wayId": 470596466,
+  "roadId": "q5-r-cfe490e3f33de781",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 426
+ },
+ {
+  "id": "q5-c-ef4096899b54f0d3",
+  "name": "未命名道路 · 621503546",
+  "town": "永宁镇",
+  "entry": [
+   11393.6124,
+   20744.321
+  ],
+  "target": [
+   11393.6124,
+   20744.321
+  ],
+  "routeMs": 567,
+  "changed": false,
+  "original": {
+   "samples": 254,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 254,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 30404.64662063476,
+   "steps": 98364
+  },
+  "district": "石狮市",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 336,
+  "wayId": 621503546,
+  "roadId": "q5-r-ef4096899b54f0d3",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 564
+ },
+ {
+  "id": "q5-c-8772d86a11d947c6",
+  "name": "渔港路",
+  "town": "祥芝镇",
+  "entry": [
+   19091.9263,
+   16074.6733
+  ],
+  "target": [
+   19091.9263,
+   16074.6733
+  ],
+  "routeMs": 308,
+  "changed": false,
+  "original": {
+   "samples": 706,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 706,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 35911.70091180272,
+   "steps": 116194
+  },
+  "district": "石狮市",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 177,
+  "wayId": 472301305,
+  "roadId": "q5-r-8772d86a11d947c6",
+  "buildingCount": 7,
+  "clearEntry": true,
+  "pathVertices": 656
+ },
+ {
+  "id": "q5-c-62f814c89a771bc3",
+  "name": "未命名支路 · 621988487",
+  "town": "鸿山镇",
+  "entry": [
+   16655.46,
+   20714.66
+  ],
+  "target": [
+   16655.46,
+   20714.66
+  ],
+  "routeMs": 644,
+  "changed": false,
+  "original": {
+   "samples": 216,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 216,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "石狮市",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 139,
+  "wayId": 621988487,
+  "roadId": "q5-r-62f814c89a771bc3",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-3b9310bb580b72a5",
+  "name": "红塔湾旅游公路",
+  "town": "锦尚镇",
+  "entry": [
+   14241.9826,
+   23443.3287
+  ],
+  "target": [
+   14241.9826,
+   23443.3287
+  ],
+  "routeMs": 887,
+  "changed": false,
+  "original": {
+   "samples": 647,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 647,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 35510.86338407123,
+   "steps": 114881
+  },
+  "district": "石狮市",
+  "stage": 2,
+  "pick": 4,
+  "streetCount": 215,
+  "wayId": 1467650214,
+  "roadId": "q5-r-3b9310bb580b72a5",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 653
+ },
+ {
+  "id": "q5-c-f5ea3b3c9302f3bf",
+  "name": "未命名道路 · 1348924575",
+  "town": "溪美街道",
+  "entry": [
+   -20725.1592,
+   -4454.0041
+  ],
+  "target": [
+   -20725.1592,
+   -4454.0041
+  ],
+  "routeMs": 177,
+  "changed": false,
+  "original": {
+   "samples": 296,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 296,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 24367.881458182037,
+   "steps": 78880
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 62,
+  "wayId": 1348924575,
+  "roadId": "q5-r-f5ea3b3c9302f3bf",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 517
+ },
+ {
+  "id": "q5-c-4fef85d9f82b8af2",
+  "name": "南大路",
+  "town": "柳城街道",
+  "entry": [
+   -20027.755,
+   -5064.94
+  ],
+  "target": [
+   -20027.755,
+   -5064.94
+  ],
+  "routeMs": 144,
+  "changed": false,
+  "original": {
+   "samples": 144,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 144,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 23457.90187726342,
+   "steps": 75926
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 112,
+  "wayId": 1064566654,
+  "roadId": "q5-r-4fef85d9f82b8af2",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 488
+ },
+ {
+  "id": "q5-c-621b01dca4e1b147",
+  "name": "未命名居住街巷 · 1349161664",
+  "town": "美林街道",
+  "entry": [
+   -15887.889,
+   -8688.0537
+  ],
+  "target": [
+   -15887.889,
+   -8688.0537
+  ],
+  "routeMs": 57,
+  "changed": false,
+  "original": {
+   "samples": 488,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 488,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 22352.21692159518,
+   "steps": 72399
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 84,
+  "wayId": 1349161664,
+  "roadId": "q5-r-621b01dca4e1b147",
+  "buildingCount": 5,
+  "clearEntry": true,
+  "pathVertices": 542
+ },
+ {
+  "id": "q5-c-d193a2312a59429f",
+  "name": "未命名道路 · 1165520651",
+  "town": "省新镇",
+  "entry": [
+   -22747.0292,
+   -13284.0359
+  ],
+  "target": [
+   -22747.0292,
+   -13284.0359
+  ],
+  "routeMs": 89,
+  "changed": false,
+  "original": {
+   "samples": 1266,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1266,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 32257.458572414434,
+   "steps": 104371
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 58,
+  "wayId": 1165520651,
+  "roadId": "q5-r-d193a2312a59429f",
+  "buildingCount": 7,
+  "clearEntry": true,
+  "pathVertices": 624
+ },
+ {
+  "id": "q5-c-97d7c61aa11e0df1",
+  "name": "未命名居住街巷 · 1426808950",
+  "town": "东田镇",
+  "entry": [
+   -27494.498,
+   -2158.5937
+  ],
+  "target": [
+   -27494.498,
+   -2158.5937
+  ],
+  "routeMs": 328,
+  "changed": false,
+  "original": {
+   "samples": 784,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 784,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 33009.26997451371,
+   "steps": 106811
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 61,
+  "wayId": 1426808950,
+  "roadId": "q5-r-97d7c61aa11e0df1",
+  "buildingCount": 8,
+  "clearEntry": true,
+  "pathVertices": 639
+ },
+ {
+  "id": "q5-c-1d124db25b52b535",
+  "name": "未命名居住街巷 · 1267683819",
+  "town": "英都镇",
+  "entry": [
+   -33885.121,
+   -7439.9426
+  ],
+  "target": [
+   -33885.121,
+   -7439.9426
+  ],
+  "routeMs": 353,
+  "changed": false,
+  "original": {
+   "samples": 447,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 447,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 42541.152175031384,
+   "steps": 137640
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 57,
+  "wayId": 1267683819,
+  "roadId": "q5-r-1d124db25b52b535",
+  "buildingCount": 5,
+  "clearEntry": true,
+  "pathVertices": 802
+ },
+ {
+  "id": "q5-c-35bfc43b9e6373f3",
+  "name": "X341 · 未命名道路 · 330620894",
+  "town": "翔云镇",
+  "entry": [
+   -43508.0241,
+   -5688.2453
+  ],
+  "target": [
+   -43508.0241,
+   -5688.2453
+  ],
+  "routeMs": 537,
+  "changed": false,
+  "original": {
+   "samples": 1735,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1735,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 58848.52355445677,
+   "steps": 190454
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 23,
+  "wayId": 330620894,
+  "roadId": "q5-r-35bfc43b9e6373f3",
+  "buildingCount": 4,
+  "clearEntry": true,
+  "pathVertices": 1217
+ },
+ {
+  "id": "q5-c-962735ebcc36d539",
+  "name": "X329 · 未命名道路 · 303195209",
+  "town": "金淘镇",
+  "entry": [
+   -22075.7781,
+   -20064.7114
+  ],
+  "target": [
+   -22075.7781,
+   -20064.7114
+  ],
+  "routeMs": 839,
+  "changed": false,
+  "original": {
+   "samples": 1223,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1223,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 42537.37421536496,
+   "steps": 137618
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 149,
+  "wayId": 303195209,
+  "roadId": "q5-r-962735ebcc36d539",
+  "buildingCount": 5,
+  "clearEntry": true,
+  "pathVertices": 771
+ },
+ {
+  "id": "q5-c-b37a1d65b74e8341",
+  "name": "未命名道路 · 635108451",
+  "town": "诗山镇",
+  "entry": [
+   -31630.7966,
+   -31126.4951
+  ],
+  "target": [
+   -31630.7966,
+   -31126.4951
+  ],
+  "routeMs": 111,
+  "changed": false,
+  "original": {
+   "samples": 248,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 248,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 55248.718887381474,
+   "steps": 178730
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 42,
+  "wayId": 635108451,
+  "roadId": "q5-r-b37a1d65b74e8341",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 987
+ },
+ {
+  "id": "q5-c-48d0151a3519d3e8",
+  "name": "未命名居住街巷 · 1370456825",
+  "town": "蓬华镇",
+  "entry": [
+   -41056.1247,
+   -32047.11
+  ],
+  "target": [
+   -41056.1247,
+   -32047.11
+  ],
+  "routeMs": 89,
+  "changed": false,
+  "original": {
+   "samples": 1349,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1349,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 69487.07241114147,
+   "steps": 224794
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 21,
+  "wayId": 1370456825,
+  "roadId": "q5-r-48d0151a3519d3e8",
+  "buildingCount": 13,
+  "clearEntry": true,
+  "pathVertices": 1279
+ },
+ {
+  "id": "q5-c-34aff8ae29b30ada",
+  "name": "未命名道路 · 360148494",
+  "town": "码头镇",
+  "entry": [
+   -24896.2445,
+   -28886.2805
+  ],
+  "target": [
+   -24896.2445,
+   -28886.2805
+  ],
+  "routeMs": 72,
+  "changed": false,
+  "original": {
+   "samples": 1574,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1574,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 46629.44903705014,
+   "steps": 150854
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 21,
+  "wayId": 360148494,
+  "roadId": "q5-r-34aff8ae29b30ada",
+  "buildingCount": 7,
+  "clearEntry": true,
+  "pathVertices": 854
+ },
+ {
+  "id": "q5-c-25042add1035030e",
+  "name": "未命名居住街巷 · 360056427",
+  "town": "九都镇",
+  "entry": [
+   -13712.9605,
+   -32263.0811
+  ],
+  "target": [
+   -13712.9605,
+   -32263.0811
+  ],
+  "routeMs": 65,
+  "changed": false,
+  "original": {
+   "samples": 186,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 186,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 42141.24101925321,
+   "steps": 136357
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 5,
+  "wayId": 360056427,
+  "roadId": "q5-r-25042add1035030e",
+  "buildingCount": 2,
+  "clearEntry": true,
+  "pathVertices": 776
+ },
+ {
+  "id": "q5-c-fcddc4fd2292b2dc",
+  "name": "未命名支路 · 801871832",
+  "town": "乐峰镇",
+  "entry": [
+   -3232.1916,
+   -30386.3964
+  ],
+  "target": [
+   -3232.1916,
+   -30386.3964
+  ],
+  "routeMs": 106,
+  "changed": false,
+  "original": {
+   "samples": 169,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 169,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 45353.166769918964,
+   "steps": 146751
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 57,
+  "wayId": 801871832,
+  "roadId": "q5-r-fcddc4fd2292b2dc",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 827
+ },
+ {
+  "id": "q5-c-adb9c031f60d66d4",
+  "name": "未命名道路 · 1237826741",
+  "town": "罗东镇",
+  "entry": [
+   -9768.6555,
+   -27241.8037
+  ],
+  "target": [
+   -9768.6555,
+   -27241.8037
+  ],
+  "routeMs": 66,
+  "changed": false,
+  "original": {
+   "samples": 2488,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 2488,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 37245.47574911787,
+   "steps": 120528
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 42,
+  "wayId": 1237826741,
+  "roadId": "q5-r-adb9c031f60d66d4",
+  "buildingCount": 7,
+  "clearEntry": true,
+  "pathVertices": 708
+ },
+ {
+  "id": "q5-c-4a1c6d8e1a6f6474",
+  "name": "S307 · 未命名道路 · 260964433",
+  "town": "梅山镇",
+  "entry": [
+   -9073.2357,
+   -20944.7052
+  ],
+  "target": [
+   -9073.2357,
+   -20944.7052
+  ],
+  "routeMs": 338,
+  "changed": false,
+  "original": {
+   "samples": 1314,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1314,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 29773.274580192323,
+   "steps": 96355
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 54,
+  "wayId": 260964433,
+  "roadId": "q5-r-4a1c6d8e1a6f6474",
+  "buildingCount": 8,
+  "clearEntry": true,
+  "pathVertices": 578
+ },
+ {
+  "id": "q5-c-5ce175f0597b870a",
+  "name": "未命名居住街巷 · 472423718",
+  "town": "洪濑镇",
+  "entry": [
+   -6515.8637,
+   -20757.6507
+  ],
+  "target": [
+   -6515.8637,
+   -20757.6507
+  ],
+  "routeMs": 373,
+  "changed": false,
+  "original": {
+   "samples": 411,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 411,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 30767.826602870908,
+   "steps": 99569
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 99,
+  "wayId": 472423718,
+  "roadId": "q5-r-5ce175f0597b870a",
+  "buildingCount": 4,
+  "clearEntry": true,
+  "pathVertices": 593
+ },
+ {
+  "id": "q5-c-b6747d8d7c5670d0",
+  "name": "未命名道路 · 360056372",
+  "town": "洪梅镇",
+  "entry": [
+   -6590.5628,
+   -22076.3932
+  ],
+  "target": [
+   -6590.5628,
+   -22076.3932
+  ],
+  "routeMs": 355,
+  "changed": false,
+  "original": {
+   "samples": 1032,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1032,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 33733.54125721574,
+   "steps": 109164
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 13,
+  "wayId": 360056372,
+  "roadId": "q5-r-b6747d8d7c5670d0",
+  "buildingCount": 7,
+  "clearEntry": true,
+  "pathVertices": 653
+ },
+ {
+  "id": "q5-c-2362e92810981af8",
+  "name": "未命名居住街巷 · 1425533834",
+  "town": "康美镇",
+  "entry": [
+   -11153.9991,
+   -10465.724
+  ],
+  "target": [
+   -11153.9991,
+   -10465.724
+  ],
+  "routeMs": 14,
+  "changed": false,
+  "original": {
+   "samples": 190,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 190,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 17280.214028296818,
+   "steps": 55962
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 66,
+  "wayId": 1425533834,
+  "roadId": "q5-r-2362e92810981af8",
+  "buildingCount": 2,
+  "clearEntry": true,
+  "pathVertices": 396
+ },
+ {
+  "id": "q5-c-512bd667517955d0",
+  "name": "未命名支路 · 1564654182",
+  "town": "丰州镇",
+  "entry": [
+   -2604.726,
+   -7304.123
+  ],
+  "target": [
+   -2604.726,
+   -7304.123
+  ],
+  "routeMs": 86,
+  "changed": false,
+  "original": {
+   "samples": 103,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 103,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 10330.164907761577,
+   "steps": 33504
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 499,
+  "wayId": 1564654182,
+  "roadId": "q5-r-512bd667517955d0",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 328
+ },
+ {
+  "id": "q5-c-92da38308fb1ce2e",
+  "name": "未命名居住街巷 · 1018279352",
+  "town": "霞美镇",
+  "entry": [
+   -7281.8938,
+   -2590.9455
+  ],
+  "target": [
+   -7281.8938,
+   -2590.9455
+  ],
+  "routeMs": 40,
+  "changed": false,
+  "original": {
+   "samples": 87,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 87,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 10055.420759162142,
+   "steps": 32575
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 164,
+  "wayId": 1018279352,
+  "roadId": "q5-r-92da38308fb1ce2e",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 275
+ },
+ {
+  "id": "q5-c-a0bb9cc1356fbe17",
+  "name": "未命名道路 · 1335955489",
+  "town": "官桥镇",
+  "entry": [
+   -16649.3999,
+   6092.7187
+  ],
+  "target": [
+   -16649.3999,
+   6092.7187
+  ],
+  "routeMs": 67,
+  "changed": false,
+  "original": {
+   "samples": 505,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 505,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 28385.804323107244,
+   "steps": 91852
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 169,
+  "wayId": 1335955489,
+  "roadId": "q5-r-a0bb9cc1356fbe17",
+  "buildingCount": 2,
+  "clearEntry": true,
+  "pathVertices": 554
+ },
+ {
+  "id": "q5-c-aa9abfd696dfcd01",
+  "name": "未命名支路 · 1414798297",
+  "town": "水头镇",
+  "entry": [
+   -23371.1458,
+   25946.4248
+  ],
+  "target": [
+   -23371.1458,
+   25946.4248
+  ],
+  "routeMs": 737,
+  "changed": false,
+  "original": {
+   "samples": 354,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 354,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 47404.75835914,
+   "steps": 153373
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 551,
+  "wayId": 1414798297,
+  "roadId": "q5-r-aa9abfd696dfcd01",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 892
+ },
+ {
+  "id": "q5-c-6efb3693c7643c7c",
+  "name": "未命名居住街巷 · 833923851",
+  "town": "石井镇",
+  "entry": [
+   -26399.6302,
+   34420.5164
+  ],
+  "target": [
+   -26399.6302,
+   34420.5164
+  ],
+  "routeMs": 409,
+  "changed": false,
+  "original": {
+   "samples": 638,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 638,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 610,
+  "wayId": 833923851,
+  "roadId": "q5-r-6efb3693c7643c7c",
+  "buildingCount": 7,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-449b197989d32af7",
+  "name": "未命名道路 · 360148459",
+  "town": "眉山乡",
+  "entry": [
+   -32572.6784,
+   -20698.7761
+  ],
+  "target": [
+   -32572.6784,
+   -20698.7761
+  ],
+  "routeMs": 1082,
+  "changed": false,
+  "original": {
+   "samples": 1525,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1525,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 56596.38497112256,
+   "steps": 183304
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 27,
+  "wayId": 360148459,
+  "roadId": "q5-r-449b197989d32af7",
+  "buildingCount": 8,
+  "clearEntry": true,
+  "pathVertices": 1416
+ },
+ {
+  "id": "q5-c-f6e44883194e4344",
+  "name": "未命名道路 · 1391541360",
+  "town": "向阳乡",
+  "entry": [
+   -12152.404,
+   -37638.3677
+  ],
+  "target": [
+   -12152.404,
+   -37638.3677
+  ],
+  "routeMs": 162,
+  "changed": false,
+  "original": {
+   "samples": 221,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 221,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 62024.57570585691,
+   "steps": 200763
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 11,
+  "wayId": 1391541360,
+  "roadId": "q5-r-f6e44883194e4344",
+  "buildingCount": 0,
+  "clearEntry": true,
+  "pathVertices": 1296
+ },
+ {
+  "id": "q5-c-e570b29d480ef976",
+  "name": "未命名居住街巷 · 627498838",
+  "town": "仑苍镇",
+  "entry": [
+   -32048.001,
+   -9992.3246
+  ],
+  "target": [
+   -32048.001,
+   -9992.3246
+  ],
+  "routeMs": 477,
+  "changed": false,
+  "original": {
+   "samples": 211,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 211,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 39952.04706818301,
+   "steps": 129271
+  },
+  "district": "南安市",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 82,
+  "wayId": 627498838,
+  "roadId": "q5-r-e570b29d480ef976",
+  "buildingCount": 2,
+  "clearEntry": true,
+  "pathVertices": 757
+ },
+ {
+  "id": "q5-c-400b749836a30d43",
+  "name": "未命名居住街巷 · 945718560",
+  "town": "螺城镇",
+  "entry": [
+   20691.5173,
+   -10861.2819
+  ],
+  "target": [
+   20691.5173,
+   -10861.2819
+  ],
+  "routeMs": 54,
+  "changed": false,
+  "original": {
+   "samples": 227,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 227,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 29017.66520233759,
+   "steps": 93889
+  },
+  "district": "惠安县",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 186,
+  "wayId": 945718560,
+  "roadId": "q5-r-400b749836a30d43",
+  "buildingCount": 2,
+  "clearEntry": true,
+  "pathVertices": 525
+ },
+ {
+  "id": "q5-c-f9c2ccf5c06e097e",
+  "name": "未命名居住街巷 · 614226016",
+  "town": "螺阳镇",
+  "entry": [
+   17055.7163,
+   -7764.7236
+  ],
+  "target": [
+   17055.7163,
+   -7764.7236
+  ],
+  "routeMs": 621,
+  "changed": false,
+  "original": {
+   "samples": 882,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 882,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "惠安县",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 177,
+  "wayId": 614226016,
+  "roadId": "q5-r-f9c2ccf5c06e097e",
+  "buildingCount": 9,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-f8ebfc0736bf9794",
+  "name": "未命名道路 · 405698663",
+  "town": "黄塘镇",
+  "entry": [
+   14543.656,
+   -8677.111
+  ],
+  "target": [
+   14543.656,
+   -8677.111
+  ],
+  "routeMs": 45,
+  "changed": false,
+  "original": {
+   "samples": 1696,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1696,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 24409.535787573277,
+   "steps": 78984
+  },
+  "district": "惠安县",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 185,
+  "wayId": 405698663,
+  "roadId": "q5-r-f8ebfc0736bf9794",
+  "buildingCount": 7,
+  "clearEntry": true,
+  "pathVertices": 463
+ },
+ {
+  "id": "q5-c-7f38a7d4940c0566",
+  "name": "未命名道路 · 1388518268",
+  "town": "紫山镇",
+  "entry": [
+   10857.0353,
+   -18937.7632
+  ],
+  "target": [
+   10857.0353,
+   -18937.7632
+  ],
+  "routeMs": 57,
+  "changed": false,
+  "original": {
+   "samples": 1350,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1350,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 29795.366656769456,
+   "steps": 96431
+  },
+  "district": "惠安县",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 187,
+  "wayId": 1388518268,
+  "roadId": "q5-r-7f38a7d4940c0566",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 601
+ },
+ {
+  "id": "q5-c-17bec19c695376e5",
+  "name": "未命名道路 · 151874202",
+  "town": "辋川镇",
+  "entry": [
+   24722.3077,
+   -21581.5582
+  ],
+  "target": [
+   24722.3077,
+   -21581.5582
+  ],
+  "routeMs": 352,
+  "changed": false,
+  "original": {
+   "samples": 1442,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1442,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 47923.96303319701,
+   "steps": 155049
+  },
+  "district": "惠安县",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 226,
+  "wayId": 151874202,
+  "roadId": "q5-r-17bec19c695376e5",
+  "buildingCount": 3,
+  "clearEntry": true,
+  "pathVertices": 878
+ },
+ {
+  "id": "q5-c-7c3377966d9f69f1",
+  "name": "未命名支路 · 1335341934",
+  "town": "涂寨镇",
+  "entry": [
+   21873.4874,
+   -8082.8206
+  ],
+  "target": [
+   21873.4874,
+   -8082.8206
+  ],
+  "routeMs": 141,
+  "changed": false,
+  "original": {
+   "samples": 716,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 716,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 43316.78339566257,
+   "steps": 140139
+  },
+  "district": "惠安县",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 127,
+  "wayId": 1335341934,
+  "roadId": "q5-r-7c3377966d9f69f1",
+  "buildingCount": 4,
+  "clearEntry": true,
+  "pathVertices": 774
+ },
+ {
+  "id": "q5-c-28bd0fc18863d874",
+  "name": "未命名居住街巷 · 1348966223",
+  "town": "东岭镇",
+  "entry": [
+   31524.0782,
+   -3523.3381
+  ],
+  "target": [
+   31524.0782,
+   -3523.3381
+  ],
+  "routeMs": 149,
+  "changed": false,
+  "original": {
+   "samples": 410,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 410,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 45959.95256704644,
+   "steps": 148689
+  },
+  "district": "惠安县",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 100,
+  "wayId": 1348966223,
+  "roadId": "q5-r-28bd0fc18863d874",
+  "buildingCount": 4,
+  "clearEntry": true,
+  "pathVertices": 825
+ },
+ {
+  "id": "q5-c-cb62cb316e8909d6",
+  "name": "未命名道路 · 536906202",
+  "town": "东桥镇",
+  "entry": [
+   32661.506,
+   -12742.7037
+  ],
+  "target": [
+   32661.506,
+   -12742.7037
+  ],
+  "routeMs": 74,
+  "changed": false,
+  "original": {
+   "samples": 646,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 646,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 45571.25998063608,
+   "steps": 147417
+  },
+  "district": "惠安县",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 94,
+  "wayId": 536906202,
+  "roadId": "q5-r-cb62cb316e8909d6",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 760
+ },
+ {
+  "id": "q5-c-87a1ecb3c82f9e4e",
+  "name": "未命名居住街巷 · 1498327729",
+  "town": "崇武镇",
+  "entry": [
+   31584.5222,
+   3552.2621
+  ],
+  "target": [
+   31584.5222,
+   3552.2621
+  ],
+  "routeMs": 177,
+  "changed": false,
+  "original": {
+   "samples": 386,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 386,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 44841.16966683647,
+   "steps": 145075
+  },
+  "district": "惠安县",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 148,
+  "wayId": 1498327729,
+  "roadId": "q5-r-87a1ecb3c82f9e4e",
+  "buildingCount": 4,
+  "clearEntry": true,
+  "pathVertices": 813
+ },
+ {
+  "id": "q5-c-afb027283cddadd5",
+  "name": "未命名道路 · 186950423",
+  "town": "山霞镇",
+  "entry": [
+   31451.841,
+   824.6118
+  ],
+  "target": [
+   31451.841,
+   824.6118
+  ],
+  "routeMs": 167,
+  "changed": false,
+  "original": {
+   "samples": 140,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 140,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 42756.772327067774,
+   "steps": 138328
+  },
+  "district": "惠安县",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 113,
+  "wayId": 186950423,
+  "roadId": "q5-r-afb027283cddadd5",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 778
+ },
+ {
+  "id": "q5-c-56a10c02fcd57f57",
+  "name": "未命名道路 · 1216190279",
+  "town": "小岞镇",
+  "entry": [
+   42327.0587,
+   -3915.9091
+  ],
+  "target": [
+   42327.0587,
+   -3915.9091
+  ],
+  "routeMs": 113,
+  "changed": false,
+  "original": {
+   "samples": 154,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 154,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 57336.97563715977,
+   "steps": 185482
+  },
+  "district": "惠安县",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 19,
+  "wayId": 1216190279,
+  "roadId": "q5-r-56a10c02fcd57f57",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 980
+ },
+ {
+  "id": "q5-c-b93ac9806fe2dca0",
+  "name": "未命名居住街巷 · 1521075540",
+  "town": "净峰镇",
+  "entry": [
+   33835.1195,
+   -8300.3976
+  ],
+  "target": [
+   33835.1195,
+   -8300.3976
+  ],
+  "routeMs": 457,
+  "changed": false,
+  "original": {
+   "samples": 280,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 280,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "惠安县",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 61,
+  "wayId": 1521075540,
+  "roadId": "q5-r-b93ac9806fe2dca0",
+  "buildingCount": 3,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-18b7555af7c3fc3d",
+  "name": "未命名道路 · 219411874",
+  "town": "山腰街道",
+  "entry": [
+   33967.7326,
+   -24401.6249
+  ],
+  "target": [
+   33967.7326,
+   -24401.6249
+  ],
+  "routeMs": 947,
+  "changed": false,
+  "original": {
+   "samples": 431,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 431,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 88531.99105326404,
+   "steps": 286651
+  },
+  "district": "泉港区",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 122,
+  "wayId": 219411874,
+  "roadId": "q5-r-18b7555af7c3fc3d",
+  "buildingCount": 3,
+  "clearEntry": true,
+  "pathVertices": 2106
+ },
+ {
+  "id": "q5-c-4c1a4bb2a00a732e",
+  "name": "未命名道路 · 987430828",
+  "town": "后龙镇",
+  "entry": [
+   35946.1049,
+   -28998.3313
+  ],
+  "target": [
+   35946.1049,
+   -28998.3313
+  ],
+  "routeMs": 982,
+  "changed": false,
+  "original": {
+   "samples": 751,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 751,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 89393.0843946604,
+   "steps": 289407
+  },
+  "district": "泉港区",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 23,
+  "wayId": 987430828,
+  "roadId": "q5-r-4c1a4bb2a00a732e",
+  "buildingCount": 2,
+  "clearEntry": true,
+  "pathVertices": 2087
+ },
+ {
+  "id": "q5-c-e3dff6d444e3ebed",
+  "name": "未命名道路 · 674713236",
+  "town": "峰尾镇",
+  "entry": [
+   33626.3227,
+   -22129.9597
+  ],
+  "target": [
+   33626.3227,
+   -22129.9597
+  ],
+  "routeMs": 1040,
+  "changed": false,
+  "original": {
+   "samples": 879,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 879,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 90265.12826585809,
+   "steps": 292254
+  },
+  "district": "泉港区",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 55,
+  "wayId": 674713236,
+  "roadId": "q5-r-e3dff6d444e3ebed",
+  "buildingCount": 4,
+  "clearEntry": true,
+  "pathVertices": 2140
+ },
+ {
+  "id": "q5-c-a6b0414e5173c022",
+  "name": "未命名道路 · 987430825",
+  "town": "前黄镇",
+  "entry": [
+   31491.4292,
+   -26872.6351
+  ],
+  "target": [
+   31491.4292,
+   -26872.6351
+  ],
+  "routeMs": 1130,
+  "changed": false,
+  "original": {
+   "samples": 953,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 953,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 88224.00537390007,
+   "steps": 285642
+  },
+  "district": "泉港区",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 75,
+  "wayId": 987430825,
+  "roadId": "q5-r-a6b0414e5173c022",
+  "buildingCount": 6,
+  "clearEntry": true,
+  "pathVertices": 2080
+ },
+ {
+  "id": "q5-c-99bdfd36decb5764",
+  "name": "未命名居住街巷 · 965335191",
+  "town": "涂岭镇",
+  "entry": [
+   23017.7797,
+   -21452.8506
+  ],
+  "target": [
+   23017.7797,
+   -21452.8506
+  ],
+  "routeMs": 392,
+  "changed": false,
+  "original": {
+   "samples": 374,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 374,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 48334.68377447192,
+   "steps": 156371
+  },
+  "district": "泉港区",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 230,
+  "wayId": 965335191,
+  "roadId": "q5-r-99bdfd36decb5764",
+  "buildingCount": 4,
+  "clearEntry": true,
+  "pathVertices": 875
+ },
+ {
+  "id": "q5-c-89744a6697ea2602",
+  "name": "未命名道路 · 1520824003",
+  "town": "南埔镇",
+  "entry": [
+   37765.0554,
+   -31866.9883
+  ],
+  "target": [
+   37765.0554,
+   -31866.9883
+  ],
+  "routeMs": 569,
+  "changed": false,
+  "original": {
+   "samples": 378,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 378,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "泉港区",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 75,
+  "wayId": 1520824003,
+  "roadId": "q5-r-89744a6697ea2602",
+  "buildingCount": 1,
+  "clearEntry": true,
+  "pathVertices": 0
+ },
+ {
+  "id": "q5-c-d4ec56aee1f00cb5",
+  "name": "未命名居住街巷 · 980742789",
+  "town": "界山镇",
+  "entry": [
+   28109.4951,
+   -35767.2452
+  ],
+  "target": [
+   28109.4951,
+   -35767.2452
+  ],
+  "routeMs": 593,
+  "changed": false,
+  "original": {
+   "samples": 157,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 157,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": false,
+   "reason": "当前路网未找到可通行路线，请改选附近道路"
+  },
+  "district": "泉港区",
+  "stage": 3,
+  "pick": 4,
+  "streetCount": 52,
+  "wayId": 980742789,
+  "roadId": "q5-r-d4ec56aee1f00cb5",
+  "buildingCount": 2,
+  "clearEntry": true,
+  "pathVertices": 0
+ }
+]

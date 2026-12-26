@@ -1,0 +1,234 @@
+{
+  "videos": [
+    {
+      "id": "g13-villages",
+      "platform": "晋江市人民政府 · 晋江要闻",
+      "publisher": "晋江电视台",
+      "title": "晋江市梧林传统村落亮相央视大型纪录片《村庄里的中国》",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202510/t20251014_3218207.htm",
+      "date": "2025-10-14",
+      "access": "打开晋江要闻原页。用页内播放器暂停并拖至所列时码，等候画面更新，按本地检验图对照。"
+    },
+    {
+      "id": "g13-resort",
+      "platform": "晋江市人民政府 · 晋江要闻",
+      "publisher": "晋江电视台",
+      "title": "梧林传统村落：打造体验式闽南侨文化度假目的地",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202308/t20230826_2925869.htm",
+      "date": "2023-08-26",
+      "access": "打开晋江要闻原页。用页内播放器暂停并拖至所列时码，等候画面更新，按本地检验图对照。"
+    }
+  ],
+  "frames": [
+    {
+      "id": "g13-lantern-31",
+      "videoId": "g13-lantern",
+      "time": "00:00:31",
+      "kind": "frame",
+      "note": "右半部为枪楼北侧广场边的低厝。中央凹门有一对灯笼，白边瓦脊在右端上翘，再右是另一楼的灰色柱廊。",
+      "proof": "tests/footage/13/frames/lantern-31.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "g13-shop-107",
+      "videoId": "g13-shop",
+      "time": "00:01:47",
+      "kind": "frame",
+      "note": "沿着南侧红墙望向枪楼，塔右低厝左翼的浅色直棂小窗、低翼与中央门洞同框。",
+      "proof": "tests/footage/13/frames/shop-107.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "g13-culture-142",
+      "videoId": "g13-culture",
+      "time": "00:02:22",
+      "kind": "frame",
+      "note": "右侧是枪楼与带廊楼之间的双脊红厝。横移中低檐中央门洞、靠转角小窗仍在前场同侧。",
+      "proof": "tests/footage/13/frames/culture-142.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "g13-villages-77",
+      "videoId": "g13-villages",
+      "time": "00:01:17",
+      "kind": "frame",
+      "note": "塘岸草地上方一排建筑最右端，独立低厝前有石栏、左端局部加高、右侧通道折向戏台。左邻另有独立院门和围墙。",
+      "proof": "tests/footage/13/frames/villages-77.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "g13-lantern-18",
+      "videoId": "g13-lantern",
+      "time": "00:00:18",
+      "kind": "frame",
+      "note": "池塘上空看向村内，枪楼在左，戏台位于中部。戏台以南的两座院落左右错开，有浅色栏杆的一座在右，蓝色活动挡板贴在栏外。",
+      "proof": "tests/footage/13/frames/lantern-18.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "g13-resort-102",
+      "videoId": "g13-resort",
+      "time": "00:01:42",
+      "kind": "frame",
+      "note": "从塘南回看草地转角。戏台前方红厝有对称侧门、中央大门与浅色栏墙，栏外当时没有元宵挡板。",
+      "proof": "tests/footage/13/frames/resort-102.jpg",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "streets": [
+    {
+      "streetId": "jn-r2-road-d1c3a560306ae42a",
+      "attachmentOnly": true,
+      "frameIds": [
+        "g13-lantern-31",
+        "g13-shop-107",
+        "g13-culture-142",
+        "g13-villages-77",
+        "g13-lantern-18",
+        "g13-resort-102"
+      ],
+      "anchors": [
+        "枪楼与广场南北两侧院落",
+        "戏台所在村内组团与南侧塘岸的相对方向"
+      ],
+      "note": "仅记录这些楼在实机步道的已有归属。广场铺地和临院小径没有单独认作该线的实见路面。"
+    }
+  ],
+  "buildings": [
+    {
+      "buildingId": "jn-r2-building-osm-way-1217925587-p01-jn",
+      "streetId": "jn-r2-road-d1c3a560306ae42a",
+      "frameIds": [
+        "g13-lantern-31",
+        "g13-shop-107",
+        "g13-culture-142"
+      ],
+      "region": [
+        0.543,
+        0.395,
+        0.836,
+        0.768
+      ],
+      "anchors": [
+        "实机中心比枪楼西 8.65 米、北 21.18 米，长边与塔的长边近于平行。沿东南侧前场朝西北看，正好在塔右，和广场南侧隔着整块方格地面。",
+        "航拍 02:22 可见广场北沿唯一连续低瓦厝，两进屋脊夹小天井。与塔间留空，另一端收在两层带廊楼之前。元宵 00:31 的柱廊及探店 01:47 的塔侧小窗从两侧限定了同一个门洞。",
+        "外墙取实机第 1 边，长约 17.1 米，东北方向延伸、朝东南。排除右端另一栋的灰柱、上层栏杆与塔后平顶。"
+      ],
+      "note": "枪楼北侧红砖厝，首帧取塔和时樨柱廊之间的门墙。只记录低厝的门、墙与瓦檐，节庆摆件不计入。",
+      "face": {
+        "edge": 1
+      },
+      "params": {
+        "material": {
+          "value": "brick",
+          "method": "visible",
+          "frameIds": [
+            "g13-lantern-31"
+          ],
+          "note": "门旁横向红砖与门框斜砌边有明显分缝。"
+        },
+        "wall": {
+          "value": "#FCB08C",
+          "method": "estimate",
+          "frameIds": [
+            "g13-lantern-31"
+          ],
+          "note": "门框右侧、行人上方砖墙。原帧像素 (1384, 612, 1425, 634) 左上含、右下不含，RGB 分通道中位数，仅为该曝光下的画面估色。"
+        },
+        "roofType": {
+          "value": "minnan",
+          "method": "visible",
+          "frameIds": [
+            "g13-culture-142",
+            "g13-lantern-31"
+          ],
+          "note": "白边长脊两端上拱，中央高檐与左右小翼错落，航拍可区分前后进。"
+        },
+        "ground": {
+          "value": "door",
+          "method": "visible",
+          "frameIds": [
+            "g13-lantern-31",
+            "g13-shop-107"
+          ],
+          "note": "中央凹入门洞，低檐两边有浅框直棂小窗，门两侧灯笼不作固定构件。"
+        },
+        "eave": {
+          "value": "tile",
+          "method": "visible",
+          "frameIds": [
+            "g13-lantern-31"
+          ],
+          "note": "白色檐线下有连续陶瓦瓦头，端部随脊线上翘。"
+        }
+      }
+    },
+    {
+      "buildingId": "jn-r2-building-osm-way-1355105535-p01-jn",
+      "streetId": "jn-r2-road-d1c3a560306ae42a",
+      "frameIds": [
+        "g13-villages-77",
+        "g13-lantern-18",
+        "g13-resort-102"
+      ],
+      "region": [
+        0.638,
+        0.353,
+        0.798,
+        0.491
+      ],
+      "anchors": [
+        "戏台中心向东约 6 米、向南约 41 米至此厝。水塘北侧靠草地的街排，其前沿东北端正对草地折回村内的小路。航拍可同时看到戏台、枪楼、靠塘两排厝和塘岸凸岛。",
+        "与西南的 1355105534 相隔约 31 米。左邻为长院墙带独立院门，目标在其右，浅栏与门墙间距短，左端有升高小阁，右端紧邻侧道。两次不同机位均能分开这两道正门。",
+        "第 1 边朝东南，端点约 (600.49,17581.47) 和 (615.59,17569.37)。00:18 镜头下实机角点排在邻院右方，前栏蓝色临时板在另外两个年份的画面中消失。"
+      ],
+      "note": "草地东北角、戏台以南的临塘院落。只取临草地墙面，左端小阁不代表整栋二层，未推算总层数、尺寸和窗列。",
+      "face": {
+        "edge": 1
+      },
+      "params": {
+        "roofType": {
+          "value": "minnan",
+          "method": "visible",
+          "frameIds": [
+            "g13-villages-77",
+            "g13-resort-102"
+          ],
+          "note": "主檐弧线微凹，两角挑起，左右两段低一级。"
+        },
+        "eave": {
+          "value": "tile",
+          "method": "visible",
+          "frameIds": [
+            "g13-lantern-18",
+            "g13-resort-102"
+          ],
+          "note": "主檐与左右小檐为连续斜瓦面，排除后排戏台的高大单脊。"
+        },
+        "wall": {
+          "value": "#CC8471",
+          "method": "estimate",
+          "frameIds": [
+            "g13-resort-102"
+          ],
+          "note": "中央门右侧红墙，避开门口挂饰、浅栏与树冠。原帧像素 (950, 324, 968, 332) 左上含、右下不含，RGB 分通道中位数，仅为该曝光下的画面估色。"
+        },
+        "bays": {
+          "value": 5,
+          "method": "visible",
+          "frameIds": [
+            "g13-resort-102",
+            "g13-villages-77"
+          ],
+          "note": "沿浅栏后方的正面，从左至右为窄侧门、小窗、中间大门、小窗、窄侧门五条开口轴。左上局部加高及邻院廊柱不计入。"
+        }
+      }
+    }
+  ]
+}

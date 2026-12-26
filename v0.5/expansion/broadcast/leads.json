@@ -1,0 +1,448 @@
+[
+  {
+    "town": "池店镇",
+    "street": "池店镇982街区",
+    "platform": "福建新闻广播（石家庄广播电视台转载页）",
+    "title": "小店大国｜“超级晋江”集合，向内转！",
+    "url": "https://sjz.sjzntv.cn/pages/2026/12/16/9994f7c347ef4aefb0d41744e9fae98c.html",
+    "status": "官方页面HTML公开含视频播放器标签及MP4地址，但没有可用的无声时码JPEG快照路径。未请求MP4、未播放或下载音频，故不作为frame证据。"
+  },
+  {
+    "town": "东湖街道、开元街道",
+    "street": "铭湖社区邮电小区、金龙花园小区；北山社区北山新村",
+    "platform": "泉州广播电视台（无线泉州）",
+    "title": "泉州新闻联播 2026-12-16，节目项07与08",
+    "url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKDdsKyw5zCg8K2cXA.html",
+    "status": "官方节目页可公开阅读报道文字，但当前HTML未暴露可供既有快照脚本使用的MP4源。未尝试绕过播放器或另取原片。"
+  },
+  {
+    "town": "罗山街道",
+    "street": "樟井社区老人协会文化中心；兰峰社区兰峰城市花园",
+    "platform": "泉州广播电视台（无线泉州）",
+    "title": "晋江：免费午餐暖胃又暖心；晋江：党建赋能小区治理 老旧小区焕发宜居新活力",
+    "url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwqzCusKWwoTCpnFw.html",
+    "status": "页面可读且明确地点，但www与control-center对应公开HTML均未暴露MP4源，未进入evidence.json。"
+  },
+  {
+    "town": "龙湖镇",
+    "street": "湖北村羊肉店周边",
+    "platform": "泉州广播电视台（无线泉州）",
+    "title": "一锅柴火砂锅焖羊肉 焖出三代人的立冬",
+    "url": "https://wxqz2.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwpzCusKVwoLDjHFw.html",
+    "status": "该QZTV文字页仍无公开MP4源。另查晋江市政府《讲习之声 “侨”见家国情深》，已实际复看00:01:00、00:01:20、00:01:40并记录福林村红砖建筑及步道样式到evidence.json；无具体门牌。"
+  },
+  {
+    "town": "城东街道",
+    "street": "通源街夜市",
+    "platform": "泉州广播电视台（无线泉州）",
+    "title": "丰泽：管到“克”管到“滴” 精细化管理点亮“夜经济”",
+    "url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwpzDkMKXwoPDnHFw.html",
+    "status": "控台公开详情页HTML列出11条新闻视频，视频索引6对应通源街夜市报道。按索引实际复看片段内00:00:15与00:00:30，街面店铺、树木、行人和夜市灯光已记录到evidence.json。www主站页面当前未列同一视频元素；没有单栋门牌。"
+  },
+  {
+    "town": "泉秀街道",
+    "street": "万达商圈、央街夜市",
+    "platform": "泉州广播电视台（无线泉州）",
+    "title": "丰泽：全会精神进商圈 党建赋能楼宇经济；丰泽：四维发力 规范整治央街夜市",
+    "url": "https://www.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwqzCusOcwoLCtnFw.html",
+    "status": "节目文字提到万达商圈，另有11月18日央街夜市报道。抽查聚合节目在300至600秒的画面未能确证目标街段，未计入证据；不将其它街景套用到泉秀街道。"
+  },
+  {
+    "town": "青阳街道",
+    "street": "普照溪莲屿社区段、机场沟航站楼、内沟河阳光广场",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "24小时智能巡河 青阳“上新”智能摄像头",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202504/t20250412_3157866.htm",
+    "status": "已由公开页所列MP4按无声视频帧方式复看00:01:40河岸和00:01:50普照溪流域展板，均已转为evidence.json；河岸具体河段仍未确认。"
+  },
+  {
+    "town": "青阳街道",
+    "street": "阳光广场",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "我市举办“绿色出行宣传月”和“公交出行宣传周”活动",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202509/t20250929_3215168.htm",
+    "status": "政府页明确活动地点并公开嵌入MP4播放器；未取到可供逐帧复核的公开静帧。"
+  },
+  {
+    "town": "新塘街道",
+    "street": "梧林传统村落、空铁枢纽片区一期、岁金智谷·晋江新智造产业园",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "市领导到新塘街道调研",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202602/t20260207_3265519.htm",
+    "status": "已按无声视频方式复看00:01:00园区航拍并记录到evidence.json；画面没有园区名称牌，不能确定具体楼栋。"
+  },
+  {
+    "town": "新塘街道、灵源街道",
+    "street": "梧林传统村落；灵水社区吴氏家庙、话桑文化馆、灵水古街",
+    "platform": "晋江市人民政府／央视纪录片报道信息",
+    "title": "灵源街道灵水社区亮相央视",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202510/t20251011_3217370.htm",
+    "status": "官方页指明纪录片《村庄里的中国》取景地点；需通过其正常公开节目页面查找正片时间，当前未作为时码证据。"
+  },
+  {
+    "town": "灵源街道",
+    "street": "灵水社区、灵水古街",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "灵源街道：文旅融合绘新卷 乡村振兴谱华章",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202509/t20250906_3207657.htm",
+    "status": "已按无声视频方式复看00:02:00、00:02:20、00:02:40并记录到evidence.json。00:02:00只认作未确认用途的红瓦建筑群，00:02:20只读到“美丽新农村”，00:02:40字幕确认大山后社区；均不套用到灵水古街或具体楼栋。"
+  },
+  {
+    "town": "内坑镇",
+    "street": "泉州晋江国际陆地港、镇内产业园区",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "内坑镇：实体经济筑基 智造新城蓄势腾飞",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202508/t20250801_3196619.htm",
+    "status": "已按无声视频方式复看00:00:40和00:01:20，分别记录陆地港堆场航拍与产业园厂房航拍到evidence.json；均无清晰企业牌，第二处具体园区/企业待核。"
+  },
+  {
+    "town": "池店镇、内坑镇、东石镇",
+    "street": "祖荫农贸市场、内坑长埔工业区菜市场、东石湖头农贸市场",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "悦见新生活·两会VLOG 晋江：5个农贸市场改造投用 老百姓的“菜篮子”越拎越舒心",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202412/t20241229_3124108.htm",
+    "status": "已复看00:00:40、00:01:00和00:01:20。00:00:40位于池店村祖荫农贸市场段，记录到evidence.json；后续画面仍是市场内景，未出现可独立确认内坑或东石的地点标志，东石市场继续保留为线索。内坑另有专题帧证据。"
+  },
+  {
+    "town": "磁灶镇",
+    "street": "天工陶瓷城三吴村菜市场路段、洋尾村、钱坡村、延泽社区",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "市领导到磁灶开展安全生产检查",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202601/t20260124_3260313.htm",
+    "status": "已复看00:00:20和00:00:40并记录到evidence.json。画面分别是挂红灯笼的室内检查点和街巷检查场景，报道明确镇级范围，但无法从帧内确定具体村、楼或检查点名称。"
+  },
+  {
+    "town": "西园街道",
+    "street": "砌田社区金刚救援训练基地",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "西园街道：微型消防站应急能力培训 筑牢基层安全防线",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202608/t20260801_3315230.htm",
+    "status": "已复看00:00:40并记录到evidence.json，画面为砌田社区金刚救援训练基地绿色训练舱门口；没有普通街屋完整外立面。"
+  },
+  {
+    "town": "紫帽镇",
+    "street": "园坂村消防主题微公园",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "紫帽镇园板村：闲置空地变身消防主题微公园",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202407/t20240705_3057625.htm",
+    "status": "已复看00:01:20并记录到evidence.json，画面为树荫下的消防主题微公园；没有完整边界或建筑外立面。"
+  },
+  {
+    "town": "西滨镇",
+    "street": "永隆江滨城小区、晋新路周边",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "《问答·晋江》住宅小区管理品质提升“一把手”专题访谈 西滨镇",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202505/t20250510_3167893.htm",
+    "status": "该问答页仍未取样。另查到政府公开报道《进度·答卷》并实际复看00:00:40西滨镇诚信综合市场内景，已记录到evidence.json；不把市场内景冒充小区外观。"
+  },
+  {
+    "town": "英林镇",
+    "street": "大觉山矿山生态修复项目、安置房瑞英苑、泳装产业协会及企业园区",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "市领导到英林镇调研",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202603/t20260320_3276421.htm",
+    "status": "已尝试复看00:00:40、00:01:20、00:01:40、00:02:00、00:02:20。会议帧与标有“资料”的航拍不能定位到大觉山、瑞英苑或某企业，未计入证据；仍保留为待找具名外景线索。"
+  },
+  {
+    "town": "永和镇",
+    "street": "玉溪村恒山步道（具体路段未核）",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "客串护林员 主播来巡山",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202303/t20230323_2861310.htm",
+    "status": "已实际复看00:01:20。画面主体为靠在树边的工具和步道局部，缺少可辨地标；只保留为山地步道取景线索，不作为街道或建筑立面证据。"
+  },
+  {
+    "town": "磁灶镇",
+    "street": "磁灶镇安全生产检查点（具体村与建筑未核）",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "市领导到磁灶开展安全生产检查",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202601/t20260124_3260313.htm",
+    "status": "已实际复看00:00:20。画面是挂红灯笼的未具名室内检查点，功能和村名无法确认；按验收要求只保留线索，不作为街景或建筑立面证据。"
+  },
+  {
+    "town": "海滨街道",
+    "street": "笋浯社区窄巷、笋浯社区办公楼周边、笋江公园笋浯公园",
+    "platform": "泉州广播电视台（无线泉州）",
+    "title": "〖防御台风“海葵”〗闻“风”而动 筑牢社区“安全防线”",
+    "url": "https://wxqz2.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoHCmcKEwobDiMOcwoPCpnFw.html",
+    "status": "已公开取样00:00:20、00:00:40、00:01:00、00:01:30。00:00:20室外窄巷记录到evidence.json；00:00:40与01:00主要为居民屋内采访，01:30为外墙旁采访，只保留室内/单独采访线索，不当作街段取证。"
+  },
+  {
+    "town": "东石镇",
+    "street": "白沙村西侧白沙二级渔港",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "深化拓展“1+6”专项行动 东石白沙二级渔港完成建设",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202511/t20251121_3233269.htm",
+    "status": "已按无声视频方式复看00:00:40与00:01:20港池和防波堤，均记入evidence.json。港段细分和单个泊位坐标未核。"
+  },
+  {
+    "town": "东石镇",
+    "street": "G228国道东石至安海段",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "我为群众办实事 G228国道东石至安海段修复养护工程开工",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202607/t20260708_3307751.htm",
+    "status": "已复看00:00:40，屏幕标题明确东石至安海段；画面为养护机械、路面及护栏，无精确桩号。证据ID为jn-dongshi-20260708-0040。"
+  },
+  {
+    "town": "英林镇",
+    "street": "东埔村夜市、东埔村乡村展示片区",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "创新发展“晋江经验”思与行 英林东埔：以赛为媒 助推乡村全面振兴",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202508/t20250830_3205266.htm",
+    "status": "已实际复看00:01:20、00:02:00、00:02:20、00:02:40，分别记录东埔夜市、村域航拍、展示牌和一栋未具名建筑外观到evidence.json。后者不挂具体楼栋。"
+  },
+  {
+    "town": "英林镇",
+    "street": "龙西小学",
+    "platform": "晋江市人民政府／晋江市融媒体中心",
+    "title": "乡贤捐资超百万元 助力英林镇龙西小学老校换新颜",
+    "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202509/t20250917_3210986.htm",
+    "status": "已复看00:01:20校园教学楼外观，记录到evidence.json；没有单体楼名或坐标。00:00:40、01:00和02:00为室内/访问或校园活动镜头，不作外立面证据。"
+  },
+  {
+    "id": "lead-fz-quxiu-20261130-lanxing",
+    "town": "泉秀街道",
+    "street": "灯星社区、万达商圈（报道文字提及）",
+    "platform": "泉州广播电视台（无线泉州）",
+    "title": "丰泽：全会精神进商圈 党建赋能楼宇经济",
+    "url": "https://control-center.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwqzCusOcwoLCtnFw.html",
+    "status": "官方页面可公开访问。当前HTML未公开video/source/iframe或MP4媒体源；文字指向泉秀街道灯星社区及万达商圈，未取到可核时码画面，不作为立面证据。"
+  },
+  {
+    "id": "lead-lc-zhongshan-20261114-herbal-market",
+    "town": "归属待核",
+    "street": "泉州中山路（道路跨多个街道辖区）",
+    "platform": "泉州广播电视台（无线泉州）",
+    "title": "2026年泉州市中医节气养生市集活动启幕",
+    "url": "https://control-center.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwpzDjMKVwoLCtnFw.html",
+    "status": "官方单条报道页可公开访问，当前HTML未公开video/source/iframe或MP4媒体源。标题文字只能定位到中山路，不能确认拍摄街段或镇街归属。"
+  },
+  {
+    "id": "lead-lc-lizhong-haibin-20261202-visit",
+    "town": "鲤中街道、海滨街道",
+    "street": "新峰社区、金山社区（报道文字提及）",
+    "platform": "泉州广播电视台（无线泉州）",
+    "title": "泉州市领导在鲤城宣讲党的二十届五中全会精神和省第十二次党代会精神并调研",
+    "url": "https://control-center.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwqzCvsOcwoPDjHFw.html",
+    "status": "官方页面可公开访问，当前HTML未公开video/source/iframe或MP4媒体源。报道文字提到新峰社区和金山社区，未取到时码实拍帧。"
+  },
+  {
+    "id": "lead-lc-fuqiao-20231120-tianzhongli",
+    "town": "浮桥街道",
+    "street": "黄龙大桥边·城建田中里安商房项目",
+    "platform": "泉州广播电视台（无线泉州）",
+    "title": "鲤城繁荣片区首个大型集中安置项目顺利封顶",
+    "url": "https://control-center.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXDm8KEwobDjMKYwoLCpnFw.html",
+    "status": "官方报道文字定位到浮桥街道黄龙大桥边，并称规划17栋安置房；当前HTML未公开video/source/iframe或MP4媒体源。项目文字不作为外观或逐栋取参证据。"
+  },
+  {
+    "id": "lead-lc-fuqiao-20261019-water-center",
+    "town": "浮桥街道",
+    "street": "黄石社区·江南水质净化中心",
+    "platform": "鲤城区人民政府",
+    "title": "鲤城首个！就在江南新区！",
+    "url": "https://qzlc.gov.cn/xxgk/gzdt/lcxw/202610/t20261019_3336685.htm",
+    "status": "政府公开页面可访问，HTML无video/source/iframe或MP4媒体源。文字定位到浮桥街道黄石社区，尚无可检查的时码画面。"
+  },
+  {
+    "id": "lead-lc-fuqiao-20261015-wuzhong",
+    "town": "浮桥街道",
+    "street": "新步社区·泉州五中江南校区",
+    "platform": "鲤城区人民政府",
+    "title": "教学楼封顶！泉州五中江南校区有新进展！",
+    "url": "https://www.qzlc.gov.cn/xxgk/gzdt/lcxw/202610/t20261015_3335952.htm",
+    "status": "政府公开页面可访问，HTML无video/source/iframe或MP4媒体源。文字定位到浮桥街道新步社区，未作为视频帧或模型建筑实测。"
+  },
+  {
+    "town": "开元街道（页面涉及多个古城点位）",
+    "street": "承天寺、开元寺等弘一大师足迹点（具体镜头未定位）",
+    "platform": "泉州网／泉州晚报社",
+    "title": "在泉州，遇见弘一大师",
+    "url": "https://www.qzwb.com/gb/content/2024-10/05/content_9076356.htm",
+    "status": "公开页当前暴露MP4源。静音抽查00:00:20为节目标题与历史照片组合卡，00:00:40为路线/时间轴图文卡，未见可用室外立面；00:00:50及01:00未返回帧，未作为实拍证据。"
+  },
+  {
+    "town": "泉秀街道",
+    "street": "报道所称未具名市区小区（电梯内部）",
+    "platform": "泉州网／泉州晚报社",
+    "title": "直击杜苏芮袭泉 巨浪狂风暴雨肆虐",
+    "url": "https://www.qzwb.com/gb/content/2023-07/29/content_7205897.htm",
+    "status": "报道提及泉秀街道某小区4号楼电梯门被风吹变形。公开HTML的2个video元素仅有播放器占位地址，没有公开MP4源；可见内容为文字和视频截图，未取帧，且线索指向室内电梯而非楼栋外立面。"
+  },
+  {
+    "town": "北峰街道",
+    "street": "潘山古街、招贤井一带（报道图文）",
+    "platform": "泉州网／泉州晚报社",
+    "title": "走进千年潘山 探寻古地遗韵",
+    "url": "https://www.qzwb.com/gb/content/2026-08/21/content_9247870.htm",
+    "status": "报道提到网络短视频介绍潘山“潘山市”碑，但该泉州网页面只显示文字与静态配图，没有提供可复取时码的正片源。未将照片或短视频转述作为frame证据。"
+  },
+  {
+    "town": "鲤中街道",
+    "street": "升文社区甘棠巷18号对面麻纺厂外围墙",
+    "platform": "泉州网／泉州晚报社",
+    "title": "鲤城甘棠巷麻纺厂外围墙体开裂松动 三小时紧急排险",
+    "url": "https://www.qzwb.com/gb/content/2026-09/02/content_9249896.htm",
+    "status": "页面明确街道、社区与巷号，但当前可见为文字和静态配图，未发现与报道关联且可按时码复查的正片入口。"
+  },
+  {
+    "town": "江南街道",
+    "street": "霞洲社区霞堤路，旧江南江滨幼儿园／壹境",
+    "platform": "泉州网／泉州晚报社",
+    "title": "“微改造”存量空间 童年幼儿园成创业“乌托邦”",
+    "url": "https://www.qzwb.com/gb/content/2026-04/14/content_9225327.htm",
+    "status": "公开页提供文字与静态配图，没有可复取正片时码。文章地名和空间信息可作为查找线索，不能据图片写入实拍帧或立面参数。"
+  },
+  {
+    "town": "临海街道、泉秀街道（交界待核）",
+    "street": "院前路与泉秀街交叉口",
+    "platform": "泉州网／泉州晚报社",
+    "title": "电动车乱停放 院前路“肠梗阻”：多方联动“会诊” 消除路口“梗阻”",
+    "url": "https://www.qzwb.com/gb/content/2026-01/09/content_9209670.htm",
+    "status": "报道文字和静态配图描述院前路与泉秀街交叉口，文中提到临海派出所及云山社区；页面未见关联正片时码，且街道边界位置未据此确定。"
+  },
+  {
+    "town": "北峰街道",
+    "street": "北清西路潘山段北侧非机动车道",
+    "platform": "泉州网／泉州晚报社",
+    "title": "连日降雨土壤松动 树木倒伏砸伤骑车人",
+    "url": "https://www.qzwb.com/gb/content/2026-06/17/content_9236692.htm",
+    "status": "正文提及网友拍摄现场视频，但公开页的2个video元素只呈现播放器占位地址，没有MP4源；该报道虽具名潘山段，未取得可按时码复查的正片。未把文字叙述或静态配图当frame。"
+  },
+  {
+    "town": "常泰街道",
+    "street": "树兜社区顶厝片区、顶厝街",
+    "platform": "泉州网／泉州晚报社",
+    "title": "鲤城顶厝片区：告别脏乱积水 家门口变身滨水小公园",
+    "url": "https://www.qzwb.com/gb/content/2026-06/04/content_9234333.htm",
+    "status": "报道具名树兜社区顶厝片区和顶厝街，页面当前可见文字与静态配图。HTML仅有播放器占位标签，没有公开MP4地址，未取正片时码。"
+  },
+  {
+    "town": "丰泽街道",
+    "street": "中闽百汇商场（丰泽街道）",
+    "platform": "福建省应急管理厅",
+    "title": "泉州市标准化专班深入丰泽区开展企业安全生产标准化帮扶指导",
+    "url": "https://yjt.fujian.gov.cn/zwgk/dtyw/gdyj/202508/t20250819_6993346.htm",
+    "status": "标准公开页能读到丰泽街道中闽百汇商场这一地点。probe_html检查 video_tags=0，页面未列出MP4/M3U8正片源，无可取时码。"
+  },
+  {
+    "town": "泉秀街道",
+    "street": "华丰社区“党建+”邻里中心卫生健康服务站",
+    "platform": "福建省卫生健康委员会",
+    "title": "福建泉州：党建聚合力 健康惠民生",
+    "url": "https://wjw.fujian.gov.cn/xxgk/gzdt/bmdt/202606/t20260611_7161740.htm",
+    "status": "公开页面文字明确泉秀街道华丰社区卫生服务站。probe_html检查 video_tags=0，未发现正片媒体源，页面信息不作为实拍帧。"
+  },
+  {
+    "town": "泉秀街道",
+    "street": "华丰社区“人人议事厅”与老旧小区（页面未具名单体）",
+    "platform": "福建省人民政府门户网站",
+    "title": "办好“关键小事” 守护万家安居",
+    "url": "https://fujian.gov.cn/xwdt/mszx/202611/t20261110_7246872.htm",
+    "status": "搜索结果提到泉秀街道华丰社区。对该公开页的常规HTML请求返回403 Forbidden，按访问限制停止本来源，未重试、未提取媒体。"
+  },
+  {
+    "town": "北峰街道",
+    "street": "潘山、招贤社区与黄龙江畔（文字报道范围）",
+    "platform": "晋江经济报／福建日报数字报",
+    "title": "寻文觅武潘山行",
+    "url": "https://jjjjb.fjdaily.com/pc/con/202601/25/content_508784.html",
+    "status": "省级媒体数字报搜索结果定位潘山、招贤社区。probe_html检查 video_tags=0，页面没有MP4/M3U8来源；文字与配图留作线索，不作frame。"
+  },
+  {
+    "town": "临海街道",
+    "street": "法石社区、真武庙及法石港文旅路线",
+    "platform": "福建省退役军人事务厅",
+    "title": "“海丝泉州·丰海红色双拥主题路线”正式发布",
+    "url": "https://tyjrswt.fujian.gov.cn/xwzx/sxdt/202603/t20260317_7112414.htm",
+    "status": "省级公开页列出真武庙、法石社区等路线点位。probe_html检查 video_tags=0，无可取正片时码；页面图片和文字不加入实拍证据。"
+  },
+  {
+    "town": "江南街道",
+    "street": "登峰社区南山古地古榕公园",
+    "platform": "福建日报／泉州通客户端",
+    "title": "鲤城南山古地古榕公园投用",
+    "url": "https://www.fjdaily.com/app/content/2023-10/31/content_2143149.html",
+    "status": "公开页明确公园位于江南街道登峰社区。probe_html检查 video_tags=0，未发现MP4/M3U8源；照片和文字只留线索。"
+  },
+  {
+    "town": "浮桥街道",
+    "street": "田中社区沙溪港路、莲塘街等新命名道路",
+    "platform": "福建日报／泉州通客户端",
+    "title": "泉州市区一批道路新名称公布，快来认识→",
+    "url": "https://www.fjdaily.com/app/content/2024-11/02/content_2893668.html",
+    "status": "公开页面能定位浮桥街道田中社区两条新命名道路。probe_html检查 video_tags=0，无视频媒体源，不提取时码。"
+  },
+  {
+    "town": "常泰街道",
+    "street": "泉州市第二中心小学常泰校区（仙塘、新塘社区交界）",
+    "platform": "福建日报／泉州晚报",
+    "title": "泉州市第二中心小学常泰校区预计5月竣工",
+    "url": "https://www.fjdaily.com/app/content/2023-03/19/content_1814419.html",
+    "status": "页面具名常泰校区及施工现场并显示文字、图片。probe_html检查 video_tags=0，未找到MP4/M3U8源，未作为frame。"
+  },
+  {
+    "town": "泉秀街道",
+    "street": "华丰社区老旧小区改造（省政府文章范围）",
+    "platform": "福建省人民政府门户网站",
+    "title": "今天，我们需要怎样的城市？",
+    "url": "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202508/t20250825_6995042.htm",
+    "status": "搜索结果提到泉秀街道华丰社区。常规HTML请求返回403 Forbidden，按访问限制停止本来源，未重试、未取图或媒体。"
+  },
+  {
+    "town": "泉州全市（未能定位到七个目标街道）",
+    "street": "《带你游泉州文化》宣传片，已抽样帧未出现可确认的目标街段",
+    "platform": "福建省文化和旅游厅",
+    "title": "带你游泉州文化",
+    "url": "https://wlt.fujian.gov.cn/zwgk/ztzl/elewnfjswljjfzdh/jcsp/202504/t20250410_6877213.htm",
+    "status": "省文旅厅节目页公开列出MP4附件。按许可只读取静音单帧，实际看过00:00:10舞台表演和00:00:30室内采访，两帧没有可定位到目标街道的外景。00:01:00取帧超时90秒后停止该来源，未重试、未保存节目。"
+  },
+  {
+    "town": "江南街道",
+    "street": "王宫社区、王宫华侨历史文化街区（页面文字定位）",
+    "platform": "鲤城区人民政府门户网站",
+    "title": "鲤城抓紧建设！江南处处有侨！",
+    "url": "https://www.qzlc.gov.cn/xxgk/gzdt/lcxw/202403/t20240325_3018655.htm",
+    "status": "公开HTML含1个视频播放器标签，但未暴露MP4/M3U8媒体地址，播放器标注controlslist=nodownload。只记录公开页状态，不尝试读取隐藏地址或绕过下载限制。"
+  },
+  {
+    "town": "北峰街道",
+    "street": "潘山古街、“潘山市”碑与招贤片区（文章定位范围）",
+    "platform": "闽南文化生态保护区官方网站",
+    "title": "走进千年潘山 探寻古地遗韵",
+    "url": "https://mnwhstq.com/zxgg/202608/t20260821_222301.htm",
+    "status": "官方文章文字指向潘山古街及相关历史地标，提到网上走红的短视频，但该页probe_html为video_tags=0且没有MP4/M3U8地址。文章图文和短视频转述均不作为实拍帧。"
+  },
+  {
+    "town": "江南街道",
+    "street": "王宫华侨历史文化街区、王宫社区（文章定位范围）",
+    "platform": "福建日报／东南网",
+    "title": "鲤城王宫社区：见证闽南与南洋文化交融",
+    "url": "https://fjnews.fjsen.com/wap/2026-01/30/content_32125062.htm",
+    "status": "省级媒体报道文字定位王宫社区与华侨历史文化街区；probe_html为video_tags=0，无MP4/M3U8正片源。文章文字与静态配图保留为线索，不形成逐帧证据。"
+  },
+  {
+    "town": "江南街道",
+    "street": "王宫华侨历史文化街区、王顺兴信局旧址（搜索结果定位）",
+    "platform": "福建省人民政府门户网站",
+    "title": "泉州王宫侨批展示馆揭牌开放",
+    "url": "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202606/t20260620_7165156.htm",
+    "status": "搜索结果文字确认展示馆位于王宫华侨历史文化街区。对该公开页面的一次常规HTML请求返回403 Forbidden，按限制停止，未重试或取帧。"
+  },
+  {
+    "town": "浮桥街道",
+    "street": "东边社区旧繁荣路东边段，报道涉及约200米改造段",
+    "platform": "东南网泉州频道／泉州晚报",
+    "title": "泉州鲤城区旧繁荣路改造 通行状况改善",
+    "url": "https://qz.fjsen.com/2026-03/15/content_32150181.htm",
+    "status": "报道文字明确道路和社区，公开HTML probe为video_tags=0且无MP4/M3U8；页面为文字与改造前后静态图。道路改造描述未作为实拍参数。"
+  },
+  {
+    "town": "常泰街道",
+    "street": "题名指向街道关爱空巢老人活动，具体拍摄地点未明",
+    "platform": "东南网泉州频道／视频新闻档案",
+    "title": "鲤城区常泰街道关爱空巢老人",
+    "url": "https://qz.fjsen.com/2014-10/20/content_15070957.htm",
+    "status": "东南网视频新闻目录可见该2014年节目标题及日期，但节目直链常规HTTP请求返回404。已停止该页，不尝试镜像或其他地址。"
+  }
+]

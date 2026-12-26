@@ -1,0 +1,479 @@
+{
+  "source": "v0.4/验收/按场景建筑对账.csv",
+  "appliedToCorridors": false,
+  "status": "Snapshot of previous engine skips only. Keep all 59 source footprint rows in corridors.json until the revised world collision check is rerun.",
+  "items": [
+    {
+      "footprintId": "osm-way-1217925575-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1217925575-p01-jn",
+      "corridorId": "jn-r2-road-d1c3a560306ae42a",
+      "town": "新塘街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1217925576-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1217925576-p01-jn",
+      "corridorId": "jn-r2-road-d1c3a560306ae42a",
+      "town": "新塘街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1217925577-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1217925577-p01-jn",
+      "corridorId": "jn-r2-road-d1c3a560306ae42a",
+      "town": "新塘街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1217925578-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1217925578-p01-jn",
+      "corridorId": "jn-r2-road-d1c3a560306ae42a",
+      "town": "新塘街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1217925583-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1217925583-p01-jn",
+      "corridorId": "jn-r2-road-706245de6f9a5fcf",
+      "town": "新塘街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1217925584-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1217925584-p01-jn",
+      "corridorId": "jn-r2-road-706245de6f9a5fcf",
+      "town": "新塘街道",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1217925586-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1217925586-p01-jn",
+      "corridorId": "jn-r2-road-706245de6f9a5fcf",
+      "town": "新塘街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1535804696-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1535804696-p01-jn",
+      "corridorId": "jn-r2-road-bfc9d0c30e5b9cae",
+      "town": "新塘街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1535804697-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1535804697-p01-jn",
+      "corridorId": "jn-r2-road-bfc9d0c30e5b9cae",
+      "town": "新塘街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1535804699-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1535804699-p01-jn",
+      "corridorId": "jn-r2-road-d19c1412b0a04718",
+      "town": "新塘街道",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1535804701-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1535804701-p01-jn",
+      "corridorId": "jn-r2-road-fadc6da35a89aeac",
+      "town": "新塘街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1535804702-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1535804702-p01-jn",
+      "corridorId": "jn-r2-road-40bcc9b234fd2cb4",
+      "town": "新塘街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1535804703-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1535804703-p01-jn",
+      "corridorId": "jn-r2-road-acdbeb866aad6e9e",
+      "town": "新塘街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1535804704-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1535804704-p01-jn",
+      "corridorId": "jn-r2-road-40bcc9b234fd2cb4",
+      "town": "新塘街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1311832654-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1311832654-p01-jn",
+      "corridorId": "jn-r2-road-36485803bcb51bbd",
+      "town": "池店镇",
+      "reason": "overlaps mapped park",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1562677583-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1562677583-p01-jn",
+      "corridorId": "jn-r2-road-c6cee10c20e994d5",
+      "town": "池店镇",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1569167879-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1569167879-p01-jn",
+      "corridorId": "jn-r2-road-38b17fcd27eca25f",
+      "town": "池店镇",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1569167880-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1569167880-p01-jn",
+      "corridorId": "jn-r2-road-38b17fcd27eca25f",
+      "town": "池店镇",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1569167885-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1569167885-p01-jn",
+      "corridorId": "jn-r2-road-87b2c24cdd004026",
+      "town": "池店镇",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1569167892-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1569167892-p01-jn",
+      "corridorId": "jn-r2-road-c8689dd343bdc0e4",
+      "town": "池店镇",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1164161258-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1164161258-p01-jn",
+      "corridorId": "jn-r2-road-b74b96f4e315ff89",
+      "town": "灵源街道",
+      "reason": "overlaps mapped park",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1152003344-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1152003344-p01-jn",
+      "corridorId": "jn-r2-road-97c8ca45e6e16607",
+      "town": "紫帽镇",
+      "reason": "overlaps mapped park",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1152003345-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1152003345-p01-jn",
+      "corridorId": "jn-r2-road-a29e832ebffeced7",
+      "town": "紫帽镇",
+      "reason": "overlaps mapped park",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1152003346-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1152003346-p01-jn",
+      "corridorId": "jn-r2-road-97c8ca45e6e16607",
+      "town": "紫帽镇",
+      "reason": "overlaps mapped park",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1152003348-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1152003348-p01-jn",
+      "corridorId": "jn-r2-road-d9f2b5253c59f051",
+      "town": "紫帽镇",
+      "reason": "overlaps mapped park",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1220988839-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1220988839-p01-jn",
+      "corridorId": "jn-r2-road-51011b7c2384e891",
+      "town": "紫帽镇",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1220988849-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1220988849-p01-jn",
+      "corridorId": "jn-r2-road-aac539098233a4fd",
+      "town": "紫帽镇",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1220988850-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1220988850-p01-jn",
+      "corridorId": "jn-r2-road-aac539098233a4fd",
+      "town": "紫帽镇",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1220988851-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1220988851-p01-jn",
+      "corridorId": "jn-r2-road-aac539098233a4fd",
+      "town": "紫帽镇",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1220988853-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1220988853-p01-jn",
+      "corridorId": "jn-r2-road-aac539098233a4fd",
+      "town": "紫帽镇",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1220988854-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1220988854-p01-jn",
+      "corridorId": "jn-r2-road-aac539098233a4fd",
+      "town": "紫帽镇",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1220988855-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1220988855-p01-jn",
+      "corridorId": "jn-r2-road-aac539098233a4fd",
+      "town": "紫帽镇",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1220988856-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1220988856-p01-jn",
+      "corridorId": "jn-r2-road-aac539098233a4fd",
+      "town": "紫帽镇",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1068054802-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1068054802-p01-jn",
+      "corridorId": "jn-r2-road-fe6e6f435dbac556",
+      "town": "罗山街道",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-129207259-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-129207259-p01-jn",
+      "corridorId": "jn-r2-road-ee542da1432c5a4a",
+      "town": "罗山街道",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1336551550-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1336551550-p01-jn",
+      "corridorId": "jn-r2-road-722aef8a537efee6",
+      "town": "罗山街道",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-890948504-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-890948504-p01-jn",
+      "corridorId": "jn-r2-road-b6727a26dce2234b",
+      "town": "罗山街道",
+      "reason": "overlaps mapped park",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-166256034-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-166256034-p01-jn",
+      "corridorId": "jn-r2-road-9286b5641879c918",
+      "town": "西园街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-166256035-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-166256035-p01-jn",
+      "corridorId": "jn-r2-road-f4b63114aa7029d6",
+      "town": "西园街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-166256036-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-166256036-p01-jn",
+      "corridorId": "jn-r2-road-9286b5641879c918",
+      "town": "西园街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-166256040-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-166256040-p01-jn",
+      "corridorId": "jn-r2-road-f4b63114aa7029d6",
+      "town": "西园街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-166256041-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-166256041-p01-jn",
+      "corridorId": "jn-r2-road-5bede6403aeff13f",
+      "town": "西园街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-166256042-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-166256042-p01-jn",
+      "corridorId": "jn-r2-road-9286b5641879c918",
+      "town": "西园街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-166256045-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-166256045-p01-jn",
+      "corridorId": "jn-r2-road-9286b5641879c918",
+      "town": "西园街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-974394849-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-974394849-p01-jn",
+      "corridorId": "jn-r2-road-6ab241d204e0aa16",
+      "town": "西园街道",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1184671488-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1184671488-p01-jn",
+      "corridorId": "jn-r2-road-9b2d9f0404a4ddea",
+      "town": "青阳街道",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1184671489-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1184671489-p01-jn",
+      "corridorId": "jn-r2-road-9b2d9f0404a4ddea",
+      "town": "青阳街道",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1184671492-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1184671492-p01-jn",
+      "corridorId": "jn-r2-road-367e8b3c95690c24",
+      "town": "青阳街道",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1184671493-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1184671493-p01-jn",
+      "corridorId": "jn-r2-road-6dcbe7d7c711e415",
+      "town": "青阳街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1184671494-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1184671494-p01-jn",
+      "corridorId": "jn-r2-road-ec19fbbe6d508d5b",
+      "town": "青阳街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1184671518-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1184671518-p01-jn",
+      "corridorId": "jn-r2-road-8129678fcf3b75e9",
+      "town": "青阳街道",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1184671532-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1184671532-p01-jn",
+      "corridorId": "jn-r2-road-99e61fca49ae9b43",
+      "town": "青阳街道",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1184671536-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1184671536-p01-jn",
+      "corridorId": "jn-r2-road-83a9559219eab149",
+      "town": "青阳街道",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1184679143-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1184679143-p01-jn",
+      "corridorId": "jn-r2-road-8aedace25b928748",
+      "town": "青阳街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1184679145-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1184679145-p01-jn",
+      "corridorId": "jn-r2-road-81600301add66bba",
+      "town": "青阳街道",
+      "reason": "overlaps another mapped footprint",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-1185255130-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-1185255130-p01-jn",
+      "corridorId": "jn-r2-road-56d514768c79d309",
+      "town": "青阳街道",
+      "reason": "overlaps mapped road",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-204232351-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-204232351-p01-jn",
+      "corridorId": "jn-r2-road-70c7941157e130ef",
+      "town": "青阳街道",
+      "reason": "overlaps mapped water",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-754698891-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-754698891-p01-jn",
+      "corridorId": "jn-r2-road-962dc5c082572e10",
+      "town": "青阳街道",
+      "reason": "overlaps mapped park",
+      "basis": "current world engine dry-run 2026-12-24"
+    },
+    {
+      "footprintId": "osm-way-754698892-p01-jn",
+      "buildingId": "jn-r2-building-osm-way-754698892-p01-jn",
+      "corridorId": "jn-r2-road-962dc5c082572e10",
+      "town": "青阳街道",
+      "reason": "overlaps mapped park",
+      "basis": "current world engine dry-run 2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+ "doors": [
+  {
+   "id": "base-lot:1542",
+   "distance": 1.154000008298061,
+   "roof": 7.420000076293945,
+   "floor": -0.015000000596046448
+  },
+  {
+   "id": "base-lot:1543",
+   "distance": 1.153999986598375,
+   "roof": 7.420000076293945,
+   "floor": -0.015000000596046448
+  }
+ ],
+ "layers": [
+  {
+   "id": "demo",
+   "kind": "overpass",
+   "samples": 229
+  },
+  {
+   "id": "demo",
+   "kind": "footbridge",
+   "samples": 229
+  },
+  {
+   "id": "demo",
+   "kind": "underAqueduct",
+   "samples": 229
+  },
+  {
+   "id": "network:rw11-681",
+   "kind": "overpass",
+   "samples": 405
+  },
+  {
+   "id": "network:rw11-611",
+   "kind": "overpass",
+   "samples": 615
+  },
+  {
+   "id": "network:rw11-579",
+   "kind": "overpass",
+   "samples": 390
+  },
+  {
+   "id": "network:rw11-378",
+   "kind": "overpass",
+   "samples": 301
+  },
+  {
+   "id": "network:rw11-666",
+   "kind": "overpass",
+   "samples": 388
+  },
+  {
+   "id": "network:rw11-262",
+   "kind": "overpass",
+   "samples": 350
+  },
+  {
+   "id": "network:rw11-263",
+   "kind": "overpass",
+   "samples": 372
+  },
+  {
+   "id": "network:rw11-662",
+   "kind": "overpass",
+   "samples": 354
+  },
+  {
+   "id": "network:rw12-689",
+   "kind": "footbridge",
+   "samples": 83
+  },
+  {
+   "id": "network:rw12-645",
+   "kind": "footbridge",
+   "samples": 141
+  },
+  {
+   "id": "network:rw12-701",
+   "kind": "footbridge",
+   "samples": 67
+  },
+  {
+   "id": "network:rw12-700",
+   "kind": "footbridge",
+   "samples": 68
+  },
+  {
+   "id": "network:rw12-563",
+   "kind": "footbridge",
+   "samples": 414
+  },
+  {
+   "id": "network:rw12-564",
+   "kind": "footbridge",
+   "samples": 248
+  },
+  {
+   "id": "network:rw12-565",
+   "kind": "footbridge",
+   "samples": 260
+  },
+  {
+   "id": "network:rw12-592",
+   "kind": "footbridge",
+   "samples": 142
+  },
+  {
+   "id": "network:rw12-636",
+   "kind": "footbridge",
+   "samples": 79
+  },
+  {
+   "id": "network:rw12-633",
+   "kind": "footbridge",
+   "samples": 83
+  },
+  {
+   "id": "network:rw12-634",
+   "kind": "footbridge",
+   "samples": 76
+  },
+  {
+   "id": "network:rw12-632",
+   "kind": "overpass",
+   "samples": 467
+  },
+  {
+   "id": "network:rw12-89",
+   "kind": "footbridge",
+   "samples": 67
+  },
+  {
+   "id": "network:rw12-652",
+   "kind": "footbridge",
+   "samples": 81
+  },
+  {
+   "id": "network:rw12-578",
+   "kind": "footbridge",
+   "samples": 67
+  },
+  {
+   "id": "network:rw12-585",
+   "kind": "footbridge",
+   "samples": 69
+  },
+  {
+   "id": "network:rw12-684",
+   "kind": "footbridge",
+   "samples": 152
+  },
+  {
+   "id": "network:rw12-546",
+   "kind": "footbridge",
+   "samples": 140
+  },
+  {
+   "id": "network:rw12-608",
+   "kind": "footbridge",
+   "samples": 285
+  },
+  {
+   "id": "network:rw12-665",
+   "kind": "footbridge",
+   "samples": 273
+  },
+  {
+   "id": "network:rw12-435",
+   "kind": "footbridge",
+   "samples": 69
+  },
+  {
+   "id": "network:rw12-435",
+   "kind": "footbridge",
+   "samples": 78
+  },
+  {
+   "id": "network:rw12-294",
+   "kind": "footbridge",
+   "samples": 68
+  },
+  {
+   "id": "network:rw12-628",
+   "kind": "footbridge",
+   "samples": 71
+  },
+  {
+   "id": "network:rw12-587",
+   "kind": "footbridge",
+   "samples": 68
+  },
+  {
+   "id": "network:rw12-259",
+   "kind": "footbridge",
+   "samples": 208
+  },
+  {
+   "id": "network:rw12-352",
+   "kind": "footbridge",
+   "samples": 326
+  },
+  {
+   "id": "network:rw12-427",
+   "kind": "footbridge",
+   "samples": 90
+  },
+  {
+   "id": "network:rw12-545",
+   "kind": "underAqueduct",
+   "samples": 22
+  },
+  {
+   "id": "network:rw12-649",
+   "kind": "footbridge",
+   "samples": 67
+  },
+  {
+   "id": "network:rw13-3ee2d4110fca434e",
+   "kind": "footbridge",
+   "samples": 51
+  }
+ ],
+ "routes": [
+  {
+   "id": "demo",
+   "positions": 3,
+   "docks": 2,
+   "trips": [
+    {
+     "reverse": false,
+     "counts": {
+      "boarding": 66,
+      "sailing": 187,
+      "arrived": 1,
+      "leaving": 67,
+      "landed": 1
+     }
+    },
+    {
+     "reverse": true,
+     "counts": {
+      "boarding": 67,
+      "sailing": 187,
+      "arrived": 1,
+      "leaving": 66,
+      "landed": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "shijing",
+   "positions": 14,
+   "docks": 2,
+   "trips": [
+    {
+     "reverse": false,
+     "counts": {
+      "boarding": 54,
+      "sailing": 187,
+      "arrived": 1,
+      "leaving": 54,
+      "landed": 1
+     }
+    },
+    {
+     "reverse": true,
+     "counts": {
+      "boarding": 54,
+      "sailing": 187,
+      "arrived": 1,
+      "leaving": 54,
+      "landed": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "nanpu",
+   "positions": 20,
+   "docks": 2,
+   "trips": [
+    {
+     "reverse": false,
+     "counts": {
+      "boarding": 54,
+      "sailing": 187,
+      "arrived": 1,
+      "leaving": 54,
+      "landed": 1
+     }
+    },
+    {
+     "reverse": true,
+     "counts": {
+      "boarding": 54,
+      "sailing": 187,
+      "arrived": 1,
+      "leaving": 54,
+      "landed": 1
+     }
+    }
+   ]
+  }
+ ],
+ "fixtures": {
+  "layers": 3,
+  "routes": 1
+ },
+ "actual": {
+  "layers": 39,
+  "routes": 2
+ }
+}

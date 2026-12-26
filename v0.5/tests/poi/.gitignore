@@ -1,0 +1,5 @@
+.vite/
+.vite-doors/
+*.log
+progress.json
+sourceLots.json

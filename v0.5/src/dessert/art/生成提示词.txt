@@ -1,0 +1,50 @@
+天后路四果汤 · 美术素材记录
+
+四份游戏素材由内置 imagegen 根据确认版设计和实物料台生成，原图以 WebP 封装。标签、操作、火候、人物、成品碗和结算都在游戏内绘制。
+
+1. ingredients.webp
+配料盘。参考确认版选料台及用户提供的实物料台照片。
+
+Create a PRODUCTION GAME TEXTURE ATLAS for the new counter based on the style of reference ONE and the ingredients of reference TWO. Deliver ONLY a landscape 3:2 atlas image edge-to-edge of exactly 24 equal filled rectangular stainless buffet food bins aligned on a strict SIX COLUMNS by FOUR ROWS grid with straight vertical and horizontal dividers. Use a STRAIGHT PERPENDICULAR overhead orthographic camera. Each cell fills one entire identical 1/6 width 1/4 height rectangle. All are on the same plane, very narrow metal rolled rims and neat rounded interior corners. No free space, no table. No text or labels anywhere, no overlay, no check marks, no hands, no dishes or background. This will be sliced into 24 sprites in game, so absolutely even regular cells and no perspective or margins. Light comes from upper left like reference one. Follow the tactile, colorful glossy simple food rendering of reference one, very appealing, no harsh shadows. The second image is photographed rotated: follow the following precise new content grid IN LANDSCAPE. Every vertical column has four PANS. Each pan contains a generous pile of distinctly colored food to the brim. 
+TOP ROW six pans left to right:
+1 many small translucent champagne-gold water chestnut popping boba pearls;
+2 cubed ripe pale orange cantaloupe;
+3 dense tiny very small pale translucent wet sago pearls in clear syrup;
+4 small white opaque round glutinous rice dumplings;
+5 a dense nest of LONG, THIN, CLEAR TRANSLUCENT agar jelly noodle STRANDS, think very clear thin slippery vermicelli ribbons in loose flowing loops; absolutely NO cubes in THIS well;
+6 golden yellow thick soft glossy custard pudding cut into irregular chunks.
+ROW TWO:
+1 plump wrinkled green-gold raisins; 2 diced fresh bright red watermelon pieces few tiny black seeds; 3 mix of lilac, white and pink perfectly round glossy boba; 4 glossy dark brown tapioca pearls; 5 milky translucent white nata de coco jelly square cubes; 6 big angular SHINY BLACK grass jelly cubes.
+ROW THREE:
+1 fresh sunny yellow pineapple small wedges with recognizable pineapple texture; 2 ripe papaya orange diced chunks; 3 a mixture of purple, orange and white taro rounded little cylindrical nuggets; 4 larger warm ivory slightly speckled irregular starch balls with peanuts; 5 cooked cream-colored Job's tears barley; 6 small pale tan wheat berry grains.
+BOTTOM ROW:
+1 beautiful rich golden mango cubes, 2 vivid magenta pink diced dragon fruit studded with black specks, 3 colorful translucent red yellow green and white nata de coco jelly CUBES, 4 scoop marks on creamy pastel lavender mashed taro, 5 cooked green mung beans; 6 dark red sweet azuki beans.
+Inspect composition mentally: exactly 6 x 4 without any extra slivers, lids, garnish or words. ONLY the regular 24-bin overhead sheet, filling the frame.
+
+2. street.webp
+街景底图。参考确认版选料台。
+
+Adapt this specific screenshot background into a clean empty street view used as an actual landscape web game backplate. Deliver ONLY the sunny Quanzhou streetscape visible outside the shop as seen by a vendor through the open wide shopfront, preserving the same original low-poly WebGL environment, textures and architecture. Exactly straight-on view across the street, original 16:9 landscape. Remove absolutely ALL overlays, HUD, text panels, buttons, the large red and white jacket foreground girl and ALL food, glass and ALL counters, walls or other foreground objects. Reveal the street and paving stones all the way down to the bottom. Keep the big picturesque dappled shade tree on the LEFT side, planters, red brick and white plaster Minnan storefronts with wooden shutters and colorful goods, Chinese shop signs written cleanly “小城故事” “手作花灯” “闽南茶庄” “泉州书局”, mint scooter parked at 33% from left, one or two little low-poly pedestrians at distance, blue sky and leaves and summer sun. Keep the reference's direct frontal composition: the doorways of the opposite shops face the camera. Storefront signs lie approximately 40% down from top. Broad foreground sunlit sidewalk and road, tree shadows, enough clean paving in the foreground. No UI or restaurant objects, no new scenery in front. Bright clear summer daylight game render exactly like reference. This is a background layer only.
+
+3. snacks.webp
+炸物。参考确认版炸物调饮台。
+
+Extract and redesign the ten fried Minnan delicacies in the top left of the reference into a PRODUCTION READY game sprite sheet, ten separate finished food portions arranged on a strict equally spaced regular FIVE COLUMNS BY TWO ROWS landscape 5:2 grid. Each of the ten cutouts is separate and fully surrounded by transparent space. TRANSPARENT BACKGROUND. No plates or containers, no pans, no printed labels, no writing, no UI, no herbs, no paper or sauce. Only the ten food sprites, isolated, lit at upper left and viewed from a slight raised top front 3/4 view. Crisp golden textures with subtle glossy glints as in the approved in-game artwork: appetizing simplified 3D game food rendering. Warm lighting. Every food portion fits comfortably INSIDE its own cell with about 10 percent internal padding, same scale. Exactly center within each grid cell leaving a small margin on every side. No overlaps, one food portion per square. 
+Top row, left to right, centers at 10%,30%,50%,70%,90% width: 1 ONE single bamboo skewer with several crispy golden irregular fried vinegar pork chunks threaded on it, diagonal, full visible stick; 2 small stack of pale rectangular radish cake rectangles with tan fried spots; 3 one nest of crispy shredded sweet potato and carrot strips in tangled golden stringy fritter; 4 two brown cylindrical five-spice pork rolls with wrinkled tofu skin, one sliced to show filling; 5 a cluster of three DARK green seaweed and pork fried balls.
+Bottom row, same horizontal centers: 1 two round lilac purple taro cakes with fried golden edges; 2 two spherical crispy sesame seed fritter balls; 3 two slender golden spring rolls with distinct folded ends; 4 one thick flat round golden bumpy oyster and scallion pancake with pieces of visible green onions; 5 sliced pale tan chicken rolls diagonally cut showing a cross section with orange carrot and tiny pink filling. Count FIVE equal isolated items per horizontal row, TWO rows. Empty transparent background, no table shadow, no additional elements.
+
+4. equipment.webp
+设备。参考确认版炸物调饮台。
+
+Extract the individual equipment of this approved cooking counter as a game sprite atlas for use on transparent CSS layers. Render a 2:1 transparent background PNG. EXACT grid of four columns and two rows, eight isolated objects. ABSOLUTELY ZERO TEXT, NO LOGOS, NO HUD, NO PRINTED LABELS OR TAGS, no people, no scenery, no floor, no bowl. Each object has transparent space around it inside its own square cell and is entirely visible. No extra drop shadows on ground. Use 3D surfaces of the attached game reference with beautifully detailed cool metallic specular highlights. Camera from front looking slightly down. Each object fills its own equally sized cell and is centered in it. Columns centered at 12.5%, 37.5%, 62.5%, 87.5% of canvas width, row centers at 25% and 75% height. Objects:
+TOP ROW OF FOUR, left to right:
+1 A SINGLE tall cylindrical SILVER stainless insulated DRINK URN with stainless lid, small black lid knob, prominent black downward spigot on front 2/3 down body with handle, faithful to the reference but no label.
+2 A SINGLE translucent glass or plastic bottle full of warm amber honey with white dispenser press pump head on top, matching reference but nothing written on it.
+3 Chrome stand-alone curved upside-down J cold water faucet, nozzle hangs to left, round upright tall foot on right, no water running. Shiny stainless tap.
+4 A small rectangular stainless industrial ice well, filled to brim with translucent ice cubes and one blue handle metal scoop like the reference, show top, visible inside.
+BOTTOM ROW OF FOUR:
+1 a single glass seasoning jar filled with ivory salt with a silver perforated shaker top.
+2 a single identical spice shaker filled with orange light chili powder with silver perforated shaker top and fine red accent line.
+3 a single identical spice shaker filled with deep dark red hot chili powder with silver perforated top.
+4 Complete stainless tabletop rectangular oil deep fryer filled with very hot golden brown bubbling oil in a stainless steel wire fryer basket. Show the surface of oil from above looking down into hot oil. Black basket handle extending forward. NO FOOD, no skewer inside.
+EVERY SEPARATE SPRITE MUST FIT IN ITS OWN CELL, exactly 4 columns x 2 rows. One hero item per cell on transparent alpha, no cutting off edges, no partial objects, no stripes or divisions. No words anywhere, NO LETTERING.

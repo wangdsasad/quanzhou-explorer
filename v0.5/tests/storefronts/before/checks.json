@@ -1,0 +1,528 @@
+{
+  "testedPathPoints": 1526,
+  "testedWallPoints": 86,
+  "skippedOverlays": [],
+  "blocked": [
+    {
+      "code": "N11",
+      "x": -100.35298594769822,
+      "z": -22.782833411369054,
+      "floor": 0,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -100.11653144475953,
+      "z": -22.74709680850655,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -99.88007694182085,
+      "z": -22.71136020564405,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -99.64362243888216,
+      "z": -22.675623602781545,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -99.40716793594348,
+      "z": -22.639886999919042,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -99.17071343300479,
+      "z": -22.604150397056536,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -98.93425893006611,
+      "z": -22.568413794194033,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -98.69780442712742,
+      "z": -22.53267719133153,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -98.46134992418874,
+      "z": -22.496940588469027,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -98.22489542125005,
+      "z": -22.461203985606524,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -97.98844091831137,
+      "z": -22.425467382744017,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -97.75198641537268,
+      "z": -22.389730779881514,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -97.515531912434,
+      "z": -22.35399417701901,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -97.27907740949532,
+      "z": -22.318257574156508,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -97.04262290655664,
+      "z": -22.282520971294005,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -96.80616840361796,
+      "z": -22.2467843684315,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -96.56971390067928,
+      "z": -22.211047765568996,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -96.33325939774059,
+      "z": -22.175311162706492,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -96.0968048948019,
+      "z": -22.13957455984399,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -95.86035039186322,
+      "z": -22.103837956981486,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -95.62389588892454,
+      "z": -22.06810135411898,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -95.38744138598585,
+      "z": -22.032364751256477,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -95.15098688304717,
+      "z": -21.996628148393974,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -94.91453238010848,
+      "z": -21.96089154553147,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -94.6780778771698,
+      "z": -21.925154942668968,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -94.44162337423111,
+      "z": -21.88941833980646,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -94.20516887129243,
+      "z": -21.853681736943958,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -93.96871436835374,
+      "z": -21.817945134081455,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -93.73225986541507,
+      "z": -21.782208531218952,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -93.49580536247639,
+      "z": -21.74647192835645,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -93.2593508595377,
+      "z": -21.710735325493946,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -93.02289635659902,
+      "z": -21.67499872263144,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -92.78644185366034,
+      "z": -21.639262119768937,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -92.54998735072165,
+      "z": -21.603525516906434,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -92.31353284778297,
+      "z": -21.56778891404393,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -92.07707834484428,
+      "z": -21.532052311181424,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -91.8406238419056,
+      "z": -21.49631570831892,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -91.60416933896691,
+      "z": -21.460579105456418,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -91.36771483602823,
+      "z": -21.424842502593915,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -91.13126033308954,
+      "z": -21.389105899731412,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -90.89480583015086,
+      "z": -21.353369296868905,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -90.65835132721217,
+      "z": -21.317632694006402,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -90.42189682427349,
+      "z": -21.2818960911439,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -90.1854423213348,
+      "z": -21.246159488281396,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -89.94898781839612,
+      "z": -21.210422885418893,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -89.71253331545745,
+      "z": -21.174686282556387,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "N11",
+      "x": -89.47607881251876,
+      "z": -21.138949679693884,
+      "floor": null,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "E01",
+      "x": 19.792471958964306,
+      "z": -20.555908500346042,
+      "floor": 0,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "E01",
+      "x": 19.73390543442371,
+      "z": -20.324922050405142,
+      "floor": 0,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "E02",
+      "x": 20.17860965700583,
+      "z": -17.99638646455255,
+      "floor": 0,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "E05",
+      "x": 3.898097302648722,
+      "z": 32.96303968151256,
+      "floor": 0,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    },
+    {
+      "code": "E06",
+      "x": 2.51624837402725,
+      "z": 34.64549283925753,
+      "floor": 0,
+      "wall": true,
+      "clearanceWall": true,
+      "walkable": false,
+      "inBounds": true
+    }
+  ],
+  "missing": []
+}

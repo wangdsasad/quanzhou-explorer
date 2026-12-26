@@ -1,0 +1,19 @@
+{
+  "videos": [
+    {"id":"g17-west2019","platform":"央视网","title":"《记住乡愁》第五季 第五十八集 泉州西街——海丝起点 闽南古韵","publisher":"CCTV-4","date":"2019-03-28","url":"https://tv.cctv.com/2019/03/28/VIDEBkBNq9MFrZ1MDEHrWlL7190328.shtml","access":"央视公开正片，节目时间轴静音暂停复核"}
+  ],
+  "frames": [
+    {"id":"g17-west171","videoId":"g17-west2019","time":"00:02:51","kind":"frame","width":480,"height":270,"note":"右侧白色方塔与钟面，西向街轴尽头可见开元寺双塔。","proof":"tests/footage/17/west171.jpg"},
+    {"id":"g17-west172","videoId":"g17-west2019","time":"00:02:52","kind":"frame","width":480,"height":270,"note":"同一方塔双面近景，深色圈边与刻度、上方浅色叠檐和狭窗清晰可见。","proof":"tests/footage/17/west172.jpg"}
+  ],
+  "streets": [
+    {"attachmentOnly":true,"streetId":"lc-r2-osm-road-lc-2c0352f6f0647b4d","frameIds":["g17-west171","g17-west172"],"anchors":["西街东口的白色方形钟楼","沿西街朝西望见开元寺双塔"],"note":"定位西街东口的钟楼与双塔视轴，路面被屋顶遮住，本组只计专模，不计实见路面。"}
+  ],
+  "buildings": [
+    {"name":"泉州钟楼","buildingId":"old:0","streetId":"lc-r2-osm-road-lc-2c0352f6f0647b4d","frameIds":["g17-west171","g17-west172"],"anchors":["双面罗马刻度钟盘及上部方亭风向标","西街与中山路交点，西向视野可见开元寺两座石塔"],"note":"泉州钟楼既有专模，更新钟面细圈、浅色檐口和外墙分色，保留原钟面指针和尺度。","params":{
+      "wall":{"value":"#f2efed","method":"estimate","frameIds":["g17-west171","g17-west172"],"note":"据直射光下钟面外侧大块墙体估计为偏暖灰白。"},
+      "trim":{"value":"#343233","method":"estimate","frameIds":["g17-west172"],"note":"双面钟圈及上方窗框均接近炭黑，按边缘中间亮度估计。"},
+      "eave":{"value":"band","method":"visible","frameIds":["g17-west172"],"note":"钟面正上方可见水平凸出檐带，下方有连续窄阴影。"}
+    }}
+  ]
+}

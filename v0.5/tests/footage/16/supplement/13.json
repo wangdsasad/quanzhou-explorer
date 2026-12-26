@@ -1,0 +1,162 @@
+{
+  "groups": [
+    {
+      "group": 13,
+      "status": "submitted",
+      "sha": "80175559c4198d721b6fb6467310c767e906d9a27a09d57524fe57e43440423b",
+      "changes": [
+        {
+          "kind": "videos",
+          "id": "g13-villages",
+          "action": "new"
+        },
+        {
+          "kind": "videos",
+          "id": "g13-resort",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g13-lantern-31",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g13-shop-107",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g13-culture-142",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g13-villages-77",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g13-lantern-18",
+          "action": "new"
+        },
+        {
+          "kind": "frames",
+          "id": "g13-resort-102",
+          "action": "new"
+        },
+        {
+          "kind": "streets",
+          "id": "jn-r2-road-d1c3a560306ae42a",
+          "action": "additional evidence",
+          "frameIds": [
+            "g13-lantern-31",
+            "g13-shop-107",
+            "g13-culture-142",
+            "g13-villages-77",
+            "g13-lantern-18",
+            "g13-resort-102"
+          ]
+        },
+        {
+          "kind": "buildings",
+          "id": "jn-r2-building-osm-way-1217925587-p01-jn",
+          "action": "new",
+          "name": "梧林 · 枪楼北侧红砖厝门墙",
+          "street": "jn-r2-road-d1c3a560306ae42a",
+          "parameters": [
+            "material",
+            "wall",
+            "roofType",
+            "ground",
+            "eave"
+          ],
+          "frameIds": [
+            "g13-lantern-31",
+            "g13-shop-107",
+            "g13-culture-142"
+          ]
+        },
+        {
+          "kind": "buildings",
+          "id": "jn-r2-building-osm-way-1355105535-p01-jn",
+          "action": "new",
+          "name": "梧林 · 戏台以南临塘院落草地侧",
+          "street": "jn-r2-road-d1c3a560306ae42a",
+          "parameters": [
+            "roofType",
+            "eave",
+            "wall",
+            "bays"
+          ],
+          "frameIds": [
+            "g13-villages-77",
+            "g13-lantern-18",
+            "g13-resort-102"
+          ]
+        }
+      ]
+    }
+  ],
+  "before": {
+    "sources": 65,
+    "frames": 514,
+    "linked": 509,
+    "associated": 152,
+    "road": 142,
+    "attachment": 10,
+    "objects": 60,
+    "models": 27,
+    "parameters": {
+      "visible": 117,
+      "estimate": 112,
+      "scaled": 0
+    },
+    "counts": [
+      152,
+      60,
+      229,
+      15
+    ]
+  },
+  "after": {
+    "sources": 67,
+    "frames": 520,
+    "linked": 515,
+    "associated": 152,
+    "road": 142,
+    "attachment": 10,
+    "objects": 62,
+    "models": 29,
+    "parameters": {
+      "visible": 124,
+      "estimate": 114,
+      "scaled": 0
+    },
+    "counts": [
+      152,
+      62,
+      238,
+      15
+    ]
+  },
+  "duplicateTimes": [],
+  "original": {
+    "11.json": "9815e1ecf0efed41a673ab68f71e2c1bbc4db51048547adcbb3faf1c014d0708",
+    "12.json": "bde4ead058587817cef9af389f652870759968ad2f9521a4afce08f1eed70525",
+    "13.json": "17ceb2326e0e71d3db990543219d60658158f6ae9651a0315f79b26e56f866f1",
+    "14.json": "d4e02338adc96c1150f7b9dc26baac8dd4d1f0399aaeace8f54b59ba841ac264",
+    "15.json": "c796450b3619f047312e3fffead47f9e7f13766597f74dc67738f39505ecbea6",
+    "16.json": "189f7dfdc4c09ace67670d5a93d3a3d1aa26eb43ee5e511be1f73a58e816a86b",
+    "17.json": "92e8631e79fbf42fc21bfed8ff26e81b70c737426bd53414b712f068e56e869b"
+  },
+  "proposed": {
+    "11.json": "9815e1ecf0efed41a673ab68f71e2c1bbc4db51048547adcbb3faf1c014d0708",
+    "12.json": "bde4ead058587817cef9af389f652870759968ad2f9521a4afce08f1eed70525",
+    "13.json": "ae48781769cd66617b657ce1175fcbed155ef55fde6ee189dc1c0bdfe83cac08",
+    "14.json": "d4e02338adc96c1150f7b9dc26baac8dd4d1f0399aaeace8f54b59ba841ac264",
+    "15.json": "c796450b3619f047312e3fffead47f9e7f13766597f74dc67738f39505ecbea6",
+    "16.json": "189f7dfdc4c09ace67670d5a93d3a3d1aa26eb43ee5e511be1f73a58e816a86b",
+    "17.json": "92e8631e79fbf42fc21bfed8ff26e81b70c737426bd53414b712f068e56e869b"
+  }
+}

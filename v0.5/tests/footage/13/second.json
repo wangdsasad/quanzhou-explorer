@@ -1,0 +1,30 @@
+[
+  {
+    "id": "jn-r2-building-osm-way-1217925587-p01-jn",
+    "street": "jn-r2-road-d1c3a560306ae42a",
+    "verdict": "可提取",
+    "reason": "实机 (522.27, 17522.36)。位于枪楼西北。航拍横移中，广场北沿的双进低厝止于带廊二层楼。两次游览从塔身与柱廊两端核对同一门洞、分级脊、小窗和白色翘檐，取朝向广场的长边 1。",
+    "source": "https://www.jinjiang.gov.cn/xxgk/jjyw/202402/t20240222_3007076.htm 00:31 tests/footage/13/frames/lantern-31.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202301/t20230127_2840715.htm 01:47 tests/footage/13/frames/shop-107.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202302/t20230215_2847333.htm 02:22 tests/footage/13/frames/culture-142.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202302/t20230215_2847333.htm 02:23 tests/footage/13/frames/culture-143.jpg"
+  },
+  {
+    "id": "jn-r2-building-osm-way-1217925588-p01-jn",
+    "street": "jn-r2-road-d1c3a560306ae42a",
+    "verdict": "可提取",
+    "reason": "实机 (538.26, 17558.47)。枪楼东南，方格广场南侧。转角山墙灯笼架、浅色天井盖、临巷长墙入口和前景独立五窗墙在连续横移中可分开。由实机长边走向取边 1。",
+    "source": "https://www.jinjiang.gov.cn/xxgk/jjyw/202302/t20230215_2847333.htm 02:23 tests/footage/13/frames/culture-143.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202302/t20230215_2847333.htm 02:20 tests/footage/13/frames/culture-140.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202301/t20230127_2840715.htm 01:47 tests/footage/13/frames/shop-107.jpg"
+  },
+  {
+    "id": "jn-r2-building-osm-way-1217925580-p01-jn",
+    "street": "jn-r2-road-d1c3a560306ae42a",
+    "verdict": "缺证",
+    "reason": "实机 (566.61, 17511.15)。实机小方楼约 6.6 × 7.8 米，位于戏台西北约 33 米、步道折点以西。塘向航拍投影落在橙灰方楼后方与沿街店排交叠带。戏剧周 01:26–01:29 的前楼、树冠遮住巷口转折，元宵 00:20–00:22 仅视得店铺局部平顶、斜瓦段及其后另一重屋脊。无法把小方楼四角与其中某个屋顶、地面入口连成一体，不借用连排店面或前楼的参数。",
+    "source": "https://www.jinjiang.gov.cn/xxgk/jjyw/202402/t20240222_3007076.htm 00:18 tests/footage/13/frames/lantern-18.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202411/t20241123_3108811.htm 01:26 tests/footage/13/frames/opera-86.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202411/t20241123_3108811.htm 01:28 tests/footage/13/frames/opera-88.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202411/t20241123_3108811.htm 01:29 tests/footage/13/frames/opera-89.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202402/t20240222_3007076.htm 00:20 tests/footage/13/frames/lantern-20.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202402/t20240222_3007076.htm 00:22 tests/footage/13/frames/lantern-22.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202510/t20251014_3218207.htm 00:24 tests/footage/13/frames/villages-24.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202306/t20230602_2888280.htm 01:40 tests/footage/13/frames/wulin-100.jpg"
+  },
+  {
+    "id": "jn-r2-building-osm-way-1355105535-p01-jn",
+    "street": "jn-r2-road-d1c3a560306ae42a",
+    "verdict": "可提取",
+    "reason": "实机 (601.95, 17567.88)。在戏台以南约 41 米，草地北沿双院的东北端。近塘正视、平移、远眺三机位均可区分短浅栏、局部小阁和侧道，排除左邻独立墙门。边 1 朝东南临草地。",
+    "source": "https://www.jinjiang.gov.cn/xxgk/jjyw/202510/t20251014_3218207.htm 01:17 tests/footage/13/frames/villages-77.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202402/t20240222_3007076.htm 00:18 tests/footage/13/frames/lantern-18.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202308/t20230826_2925869.htm 01:42 tests/footage/13/frames/resort-102.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202510/t20251014_3218207.htm 01:14 tests/footage/13/frames/villages-74.jpg"
+  }
+]

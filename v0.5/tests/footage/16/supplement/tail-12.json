@@ -1,0 +1,107 @@
+{
+  "groups": [
+    {
+      "group": 12,
+      "status": "submitted",
+      "sha": "251547be0242642acb6e3a19c27e720f35efa4985ee792466179168999e8e4e8",
+      "changes": [
+        {
+          "kind": "videos",
+          "id": "g12b-wc",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-wc-132",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-wc-133",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-ecross-913",
+          "action": "existing"
+        },
+        {
+          "kind": "frames",
+          "id": "g12b-ecross-916",
+          "action": "existing"
+        },
+        {
+          "kind": "streets",
+          "id": "lc-r2-osm-road-lc-e8867adc66f6334d",
+          "action": "existing"
+        },
+        {
+          "kind": "buildings",
+          "id": "lc-bld-osm-way-1509435150-p01-lc",
+          "action": "existing"
+        }
+      ]
+    }
+  ],
+  "before": {
+    "sources": 68,
+    "frames": 524,
+    "linked": 519,
+    "associated": 152,
+    "road": 142,
+    "attachment": 10,
+    "objects": 63,
+    "models": 30,
+    "parameters": {
+      "visible": 125,
+      "estimate": 116,
+      "scaled": 0
+    },
+    "counts": [
+      152,
+      63,
+      241,
+      15
+    ]
+  },
+  "after": {
+    "sources": 68,
+    "frames": 524,
+    "linked": 519,
+    "associated": 152,
+    "road": 142,
+    "attachment": 10,
+    "objects": 63,
+    "models": 30,
+    "parameters": {
+      "visible": 125,
+      "estimate": 116,
+      "scaled": 0
+    },
+    "counts": [
+      152,
+      63,
+      241,
+      15
+    ]
+  },
+  "duplicateTimes": [],
+  "original": {
+    "11.json": "9815e1ecf0efed41a673ab68f71e2c1bbc4db51048547adcbb3faf1c014d0708",
+    "12.json": "7be7d75405bf75f0f497e7ae74fc10693ee74b252d36231a3edf7c2984e90e4f",
+    "13.json": "ae48781769cd66617b657ce1175fcbed155ef55fde6ee189dc1c0bdfe83cac08",
+    "14.json": "d4e02338adc96c1150f7b9dc26baac8dd4d1f0399aaeace8f54b59ba841ac264",
+    "15.json": "c796450b3619f047312e3fffead47f9e7f13766597f74dc67738f39505ecbea6",
+    "16.json": "189f7dfdc4c09ace67670d5a93d3a3d1aa26eb43ee5e511be1f73a58e816a86b",
+    "17.json": "92e8631e79fbf42fc21bfed8ff26e81b70c737426bd53414b712f068e56e869b"
+  },
+  "proposed": {
+    "11.json": "9815e1ecf0efed41a673ab68f71e2c1bbc4db51048547adcbb3faf1c014d0708",
+    "12.json": "7be7d75405bf75f0f497e7ae74fc10693ee74b252d36231a3edf7c2984e90e4f",
+    "13.json": "ae48781769cd66617b657ce1175fcbed155ef55fde6ee189dc1c0bdfe83cac08",
+    "14.json": "d4e02338adc96c1150f7b9dc26baac8dd4d1f0399aaeace8f54b59ba841ac264",
+    "15.json": "c796450b3619f047312e3fffead47f9e7f13766597f74dc67738f39505ecbea6",
+    "16.json": "189f7dfdc4c09ace67670d5a93d3a3d1aa26eb43ee5e511be1f73a58e816a86b",
+    "17.json": "92e8631e79fbf42fc21bfed8ff26e81b70c737426bd53414b712f068e56e869b"
+  }
+}

@@ -1,0 +1,3338 @@
+{
+ "summary": {
+  "source": "sceneGeometry.json",
+  "ready": true,
+  "buildingParts": 56669,
+  "buildingIds": 56591,
+  "roadParts": 26299,
+  "roadIds": 25458,
+  "linkCount": 37087,
+  "detourCount": 7,
+  "invalidBuildings": 0,
+  "invalidRoads": 0,
+  "invalidLinks": 0,
+  "duplicateLinks": [],
+  "unmatchedLinks": [],
+  "reviewedBuildings": 556,
+  "reviewedStreets": 90,
+  "inferredSpans": 49,
+  "crossingStreets": 66,
+  "inferredSpans5": 17,
+  "crossingStreets5": 34,
+  "legacySpans": 32,
+  "legacyCrossingStreets": 32,
+  "unmatchedCrossingStreets": [],
+  "missingGeometry": [],
+  "missingLinks": [],
+  "rework": 262,
+  "missingRework": [],
+  "ferries": 2,
+  "layers": 39,
+  "towns": 100,
+  "stages": [
+   28,
+   8,
+   19,
+   45
+  ],
+  "pois": 135,
+  "streets": 16012,
+  "menu": 16147,
+  "missingStreets": []
+ },
+ "installed": true,
+ "rayFailures": [],
+ "parts": 51261,
+ "streetGaps": [],
+ "pathFailures": [],
+ "meters": 184978.40019746425,
+ "landings": 37425,
+ "tiles": 2632,
+ "triangles": 485507,
+ "checkedStreets": 16012,
+ "reverseLinks": 338,
+ "rework": {
+  "passages": [
+   {
+    "id": "network:rw11-681",
+    "kind": "overpass",
+    "start": 121.8,
+    "end": 202.6,
+    "map": true,
+    "miss": 0,
+    "samples": 405,
+    "ok": true
+   },
+   {
+    "id": "network:rw11-611",
+    "kind": "overpass",
+    "start": 1.2,
+    "end": 124.1,
+    "map": true,
+    "miss": 0,
+    "samples": 615,
+    "ok": true
+   },
+   {
+    "id": "network:rw11-579",
+    "kind": "overpass",
+    "start": 3.2,
+    "end": 81,
+    "map": true,
+    "miss": 0,
+    "samples": 390,
+    "ok": true
+   },
+   {
+    "id": "network:rw11-378",
+    "kind": "overpass",
+    "start": 1,
+    "end": 61,
+    "map": true,
+    "miss": 0,
+    "samples": 301,
+    "ok": true
+   },
+   {
+    "id": "network:rw11-666",
+    "kind": "overpass",
+    "start": 3.2,
+    "end": 80.4,
+    "map": true,
+    "miss": 0,
+    "samples": 388,
+    "ok": true
+   },
+   {
+    "id": "network:rw11-262",
+    "kind": "overpass",
+    "start": 102.2,
+    "end": 172.1,
+    "map": true,
+    "miss": 0,
+    "samples": 350,
+    "ok": true
+   },
+   {
+    "id": "network:rw11-263",
+    "kind": "overpass",
+    "start": 330,
+    "end": 404,
+    "map": true,
+    "miss": 0,
+    "samples": 372,
+    "ok": true
+   },
+   {
+    "id": "network:rw11-662",
+    "kind": "overpass",
+    "start": 1,
+    "end": 71.3,
+    "map": true,
+    "miss": 0,
+    "samples": 354,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-689",
+    "kind": "footbridge",
+    "start": 845.9842047156668,
+    "end": 862.1876564730363,
+    "map": true,
+    "miss": 0,
+    "samples": 83,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-645",
+    "kind": "footbridge",
+    "start": 0.2999990394693839,
+    "end": 27.97270340906946,
+    "map": true,
+    "miss": 0,
+    "samples": 141,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-701",
+    "kind": "footbridge",
+    "start": 0.29999279803553325,
+    "end": 13.480851494255667,
+    "map": true,
+    "miss": 0,
+    "samples": 67,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-700",
+    "kind": "footbridge",
+    "start": 529.1008653529354,
+    "end": 542.437560765911,
+    "map": true,
+    "miss": 0,
+    "samples": 68,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-563",
+    "kind": "footbridge",
+    "start": 0,
+    "end": 82.46670909659133,
+    "map": true,
+    "miss": 0,
+    "samples": 414,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-564",
+    "kind": "footbridge",
+    "start": 0,
+    "end": 49.14670706285486,
+    "map": true,
+    "miss": 0,
+    "samples": 248,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-565",
+    "kind": "footbridge",
+    "start": 0.29957377706140864,
+    "end": 52.03642511695461,
+    "map": true,
+    "miss": 0,
+    "samples": 260,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-592",
+    "kind": "footbridge",
+    "start": 0.2990540292321162,
+    "end": 28.406747019343225,
+    "map": true,
+    "miss": 0,
+    "samples": 142,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-636",
+    "kind": "footbridge",
+    "start": 0.27922036635724634,
+    "end": 15.318995937320498,
+    "map": true,
+    "miss": 0,
+    "samples": 79,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-633",
+    "kind": "footbridge",
+    "start": 238.9526581985619,
+    "end": 255.24213800277712,
+    "map": true,
+    "miss": 0,
+    "samples": 83,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-634",
+    "kind": "footbridge",
+    "start": 0.2808730940422741,
+    "end": 15.172779594646467,
+    "map": true,
+    "miss": 0,
+    "samples": 76,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-632",
+    "kind": "overpass",
+    "start": 13.263259414274955,
+    "end": 106.19222930424363,
+    "map": true,
+    "miss": 0,
+    "samples": 467,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-89",
+    "kind": "footbridge",
+    "start": 1.3105825232858699,
+    "end": 14.49252436812997,
+    "map": true,
+    "miss": 0,
+    "samples": 67,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-652",
+    "kind": "footbridge",
+    "start": 0.2635765642372725,
+    "end": 16.258050510125916,
+    "map": true,
+    "miss": 0,
+    "samples": 81,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-578",
+    "kind": "footbridge",
+    "start": 65.54793359470008,
+    "end": 78.73554815544163,
+    "map": true,
+    "miss": 0,
+    "samples": 67,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-585",
+    "kind": "footbridge",
+    "start": 0.29474029576310645,
+    "end": 13.688561215740886,
+    "map": true,
+    "miss": 0,
+    "samples": 69,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-684",
+    "kind": "footbridge",
+    "start": 0.2948623644673365,
+    "end": 30.296729700665516,
+    "map": true,
+    "miss": 0,
+    "samples": 152,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-546",
+    "kind": "footbridge",
+    "start": 0.29973686378563436,
+    "end": 28.09876079594108,
+    "map": true,
+    "miss": 0,
+    "samples": 140,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-608",
+    "kind": "footbridge",
+    "start": 0.299140806998758,
+    "end": 56.91708312947705,
+    "map": true,
+    "miss": 0,
+    "samples": 285,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-665",
+    "kind": "footbridge",
+    "start": 0.29956012540578403,
+    "end": 54.65711384538301,
+    "map": true,
+    "miss": 0,
+    "samples": 273,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-435",
+    "kind": "footbridge",
+    "start": 53.53014634200319,
+    "end": 67.10301447025611,
+    "map": true,
+    "miss": 0,
+    "samples": 69,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-435",
+    "kind": "footbridge",
+    "start": 399.2341931301052,
+    "end": 414.606813374718,
+    "map": true,
+    "miss": 0,
+    "samples": 78,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-294",
+    "kind": "footbridge",
+    "start": 26.284097690491976,
+    "end": 39.507993913534804,
+    "map": true,
+    "miss": 0,
+    "samples": 68,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-628",
+    "kind": "footbridge",
+    "start": 0.29858356632047034,
+    "end": 13.990490060723683,
+    "map": true,
+    "miss": 0,
+    "samples": 71,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-587",
+    "kind": "footbridge",
+    "start": 0.29947107074198254,
+    "end": 13.52655394740098,
+    "map": true,
+    "miss": 0,
+    "samples": 68,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-259",
+    "kind": "footbridge",
+    "start": 1.3100266786056327,
+    "end": 42.65767717575182,
+    "map": true,
+    "miss": 0,
+    "samples": 208,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-352",
+    "kind": "footbridge",
+    "start": 1.3101512962050839,
+    "end": 66.16795382315915,
+    "map": true,
+    "miss": 0,
+    "samples": 326,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-427",
+    "kind": "footbridge",
+    "start": 1.318080184541044,
+    "end": 19.06267095692537,
+    "map": true,
+    "miss": 0,
+    "samples": 90,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-545",
+    "kind": "underAqueduct",
+    "start": 0,
+    "end": 4.282115999996842,
+    "map": true,
+    "miss": 0,
+    "samples": 22,
+    "ok": true
+   },
+   {
+    "id": "network:rw12-649",
+    "kind": "footbridge",
+    "start": 0.2999219823307797,
+    "end": 13.486430765968596,
+    "map": true,
+    "miss": 0,
+    "samples": 67,
+    "ok": true
+   },
+   {
+    "id": "network:rw13-3ee2d4110fca434e",
+    "kind": "footbridge",
+    "start": 0,
+    "end": 10.10975704019556,
+    "map": true,
+    "miss": 0,
+    "samples": 51,
+    "ok": true
+   }
+  ],
+  "ferries": [
+   {
+    "id": "shijing",
+    "streetIds": [
+     "q5-c-40437f88989df466",
+     "q5-c-68f1b72f162f3b28",
+     "q5-c-c637cd500c6d4265",
+     "q5-c-1fa7d2e3e6ecb261"
+    ],
+    "docks": 2,
+    "boats": 2,
+    "ok": true
+   },
+   {
+    "id": "nanpu",
+    "streetIds": [
+     "q5-c-8d055e3be1f43f04"
+    ],
+    "docks": 2,
+    "boats": 2,
+    "ok": true
+   }
+  ],
+  "doors": [
+   {
+    "id": "base-lot:1542",
+    "face": 1.1540000082982407,
+    "walk": true,
+    "ok": true
+   },
+   {
+    "id": "base-lot:1543",
+    "face": 1.1539999865984067,
+    "walk": true,
+    "ok": true
+   }
+  ],
+  "ok": true
+ },
+ "renders": [
+  {
+   "id": "fz-r2-981575f21e7f72",
+   "x": -109.46000000000001,
+   "z": -2431.0765,
+   "kind": "street",
+   "width": 1.12,
+   "hits": [
+    [
+     "mesh",
+     "馆前广场与庭园 / shade",
+     0.21800000071548312,
+     "#16221c"
+    ],
+    [
+     "sceneLink",
+     "接路石板 · -1,-7",
+     -0.008999999612569809,
+     "#d2be9e"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.0699999999994602,
+     "#99a77b"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07299999999946019,
+     "#99a77b"
+    ]
+   ],
+   "probe": {
+    "floor": 0,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+   }
+  },
+  {
+   "id": "fz-r2-8d2f1269cf9312",
+   "x": -588.6165000000001,
+   "z": -2597.867,
+   "kind": "street",
+   "width": 1.12,
+   "hits": [
+    [
+     "sceneLink",
+     "接路石板 · -2,-7",
+     0.052999999373923856,
+     "#a79480"
+    ],
+    [
+     "mesh",
+     "mesh",
+     0.04650000110268593,
+     "#a5ae83"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.06999999999942316,
+     "#99a77b"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07299999999942315,
+     "#99a77b"
+    ]
+   ],
+   "probe": {
+    "floor": 0.047,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+   }
+  },
+  {
+   "id": "network:fz-r2-3a12c7be02029d",
+   "x": 6643.19,
+   "z": 1042.6348847800796,
+   "kind": "router",
+   "width": 1.2,
+   "hits": [
+    [
+     "sceneLink",
+     "接路石板 · 17,2",
+     -0.008999999612569809,
+     "#dacbb4"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07000000000023152,
+     "#99a77b"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.0730000000002315,
+     "#99a77b"
+    ]
+   ],
+   "probe": {
+    "floor": 0,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+   }
+  },
+  {
+   "id": "region-lot:11312",
+   "x": -739.8240000000001,
+   "z": -2791.9790000000003,
+   "kind": "building",
+   "width": 0.98,
+   "hits": [
+    [
+     "sceneLink",
+     "接路石板 · -2,-8",
+     -0.008999999612569809,
+     "#d7c6ab"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.06999999999938006,
+     "#99a77b"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07299999999938005,
+     "#99a77b"
+    ]
+   ],
+   "probe": {
+    "floor": 0,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+   }
+  },
+  {
+   "id": "base-lot:1555",
+   "x": -7.6274999999999995,
+   "z": 1733.8735,
+   "kind": "building",
+   "width": 0.98,
+   "hits": [
+    [
+     "sceneLink",
+     "接路石板 · -1,4",
+     -0.008999999612569809,
+     "#dacbb4"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.070000000000385,
+     "#99a77b"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07300000000038499,
+     "#99a77b"
+    ]
+   ],
+   "probe": {
+    "floor": 0,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+   }
+  },
+  {
+   "id": "lc-bld-osm-way-1558895229-p01-lc",
+   "x": -900.181,
+   "z": 189.184,
+   "kind": "building",
+   "width": 0.98,
+   "hits": [
+    [
+     "mesh",
+     "mesh",
+     0.03400000184797136,
+     "#ffffff"
+    ],
+    [
+     "sceneLink",
+     "接路石板 · -3,0",
+     -0.008999999612569809,
+     "#a79480"
+    ],
+    [
+     "oldPaving",
+     "oldPaving",
+     -0.021000000000051335,
+     "#ffffff"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07000000000004201,
+     "#99a77b"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.073000000000042,
+     "#99a77b"
+    ]
+   ],
+   "probe": {
+    "floor": 0,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+   }
+  },
+  {
+   "id": "osm-way-1561752426-p01-fz",
+   "x": 548.103,
+   "z": 2539.773,
+   "kind": "building",
+   "width": 0.98,
+   "hits": [
+    [
+     "sceneLink",
+     "接路石板 · 1,6",
+     -0.008999999612569809,
+     "#a79480"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07000000000056394,
+     "#99a77b"
+    ],
+    [
+     "grass",
+     "grass",
+     -0.07300000000056393,
+     "#99a77b"
+    ]
+   ],
+   "probe": {
+    "floor": 0,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+   }
+  }
+ ],
+ "crossings": [
+  {
+   "id": "inferred:306824148:1388.256",
+   "roadId": "base:808",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -4600.7777625696735,
+   "z": 9110.893160691232,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1103899586:78.587",
+   "roadId": "base:4793",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -5084.026742375399,
+   "z": 7069.618447248478,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1564800993:184.805",
+   "roadId": "base:8315",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -45.02820447802331,
+   "z": 7307.390680800578,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1457433219:909.038",
+   "roadId": "base:6587",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -193.49143158658768,
+   "z": 7748.346852384791,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:663542374:1084.502",
+   "roadId": "base:3071",
+   "width": 10,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -84.45244430703652,
+   "z": 7519.722621060786,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1457433219:2012.935",
+   "roadId": "base:6587",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -268.86310119443004,
+   "z": 7749.917134570389,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:363724496:137.625",
+   "roadId": "base:1118",
+   "width": 8,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 858.1086574920508,
+   "z": 7304.793654033225,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1067869413:283.273",
+   "roadId": "base:4640",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 225.51283908916585,
+   "z": 7742.654208420422,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1067869413:722.872",
+   "roadId": "base:4640",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 226.3155433785042,
+   "z": 7303.090324756157,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1185232530:507.921",
+   "roadId": "base:5110",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 828.0053833318044,
+   "z": 13725.792643064638,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1561388899:96.018",
+   "roadId": "base:7842",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -95.64983354337942,
+   "z": 7772.440703530497,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1185232529:1028.936",
+   "roadId": "base:5109",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 1298.4638336267772,
+   "z": 14518.45131768204,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:204533608:613.621",
+   "roadId": "base:220",
+   "width": 10,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -853.3239537893951,
+   "z": 12565.683942508263,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1184677799:817.58",
+   "roadId": "base:5057",
+   "width": 4,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -1298.1415225847322,
+   "z": 14419.524478048743,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:650129777:222.925",
+   "roadId": "base:2724",
+   "width": 8,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -345.1574471980323,
+   "z": 10451.253389532885,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1090938933:54.584",
+   "roadId": "base:4750",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -3790.3533546066315,
+   "z": 7372.278299132909,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1090938933:249.02",
+   "roadId": "base:4750",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -3679.3859544011707,
+   "z": 7221.015397489572,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:663542380:813.66",
+   "roadId": "base:3077",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 654.494083265476,
+   "z": 7303.264484988308,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1107056542:232.071",
+   "roadId": "base:4818",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -386.1577024826531,
+   "z": 10250.789714580998,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:663542375:774.119",
+   "roadId": "base:3072",
+   "width": 10,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -82.32473859957682,
+   "z": 7493.649798234861,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:204533607:504.766",
+   "roadId": "base:219",
+   "width": 10,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -859.5652776809583,
+   "z": 12573.564351532896,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:590137458:656.136",
+   "roadId": "base:2236",
+   "width": 8,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -4405.391578717875,
+   "z": 18504.544828935734,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:328903127:183.173",
+   "roadId": "base:822",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -277.5404624157036,
+   "z": 10706.079395801271,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:833213314:504.337",
+   "roadId": "base:3614",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -922.8194081546395,
+   "z": 7733.33806067113,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1457433218:261.604",
+   "roadId": "base:6586",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 56.340924660423994,
+   "z": 8123.1096696309905,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1457433217:162.312",
+   "roadId": "base:6585",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -30.57801504133434,
+   "z": 7976.602427429394,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:472159278:730.534",
+   "roadId": "base:1440",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -865.8630372702828,
+   "z": 14463.686984166536,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:328910075:102.058",
+   "roadId": "base:832",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -984.9544752658959,
+   "z": 12730.777230997535,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1112176447:46.188",
+   "roadId": "base:4842",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": -96.08959025663344,
+   "z": 11157.843024212669,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:471396012:443.813",
+   "roadId": "base:1373",
+   "width": 8,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 2865.441313370374,
+   "z": 17154.231172183056,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:471396013:524.491",
+   "roadId": "base:1374",
+   "width": 8,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 2853.8890510872093,
+   "z": 17153.084192859595,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred:1457433218:871.822",
+   "roadId": "base:6586",
+   "width": 6,
+   "basis": "按连续道路推估，桥型未核实",
+   "x": 524.9453113541086,
+   "z": 7750.444079183372,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:965332797:1290.393",
+   "roadId": "base:14530",
+   "width": 6,
+   "basis": "推估过水路面，结构未核",
+   "x": 22771.98414765024,
+   "z": -18275.223440790927,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:261307159:1573.46",
+   "roadId": "base:9679",
+   "width": 8,
+   "basis": "推估过水路面，结构未核",
+   "x": 19587.05565795406,
+   "z": -7678.364217655831,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:1100794884:85.613",
+   "roadId": "base:15422",
+   "width": 6,
+   "basis": "推估过水路面，结构未核",
+   "x": -20723.197450913798,
+   "z": -14923.501328252314,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:824107141:282.03",
+   "roadId": "base:13352",
+   "width": 10,
+   "basis": "推估过水路面，结构未核",
+   "x": 24066.980446896603,
+   "z": -27719.14006622902,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:1022702787:552.084",
+   "roadId": "base:4584",
+   "width": 8,
+   "basis": "推估过水路面，结构未核",
+   "x": 4706.264974317642,
+   "z": 6994.569706459886,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:360148462:1225.253",
+   "roadId": "base:10329",
+   "width": 8,
+   "basis": "推估过水路面，结构未核",
+   "x": -20735.38611503376,
+   "z": -13339.693087602385,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:965332784:1374.982",
+   "roadId": "base:14517",
+   "width": 6,
+   "basis": "推估过水路面，结构未核",
+   "x": 17436.727509517787,
+   "z": -19294.74580555944,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:965330116:2796.072",
+   "roadId": "base:14463",
+   "width": 8,
+   "basis": "推估过水路面，结构未核",
+   "x": 13666.867879784011,
+   "z": -17259.38936714828,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:965332782:587.834",
+   "roadId": "base:14515",
+   "width": 6,
+   "basis": "推估过水路面，结构未核",
+   "x": 14394.489059542702,
+   "z": -17842.533193405106,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:1426777021:274.653",
+   "roadId": "base:18222",
+   "width": 6,
+   "basis": "推估过水路面，结构未核",
+   "x": 19805.85293501571,
+   "z": -7708.294055306587,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:965332793:181.102",
+   "roadId": "base:14526",
+   "width": 6,
+   "basis": "推估过水路面，结构未核",
+   "x": 21643.551563596928,
+   "z": -16855.531270145206,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:1102864721:163.492",
+   "roadId": "base:4784",
+   "width": 6,
+   "basis": "推估过水路面，结构未核",
+   "x": -830.3112576542129,
+   "z": 40198.709526298284,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:1022702786:178.855",
+   "roadId": "base:4583",
+   "width": 8,
+   "basis": "推估过水路面，结构未核",
+   "x": 4706.040842407107,
+   "z": 7010.713399097302,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:910109504:73.848",
+   "roadId": "base:3968",
+   "width": 6,
+   "basis": "推估过水路面，结构未核",
+   "x": 4792.105411355787,
+   "z": 9809.532130966178,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:1050474657:222.326",
+   "roadId": "base:15251",
+   "width": 6,
+   "basis": "推估过水路面，结构未核",
+   "x": 2922.0769547839604,
+   "z": -32092.02115193481,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:1050474656:133.698",
+   "roadId": "base:15250",
+   "width": 6,
+   "basis": "推估过水路面，结构未核",
+   "x": 2841.8701148390446,
+   "z": -32185.523953313204,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  },
+  {
+   "id": "inferred5:1101272433:210.003",
+   "roadId": "base:15427",
+   "width": 6,
+   "basis": "推估过水路面，结构未核",
+   "x": 3478.2628062564636,
+   "z": -24035.91137043264,
+   "map": true,
+   "rendered": true,
+   "walk": true,
+   "reason": ""
+  }
+ ],
+ "restored": [
+  {
+   "id": "base-lot:1161",
+   "source": "way/1559937662",
+   "vertices": 4,
+   "match": true
+  },
+  {
+   "id": "base-lot:1535",
+   "source": "way/1562019496",
+   "vertices": 8,
+   "match": true
+  },
+  {
+   "id": "base-lot:1536",
+   "source": "way/1562019497",
+   "vertices": 6,
+   "match": true
+  },
+  {
+   "id": "base-lot:1537",
+   "source": "way/1562019499",
+   "vertices": 4,
+   "match": true
+  },
+  {
+   "id": "base-lot:1542",
+   "source": "way/1562019504",
+   "vertices": 4,
+   "match": true
+  },
+  {
+   "id": "base-lot:1543",
+   "source": "way/1562019505",
+   "vertices": 6,
+   "match": true
+  },
+  {
+   "id": "base-lot:1544",
+   "source": "way/1562019506",
+   "vertices": 6,
+   "match": true
+  },
+  {
+   "id": "base-lot:1545",
+   "source": "way/1562019507",
+   "vertices": 5,
+   "match": true
+  },
+  {
+   "id": "base-lot:1546",
+   "source": "way/1562019508",
+   "vertices": 5,
+   "match": true
+  },
+  {
+   "id": "base-lot:1547",
+   "source": "way/1562019509",
+   "vertices": 5,
+   "match": true
+  },
+  {
+   "id": "base-lot:1548",
+   "source": "way/1562019510",
+   "vertices": 9,
+   "match": true
+  },
+  {
+   "id": "base-lot:1549",
+   "source": "way/1562019511",
+   "vertices": 5,
+   "match": true
+  },
+  {
+   "id": "base-lot:1550",
+   "source": "way/1562019512",
+   "vertices": 7,
+   "match": true
+  },
+  {
+   "id": "base-lot:1551",
+   "source": "way/1562019513",
+   "vertices": 5,
+   "match": true
+  },
+  {
+   "id": "base-lot:1552",
+   "source": "way/1562019514",
+   "vertices": 4,
+   "match": true
+  },
+  {
+   "id": "base-lot:1553",
+   "source": "way/1562019515",
+   "vertices": 4,
+   "match": true
+  },
+  {
+   "id": "base-lot:1554",
+   "source": "way/1562019516",
+   "vertices": 12,
+   "match": true
+  },
+  {
+   "id": "base-lot:1555",
+   "source": "way/1562019517",
+   "vertices": 3,
+   "match": true
+  },
+  {
+   "id": "base-lot:1999",
+   "source": "way/1582797688",
+   "vertices": 9,
+   "match": true
+  },
+  {
+   "id": "base-lot:2000",
+   "source": "way/1582797690",
+   "vertices": 4,
+   "match": true
+  },
+  {
+   "id": "base-lot:2001",
+   "source": "way/1582797691",
+   "vertices": 9,
+   "match": true
+  }
+ ],
+ "fineProbes": [
+  {
+   "id": "fz-r2-d632f7368420bf",
+   "check": {
+    "ok": true,
+    "reason": "",
+    "samples": 2525,
+    "distance": 126.02628805987828
+   }
+  }
+ ],
+ "legacyVisit": {
+  "town": "鲤城区/海滨街道",
+  "street": "lc-r2-osm-road-lc-d51697a96e321f93",
+  "approachStreet": "lc-r2-osm-road-lc-d51697a96e321f93",
+  "building": "lc-bld-osm-way-1315123275-p01-lc",
+  "landing": {
+   "x": -338.59,
+   "z": 476.99,
+   "a": -0.417841
+  },
+  "inTown": true,
+  "entryClear": true,
+  "highlight": true,
+  "streetFlight": true,
+  "footprint": true,
+  "approach": true,
+  "doorFlight": true,
+  "doorClear": true,
+  "roof": true,
+  "radar": true,
+  "arrival": true,
+  "ok": true
+ },
+ "towns": [
+  {
+   "town": "丰泽区/清源街道",
+   "street": "q5-c-b0011be708516090",
+   "approachStreet": "q5-c-5b74d4a43797385f",
+   "building": "q5-i-5e887436fe782408",
+   "landing": {
+    "x": 308.0338,
+    "z": -2255.2554,
+    "a": -0.1706322
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "丰泽区/东海街道",
+   "street": "q5-c-fc4967ec0e81ebb5",
+   "approachStreet": "q5-c-d4456d8fecf3a822",
+   "building": "q5-i-c26c5c0e31ec15f4",
+   "landing": {
+    "x": 8267.0619,
+    "z": 5193.8018,
+    "a": -0.6170016
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "鲤城区/临江街道",
+   "street": "q5-c-c4c0d7f9378d838e",
+   "approachStreet": "q5-c-561879a0aa440ba5",
+   "building": "q5-i-ab4db4d07312d1b2",
+   "landing": {
+    "x": -91.5208,
+    "z": 1807.9531,
+    "a": 2.6674041
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "晋江市/梅岭街道",
+   "street": "q5-c-60832cd8127780d0",
+   "approachStreet": "q5-c-81ab2c267ddabd55",
+   "building": "q5-i-38180d6e4dfdee3c",
+   "landing": {
+    "x": -1844.1064,
+    "z": 10229.1213,
+    "a": -0.1342343
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "晋江市/陈埭镇",
+   "street": "q5-c-a25cb92c08c36197",
+   "approachStreet": "q5-c-b4b4f960ae69392c",
+   "building": "q5-i-18a6a6b9358ab828",
+   "landing": {
+    "x": 2266.5523,
+    "z": 9166.7749,
+    "a": -1.4135834
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "晋江市/安海镇",
+   "street": "q5-c-ae07afc0d1d268a1",
+   "approachStreet": "q5-c-b5ae78a3af74b9a2",
+   "building": "q5-i-85554b4adaf474a8",
+   "landing": {
+    "x": -12385.5198,
+    "z": 21336.7664,
+    "a": -2.6109678
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "晋江市/深沪镇",
+   "street": "q5-c-e0edfa6ebe0afdda",
+   "approachStreet": "q5-c-0f7f4d00e750a396",
+   "building": "q5-i-16bf98ec8b812d7f",
+   "landing": {
+    "x": 7206.8392,
+    "z": 33505.3113,
+    "a": 0.8294778
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "晋江市/金井镇",
+   "street": "q5-c-1ea3f25e52427a83",
+   "approachStreet": "q5-c-28a74d15bfc2dd34",
+   "building": "q5-i-a1de021325a49564",
+   "landing": {
+    "x": 2012.3729,
+    "z": 40093.1314,
+    "a": -0.5103531
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "洛江区/万安街道",
+   "street": "q5-c-6ff234d707ceee7c",
+   "approachStreet": "q5-c-f68da4e709cfa333",
+   "building": "q5-i-1dad42d7bad44778",
+   "landing": {
+    "x": 8376.9682,
+    "z": -4239.5273,
+    "a": 0.0967981
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "洛江区/双阳街道",
+   "street": "q5-c-784a4373151ed3cf",
+   "approachStreet": "q5-c-759bd004045bd3a4",
+   "building": "q5-i-6615380a1db46bb8",
+   "landing": {
+    "x": 3341.2042,
+    "z": -8608.1792,
+    "a": 2.8745439
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "洛江区/罗溪镇",
+   "street": "q5-c-422dfdecf386a21a",
+   "approachStreet": "q5-c-44df48e971271dbf",
+   "building": "q5-i-8671c4ce4a283dc2",
+   "landing": {
+    "x": 2995.5238,
+    "z": -35962.1647,
+    "a": 1.3432738
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "洛江区/马甲镇",
+   "street": "q5-c-64cdef451966f3a0",
+   "approachStreet": "q5-c-0c3a54fac7475fbe",
+   "building": "q5-i-58452e772a19706b",
+   "landing": {
+    "x": 3097.2939,
+    "z": -22779.5998,
+    "a": 2.4413872
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "洛江区/河市镇",
+   "street": "q5-c-725fa28e0abc8abf",
+   "approachStreet": "q5-c-ccc1dc0551dec22f",
+   "building": "q5-i-af210d9c7a6d68eb",
+   "landing": {
+    "x": 3703.9382,
+    "z": -14843.6724,
+    "a": 0.012355
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "洛江区/虹山乡",
+   "street": "q5-c-e25625b29a6b93cf",
+   "approachStreet": "q5-c-c8973203108088f6",
+   "building": "q5-i-86273064d0503a4e",
+   "landing": {
+    "x": 332.3884,
+    "z": -40088.5234,
+    "a": 2.7508216
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "泉州台商投资区/张坂镇",
+   "street": "q5-c-3046379d9469fbea",
+   "approachStreet": "q5-c-69260812ceab0adb",
+   "building": "q5-i-b7d9d17586360719",
+   "landing": {
+    "x": 21396.3309,
+    "z": 1821.259,
+    "a": -1.0176765
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "泉州台商投资区/洛阳镇",
+   "street": "q5-c-d0186131f44159ec",
+   "approachStreet": "q5-c-87cd5e6b1797917e",
+   "building": "q5-i-a992e2b67fc9baa0",
+   "landing": {
+    "x": 11670.5,
+    "z": -690.725,
+    "a": 1.5036011
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "泉州台商投资区/东园镇",
+   "street": "q5-c-2c443ed19abd9f30",
+   "approachStreet": "q5-c-f9a8d1875f807d31",
+   "building": "q5-i-f47176e085003217",
+   "landing": {
+    "x": 15239.184,
+    "z": 910.9223,
+    "a": 1.6929752
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "泉州台商投资区/百崎回族乡",
+   "street": "q5-c-7acb0eba2dcb9c69",
+   "approachStreet": "q5-c-4a7bfee75b53af5d",
+   "building": "q5-i-e1219b0758588acb",
+   "landing": {
+    "x": 13756.2738,
+    "z": 2921.4473,
+    "a": -1.7011112
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "石狮市/湖滨街道",
+   "street": "q5-c-d5330f68d10fb1af",
+   "approachStreet": "q5-c-00fc332caedf8a21",
+   "building": "q5-i-b9f5fb29bb3ad8a4",
+   "landing": {
+    "x": 5460.1619,
+    "z": 20004.5675,
+    "a": 0.1860513
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "石狮市/凤里街道",
+   "street": "q5-c-c742cb1165988063",
+   "approachStreet": "q5-c-5fe911a9f82f6184",
+   "building": "q5-i-5708c2770b2bd7e0",
+   "landing": {
+    "x": 3891.8096,
+    "z": 19531.664,
+    "a": -0.4783595
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "石狮市/灵秀镇",
+   "street": "q5-c-93ae43ab2eec8a16",
+   "approachStreet": "q5-c-5cea25bfbd35459a",
+   "building": "q5-i-b53e607fe54c31d2",
+   "landing": {
+    "x": 2653.6237,
+    "z": 20484.1154,
+    "a": -0.38965
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "石狮市/宝盖镇",
+   "street": "q5-c-0d8e0df30621fd89",
+   "approachStreet": "q5-c-dea34b99a418f512",
+   "building": "q5-i-4e824894d38a6bc1",
+   "landing": {
+    "x": 6723.3256,
+    "z": 18815.2879,
+    "a": 2.8676471
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "石狮市/蚶江镇",
+   "street": "q5-c-05e632409b53510e",
+   "approachStreet": "q5-c-6dc7a0fee4ade84d",
+   "building": "q5-i-a066860beaed68fc",
+   "landing": {
+    "x": 9957.5831,
+    "z": 15834.6319,
+    "a": -1.508557
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "石狮市/永宁镇",
+   "street": "q5-c-0e819eb0e3621dd7",
+   "approachStreet": "q5-c-cf27492dce5a3002",
+   "building": "q5-p-af3ea83fddb6a15b",
+   "landing": {
+    "x": 11277.8893,
+    "z": 23091.1142,
+    "a": 0.9966972
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "石狮市/祥芝镇",
+   "street": "q5-c-9f2ad74757c0da82",
+   "approachStreet": "q5-c-663ea742bb9ddc80",
+   "building": "q5-i-629aed6d36182804",
+   "landing": {
+    "x": 17198.6119,
+    "z": 16503.3623,
+    "a": -0.7997244
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "石狮市/鸿山镇",
+   "street": "q5-c-9a9eb58adea487bd",
+   "approachStreet": "q5-c-8e6e7cfbf1279029",
+   "building": "q5-i-e027176bd0c6c968",
+   "landing": {
+    "x": 15220.8559,
+    "z": 19278.638,
+    "a": 1.8597878
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "石狮市/锦尚镇",
+   "street": "q5-c-2a299eaae53efc61",
+   "approachStreet": "q5-c-4e841f03feecaa0e",
+   "building": "q5-i-2af59573cec04591",
+   "landing": {
+    "x": 13366.7999,
+    "z": 21753.9804,
+    "a": -0.8033265
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/溪美街道",
+   "street": "q5-c-68dad31c511d4408",
+   "approachStreet": "q5-c-33b88fd643e2b9ea",
+   "building": "q5-i-3d9c91071c237453",
+   "landing": {
+    "x": -21195.1379,
+    "z": -4818.4183,
+    "a": 0.4533517
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/柳城街道",
+   "street": "q5-c-1e66d696aee4f0d1",
+   "approachStreet": "q5-c-ac36c390a7cc1423",
+   "building": "q5-i-37df5c5cd32ea558",
+   "landing": {
+    "x": -16727.7588,
+    "z": -4564.2538,
+    "a": 1.0468477
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/美林街道",
+   "street": "q5-c-f4592fc901261107",
+   "approachStreet": "q5-c-813c884a2eeb4ed5",
+   "building": "q5-i-fd65bb703f5e0b38",
+   "landing": {
+    "x": -19938.2222,
+    "z": -6579.9977,
+    "a": 2.7406267
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/省新镇",
+   "street": "q5-c-54795f66526d175c",
+   "approachStreet": "q5-c-6990b4eb86c8de57",
+   "building": "q5-i-517acb5d312df6e2",
+   "landing": {
+    "x": -20486.03,
+    "z": -16599.75,
+    "a": -0.4780445
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/东田镇",
+   "street": "q5-c-fa27d7ce42b92064",
+   "approachStreet": "q5-c-0cffd90c193411ce",
+   "building": "q5-i-f060ccd2ea1c7f77",
+   "landing": {
+    "x": -29305.2882,
+    "z": 47.0496,
+    "a": 2.4692795
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/英都镇",
+   "street": "q5-c-817938ee95d3edeb",
+   "approachStreet": "q5-c-1d124db25b52b535",
+   "building": "q5-i-e0ffe40cad33c5e5",
+   "landing": {
+    "x": -33948.01,
+    "z": -6044.055,
+    "a": -2.7718116
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/翔云镇",
+   "street": "q5-c-ae914616dc8edd14",
+   "approachStreet": "q5-c-34bf4eefe90cd43e",
+   "building": "q5-i-978cd0e1399f5cec",
+   "landing": {
+    "x": -42611.2504,
+    "z": -5714.0561,
+    "a": 1.449153
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/金淘镇",
+   "street": "q5-c-4885ac18b8c31ca8",
+   "approachStreet": "q5-c-61b385f1670b8254",
+   "building": "q5-i-6c833c9ca5916683",
+   "landing": {
+    "x": -23684.9609,
+    "z": -22608.6743,
+    "a": -1.8849291
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/诗山镇",
+   "street": "q5-c-340aab117cbe1721",
+   "approachStreet": "q5-c-725e868d1e04f8d2",
+   "building": "q5-i-66042697478a0f60",
+   "landing": {
+    "x": -30977.1576,
+    "z": -29860.841,
+    "a": -1.6080977
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/蓬华镇",
+   "street": "q5-c-ce601c370819c6a3",
+   "approachStreet": "q5-c-c26258c9acef60a4",
+   "building": "q5-i-21c7d0764ecf0c7b",
+   "landing": {
+    "x": -40338.0246,
+    "z": -31757.7916,
+    "a": 0.3376116
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/码头镇",
+   "street": "q5-c-fe9648182a991da1",
+   "approachStreet": "q5-c-34aff8ae29b30ada",
+   "building": "q5-i-3004563f57a1f084",
+   "landing": {
+    "x": -22198.4788,
+    "z": -29818.5098,
+    "a": 0.1315349
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/九都镇",
+   "street": "q5-c-595b8192e951cb14",
+   "approachStreet": "q5-c-595b8192e951cb14",
+   "building": "q5-d-b68cefdea0e88f31",
+   "landing": {
+    "x": -13411.3824,
+    "z": -32052.9305,
+    "a": 1.6668382
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/乐峰镇",
+   "street": "q5-c-29faca8ab9c93b9e",
+   "approachStreet": "q5-c-85116225c1aa1d5b",
+   "building": "q5-i-983ab35f5a92ad87",
+   "landing": {
+    "x": -4101.4155,
+    "z": -31203.9483,
+    "a": -2.0172329
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/罗东镇",
+   "street": "q5-c-c4ca986ed7b19975",
+   "approachStreet": "q5-c-926ac1497123aee6",
+   "building": "q5-i-1a9b73aaf10c7adc",
+   "landing": {
+    "x": -10314.754,
+    "z": -25463.6132,
+    "a": -1.3151445
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/梅山镇",
+   "street": "q5-c-f99a1a1fcf8026f8",
+   "approachStreet": "q5-c-f99a1a1fcf8026f8",
+   "building": "q5-d-ba0a445f8de12b8a",
+   "landing": {
+    "x": -11939.1574,
+    "z": -23201.9515,
+    "a": 2.3340709
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/洪濑镇",
+   "street": "q5-c-f6ba1df7d0696ddd",
+   "approachStreet": "q5-c-2f9e55b1373e0fa7",
+   "building": "q5-i-bd6bf744a9afab5d",
+   "landing": {
+    "x": -7038.2378,
+    "z": -16125.0633,
+    "a": 2.7335351
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/洪梅镇",
+   "street": "q5-c-6690fbed8b6df904",
+   "approachStreet": "q5-c-b6747d8d7c5670d0",
+   "building": "q5-i-6bb180f0ed8b669f",
+   "landing": {
+    "x": -5780.5441,
+    "z": -21654.3953,
+    "a": 2.637476
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/康美镇",
+   "street": "q5-c-007d6b437369c799",
+   "approachStreet": "q5-c-ffcbe225b6056608",
+   "building": "q5-i-95c010bf4482199d",
+   "landing": {
+    "x": -10740.674,
+    "z": -14189.6829,
+    "a": -0.7367666
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/丰州镇",
+   "street": "q5-c-13988eaa1fea942e",
+   "approachStreet": "q5-c-9bd745abe395e59b",
+   "building": "q5-i-9b6a12a6280fa6cc",
+   "landing": {
+    "x": -5831.8779,
+    "z": -4752.1602,
+    "a": 2.409837
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/霞美镇",
+   "street": "q5-c-6dec1a3c949f3e4b",
+   "approachStreet": "q5-c-1d7ec0422f3c8707",
+   "building": "q5-i-1ebc8ca58c047bce",
+   "landing": {
+    "x": -12329.7782,
+    "z": -549.8484,
+    "a": -0.673916
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/官桥镇",
+   "street": "q5-c-1dbe1dc3ff8d0fe3",
+   "approachStreet": "q5-c-b1c6182b51b085c8",
+   "building": "q5-i-39842bc8e7d54a6f",
+   "landing": {
+    "x": -16853.7395,
+    "z": 11323.7306,
+    "a": 0.7035454
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/水头镇",
+   "street": "q5-c-2b80ef99e1ffee4b",
+   "approachStreet": "q5-c-3a52e3231fea06f5",
+   "building": "q5-i-57336682b0beadc9",
+   "landing": {
+    "x": -17531.5645,
+    "z": 22364.7121,
+    "a": 0.3830174
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/石井镇",
+   "street": "q5-c-c4ac5ba755d75150",
+   "approachStreet": "q5-c-94b6184eb9bc76f1",
+   "building": "q5-i-5aafddbf07a256e5",
+   "landing": {
+    "x": -20738.6083,
+    "z": 33425.3199,
+    "a": 1.8068275
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/眉山乡",
+   "street": "q5-c-f195b10b0a6765db",
+   "approachStreet": "q5-c-635dcd738db3338d",
+   "building": "q5-i-bb8e633799daeedc",
+   "landing": {
+    "x": -28772.0604,
+    "z": -19382.5799,
+    "a": -2.9572215
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/向阳乡",
+   "street": "q5-c-c9e744e11b3934f8",
+   "approachStreet": "q5-c-db64e4c77edc4ca8",
+   "building": "q5-i-bcbed4d369a33947",
+   "landing": {
+    "x": -10844.5799,
+    "z": -39656.3901,
+    "a": -1.8899863
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "南安市/仑苍镇",
+   "street": "q5-c-2685097a96ea68f2",
+   "approachStreet": "q5-c-05bc96001a2bb460",
+   "building": "q5-i-29c8dfad6dc31aa8",
+   "landing": {
+    "x": -29742.1375,
+    "z": -11710.0664,
+    "a": -1.0965165
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "惠安县/螺城镇",
+   "street": "q5-c-ac05398d0fc51e5e",
+   "approachStreet": "q5-c-c54c837f3d13405f",
+   "building": "q5-i-0a369333d5990078",
+   "landing": {
+    "x": 21002.881,
+    "z": -13610.1582,
+    "a": 2.6118932
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "惠安县/螺阳镇",
+   "street": "q5-c-c810c6c2b9682784",
+   "approachStreet": "q5-c-28adbef0c7fa5710",
+   "building": "q5-i-a1c367953466609a",
+   "landing": {
+    "x": 19660.8643,
+    "z": -10859.4917,
+    "a": 2.5083109
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "惠安县/黄塘镇",
+   "street": "q5-c-9cff89de883242a2",
+   "approachStreet": "q5-c-dcf1b26dec995234",
+   "building": "q5-i-00c258ed16410b4f",
+   "landing": {
+    "x": 13424.6312,
+    "z": -10433.9702,
+    "a": -1.6360029
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "惠安县/紫山镇",
+   "street": "q5-c-0af2610b639e9b44",
+   "approachStreet": "q5-c-82186515e502a2cb",
+   "building": "q5-i-563c34d3bfc7b7ce",
+   "landing": {
+    "x": 14397.3655,
+    "z": -15900.7474,
+    "a": 3.0103953
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "惠安县/辋川镇",
+   "street": "q5-c-bcd5205f3cc1f3bd",
+   "approachStreet": "q5-c-cd8f4a9674361482",
+   "building": "q5-i-a832c61d023c2e2d",
+   "landing": {
+    "x": 27871.8292,
+    "z": -16452.5733,
+    "a": -1.4017939
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "惠安县/涂寨镇",
+   "street": "q5-c-f378715766724193",
+   "approachStreet": "q5-c-2d90fb1849b33147",
+   "building": "q5-i-7189e7bbb9e15188",
+   "landing": {
+    "x": 26743.3486,
+    "z": -5290.4942,
+    "a": 2.2010144
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "惠安县/东岭镇",
+   "street": "q5-c-d997540e97213bda",
+   "approachStreet": "q5-c-649df2447a2d48fc",
+   "building": "q5-i-9e17a2dd3ef21eb3",
+   "landing": {
+    "x": 29718.326,
+    "z": -8129.3315,
+    "a": 2.333566
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "惠安县/东桥镇",
+   "street": "q5-c-1daaf4e3f289305f",
+   "approachStreet": "q5-c-3a9e2ca4c44f745d",
+   "building": "q5-i-b5c8685a96271644",
+   "landing": {
+    "x": 31312.4366,
+    "z": -9006.8849,
+    "a": -1.6349315
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "惠安县/崇武镇",
+   "street": "q5-c-9ac9405f3ec6b451",
+   "approachStreet": "q5-c-795246926a766da3",
+   "building": "q5-i-8cf33559f48e069a",
+   "landing": {
+    "x": 34191.7345,
+    "z": 3102.2105,
+    "a": 0.8575397
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "惠安县/山霞镇",
+   "street": "q5-c-c5c725afff4bcd77",
+   "approachStreet": "q5-c-9a007797f037fae7",
+   "building": "q5-i-9757716a309bcfa6",
+   "landing": {
+    "x": 28769.4975,
+    "z": -879.5675,
+    "a": -0.5792933
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "惠安县/小岞镇",
+   "street": "q5-c-f02ecc1a7e2ddfce",
+   "approachStreet": "q5-c-40e4a7c3087e6b86",
+   "building": "q5-i-515af132acecc8dc",
+   "landing": {
+    "x": 41037.5539,
+    "z": -4749.4396,
+    "a": -2.0575102
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "惠安县/净峰镇",
+   "street": "q5-c-c1d9b31fa3b93c9f",
+   "approachStreet": "q5-c-a67004323a66e5af",
+   "building": "q5-i-fe0de2b459b81d1b",
+   "landing": {
+    "x": 38122.8503,
+    "z": -9292.5403,
+    "a": 1.339889
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "泉港区/山腰街道",
+   "street": "q5-c-d7b9a43ff535f300",
+   "approachStreet": "q5-c-47df6959d09a0255",
+   "building": "q5-i-b9f60c6a2069f568",
+   "landing": {
+    "x": 32146.275,
+    "z": -23663.7866,
+    "a": -1.561256
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "泉港区/后龙镇",
+   "street": "q5-c-585116b06c6acbe8",
+   "approachStreet": "q5-c-585116b06c6acbe8",
+   "building": "q5-d-bb87dad88caae1f8",
+   "landing": {
+    "x": 35466.7205,
+    "z": -26927.2928,
+    "a": 0.8065941
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "泉港区/峰尾镇",
+   "street": "q5-c-8b7cdecb6878928f",
+   "approachStreet": "q5-c-639a3cde95efa027",
+   "building": "q5-i-252aa0a87aa72bb4",
+   "landing": {
+    "x": 34069.383,
+    "z": -23692.7022,
+    "a": -1.2452228
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "泉港区/前黄镇",
+   "street": "q5-c-35c214b08fd8bc08",
+   "approachStreet": "q5-c-94081912bf2595bc",
+   "building": "q5-i-916b35f8f4f41ec5",
+   "landing": {
+    "x": 30342.3088,
+    "z": -25456.8154,
+    "a": -2.073399
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "泉港区/涂岭镇",
+   "street": "q5-c-bf9ac11db4964e5d",
+   "approachStreet": "q5-c-227a6275f0e401c0",
+   "building": "q5-i-301e7f7ca70cf0c4",
+   "landing": {
+    "x": 22548.8636,
+    "z": -28002.7994,
+    "a": -1.7563243
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "泉港区/南埔镇",
+   "street": "q5-c-4dfe463a7a2eb4d9",
+   "approachStreet": "q5-c-6ad39255fc7ef906",
+   "building": "q5-i-88ae09d03af50953",
+   "landing": {
+    "x": 33383.6211,
+    "z": -29871.2708,
+    "a": 1.3163072
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  },
+  {
+   "town": "泉港区/界山镇",
+   "street": "q5-c-f00da97414a04d35",
+   "approachStreet": "q5-c-cc071f67c079df48",
+   "building": "q5-i-b5c9a4faf128baf0",
+   "landing": {
+    "x": 28474.563,
+    "z": -33720.94,
+    "a": 1.5707963
+   },
+   "inTown": true,
+   "entryClear": true,
+   "highlight": true,
+   "streetFlight": true,
+   "footprint": true,
+   "approach": true,
+   "doorFlight": true,
+   "doorClear": true,
+   "roof": true,
+   "radar": true,
+   "arrival": true,
+   "ok": true
+  }
+ ],
+ "sailing": [
+  {
+   "id": "shijing",
+   "visible": [
+    {
+     "phase": "sailing",
+     "progress": 0.182917055137996,
+     "x": -15320.087227307575,
+     "z": 33918.424368590066,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    },
+    {
+     "phase": "sailing",
+     "progress": 0.18476917980451762,
+     "x": -15316.122606005663,
+     "z": 33929.43720553982,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    },
+    {
+     "phase": "sailing",
+     "progress": 0.1866214830048395,
+     "x": -15312.157602537844,
+     "z": 33940.45110406155,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    },
+    {
+     "phase": "sailing",
+     "progress": 0.1884739554485656,
+     "x": -15308.19223679095,
+     "z": 33951.46600891402,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    },
+    {
+     "phase": "sailing",
+     "progress": 0.1903265883287476,
+     "x": -15304.226527616964,
+     "z": 33962.48186773065,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    },
+    {
+     "phase": "sailing",
+     "progress": 0.19216827789453403,
+     "x": -15300.28424348458,
+     "z": 33973.43265698727,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    },
+    {
+     "phase": "sailing",
+     "progress": 0.19401010998062576,
+     "x": -15296.34165427606,
+     "z": 33984.384293677605,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    },
+    {
+     "phase": "sailing",
+     "progress": 0.19587427119421374,
+     "x": -15292.35126778039,
+     "z": 33995.46870061002,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    }
+   ],
+   "arrived": true,
+   "ok": true
+  },
+  {
+   "id": "nanpu",
+   "visible": [
+    {
+     "phase": "sailing",
+     "progress": 0.1829283063320503,
+     "x": 39838.0442272932,
+     "z": -27923.285766150228,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    },
+    {
+     "phase": "sailing",
+     "progress": 0.18476934043170584,
+     "x": 39843.2426980654,
+     "z": -27923.810980410253,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    },
+    {
+     "phase": "sailing",
+     "progress": 0.18663273631477667,
+     "x": 39848.42327442406,
+     "z": -27924.809046145434,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    },
+    {
+     "phase": "sailing",
+     "progress": 0.18848520974494073,
+     "x": 39853.525808954786,
+     "z": -27926.07569611219,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    },
+    {
+     "phase": "sailing",
+     "progress": 0.19032674901506114,
+     "x": 39858.598225952774,
+     "z": -27927.33486972154,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    },
+    {
+     "phase": "sailing",
+     "progress": 0.19217953398303467,
+     "x": 39863.65779667201,
+     "z": -27928.736384272663,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    },
+    {
+     "phase": "sailing",
+     "progress": 0.19402136690494734,
+     "x": 39868.50049038749,
+     "z": -27930.70411441905,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    },
+    {
+     "phase": "sailing",
+     "progress": 0.1958744319208347,
+     "x": 39873.37271641844,
+     "z": -27932.683844421485,
+     "onScreen": true,
+     "atSea": true,
+     "centre": 0,
+     "wake": true
+    }
+   ],
+   "arrived": true,
+   "ok": true
+  }
+ ],
+ "errors": [],
+ "changedInputs": []
+}

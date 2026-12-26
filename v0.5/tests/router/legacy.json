@@ -1,0 +1,3653 @@
+{
+ "outside": [
+  {
+   "id": "fz-r2-30cbe1cdad6e93"
+  },
+  {
+   "id": "fz-r2-34307126bf34ff"
+  },
+  {
+   "id": "fz-r2-3a12c7be02029d"
+  },
+  {
+   "id": "fz-r2-3d68c0587f171b"
+  },
+  {
+   "id": "fz-r2-4439114de35b9c"
+  },
+  {
+   "id": "fz-r2-4e35b43a77bae6"
+  },
+  {
+   "id": "fz-r2-67c061a8fcc7b2"
+  },
+  {
+   "id": "fz-r2-76d3a8e446189b"
+  },
+  {
+   "id": "fz-r2-91cdd2d650ea52"
+  },
+  {
+   "id": "fz-r2-a41c0419622f83"
+  },
+  {
+   "id": "fz-r2-aa918d81d02f97"
+  },
+  {
+   "id": "fz-r2-b43f8df1183fdc"
+  },
+  {
+   "id": "fz-r2-c195a65ab7b361"
+  },
+  {
+   "id": "fz-r2-c35ec321fab988"
+  },
+  {
+   "id": "fz-r2-c75c2832f8c9aa"
+  },
+  {
+   "id": "fz-r2-c9659bf900edbe"
+  },
+  {
+   "id": "fz-r2-d1c2f1bb802df9"
+  },
+  {
+   "id": "fz-r2-e1c07167f0824a"
+  },
+  {
+   "id": "fz-r2-ebb9487dadb17b"
+  },
+  {
+   "id": "fz-r2-f3e1b476fab0b1"
+  },
+  {
+   "id": "fz-r2-fab11e5622edc4"
+  },
+  {
+   "id": "jn-r2-road-18f865855493a797"
+  },
+  {
+   "id": "jn-r2-road-2590f920c33bff9c"
+  },
+  {
+   "id": "jn-r2-road-2cf55c6d8332f85e"
+  },
+  {
+   "id": "jn-r2-road-377d75e987ba48c3"
+  },
+  {
+   "id": "jn-r2-road-684668c0f2bd2a30"
+  },
+  {
+   "id": "jn-r2-road-8b07ecf3365dbe4a"
+  },
+  {
+   "id": "jn-r2-road-9cb05f5bf2abba24"
+  },
+  {
+   "id": "jn-r2-road-a0952c3cf5a721a3"
+  },
+  {
+   "id": "jn-r2-road-aaf04fc5ff402978"
+  },
+  {
+   "id": "jn-r2-road-b442f587b015af19"
+  },
+  {
+   "id": "jn-r2-road-f7d22059fffc51bb"
+  },
+  {
+   "id": "js-r2-37517d0f4f9b6e"
+  },
+  {
+   "id": "js-r2-585e7960dcc62c"
+  },
+  {
+   "id": "js-r2-7bb75257fcd2d5"
+  },
+  {
+   "id": "js-r2-8e59434d5ba202"
+  },
+  {
+   "id": "js-r2-99b4cb91288936"
+  },
+  {
+   "id": "js-r2-e8b3dd29a1c969"
+  }
+ ],
+ "faults": [
+  {
+   "id": "fz-r2-0fcb917a4de66a",
+   "faults": 1
+  },
+  {
+   "id": "fz-r2-5693460d04c032",
+   "faults": 26
+  },
+  {
+   "id": "fz-r2-5b31659a63e2fe",
+   "faults": 133
+  },
+  {
+   "id": "fz-r2-8b9739462e03f0",
+   "faults": 24
+  },
+  {
+   "id": "fz-r2-981575f21e7f72",
+   "faults": 9
+  },
+  {
+   "id": "fz-r2-a6616973aaafef",
+   "faults": 1
+  },
+  {
+   "id": "fz-r2-c8e595fb0100e1",
+   "faults": 98
+  },
+  {
+   "id": "fz-r2-c9e6d097d0ad96",
+   "faults": 10
+  },
+  {
+   "id": "fz-r2-ecf87b7174247a",
+   "faults": 15
+  },
+  {
+   "id": "jn-r2-road-007239151722e6e4",
+   "faults": 4
+  },
+  {
+   "id": "jn-r2-road-024024ac993285d4",
+   "faults": 46
+  },
+  {
+   "id": "jn-r2-road-17139f123b3bd5f3",
+   "faults": 46
+  },
+  {
+   "id": "jn-r2-road-17adef58bf548598",
+   "faults": 3
+  },
+  {
+   "id": "jn-r2-road-186cb40e940b41f3",
+   "faults": 18
+  },
+  {
+   "id": "jn-r2-road-18e23470d9cee192",
+   "faults": 1
+  },
+  {
+   "id": "jn-r2-road-23d0015935b8390a",
+   "faults": 19
+  },
+  {
+   "id": "jn-r2-road-251742018378d77f",
+   "faults": 4
+  },
+  {
+   "id": "jn-r2-road-2b1f422b9ab5276d",
+   "faults": 30
+  },
+  {
+   "id": "jn-r2-road-35ec09edb730485c",
+   "faults": 4
+  },
+  {
+   "id": "jn-r2-road-3844b67138499e3b",
+   "faults": 18
+  },
+  {
+   "id": "jn-r2-road-38b17fcd27eca25f",
+   "faults": 1
+  },
+  {
+   "id": "jn-r2-road-409733d1e280a467",
+   "faults": 4
+  },
+  {
+   "id": "jn-r2-road-409819ecdd926229",
+   "faults": 3
+  },
+  {
+   "id": "jn-r2-road-55d8fbf1355b2430",
+   "faults": 4
+  },
+  {
+   "id": "jn-r2-road-5640b784618413cb",
+   "faults": 7
+  },
+  {
+   "id": "jn-r2-road-5c2fcf12e04e1f4c",
+   "faults": 5
+  },
+  {
+   "id": "jn-r2-road-612dce473bf29de2",
+   "faults": 18
+  },
+  {
+   "id": "jn-r2-road-63112508454ddd45",
+   "faults": 10
+  },
+  {
+   "id": "jn-r2-road-64a7d395232d8e8c",
+   "faults": 3
+  },
+  {
+   "id": "jn-r2-road-65f3ca2e719c76ba",
+   "faults": 5
+  },
+  {
+   "id": "jn-r2-road-66c788c26732f808",
+   "faults": 4
+  },
+  {
+   "id": "jn-r2-road-6841e5165d365052",
+   "faults": 8
+  },
+  {
+   "id": "jn-r2-road-6f2e861a336fe81d",
+   "faults": 3
+  },
+  {
+   "id": "jn-r2-road-7a0c463ca9d7f80f",
+   "faults": 8
+  },
+  {
+   "id": "jn-r2-road-82b2ddb65c397a41",
+   "faults": 22
+  },
+  {
+   "id": "jn-r2-road-874bda3c40d90255",
+   "faults": 18
+  },
+  {
+   "id": "jn-r2-road-8a69216a4a204286",
+   "faults": 97
+  },
+  {
+   "id": "jn-r2-road-97c8998326d30d34",
+   "faults": 4
+  },
+  {
+   "id": "jn-r2-road-9aeb4168d7633cc8",
+   "faults": 4
+  },
+  {
+   "id": "jn-r2-road-9b43f67fb1ce1531",
+   "faults": 9
+  },
+  {
+   "id": "jn-r2-road-a786dd14f8c08b7d",
+   "faults": 8
+  },
+  {
+   "id": "jn-r2-road-b2d36b76228ca15d",
+   "faults": 4
+  },
+  {
+   "id": "jn-r2-road-b9897fc46bc5b9c0",
+   "faults": 8
+  },
+  {
+   "id": "jn-r2-road-be90e360db6849ea",
+   "faults": 18
+  },
+  {
+   "id": "jn-r2-road-bea0ccfd6e902519",
+   "faults": 5
+  },
+  {
+   "id": "jn-r2-road-c1a4d1595f876bbc",
+   "faults": 2
+  },
+  {
+   "id": "jn-r2-road-c49840c8731d3d7d",
+   "faults": 3
+  },
+  {
+   "id": "jn-r2-road-ca4aca8e905d5bf7",
+   "faults": 24
+  },
+  {
+   "id": "jn-r2-road-cad3d81898493f16",
+   "faults": 8
+  },
+  {
+   "id": "jn-r2-road-cae70387e10fb815",
+   "faults": 4
+  },
+  {
+   "id": "jn-r2-road-cb059a8beea99db4",
+   "faults": 44
+  },
+  {
+   "id": "jn-r2-road-cfd3285f50e794f7",
+   "faults": 3
+  },
+  {
+   "id": "jn-r2-road-d388b8978e3ee3d4",
+   "faults": 4
+  },
+  {
+   "id": "jn-r2-road-d41ff1869ba2b37d",
+   "faults": 18
+  },
+  {
+   "id": "jn-r2-road-dc222dd63642a12a",
+   "faults": 4
+  },
+  {
+   "id": "jn-r2-road-de41dcc1fd04be80",
+   "faults": 9
+  },
+  {
+   "id": "jn-r2-road-df423c5c3dd250a0",
+   "faults": 8
+  },
+  {
+   "id": "jn-r2-road-e0adf01eedbff800",
+   "faults": 18
+  },
+  {
+   "id": "jn-r2-road-e4e01b0e75b12d2d",
+   "faults": 19
+  },
+  {
+   "id": "jn-r2-road-e6750a39107f808c",
+   "faults": 19
+  },
+  {
+   "id": "jn-r2-road-e8797e53abb6134e",
+   "faults": 5
+  },
+  {
+   "id": "jn-r2-road-e9089c47adeb5827",
+   "faults": 8
+  },
+  {
+   "id": "jn-r2-road-e9ef6c2df5a14a02",
+   "faults": 8
+  },
+  {
+   "id": "jn-r2-road-e9f883083f574b9a",
+   "faults": 3
+  },
+  {
+   "id": "jn-r2-road-ec19fbbe6d508d5b",
+   "faults": 1
+  },
+  {
+   "id": "jn-r2-road-f2fcbfaf5a18190e",
+   "faults": 8
+  },
+  {
+   "id": "jn-r2-road-f6c419a7ed6aa7a3",
+   "faults": 18
+  },
+  {
+   "id": "jn-r2-road-f714f7050d9623cd",
+   "faults": 38
+  },
+  {
+   "id": "jn-r2-road-ffa02b0c8eb08683",
+   "faults": 3
+  },
+  {
+   "id": "js-r2-241af86f9d3126",
+   "faults": 1
+  },
+  {
+   "id": "js-r2-a2a4d422007133",
+   "faults": 4
+  },
+  {
+   "id": "lc-r2-osm-road-lc-095fb722e79d6377",
+   "faults": 33
+  },
+  {
+   "id": "lc-r2-osm-road-lc-10794e8162edfc28",
+   "faults": 10
+  },
+  {
+   "id": "lc-r2-osm-road-lc-1ba15c837c5437e1",
+   "faults": 5
+  },
+  {
+   "id": "lc-r2-osm-road-lc-2cbfb2d65d3564a0",
+   "faults": 4
+  },
+  {
+   "id": "lc-r2-osm-road-lc-4c5a23ba5b3aba83",
+   "faults": 7
+  },
+  {
+   "id": "lc-r2-osm-road-lc-5cf85a8dd187cc67",
+   "faults": 2
+  },
+  {
+   "id": "lc-r2-osm-road-lc-607e2f6f1c0bf521",
+   "faults": 2
+  },
+  {
+   "id": "lc-r2-osm-road-lc-6e7a56f0aa2d83dc",
+   "faults": 1
+  },
+  {
+   "id": "lc-r2-osm-road-lc-712ff5e83c875efc",
+   "faults": 2
+  },
+  {
+   "id": "lc-r2-osm-road-lc-77c29bb465ca0de3",
+   "faults": 3
+  },
+  {
+   "id": "lc-r2-osm-road-lc-78334728758d9aa6",
+   "faults": 2
+  },
+  {
+   "id": "lc-r2-osm-road-lc-84b80317ed17a2f1",
+   "faults": 2
+  },
+  {
+   "id": "lc-r2-osm-road-lc-884580011d94f2b0",
+   "faults": 17
+  },
+  {
+   "id": "lc-r2-osm-road-lc-913baf9f2aac8fd8",
+   "faults": 8
+  },
+  {
+   "id": "lc-r2-osm-road-lc-a93391f795348954",
+   "faults": 4
+  },
+  {
+   "id": "lc-r2-osm-road-lc-b44d2e871eff76ef",
+   "faults": 2
+  },
+  {
+   "id": "lc-r2-osm-road-lc-ce4e659f2f21a71a",
+   "faults": 10
+  },
+  {
+   "id": "lc-r2-osm-road-lc-eb12d9f282ce70cf",
+   "faults": 2
+  },
+  {
+   "id": "lc-r2-osm-road-lc-f6360b1909e8f5a6",
+   "faults": 3
+  }
+ ],
+ "buildings": [
+  {
+   "id": "lc-bld-osm-way-1509403875-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1509403883-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-9d8017826f0173af-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-9d8017826f0173af-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-9d8017826f0173af-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1315123275-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-5faecc6f96df0c83-06",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1558895246-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1558895230-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-94866a100224e3d8-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-94866a100224e3d8-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-94866a100224e3d8-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-94866a100224e3d8-04",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-94866a100224e3d8-05",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-94866a100224e3d8-06",
+   "kind": "街景楼"
+  },
+  {
+   "id": "fz-r2-i-6e95c36a1e7cf3c2",
+   "kind": "街景楼"
+  },
+  {
+   "id": "fz-r2-i-65bdc1f5d18adedb",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-c05900a10c9b57a6-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-c05900a10c9b57a6-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-3c36ed5470e8b294-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-3c36ed5470e8b294-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-3c36ed5470e8b294-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-d49d0f06d678f511-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-d49d0f06d678f511-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-d49d0f06d678f511-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1526329781-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1526329806-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-32058d71fe471f69-05",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-32058d71fe471f69-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-32058d71fe471f69-04",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-5faecc6f96df0c83-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-5faecc6f96df0c83-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-5faecc6f96df0c83-04",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1558895229-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "fz-r2-i-60e4263fa9a45b33",
+   "kind": "街景楼"
+  },
+  {
+   "id": "fz-r2-i-8bfb81594cb99049",
+   "kind": "街景楼"
+  },
+  {
+   "id": "fz-r2-i-281a9343911c1075",
+   "kind": "街景楼"
+  },
+  {
+   "id": "fz-r2-b-43311985125b98e1",
+   "kind": "街景楼"
+  },
+  {
+   "id": "fz-r2-b-95d31d5c9e2ce97d",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-d014e49ee0036b1f-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1509403880-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1509435145-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1509435151-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1510168180-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1509435150-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1512085427-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-05c003800299dac2-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-04",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-05",
+   "kind": "街景楼"
+  },
+  {
+   "id": "fz-r2-b-e2d1ad0724207fdb",
+   "kind": "街景楼"
+  },
+  {
+   "id": "fz-r2-i-c842a88cdfbba195",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1526307226-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-03f116beaa9dd44d-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-03f116beaa9dd44d-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-03f116beaa9dd44d-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1510172056-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-cc1fffe693c924fb-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-04",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-05",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1519091757-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1526307222-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-d4b0258c580735d5-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-d4b0258c580735d5-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-175b22be5e6f4da4-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-175b22be5e6f4da4-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-175b22be5e6f4da4-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-c05900a10c9b57a6-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-bld-osm-way-1558895254-p01-lc",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-22ca8a6d0e92d5e1-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-f12682f5789fd801-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-d1636b2ee11b2068-04",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-d1636b2ee11b2068-06",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-f3f86ca0403165f1-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-f3f86ca0403165f1-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-4608b465ee4dc3bf-04",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-aa3da208fed9e9fa-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-6e80ba715bad7eb4-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-6e80ba715bad7eb4-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-6e80ba715bad7eb4-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-e39a79436cdb19dd-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-e39a79436cdb19dd-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-e39a79436cdb19dd-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-8739e70d22bb3f29-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-8739e70d22bb3f29-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-93126e55bad1c4cc-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-93126e55bad1c4cc-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-93126e55bad1c4cc-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-ea29686788a53928-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-ea29686788a53928-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-98c52d9fa49d083b-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-98c52d9fa49d083b-04",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-98c52d9fa49d083b-05",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-98c52d9fa49d083b-06",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-bb1f821305968c0a-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-bb1f821305968c0a-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-bb1f821305968c0a-03",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-bb1f821305968c0a-04",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-f12682f5789fd801-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-06",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-cc1fffe693c924fb-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-cc1fffe693c924fb-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-d16311a23d3562d3-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-d16311a23d3562d3-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-eeae79be42a4bbe5-01",
+   "kind": "街景楼"
+  },
+  {
+   "id": "lc-inferred-osm-road-lc-eeae79be42a4bbe5-02",
+   "kind": "街景楼"
+  },
+  {
+   "id": "osm-way-1521980958-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1509403877-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1509403887-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1509432271-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1526329790-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1526329782-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1526329797-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1526329801-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1566539566-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1558895195-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1558895193-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1510168192-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1558895182-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1526329793-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1512085418-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1512085437-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1510178299-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1510178307-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1512085416-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1512085417-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1512085422-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1512085429-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1558895183-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1561751630-p01-fz",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1561751640-p01-fz",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1561752416-p01-fz",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1561752420-p01-fz",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1561752421-p01-fz",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1510172058-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1558895253-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1558895233-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-294840505-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1346845888-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1521976982-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1521976989-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1556515156-p01-lc",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1561751639-p01-fz",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-1561752426-p01-fz",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-974394807-p01-js",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-974394809-p01-js",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "osm-way-974394810-p01-js",
+   "kind": "独立轮廓"
+  },
+  {
+   "id": "region-lot:2087",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:43",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:1830",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:86",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:1831",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:1834",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:193",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:347",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:1684",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:410",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:4394",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:4395",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:417",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:2980",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:2981",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:5626",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:426",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:429",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:2004",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:4297",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:4298",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:5180",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:482",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:487",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:6355",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:6356",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10728",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10815",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10837",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10860",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10886",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10887",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10889",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10911",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10912",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10913",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10915",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10946",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10947",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10948",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10949",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10950",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:612",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:687",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:667",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:761",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11110",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11167",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11300",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11162",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11163",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11192",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11193",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11194",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11195",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11296",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11297",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:2723",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:2724",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11323",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11158",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11189",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:2000",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:5627",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11304",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11306",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11325",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11326",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:3684",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:3689",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:3685",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:3693",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:3694",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:3833",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:3835",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:4351",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:5108",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:5109",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:4393",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10718",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10720",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10739",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10740",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10762",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10763",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10792",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10793",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10714",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10759",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10787",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10789",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10755",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10756",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10784",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10785",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10786",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10968",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10997",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11060",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11061",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11127",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11128",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10975",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11001",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11002",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11033",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11064",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11099",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11130",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10764",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10765",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10768",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10781",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10830",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10852",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10937",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11154",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11155",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11156",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11182",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11184",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11185",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11219",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11222",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10955",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10956",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11012",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11046",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11080",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11142",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11237",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11263",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11264",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11287",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11288",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11289",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11290",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11291",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11176",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11177",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11211",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11149",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11150",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11151",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11152",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11153",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11178",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11179",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11180",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11181",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11212",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11213",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11214",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11272",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11205",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11206",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11234",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11258",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11259",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11260",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11261",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11262",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11281",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11282",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11283",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11284",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11285",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11286",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11203",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11204",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11233",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10982",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11011",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11077",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11112",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10752",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10780",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10698",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10776",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10773",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10989",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10990",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11017",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11020",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11047",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11048",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11050",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11051",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11082",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11083",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11084",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11085",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11086",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11087",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11116",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11117",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11118",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11119",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10797",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10923",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10803",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10826",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10927",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10928",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10929",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10930",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10808",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10810",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10833",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10834",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10854",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10855",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10856",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10857",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10858",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10881",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10882",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10883",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10884",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10885",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10908",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10909",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10910",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10940",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10941",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10942",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10943",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10944",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10945",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10842",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10892",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10893",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10746",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:8315",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10804",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10827",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10828",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10848",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10849",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10850",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10873",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10874",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10875",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10876",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10877",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10900",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10901",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10902",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10903",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10931",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10932",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10933",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10934",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10935",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10936",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10960",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10961",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10962",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10963",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10964",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10992",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10993",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10994",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10995",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11021",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11023",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11024",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11025",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11026",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11027",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11052",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11088",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10965",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10966",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10967",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10996",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11028",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11029",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11057",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11058",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11059",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11094",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11095",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11124",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11125",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11126",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10976",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10977",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:10978",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11003",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11004",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11005",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11007",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11034",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11035",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11036",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11037",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11038",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11039",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11065",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11066",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11067",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11068",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11102",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11103",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11104",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11106",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11107",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11132",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11134",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11135",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11307",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11308",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11309",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11310",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11311",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11312",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11327",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11328",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11329",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11330",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11339",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11340",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11341",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11342",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11343",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11313",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11314",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11315",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11332",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11333",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11334",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11344",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11345",
+   "kind": "底图楼"
+  },
+  {
+   "id": "region-lot:11346",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:23",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1536",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1542",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1543",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1555",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:71",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:117",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:134",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:93",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:95",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:97",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:160",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1533",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:177",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:179",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:180",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:198",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:202",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:229",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:253",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:691",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:493",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:498",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:519",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:521",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:531",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:578",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:586",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:595",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:598",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:620",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:624",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:651",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:654",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:655",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:659",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:661",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:663",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:664",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:665",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:666",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:698",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:703",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:835",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:886",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1024",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1025",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1053",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1082",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1083",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1076",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1189",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1191",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1195",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1151",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1152",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1395",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1399",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1407",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1772",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1773",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1821",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1832",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1830",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:1903",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:2008",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:2009",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:2010",
+   "kind": "底图楼"
+  },
+  {
+   "id": "base-lot:2007",
+   "kind": "底图楼"
+  }
+ ],
+ "poi": [
+  {
+   "id": "site:0",
+   "target": [
+    -170.8479038281087,
+    -2475.6019434268587
+   ]
+  },
+  {
+   "id": "site:1",
+   "target": [
+    -532.5774921496261,
+    -2548.949367644724
+   ]
+  },
+  {
+   "id": "site:2",
+   "target": [
+    -449.83759512959904,
+    -1678.9907818500158
+   ]
+  },
+  {
+   "id": "site:3",
+   "target": [
+    8960.62821157099,
+    -4205.696765727743
+   ]
+  },
+  {
+   "id": "old:0",
+   "target": [
+    6,
+    5.98
+   ]
+  },
+  {
+   "id": "old:1",
+   "target": [
+    -92,
+    -12.53
+   ]
+  },
+  {
+   "id": "old:2",
+   "target": [
+    -227.1,
+    -105.4
+   ]
+  },
+  {
+   "id": "old:3",
+   "target": [
+    -562,
+    -96.5
+   ]
+  },
+  {
+   "id": "old:4",
+   "target": [
+    -485,
+    -130
+   ]
+  },
+  {
+   "id": "old:5",
+   "target": [
+    -663,
+    -154
+   ]
+  },
+  {
+   "id": "fz-qingyuan",
+   "target": [
+    819.3732199999531,
+    -3565.3996259996866
+   ]
+  },
+  {
+   "id": "fz-beifeng",
+   "target": [
+    -2721.488901999015,
+    -6595.050936999728
+   ]
+  },
+  {
+   "id": "fz-beifeng-core",
+   "target": [
+    -1587.0545059994906,
+    -1894.4181619998362
+   ]
+  },
+  {
+   "id": "fz-donghu",
+   "target": [
+    1270.3265000012564,
+    231.87484100022974
+   ]
+  },
+  {
+   "id": "fz-fengze",
+   "target": [
+    2239.5830940006354,
+    2376.472937999963
+   ]
+  },
+  {
+   "id": "fz-quanxiu",
+   "target": [
+    833.384694000754,
+    3375.1573380001296
+   ]
+  },
+  {
+   "id": "fz-huada",
+   "target": [
+    5230.845906000438,
+    -2607.1418389999717
+   ]
+  },
+  {
+   "id": "fz-chengdong",
+   "target": [
+    6807.495352000358,
+    -752.2960329997599
+   ]
+  },
+  {
+   "id": "fz-donghai",
+   "target": [
+    6212.280510000825,
+    6422.589015000114
+   ]
+  },
+  {
+   "id": "fz-donghai-wharf",
+   "target": [
+    5458.120702000569,
+    5147.7374600003095
+   ]
+  },
+  {
+   "id": "fz-linhai",
+   "target": [
+    3342.7214940005047,
+    3630.820138000336
+   ]
+  },
+  {
+   "id": "jn-wudian",
+   "target": [
+    -1209.929966598993,
+    10437.61008289998
+   ]
+  },
+  {
+   "id": "jn-qingyang",
+   "target": [
+    -966.6704819993043,
+    10772.322716999957
+   ]
+  },
+  {
+   "id": "jn-meiling",
+   "target": [
+    -2023.9458020001207,
+    10372.526696000179
+   ]
+  },
+  {
+   "id": "jn-xiyuan",
+   "target": [
+    -4639.212173998869,
+    10423.375063000314
+   ]
+  },
+  {
+   "id": "jn-luoshan",
+   "target": [
+    -2545.259511998922,
+    14421.418827000294
+   ]
+  },
+  {
+   "id": "jn-xintang",
+   "target": [
+    1382.5294140010678,
+    15976.211771000015
+   ]
+  },
+  {
+   "id": "jn-lingyuan",
+   "target": [
+    -7735.2327259997655,
+    19405.20175100007
+   ]
+  },
+  {
+   "id": "jn-chidian",
+   "target": [
+    -1226.665655999227,
+    5158.070184000198
+   ]
+  },
+  {
+   "id": "jn-qiaonan",
+   "target": [
+    -2084.83055599886,
+    3741.7015720001473
+   ]
+  },
+  {
+   "id": "jn-chendai",
+   "target": [
+    994.612613999962,
+    9844.585799000044
+   ]
+  },
+  {
+   "id": "jn-xibin",
+   "target": [
+    3933.153088000228,
+    12964.538556000121
+   ]
+  },
+  {
+   "id": "jn-zimao",
+   "target": [
+    -6603.535971999932,
+    5335.252939000236
+   ]
+  },
+  {
+   "id": "js-cizao-kiln",
+   "target": [
+    -11941.604506000122,
+    6946.304638000304
+   ]
+  },
+  {
+   "id": "js-neikeng-station",
+   "target": [
+    -13378.108905999574,
+    13087.824238000227
+   ]
+  },
+  {
+   "id": "js-anhai-anping-bridge",
+   "target": [
+    -14338.942048319685,
+    22710.554117240023
+   ]
+  },
+  {
+   "id": "js-dongshi-old-street",
+   "target": [
+    -13410.435305999785,
+    27492.678138000218
+   ]
+  },
+  {
+   "id": "js-yonghe-stoneworks",
+   "target": [
+    -2058.8179059999347,
+    24320.00993799998
+   ]
+  },
+  {
+   "id": "js-yinglin-apparel",
+   "target": [
+    -1294.0965059998146,
+    31519.167638000083
+   ]
+  },
+  {
+   "id": "js-longhu-weaving",
+   "target": [
+    3795.2910940005986,
+    26412.562938000217
+   ]
+  },
+  {
+   "id": "js-shenhu-port",
+   "target": [
+    9498.880294000728,
+    31651.55313799998
+   ]
+  },
+  {
+   "id": "js-jingjing-tangdong",
+   "target": [
+    -1057.4955059998765,
+    40843.047938562675
+   ]
+  },
+  {
+   "id": "js-dev-wuli",
+   "target": [
+    -5896.56770599928,
+    19011.588437999962
+   ]
+  },
+  {
+   "id": "lc-kaiyuan-xihu",
+   "target": [
+    -662.236609999029,
+    -1107.017623999691
+   ]
+  },
+  {
+   "id": "lc-lizhong-yuanhe",
+   "target": [
+    -1218.3214039993347,
+    -59.53099299984564
+   ]
+  },
+  {
+   "id": "lc-haibin-xinmen",
+   "target": [
+    -622.4246279996282,
+    585.4372060002644
+   ]
+  },
+  {
+   "id": "lc-linjiang-tianhou",
+   "target": [
+    -232.30559200006297,
+    1900.3662610000727
+   ]
+  },
+  {
+   "id": "lc-linjiang-deji",
+   "target": [
+    -257.9747739992814,
+    2002.3559339999867
+   ]
+  },
+  {
+   "id": "lc-jiangnan-south",
+   "target": [
+    -3180.3924559991956,
+    2212.928501000297
+   ]
+  },
+  {
+   "id": "lc-fuqiao-community",
+   "target": [
+    -2965.805771999474,
+    -209.957855999918
+   ]
+  },
+  {
+   "id": "lc-jinlong-industry",
+   "target": [
+    -4552.072321999805,
+    -169.44806399985197
+   ]
+  },
+  {
+   "id": "lc-changtai-xiantang",
+   "target": [
+    -7737.253125998971,
+    -364.6752519998251
+   ]
+  },
+  {
+   "id": "lc-hightech-nanhuan",
+   "target": [
+    -4219.332645998929,
+    1190.1078180002582
+   ]
+  },
+  {
+   "id": "fz-r2-i-110f2cb50363d544",
+   "target": [
+    6326.057886848464,
+    -948.5734137523551
+   ]
+  },
+  {
+   "id": "fz-r2-i-73c907187503f175",
+   "target": [
+    6590.187566145884,
+    -795.1233767520533
+   ]
+  },
+  {
+   "id": "fz-r2-i-6fb0ef60585d0352",
+   "target": [
+    6380.201423445666,
+    -974.7708446798416
+   ]
+  },
+  {
+   "id": "fz-r2-i-876926fa34acd832",
+   "target": [
+    6397.1396347742975,
+    -998.8109564083736
+   ]
+  },
+  {
+   "id": "fz-r2-i-1d63282d3f334f07",
+   "target": [
+    6635.1361981935825,
+    -809.0109620337464
+   ]
+  },
+  {
+   "id": "fz-r2-i-906bd6dd68aa9434",
+   "target": [
+    6342.424307044197,
+    -1027.8869457786552
+   ]
+  },
+  {
+   "id": "fz-r2-i-b20ed84053e27d2c",
+   "target": [
+    6336.172296173448,
+    -1032.638463850692
+   ]
+  },
+  {
+   "id": "js-r2-e-b350671daab1b30e",
+   "target": [
+    -2510.5386754214755,
+    32528.106248305066
+   ]
+  },
+  {
+   "id": "js-r2-e-5aa03c6f391de373",
+   "target": [
+    842.981267291907,
+    24814.772259788104
+   ]
+  },
+  {
+   "id": "js-r2-e-0c18e90b0f112c28",
+   "target": [
+    -4205.213623582015,
+    32223.344013099522
+   ]
+  },
+  {
+   "id": "js-r2-e-12f518082f371ec7",
+   "target": [
+    -4191.195877096961,
+    32207.870409497154
+   ]
+  },
+  {
+   "id": "lc-bld-osm-way-1315123272-p01-lc",
+   "target": [
+    115.16,
+    1146.38
+   ]
+  },
+  {
+   "id": "kaiyuan:hall",
+   "target": [
+    -564,
+    -185
+   ]
+  },
+  {
+   "id": "kaiyuan:altar",
+   "target": [
+    -564,
+    -232
+   ]
+  },
+  {
+   "id": "front:N01",
+   "target": [
+    -23.618816045904783,
+    -14.12689146935644
+   ]
+  },
+  {
+   "id": "front:N02",
+   "target": [
+    -19.698528125192666,
+    -15.935147067102335
+   ]
+  },
+  {
+   "id": "front:N03",
+   "target": [
+    -16.117244484568598,
+    -18.272910789350714
+   ]
+  },
+  {
+   "id": "front:N04",
+   "target": [
+    -7.505164567242442,
+    -23.955633580368993
+   ]
+  },
+  {
+   "id": "front:N05",
+   "target": [
+    -3.383431173408285,
+    -33.84324389262155
+   ]
+  },
+  {
+   "id": "front:N06",
+   "target": [
+    -35.8583955951559,
+    -15.229272953167632
+   ]
+  },
+  {
+   "id": "front:N07",
+   "target": [
+    -46.81522481406379,
+    -16.885639548441674
+   ]
+  },
+  {
+   "id": "front:N08",
+   "target": [
+    -53.130673620046714,
+    -17.840462699892477
+   ]
+  },
+  {
+   "id": "front:N09",
+   "target": [
+    -59.632257900175674,
+    -18.82277836158288
+   ]
+  },
+  {
+   "id": "front:N10",
+   "target": [
+    -76.57751642133631,
+    -27.653619316796537
+   ]
+  },
+  {
+   "id": "front:N11",
+   "target": [
+    -102.24851499668357,
+    -20.409447163291553
+   ]
+  },
+  {
+   "id": "front:N12",
+   "target": [
+    -126.6564559563248,
+    -22.580827267170008
+   ]
+  },
+  {
+   "id": "front:S00",
+   "target": [
+    -16.110524337372496,
+    24.56534498954007
+   ]
+  },
+  {
+   "id": "front:S01",
+   "target": [
+    -13.997473161443681,
+    15.116106163343472
+   ]
+  },
+  {
+   "id": "front:S02",
+   "target": [
+    -14.605243335056635,
+    10.232836369156404
+   ]
+  },
+  {
+   "id": "front:S03",
+   "target": [
+    -17.737927642501365,
+    6.011862406374412
+   ]
+  },
+  {
+   "id": "front:S04",
+   "target": [
+    -23.024306411879287,
+    3.5265483928814234
+   ]
+  },
+  {
+   "id": "front:S05",
+   "target": [
+    -34.85125086566786,
+    1.5700064385452448
+   ]
+  },
+  {
+   "id": "front:S06",
+   "target": [
+    -56.14404298004332,
+    -1.6481513884174372
+   ]
+  },
+  {
+   "id": "front:S07",
+   "target": [
+    -77.24304298004331,
+    -4.847151388417437
+   ]
+  },
+  {
+   "id": "front:S08",
+   "target": [
+    -86.56255267822,
+    -6.255976951548604
+   ]
+  },
+  {
+   "id": "front:S09",
+   "target": [
+    -98.55076221754031,
+    -8.067765875332894
+   ]
+  },
+  {
+   "id": "front:S10",
+   "target": [
+    -111.47576221754031,
+    -11.214765875332894
+   ]
+  },
+  {
+   "id": "front:S11",
+   "target": [
+    -127.17276221754031,
+    -13.586765875332894
+   ]
+  },
+  {
+   "id": "front:E01",
+   "target": [
+    20.07137020908041,
+    -34.26916849997169
+   ]
+  },
+  {
+   "id": "front:E02",
+   "target": [
+    20.325278562757532,
+    -12.726533807110409
+   ]
+  },
+  {
+   "id": "front:E03",
+   "target": [
+    41.8545518048657,
+    -2.6839565231018128
+   ]
+  },
+  {
+   "id": "front:E04",
+   "target": [
+    46.29545953485617,
+    20.61461328349336
+   ]
+  },
+  {
+   "id": "front:E05",
+   "target": [
+    13.886916989602675,
+    23.998955533856083
+   ]
+  },
+  {
+   "id": "front:E06",
+   "target": [
+    -2.681405959156593,
+    42.480226481410305
+   ]
+  },
+  {
+   "id": "front:P01",
+   "target": [
+    -9.565942250744495,
+    -12.053907222365163
+   ]
+  },
+  {
+   "id": "ride:hospital",
+   "target": [
+    46.23391050382874,
+    -133.27231726456546
+   ]
+  },
+  {
+   "id": "ride:huishi",
+   "target": [
+    66.60404522882095,
+    -128.1676516255969
+   ]
+  },
+  {
+   "id": "ride:weiyuan",
+   "target": [
+    61.095306625052345,
+    -263.46221103425023
+   ]
+  },
+  {
+   "id": "ride:xincun",
+   "target": [
+    125.05864434072471,
+    -342.6296082031318
+   ]
+  },
+  {
+   "id": "ride:shiyan",
+   "target": [
+    182,
+    -397.8
+   ]
+  },
+  {
+   "id": "ride:park",
+   "target": [
+    119.550675779346,
+    -410.09105552207615
+   ]
+  },
+  {
+   "id": "ride:quanshan",
+   "target": [
+    97.31,
+    -512
+   ]
+  },
+  {
+   "id": "ride:earth",
+   "target": [
+    89,
+    -577
+   ]
+  },
+  {
+   "id": "ride:huaqiao",
+   "target": [
+    115.8,
+    -591
+   ]
+  },
+  {
+   "id": "ride:post",
+   "target": [
+    96.18710896808253,
+    -895.4519860099881
+   ]
+  },
+  {
+   "id": "ride:chaotian",
+   "target": [
+    88.32928373901318,
+    -1063.7358370383101
+   ]
+  },
+  {
+   "id": "ride:clinic",
+   "target": [
+    175.36292178517488,
+    -1440.4065762574357
+   ]
+  },
+  {
+   "id": "ride:patrol",
+   "target": [
+    184.12737216016637,
+    -1510.3081716950774
+   ]
+  },
+  {
+   "id": "ride:market",
+   "target": [
+    211.76857108622139,
+    -1289.9332778872295
+   ]
+  },
+  {
+   "id": "ride:puming",
+   "target": [
+    81.09437170313646,
+    -1276.1251137348447
+   ]
+  },
+  {
+   "id": "ride:office",
+   "target": [
+    157.51029394616765,
+    -1882.285549990167
+   ]
+  },
+  {
+   "id": "ride:vienna",
+   "target": [
+    152.90341970587838,
+    -2101.9291970165514
+   ]
+  },
+  {
+   "id": "ride:restaurant",
+   "target": [
+    54.53408737564936,
+    -2174.8051537706974
+   ]
+  },
+  {
+   "id": "ride:spahotel",
+   "target": [
+    19.77169467472269,
+    -2348.2628226371166
+   ]
+  },
+  {
+   "id": "ride:gateway",
+   "target": [
+    168.50279207560442,
+    -1646.7178859855653
+   ]
+  },
+  {
+   "id": "ride:xihu",
+   "target": [
+    -86,
+    -2253
+   ]
+  },
+  {
+   "id": "west:mailbox",
+   "target": [
+    -138,
+    -22.56
+   ]
+  },
+  {
+   "id": "museum:stele",
+   "target": [
+    -237.19199755816885,
+    -2387.2350309135372
+   ]
+  },
+  {
+   "id": "museum:arch",
+   "target": [
+    -544.001855229752,
+    -2473.8129322208
+   ]
+  },
+  {
+   "id": "museum:west",
+   "target": [
+    -567.2619891613506,
+    -2488.4760208955677
+   ]
+  },
+  {
+   "id": "museum:east",
+   "target": [
+    -517.4346688275907,
+    -2480.8998643266423
+   ]
+  },
+  {
+   "id": "luoyang:zhaohui",
+   "target": [
+    9337.960017596972,
+    -4722.319073164121
+   ]
+  },
+  {
+   "id": "luoyang:north-w",
+   "target": [
+    9237.861273260512,
+    -4619.384571329941
+   ]
+  },
+  {
+   "id": "luoyang:north-e",
+   "target": [
+    9239.214615916473,
+    -4618.531070506535
+   ]
+  },
+  {
+   "id": "luoyang:moon",
+   "target": [
+    9104.420146642766,
+    -4429.582611402059
+   ]
+  },
+  {
+   "id": "luoyang:island",
+   "target": [
+    8983.212709168703,
+    -4242.763588740496
+   ]
+  },
+  {
+   "id": "luoyang:middle",
+   "target": [
+    8967.285897521588,
+    -4223.133339868989
+   ]
+  },
+  {
+   "id": "luoyang:house",
+   "target": [
+    8944.481854160023,
+    -4206.658036947225
+   ]
+  },
+  {
+   "id": "luoyang:tablet",
+   "target": [
+    8950.772016215828,
+    -4189.449787143375
+   ]
+  },
+  {
+   "id": "luoyang:wind",
+   "target": [
+    8941.425070622121,
+    -4158.694550059777
+   ]
+  },
+  {
+   "id": "luoyang:south-w",
+   "target": [
+    8895.557464003889,
+    -4081.5729434039113
+   ]
+  },
+  {
+   "id": "luoyang:south-e",
+   "target": [
+    8897.756645819825,
+    -4080.186004565876
+   ]
+  }
+ ]
+}

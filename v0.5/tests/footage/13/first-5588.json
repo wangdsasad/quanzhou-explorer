@@ -1,0 +1,118 @@
+{
+  "videos": [
+    {
+      "id": "g13-culture",
+      "platform": "晋江市人民政府 · 晋江要闻",
+      "publisher": "晋江电视台",
+      "title": "梧林传统村落：打造晋江“产城人文”融合发展示范",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202302/t20230215_2847333.htm",
+      "date": "2023-02-15",
+      "access": "打开晋江要闻原页。用页内播放器暂停并拖至所列时码，等候画面更新，按本地检验图对照。"
+    }
+  ],
+  "frames": [
+    {
+      "id": "g13-culture-143",
+      "videoId": "g13-culture",
+      "time": "00:02:23",
+      "kind": "frame",
+      "note": "枪楼位于中间，前场两侧分列独立红砖厝。左侧可见门上亮色天井盖与山墙灯笼架，右侧可见双排脊、中央门与相邻带廊楼。",
+      "proof": "tests/footage/13/frames/culture-143.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "g13-culture-140",
+      "videoId": "g13-culture",
+      "time": "00:02:20",
+      "kind": "frame",
+      "note": "横移开始时枪楼偏右，左下大平顶、近处两层小楼与枪楼前低矮院落之间有明显空隙。",
+      "proof": "tests/footage/13/frames/culture-140.jpg",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "streets": [
+    {
+      "streetId": "jn-r2-road-d1c3a560306ae42a",
+      "attachmentOnly": true,
+      "frameIds": [
+        "g13-culture-143",
+        "g13-culture-140"
+      ],
+      "anchors": [
+        "枪楼与广场南北两侧院落",
+        "戏台所在村内组团与南侧塘岸的相对方向"
+      ],
+      "note": "仅记录这些楼在实机步道的已有归属。广场铺地和临院小径没有单独认作该线的实见路面。"
+    }
+  ],
+  "buildings": [
+    {
+      "buildingId": "jn-r2-building-osm-way-1217925588-p01-jn",
+      "streetId": "jn-r2-road-d1c3a560306ae42a",
+      "frameIds": [
+        "g13-culture-143",
+        "g13-culture-140"
+      ],
+      "region": [
+        0.154,
+        0.19,
+        0.475,
+        0.514
+      ],
+      "anchors": [
+        "实机中心在枪楼东 7.35 米、南 14.93 米。140 至 143 秒镜头从东侧看广场，南在画面左。方格场地南界由这座低厝与灯笼架所在的短山墙限定。",
+        "长墙中部为带浅色遮盖的入口，两旁低翼分列，短山墙转角正对枪楼。横移时左下的大片平屋顶与该厝分离，前景五窗长墙在广场另一侧，均排除。",
+        "实机第 1 边自西南向东北约 16.2 米，外法线指向东南。第 2 边是面向广场的较短山墙，不能把山墙上的节庆装饰当长墙窗列。"
+      ],
+      "note": "枪楼南侧院落。只取长边临巷外观。图像无法量准整个院落进深和层高，原体块不变。",
+      "face": {
+        "edge": 1
+      },
+      "params": {
+        "material": {
+          "value": "brick",
+          "method": "visible",
+          "frameIds": [
+            "g13-culture-143"
+          ],
+          "note": "门侧与转角均见红砖排布，保留局部浅色基脚。"
+        },
+        "wall": {
+          "value": "#B67250",
+          "method": "estimate",
+          "frameIds": [
+            "g13-culture-143"
+          ],
+          "note": "入口右侧与小窗之间的红墙。原帧像素 (365, 331, 394, 351) 左上含、右下不含，RGB 分通道中位数，仅为该曝光下的画面估色。"
+        },
+        "roofType": {
+          "value": "minnan",
+          "method": "visible",
+          "frameIds": [
+            "g13-culture-143",
+            "g13-culture-140"
+          ],
+          "note": "横向瓦脊中部微凹，两端白色脊线扬起，两侧翼檐低于中脊。"
+        },
+        "roof": {
+          "value": "#D2A092",
+          "method": "estimate",
+          "frameIds": [
+            "g13-culture-143"
+          ],
+          "note": "中央屋脊向入口一侧的瓦坡。原帧像素 (366, 242, 420, 254) 左上含、右下不含，RGB 分通道中位数，仅为该曝光下的画面估色。"
+        },
+        "eave": {
+          "value": "tile",
+          "method": "visible",
+          "frameIds": [
+            "g13-culture-143"
+          ],
+          "note": "入口后部瓦坡下缘与左右降级边檐，临时灯架不算檐口。"
+        }
+      }
+    }
+  ]
+}

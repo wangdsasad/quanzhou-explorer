@@ -1,0 +1,196 @@
+{
+  "videos": [
+    {
+      "id": "g16-jj-20250118",
+      "platform": "晋江市人民政府",
+      "publisher": "晋江电视台",
+      "title": "晋江五店市国潮街区开街 “人气旺”带动“消费火”",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202501/t20250118_3132274.htm",
+      "access": "打开原新闻页，在正文视频暂停后将进度条拖至相应时码。完整片长约 03:10。",
+      "date": "2025-01-18",
+      "district": "晋江市",
+      "town": "梅岭街道",
+      "street": "五店市国潮街区"
+    },
+    {
+      "id": "g16-opera",
+      "platform": "晋江市人民政府",
+      "publisher": "晋江电视台",
+      "title": "首届梧林戏剧周开幕",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202411/t20241123_3108811.htm",
+      "date": "2024-11-23",
+      "district": "晋江市",
+      "town": "新塘街道",
+      "street": "梧林传统村落",
+      "access": "打开新闻正文播放器，暂停后拖至 01:26 至 01:29。看右侧较高的戏台和左后方窄塔，01:30 已切到另一处临水活动台。"
+    }
+  ],
+  "frames": [
+    {
+      "id": "g16-jj-20250118-0215",
+      "videoId": "g16-jj-20250118",
+      "time": "00:02:15",
+      "kind": "frame",
+      "note": "高处俯看铺地步道及成排红色灯架，左侧密集低矮坡瓦顶和内院，右侧多栋白边折线檐、红砖色新楼，远处为高层街坊。",
+      "proof": "tests/footage/16/wudian-135.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "g16-jj-20250118-0218",
+      "videoId": "g16-jj-20250118",
+      "time": "00:02:18",
+      "kind": "frame",
+      "note": "另一方向的斜俯视。左部新楼有灰白收边和折坡瓦顶，右侧为低矮旧街房，中央有大型白色活动装置，装置不得作为建筑几何。",
+      "proof": "tests/footage/16/wudian-138.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "g16-jj-20250118-0219",
+      "videoId": "g16-jj-20250118",
+      "time": "00:02:19",
+      "kind": "frame",
+      "note": "临广场的新楼正立面有“超级安踏”招牌和右缘数字 8，两层可见，左部通高玻璃分格，右部深红砖色柱墩，首层玻璃门。",
+      "proof": "tests/footage/16/wudian-139.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "g16-jj-20250118-0221",
+      "videoId": "g16-jj-20250118",
+      "time": "00:02:21",
+      "kind": "frame",
+      "note": "可用店招、右侧 8 字牌及左侧社区服务中心邻接关系复查同一面。上层可见深框横窗，红棕瓦顶边缘为浅灰白色，前景装置遮住中部底层。",
+      "proof": "tests/footage/16/wudian-141.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "g16-jj-20250118-0223",
+      "videoId": "g16-jj-20250118",
+      "time": "00:02:23",
+      "kind": "frame",
+      "note": "另一街段左侧上下两排拱券、浅色栏杆、红砖色柱和檐下平带，右侧红砖墙上有一排镂空小栏杆。灯架沿步道连续排布。",
+      "proof": "tests/footage/16/wudian-143.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "g16-opera-86",
+      "videoId": "g16-opera",
+      "time": "00:01:26",
+      "kind": "frame",
+      "note": "航拍向前推进。右侧多排矮屋顶后，独立木构戏台背面有长出檐和两端翘起的高脊。左后有窄塔，隔着低矮红厝和前场。",
+      "proof": "tests/footage/16/opera-86.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "g16-opera-88",
+      "videoId": "g16-opera",
+      "time": "00:01:28",
+      "kind": "frame",
+      "note": "右侧戏台屋面有清楚的陶色瓦垄、浅色弧形脊和挑角。下方木背板有竖向框，沿台一侧露空。背景及前景的多排坡瓦不属于该单体。",
+      "proof": "tests/footage/16/opera-88.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "g16-opera-89",
+      "videoId": "g16-opera",
+      "time": "00:01:29",
+      "kind": "frame",
+      "note": "右侧侧边高出相邻房屋的独立檐角清楚。中部有树和广场人群，戏台下沿被近处房顶遮挡，不推出入开口、层数和总高。",
+      "proof": "tests/footage/16/opera-89.jpg",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "streets": [
+    {
+      "streetId": "jn-r2-road-d1c3a560306ae42a",
+      "attachmentOnly": true,
+      "frameIds": [
+        "g16-opera-86",
+        "g16-opera-88",
+        "g16-opera-89"
+      ],
+      "anchors": [
+        "核定梧林戏台所属现有步道",
+        "建筑后檐被矮屋包围，前场有草地和树"
+      ],
+      "note": "戏台只作为步道关联楼体，航拍未独立核定路面范围。"
+    }
+  ],
+  "buildings": [
+    {
+      "buildingId": "jn-r2-building-osm-way-1217925579-p01-jn",
+      "name": "梧林戏台 · 燕尾瓦檐",
+      "streetId": "jn-r2-road-d1c3a560306ae42a",
+      "frameIds": [
+        "g16-opera-86",
+        "g16-opera-88",
+        "g16-opera-89"
+      ],
+      "region": [
+        0.726,
+        0.29,
+        0.984,
+        0.568
+      ],
+      "anchors": [
+        "戏剧周航拍右侧唯一高挑木构戏台，原始 OSM way/1217925579 同名戏台为独立小矩形，区别于 01:30 后切出的临时水上活动台。",
+        "画面左后侧为短廊围护的窄枪楼，戏台在右，之间有一组红厝和开敞步行场地。底图戏台位于修养楼东偏北，分隔约 68 米，方向和隔开的楼排符合该关系。",
+        "晋江新塘街道 2020 年梧林传统村落戏台工程明确为木结构。只用于复核对象，不将工程尺寸视作镜头实测。"
+      ],
+      "note": "只记录戏台檐瓦与屋脊局部。前景遮挡台基，未看清入口朝向，不按推估墙体补门窗。保留原 7.2 米游戏体量。",
+      "params": {
+        "roofType": {
+          "value": "minnan",
+          "method": "visible",
+          "frameIds": [
+            "g16-opera-86",
+            "g16-opera-88",
+            "g16-opera-89"
+          ],
+          "note": "01:26–01:29 挑起的双端屋脊、两端翘角及侧坡相接，按闽南式局部表达。"
+        },
+        "roof": {
+          "value": "#bf967d",
+          "method": "estimate",
+          "frameIds": [
+            "g16-opera-88"
+          ],
+          "note": "01:28 原解码 1280×720 画面，屋面中段 x=1030–1109、y=252–279，逐通道中位数 191、150、125，受新闻曝光和光线影响。"
+        },
+        "eave": {
+          "value": "tile",
+          "method": "visible",
+          "frameIds": [
+            "g16-opera-88",
+            "g16-opera-89"
+          ],
+          "note": "檐下有连续深色出挑带，其上密排瓦垄从屋脊延至檐端。"
+        },
+        "trim": {
+          "value": "#8e4e35",
+          "method": "estimate",
+          "frameIds": [
+            "g16-opera-88"
+          ],
+          "note": "01:28 原画面木构背板上部 x=1061–1084、y=330–349 的 RGB 中位值 142、78、53。用于长檐下木构分色，不能外推至其他墙面。"
+        },
+        "material": {
+          "value": "wood",
+          "method": "estimate",
+          "frameIds": [
+            "g16-opera-86",
+            "g16-opera-88"
+          ],
+          "note": "侧柱及檐下框板呈木构外观，结合新塘街道公开戏台木结构工程说明复核。只用于檐下构件，不推定整楼墙体或木料树种。"
+        }
+      }
+    }
+  ]
+}

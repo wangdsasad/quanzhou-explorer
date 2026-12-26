@@ -1,0 +1,4018 @@
+[
+ {
+  "id": "jn-r2-road-007239151722e6e4",
+  "station": 14.109,
+  "p": [
+   -4601.826,
+   9110.559
+  ],
+  "road": [
+   306824148
+  ],
+  "ways": [
+   [
+    306824148,
+    0.001,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    769674604,
+    0.954,
+    {
+     "waterway": "stream"
+    }
+   ],
+   [
+    974394847,
+    12.452,
+    {
+     "highway": "residential"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-024024ac993285d4",
+  "station": 79.193,
+  "p": [
+   -5098.09,
+   7086.902
+  ],
+  "road": [
+   1103899586
+  ],
+  "ways": [
+   [
+    1103899586,
+    0.0,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1113153960,
+    50.043,
+    {
+     "bridge": "yes",
+     "highway": "living_street",
+     "layer": "1"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-17139f123b3bd5f3",
+  "station": 833.058,
+  "p": [
+   -1963.377,
+   3842.678
+  ],
+  "road": [
+   219409106,
+   1553397055,
+   1569167882
+  ],
+  "ways": [
+   [
+    1553397055,
+    0.001,
+    {
+     "highway": "secondary",
+     "name": "池峰路"
+    }
+   ],
+   [
+    663601191,
+    7.857,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1516643857,
+    8.085,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    1553397050,
+    12.793,
+    {
+     "bridge": "yes",
+     "highway": "construction",
+     "layer": "1",
+     "name": "池峰路"
+    }
+   ],
+   [
+    1553397064,
+    27.872,
+    {
+     "bridge": "yes",
+     "highway": "construction",
+     "layer": "1",
+     "name": "池峰路"
+    }
+   ],
+   [
+    1516643852,
+    29.0,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643856,
+    46.548,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1553397051,
+    78.178,
+    {
+     "bridge": "yes",
+     "highway": "construction",
+     "layer": "1",
+     "name": "池峰路"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-17adef58bf548598",
+  "station": 185.715,
+  "p": [
+   -45.078,
+   7308.285
+  ],
+  "road": [
+   1564800993
+  ],
+  "ways": [
+   [
+    1564800993,
+    0.0,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1354600089,
+    0.868,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-186cb40e940b41f3",
+  "station": 414.763,
+  "p": [
+   -964.36,
+   3100.642
+  ],
+  "road": [
+   663542388
+  ],
+  "ways": [
+   [
+    663542388,
+    0.003,
+    {
+     "highway": "primary"
+    }
+   ],
+   [
+    1516643849,
+    8.363,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    649717667,
+    13.412,
+    {
+     "highway": "primary"
+    }
+   ],
+   [
+    304108687,
+    13.472,
+    {
+     "highway": "trunk_link"
+    }
+   ],
+   [
+    361070550,
+    30.979,
+    {
+     "bridge": "viaduct",
+     "highway": "trunk_link",
+     "layer": "1"
+    }
+   ],
+   [
+    1516643846,
+    37.32,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643848,
+    39.816,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1562532872,
+    52.65,
+    {
+     "bridge": "yes",
+     "foot": "designated",
+     "highway": "cycleway",
+     "layer": "1"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-18e23470d9cee192",
+  "station": 25.68,
+  "p": [
+   -6247.527,
+   5277.039
+  ],
+  "road": [
+   769015805
+  ],
+  "ways": [
+   [
+    769015805,
+    0.002,
+    {
+     "highway": "secondary"
+    }
+   ],
+   [
+    1220988864,
+    0.119,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "drain"
+    }
+   ],
+   [
+    1220988863,
+    13.516,
+    {
+     "waterway": "drain"
+    }
+   ],
+   [
+    1220988858,
+    19.312,
+    {
+     "waterway": "drain"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-23d0015935b8390a",
+  "station": 508.753,
+  "p": [
+   4776.644,
+   14011.755
+  ],
+  "road": [
+   663542359,
+   1517121925
+  ],
+  "ways": [
+   [
+    1517121925,
+    0.001,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1471459093,
+    8.706,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    470596568,
+    9.556,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1517121904,
+    10.322,
+    {
+     "bridge": "yes",
+     "highway": "construction",
+     "layer": "1",
+     "name": "晋新路"
+    }
+   ],
+   [
+    1517121905,
+    45.166,
+    {
+     "bridge": "yes",
+     "highway": "construction",
+     "layer": "1",
+     "name": "晋新路"
+    }
+   ],
+   [
+    1471459092,
+    51.732,
+    {
+     "waterway": "river"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-251742018378d77f",
+  "station": 466.533,
+  "p": [
+   -193.495,
+   7746.912
+  ],
+  "road": [
+   1457433219
+  ],
+  "ways": [
+   [
+    1457433219,
+    0.002,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1334090145,
+    1.435,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-2b1f422b9ab5276d",
+  "station": 477.852,
+  "p": [
+   -1794.092,
+   3621.616
+  ],
+  "road": [
+   663601193
+  ],
+  "ways": [
+   [
+    663601193,
+    0.001,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    219410518,
+    5.868,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1516643853,
+    8.854,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    303902382,
+    20.608,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643852,
+    41.566,
+    {
+     "waterway": "river"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-35ec09edb730485c",
+  "station": 1084.609,
+  "p": [
+   -86.102,
+   7519.726
+  ],
+  "road": [
+   663542374
+  ],
+  "ways": [
+   [
+    663542374,
+    0.002,
+    {
+     "highway": "secondary",
+     "name": "绿洲路"
+    }
+   ],
+   [
+    1354600089,
+    1.644,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-3844b67138499e3b",
+  "station": 765.476,
+  "p": [
+   -2004.377,
+   3857.283
+  ],
+  "road": [
+   329420549,
+   1553397054
+  ],
+  "ways": [
+   [
+    1553397054,
+    0.001,
+    {
+     "highway": "secondary",
+     "name": "池峰路"
+    }
+   ],
+   [
+    1516643857,
+    8.33,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643856,
+    9.999,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1553397064,
+    14.374,
+    {
+     "bridge": "yes",
+     "highway": "construction",
+     "layer": "1",
+     "name": "池峰路"
+    }
+   ],
+   [
+    1553397050,
+    29.411,
+    {
+     "bridge": "yes",
+     "highway": "construction",
+     "layer": "1",
+     "name": "池峰路"
+    }
+   ],
+   [
+    1516643852,
+    68.667,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1553397051,
+    79.685,
+    {
+     "bridge": "yes",
+     "highway": "construction",
+     "layer": "1",
+     "name": "池峰路"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-38b17fcd27eca25f",
+  "station": 0,
+  "p": [
+   -1190.68,
+   3145.15
+  ],
+  "road": [
+   1553376995
+  ],
+  "ways": [
+   [
+    219409115,
+    0.002,
+    {
+     "highway": "primary",
+     "name": "泉安北路"
+    }
+   ],
+   [
+    1553376995,
+    0.003,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1516643847,
+    8.775,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643850,
+    26.167,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643848,
+    40.989,
+    {
+     "waterway": "river"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-409733d1e280a467",
+  "station": 1.995,
+  "p": [
+   -4237.667,
+   6794.293
+  ],
+  "road": [
+   1585890819
+  ],
+  "ways": [
+   [
+    1585890819,
+    0.001,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1585890850,
+    1.523,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "stream"
+    }
+   ],
+   [
+    303788440,
+    1.939,
+    {
+     "highway": "residential",
+     "name": "雅泰路"
+    }
+   ],
+   [
+    1113153959,
+    15.097,
+    {
+     "waterway": "stream"
+    }
+   ],
+   [
+    1585890849,
+    67.096,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-409819ecdd926229",
+  "station": 244.779,
+  "p": [
+   -268.861,
+   7750.911
+  ],
+  "road": [
+   1457433219
+  ],
+  "ways": [
+   [
+    1457433219,
+    0.0,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1334090145,
+    0.994,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-55d8fbf1355b2430",
+  "station": 0,
+  "p": [
+   856.87,
+   7303.34
+  ],
+  "road": [
+   663542373
+  ],
+  "ways": [
+   [
+    663542381,
+    0.001,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    363724496,
+    0.003,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    663542373,
+    0.004,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1354600089,
+    0.495,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-5640b784618413cb",
+  "station": 175.872,
+  "p": [
+   225.495,
+   7743.945
+  ],
+  "road": [
+   1067869413
+  ],
+  "ways": [
+   [
+    1067869413,
+    0.001,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1334090145,
+    1.29,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-5640b784618413cb",
+  "station": 615.573,
+  "p": [
+   226.326,
+   7304.278
+  ],
+  "road": [
+   1067869413
+  ],
+  "ways": [
+   [
+    1067869413,
+    0.003,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1354600089,
+    1.188,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-5c2fcf12e04e1f4c",
+  "station": 508.773,
+  "p": [
+   826.453,
+   13725.298
+  ],
+  "road": [
+   1185232530
+  ],
+  "ways": [
+   [
+    1185232530,
+    0.002,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1185232519,
+    0.591,
+    {
+     "waterway": "ditch"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-612dce473bf29de2",
+  "station": 1428.6,
+  "p": [
+   -1159.218,
+   3142.554
+  ],
+  "road": [
+   649717618
+  ],
+  "ways": [
+   [
+    649717618,
+    0.003,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1516643847,
+    8.529,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643848,
+    12.021,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643850,
+    56.863,
+    {
+     "waterway": "river"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-63112508454ddd45",
+  "station": 0,
+  "p": [
+   -473.48,
+   13783.4
+  ],
+  "road": [
+   1184677832
+  ],
+  "ways": [
+   [
+    1184671478,
+    0.001,
+    {
+     "highway": "service",
+     "name": "JJN Perimeter Rd"
+    }
+   ],
+   [
+    1184677832,
+    0.001,
+    {
+     "highway": "service"
+    }
+   ],
+   [
+    1184677834,
+    0.287,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "canal"
+    }
+   ],
+   [
+    1184677783,
+    6.139,
+    {
+     "highway": "service"
+    }
+   ],
+   [
+    1184677833,
+    10.497,
+    {
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1025992582,
+    14.722,
+    {
+     "natural": "water",
+     "water": "pond"
+    }
+   ],
+   [
+    1184677797,
+    19.565,
+    {
+     "waterway": "canal"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-64a7d395232d8e8c",
+  "station": 96.695,
+  "p": [
+   -96.746,
+   7772.435
+  ],
+  "road": [
+   1561388899
+  ],
+  "ways": [
+   [
+    1561388899,
+    0.0,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1354600089,
+    1.081,
+    {
+     "waterway": "stream"
+    }
+   ],
+   [
+    1334090145,
+    25.507,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-65f3ca2e719c76ba",
+  "station": 368.204,
+  "p": [
+   1296.666,
+   14516.164
+  ],
+  "road": [
+   1185232529
+  ],
+  "ways": [
+   [
+    1185232529,
+    0.004,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    768774802,
+    1.704,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-66c788c26732f808",
+  "station": 786.592,
+  "p": [
+   -3100.26,
+   18690.079
+  ],
+  "road": [
+   548159180
+  ],
+  "ways": [
+   [
+    548159180,
+    0.001,
+    {
+     "highway": "primary",
+     "name": "南英路"
+    }
+   ],
+   [
+    832196717,
+    1.41,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "stream"
+    }
+   ],
+   [
+    832196718,
+    18.236,
+    {
+     "waterway": "stream"
+    }
+   ],
+   [
+    1467696162,
+    23.159,
+    {
+     "bridge": "yes",
+     "highway": "primary_link",
+     "layer": "1"
+    }
+   ],
+   [
+    328910076,
+    24.505,
+    {
+     "name": "梧垵溪",
+     "waterway": "canal"
+    }
+   ],
+   [
+    1467696180,
+    32.579,
+    {
+     "bridge": "yes",
+     "highway": "primary_link",
+     "layer": "1"
+    }
+   ],
+   [
+    1467696146,
+    46.623,
+    {
+     "bridge": "yes",
+     "highway": "primary_link",
+     "layer": "1"
+    }
+   ],
+   [
+    1467696181,
+    60.565,
+    {
+     "bridge": "yes",
+     "highway": "primary_link",
+     "layer": "1"
+    }
+   ],
+   [
+    1467696156,
+    61.082,
+    {
+     "bridge": "yes",
+     "highway": "primary",
+     "layer": "2"
+    }
+   ],
+   [
+    1467696149,
+    70.665,
+    {
+     "bridge": "yes",
+     "highway": "primary",
+     "layer": "2"
+    }
+   ],
+   [
+    1467696145,
+    75.487,
+    {
+     "bridge": "yes",
+     "highway": "tertiary",
+     "layer": "1"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-6841e5165d365052",
+  "station": 614.467,
+  "p": [
+   -850.623,
+   12567.361
+  ],
+  "road": [
+   204533608
+  ],
+  "ways": [
+   [
+    204533608,
+    0.001,
+    {
+     "highway": "secondary"
+    }
+   ],
+   [
+    328910063,
+    3.159,
+    {
+     "waterway": "canal"
+    }
+   ],
+   [
+    204533607,
+    10.042,
+    {
+     "highway": "secondary",
+     "name": "迎宾路"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-6f2e861a336fe81d",
+  "station": 161.999,
+  "p": [
+   -1298.144,
+   14419.844
+  ],
+  "road": [
+   1184677799
+  ],
+  "ways": [
+   [
+    1184677799,
+    0.003,
+    {
+     "highway": "service"
+    }
+   ],
+   [
+    1025992585,
+    0.978,
+    {
+     "waterway": "stream"
+    }
+   ],
+   [
+    472159278,
+    14.468,
+    {
+     "highway": "residential"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-7a0c463ca9d7f80f",
+  "station": 363.196,
+  "p": [
+   -341.66,
+   10450.403
+  ],
+  "road": [
+   328903131,
+   650129768,
+   650129777
+  ],
+  "ways": [
+   [
+    650129777,
+    0.004,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    328910064,
+    3.595,
+    {
+     "waterway": "canal"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-82b2ddb65c397a41",
+  "station": 466.877,
+  "p": [
+   -1777.361,
+   3614.362
+  ],
+  "road": [
+   219410518
+  ],
+  "ways": [
+   [
+    219410518,
+    0.004,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1516643853,
+    8.533,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    663601191,
+    13.68,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    303902382,
+    15.644,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643852,
+    46.892,
+    {
+     "waterway": "river"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-874bda3c40d90255",
+  "station": 159.705,
+  "p": [
+   -1622.582,
+   3454.082
+  ],
+  "road": [
+   663601192
+  ],
+  "ways": [
+   [
+    663601192,
+    0.0,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1516643855,
+    8.486,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    303902382,
+    10.08,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643854,
+    10.742,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    219410518,
+    14.795,
+    {
+     "highway": "tertiary"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-8a69216a4a204286",
+  "station": 54.758,
+  "p": [
+   -3802.043,
+   7395.492
+  ],
+  "road": [
+   1090938933
+  ],
+  "ways": [
+   [
+    1090938933,
+    0.0,
+    {
+     "highway": "unclassified"
+    }
+   ],
+   [
+    219395946,
+    23.018,
+    {
+     "name": "九十九溪",
+     "waterway": "river"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-8a69216a4a204286",
+  "station": 249.62,
+  "p": [
+   -3694.625,
+   7236.061
+  ],
+  "road": [
+   1090938933
+  ],
+  "ways": [
+   [
+    1090938933,
+    0.004,
+    {
+     "highway": "unclassified"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-97c8998326d30d34",
+  "station": 137.644,
+  "p": [
+   858.784,
+   7305.586
+  ],
+  "road": [
+   363724496
+  ],
+  "ways": [
+   [
+    363724496,
+    0.001,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1354600089,
+    1.736,
+    {
+     "waterway": "stream"
+    }
+   ],
+   [
+    663542373,
+    2.941,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    663542381,
+    2.947,
+    {
+     "highway": "residential"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-9aeb4168d7633cc8",
+  "station": 218.493,
+  "p": [
+   654.573,
+   7304.785
+  ],
+  "road": [
+   663542380
+  ],
+  "ways": [
+   [
+    663542380,
+    0.001,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1354600089,
+    1.521,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-9b43f67fb1ce1531",
+  "station": 131.986,
+  "p": [
+   -2236.897,
+   2942.213
+  ],
+  "road": [
+   1569167896
+  ],
+  "ways": [
+   [
+    1569167896,
+    0.001,
+    {
+     "highway": "service"
+    }
+   ],
+   [
+    1569167894,
+    0.059,
+    {
+     "natural": "water",
+     "water": "lake"
+    }
+   ],
+   [
+    1569167897,
+    8.799,
+    {
+     "highway": "service"
+    }
+   ],
+   [
+    1569167908,
+    9.975,
+    {
+     "highway": "service"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-a786dd14f8c08b7d",
+  "station": 233.004,
+  "p": [
+   -389.155,
+   10251.516
+  ],
+  "road": [
+   1107056542
+  ],
+  "ways": [
+   [
+    1107056542,
+    0.0,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    328910064,
+    3.071,
+    {
+     "waterway": "canal"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-b2d36b76228ca15d",
+  "station": 774.187,
+  "p": [
+   -80.636,
+   7493.648
+  ],
+  "road": [
+   663542375
+  ],
+  "ways": [
+   [
+    663542375,
+    0.003,
+    {
+     "highway": "secondary",
+     "name": "绿洲路"
+    }
+   ],
+   [
+    1354600089,
+    1.683,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-b9897fc46bc5b9c0",
+  "station": 505.719,
+  "p": [
+   -862.151,
+   12571.913
+  ],
+  "road": [
+   204533607
+  ],
+  "ways": [
+   [
+    204533607,
+    0.002,
+    {
+     "highway": "secondary",
+     "name": "迎宾路"
+    }
+   ],
+   [
+    328910063,
+    3.052,
+    {
+     "waterway": "canal"
+    }
+   ],
+   [
+    204533608,
+    9.948,
+    {
+     "highway": "secondary"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-be90e360db6849ea",
+  "station": 1430.045,
+  "p": [
+   -1174.871,
+   3143.461
+  ],
+  "road": [
+   649717620,
+   1569167881
+  ],
+  "ways": [
+   [
+    649717620,
+    0.001,
+    {
+     "highway": "primary",
+     "name": "泉安北路"
+    }
+   ],
+   [
+    1516643847,
+    8.268,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643848,
+    25.524,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643850,
+    41.377,
+    {
+     "waterway": "river"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-bea0ccfd6e902519",
+  "station": 221.393,
+  "p": [
+   -351.546,
+   16090.842
+  ],
+  "road": [
+   1467700929
+  ],
+  "ways": [
+   [
+    1467700929,
+    0.0,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1467700931,
+    1.612,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "stream"
+    }
+   ],
+   [
+    907146127,
+    12.577,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1105013300,
+    28.049,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-c1a4d1595f876bbc",
+  "station": 0,
+  "p": [
+   856.87,
+   7303.34
+  ],
+  "road": [
+   363724496,
+   663542382
+  ],
+  "ways": [
+   [
+    663542381,
+    0.001,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    363724496,
+    0.003,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    663542373,
+    0.004,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1354600089,
+    0.495,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-c49840c8731d3d7d",
+  "station": 148.341,
+  "p": [
+   -4405.758,
+   18505.469
+  ],
+  "road": [
+   590137458
+  ],
+  "ways": [
+   [
+    590137458,
+    0.003,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    832196718,
+    0.917,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-ca4aca8e905d5bf7",
+  "station": 125.707,
+  "p": [
+   -996.222,
+   3093.936
+  ],
+  "road": [
+   611647492
+  ],
+  "ways": [
+   [
+    611647492,
+    0.003,
+    {
+     "highway": "secondary"
+    }
+   ],
+   [
+    1516643849,
+    8.842,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643848,
+    10.898,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    304108687,
+    11.387,
+    {
+     "highway": "trunk_link"
+    }
+   ],
+   [
+    361070550,
+    50.232,
+    {
+     "bridge": "viaduct",
+     "highway": "trunk_link",
+     "layer": "1"
+    }
+   ],
+   [
+    1516643846,
+    67.906,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1562532872,
+    77.326,
+    {
+     "bridge": "yes",
+     "foot": "designated",
+     "highway": "cycleway",
+     "layer": "1"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-cad3d81898493f16",
+  "station": 183.989,
+  "p": [
+   -274.475,
+   10705.211
+  ],
+  "road": [
+   328903127
+  ],
+  "ways": [
+   [
+    328903127,
+    0.001,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    328910064,
+    3.184,
+    {
+     "waterway": "canal"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-cae70387e10fb815",
+  "station": 634.003,
+  "p": [
+   -3082.329,
+   18695.256
+  ],
+  "road": [
+   837706739
+  ],
+  "ways": [
+   [
+    837706739,
+    0.002,
+    {
+     "highway": "primary",
+     "name": "南英路"
+    }
+   ],
+   [
+    832196717,
+    1.336,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "stream"
+    }
+   ],
+   [
+    328910076,
+    6.151,
+    {
+     "name": "梧垵溪",
+     "waterway": "canal"
+    }
+   ],
+   [
+    1467696146,
+    29.105,
+    {
+     "bridge": "yes",
+     "highway": "primary_link",
+     "layer": "1"
+    }
+   ],
+   [
+    832196718,
+    36.666,
+    {
+     "waterway": "stream"
+    }
+   ],
+   [
+    1467696162,
+    41.129,
+    {
+     "bridge": "yes",
+     "highway": "primary_link",
+     "layer": "1"
+    }
+   ],
+   [
+    1467696180,
+    51.229,
+    {
+     "bridge": "yes",
+     "highway": "primary_link",
+     "layer": "1"
+    }
+   ],
+   [
+    1467696145,
+    57.374,
+    {
+     "bridge": "yes",
+     "highway": "tertiary",
+     "layer": "1"
+    }
+   ],
+   [
+    1467696156,
+    60.922,
+    {
+     "bridge": "yes",
+     "highway": "primary",
+     "layer": "2"
+    }
+   ],
+   [
+    1467696181,
+    65.634,
+    {
+     "bridge": "yes",
+     "highway": "primary_link",
+     "layer": "1"
+    }
+   ],
+   [
+    1467696149,
+    70.967,
+    {
+     "bridge": "yes",
+     "highway": "primary",
+     "layer": "2"
+    }
+   ],
+   [
+    1467696171,
+    75.823,
+    {
+     "bridge": "yes",
+     "highway": "primary_link",
+     "layer": "2"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-cb059a8beea99db4",
+  "station": 22.663,
+  "p": [
+   -1956.74,
+   3837.013
+  ],
+  "road": [
+   663601191
+  ],
+  "ways": [
+   [
+    663601191,
+    0.001,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1516643857,
+    8.28,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    1553397055,
+    8.725,
+    {
+     "highway": "secondary",
+     "name": "池峰路"
+    }
+   ],
+   [
+    1516643852,
+    20.841,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1553397050,
+    21.459,
+    {
+     "bridge": "yes",
+     "highway": "construction",
+     "layer": "1",
+     "name": "池峰路"
+    }
+   ],
+   [
+    1553397064,
+    36.533,
+    {
+     "bridge": "yes",
+     "highway": "construction",
+     "layer": "1",
+     "name": "池峰路"
+    }
+   ],
+   [
+    1516643856,
+    55.189,
+    {
+     "waterway": "river"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-cb059a8beea99db4",
+  "station": 288.19,
+  "p": [
+   -1791.475,
+   3645.715
+  ],
+  "road": [
+   663601191
+  ],
+  "ways": [
+   [
+    663601191,
+    0.005,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1516643853,
+    8.726,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    219410518,
+    13.737,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    663601193,
+    14.953,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1516643852,
+    18.552,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    303902382,
+    43.729,
+    {
+     "waterway": "river"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-cfd3285f50e794f7",
+  "station": 38.987,
+  "p": [
+   -922.797,
+   7734.48
+  ],
+  "road": [
+   833213314
+  ],
+  "ways": [
+   [
+    833213314,
+    0.001,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1334090145,
+    1.14,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-d388b8978e3ee3d4",
+  "station": 141.853,
+  "p": [
+   55.094,
+   8123.732
+  ],
+  "road": [
+   1457433218
+  ],
+  "ways": [
+   [
+    1457433218,
+    0.0,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1354600089,
+    1.382,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-d41ff1869ba2b37d",
+  "station": 943.558,
+  "p": [
+   3727.217,
+   14539.053
+  ],
+  "road": [
+   329263072,
+   470596550
+  ],
+  "ways": [
+   [
+    329263072,
+    0.001,
+    {
+     "highway": "secondary"
+    }
+   ],
+   [
+    1471459097,
+    8.211,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    405698640,
+    8.57,
+    {
+     "highway": "secondary",
+     "name": "鞋都路"
+    }
+   ],
+   [
+    1471459096,
+    25.215,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1471459092,
+    28.975,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    407994706,
+    29.679,
+    {
+     "bridge": "yes",
+     "highway": "primary",
+     "layer": "1"
+    }
+   ],
+   [
+    407994707,
+    44.008,
+    {
+     "bridge": "yes",
+     "highway": "primary",
+     "layer": "1"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-dc222dd63642a12a",
+  "station": 162.743,
+  "p": [
+   -31.907,
+   7976.9
+  ],
+  "road": [
+   1457433217
+  ],
+  "ways": [
+   [
+    1457433217,
+    0.003,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1354600089,
+    1.329,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-de41dcc1fd04be80",
+  "station": 66.37,
+  "p": [
+   -865.523,
+   14465.184
+  ],
+  "road": [
+   472159278
+  ],
+  "ways": [
+   [
+    472159278,
+    0.001,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1184677796,
+    3.958,
+    {
+     "waterway": "canal"
+    }
+   ],
+   [
+    1025992585,
+    11.32,
+    {
+     "waterway": "stream"
+    }
+   ],
+   [
+    1184677797,
+    22.19,
+    {
+     "waterway": "canal"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-df423c5c3dd250a0",
+  "station": 102.267,
+  "p": [
+   -982.137,
+   12733.324
+  ],
+  "road": [
+   328910075
+  ],
+  "ways": [
+   [
+    328910075,
+    0.001,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    328910063,
+    3.792,
+    {
+     "waterway": "canal"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-e0adf01eedbff800",
+  "station": 5318.47,
+  "p": [
+   -475.381,
+   13791.077
+  ],
+  "road": [
+   1184671478
+  ],
+  "ways": [
+   [
+    1184671478,
+    0.001,
+    {
+     "highway": "service",
+     "name": "JJN Perimeter Rd"
+    }
+   ],
+   [
+    1184677834,
+    3.792,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "canal"
+    }
+   ],
+   [
+    1184677832,
+    7.91,
+    {
+     "highway": "service"
+    }
+   ],
+   [
+    1184677783,
+    12.289,
+    {
+     "highway": "service"
+    }
+   ],
+   [
+    1184677797,
+    13.037,
+    {
+     "waterway": "canal"
+    }
+   ],
+   [
+    1184677833,
+    17.987,
+    {
+     "waterway": "ditch"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-e4e01b0e75b12d2d",
+  "station": 503.377,
+  "p": [
+   -1191.306,
+   3127.497
+  ],
+  "road": [
+   219409115
+  ],
+  "ways": [
+   [
+    219409115,
+    0.0,
+    {
+     "highway": "primary",
+     "name": "泉安北路"
+    }
+   ],
+   [
+    1516643847,
+    8.876,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643850,
+    26.852,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643848,
+    40.337,
+    {
+     "waterway": "river"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-e6750a39107f808c",
+  "station": 60.473,
+  "p": [
+   3746.315,
+   14546.832
+  ],
+  "road": [
+   405698640
+  ],
+  "ways": [
+   [
+    405698640,
+    0.002,
+    {
+     "highway": "secondary",
+     "name": "鞋都路"
+    }
+   ],
+   [
+    1471459097,
+    8.973,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    329263072,
+    9.125,
+    {
+     "highway": "secondary"
+    }
+   ],
+   [
+    1471459092,
+    18.683,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1471459096,
+    36.365,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    407994706,
+    47.145,
+    {
+     "bridge": "yes",
+     "highway": "primary",
+     "layer": "1"
+    }
+   ],
+   [
+    407994707,
+    61.488,
+    {
+     "bridge": "yes",
+     "highway": "primary",
+     "layer": "1"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-e8797e53abb6134e",
+  "station": 613.086,
+  "p": [
+   -334.583,
+   16083.119
+  ],
+  "road": [
+   907146127
+  ],
+  "ways": [
+   [
+    907146127,
+    0.002,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1467700931,
+    1.574,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "stream"
+    }
+   ],
+   [
+    1467700929,
+    12.038,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1105013300,
+    46.394,
+    {
+     "waterway": "stream"
+    }
+   ],
+   [
+    1467700930,
+    68.459,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-e9089c47adeb5827",
+  "station": 46.963,
+  "p": [
+   -93.101,
+   11156.582
+  ],
+  "road": [
+   1112176447
+  ],
+  "ways": [
+   [
+    1112176447,
+    0.001,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    328910064,
+    3.228,
+    {
+     "waterway": "canal"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-e9ef6c2df5a14a02",
+  "station": 400.07,
+  "p": [
+   2865.111,
+   17157.626
+  ],
+  "road": [
+   471396012
+  ],
+  "ways": [
+   [
+    471396012,
+    0.002,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    328910076,
+    3.411,
+    {
+     "name": "梧垵溪",
+     "waterway": "canal"
+    }
+   ],
+   [
+    471396013,
+    11.601,
+    {
+     "highway": "tertiary"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-e9f883083f574b9a",
+  "station": 56.248,
+  "p": [
+   -3291.416,
+   3615.612
+  ],
+  "road": [
+   405550221,
+   548159167
+  ],
+  "ways": [
+   [
+    548159167,
+    0.002,
+    {
+     "highway": "primary"
+    }
+   ],
+   [
+    1585890852,
+    0.985,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "stream"
+    }
+   ],
+   [
+    261274137,
+    5.047,
+    {
+     "waterway": "stream"
+    }
+   ],
+   [
+    405550219,
+    17.096,
+    {
+     "bridge": "viaduct",
+     "highway": "trunk",
+     "layer": "1"
+    }
+   ],
+   [
+    405550215,
+    38.102,
+    {
+     "bridge": "viaduct",
+     "highway": "trunk",
+     "layer": "1"
+    }
+   ],
+   [
+    1562677738,
+    54.072,
+    {
+     "bridge": "yes",
+     "highway": "primary",
+     "layer": "1"
+    }
+   ],
+   [
+    1585890851,
+    68.567,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-ec19fbbe6d508d5b",
+  "station": 1037.571,
+  "p": [
+   -288.46,
+   13403.68
+  ],
+  "road": [
+   768796620
+  ],
+  "ways": [
+   [
+    1184671505,
+    0.001,
+    {
+     "access": "private",
+     "highway": "service"
+    }
+   ],
+   [
+    768796620,
+    0.003,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1184677833,
+    0.153,
+    {
+     "waterway": "ditch"
+    }
+   ],
+   [
+    360908457,
+    4.176,
+    {
+     "highway": "secondary"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-f2fcbfaf5a18190e",
+  "station": 524.867,
+  "p": [
+   2854.233,
+   17149.476
+  ],
+  "road": [
+   471396013
+  ],
+  "ways": [
+   [
+    471396013,
+    0.001,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    328910076,
+    3.625,
+    {
+     "name": "梧垵溪",
+     "waterway": "canal"
+    }
+   ],
+   [
+    471396012,
+    11.617,
+    {
+     "highway": "tertiary"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-f6c419a7ed6aa7a3",
+  "station": 1745.012,
+  "p": [
+   -943.874,
+   3109.022
+  ],
+  "road": [
+   649717667
+  ],
+  "ways": [
+   [
+    649717667,
+    0.004,
+    {
+     "highway": "primary"
+    }
+   ],
+   [
+    1516643849,
+    8.634,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    611647491,
+    9.849,
+    {
+     "highway": "trunk_link"
+    }
+   ],
+   [
+    663542388,
+    14.128,
+    {
+     "highway": "primary"
+    }
+   ],
+   [
+    1516643846,
+    23.999,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    361070550,
+    29.565,
+    {
+     "bridge": "viaduct",
+     "highway": "trunk_link",
+     "layer": "1"
+    }
+   ],
+   [
+    1562532872,
+    38.828,
+    {
+     "bridge": "yes",
+     "foot": "designated",
+     "highway": "cycleway",
+     "layer": "1"
+    }
+   ],
+   [
+    1516643848,
+    60.776,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    304108694,
+    61.964,
+    {
+     "bridge": "viaduct",
+     "highway": "trunk_link",
+     "layer": "1"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-f714f7050d9623cd",
+  "station": 950.74,
+  "p": [
+   -1459.519,
+   3294.083
+  ],
+  "road": [
+   219409107,
+   219410520
+  ],
+  "ways": [
+   [
+    219409107,
+    0.0,
+    {
+     "highway": "secondary"
+    }
+   ],
+   [
+    1516643851,
+    8.755,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    219410520,
+    14.245,
+    {
+     "highway": "secondary"
+    }
+   ],
+   [
+    1516643854,
+    19.021,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643850,
+    37.612,
+    {
+     "waterway": "river"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-f714f7050d9623cd",
+  "station": 1526.397,
+  "p": [
+   -1434.987,
+   3297.827
+  ],
+  "road": [
+   219409107,
+   219410520
+  ],
+  "ways": [
+   [
+    219410520,
+    0.005,
+    {
+     "highway": "secondary"
+    }
+   ],
+   [
+    219410518,
+    5.847,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1516643851,
+    8.811,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "river"
+    }
+   ],
+   [
+    663601191,
+    14.499,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    219409107,
+    14.76,
+    {
+     "highway": "secondary"
+    }
+   ],
+   [
+    1516643850,
+    20.988,
+    {
+     "waterway": "river"
+    }
+   ],
+   [
+    1516643854,
+    35.527,
+    {
+     "waterway": "river"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "jn-r2-road-ffa02b0c8eb08683",
+  "station": 378.314,
+  "p": [
+   524.368,
+   7751.167
+  ],
+  "road": [
+   1457433218
+  ],
+  "ways": [
+   [
+    1457433218,
+    0.001,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    1334090145,
+    0.91,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "js-r2-241af86f9d3126",
+  "station": 0,
+  "p": [
+   -13674.46,
+   11324.48
+  ],
+  "road": [
+   589934514
+  ],
+  "ways": [
+   [
+    589934514,
+    0.003,
+    {
+     "highway": "tertiary"
+    }
+   ],
+   [
+    1019292127,
+    0.003,
+    {
+     "highway": "primary",
+     "name": "疏解公路"
+    }
+   ],
+   [
+    1098752519,
+    1.561,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-10794e8162edfc28",
+  "station": 734.876,
+  "p": [
+   -6552.676,
+   576.224
+  ],
+  "road": [
+   219409122
+  ],
+  "ways": [
+   [
+    219409122,
+    0.003,
+    {
+     "highway": "primary",
+     "name": "南环路"
+    }
+   ],
+   [
+    1017156548,
+    3.404,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "canal"
+    }
+   ],
+   [
+    779153626,
+    13.184,
+    {
+     "highway": "primary",
+     "name": "南环路"
+    }
+   ],
+   [
+    1017156547,
+    29.199,
+    {
+     "waterway": "canal"
+    }
+   ],
+   [
+    261274152,
+    34.004,
+    {
+     "name": "南渠",
+     "waterway": "canal"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-1ba15c837c5437e1",
+  "station": 0,
+  "p": [
+   -653.53,
+   1802.66
+  ],
+  "road": [
+   219409921
+  ],
+  "ways": [
+   [
+    219409921,
+    0.001,
+    {
+     "highway": "primary",
+     "name": "江滨北路"
+    }
+   ],
+   [
+    1346845887,
+    0.478,
+    {
+     "layer": "-1",
+     "name": "笋浯溪",
+     "tunnel": "culvert",
+     "waterway": "canal"
+    }
+   ],
+   [
+    229531821,
+    12.71,
+    {
+     "name": "笋浯溪",
+     "waterway": "canal"
+    }
+   ],
+   [
+    1346845886,
+    29.544,
+    {
+     "name": "笋浯溪",
+     "waterway": "canal"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-2cbfb2d65d3564a0",
+  "station": 358.485,
+  "p": [
+   -3479.042,
+   188.603
+  ],
+  "road": [
+   1209093377,
+   1558459609
+  ],
+  "ways": [
+   [
+    1558459609,
+    0.003,
+    {
+     "highway": "tertiary",
+     "name": "林荫大道"
+    }
+   ],
+   [
+    1346845927,
+    0.722,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1558459610,
+    10.548,
+    {
+     "highway": "secondary",
+     "name": "繁荣大道"
+    }
+   ],
+   [
+    1209093377,
+    14.517,
+    {
+     "highway": "tertiary",
+     "name": "林荫大道"
+    }
+   ],
+   [
+    1346845928,
+    73.192,
+    {
+     "waterway": "ditch"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-4c5a23ba5b3aba83",
+  "station": 35.292,
+  "p": [
+   -3332.697,
+   708.846
+  ],
+  "road": [
+   1558459606,
+   1558459610
+  ],
+  "ways": [
+   [
+    1558459606,
+    0.004,
+    {
+     "highway": "secondary",
+     "name": "繁荣大道"
+    }
+   ],
+   [
+    1346845935,
+    0.039,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "drain"
+    }
+   ],
+   [
+    1562677646,
+    8.593,
+    {
+     "highway": "footway"
+    }
+   ],
+   [
+    1558459607,
+    14.316,
+    {
+     "highway": "secondary",
+     "name": "繁荣大道"
+    }
+   ],
+   [
+    1562677647,
+    14.719,
+    {
+     "highway": "footway"
+    }
+   ],
+   [
+    1124393051,
+    17.281,
+    {
+     "waterway": "drain"
+    }
+   ],
+   [
+    1346845934,
+    32.259,
+    {
+     "waterway": "drain"
+    }
+   ],
+   [
+    1346845931,
+    58.328,
+    {
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1459373181,
+    58.471,
+    {
+     "waterway": "drain"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-4c5a23ba5b3aba83",
+  "station": 609.553,
+  "p": [
+   -3499.65,
+   160.144
+  ],
+  "road": [
+   1558459606,
+   1558459610
+  ],
+  "ways": [
+   [
+    1558459610,
+    0.0,
+    {
+     "highway": "secondary",
+     "name": "繁荣大道"
+    }
+   ],
+   [
+    1346845927,
+    0.656,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1346845926,
+    75.975,
+    {
+     "waterway": "ditch"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-5cf85a8dd187cc67",
+  "station": 545.464,
+  "p": [
+   -3655.84,
+   1414.32
+  ],
+  "road": [
+   1501124033
+  ],
+  "ways": [
+   [
+    1501124033,
+    0.003,
+    {
+     "highway": "primary",
+     "name": "南环路"
+    }
+   ],
+   [
+    1581377344,
+    0.342,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    261274146,
+    29.308,
+    {
+     "waterway": "canal"
+    }
+   ],
+   [
+    1556515213,
+    33.473,
+    {
+     "layer": "-1",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1346845893,
+    33.495,
+    {
+     "bridge": "yes",
+     "highway": "tertiary",
+     "layer": "1"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-607e2f6f1c0bf521",
+  "station": 167.135,
+  "p": [
+   -3364.192,
+   485.397
+  ],
+  "road": [
+   250003902
+  ],
+  "ways": [
+   [
+    250003902,
+    0.004,
+    {
+     "highway": "secondary",
+     "name": "笋江路"
+    }
+   ],
+   [
+    1346845930,
+    0.266,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    250003892,
+    9.638,
+    {
+     "highway": "secondary",
+     "name": "笋江路"
+    }
+   ],
+   [
+    1346845931,
+    26.751,
+    {
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1346845928,
+    28.032,
+    {
+     "waterway": "ditch"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-6e7a56f0aa2d83dc",
+  "station": 1266.552,
+  "p": [
+   566.398,
+   1404.333
+  ],
+  "road": [
+   303418794,
+   1568580749
+  ],
+  "ways": [
+   [
+    303418794,
+    0.0,
+    {
+     "highway": "primary",
+     "name": "温陵路"
+    }
+   ],
+   [
+    1022702855,
+    0.013,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "drain"
+    }
+   ],
+   [
+    1022702856,
+    4.019,
+    {
+     "waterway": "drain"
+    }
+   ],
+   [
+    1022702854,
+    4.027,
+    {
+     "waterway": "drain"
+    }
+   ],
+   [
+    1022702853,
+    5.675,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "drain"
+    }
+   ],
+   [
+    229531801,
+    9.668,
+    {
+     "highway": "steps"
+    }
+   ],
+   [
+    1022702857,
+    9.943,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "drain"
+    }
+   ],
+   [
+    1022702852,
+    13.698,
+    {
+     "waterway": "drain"
+    }
+   ],
+   [
+    176115627,
+    13.907,
+    {
+     "highway": "primary",
+     "name": "温陵路"
+    }
+   ],
+   [
+    1022702858,
+    17.979,
+    {
+     "waterway": "drain"
+    }
+   ],
+   [
+    229531806,
+    20.264,
+    {
+     "bridge": "yes",
+     "highway": "footway",
+     "layer": "1"
+    }
+   ],
+   [
+    1022702859,
+    20.396,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "drain"
+    }
+   ],
+   [
+    229531800,
+    25.58,
+    {
+     "bridge": "yes",
+     "highway": "footway",
+     "layer": "1"
+    }
+   ],
+   [
+    1022702850,
+    28.419,
+    {
+     "waterway": "drain"
+    }
+   ],
+   [
+    1229237044,
+    34.945,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "drain"
+    }
+   ],
+   [
+    1022702851,
+    53.054,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "drain"
+    }
+   ],
+   [
+    1194043360,
+    62.525,
+    {
+     "waterway": "drain"
+    }
+   ],
+   [
+    229531805,
+    65.889,
+    {
+     "bridge": "yes",
+     "highway": "footway",
+     "layer": "1"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-712ff5e83c875efc",
+  "station": 683.136,
+  "p": [
+   -3360.613,
+   494.354
+  ],
+  "road": [
+   250003892
+  ],
+  "ways": [
+   [
+    250003892,
+    0.001,
+    {
+     "highway": "secondary",
+     "name": "笋江路"
+    }
+   ],
+   [
+    1346845930,
+    0.169,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    250003902,
+    9.635,
+    {
+     "highway": "secondary",
+     "name": "笋江路"
+    }
+   ],
+   [
+    1562677641,
+    12.286,
+    {
+     "highway": "footway"
+    }
+   ],
+   [
+    1562677642,
+    13.941,
+    {
+     "highway": "footway"
+    }
+   ],
+   [
+    1346845931,
+    17.115,
+    {
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1346845928,
+    37.667,
+    {
+     "waterway": "ditch"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-78334728758d9aa6",
+  "station": 925.07,
+  "p": [
+   -3945.826,
+   1714.307
+  ],
+  "road": [
+   1553558019
+  ],
+  "ways": [
+   [
+    1553558019,
+    0.004,
+    {
+     "highway": "secondary",
+     "name": "池峰路"
+    }
+   ],
+   [
+    1556515217,
+    0.529,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1581377343,
+    4.084,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1556515216,
+    4.793,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1501124064,
+    12.426,
+    {
+     "highway": "trunk",
+     "name": "池峰路"
+    }
+   ],
+   [
+    1556515215,
+    45.088,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1556515214,
+    55.726,
+    {
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1556515213,
+    61.235,
+    {
+     "layer": "-1",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    261274152,
+    63.081,
+    {
+     "name": "南渠",
+     "waterway": "canal"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-84b80317ed17a2f1",
+  "station": 852.63,
+  "p": [
+   -3669.305,
+   1423.518
+  ],
+  "road": [
+   1501124031,
+   1501124046
+  ],
+  "ways": [
+   [
+    1501124031,
+    0.005,
+    {
+     "highway": "primary",
+     "name": "南环路"
+    }
+   ],
+   [
+    1581377344,
+    0.533,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1556515213,
+    17.196,
+    {
+     "layer": "-1",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1346845893,
+    45.461,
+    {
+     "bridge": "yes",
+     "highway": "tertiary",
+     "layer": "1"
+    }
+   ],
+   [
+    261274146,
+    45.592,
+    {
+     "waterway": "canal"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-913baf9f2aac8fd8",
+  "station": 71.764,
+  "p": [
+   -2175.915,
+   2404.038
+  ],
+  "road": [
+   250003915
+  ],
+  "ways": [
+   [
+    250003915,
+    0.004,
+    {
+     "highway": "tertiary",
+     "name": "兴贤路"
+    }
+   ],
+   [
+    1018279411,
+    3.87,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "canal"
+    }
+   ],
+   [
+    590137517,
+    11.658,
+    {
+     "highway": "tertiary_link"
+    }
+   ],
+   [
+    663601182,
+    14.968,
+    {
+     "highway": "residential"
+    }
+   ],
+   [
+    261274146,
+    18.085,
+    {
+     "waterway": "canal"
+    }
+   ],
+   [
+    1018279412,
+    19.588,
+    {
+     "waterway": "canal"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-a93391f795348954",
+  "station": 351.546,
+  "p": [
+   -6664.472,
+   -2944.664
+  ],
+  "road": [
+   219408220
+  ],
+  "ways": [
+   [
+    219408220,
+    0.002,
+    {
+     "highway": "primary",
+     "name": "江滨南路"
+    }
+   ],
+   [
+    1346845902,
+    1.301,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "stream"
+    }
+   ],
+   [
+    250003889,
+    11.771,
+    {
+     "highway": "primary",
+     "name": "江滨南路"
+    }
+   ],
+   [
+    1084556686,
+    30.834,
+    {
+     "waterway": "stream"
+    }
+   ],
+   [
+    1346845901,
+    43.02,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-b44d2e871eff76ef",
+  "station": 282.401,
+  "p": [
+   -3933.604,
+   1661.809
+  ],
+  "road": [
+   1501124073
+  ],
+  "ways": [
+   [
+    1501124073,
+    0.002,
+    {
+     "highway": "secondary",
+     "name": "池峰路"
+    }
+   ],
+   [
+    1581377343,
+    0.092,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1556515219,
+    4.814,
+    {
+     "highway": "living_street"
+    }
+   ],
+   [
+    1556515213,
+    7.335,
+    {
+     "layer": "-1",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1556515217,
+    49.848,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1556515216,
+    58.662,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "ditch"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-ce4e659f2f21a71a",
+  "station": 2431.919,
+  "p": [
+   -6552.736,
+   589.412
+  ],
+  "road": [
+   779153626
+  ],
+  "ways": [
+   [
+    779153626,
+    0.001,
+    {
+     "highway": "primary",
+     "name": "南环路"
+    }
+   ],
+   [
+    1017156548,
+    3.733,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "canal"
+    }
+   ],
+   [
+    219409122,
+    13.186,
+    {
+     "highway": "primary",
+     "name": "南环路"
+    }
+   ],
+   [
+    261274152,
+    23.047,
+    {
+     "name": "南渠",
+     "waterway": "canal"
+    }
+   ],
+   [
+    1017156547,
+    40.263,
+    {
+     "waterway": "canal"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-eb12d9f282ce70cf",
+  "station": 1365.79,
+  "p": [
+   -3346.336,
+   713.298
+  ],
+  "road": [
+   1558341675,
+   1558458665,
+   1558459607
+  ],
+  "ways": [
+   [
+    1558459607,
+    0.0,
+    {
+     "highway": "secondary",
+     "name": "繁荣大道"
+    }
+   ],
+   [
+    1346845935,
+    0.348,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "drain"
+    }
+   ],
+   [
+    1558459606,
+    14.341,
+    {
+     "highway": "secondary",
+     "name": "繁荣大道"
+    }
+   ],
+   [
+    1346845934,
+    17.918,
+    {
+     "waterway": "drain"
+    }
+   ],
+   [
+    1124393051,
+    31.627,
+    {
+     "waterway": "drain"
+    }
+   ],
+   [
+    1346845931,
+    72.667,
+    {
+     "waterway": "ditch"
+    }
+   ],
+   [
+    1459373181,
+    72.811,
+    {
+     "waterway": "drain"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lc-r2-osm-road-lc-f6360b1909e8f5a6",
+  "station": 2920.235,
+  "p": [
+   -6656.954,
+   -2954.516
+  ],
+  "road": [
+   250003889
+  ],
+  "ways": [
+   [
+    250003889,
+    0.003,
+    {
+     "highway": "primary",
+     "name": "江滨南路"
+    }
+   ],
+   [
+    1346845902,
+    0.942,
+    {
+     "layer": "-1",
+     "tunnel": "culvert",
+     "waterway": "stream"
+    }
+   ],
+   [
+    219408220,
+    11.778,
+    {
+     "highway": "primary",
+     "name": "江滨南路"
+    }
+   ],
+   [
+    1346845901,
+    30.827,
+    {
+     "waterway": "stream"
+    }
+   ],
+   [
+    1084556686,
+    43.005,
+    {
+     "waterway": "stream"
+    }
+   ]
+  ]
+ }
+]

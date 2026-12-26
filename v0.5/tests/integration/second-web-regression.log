@@ -1,0 +1,16 @@
+Web startup ms 7499
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: G should return to the exact street walking point
+    at file:///C:/Users/Administrator/Desktop/%E7%BD%91%E4%B8%8A%E6%B3%89%E5%B7%9E/v0.5/tools/test.mjs:280:9 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.16.0

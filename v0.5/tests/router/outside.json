@@ -1,0 +1,1066 @@
+[
+ {
+  "id": "fz-r2-30cbe1cdad6e93",
+  "name": "未命名道路段 ad6e93",
+  "town": "城东街道",
+  "entry": [
+   4803.71,
+   633.88
+  ],
+  "target": [
+   4803.71,
+   633.88
+  ],
+  "routeMs": 4,
+  "changed": false,
+  "original": {
+   "samples": 41,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 41,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5678.841434679541,
+   "steps": 18428
+  }
+ },
+ {
+  "id": "fz-r2-34307126bf34ff",
+  "name": "未命名道路段 bf34ff",
+  "town": "华大街道",
+  "entry": [
+   5789.86,
+   -2226.04
+  ],
+  "target": [
+   5789.86,
+   -2226.04
+  ],
+  "routeMs": 3,
+  "changed": false,
+  "original": {
+   "samples": 252,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 252,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 7113.272942490084,
+   "steps": 23054
+  }
+ },
+ {
+  "id": "fz-r2-3a12c7be02029d",
+  "name": "未命名道路段 02029d",
+  "town": "城东街道",
+  "entry": [
+   6623.97,
+   1048.37
+  ],
+  "target": [
+   6623.97,
+   1048.37
+  ],
+  "routeMs": 11,
+  "changed": false,
+  "original": {
+   "samples": 41,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 41,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 9670.28540902715,
+   "steps": 31365
+  }
+ },
+ {
+  "id": "fz-r2-3d68c0587f171b",
+  "name": "未命名道路段 7f171b",
+  "town": "城东街道",
+  "entry": [
+   6150.06,
+   606.67
+  ],
+  "target": [
+   6150.06,
+   606.67
+  ],
+  "routeMs": 8,
+  "changed": false,
+  "original": {
+   "samples": 317,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 317,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 7790.570194523095,
+   "steps": 25285
+  }
+ },
+ {
+  "id": "fz-r2-4439114de35b9c",
+  "name": "未命名道路段 e35b9c",
+  "town": "临海街道",
+  "entry": [
+   3230.91,
+   3170.76
+  ],
+  "target": [
+   3230.91,
+   3170.76
+  ],
+  "routeMs": 5,
+  "changed": false,
+  "original": {
+   "samples": 299,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 299,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5340.245546406651,
+   "steps": 17310
+  }
+ },
+ {
+  "id": "fz-r2-4e35b43a77bae6",
+  "name": "未命名道路段 77bae6",
+  "town": "城东街道",
+  "entry": [
+   6686.97,
+   1107.32
+  ],
+  "target": [
+   6686.97,
+   1107.32
+  ],
+  "routeMs": 9,
+  "changed": false,
+  "original": {
+   "samples": 124,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 124,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8632.944315664117,
+   "steps": 28046
+  }
+ },
+ {
+  "id": "fz-r2-67c061a8fcc7b2",
+  "name": "未命名道路段 fcc7b2",
+  "town": "东湖街道",
+  "entry": [
+   1387.56,
+   67.82
+  ],
+  "target": [
+   1387.56,
+   67.82
+  ],
+  "routeMs": 2,
+  "changed": false,
+  "original": {
+   "samples": 30,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 30,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 1456.8293223217622,
+   "steps": 4752
+  }
+ },
+ {
+  "id": "fz-r2-76d3a8e446189b",
+  "name": "未命名道路段 46189b",
+  "town": "城东街道",
+  "entry": [
+   6169.12,
+   764.09
+  ],
+  "target": [
+   6169.12,
+   764.09
+  ],
+  "routeMs": 8,
+  "changed": false,
+  "original": {
+   "samples": 40,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 40,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 7961.072833530851,
+   "steps": 25849
+  }
+ },
+ {
+  "id": "fz-r2-91cdd2d650ea52",
+  "name": "未命名道路段 50ea52",
+  "town": "城东街道",
+  "entry": [
+   6934.96,
+   1412.04
+  ],
+  "target": [
+   6934.96,
+   1412.04
+  ],
+  "routeMs": 7,
+  "changed": false,
+  "original": {
+   "samples": 280,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 280,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8295.032666618854,
+   "steps": 26939
+  }
+ },
+ {
+  "id": "fz-r2-a41c0419622f83",
+  "name": "未命名道路段 622f83",
+  "town": "城东街道",
+  "entry": [
+   6739.27,
+   901.82
+  ],
+  "target": [
+   6739.27,
+   901.82
+  ],
+  "routeMs": 9,
+  "changed": false,
+  "original": {
+   "samples": 66,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 66,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8790.377707309004,
+   "steps": 28549
+  }
+ },
+ {
+  "id": "fz-r2-aa918d81d02f97",
+  "name": "未命名道路段 d02f97",
+  "town": "城东街道",
+  "entry": [
+   6167,
+   452.38
+  ],
+  "target": [
+   6167,
+   452.38
+  ],
+  "routeMs": 8,
+  "changed": false,
+  "original": {
+   "samples": 31,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 31,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 7714.407532396155,
+   "steps": 25013
+  }
+ },
+ {
+  "id": "fz-r2-b43f8df1183fdc",
+  "name": "未命名道路段 183fdc",
+  "town": "城东街道",
+  "entry": [
+   4857.4,
+   675.07
+  ],
+  "target": [
+   4857.4,
+   675.07
+  ],
+  "routeMs": 5,
+  "changed": false,
+  "original": {
+   "samples": 102,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 102,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5754.826957587912,
+   "steps": 18680
+  }
+ },
+ {
+  "id": "fz-r2-c195a65ab7b361",
+  "name": "未命名道路段 b7b361",
+  "town": "城东街道",
+  "entry": [
+   6781.5,
+   1256.73
+  ],
+  "target": [
+   6781.5,
+   1256.73
+  ],
+  "routeMs": 6,
+  "changed": false,
+  "original": {
+   "samples": 181,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 181,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8424.567368183909,
+   "steps": 27359
+  }
+ },
+ {
+  "id": "fz-r2-c35ec321fab988",
+  "name": "未命名道路段 fab988",
+  "town": "城东街道",
+  "entry": [
+   6169.14,
+   776
+  ],
+  "target": [
+   6169.14,
+   776
+  ],
+  "routeMs": 6,
+  "changed": false,
+  "original": {
+   "samples": 40,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 40,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 7994.580245144966,
+   "steps": 25960
+  }
+ },
+ {
+  "id": "fz-r2-c75c2832f8c9aa",
+  "name": "未命名道路段 f8c9aa",
+  "town": "泉秀街道",
+  "entry": [
+   577.58,
+   3914.13
+  ],
+  "target": [
+   577.58,
+   3914.13
+  ],
+  "routeMs": 4,
+  "changed": false,
+  "original": {
+   "samples": 62,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 62,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 4734.923798837877,
+   "steps": 15371
+  }
+ },
+ {
+  "id": "fz-r2-c9659bf900edbe",
+  "name": "未命名道路段 00edbe",
+  "town": "临海街道",
+  "entry": [
+   3405.72,
+   3082.92
+  ],
+  "target": [
+   3405.72,
+   3082.92
+  ],
+  "routeMs": 6,
+  "changed": false,
+  "original": {
+   "samples": 515,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 515,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5757.937826823328,
+   "steps": 18665
+  }
+ },
+ {
+  "id": "fz-r2-d1c2f1bb802df9",
+  "name": "未命名道路段 802df9",
+  "town": "城东街道",
+  "entry": [
+   6150.94,
+   882.55
+  ],
+  "target": [
+   6150.94,
+   882.55
+  ],
+  "routeMs": 9,
+  "changed": false,
+  "original": {
+   "samples": 218,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 218,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 8099.136907047857,
+   "steps": 26309
+  }
+ },
+ {
+  "id": "fz-r2-e1c07167f0824a",
+  "name": "未命名道路段 f0824a",
+  "town": "临海街道",
+  "entry": [
+   3057.75,
+   1253.6
+  ],
+  "target": [
+   3057.75,
+   1253.6
+  ],
+  "routeMs": 2,
+  "changed": false,
+  "original": {
+   "samples": 48,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 48,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 3781.8959452177255,
+   "steps": 12289
+  }
+ },
+ {
+  "id": "fz-r2-ebb9487dadb17b",
+  "name": "未命名道路段 adb17b",
+  "town": "城东街道",
+  "entry": [
+   4870.63,
+   673.1
+  ],
+  "target": [
+   4870.63,
+   673.1
+  ],
+  "routeMs": 3,
+  "changed": false,
+  "original": {
+   "samples": 116,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 116,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 5759.821117432986,
+   "steps": 18696
+  }
+ },
+ {
+  "id": "fz-r2-f3e1b476fab0b1",
+  "name": "未命名道路段 fab0b1",
+  "town": "临海街道",
+  "entry": [
+   2999.64,
+   1237.22
+  ],
+  "target": [
+   2999.64,
+   1237.22
+  ],
+  "routeMs": 2,
+  "changed": false,
+  "original": {
+   "samples": 129,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 129,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 3723.3794274529496,
+   "steps": 12096
+  }
+ },
+ {
+  "id": "fz-r2-fab11e5622edc4",
+  "name": "未命名道路段 22edc4",
+  "town": "城东街道",
+  "entry": [
+   6188.2,
+   767.12
+  ],
+  "target": [
+   6188.2,
+   767.12
+  ],
+  "routeMs": 7,
+  "changed": false,
+  "original": {
+   "samples": 136,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 136,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 7966.46444461083,
+   "steps": 25866
+  }
+ },
+ {
+  "id": "jn-r2-road-18f865855493a797",
+  "name": "未命名服务道路段·20cf9c65",
+  "town": "罗山街道",
+  "entry": [
+   -893.724,
+   13923.22
+  ],
+  "target": [
+   -893.724,
+   13923.22
+  ],
+  "routeMs": 42,
+  "changed": false,
+  "original": {
+   "samples": 224,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 224,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 16750.907415322097,
+   "steps": 54230
+  }
+ },
+ {
+  "id": "jn-r2-road-2590f920c33bff9c",
+  "name": "未命名未分类道路段·befce79a",
+  "town": "罗山街道",
+  "entry": [
+   -4802.93,
+   14235.948
+  ],
+  "target": [
+   -4802.93,
+   14235.948
+  ],
+  "routeMs": 62,
+  "changed": false,
+  "original": {
+   "samples": 269,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 269,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 19855.164006649433,
+   "steps": 64267
+  }
+ },
+ {
+  "id": "jn-r2-road-2cf55c6d8332f85e",
+  "name": "未命名服务道路段·58b9f0b3",
+  "town": "罗山街道",
+  "entry": [
+   -924.016,
+   13922.406
+  ],
+  "target": [
+   -924.016,
+   13922.406
+  ],
+  "routeMs": 33,
+  "changed": false,
+  "original": {
+   "samples": 106,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 106,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 16692.215762615702,
+   "steps": 54039
+  }
+ },
+ {
+  "id": "jn-r2-road-377d75e987ba48c3",
+  "name": "未命名住宅道路段·c3ba826d",
+  "town": "罗山街道",
+  "entry": [
+   -1632.22,
+   18327.562
+  ],
+  "target": [
+   -1632.22,
+   18327.562
+  ],
+  "routeMs": 78,
+  "changed": false,
+  "original": {
+   "samples": 390,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 390,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 23475.146677944747,
+   "steps": 75985
+  }
+ },
+ {
+  "id": "jn-r2-road-684668c0f2bd2a30",
+  "name": "未命名未分类道路段·74a6dfbd",
+  "town": "灵源街道",
+  "entry": [
+   -6718.024,
+   17036.045
+  ],
+  "target": [
+   -6718.024,
+   17036.045
+  ],
+  "routeMs": 58,
+  "changed": false,
+  "original": {
+   "samples": 1519,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 1519,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 21822.01372887615,
+   "steps": 70654
+  }
+ },
+ {
+  "id": "jn-r2-road-8b07ecf3365dbe4a",
+  "name": "未命名服务道路段·f934d919",
+  "town": "罗山街道",
+  "entry": [
+   -1034.93,
+   13849.483
+  ],
+  "target": [
+   -1034.93,
+   13849.483
+  ],
+  "routeMs": 38,
+  "changed": false,
+  "original": {
+   "samples": 242,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 242,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 16520.929984781484,
+   "steps": 53485
+  }
+ },
+ {
+  "id": "jn-r2-road-9cb05f5bf2abba24",
+  "name": "未命名未分类道路段·529171e7",
+  "town": "灵源街道",
+  "entry": [
+   -6854.152,
+   16663.419
+  ],
+  "target": [
+   -6854.152,
+   16663.419
+  ],
+  "routeMs": 40,
+  "changed": false,
+  "original": {
+   "samples": 189,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 189,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 20925.11501503507,
+   "steps": 67747
+  }
+ },
+ {
+  "id": "jn-r2-road-a0952c3cf5a721a3",
+  "name": "未命名未分类道路段·7b0d0120",
+  "town": "罗山街道",
+  "entry": [
+   -4864.857,
+   14409.048
+  ],
+  "target": [
+   -4864.857,
+   14409.048
+  ],
+  "routeMs": 53,
+  "changed": false,
+  "original": {
+   "samples": 115,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 115,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 19778.998699515174,
+   "steps": 64020
+  }
+ },
+ {
+  "id": "jn-r2-road-aaf04fc5ff402978",
+  "name": "未命名未分类道路段·b3806a71",
+  "town": "灵源街道",
+  "entry": [
+   -6888.277,
+   16856.716
+  ],
+  "target": [
+   -6888.277,
+   16856.716
+  ],
+  "routeMs": 39,
+  "changed": false,
+  "original": {
+   "samples": 194,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 194,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 21167.17568271996,
+   "steps": 68530
+  }
+ },
+ {
+  "id": "jn-r2-road-b442f587b015af19",
+  "name": "未命名未分类道路段·db3ee9ff",
+  "town": "灵源街道",
+  "entry": [
+   -6798.428,
+   16715.235
+  ],
+  "target": [
+   -6798.428,
+   16715.235
+  ],
+  "routeMs": 41,
+  "changed": false,
+  "original": {
+   "samples": 244,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 244,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 20952.881422213377,
+   "steps": 67836
+  }
+ },
+ {
+  "id": "jn-r2-road-f7d22059fffc51bb",
+  "name": "未命名未分类道路段·7b6d86fe",
+  "town": "西园街道",
+  "entry": [
+   -5181.437,
+   14296.987
+  ],
+  "target": [
+   -5181.437,
+   14296.987
+  ],
+  "routeMs": 54,
+  "changed": false,
+  "original": {
+   "samples": 747,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 747,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 19283.773508427847,
+   "steps": 62415
+  }
+ },
+ {
+  "id": "js-r2-37517d0f4f9b6e",
+  "name": "未命名道路段 4f9b6e",
+  "town": "龙湖镇",
+  "entry": [
+   1701.63,
+   26602.23
+  ],
+  "target": [
+   1701.63,
+   26602.23
+  ],
+  "routeMs": 172,
+  "changed": false,
+  "original": {
+   "samples": 108,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 108,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 34664.40735040256,
+   "steps": 112188
+  }
+ },
+ {
+  "id": "js-r2-585e7960dcc62c",
+  "name": "未命名道路段 dcc62c",
+  "town": "永和镇",
+  "entry": [
+   -119.7,
+   18924.71
+  ],
+  "target": [
+   -119.7,
+   18924.71
+  ],
+  "routeMs": 120,
+  "changed": false,
+  "original": {
+   "samples": 133,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 133,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 23398.042187582876,
+   "steps": 75741
+  }
+ },
+ {
+  "id": "js-r2-7bb75257fcd2d5",
+  "name": "未命名道路段 fcd2d5",
+  "town": "龙湖镇",
+  "entry": [
+   1964.12,
+   26374.13
+  ],
+  "target": [
+   1964.12,
+   26374.13
+  ],
+  "routeMs": 172,
+  "changed": false,
+  "original": {
+   "samples": 656,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 656,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 35037.76813765204,
+   "steps": 113400
+  }
+ },
+ {
+  "id": "js-r2-8e59434d5ba202",
+  "name": "未命名道路段 5ba202",
+  "town": "永和镇",
+  "entry": [
+   -1513.42,
+   18634.71
+  ],
+  "target": [
+   -1513.42,
+   18634.71
+  ],
+  "routeMs": 60,
+  "changed": false,
+  "original": {
+   "samples": 401,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 401,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 23084.704586882126,
+   "steps": 74716
+  }
+ },
+ {
+  "id": "js-r2-99b4cb91288936",
+  "name": "未命名道路段 288936",
+  "town": "龙湖镇",
+  "entry": [
+   1693.66,
+   26535.23
+  ],
+  "target": [
+   1693.66,
+   26535.23
+  ],
+  "routeMs": 161,
+  "changed": false,
+  "original": {
+   "samples": 104,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 104,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 34767.70453685831,
+   "steps": 112523
+  }
+ },
+ {
+  "id": "js-r2-e8b3dd29a1c969",
+  "name": "未命名道路段 a1c969",
+  "town": "龙湖镇",
+  "entry": [
+   7062.39,
+   23164.35
+  ],
+  "target": [
+   7062.39,
+   23164.35
+  ],
+  "routeMs": 485,
+  "changed": false,
+  "original": {
+   "samples": 284,
+   "blocked": 0
+  },
+  "current": {
+   "samples": 284,
+   "blocked": 0
+  },
+  "walk": {
+   "ok": true,
+   "metres": 28836.15492361187,
+   "steps": 93295
+  }
+ }
+]

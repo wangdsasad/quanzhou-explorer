@@ -1,0 +1,355 @@
+{
+  "sha256": "52cfcdaf9865649a05df64c319a9e2aa7be5eca1ef4664244af76c90298accf7",
+  "programs": 16,
+  "frames": 28,
+  "objects": 9,
+  "associations": 12,
+  "direct": 9,
+  "objectsOnly": 3,
+  "mergedProblems": [],
+  "rows": [
+    {
+      "street": "jn-r2-road-d1c3a560306ae42a",
+      "road": [],
+      "attached": [
+        "g13-east-24",
+        "g13-east-26",
+        "g13-festival-39",
+        "g13-shop-108",
+        "g13-shop-212",
+        "g13-lantern-32"
+      ],
+      "mergedRoad": []
+    },
+    {
+      "street": "jn-r2-road-17adef58bf548598",
+      "road": [
+        "g13-sam-14"
+      ],
+      "attached": [],
+      "mergedRoad": [
+        "g13-sam-14"
+      ]
+    },
+    {
+      "street": "q5-c-14ef17913b76d1b6",
+      "road": [
+        "g13-area-28"
+      ],
+      "attached": [
+        "g13-phase-139",
+        "g13-textile-116"
+      ],
+      "mergedRoad": [
+        "g13-area-28"
+      ]
+    },
+    {
+      "street": "jn-r2-road-ee542da1432c5a4a",
+      "road": [],
+      "attached": [
+        "g13-early-74",
+        "g13-early-172"
+      ],
+      "mergedRoad": [
+        "g15-jj-250",
+        "g15-jj-260",
+        "g15-jj-262",
+        "g15-jj-266",
+        "g15-jj-273",
+        "g15-jj-281"
+      ]
+    },
+    {
+      "street": "jn-r2-road-f7fd94ac481f447d",
+      "road": [],
+      "attached": [
+        "g13-pitch-67",
+        "g13-pitch-69",
+        "g13-pitch-40",
+        "g13-pitch-76"
+      ],
+      "mergedRoad": []
+    },
+    {
+      "street": "q5-c-bf34f746c5aceefc",
+      "road": [
+        "g13-ctv-840"
+      ],
+      "attached": [],
+      "mergedRoad": [
+        "g13-ctv-840"
+      ]
+    },
+    {
+      "street": "q5-c-8fa81fb828d1e85d",
+      "road": [
+        "g13-ctv-132"
+      ],
+      "attached": [],
+      "mergedRoad": [
+        "g13-ctv-132"
+      ]
+    },
+    {
+      "street": "q5-c-d960d77b217ab1d6",
+      "road": [
+        "g13-ctv-134"
+      ],
+      "attached": [],
+      "mergedRoad": [
+        "g13-ctv-134"
+      ]
+    },
+    {
+      "street": "jn-r2-road-0689b8f3c29d1d53",
+      "road": [
+        "g13-zim-136",
+        "g13-zim3-56",
+        "g13-zim3-68"
+      ],
+      "attached": [],
+      "mergedRoad": [
+        "g13-zim-136",
+        "g13-zim3-56",
+        "g13-zim3-68"
+      ]
+    },
+    {
+      "street": "jn-r2-road-f198630dfb59e311",
+      "road": [
+        "g13-heat-44",
+        "g13-heat-84"
+      ],
+      "attached": [],
+      "mergedRoad": [
+        "g13-heat-44",
+        "g13-heat-84"
+      ]
+    },
+    {
+      "street": "jn-r2-road-707aae8cd207a5ae",
+      "road": [
+        "g13-heat-74",
+        "g13-heat-84"
+      ],
+      "attached": [],
+      "mergedRoad": [
+        "g13-heat-74",
+        "g13-heat-84"
+      ]
+    },
+    {
+      "street": "jn-r2-road-196e60614919035d",
+      "road": [
+        "g13-farm-137",
+        "g13-farm2-15",
+        "g13-farm2-17"
+      ],
+      "attached": [],
+      "mergedRoad": [
+        "g13-farm2-15",
+        "g13-farm2-17",
+        "g13-farm-137"
+      ]
+    }
+  ],
+  "proofs": [
+    {
+      "id": "g13-east-24",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202510/t20251014_3218206.htm",
+      "time": "00:00:24",
+      "file": "tests/footage/13/frames/east-24.jpg",
+      "sha256": "a8862a43dc0f7d229a63bd4cc33ddd063bb2116eb137dd50e92159541d8f6969"
+    },
+    {
+      "id": "g13-east-26",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202510/t20251014_3218206.htm",
+      "time": "00:00:26",
+      "file": "tests/footage/13/frames/east-26.jpg",
+      "sha256": "c566482ed51517194bdd6e35aee9537b94186310f2109c3afbbb8cc8d78f7243"
+    },
+    {
+      "id": "g13-festival-39",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202602/t20260216_3268532.htm",
+      "time": "00:00:39",
+      "file": "tests/footage/13/frames/festival-39.jpg",
+      "sha256": "382e8549b68867c1481457d21b9211755f97c773e3f7d7121d7b60379ae9eb78"
+    },
+    {
+      "id": "g13-sam-14",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202412/t20241225_3122470.htm",
+      "time": "00:00:14",
+      "file": "tests/footage/13/frames/sam-14.jpg",
+      "sha256": "540a115c9ca863601c02885304e6fe2384a4e40361808533dcd786bc5206c9f5"
+    },
+    {
+      "id": "g13-shop-108",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202301/t20230127_2840715.htm",
+      "time": "00:01:48",
+      "file": "tests/footage/13/frames/shop-108.jpg",
+      "sha256": "a7df8ab6d780621616cd8fc5aaf44e3d96e8906842cbc0e2795922ade3cbc565"
+    },
+    {
+      "id": "g13-shop-212",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202301/t20230127_2840715.htm",
+      "time": "00:03:32",
+      "file": "tests/footage/13/frames/shop-212.jpg",
+      "sha256": "bce575a7121c6402dbfc6625e51305a14e3777acbaa6685d9e21d6971417aec3"
+    },
+    {
+      "id": "g13-lantern-32",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202402/t20240222_3007076.htm",
+      "time": "00:00:32",
+      "file": "tests/footage/13/frames/lantern-32.jpg",
+      "sha256": "4b4ddbf3c35cb64fa3fc6ecbc152596a25cf15b8df192db0dd2d1ed5924eca0a"
+    },
+    {
+      "id": "g13-area-28",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202601/t20260119_3258388.htm",
+      "time": "00:00:28",
+      "file": "tests/footage/13/frames/area-28.jpg",
+      "sha256": "dc9cc0722e89183b4757c032ca0eac3a1f5a2247dfca69e5c088b9adf1ad5d17"
+    },
+    {
+      "id": "g13-phase-139",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202601/t20260101_3248930.htm",
+      "time": "00:02:19",
+      "file": "tests/footage/13/frames/phase-139.jpg",
+      "sha256": "93c8891f688546e3af12861d23c08eda951899c78dd57527f206118e62ddd80d"
+    },
+    {
+      "id": "g13-textile-116",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202506/t20250613_3179930.htm",
+      "time": "00:01:56",
+      "file": "tests/footage/13/frames/textile-116.jpg",
+      "sha256": "faeffdb64c748c3c4379c8bbc107748493b935cd8302700d0ae5d209fcf9e36f"
+    },
+    {
+      "id": "g13-early-74",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202304/t20230411_2868223.htm",
+      "time": "00:01:14",
+      "file": "tests/footage/13/frames/early-74.jpg",
+      "sha256": "63acf515516b868a7986ca74bf8d1283a144bbf35d76acda8d1c46ee3e33e955"
+    },
+    {
+      "id": "g13-early-172",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202304/t20230411_2868223.htm",
+      "time": "00:02:52",
+      "file": "tests/footage/13/frames/early-172.jpg",
+      "sha256": "e73f44d4c4b53bfb5330c0ebb3b622b1e10682dfc9148d01a703a7c88211afa2"
+    },
+    {
+      "id": "g13-pitch-67",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202308/t20230810_2919329.htm",
+      "time": "00:01:07",
+      "file": "tests/footage/13/frames/pitch-67.jpg",
+      "sha256": "2ca4d3391e3b0335cc9b5e5fc42d544393bdbee1c1975ebb9a038d9f5d6978c3"
+    },
+    {
+      "id": "g13-pitch-69",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202308/t20230810_2919329.htm",
+      "time": "00:01:09",
+      "file": "tests/footage/13/frames/pitch-69.jpg",
+      "sha256": "fe56341017cad7f46c4513d12f111705e645a66559338cd7c0a57afdf09f91eb"
+    },
+    {
+      "id": "g13-pitch-40",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202308/t20230810_2919329.htm",
+      "time": "00:00:40",
+      "file": "tests/footage/13/frames/pitch-40.jpg",
+      "sha256": "7d69a06e1de2653a9c1398b7fdd0af1762966894341ceae162f86bb5e1e6bf03"
+    },
+    {
+      "id": "g13-pitch-76",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202308/t20230810_2919329.htm",
+      "time": "00:01:16",
+      "file": "tests/footage/13/frames/pitch-76.jpg",
+      "sha256": "858a78ba2c12e75594355b37feaeda65c4a16909a41df4981146aa807cf5a951"
+    },
+    {
+      "id": "g13-ctv-840",
+      "url": "https://tv.cctv.com/2019/03/01/VIDEu241oaSGgiS6OD0eLnsb190301.shtml",
+      "time": "00:14:00",
+      "file": "tests/footage/13/frames/ctv-840.jpg",
+      "sha256": "8f21b718c11cb73f60405d8a9ee4553bfea5220b64736a72d3c1fcde3c230053"
+    },
+    {
+      "id": "g13-ctv-132",
+      "url": "https://tv.cctv.com/2019/03/01/VIDEu241oaSGgiS6OD0eLnsb190301.shtml",
+      "time": "00:02:12",
+      "file": "tests/footage/13/frames/ctv-132.jpg",
+      "sha256": "d76d913fb9d7aab407e0f4e894ff32d519e74e6182033902ab9af642da81fe51"
+    },
+    {
+      "id": "g13-ctv-134",
+      "url": "https://tv.cctv.com/2019/03/01/VIDEu241oaSGgiS6OD0eLnsb190301.shtml",
+      "time": "00:02:14",
+      "file": "tests/footage/13/frames/ctv-134.jpg",
+      "sha256": "fdbcc77d363cf8f85f54b6b5c787601c8f616b602f88181c7e69998b321770b4"
+    },
+    {
+      "id": "g13-zim-136",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202301/t20230128_2841043.htm",
+      "time": "00:02:16",
+      "file": "tests/footage/13/frames/zim-136.jpg",
+      "sha256": "049f6f46e3e4d33269c02f45f00f1f316c149dd1c0d606249c335f78339e2403"
+    },
+    {
+      "id": "g13-zim3-56",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202511/t20251121_3233266.htm",
+      "time": "00:00:56",
+      "file": "tests/footage/13/frames/zim3-56.jpg",
+      "sha256": "2aef687e59238e109dcec5fd0c89259b2a28101edd558e9b5ae7e0b4930776c8"
+    },
+    {
+      "id": "g13-zim3-68",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202511/t20251121_3233266.htm",
+      "time": "00:01:08",
+      "file": "tests/footage/13/frames/zim3-68.jpg",
+      "sha256": "eb41dcea57a18c65227af9fc4015ca929487141a32fd50cde20e55be1819ea26"
+    },
+    {
+      "id": "g13-heat-44",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202610/t20261024_3338286.htm",
+      "time": "00:00:44",
+      "file": "tests/footage/13/frames/heat-44.jpg",
+      "sha256": "7a234808005eda0b5ca9a7532721b5911d7a104793598e2115f79f253b43fe5f"
+    },
+    {
+      "id": "g13-heat-74",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202610/t20261024_3338286.htm",
+      "time": "00:01:14",
+      "file": "tests/footage/13/frames/heat-74.jpg",
+      "sha256": "e90733c6e724e33f14b78f78002f8cb134376d381a377ccbb5f51face79b67e9"
+    },
+    {
+      "id": "g13-heat-84",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202610/t20261024_3338286.htm",
+      "time": "00:01:24",
+      "file": "tests/footage/13/frames/heat-84.jpg",
+      "sha256": "b8b990e9f48d282064955173f50100afa01e586c7c185e1e8798d646e564580d"
+    },
+    {
+      "id": "g13-farm2-15",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202411/t20241107_3102487.htm",
+      "time": "00:00:15",
+      "file": "tests/footage/13/frames/farm2-15.jpg",
+      "sha256": "aba9bc1d134ca599d51c38661c57eedb6928e99dbfd5264c776a98d2fe3b0374"
+    },
+    {
+      "id": "g13-farm2-17",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202411/t20241107_3102487.htm",
+      "time": "00:00:17",
+      "file": "tests/footage/13/frames/farm2-17.jpg",
+      "sha256": "a64d656c058f82f986eaed08408b35ff18326642a71dde532df1965a39bcb114"
+    },
+    {
+      "id": "g13-farm-137",
+      "url": "https://www.jinjiang.gov.cn/xxgk/jjyw/202310/t20231024_2956391.htm",
+      "time": "00:02:17",
+      "file": "tests/footage/13/frames/farm-137.jpg",
+      "sha256": "e5db988ea590414616edd65179e302c16362bdd5d1275c51f0f51cffa690794c"
+    }
+  ]
+}

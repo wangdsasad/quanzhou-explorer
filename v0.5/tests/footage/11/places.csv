@@ -1,0 +1,12 @@
+﻿id,town,name,lon,lat,basis,status
+fz-qingyuan,清源街道,清源山南麓石刻与山门步道,118.5946913,24.9476332,official-text+OSM-map+timecoded-broadcast-frame; trail-position-unresolved,独立地标，须单独确认构件与朝向
+fz-beifeng,北峰街道,泉州站站前交通枢纽（街道归属待核）,118.5596402,24.9751375,OSM-station-front+official-boundary-context; street affiliation uncertain,独立地标，须单独确认构件与朝向
+fz-beifeng-core,北峰街道,北峰街道中心与北峰工业区生活街坊,118.57087,24.93253,OSM-place+official-address+official-neighborhood-text; video lead only,独立地标，须单独确认构件与朝向
+fz-donghu,东湖街道,东湖公园二公亭与岸边步道,118.5991553,24.9132261,OSM-park+OSM-pavilion+OSM-footway+official-text; video route lead only,独立地标，须单独确认构件与朝向
+fz-fengze,丰泽街道,丰泽街道中心商住街坊,118.60875,24.8941,official-coordinate+official-urban-description,独立地标，须单独确认构件与朝向
+fz-quanxiu,泉秀街道,浦西商业与沿街住区,118.59483,24.88438,official-coordinate+official-commerce-text,独立地标，须单独确认构件与朝向
+fz-huada,华大街道,华侨大学泉州校区入口与教学楼,118.6383606,24.9389101,official-coordinate+campus-map-text,独立地标，须单独确认构件与朝向
+fz-chengdong,城东街道,中骏世界城与城东商业街区,118.6539679,24.9225623,official-coordinate+official-commerce-text,独立地标，须单独确认构件与朝向
+fz-donghai,东海街道,蟳埔顺济宫与蚵壳厝街巷,118.6480808,24.8575999,OSM-building+official-text+timecoded-CCTV-previews,独立地标，须单独确认构件与朝向
+fz-donghai-wharf,东海街道,蟳埔渔人码头高桩泊位与岸边场景,118.6406104,24.8686214,OSM-named-attraction+government-project-text+timecoded-broadcast-frames+CCTV-preview,独立地标，须单独确认构件与朝向
+fz-linhai,临海街道,法石—临海街道办公区街坊,118.61967,24.88274,2025-official-boundary+map+regional-text,独立地标，须单独确认构件与朝向

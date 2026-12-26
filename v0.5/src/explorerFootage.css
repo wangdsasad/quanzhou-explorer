@@ -1,0 +1,66 @@
+#explorer .ex-film-entry{background:#302f29;border-color:#856e435e;color:#f6ce8f}
+#explorer .ex-film-entry small{color:#e7d1ac}
+#explorer .ex-films{display:flex;align-items:center;flex:none;gap:2px;margin:6px 10px;padding:3px 0 7px;border-bottom:1px solid var(--ex-line)}
+#explorer .ex-films select{width:35%;color:#ffda9e;background:#202e34;border:1px solid #ffda9e40;border-radius:7px;height:34px;font:inherit;font-size:13px;padding:0 5px;cursor:pointer}
+#explorer .ex-films button{flex:auto;height:34px;color:#c6d3d6;font-size:13px;min-width:0}
+#explorer .ex-films button[aria-pressed=true]{background:#4a4233;color:#ffe0a7;font-weight:650}
+#explorer .ex-films [data-action=reset] svg{width:15px;height:15px}
+#explorer .ex-proof{margin:8px 0;background:#101f25;border-radius:9px;border:1px solid #ffda992b;font-size:12px;line-height:1.65;color:#d3e0e1;overflow-wrap:anywhere}
+#explorer .ex-proof summary{cursor:pointer;color:#ffda9e;list-style:none}
+#explorer .ex-proof summary::-webkit-details-marker{display:none}
+#explorer .ex-proof summary:after{content:'＋';margin-left:5px;color:#c4d3d6}
+#explorer .ex-proof[open]>summary:after,#explorer .ex-proof details[open]>summary:after{content:'−'}
+#explorer .ex-proof>summary{display:flex;align-items:center;padding:8px;font-weight:650;font-size:13px}
+#explorer .ex-proof>summary span{margin-left:auto;color:#d8ccba;font-size:12px;font-weight:400}
+#explorer .ex-proof svg{width:16px;height:16px;margin-right:6px;flex-shrink:0}
+#explorer .ex-proof-body{padding:0 10px 10px}
+#explorer .ex-proof-scope{color:#a5bec5;margin-bottom:5px}
+#explorer .ex-proof-body button{color:#97e4d9;justify-content:flex-start;text-align:left;width:100%;padding:7px 6px;font-size:12px;line-height:1.45;background:#22363a;margin:4px 0;height:auto}
+#explorer .ex-proof-body button svg:last-child{margin:0 0 0 auto}
+#explorer .ex-proof details{border-top:1px solid #ffffff12;padding:3px 0}
+#explorer .ex-proof details summary{display:flex;align-items:baseline;gap:4px;min-height:28px;padding:4px 0;color:#d9e5e5}
+#explorer .ex-proof details em{margin-left:auto;color:#f3ce95;font-style:normal;white-space:nowrap}
+#explorer .ex-proof details[data-method=visible] em{color:#8cddcf}
+#explorer .ex-proof details b{display:inline-flex;align-items:center;gap:3px;max-width:47%}
+#explorer .ex-proof details i{width:10px;height:10px;border:1px solid #d1d7d755;border-radius:3px;flex:none}
+#explorer .ex-proof small{display:block;color:#aabbc0;font-size:12px}
+#explorer .ex-proof ul{padding-left:17px;margin:2px 0}
+#explorer .ex-proof section{border-top:1px solid #ffffff21;padding-top:8px;margin-top:8px}
+#explorer .ex-proof a{color:#8de2d8;text-decoration:underline;text-underline-offset:3px}
+#explorer .ex-proof a:hover{color:#ffdf9c}
+#explorer .ex-shot{margin-top:6px}
+#explorer .ex-shot a{display:inline-block;font-variant-numeric:tabular-nums;color:#f7ce93;margin-right:7px}
+@media(min-width:721px) and (min-height:501px){
+  #explorer.ex-filming.ex-chosen .ex-card{max-height:74%}
+}
+@media(max-width:720px) and (orientation:portrait),(max-width:600px){
+  #explorer.ex-chosen:not(.ex-expanded) .ex-films{display:none}
+  #explorer.ex-chosen:not(.ex-expanded) .ex-card:has(.ex-proof){max-height:57vh!important}
+}
+@media(max-height:500px) and (orientation:landscape){
+  #explorer.ex-chosen .ex-films{display:none}
+}
+
+#explorer .ex-proof details em{line-height:1.4;color:#eabf90;font-size:11px;text-align:right}
+#explorer .ex-proof details[data-applied=false] em{color:#c3c5c5}
+#explorer .ex-proof .ex-source-time{display:block;margin-bottom:5px}
+#explorer .ex-films button{white-space:nowrap;padding:0 4px}
+#explorer .ex-films select{width:31%}
+#explorer .ex-film-entry{gap:5px}
+#explorer .ex-film-entry small{font-size:11px}
+
+
+#explorer .ex-view-facade{width:100%;padding:9px 7px;gap:6px;margin-top:6px;justify-content:flex-start;background:#2e4e4c;color:#a0f0df;font-size:13px}
+#explorer .ex-view-facade svg{width:17px;height:17px}
+#explorer .ex-view-facade small{margin-left:auto;font-size:11px;color:#c7e2dd}
+#explorer .ex-view-facade:hover{background:#3e6965}
+
+
+#explorer.ex-filming .ex-heading{flex-wrap:wrap;row-gap:5px;padding-top:7px}
+#explorer .ex-road-audit{display:flex;justify-content:space-between;width:100%;font-size:12px;letter-spacing:0;font-weight:400;color:#b0c5c8}
+#explorer .ex-road-audit span:nth-child(2){color:#96e4cf}
+#explorer .ex-proof[data-attachment-only=true] .ex-proof-scope{color:#ffcf85}
+
+
+#explorer .ex-proof-body button[data-source-id]{white-space:normal;overflow-wrap:anywhere}
+

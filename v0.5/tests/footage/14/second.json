@@ -1,0 +1,23 @@
+[
+ {
+  "id": "js-r2-b-6ef898ef485213ab",
+  "street": "js-r2-b5c14bca1d4bde",
+  "verdict": "缺证",
+  "reason": "楼心 (-8159.29,7814.74)，OSM 974394811，长边沿东北偏东至西南偏西，约 54.2×10.7 米。相对 K207 所过的苏垵北口向西 216.77、向南 784.26 米，沿横街到楼心垂足 833.64 米，还要向西偏 66.90 米。车辆沿辅道右弯，未到村内。地方片 02:59–03:01 可读邻里中心及三层蓝拱窗，但不见通向西岸桥头的转角，03:02 已切对岸普光寺。03:38 的两层红白工作室正贴路角，另一片 00:21 的横廊楼临堤。目标轮廓距线道路最近 39.51 米、距水岸最近 65.49 米，无法把这些特写唯一对应到桥头西南方长条楼。",
+  "source": "https://www.bilibili.com/video/BV1UFaKzbEed/ 05:14 tests/footage/15/k207-314.jpg | https://www.bilibili.com/video/BV1UFaKzbEed/ 05:24 tests/footage/15/k207-324.jpg | https://www.bilibili.com/video/BV1UFaKzbEed/ 05:26 tests/footage/15/k207-326.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202508/t20250818_3201276.htm 02:59 tests/footage/14/check/secondsa/179-448.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202508/t20250818_3201276.htm 03:01 tests/footage/14/check/secondsa/181-448.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202508/t20250818_3201276.htm 03:02 tests/footage/14/check/secondsa/182-448.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202508/t20250818_3201276.htm 03:38 tests/footage/14/check/suan/218-1280.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202304/t20230414_2869459.htm 00:19 tests/footage/14/check/safine/19-960.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202304/t20230414_2869459.htm 00:21 tests/footage/14/check/safine/21-960.jpg"
+ },
+ {
+  "id": "js-r2-b-b507556a7c9d71ed",
+  "street": "js-r2-b5c14bca1d4bde",
+  "verdict": "缺证",
+  "reason": "楼心 (-8013.81,7140.44)，OSM 974394804，在北口西南方 131.05 米。村路先往东南后折回西南，楼心到折弯后的路轴仍有 57.92 米。约 29.9×22.0 米的独立轮廓西面还有 974394803 与 974394806。05:10–05:12 绿带树干遮挡左侧，05:14–05:24 路口左方只见绿围挡、黄黑隔离、树冠和局部屋顶。05:25–05:28 公交沿辅道右弯，镜头未转入南支路。无完整北立面、厂门、院界或 804 与 803 之间的间距可核。国道改造片 00:51 有加油站，但未在目标路口核定，不能当该栋。",
+  "source": "https://www.bilibili.com/video/BV1UFaKzbEed/ 05:10 tests/footage/15/k207-310.jpg | https://www.bilibili.com/video/BV1UFaKzbEed/ 05:12 tests/footage/15/k207-312.jpg | https://www.bilibili.com/video/BV1UFaKzbEed/ 05:14 tests/footage/15/k207-314.jpg | https://www.bilibili.com/video/BV1UFaKzbEed/ 05:15 tests/footage/15/k207-315.jpg | https://www.bilibili.com/video/BV1UFaKzbEed/ 05:18 tests/footage/15/k207-318.jpg | https://www.bilibili.com/video/BV1UFaKzbEed/ 05:20 tests/footage/15/k207-320.jpg | https://www.bilibili.com/video/BV1UFaKzbEed/ 05:23 tests/footage/15/k207-323.jpg | https://www.bilibili.com/video/BV1UFaKzbEed/ 05:24 tests/footage/15/k207-324.jpg | https://www.bilibili.com/video/BV1UFaKzbEed/ 05:25 tests/footage/15/k207-325.jpg | https://www.bilibili.com/video/BV1UFaKzbEed/ 05:26 tests/footage/15/k207-326.jpg | https://www.bilibili.com/video/BV1UFaKzbEed/ 05:28 tests/footage/15/k207-328.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202407/t20240705_3057627.htm 00:51 tests/footage/14/check/g324/51-448.jpg"
+ },
+ {
+  "id": "js-r2-b-c05d853c35fa5c41",
+  "street": "js-r2-d900460faeb778",
+  "verdict": "缺证",
+  "reason": "楼心 (-8663.30,8308.91)，OSM 974394812，约 19.7×9.5 米，长边近东西向。在岭畔桥南头以东 445.89 米、以北 55.42 米，位于河与村路之间。楼心距路轴 43.68 米，最近墙边距水岸 12.29 米。01:55–01:58 只见村名石、陶鱼与近桥口。02:02.25 在直播室，02:02.75–02:03.50 俯瞰多处桥跨与沿岸街屋，树冠、山坡、字幕遮住近景，镜头没有顺河跟至该环。02:03.75 转窑址，邻近旧屋和后续陶艺园红棚缺少与此处河弯、道路及楼角同框的定位依据。",
+  "source": "https://www.jinjiang.gov.cn/xxgk/jjyw/202609/t20260923_3330890.htm 01:55 tests/footage/14/check/secondlp/115-448.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202609/t20260923_3330890.htm 01:57 tests/footage/14/check/secondlp/117-448.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202609/t20260923_3330890.htm 01:58 tests/footage/14/check/village4/118-1280.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202609/t20260923_3330890.htm 02:03 tests/footage/14/check/village4/123-1280.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202609/t20260923_3330890.htm 02:02.25 tests/footage/14/check/lpfine/122.25-960.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202609/t20260923_3330890.htm 02:02.75 tests/footage/14/check/lpfine/122.75-960.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202609/t20260923_3330890.htm 02:03.50 tests/footage/14/check/lpfine/123.5-960.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202609/t20260923_3330890.htm 02:03.75 tests/footage/14/check/lpfine/123.75-960.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202609/t20260923_3330890.htm 02:26.50 tests/footage/14/check/lpfine/146.5-960.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202609/t20260923_3330890.htm 02:08 tests/footage/14/check/secondlp/128-448.jpg | https://www.jinjiang.gov.cn/xxgk/jjyw/202609/t20260923_3330890.htm 02:18 tests/footage/14/check/secondlp/138-448.jpg"
+ }
+]

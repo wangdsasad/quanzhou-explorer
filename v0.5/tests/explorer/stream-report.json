@@ -1,0 +1,291 @@
+{
+  "game": false,
+  "summary": {
+    "source": "sceneGeometry.json",
+    "ready": true,
+    "buildingParts": 56666,
+    "buildingIds": 56591,
+    "roadParts": 26012,
+    "roadIds": 25319,
+    "linkCount": 37085,
+    "detourCount": 7,
+    "invalidBuildings": 0,
+    "invalidRoads": 0,
+    "invalidLinks": 0,
+    "duplicateLinks": [],
+    "unmatchedLinks": [],
+    "reviewedBuildings": 556,
+    "reviewedStreets": 90,
+    "inferredSpans": 49,
+    "crossingStreets": 66,
+    "inferredSpans5": 17,
+    "crossingStreets5": 34,
+    "legacySpans": 32,
+    "legacyCrossingStreets": 32,
+    "unmatchedCrossingStreets": [],
+    "missingGeometry": [],
+    "missingLinks": [
+      "base-lot:1542",
+      "base-lot:1543"
+    ],
+    "towns": 100,
+    "stages": [
+      28,
+      8,
+      19,
+      45
+    ],
+    "pois": 135,
+    "streets": 16012,
+    "menu": 16147,
+    "missingStreets": []
+  },
+  "streams": 17,
+  "streetIds": [
+    "q5-c-400d44d6dd344932",
+    "q5-c-9da26631c8044317",
+    "q5-c-1aa8aebce7ab0137",
+    "q5-c-1dfa268a72065c56",
+    "q5-c-7dd55e8a406e63da",
+    "q5-c-ecff9178ea7cca5e",
+    "q5-c-283842d95af3fc34",
+    "q5-c-c53c604846f1edb7",
+    "q5-c-56195212ca5a3443",
+    "q5-c-a550117e980a90cd",
+    "q5-c-4873c19ca1185930",
+    "q5-c-5395ffda79541567",
+    "q5-c-a7adf537f405aae8",
+    "q5-c-a80c854d6ade2b92",
+    "q5-c-40aaaff9781dd28b",
+    "q5-c-b7d29a4af1eec4ff",
+    "q5-c-3ef00ead2d8ebb71",
+    "q5-c-f785c4264e02d1e5",
+    "q5-c-07b4200eff659247",
+    "q5-c-0a522e16e8b0151e",
+    "q5-c-276384f6a1104592",
+    "q5-c-eaea361d1d2d3925",
+    "q5-c-2dfdc16575dd32fa",
+    "q5-c-6c43003032aef8a5",
+    "q5-c-14ec2cb82f143e3d",
+    "q5-c-e219dabad17ae064",
+    "q5-c-1f959d0c3ade59f1",
+    "q5-c-dadde1f158bf12a8",
+    "q5-c-4d9e36295f8402a2",
+    "q5-c-ce3ef5938c837bdf",
+    "q5-c-614bb9899b673fcf",
+    "q5-c-aa2fd27fed082185",
+    "q5-c-1aa2b3b88fb43a18",
+    "q5-c-22f3310e6168ce30"
+  ],
+  "coverage": [
+    {
+      "id": "inferred5:965332797:1290.393",
+      "samples": 26,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:261307159:1573.46",
+      "samples": 22,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:1100794884:85.613",
+      "samples": 22,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:824107141:282.03",
+      "samples": 22,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:1022702787:552.084",
+      "samples": 22,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:360148462:1225.253",
+      "samples": 23,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:965332784:1374.982",
+      "samples": 22,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:965330116:2796.072",
+      "samples": 22,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:965332782:587.834",
+      "samples": 23,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:1426777021:274.653",
+      "samples": 22,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:965332793:181.102",
+      "samples": 23,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:1102864721:163.492",
+      "samples": 24,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:1022702786:178.855",
+      "samples": 22,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:910109504:73.848",
+      "samples": 22,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:1050474657:222.326",
+      "samples": 22,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:1050474656:133.698",
+      "samples": 22,
+      "uncovered": 0
+    },
+    {
+      "id": "inferred5:1101272433:210.003",
+      "samples": 23,
+      "uncovered": 0
+    }
+  ],
+  "markers": [
+    {
+      "id": "inferred5:965332797:1290.393",
+      "label": true,
+      "offset": 0,
+      "x": 733.3189962800251,
+      "y": 381.1064355885467
+    },
+    {
+      "id": "inferred5:261307159:1573.46",
+      "label": true,
+      "offset": 0,
+      "x": 731.9999999999994,
+      "y": 380.3046874999999
+    },
+    {
+      "id": "inferred5:1100794884:85.613",
+      "label": true,
+      "offset": 0,
+      "x": 731.9999999999927,
+      "y": 380.304687499999
+    },
+    {
+      "id": "inferred5:824107141:282.03",
+      "label": true,
+      "offset": 0,
+      "x": 732.0000000000001,
+      "y": 380.3046875000051
+    },
+    {
+      "id": "inferred5:1022702787:552.084",
+      "label": true,
+      "offset": 0,
+      "x": 731.9999999999985,
+      "y": 380.304687500002
+    },
+    {
+      "id": "inferred5:360148462:1225.253",
+      "label": true,
+      "offset": 0,
+      "x": 732.0000000000058,
+      "y": 380.304687499998
+    },
+    {
+      "id": "inferred5:965332784:1374.982",
+      "label": true,
+      "offset": 0,
+      "x": 731.9999999999948,
+      "y": 380.3046875000008
+    },
+    {
+      "id": "inferred5:965330116:2796.072",
+      "label": true,
+      "offset": 0,
+      "x": 732.0000000000026,
+      "y": 380.3046874999962
+    },
+    {
+      "id": "inferred5:965332782:587.834",
+      "label": true,
+      "offset": 0,
+      "x": 732.0000000000034,
+      "y": 380.30468750000597
+    },
+    {
+      "id": "inferred5:1426777021:274.653",
+      "label": true,
+      "offset": 0,
+      "x": 732.0000000000066,
+      "y": 380.3046875000016
+    },
+    {
+      "id": "inferred5:965332793:181.102",
+      "label": true,
+      "offset": 0,
+      "x": 732.7540987271253,
+      "y": 380.50461802328624
+    },
+    {
+      "id": "inferred5:1102864721:163.492",
+      "label": true,
+      "offset": 0,
+      "x": 732,
+      "y": 380.3046875000081
+    },
+    {
+      "id": "inferred5:1022702786:178.855",
+      "label": true,
+      "offset": 0,
+      "x": 731.9999999999986,
+      "y": 380.3046875000002
+    },
+    {
+      "id": "inferred5:910109504:73.848",
+      "label": true,
+      "offset": 0,
+      "x": 732.0000000000002,
+      "y": 380.30468749999676
+    },
+    {
+      "id": "inferred5:1050474657:222.326",
+      "label": true,
+      "offset": 0,
+      "x": 732.0000000000007,
+      "y": 380.30468750000057
+    },
+    {
+      "id": "inferred5:1050474656:133.698",
+      "label": true,
+      "offset": 0,
+      "x": 732.0000000000006,
+      "y": 380.3046874999929
+    },
+    {
+      "id": "inferred5:1101272433:210.003",
+      "label": true,
+      "offset": 0,
+      "x": 732.0000000000002,
+      "y": 380.3046874999952
+    }
+  ],
+  "errors": [],
+  "bad": [],
+  "wetMeters": 61.034044
+}

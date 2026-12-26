@@ -1,0 +1,992 @@
+[
+ {
+  "id": "network:rw11-144",
+  "reverse": false,
+  "steps": 3844,
+  "meters": 383.94432994823296,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-144",
+  "reverse": true,
+  "steps": 3844,
+  "meters": 383.94432994823296,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-146",
+  "reverse": false,
+  "steps": 2763,
+  "meters": 275.7195644924363,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-146",
+  "reverse": true,
+  "steps": 2763,
+  "meters": 275.7195644924363,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-295",
+  "reverse": false,
+  "steps": 6894,
+  "meters": 689.2230925400406,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-295",
+  "reverse": true,
+  "steps": 6894,
+  "meters": 689.2230925400406,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-299",
+  "reverse": false,
+  "steps": 16622,
+  "meters": 1661.4367353184095,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-299",
+  "reverse": true,
+  "steps": 16622,
+  "meters": 1661.4367353184093,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-321",
+  "reverse": false,
+  "steps": 5619,
+  "meters": 561.4761968152663,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-321",
+  "reverse": true,
+  "steps": 5619,
+  "meters": 561.4761968152663,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-373",
+  "reverse": false,
+  "steps": 6462,
+  "meters": 646.0083295128578,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-373",
+  "reverse": true,
+  "steps": 6462,
+  "meters": 646.0083295128578,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-376",
+  "reverse": false,
+  "steps": 2446,
+  "meters": 244.1614795317703,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-376",
+  "reverse": true,
+  "steps": 2446,
+  "meters": 244.16147953177028,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-413",
+  "reverse": false,
+  "steps": 14686,
+  "meters": 1467.0504405931729,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-413",
+  "reverse": true,
+  "steps": 14686,
+  "meters": 1467.0504405931729,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-443",
+  "reverse": false,
+  "steps": 756,
+  "meters": 74.97723300930129,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-443",
+  "reverse": true,
+  "steps": 756,
+  "meters": 74.97723300930129,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-552",
+  "reverse": false,
+  "steps": 3359,
+  "meters": 335.7682582375401,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-552",
+  "reverse": true,
+  "steps": 3359,
+  "meters": 335.7682582375401,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-555",
+  "reverse": false,
+  "steps": 17047,
+  "meters": 1704.5096098866304,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-555",
+  "reverse": true,
+  "steps": 17047,
+  "meters": 1704.5096098866304,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-556",
+  "reverse": false,
+  "steps": 8680,
+  "meters": 867.8301139047924,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-556",
+  "reverse": true,
+  "steps": 8680,
+  "meters": 867.8301139047924,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-567",
+  "reverse": false,
+  "steps": 5072,
+  "meters": 506.79779972214425,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-567",
+  "reverse": true,
+  "steps": 5072,
+  "meters": 506.7977997221442,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-568",
+  "reverse": false,
+  "steps": 3884,
+  "meters": 388.2529448861226,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-568",
+  "reverse": true,
+  "steps": 3884,
+  "meters": 388.2529448861226,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-569",
+  "reverse": false,
+  "steps": 4302,
+  "meters": 430.06816765147164,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-569",
+  "reverse": true,
+  "steps": 4302,
+  "meters": 430.06816765147164,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-570",
+  "reverse": false,
+  "steps": 8828,
+  "meters": 882.66460967327,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-570",
+  "reverse": true,
+  "steps": 8828,
+  "meters": 882.66460967327,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-571",
+  "reverse": false,
+  "steps": 5287,
+  "meters": 528.5785289652536,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-571",
+  "reverse": true,
+  "steps": 5287,
+  "meters": 528.5785289652536,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-573",
+  "reverse": false,
+  "steps": 1433,
+  "meters": 142.89377644940515,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-573",
+  "reverse": true,
+  "steps": 1433,
+  "meters": 142.89377644940515,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-576",
+  "reverse": false,
+  "steps": 1057,
+  "meters": 105.30638530479867,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-576",
+  "reverse": true,
+  "steps": 1057,
+  "meters": 105.30638530479868,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-586",
+  "reverse": false,
+  "steps": 13664,
+  "meters": 1365.6739362784808,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-586",
+  "reverse": true,
+  "steps": 13664,
+  "meters": 1365.673936278481,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-588",
+  "reverse": false,
+  "steps": 10775,
+  "meters": 1076.6920881806827,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-588",
+  "reverse": true,
+  "steps": 10775,
+  "meters": 1076.6920881806827,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-589",
+  "reverse": false,
+  "steps": 8546,
+  "meters": 853.8853866132558,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-589",
+  "reverse": true,
+  "steps": 8546,
+  "meters": 853.8853866132558,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-594",
+  "reverse": false,
+  "steps": 21815,
+  "meters": 2180.1091165173534,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-594",
+  "reverse": true,
+  "steps": 21815,
+  "meters": 2180.109116517354,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-596",
+  "reverse": false,
+  "steps": 12860,
+  "meters": 1285.167342595421,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-596",
+  "reverse": true,
+  "steps": 12860,
+  "meters": 1285.167342595421,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-600",
+  "reverse": false,
+  "steps": 2091,
+  "meters": 208.79993734583712,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-600",
+  "reverse": true,
+  "steps": 2091,
+  "meters": 208.79993734583712,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-610",
+  "reverse": false,
+  "steps": 21659,
+  "meters": 2165.444394118898,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-610",
+  "reverse": true,
+  "steps": 21659,
+  "meters": 2165.444394118898,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-615",
+  "reverse": false,
+  "steps": 7379,
+  "meters": 737.3608476843253,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-615",
+  "reverse": true,
+  "steps": 7379,
+  "meters": 737.3608476843253,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-637",
+  "reverse": false,
+  "steps": 1049,
+  "meters": 104.77335262206779,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-637",
+  "reverse": true,
+  "steps": 1049,
+  "meters": 104.77335262206779,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-639",
+  "reverse": false,
+  "steps": 2818,
+  "meters": 281.545715813339,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-639",
+  "reverse": true,
+  "steps": 2818,
+  "meters": 281.545715813339,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-641",
+  "reverse": false,
+  "steps": 4503,
+  "meters": 449.67374029757883,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-641",
+  "reverse": true,
+  "steps": 4503,
+  "meters": 449.67374029757883,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-644",
+  "reverse": false,
+  "steps": 10258,
+  "meters": 1025.1317514077332,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-644",
+  "reverse": true,
+  "steps": 10258,
+  "meters": 1025.1317514077332,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-663",
+  "reverse": false,
+  "steps": 6579,
+  "meters": 657.7243654070675,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-663",
+  "reverse": true,
+  "steps": 6579,
+  "meters": 657.7243654070675,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-664",
+  "reverse": false,
+  "steps": 1124,
+  "meters": 112.24794035951126,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-664",
+  "reverse": true,
+  "steps": 1124,
+  "meters": 112.24794035951126,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-682",
+  "reverse": false,
+  "steps": 23824,
+  "meters": 2381.1592077479713,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-682",
+  "reverse": true,
+  "steps": 23824,
+  "meters": 2381.1592077479713,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-686",
+  "reverse": false,
+  "steps": 588,
+  "meters": 58.21399061013868,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-686",
+  "reverse": true,
+  "steps": 588,
+  "meters": 58.21399061013868,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-696",
+  "reverse": false,
+  "steps": 7959,
+  "meters": 795.742530398956,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-696",
+  "reverse": true,
+  "steps": 7959,
+  "meters": 795.742530398956,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-697",
+  "reverse": false,
+  "steps": 6645,
+  "meters": 664.391420569418,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-697",
+  "reverse": true,
+  "steps": 6645,
+  "meters": 664.391420569418,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-703",
+  "reverse": false,
+  "steps": 1764,
+  "meters": 176.290245099896,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-703",
+  "reverse": true,
+  "steps": 1764,
+  "meters": 176.290245099896,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-712",
+  "reverse": false,
+  "steps": 3192,
+  "meters": 318.89892122431166,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-712",
+  "reverse": true,
+  "steps": 3192,
+  "meters": 318.89892122431166,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-714",
+  "reverse": false,
+  "steps": 3494,
+  "meters": 348.70789813859653,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-714",
+  "reverse": true,
+  "steps": 3494,
+  "meters": 348.70789813859653,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-716",
+  "reverse": false,
+  "steps": 1284,
+  "meters": 127.84314434264111,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-716",
+  "reverse": true,
+  "steps": 1284,
+  "meters": 127.84314434264111,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-723",
+  "reverse": false,
+  "steps": 14508,
+  "meters": 1450.413451838057,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-723",
+  "reverse": true,
+  "steps": 14508,
+  "meters": 1450.413451838057,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-724",
+  "reverse": false,
+  "steps": 3187,
+  "meters": 318.5131674422655,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-724",
+  "reverse": true,
+  "steps": 3187,
+  "meters": 318.5131674422655,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-726",
+  "reverse": false,
+  "steps": 1902,
+  "meters": 189.81618889808797,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-726",
+  "reverse": true,
+  "steps": 1902,
+  "meters": 189.81618889808797,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-730",
+  "reverse": false,
+  "steps": 6037,
+  "meters": 603.5078593644702,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-730",
+  "reverse": true,
+  "steps": 6037,
+  "meters": 603.5078593644702,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-681",
+  "reverse": false,
+  "steps": 22260,
+  "meters": 2225.8242438871935,
+  "top": 5.8,
+  "largest": 0.024165844180729756,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-681",
+  "reverse": true,
+  "steps": 22260,
+  "meters": 2225.8242438871935,
+  "top": 5.8,
+  "largest": 0.024165844180729756,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-611",
+  "reverse": false,
+  "steps": 5388,
+  "meters": 538.666418719548,
+  "top": 5.8,
+  "largest": 0.0241651601754016,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-611",
+  "reverse": true,
+  "steps": 5388,
+  "meters": 538.666418719548,
+  "top": 5.8,
+  "largest": 0.02416516017540138,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-579",
+  "reverse": false,
+  "steps": 926,
+  "meters": 92.48715897956558,
+  "top": 5.8,
+  "largest": 0.03411291078457657,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-579",
+  "reverse": true,
+  "steps": 926,
+  "meters": 92.48715897956558,
+  "top": 5.8,
+  "largest": 0.03411291078457657,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-683",
+  "reverse": false,
+  "steps": 1771,
+  "meters": 176.8640650872701,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-683",
+  "reverse": true,
+  "steps": 1771,
+  "meters": 176.8640650872701,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-378",
+  "reverse": false,
+  "steps": 925,
+  "meters": 92.3616583263328,
+  "top": 5.8,
+  "largest": 0.024156638631684046,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-378",
+  "reverse": true,
+  "steps": 925,
+  "meters": 92.3616583263328,
+  "top": 5.8,
+  "largest": 0.024156638631684046,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-666",
+  "reverse": false,
+  "steps": 883,
+  "meters": 88.14689011838637,
+  "top": 5.8,
+  "largest": 0.030507934282033133,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-666",
+  "reverse": true,
+  "steps": 883,
+  "meters": 88.14689011838637,
+  "top": 5.8,
+  "largest": 0.030507934282033133,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-667",
+  "reverse": false,
+  "steps": 664,
+  "meters": 66.29627754048096,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-667",
+  "reverse": true,
+  "steps": 664,
+  "meters": 66.29627754048096,
+  "top": 0,
+  "largest": 0,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-262",
+  "reverse": false,
+  "steps": 1792,
+  "meters": 179.00057303928938,
+  "top": 5.8,
+  "largest": 0.024153250596556042,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-262",
+  "reverse": true,
+  "steps": 1792,
+  "meters": 179.00057303928938,
+  "top": 5.8,
+  "largest": 0.024153250596556042,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-263",
+  "reverse": false,
+  "steps": 4061,
+  "meters": 405.9557682010341,
+  "top": 5.8,
+  "largest": 0.024164033821882924,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-263",
+  "reverse": true,
+  "steps": 4061,
+  "meters": 405.9557682010341,
+  "top": 5.8,
+  "largest": 0.024164033821882924,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-662",
+  "reverse": false,
+  "steps": 5132,
+  "meters": 513.0981769685184,
+  "top": 5.8,
+  "largest": 0.024166580803480997,
+  "endY": 0
+ },
+ {
+  "id": "network:rw11-662",
+  "reverse": true,
+  "steps": 5132,
+  "meters": 513.0981769685184,
+  "top": 5.8,
+  "largest": 0.024166580803633098,
+  "endY": 0
+ }
+]

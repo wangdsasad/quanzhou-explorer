@@ -1,0 +1,141 @@
+{
+ "outside": {
+  "count": 38,
+  "passed": 38,
+  "failed": [],
+  "metres": 537455,
+  "steps": 1740952,
+  "baseline": 0,
+  "originalBlocked": 0,
+  "currentBlocked": 0,
+  "detours": [],
+  "movedForRouting": []
+ },
+ "faults": {
+  "count": 90,
+  "passed": 90,
+  "failed": [],
+  "metres": 895394,
+  "steps": 2901570,
+  "baseline": 1193,
+  "originalBlocked": 163,
+  "currentBlocked": 0,
+  "detours": [
+   "fz-r2-5b31659a63e2fe",
+   "fz-r2-981575f21e7f72",
+   "fz-r2-c9e6d097d0ad96",
+   "jn-r2-road-9b43f67fb1ce1531",
+   "jn-r2-road-ec19fbbe6d508d5b",
+   "js-r2-241af86f9d3126"
+  ],
+  "movedForRouting": []
+ },
+ "poi": {
+  "count": 135,
+  "passed": 135,
+  "failed": [],
+  "metres": 998215,
+  "steps": 3237771
+ },
+ "links": {
+  "count": 205,
+  "passed": 205,
+  "failed": [],
+  "metres": 4692700,
+  "steps": 15188981,
+  "bothEnds": 205,
+  "pavementMetres": 18610.23,
+  "inferredGround": 202,
+  "addedDry": 169
+ },
+ "buildings": {
+  "count": 556,
+  "passed": 554,
+  "failed": [
+   "base-lot:1542",
+   "base-lot:1543"
+  ],
+  "metres": 2624825,
+  "steps": 8574997,
+  "withApproaches": 554
+ },
+ "ui": {
+  "count": 100,
+  "passed": 100,
+  "failed": [],
+  "metres": 3073895,
+  "steps": 9949687,
+  "townsCovered": 100
+ },
+ "towns": {
+  "count": 216,
+  "passed": 214,
+  "failed": [
+   "q5-c-1fa7d2e3e6ecb261",
+   "q5-c-8d055e3be1f43f04"
+  ],
+  "metres": 8177106,
+  "steps": 26466729,
+  "townsCovered": 72
+ },
+ "extra": {
+  "count": 72,
+  "passed": 66,
+  "failed": [
+   "q5-c-496db80568b1f257",
+   "q5-c-62f814c89a771bc3",
+   "q5-c-f9c2ccf5c06e097e",
+   "q5-c-b93ac9806fe2dca0",
+   "q5-c-89744a6697ea2602",
+   "q5-c-d4ec56aee1f00cb5"
+  ],
+  "metres": 2471440,
+  "steps": 7999057,
+  "townsCovered": 66
+ },
+ "water": {
+  "count": 17,
+  "passed": 17,
+  "failed": [],
+  "metres": 638944,
+  "steps": 2068165
+ },
+ "samples": {
+  "count": 288,
+  "passed": 280,
+  "minReachablePerTown": 2
+ },
+ "network": {
+  "all": 16012,
+  "passed": 15752,
+  "tree": 15735,
+  "byRouter": 17,
+  "unknown": 0,
+  "failed": 260,
+  "extended": {
+   "all": 11033,
+   "passed": 10790,
+   "failed": 243
+  },
+  "retained": {
+   "all": 4979,
+   "passed": 4962,
+   "failed": 17
+  },
+  "reasons": {
+   "附近缺少已核实的短连接": 53,
+   "最近候选穿越受限道路": 149,
+   "最近候选穿水": 46,
+   "闭合海岸线内的离岛": 5,
+   "尚无通过实走的连续路线": 4,
+   "渠段待核": 1,
+   "渡槽下层待核": 2
+  }
+ },
+ "tree": {
+  "vertices": 246407,
+  "edges": 277206,
+  "samples": 35830624,
+  "tree": 241944
+ }
+}

@@ -1,0 +1,164 @@
+{
+  "version": "0.5.0",
+  "revision": 2,
+  "sha256": "75117ab80a9ad4824fe09d679b2e387988152bf0c6ca7d65ff1d13de68823cd7",
+  "bytes": 38758402,
+  "shaVerified": true,
+  "initialAcceptance": {
+    "build": true,
+    "legacyData": true,
+    "townData": true,
+    "offlineTowns": true,
+    "offlineMs": 11008,
+    "webMs": 9940,
+    "footage": false,
+    "exitCode": 1,
+    "log": "release-second.log"
+  },
+  "serialTiming": {
+    "maxAllowedMs": 8000,
+    "previousOfflineMs": [
+      8732,
+      9108
+    ],
+    "previousWebMs": [
+      8103
+    ],
+    "offlineMs": 7887,
+    "webMs": [
+      7499
+    ],
+    "webEntryOrder": [
+      "desktop"
+    ],
+    "webRemaining": "Not reached. G return assertion failed at tools/test.mjs:280; independent retest pending.",
+    "offlineLog": "second-offline-regression.log",
+    "webLog": "second-web-regression.log",
+    "offlinePass": true,
+    "webPass": false,
+    "webDesktopStartupPass": true
+  },
+  "webDesktopMs": 7499,
+  "webPhoneMs": null,
+  "webErrors": null,
+  "landingFailures": null,
+  "offlineMs": 7887,
+  "network": [],
+  "offlineErrors": [],
+  "alignment": {
+    "changed": 7,
+    "baseline": 90,
+    "baselineChanged": 6,
+    "additionalChanged": [
+      "fz-r2-d632f7368420bf"
+    ],
+    "network": 205,
+    "legacyCrossings": 32,
+    "addedCrossings": 17,
+    "crossings": 49,
+    "crossingBlocked": 0,
+    "detourBlocked": 0,
+    "originalBlocked": 6,
+    "currentBlocked": 0,
+    "missing": 0,
+    "pending": 2,
+    "clear": 554,
+    "blocked": 0
+  },
+  "towns": 100,
+  "links": {
+    "legacy": 554,
+    "added": 36531
+  },
+  "photos": [
+    [
+      "北峰街道",
+      1810253
+    ],
+    [
+      "东海街道",
+      1877825
+    ],
+    [
+      "河市镇",
+      1648960
+    ],
+    [
+      "崇武镇",
+      1728541
+    ]
+  ],
+  "summary": {
+    "bounds": [
+      -46300.22,
+      -44197.51,
+      48354.254,
+      44889.18
+    ],
+    "roads": 22571,
+    "lots": 13396,
+    "water": 1765,
+    "trees": 40807,
+    "streets": 16012,
+    "towns": 100,
+    "pois": 135,
+    "crossings": 49,
+    "roadLinks": 205,
+    "requested": 40439,
+    "retained": 39414
+  },
+  "approvedSourceHashes": 103,
+  "artVerified": 14,
+  "blockCount": 16,
+  "sceneBuildings": 56591,
+  "connectors": {
+    "count": 205,
+    "painted": 187,
+    "meters": 9984.618,
+    "rejected": [],
+    "excluded": 0
+  },
+  "seams": {
+    "lines": 222,
+    "miss": 0,
+    "gaps": 0,
+    "total": 0,
+    "over10cm": 0,
+    "max": 0
+  },
+  "crossingCounts": {
+    "legacy": 32,
+    "added": 17,
+    "total": 49,
+    "addedParts": 19
+  },
+  "crossingCards": 34,
+  "newPavementRayHits": 19,
+  "linjiang": {
+    "ok": true,
+    "reason": "",
+    "samples": 227,
+    "distance": 45.02868889349763
+  },
+  "footage": {
+    "status": "not-passed",
+    "fullFrameCoverage": false,
+    "frameEvidence": 37,
+    "previewEvidence": 5,
+    "unlinkedEvidence": 28,
+    "corridorsWithEvidence": 9,
+    "corridorsWithoutEvidence": 16003,
+    "corridorsWithFrameReference": 6,
+    "corridorsWithoutFrameReference": 16006,
+    "corridorsWithPreviewReference": 3,
+    "buildings": 40439,
+    "buildingsWithEvidence": 5,
+    "buildingsWithoutEvidence": 40434,
+    "buildingsWithFrameReference": 4,
+    "inferredBuildingsWithFrameReference": 4,
+    "footprintBuildingsWithPreviewReference": 1,
+    "observedBuildings": 0,
+    "observedWithUniqueLocatedFrame": 0,
+    "buildingsWithoutUniqueObservedFrame": 40439
+  }
+}

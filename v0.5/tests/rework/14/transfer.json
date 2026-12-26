@@ -1,0 +1,44 @@
+{
+ "id": "transfer",
+ "from": [
+  -13498.4251,
+  38807.6371
+ ],
+ "to": [
+  41345.4688,
+  -29681.2059
+ ],
+ "ms": 959,
+ "ok": true,
+ "metres": 147401.44193794875,
+ "steps": 450121,
+ "walks": [
+  {
+   "ok": true,
+   "metres": 86.03718519434281,
+   "steps": 284
+  },
+  {
+   "ok": true,
+   "metres": 137964.6460548138,
+   "steps": 449289
+  },
+  {
+   "ok": true,
+   "metres": 167.08959148389658,
+   "steps": 548
+  }
+ ],
+ "ferries": [
+  {
+   "id": "shijing",
+   "reverse": true,
+   "metres": 6332.625393388425
+  },
+  {
+   "id": "nanpu",
+   "reverse": false,
+   "metres": 2851.0437130682835
+  }
+ ]
+}

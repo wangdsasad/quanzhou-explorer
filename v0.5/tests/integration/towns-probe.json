@@ -1,0 +1,1556 @@
+{
+  "selected": {
+    "id": "street:fz-r2-d632f7368420bf",
+    "name": "未命名道路段 8420bf",
+    "kind": "street",
+    "category": "街段",
+    "district": "丰泽区",
+    "town": "北峰街道",
+    "x": -500.27,
+    "z": -2498.14,
+    "door": [
+      -500.27,
+      -2498.14
+    ],
+    "streetId": "fz-r2-d632f7368420bf",
+    "description": "可步行类OSM道路基线，坐标逐点对应单一源路ID。道路、水域和建筑入口已做本地几何筛查。没有精确匹配画面的路段，逐栋外观保持推断。 没有精确匹配的街段画面证据，所有外观细节保持推断。"
+  },
+  "open": true,
+  "cycling": false,
+  "explorer": true,
+  "navOk": false,
+  "waypoint": null,
+  "world": {
+    "bounds": [
+      -46300.22,
+      -44197.51,
+      48354.254,
+      44889.18
+    ],
+    "roads": 22571,
+    "lots": 13396,
+    "water": 1765,
+    "trees": 40807,
+    "streets": 16012,
+    "towns": 100,
+    "pois": 135,
+    "crossings": 49,
+    "roadLinks": 205,
+    "requested": 40439,
+    "retained": 39414
+  },
+  "stages": [
+    {
+      "stage": 0,
+      "expected": 28,
+      "towns": 28,
+      "streets": 4979,
+      "buildings": 3908
+    },
+    {
+      "stage": 1,
+      "expected": 8,
+      "towns": 8,
+      "streets": 2497,
+      "buildings": 6089
+    },
+    {
+      "stage": 2,
+      "expected": 19,
+      "towns": 19,
+      "streets": 3142,
+      "buildings": 10391
+    },
+    {
+      "stage": 3,
+      "expected": 45,
+      "towns": 45,
+      "streets": 5394,
+      "buildings": 20051
+    }
+  ],
+  "links": {
+    "legacy": 554,
+    "added": 36531
+  },
+  "towns": [
+    {
+      "district": "丰泽区",
+      "town": "北峰街道",
+      "stage": 0,
+      "count": 509,
+      "buildings": 210,
+      "id": "fz-r2-c893d55ce6a862"
+    },
+    {
+      "district": "丰泽区",
+      "town": "城东街道",
+      "stage": 0,
+      "count": 204,
+      "buildings": 90,
+      "id": "fz-r2-1ca947f24b05c7"
+    },
+    {
+      "district": "丰泽区",
+      "town": "东湖街道",
+      "stage": 0,
+      "count": 236,
+      "buildings": 198,
+      "id": "fz-r2-bb43090061d518"
+    },
+    {
+      "district": "丰泽区",
+      "town": "丰泽街道",
+      "stage": 0,
+      "count": 271,
+      "buildings": 422,
+      "id": "fz-r2-bd070d7e6d5e14"
+    },
+    {
+      "district": "丰泽区",
+      "town": "华大街道",
+      "stage": 0,
+      "count": 117,
+      "buildings": 53,
+      "id": "fz-r2-898359e8b112a4"
+    },
+    {
+      "district": "丰泽区",
+      "town": "临海街道",
+      "stage": 0,
+      "count": 369,
+      "buildings": 167,
+      "id": "fz-r2-110a20a22cf74e"
+    },
+    {
+      "district": "丰泽区",
+      "town": "泉秀街道",
+      "stage": 0,
+      "count": 112,
+      "buildings": 112,
+      "id": "fz-r2-fc759a6a5cdfc9"
+    },
+    {
+      "district": "晋江市",
+      "town": "池店镇",
+      "stage": 0,
+      "count": 271,
+      "buildings": 25,
+      "id": "jn-r2-road-a39fb8117e517425"
+    },
+    {
+      "district": "晋江市",
+      "town": "磁灶镇",
+      "stage": 0,
+      "count": 476,
+      "buildings": 156,
+      "id": "js-r2-b5192232176561"
+    },
+    {
+      "district": "晋江市",
+      "town": "东石镇",
+      "stage": 0,
+      "count": 341,
+      "buildings": 142,
+      "id": "js-r2-f26c62b6d0248d"
+    },
+    {
+      "district": "晋江市",
+      "town": "灵源街道",
+      "stage": 0,
+      "count": 94,
+      "buildings": 18,
+      "id": "jn-r2-road-ed73f9454526ac62"
+    },
+    {
+      "district": "晋江市",
+      "town": "龙湖镇",
+      "stage": 0,
+      "count": 220,
+      "buildings": 133,
+      "id": "js-r2-a5f6bbe3e5e185"
+    },
+    {
+      "district": "晋江市",
+      "town": "罗山街道",
+      "stage": 0,
+      "count": 265,
+      "buildings": 27,
+      "id": "jn-r2-road-b1c3866c20c91547"
+    },
+    {
+      "district": "晋江市",
+      "town": "内坑镇",
+      "stage": 0,
+      "count": 220,
+      "buildings": 116,
+      "id": "js-r2-75271942a94564"
+    },
+    {
+      "district": "晋江市",
+      "town": "青阳街道",
+      "stage": 0,
+      "count": 173,
+      "buildings": 41,
+      "id": "jn-r2-road-b9897fc46bc5b9c0"
+    },
+    {
+      "district": "晋江市",
+      "town": "西滨镇",
+      "stage": 0,
+      "count": 20,
+      "buildings": 15,
+      "id": "jn-r2-road-94b2c05d95382fd5"
+    },
+    {
+      "district": "晋江市",
+      "town": "西园街道",
+      "stage": 0,
+      "count": 105,
+      "buildings": 54,
+      "id": "jn-r2-road-f198630dfb59e311"
+    },
+    {
+      "district": "晋江市",
+      "town": "新塘街道",
+      "stage": 0,
+      "count": 111,
+      "buildings": 51,
+      "id": "jn-r2-road-abf0c5653d883569"
+    },
+    {
+      "district": "晋江市",
+      "town": "英林镇",
+      "stage": 0,
+      "count": 92,
+      "buildings": 147,
+      "id": "js-r2-7a8d6d97f84ddc"
+    },
+    {
+      "district": "晋江市",
+      "town": "永和镇",
+      "stage": 0,
+      "count": 307,
+      "buildings": 84,
+      "id": "js-r2-0b1e1e9061f360"
+    },
+    {
+      "district": "晋江市",
+      "town": "紫帽镇",
+      "stage": 0,
+      "count": 106,
+      "buildings": 33,
+      "id": "jn-r2-road-79dab373066a4d8f"
+    },
+    {
+      "district": "鲤城区",
+      "town": "常泰街道",
+      "stage": 0,
+      "count": 50,
+      "buildings": 322,
+      "id": "lc-r2-osm-road-lc-10794e8162edfc28"
+    },
+    {
+      "district": "鲤城区",
+      "town": "浮桥街道",
+      "stage": 0,
+      "count": 25,
+      "buildings": 121,
+      "id": "lc-r2-osm-road-lc-54adc83c1078fad5"
+    },
+    {
+      "district": "鲤城区",
+      "town": "海滨街道",
+      "stage": 0,
+      "count": 53,
+      "buildings": 183,
+      "id": "lc-r2-osm-road-lc-d51697a96e321f93"
+    },
+    {
+      "district": "鲤城区",
+      "town": "江南街道",
+      "stage": 0,
+      "count": 35,
+      "buildings": 148,
+      "id": "lc-r2-osm-road-lc-2bb18559a9c570ab"
+    },
+    {
+      "district": "鲤城区",
+      "town": "金龙街道",
+      "stage": 0,
+      "count": 35,
+      "buildings": 139,
+      "id": "lc-r2-osm-road-lc-76c43cc01e70b433"
+    },
+    {
+      "district": "鲤城区",
+      "town": "开元街道",
+      "stage": 0,
+      "count": 83,
+      "buildings": 383,
+      "id": "lc-r2-osm-road-lc-94866a100224e3d8"
+    },
+    {
+      "district": "鲤城区",
+      "town": "鲤中街道",
+      "stage": 0,
+      "count": 79,
+      "buildings": 318,
+      "id": "lc-r2-osm-road-lc-5faecc6f96df0c83"
+    },
+    {
+      "district": "丰泽区",
+      "town": "东海街道",
+      "stage": 1,
+      "count": 556,
+      "buildings": 642,
+      "id": "q5-c-fc4967ec0e81ebb5"
+    },
+    {
+      "district": "丰泽区",
+      "town": "清源街道",
+      "stage": 1,
+      "count": 379,
+      "buildings": 114,
+      "id": "q5-c-b0011be708516090"
+    },
+    {
+      "district": "晋江市",
+      "town": "安海镇",
+      "stage": 1,
+      "count": 328,
+      "buildings": 1323,
+      "id": "q5-c-ae07afc0d1d268a1"
+    },
+    {
+      "district": "晋江市",
+      "town": "陈埭镇",
+      "stage": 1,
+      "count": 325,
+      "buildings": 1328,
+      "id": "q5-c-a25cb92c08c36197"
+    },
+    {
+      "district": "晋江市",
+      "town": "金井镇",
+      "stage": 1,
+      "count": 489,
+      "buildings": 1527,
+      "id": "q5-c-1ea3f25e52427a83"
+    },
+    {
+      "district": "晋江市",
+      "town": "梅岭街道",
+      "stage": 1,
+      "count": 152,
+      "buildings": 490,
+      "id": "q5-c-60832cd8127780d0"
+    },
+    {
+      "district": "晋江市",
+      "town": "深沪镇",
+      "stage": 1,
+      "count": 126,
+      "buildings": 539,
+      "id": "q5-c-e0edfa6ebe0afdda"
+    },
+    {
+      "district": "鲤城区",
+      "town": "临江街道",
+      "stage": 1,
+      "count": 142,
+      "buildings": 126,
+      "id": "q5-c-c4c0d7f9378d838e"
+    },
+    {
+      "district": "洛江区",
+      "town": "河市镇",
+      "stage": 2,
+      "count": 163,
+      "buildings": 587,
+      "id": "q5-c-725fa28e0abc8abf"
+    },
+    {
+      "district": "洛江区",
+      "town": "虹山乡",
+      "stage": 2,
+      "count": 35,
+      "buildings": 194,
+      "id": "q5-c-e25625b29a6b93cf"
+    },
+    {
+      "district": "洛江区",
+      "town": "罗溪镇",
+      "stage": 2,
+      "count": 52,
+      "buildings": 229,
+      "id": "q5-c-422dfdecf386a21a"
+    },
+    {
+      "district": "洛江区",
+      "town": "马甲镇",
+      "stage": 2,
+      "count": 66,
+      "buildings": 269,
+      "id": "q5-c-64cdef451966f3a0"
+    },
+    {
+      "district": "洛江区",
+      "town": "双阳街道",
+      "stage": 2,
+      "count": 36,
+      "buildings": 245,
+      "id": "q5-c-784a4373151ed3cf"
+    },
+    {
+      "district": "洛江区",
+      "town": "万安街道",
+      "stage": 2,
+      "count": 104,
+      "buildings": 139,
+      "id": "q5-c-6ff234d707ceee7c"
+    },
+    {
+      "district": "泉州台商投资区",
+      "town": "百崎回族乡",
+      "stage": 2,
+      "count": 85,
+      "buildings": 317,
+      "id": "q5-c-7acb0eba2dcb9c69"
+    },
+    {
+      "district": "泉州台商投资区",
+      "town": "东园镇",
+      "stage": 2,
+      "count": 298,
+      "buildings": 945,
+      "id": "q5-c-2c443ed19abd9f30"
+    },
+    {
+      "district": "泉州台商投资区",
+      "town": "洛阳镇",
+      "stage": 2,
+      "count": 135,
+      "buildings": 525,
+      "id": "q5-c-d0186131f44159ec"
+    },
+    {
+      "district": "泉州台商投资区",
+      "town": "张坂镇",
+      "stage": 2,
+      "count": 219,
+      "buildings": 785,
+      "id": "q5-c-3046379d9469fbea"
+    },
+    {
+      "district": "石狮市",
+      "town": "宝盖镇",
+      "stage": 2,
+      "count": 299,
+      "buildings": 991,
+      "id": "q5-c-0d8e0df30621fd89"
+    },
+    {
+      "district": "石狮市",
+      "town": "凤里街道",
+      "stage": 2,
+      "count": 110,
+      "buildings": 323,
+      "id": "q5-c-c742cb1165988063"
+    },
+    {
+      "district": "石狮市",
+      "town": "蚶江镇",
+      "stage": 2,
+      "count": 259,
+      "buildings": 944,
+      "id": "q5-c-05e632409b53510e"
+    },
+    {
+      "district": "石狮市",
+      "town": "鸿山镇",
+      "stage": 2,
+      "count": 139,
+      "buildings": 567,
+      "id": "q5-c-9a9eb58adea487bd"
+    },
+    {
+      "district": "石狮市",
+      "town": "湖滨街道",
+      "stage": 2,
+      "count": 241,
+      "buildings": 641,
+      "id": "q5-c-d5330f68d10fb1af"
+    },
+    {
+      "district": "石狮市",
+      "town": "锦尚镇",
+      "stage": 2,
+      "count": 215,
+      "buildings": 498,
+      "id": "q5-c-2a299eaae53efc61"
+    },
+    {
+      "district": "石狮市",
+      "town": "灵秀镇",
+      "stage": 2,
+      "count": 173,
+      "buildings": 662,
+      "id": "q5-c-93ae43ab2eec8a16"
+    },
+    {
+      "district": "石狮市",
+      "town": "祥芝镇",
+      "stage": 2,
+      "count": 177,
+      "buildings": 582,
+      "id": "q5-c-9f2ad74757c0da82"
+    },
+    {
+      "district": "石狮市",
+      "town": "永宁镇",
+      "stage": 2,
+      "count": 336,
+      "buildings": 948,
+      "id": "q5-c-0e819eb0e3621dd7"
+    },
+    {
+      "district": "惠安县",
+      "town": "崇武镇",
+      "stage": 3,
+      "count": 148,
+      "buildings": 724,
+      "id": "q5-c-9ac9405f3ec6b451"
+    },
+    {
+      "district": "惠安县",
+      "town": "东岭镇",
+      "stage": 3,
+      "count": 100,
+      "buildings": 501,
+      "id": "q5-c-d997540e97213bda"
+    },
+    {
+      "district": "惠安县",
+      "town": "东桥镇",
+      "stage": 3,
+      "count": 94,
+      "buildings": 496,
+      "id": "q5-c-1daaf4e3f289305f"
+    },
+    {
+      "district": "惠安县",
+      "town": "黄塘镇",
+      "stage": 3,
+      "count": 185,
+      "buildings": 551,
+      "id": "q5-c-9cff89de883242a2"
+    },
+    {
+      "district": "惠安县",
+      "town": "净峰镇",
+      "stage": 3,
+      "count": 61,
+      "buildings": 413,
+      "id": "q5-c-c1d9b31fa3b93c9f"
+    },
+    {
+      "district": "惠安县",
+      "town": "螺城镇",
+      "stage": 3,
+      "count": 186,
+      "buildings": 660,
+      "id": "q5-c-ac05398d0fc51e5e"
+    },
+    {
+      "district": "惠安县",
+      "town": "螺阳镇",
+      "stage": 3,
+      "count": 177,
+      "buildings": 601,
+      "id": "q5-c-c810c6c2b9682784"
+    },
+    {
+      "district": "惠安县",
+      "town": "山霞镇",
+      "stage": 3,
+      "count": 113,
+      "buildings": 658,
+      "id": "q5-c-c5c725afff4bcd77"
+    },
+    {
+      "district": "惠安县",
+      "town": "涂寨镇",
+      "stage": 3,
+      "count": 127,
+      "buildings": 569,
+      "id": "q5-c-f378715766724193"
+    },
+    {
+      "district": "惠安县",
+      "town": "辋川镇",
+      "stage": 3,
+      "count": 226,
+      "buildings": 1129,
+      "id": "q5-c-bcd5205f3cc1f3bd"
+    },
+    {
+      "district": "惠安县",
+      "town": "小岞镇",
+      "stage": 3,
+      "count": 19,
+      "buildings": 183,
+      "id": "q5-c-f02ecc1a7e2ddfce"
+    },
+    {
+      "district": "惠安县",
+      "town": "紫山镇",
+      "stage": 3,
+      "count": 187,
+      "buildings": 581,
+      "id": "q5-c-0af2610b639e9b44"
+    },
+    {
+      "district": "南安市",
+      "town": "东田镇",
+      "stage": 3,
+      "count": 61,
+      "buildings": 253,
+      "id": "q5-c-fa27d7ce42b92064"
+    },
+    {
+      "district": "南安市",
+      "town": "丰州镇",
+      "stage": 3,
+      "count": 499,
+      "buildings": 937,
+      "id": "q5-c-13988eaa1fea942e"
+    },
+    {
+      "district": "南安市",
+      "town": "官桥镇",
+      "stage": 3,
+      "count": 169,
+      "buildings": 462,
+      "id": "q5-c-1dbe1dc3ff8d0fe3"
+    },
+    {
+      "district": "南安市",
+      "town": "洪濑镇",
+      "stage": 3,
+      "count": 99,
+      "buildings": 607,
+      "id": "q5-c-f6ba1df7d0696ddd"
+    },
+    {
+      "district": "南安市",
+      "town": "洪梅镇",
+      "stage": 3,
+      "count": 13,
+      "buildings": 79,
+      "id": "q5-c-6690fbed8b6df904"
+    },
+    {
+      "district": "南安市",
+      "town": "金淘镇",
+      "stage": 3,
+      "count": 149,
+      "buildings": 593,
+      "id": "q5-c-4885ac18b8c31ca8"
+    },
+    {
+      "district": "南安市",
+      "town": "九都镇",
+      "stage": 3,
+      "count": 5,
+      "buildings": 93,
+      "id": "q5-c-595b8192e951cb14"
+    },
+    {
+      "district": "南安市",
+      "town": "康美镇",
+      "stage": 3,
+      "count": 66,
+      "buildings": 378,
+      "id": "q5-c-007d6b437369c799"
+    },
+    {
+      "district": "南安市",
+      "town": "乐峰镇",
+      "stage": 3,
+      "count": 57,
+      "buildings": 242,
+      "id": "q5-c-29faca8ab9c93b9e"
+    },
+    {
+      "district": "南安市",
+      "town": "柳城街道",
+      "stage": 3,
+      "count": 112,
+      "buildings": 358,
+      "id": "q5-c-1e66d696aee4f0d1"
+    },
+    {
+      "district": "南安市",
+      "town": "仑苍镇",
+      "stage": 3,
+      "count": 82,
+      "buildings": 365,
+      "id": "q5-c-2685097a96ea68f2"
+    },
+    {
+      "district": "南安市",
+      "town": "罗东镇",
+      "stage": 3,
+      "count": 42,
+      "buildings": 191,
+      "id": "q5-c-c4ca986ed7b19975"
+    },
+    {
+      "district": "南安市",
+      "town": "码头镇",
+      "stage": 3,
+      "count": 21,
+      "buildings": 134,
+      "id": "q5-c-fe9648182a991da1"
+    },
+    {
+      "district": "南安市",
+      "town": "眉山乡",
+      "stage": 3,
+      "count": 27,
+      "buildings": 163,
+      "id": "q5-c-f195b10b0a6765db"
+    },
+    {
+      "district": "南安市",
+      "town": "梅山镇",
+      "stage": 3,
+      "count": 54,
+      "buildings": 297,
+      "id": "q5-c-f99a1a1fcf8026f8"
+    },
+    {
+      "district": "南安市",
+      "town": "美林街道",
+      "stage": 3,
+      "count": 84,
+      "buildings": 244,
+      "id": "q5-c-f4592fc901261107"
+    },
+    {
+      "district": "南安市",
+      "town": "蓬华镇",
+      "stage": 3,
+      "count": 21,
+      "buildings": 230,
+      "id": "q5-c-ce601c370819c6a3"
+    },
+    {
+      "district": "南安市",
+      "town": "省新镇",
+      "stage": 3,
+      "count": 58,
+      "buildings": 209,
+      "id": "q5-c-54795f66526d175c"
+    },
+    {
+      "district": "南安市",
+      "town": "诗山镇",
+      "stage": 3,
+      "count": 42,
+      "buildings": 130,
+      "id": "q5-c-340aab117cbe1721"
+    },
+    {
+      "district": "南安市",
+      "town": "石井镇",
+      "stage": 3,
+      "count": 610,
+      "buildings": 1825,
+      "id": "q5-c-c4ac5ba755d75150"
+    },
+    {
+      "district": "南安市",
+      "town": "水头镇",
+      "stage": 3,
+      "count": 551,
+      "buildings": 1736,
+      "id": "q5-c-2b80ef99e1ffee4b"
+    },
+    {
+      "district": "南安市",
+      "town": "溪美街道",
+      "stage": 3,
+      "count": 62,
+      "buildings": 195,
+      "id": "q5-c-68dad31c511d4408"
+    },
+    {
+      "district": "南安市",
+      "town": "霞美镇",
+      "stage": 3,
+      "count": 164,
+      "buildings": 680,
+      "id": "q5-c-6dec1a3c949f3e4b"
+    },
+    {
+      "district": "南安市",
+      "town": "翔云镇",
+      "stage": 3,
+      "count": 23,
+      "buildings": 97,
+      "id": "q5-c-ae914616dc8edd14"
+    },
+    {
+      "district": "南安市",
+      "town": "向阳乡",
+      "stage": 3,
+      "count": 11,
+      "buildings": 54,
+      "id": "q5-c-c9e744e11b3934f8"
+    },
+    {
+      "district": "南安市",
+      "town": "英都镇",
+      "stage": 3,
+      "count": 57,
+      "buildings": 218,
+      "id": "q5-c-817938ee95d3edeb"
+    },
+    {
+      "district": "泉港区",
+      "town": "峰尾镇",
+      "stage": 3,
+      "count": 55,
+      "buildings": 232,
+      "id": "q5-c-8b7cdecb6878928f"
+    },
+    {
+      "district": "泉港区",
+      "town": "后龙镇",
+      "stage": 3,
+      "count": 23,
+      "buildings": 151,
+      "id": "q5-c-585116b06c6acbe8"
+    },
+    {
+      "district": "泉港区",
+      "town": "界山镇",
+      "stage": 3,
+      "count": 52,
+      "buildings": 239,
+      "id": "q5-c-f00da97414a04d35"
+    },
+    {
+      "district": "泉港区",
+      "town": "南埔镇",
+      "stage": 3,
+      "count": 75,
+      "buildings": 295,
+      "id": "q5-c-4dfe463a7a2eb4d9"
+    },
+    {
+      "district": "泉港区",
+      "town": "前黄镇",
+      "stage": 3,
+      "count": 75,
+      "buildings": 263,
+      "id": "q5-c-35c214b08fd8bc08"
+    },
+    {
+      "district": "泉港区",
+      "town": "山腰街道",
+      "stage": 3,
+      "count": 122,
+      "buildings": 486,
+      "id": "q5-c-d7b9a43ff535f300"
+    },
+    {
+      "district": "泉港区",
+      "town": "涂岭镇",
+      "stage": 3,
+      "count": 230,
+      "buildings": 549,
+      "id": "q5-c-bf9ac11db4964e5d"
+    }
+  ],
+  "crossingCards": {
+    "total": 49,
+    "added": 17,
+    "cards": [
+      {
+        "id": "inferred5:965332797:1290.393",
+        "street": "q5-c-400d44d6dd344932",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:965332797:1290.393",
+        "street": "q5-c-9da26631c8044317",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:261307159:1573.46",
+        "street": "q5-c-1aa8aebce7ab0137",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:261307159:1573.46",
+        "street": "q5-c-1dfa268a72065c56",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1100794884:85.613",
+        "street": "q5-c-7dd55e8a406e63da",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1100794884:85.613",
+        "street": "q5-c-ecff9178ea7cca5e",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:824107141:282.03",
+        "street": "q5-c-283842d95af3fc34",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:824107141:282.03",
+        "street": "q5-c-c53c604846f1edb7",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1022702787:552.084",
+        "street": "q5-c-56195212ca5a3443",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1022702787:552.084",
+        "street": "q5-c-a550117e980a90cd",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:360148462:1225.253",
+        "street": "q5-c-4873c19ca1185930",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:360148462:1225.253",
+        "street": "q5-c-5395ffda79541567",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:965332784:1374.982",
+        "street": "q5-c-a7adf537f405aae8",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:965332784:1374.982",
+        "street": "q5-c-a80c854d6ade2b92",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:965330116:2796.072",
+        "street": "q5-c-40aaaff9781dd28b",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:965330116:2796.072",
+        "street": "q5-c-b7d29a4af1eec4ff",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:965332782:587.834",
+        "street": "q5-c-3ef00ead2d8ebb71",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:965332782:587.834",
+        "street": "q5-c-f785c4264e02d1e5",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1426777021:274.653",
+        "street": "q5-c-07b4200eff659247",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1426777021:274.653",
+        "street": "q5-c-0a522e16e8b0151e",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:965332793:181.102",
+        "street": "q5-c-276384f6a1104592",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:965332793:181.102",
+        "street": "q5-c-eaea361d1d2d3925",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1102864721:163.492",
+        "street": "q5-c-2dfdc16575dd32fa",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1102864721:163.492",
+        "street": "q5-c-6c43003032aef8a5",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1022702786:178.855",
+        "street": "q5-c-14ec2cb82f143e3d",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1022702786:178.855",
+        "street": "q5-c-e219dabad17ae064",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:910109504:73.848",
+        "street": "q5-c-1f959d0c3ade59f1",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:910109504:73.848",
+        "street": "q5-c-dadde1f158bf12a8",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1050474657:222.326",
+        "street": "q5-c-4d9e36295f8402a2",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1050474657:222.326",
+        "street": "q5-c-ce3ef5938c837bdf",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1050474656:133.698",
+        "street": "q5-c-614bb9899b673fcf",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1050474656:133.698",
+        "street": "q5-c-aa2fd27fed082185",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1101272433:210.003",
+        "street": "q5-c-1aa2b3b88fb43a18",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      },
+      {
+        "id": "inferred5:1101272433:210.003",
+        "street": "q5-c-22f3310e6168ce30",
+        "displayed": true,
+        "label": true,
+        "uncovered": 0
+      }
+    ],
+    "linjiang": {
+      "ok": true,
+      "reason": "",
+      "samples": 99,
+      "distance": 19.057108135836963
+    }
+  },
+  "crossings": [
+    {
+      "id": "inferred5:965332797:1290.393",
+      "near": {
+        "id": "q5-c-9da26631c8044317",
+        "distance": 125.02256673064679
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 31,
+        "distance": 5.884018052699827
+      },
+      "rays": [
+        {
+          "x": 22771.98414765024,
+          "z": -18275.223440790927,
+          "y": 0.06499999761581421,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        },
+        {
+          "x": 22773.731337479177,
+          "z": -18277.51937521467,
+          "y": 0.06499999761558684,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:261307159:1573.46",
+      "near": {
+        "id": "q5-c-1dfa268a72065c56",
+        "distance": 735.3765853787615
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 28,
+        "distance": 5.2136164712147535
+      },
+      "rays": [
+        {
+          "x": 19587.05565795406,
+          "z": -7678.364217655831,
+          "y": 0.06499999761581421,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:1100794884:85.613",
+      "near": {
+        "id": "q5-c-7dd55e8a406e63da",
+        "distance": 45.10750573477533
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 28,
+        "distance": 5.239910173533392
+      },
+      "rays": [
+        {
+          "x": -20723.197450913798,
+          "z": -14923.501328252314,
+          "y": 0.06499999761581421,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:824107141:282.03",
+      "near": {
+        "id": "q5-c-c53c604846f1edb7",
+        "distance": 143.23251101825483
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 28,
+        "distance": 5.2129840169536354
+      },
+      "rays": [
+        {
+          "x": 24066.980446896603,
+          "z": -27719.14006622902,
+          "y": 0.06499999761581421,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:1022702787:552.084",
+      "near": {
+        "id": "q5-c-a550117e980a90cd",
+        "distance": 91.78876184347904
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 28,
+        "distance": 5.200240302407171
+      },
+      "rays": [
+        {
+          "x": 4706.264974317642,
+          "z": 6994.569706459886,
+          "y": 0.06499999761604158,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:360148462:1225.253",
+      "near": {
+        "id": "q5-c-5395ffda79541567",
+        "distance": 309.6695520243392
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 28,
+        "distance": 5.2525065697035656
+      },
+      "rays": [
+        {
+          "x": -20735.38611503376,
+          "z": -13339.693087602385,
+          "y": 0.06499999761581421,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:965332784:1374.982",
+      "near": {
+        "id": "q5-c-a7adf537f405aae8",
+        "distance": 129.50891947313556
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 27,
+        "distance": 5.193827257438553
+      },
+      "rays": [
+        {
+          "x": 17436.727509517787,
+          "z": -19294.74580555944,
+          "y": 0.06499999761581421,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:965330116:2796.072",
+      "near": {
+        "id": "q5-c-b7d29a4af1eec4ff",
+        "distance": 413.39991290163863
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 27,
+        "distance": 5.196645754560384
+      },
+      "rays": [
+        {
+          "x": 13666.867879784011,
+          "z": -17259.38936714828,
+          "y": 0.06499999761581421,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:965332782:587.834",
+      "near": {
+        "id": "q5-c-f785c4264e02d1e5",
+        "distance": 222.9254150097762
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 28,
+        "distance": 5.359015912715608
+      },
+      "rays": [
+        {
+          "x": 14394.489059542702,
+          "z": -17842.533193405106,
+          "y": 0.06499999761604158,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:1426777021:274.653",
+      "near": {
+        "id": "q5-c-0a522e16e8b0151e",
+        "distance": 138.79253488699084
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 28,
+        "distance": 5.202706476707593
+      },
+      "rays": [
+        {
+          "x": 19805.85293501571,
+          "z": -7708.294055306587,
+          "y": 0.06499999761581421,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:965332793:181.102",
+      "near": {
+        "id": "q5-c-276384f6a1104592",
+        "distance": 86.23983172060001
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 28,
+        "distance": 5.204086687349164
+      },
+      "rays": [
+        {
+          "x": 21644.663555131843,
+          "z": -16857.831117861482,
+          "y": 0.06499999761581421,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        },
+        {
+          "x": 21643.551563596928,
+          "z": -16855.531270145206,
+          "y": 0.06499999761604158,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:1102864721:163.492",
+      "near": {
+        "id": "q5-c-2dfdc16575dd32fa",
+        "distance": 84.32096352671091
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 30,
+        "distance": 5.661391595464443
+      },
+      "rays": [
+        {
+          "x": -830.3112576542129,
+          "z": 40198.709526298284,
+          "y": 0.06499999761604158,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:1022702786:178.855",
+      "near": {
+        "id": "q5-c-e219dabad17ae064",
+        "distance": 91.70296249727505
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 28,
+        "distance": 5.200877886674258
+      },
+      "rays": [
+        {
+          "x": 4706.040842407107,
+          "z": 7010.713399097302,
+          "y": 0.06499999761581421,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:910109504:73.848",
+      "near": {
+        "id": "q5-c-1f959d0c3ade59f1",
+        "distance": 39.2065594095804
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 28,
+        "distance": 5.211123708036554
+      },
+      "rays": [
+        {
+          "x": 4792.105411355787,
+          "z": 9809.532130966178,
+          "y": 0.06499999761581421,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:1050474657:222.326",
+      "near": {
+        "id": "q5-c-ce3ef5938c837bdf",
+        "distance": 86.86281518788189
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 27,
+        "distance": 5.18568099725057
+      },
+      "rays": [
+        {
+          "x": 2922.0769547839604,
+          "z": -32092.02115193481,
+          "y": 0.06499999761581421,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:1050474656:133.698",
+      "near": {
+        "id": "q5-c-aa2fd27fed082185",
+        "distance": 66.96140997887073
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 28,
+        "distance": 5.202589941173203
+      },
+      "rays": [
+        {
+          "x": 2841.8701148390446,
+          "z": -32185.523953313204,
+          "y": 0.06499999761581421,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "inferred5:1101272433:210.003",
+      "near": {
+        "id": "q5-c-22f3310e6168ce30",
+        "distance": 69.94080582427222
+      },
+      "landed": true,
+      "path": {
+        "ok": true,
+        "reason": "",
+        "samples": 28,
+        "distance": 5.312821278660315
+      },
+      "rays": [
+        {
+          "x": 3478.2628062564636,
+          "z": -24035.91137043264,
+          "y": 0.06499999761581421,
+          "name": "road",
+          "clear": true,
+          "visible": true
+        }
+      ]
+    }
+  ],
+  "ready": 36611,
+  "errors": []
+}

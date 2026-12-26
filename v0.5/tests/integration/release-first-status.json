@@ -1,0 +1,73 @@
+{
+  "version": "0.5.0",
+  "sha256": "14846b1246e209389c31ce151e61b6036153103435498e3fef22be5490921005",
+  "bytes": 37602587,
+  "shaVerified": true,
+  "webDesktopMs": 6799,
+  "webPhoneMs": 6766,
+  "webErrors": [],
+  "landingFailures": [],
+  "offlineMs": 7142,
+  "network": [],
+  "offlineErrors": [],
+  "alignment": {
+    "changed": 7,
+    "baseline": 90,
+    "baselineChanged": 6,
+    "additionalChanged": [
+      "fz-r2-d632f7368420bf"
+    ],
+    "crossings": 32,
+    "crossingBlocked": 0,
+    "detourBlocked": 0,
+    "originalBlocked": 6,
+    "currentBlocked": 0,
+    "missing": 0,
+    "pending": 2,
+    "clear": 554,
+    "blocked": 0
+  },
+  "towns": 100,
+  "links": {
+    "legacy": 554,
+    "added": 32649
+  },
+  "photos": [
+    [
+      "北峰街道",
+      1810346
+    ],
+    [
+      "东海街道",
+      1737422
+    ],
+    [
+      "河市镇",
+      1618292
+    ],
+    [
+      "崇武镇",
+      1650276
+    ]
+  ],
+  "summary": {
+    "bounds": [
+      -46300.22,
+      -44197.51,
+      48354.254,
+      44889.18
+    ],
+    "roads": 22571,
+    "lots": 13396,
+    "water": 1765,
+    "trees": 40807,
+    "streets": 16012,
+    "towns": 100,
+    "pois": 135,
+    "requested": 36557,
+    "retained": 35532
+  },
+  "initialAcceptance": "Build, data and offline passed. Web startup exceeded 12s. Footage coverage failed.",
+  "webRetest": "Passed tools/test.mjs after Web-only geographic data split. No offline rewrite.",
+  "footage": "6/16012 with frame reference. No unique observed frame for any of 36557 submitted building records."
+}

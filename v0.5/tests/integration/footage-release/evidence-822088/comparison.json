@@ -1,0 +1,86 @@
+{
+ "report": {
+  "buildingIds": "b68d45f0c61ce668193741a226686609c79887cf4744d4962329e9558dca8d7a",
+  "others": "3fb8681428b3532bf43bf500b636a4f6cce094985ca623c2f48648175394d23d",
+  "unaffected": 56653,
+  "roads": "7c6c20efc7f8af87aba73c73ea267782e84a1bd4042edfc356a386303c8d8486",
+  "count": 26299
+ },
+ "matches": [
+  {
+   "id": "base-lot:29",
+   "count": 1,
+   "delta": 0.0005099019513204659
+  },
+  {
+   "id": "base-lot:30",
+   "count": 1,
+   "delta": 0.0007071067800443844
+  },
+  {
+   "id": "base-lot:162",
+   "count": 1,
+   "delta": 0.0005830951894161497
+  },
+  {
+   "id": "base-lot:163",
+   "count": 1,
+   "delta": 0.0005656854241641295
+  },
+  {
+   "id": "base-lot:164",
+   "count": 1,
+   "delta": 0.0006403124231919455
+  },
+  {
+   "id": "base-lot:165",
+   "count": 1,
+   "delta": 0.0006403124237601024
+  },
+  {
+   "id": "base-lot:236",
+   "count": 1,
+   "delta": 0.0006403124243282591
+  },
+  {
+   "id": "base-lot:237",
+   "count": 1,
+   "delta": 0.0006403124223397103
+  },
+  {
+   "id": "base-lot:262",
+   "count": 2,
+   "delta": 0.000583095189026207
+  },
+  {
+   "id": "base-lot:373",
+   "count": 1,
+   "delta": 0.0006403124220556318
+  },
+  {
+   "id": "base-lot:380",
+   "count": 1,
+   "delta": 0.0005830951894161497
+  },
+  {
+   "id": "base-lot:477",
+   "count": 1,
+   "delta": 0.0005385164792693825
+  },
+  {
+   "id": "base-lot:1996",
+   "count": 1,
+   "delta": 0.00042426406828387464
+  },
+  {
+   "id": "base-lot:657",
+   "count": 1,
+   "delta": 0.0007071067826168239
+  },
+  {
+   "id": "base-lot:658",
+   "count": 1,
+   "delta": 0.0005000000004656613
+  }
+ ]
+}

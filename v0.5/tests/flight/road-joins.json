@@ -1,0 +1,13 @@
+{
+ "count": 36533,
+ "matched": 36533,
+ "expected": 36191,
+ "alternate": 342,
+ "byLayer": {
+  "base": 36382,
+  "region": 151
+ },
+ "maxOffset": 0.22534987975344478,
+ "minMargin": 0.9994308329607371,
+ "missing": []
+}

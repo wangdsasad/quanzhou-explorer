@@ -1,0 +1,904 @@
+[
+  {
+    "id": "fz-qingyuan",
+    "name": "清源山南麓石刻与山门步道",
+    "district": "丰泽区",
+    "town": "清源街道",
+    "lon": 118.5946913,
+    "lat": 24.9476332,
+    "yaw": 0,
+    "door": [
+      0,
+      14
+    ],
+    "radius": 48,
+    "summary": "清源山南麓以老君岩具名点定位，表现雕像、石阶和林缘，并附一段独立的山径栏杆构件示意。泉州台 00:44 画面位于弥陀岩往南台岩方向中段，未证明与老君岩入口相连，故步道细节只作类型参考。",
+    "style": {
+      "visibleFeatures": [
+        "花岗岩巨石与坐像一体的轮廓",
+        "南方山地常绿乔木",
+        "石阶和小尺度入口构筑物",
+        "另一段约2.2米宽灰色硬化步道、棕红双侧栏杆与灰色方形垃圾桶（视频机位未定位）"
+      ],
+      "approximateDimensionsM": {
+        "sculpture": [
+          8,
+          6,
+          7
+        ],
+        "approach": [
+          5,
+          14
+        ],
+        "referenceTrailSegment": [
+          2.2,
+          1.2,
+          25
+        ]
+      },
+      "palette": [
+        "花岗岩灰",
+        "苔绿",
+        "石阶灰褐",
+        "木构深褐"
+      ],
+      "evidenceLevel": "official-text+OSM-map+timecoded-broadcast-frame; trail-position-unresolved",
+      "method": "锚点采用OpenStreetMap老君岩具名节点的WGS84坐标。造像尺寸按公开资料约5.63×8.01×6.85米作包络。泉州台 00:44 实看帧只用于另一段山径的灰色硬化面、约1.7–2.4米净宽、双侧棕红栏杆和灰色方桶；报道定位在弥陀岩往南台岩中段，画面无精确坐标或罗盘方向，模型将这组细节独立摆放，不宣称它邻接老君岩。",
+      "viewDirection": "模型局部+Z朝南，作为程序化入口方向，未以视频画面核定。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/5061866437",
+        "title": "OpenStreetMap：老君岩雕像节点 5061866437",
+        "kind": "map",
+        "time": "",
+        "note": "以具名雕像节点作为模型锚点，WGS84 118.5946913, 24.9476332。此前使用的景区级公开表点位约偏597米，已改用雕像实物节点。"
+      },
+      {
+        "url": "https://www.qzfz.gov.cn/zwgk/zfxxgkzl/zfxxgkml/hjbhggwsaqscspypcpzldjdjcqk/202405/P020240508400808629785.pdf#page=56",
+        "title": "丰泽区规划资料表1-8：清源山风景名胜区坐标",
+        "kind": "text",
+        "time": "",
+        "note": "区政府公开资料；表列经纬度用于锚点，非景区边界或老君岩单体测点。"
+      },
+      {
+        "url": "https://zhuanti.mct.gov.cn/fj_detail/518.html",
+        "title": "文化和旅游部专题：海丝泉州绿色生态之旅",
+        "kind": "text",
+        "time": "",
+        "note": "官方文旅文字将清源山与老子石刻列入线路；未从此页核定模型朝向。"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=XVNwAoJpaAc",
+        "title": "CGTN《Explore Quanzhou's 'mother mountain': Mount Qingyuan》",
+        "kind": "lead",
+        "time": "",
+        "note": "搜索索引显示为2024-06-11发布的航拍介绍；当前电脑浏览器不可用，未播放或查看任何帧，不用于几何定尺。"
+      },
+      {
+        "url": "https://wxqz2.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoXCmMKCwqzCssKWwoPCpnFw.html",
+        "title": "男子爬清源山摔伤动弹不得！消防医护接力担架转运",
+        "kind": "frame",
+        "time": "00:00:44",
+        "note": "实看正片快照。救援人员沿一段灰色硬化山径抬担架前行，两侧有棕红色栏杆，右侧近景是浅灰色方形垃圾桶，路旁为茂密植被。报道文字定位为清源山弥陀岩往南台岩方向中段。用于步道构件关系参考，不能定位到老君岩入口或外推为全山标准。"
+      }
+    ]
+  },
+  {
+    "id": "fz-beifeng",
+    "name": "泉州站站前交通枢纽（街道归属待核）",
+    "district": "丰泽区",
+    "town": "北峰街道",
+    "lon": 118.5596402,
+    "lat": 24.9751375,
+    "yaw": 0,
+    "door": [
+      0,
+      31
+    ],
+    "radius": 92,
+    "summary": "泉州站站前换乘区域抽象模型。站前公交节点位于当前OSM北峰街道边界外约173米，规划环评亦将站区记为北峰街道与南安市丰州镇相邻片区，本站房保留为边界场景，不计作北峰街道内确定落点。",
+    "style": {
+      "visibleFeatures": [
+        "横向展开的现代铁路站房",
+        "玻璃幕墙与深色雨棚",
+        "站前广场、落客道路和绿化带"
+      ],
+      "approximateDimensionsM": {
+        "stationFrontage": [
+          130,
+          210
+        ],
+        "canopyDepth": [
+          18,
+          34
+        ]
+      },
+      "palette": [
+        "浅灰金属",
+        "蓝灰玻璃",
+        "暖灰石材",
+        "道路灰"
+      ],
+      "evidenceLevel": "OSM-station-front+official-boundary-context; street affiliation uncertain",
+      "method": "锚点采用用户指定的站前公交站台OSM节点8566783717，WGS84 118.5596402, 24.9751375。该点距当前OSM北峰街道边界约173米，政府环评把站区表述为北峰街道与南安市丰州镇交界片区，具体归属保留不确定性。",
+      "viewDirection": "模型局部+Z朝南，按站前广场接近方向作近似。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/8566783717",
+        "title": "OpenStreetMap：福厦铁路泉州站站前公交站台节点 8566783717",
+        "kind": "map",
+        "time": "",
+        "note": "站前公交站台节点WGS84 118.5596402, 24.9751375。当前OSM北峰街道边界复核显示该节点在界外约173米，不能据此确认站房归北峰街道。"
+      },
+      {
+        "url": "https://www.ndcqjy.com/cn/cqgglist/765",
+        "title": "泉州火车站综合交通枢纽站招商预公告",
+        "kind": "text",
+        "time": "",
+        "note": "项目方公开资料称枢纽位于泉州站西侧并说明换乘、广场与绿化功能；页面无可核验街景尺寸。"
+      },
+      {
+        "url": "https://sthjj.quanzhou.gov.cn/hjgl/hbsp/hpslqkgk/202509/P020250926733136316245.pdf#page=100",
+        "title": "泉州市北峰动车站片区环境影响报告书",
+        "kind": "text",
+        "time": "",
+        "note": "政府环评将项目片区描述为北峰街道办事处和南安市丰州镇共同涉及的动车站区域，支持保留站区归属不确定性。"
+      }
+    ]
+  },
+  {
+    "id": "fz-beifeng-core",
+    "name": "北峰街道中心与北峰工业区生活街坊",
+    "district": "丰泽区",
+    "town": "北峰街道",
+    "lon": 118.57087,
+    "lat": 24.93253,
+    "yaw": 0,
+    "door": [
+      0,
+      12
+    ],
+    "radius": 58,
+    "summary": "在北峰街道中心锚点构建办公服务、工业厂房、沿街小店、现代住宅与旧村交织的生活型街坊。站前铁路枢纽另作边界场景，不替代街道内落点。",
+    "style": {
+      "visibleFeatures": [
+        "北峰街道办与社区服务街面",
+        "多层轻工业厂房和小型沿街门面",
+        "现代社区住宅与旧村并置",
+        "低矮路侧树阵和宽窄相间的街巷"
+      ],
+      "approximateDimensionsM": {
+        "office": [
+          28,
+          13,
+          18
+        ],
+        "workshops": [
+          24,
+          9,
+          24
+        ],
+        "mixedStreetBlock": [
+          70,
+          15,
+          62
+        ]
+      },
+      "palette": [
+        "浅灰办公墙面",
+        "暗红砖色",
+        "厂房灰蓝",
+        "沥青灰",
+        "树冠绿"
+      ],
+      "evidenceLevel": "OSM-place+official-address+official-neighborhood-text; video lead only",
+      "method": "锚点采用OpenStreetMap北峰place=suburb节点8280739622，WGS84 118.57087, 24.93253。丰泽区政府地址页确认街道办位于丰惠路1号；规划表列出的办公点经纬度仅作相近性校核，不把其未注明坐标基准的数值直接当作WGS84。模型综合北峰社区公开的工业区、店面和村居信息进行类型化表达，未逐栋测绘。",
+      "viewDirection": "局部+Z朝南，作为社区街坊示意方向；未由视频画面核定。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/8280739622",
+        "title": "OpenStreetMap：北峰街道地名节点8280739622",
+        "kind": "map",
+        "time": "",
+        "note": "place=suburb节点WGS84 118.57087, 24.93253。节点用于街道中心定位，不代替街道办建筑轮廓。"
+      },
+      {
+        "url": "https://www.qzfz.gov.cn/zwgk/jgsz/jdhgsz/bfjdbsc/202407/t20240708_3057781.htm",
+        "title": "泉州市丰泽区人民政府北峰街道办事处职能清单",
+        "kind": "text",
+        "time": "",
+        "note": "区政府地址页列出北峰街道办通信地址为丰惠路1号，确认街道办位于北峰街道内。"
+      },
+      {
+        "url": "https://www.qzfz.gov.cn/zwgk/ztzl/lhzt/jwgksxqd/bfjd_66011/bf/202512/t20251215_3241046.htm",
+        "title": "北峰街道北峰社区基本信息情况",
+        "kind": "text",
+        "time": "",
+        "note": "北峰社区公开资料说明社区由自然村、居住小区和北峰工业区构成，辖区有427家店面及约236家生产企业、加工点，支持类型化混合街坊表达。"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=JcjaRr8dEnM",
+        "title": "探访福建省泉州市丰泽区北峰村 箱包厂招聘工资4500元-6000元/月 不用上夜班 北峰中学学生吃完饭往学校走 百年的榕树 Explore Village In Quanzhou City China",
+        "author": "周队长",
+        "kind": "lead",
+        "time": "",
+        "note": "公开搜索标题提到北峰村、箱包厂和榕树。浏览器不可用，未播放或查看任何画面，未用于几何定尺。"
+      }
+    ]
+  },
+  {
+    "id": "fz-donghu",
+    "name": "东湖公园二公亭与岸边步道",
+    "district": "丰泽区",
+    "town": "东湖街道",
+    "lon": 118.5991553,
+    "lat": 24.9132261,
+    "yaw": 0,
+    "door": [
+      0,
+      0
+    ],
+    "radius": 47,
+    "summary": "将落点从东湖公园面中心移至OSM实测岸边步道，连接步道旁的二公亭与近岸水面。落点在旧区及新增水面遮罩外，建筑不再悬置在湖面。",
+    "style": {
+      "visibleFeatures": [
+        "湖岸二公亭与开敞柱廊",
+        "连续滨水步道和小尺度铺装节点",
+        "两侧水面与常绿乔木",
+        "低矮石栏和湖边植被"
+      ],
+      "approximateDimensionsM": {
+        "pavilion": [
+          11,
+          8.7,
+          18
+        ],
+        "shoreWalkway": [
+          3.2,
+          0.04,
+          17
+        ],
+        "nearbyPond": [
+          42,
+          0.12,
+          40
+        ]
+      },
+      "palette": [
+        "深灰瓦",
+        "浅石灰",
+        "水绿",
+        "乔木绿"
+      ],
+      "evidenceLevel": "OSM-park+OSM-pavilion+OSM-footway+official-text; video route lead only",
+      "method": "地理锚点使用OSM footway way 1560577812 的节点118.5991553, 24.9132261。OSM二公亭 way 1560577806 的中心约在118.5992591, 24.913317，距锚点约14.6米。原公园面均值落入legacy水面遮罩，已弃用为落地点。当前步道锚点约距最近旧水面边缘10米，并对旧region.water与新增base.water做点检。亭廊朝向和临水局部构造是程序化补全。",
+      "viewDirection": "按OSM岸边步道连接二公亭的方向设置，未以视频画面核定。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/way/1560577812",
+        "title": "OpenStreetMap：东湖公园岸边步道1560577812",
+        "kind": "map",
+        "time": "",
+        "note": "步道节点118.5991553, 24.9132261作为实际可达落点，已核查未落在旧版或新增水面遮罩内。"
+      },
+      {
+        "url": "https://www.openstreetmap.org/way/1560577806",
+        "title": "OpenStreetMap：东湖公园二公亭1560577806",
+        "kind": "map",
+        "time": "",
+        "note": "亭廊中心约118.5992591, 24.913317；几何中心与落点之间以程序化步道连接。"
+      },
+      {
+        "url": "https://www.openstreetmap.org/way/294648664",
+        "title": "OpenStreetMap：东湖公园面 294648664",
+        "kind": "map",
+        "time": "",
+        "note": "以公园边界节点坐标均值作WGS84锚点 118.600616, 24.9125226；园内亭廊并非该面中心处的实测单体。"
+      },
+      {
+        "url": "https://www.qzfz.gov.cn/zwgk/zfxxgkzl/zfxxgkml/hjbhggwsaqscspypcpzldjdjcqk/202405/P020240508400808629785.pdf#page=56",
+        "title": "丰泽区规划资料表1-8：东湖公园坐标",
+        "kind": "text",
+        "time": "",
+        "note": "区政府公开坐标；表内坐标与OSM衍生地图有轻微偏差。"
+      },
+      {
+        "url": "https://mapcarta.com/W294648664",
+        "title": "Donghu Park OpenStreetMap-derived map",
+        "kind": "map",
+        "time": "",
+        "note": "用于交叉核对公园位置和附近图书馆、海交馆等参照物；此处不把地图当作园内单体几何。"
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1TCC9zRE3u",
+        "title": "【泉州公交·新人作】泉州公交1路（东宏路公交首末站→泉州外国语学校）全程pov",
+        "author": "京局杭方",
+        "kind": "lead",
+        "time": "",
+        "note": "Agent Reach 返回的站点序列提到东海、泉秀、东湖和古城。未核验逐帧路线及时码，未用于建筑定尺。"
+      }
+    ]
+  },
+  {
+    "id": "fz-fengze",
+    "name": "丰泽街道中心商住街坊",
+    "district": "丰泽区",
+    "town": "丰泽街道",
+    "lon": 118.60875,
+    "lat": 24.8941,
+    "yaw": 0,
+    "door": [
+      0,
+      26
+    ],
+    "radius": 72,
+    "summary": "丰泽区政府坐标附近的中心城市街坊抽象模型，表现市政办公楼、沿街商业、住宅塔楼和行道树的组合；不是政府大楼的实测复刻。",
+    "style": {
+      "visibleFeatures": [
+        "中高层商住塔楼",
+        "连续的沿街商业裙房",
+        "道路绿化与较宽人行界面"
+      ],
+      "approximateDimensionsM": {
+        "tower": [
+          30,
+          48,
+          60
+        ],
+        "podium": [
+          70,
+          22,
+          20
+        ]
+      },
+      "palette": [
+        "米白石材",
+        "浅灰玻璃",
+        "暖灰铺装",
+        "树冠绿"
+      ],
+      "evidenceLevel": "official-coordinate+official-urban-description",
+      "method": "锚点采用OpenStreetMap的区人民政府具名节点。建筑高度、窗格节奏和群体布局是中心城区商住混合的程序化概括，不是政府大楼实测复刻。",
+      "viewDirection": "模型局部+Z朝南；入口方向为程序化落地方向。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/5099780314",
+        "title": "OpenStreetMap：丰泽区人民政府节点 5099780314",
+        "kind": "map",
+        "time": "",
+        "note": "政府办公点位WGS84 118.60875, 24.8941。规划表坐标仅作区级参照，不替代实物地图节点。"
+      },
+      {
+        "url": "https://www.qzfz.gov.cn/zwgk/zfxxgkzl/zfxxgkml/hjbhggwsaqscspypcpzldjdjcqk/202405/P020240508400808629785.pdf#page=55",
+        "title": "丰泽区规划资料表1-7：区人民政府地理坐标",
+        "kind": "text",
+        "time": "",
+        "note": "仅用于锚点；建筑外观没有用该表校核。"
+      },
+      {
+        "url": "https://www.qzfz.gov.cn/zjfz/fzgk/",
+        "title": "丰泽概况：中央商务区与街道发展背景",
+        "kind": "text",
+        "time": "",
+        "note": "区政府介绍城市功能与现代服务业；模型外观细节为程序化补景。"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=IbgFrfTZ_zE",
+        "title": "周队长：实拍泉州市中心4K 60fps",
+        "kind": "lead",
+        "time": "",
+        "note": "搜索索引仅确认公开标题与作者；无法播放，尚不能判定该片是否覆盖本锚点。"
+      }
+    ]
+  },
+  {
+    "id": "fz-quanxiu",
+    "name": "浦西商业与沿街住区",
+    "district": "丰泽区",
+    "town": "泉秀街道",
+    "lon": 118.59483,
+    "lat": 24.88438,
+    "yaw": 3.141592653589793,
+    "door": [
+      0,
+      52
+    ],
+    "radius": 74,
+    "summary": "浦西大型商业体及周边住宅、支路组合的节点场景，包含裙房、塔楼和街边店铺，不把购物中心内部或具体品牌立面当作已核实内容。",
+    "style": {
+      "visibleFeatures": [
+        "大体量商业裙房",
+        "住宅塔楼与低层铺面",
+        "宽路口、树池和人行铺装"
+      ],
+      "approximateDimensionsM": {
+        "podium": [
+          105,
+          74,
+          24
+        ],
+        "towers": [
+          24,
+          38,
+          66
+        ]
+      },
+      "palette": [
+        "暖白墙面",
+        "蓝灰玻璃",
+        "棕灰石材",
+        "绿化带绿"
+      ],
+      "evidenceLevel": "official-coordinate+official-commerce-text",
+      "method": "锚点采用泉州浦西万达商业用地OSM面节点坐标均值，WGS84约118.59483, 24.88438。水面遮罩核查显示，原局部+Z向南52米的门口点进入新增base.water第84项；已旋转模型与局部朝向180度，将门口落于北侧陆地，避开距点约60米的最近水边。实际商场门位未由画面核定，朝北是可行陆地接近方向推定。",
+      "viewDirection": "yaw为π，模型局部+Z旋转后朝北，作为避水的陆地接近方向；未核定商场实际主入口。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/way/1552615225",
+        "title": "OpenStreetMap：泉州浦西万达商业用地面 1552615225",
+        "kind": "map",
+        "time": "",
+        "note": "WGS84公开地图点位约118.59483, 24.88438；商业面用于锚定地点，模型不复制具体品牌立面。"
+      },
+      {
+        "url": "https://www.qzfz.gov.cn/zwgk/zfxxgkzl/zfxxgkml/hjbhggwsaqscspypcpzldjdjcqk/202405/P020240508400808629785.pdf#page=56",
+        "title": "丰泽区规划资料表1-8：浦西万达广场坐标",
+        "kind": "text",
+        "time": "",
+        "note": "公开坐标用于商业节点锚定。"
+      },
+      {
+        "url": "https://www.qzfz.gov.cn/zwgk/zfxxgkzl/zfxxgkml/gzgzhgf/202112/t20211221_2672920.htm",
+        "title": "丰泽区“十四五”商务发展专项规划",
+        "kind": "text",
+        "time": "",
+        "note": "区政府把浦西时尚街区列为泉秀街道商圈；未提供单体楼高。"
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1TCC9zRE3u",
+        "title": "【泉州公交·新人作】泉州公交1路（东宏路公交首末站→泉州外国语学校）全程pov",
+        "author": "京局杭方",
+        "kind": "lead",
+        "time": "",
+        "note": "Agent Reach 返回的站点序列提到东海、泉秀、东湖和古城。未核验逐帧路线及时码，未用于建筑定尺。"
+      }
+    ]
+  },
+  {
+    "id": "fz-huada",
+    "name": "华侨大学泉州校区入口与教学楼",
+    "district": "丰泽区",
+    "town": "华大街道",
+    "lon": 118.6383606,
+    "lat": 24.9389101,
+    "yaw": 0,
+    "door": [
+      0,
+      6
+    ],
+    "radius": 64,
+    "summary": "华侨大学泉州校区的校园入口、林荫轴线和教学楼群抽象场景。模型表达校园尺度与现代教学建筑，校门的具体造型仍待官方照片或街景核对。",
+    "style": {
+      "visibleFeatures": [
+        "有门岗的校园入口",
+        "对称林荫步道",
+        "浅色多层教学楼与连续窗带"
+      ],
+      "approximateDimensionsM": {
+        "gate": [
+          26,
+          7,
+          6
+        ],
+        "teachingBlock": [
+          65,
+          28,
+          20
+        ]
+      },
+      "palette": [
+        "浅米色",
+        "校门石灰",
+        "深绿树冠",
+        "暗红细部"
+      ],
+      "evidenceLevel": "official-coordinate+campus-map-text",
+      "method": "锚点采用华侨大学泉州校区OSM面边界节点坐标均值，WGS84约118.6383606, 24.9389101，不是校门坐标。校内建筑群、门岗和树列按校园类型程序化补全，非特定教学楼测绘。",
+      "viewDirection": "模型局部+Z朝南，入口正面为程序化方向。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/way/538390585",
+        "title": "OpenStreetMap：华侨大学泉州校区面 538390585",
+        "kind": "map",
+        "time": "",
+        "note": "校园面节点坐标均值WGS84约118.6383606, 24.9389101；校门需另找具名节点核实。"
+      },
+      {
+        "url": "https://www.qzfz.gov.cn/zwgk/zfxxgkzl/zfxxgkml/hjbhggwsaqscspypcpzldjdjcqk/202405/P020240508400808629785.pdf#page=48",
+        "title": "丰泽区规划资料表1-5：华侨大学坐标",
+        "kind": "text",
+        "time": "",
+        "note": "坐标取自区政府规划资料；校门具体位置需更细地图或现场核对。"
+      },
+      {
+        "url": "https://wsc.hqu.edu.cn/virtual_attach_file.vsb?afc=7o7WV2LR6RM8nkn2mGZM49DL7nVnzGdDoRU4MRVRnRCsozG0gihFp2hmCIa0L1h2nSy8nSysL4UsMzf2oz9Dozf2M4L4LNnRLzWfo7CsozVFnzGYUmliMNnFL4NaMlW7gjfNQmOeo4xsvDMFptrsgDTJQty0Lz7bMSyPMRGbMSbw62-8c&e=.pdf&nid=14095&oid=1734106399&tid=1195#page=13",
+        "title": "华侨大学校园生活指南与校园图",
+        "kind": "text",
+        "time": "",
+        "note": "校方资料可作校园布局线索；本模型未逐栋对应该图。"
+      }
+    ]
+  },
+  {
+    "id": "fz-chengdong",
+    "name": "中骏世界城与城东商业街区",
+    "district": "丰泽区",
+    "town": "城东街道",
+    "lon": 118.6539679,
+    "lat": 24.9225623,
+    "yaw": 0,
+    "door": [
+      0,
+      50
+    ],
+    "radius": 82,
+    "summary": "以中骏世界城与周边商业、住宅为参照的城市组团场景，采用大裙房、数座高层塔楼、路口和树阵表达城东商圈，不含品牌标识。",
+    "style": {
+      "visibleFeatures": [
+        "大型商业体量",
+        "多栋高层住宅",
+        "多车道道路与商业步行入口",
+        "沿街树阵"
+      ],
+      "approximateDimensionsM": {
+        "podium": [
+          104,
+          68,
+          26
+        ],
+        "tower": [
+          27,
+          34,
+          72
+        ]
+      },
+      "palette": [
+        "米白石材",
+        "浅灰玻璃",
+        "商业暖灰",
+        "行道树绿"
+      ],
+      "evidenceLevel": "official-coordinate+official-commerce-text",
+      "method": "锚点采用中骏世界城OSM商业建筑面节点坐标均值，WGS84约118.6539679, 24.9225623。官方规划表中的中骏世界城坐标作位置交叉核对。塔楼数量和高度为程序化组团，不作为现场实测值。",
+      "viewDirection": "模型局部+Z朝南，按商圈临街进入方向估计。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/way/538349885",
+        "title": "OpenStreetMap：中骏世界城商业建筑面 538349885",
+        "kind": "map",
+        "time": "",
+        "note": "面节点坐标均值WGS84约118.6539679, 24.9225623；商场实体替代首版万达锚点。"
+      },
+      {
+        "url": "https://www.qzfz.gov.cn/zwgk/zfxxgkzl/zfxxgkml/hjbhggwsaqscspypcpzldjdjcqk/202405/P020240508400808629785.pdf#page=56",
+        "title": "丰泽区规划资料表1-8：城东万达广场坐标",
+        "kind": "text",
+        "time": "",
+        "note": "若路径无法打开，请从计划对应的丰泽区规划PDF第56页查找该坐标。"
+      },
+      {
+        "url": "https://www.qzfz.gov.cn/zwgk/zfxxgkzl/zfxxgkml/gzgzhgf/202112/t20211221_2672920.htm",
+        "title": "丰泽区“十四五”商务发展专项规划：城东商圈",
+        "kind": "text",
+        "time": "",
+        "note": "官方规划列出城东万达、中骏世界城和海峡体育中心等商业节点。"
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1TCC9zRE3u",
+        "title": "【泉州公交·新人作】泉州公交1路（东宏路公交首末站→泉州外国语学校）全程pov",
+        "author": "京局杭方",
+        "kind": "lead",
+        "time": "",
+        "note": "Agent Reach 返回的站点序列提到东海、泉秀、东湖和古城。未核验逐帧路线及时码，未用于建筑定尺。"
+      }
+    ]
+  },
+  {
+    "id": "fz-donghai",
+    "name": "蟳埔顺济宫与蚵壳厝街巷",
+    "district": "丰泽区",
+    "town": "东海街道",
+    "lon": 118.6480808,
+    "lat": 24.8575999,
+    "yaw": 0,
+    "door": [
+      -0.5,
+      29
+    ],
+    "radius": 52,
+    "summary": "以顺济宫南向山门为中心，构建五开间深进深殿堂、拜亭、石雕龙柱与牌匾，并以蚵壳厝、红砖窗框、花岗岩墙基和连续巷道形成可步行的村落组团。具体檐高、门洞尺寸和房屋分布仍是有来源约束的程序化估算。",
+    "style": {
+      "visibleFeatures": [
+        "灰白蚵壳片密集错叠成鳞片墙面",
+        "红褐色小门窗与红砖圈框",
+        "花岗岩墙基和浅色压顶",
+        "深灰硬山瓦顶、屋檐与装饰屋脊",
+        "顺济宫五开间殿堂、拜亭、红柱石龙柱与金边牌匾",
+        "相连的低层厝屋、石埕和巷道铺装"
+      ],
+      "approximateDimensionsM": {
+        "templeHall": [
+          22,
+          12,
+          20
+        ],
+        "templeCompound": [
+          30,
+          12,
+          50
+        ],
+        "shellHouse": [
+          8.8,
+          9.2,
+          8.8
+        ],
+        "laneWidth": [
+          3.5,
+          5
+        ],
+        "forecourt": [
+          34,
+          0.04,
+          17
+        ]
+      },
+      "palette": [
+        "蚵壳灰白",
+        "闽南红砖",
+        "花岗岩灰",
+        "灰黑瓦",
+        "木门深褐"
+      ],
+      "evidenceLevel": "OSM-building+official-text+timecoded-CCTV-previews",
+      "method": "锚点采用顺济宫OSM building=temple way 1557368471 节点坐标均值118.6480808, 24.8575999。官方资料记载宫庙建筑面积400余平方米、五开间、四进深及硬山式；构件尺寸按该尺度关系推估，不作测绘值。央视《地理·中国》04:35预览用于稠密灰白壳片、红褐门窗和浅色压顶的表面配色，16:40预览用于壳片与浅色粘结层的近景质感。实际画面不支持外廓测量。周边壳厝按政府公开的红砖框、石基及嵌壳工艺和OSM渔村用地作程序化分布。",
+      "viewDirection": "模型局部+Z面向南向山门，主入口庭院沿+Z接入村巷；朝向依据公开题注与街区设置，非实拍测量。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/way/538404620",
+        "title": "OpenStreetMap：蟳埔渔村居住用地面 538404620",
+        "kind": "map",
+        "time": "",
+        "note": "用于核对渔村轮廓，面节点均值约118.6483386, 24.8626059；不是顺济宫中心。"
+      },
+      {
+        "url": "https://www.openstreetmap.org/way/1557368471",
+        "title": "OpenStreetMap：蟳埔顺济宫建筑面 1557368471",
+        "kind": "map",
+        "time": "",
+        "note": "以顺济宫宗教建筑面节点坐标均值落锚，WGS84约118.6480808, 24.8575999；首版村级点偏约370米。"
+      },
+      {
+        "url": "https://www.qzfz.gov.cn/zwgk/ztzl/lhzt/jwgksxqd/dhjd_65990/xp/202508/t20250814_3200266.htm",
+        "title": "丰泽区政府：东海街道浔埔社区基本信息情况",
+        "kind": "text",
+        "time": "",
+        "note": "政府页面列明蚵壳厝集群、闽南祠堂、顺济宫、思源水塔、渔人码头等地点，并描述社区方位。"
+      },
+      {
+        "url": "https://www.openstreetmap.org/?mlat=24.859192&mlon=118.651291#map=17/24.859192/118.651291",
+        "title": "蟳埔社区近似OpenStreetMap点位",
+        "kind": "map",
+        "time": "",
+        "note": "锚点采用公开地名坐标，约为村级位置；落点精度可能达数百米。"
+      },
+      {
+        "url": "https://tv.cctv.com/2025/04/14/VIDESVDCOBHDZDazQGIhwPXE250414.shtml",
+        "title": "《地理·中国》 20250414 探访神奇古厝2",
+        "author": "央视网",
+        "kind": "preview",
+        "time": "04:35.000",
+        "note": "画面见密集错叠的灰白蚵壳墙、红褐色小门窗和浅色压顶。用来设定壳片覆盖密度、墙面颜色和窗门配色，画面未显示可量取的总建筑尺寸。"
+      },
+      {
+        "url": "https://tv.cctv.com/2025/04/14/VIDESVDCOBHDZDazQGIhwPXE250414.shtml",
+        "title": "《地理·中国》 20250414 探访神奇古厝2",
+        "author": "央视网",
+        "kind": "preview",
+        "time": "16:40.000",
+        "note": "壳片嵌入浅色粘结层的近景。模型以不规则重叠的低多边形壳片实例表现凹凸质地，不从该镜头推定墙体比例或尺度。"
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1TCC9zRE3u",
+        "title": "【泉州公交·新人作】泉州公交1路（东宏路公交首末站→泉州外国语学校）全程pov",
+        "author": "京局杭方",
+        "kind": "lead",
+        "time": "",
+        "note": "Agent Reach 返回的站点序列提到东海、泉秀、东湖和古城。未核验逐帧路线及时码，未用于建筑定尺。"
+      },
+      {
+        "url": "https://www.qzfz.gov.cn/zjfz/whly/201609/t20160920_1865673.htm",
+        "title": "独特的蟳埔“蚵壳厝”",
+        "kind": "text",
+        "time": "",
+        "note": "区政府资料记录蚵壳错叠、鱼鳞状做法，以及红砖框、条石或乱石墙基和压顶等构造形式。"
+      }
+    ]
+  },
+  {
+    "id": "fz-donghai-wharf",
+    "name": "蟳埔渔人码头高桩泊位与岸边场景",
+    "district": "丰泽区",
+    "town": "东海街道",
+    "lon": 118.6406104,
+    "lat": 24.8686214,
+    "yaw": 3.141592653589793,
+    "door": [
+      0,
+      25
+    ],
+    "radius": 82,
+    "summary": "与顺济宫、蚵壳厝场景分开的蟳埔渔人码头场景。入口放在具名码头点北侧约22米的陆侧，模型仅表达一段混凝土高桩泊位、35/36号泊位牌、护栏、岸边车辆和棕榈，并以少量蓝白渔船补足有据的渔业语境。",
+    "style": {
+      "visibleFeatures": [
+        "混凝土高桩泊位及其桩柱侧缘",
+        "灰色硬化岸面与低护栏",
+        "35号和36号泊位牌",
+        "岸边车辆与棕榈",
+        "蓝白渔船、舷侧和桅杆",
+        "远岸现代建筑只作低置信度背景"
+      ],
+      "approximateDimensionsM": {
+        "berthSegment": [
+          10.5,
+          0.06,
+          42
+        ],
+        "approach": [
+          9,
+          0.04,
+          22
+        ],
+        "pileSpacing": [
+          9,
+          9
+        ]
+      },
+      "palette": [
+        "混凝土灰",
+        "水面蓝灰",
+        "船体深蓝",
+        "上层建筑灰白",
+        "栏杆棕红"
+      ],
+      "evidenceLevel": "OSM-named-attraction+government-project-text+timecoded-broadcast-frames+CCTV-preview",
+      "method": "锚点采用OpenStreetMap具名旅游点 node 14219694311，WGS84 118.6406104, 24.8686214。门口沿陆侧北移25米，门点与该处均未落入新版 base.water 水面面；当地报道确认码头位于晋江下游北侧岸线，公开工程资料记录步道平台、装卸码头和渔船停靠平台。泉州台 00:06 用于蓝白船体和系泊语境，00:38 用于35/36号高桩泊位侧缘、护栏、车辆与棕榈。央视 05:20 只作弯曲岸路、泊船、植被和远处现代建筑的低置信度宽岸背景。模型仅是局部构件组合，不推定总长度、总宽度或船只数量。",
+      "viewDirection": "local +Z 为陆侧入口；站点 yaw=π 后，落地朝向为 yaw+π 并沿栈桥向南朝向泊船。码头轴线仍是依据北岸语境的程序化布置，广播机位没有罗盘方向。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/14219694311",
+        "title": "OpenStreetMap：蟳埔渔人码头具名点 14219694311",
+        "kind": "map",
+        "time": "",
+        "note": "OpenStreetMap具名旅游点，WGS84 118.6406104, 24.8686214。它用于锁定码头而非顺济宫，模型入口另放在其北侧陆地一侧。"
+      },
+      {
+        "url": "https://wxqz2.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoHCmcKEwobDjMKWwoLDjHFw.html",
+        "title": "〖防御台风“海葵”〗丰泽严阵以待全力备战台风“海葵”",
+        "kind": "frame",
+        "time": "00:00:06",
+        "note": "实看正片快照。出镜记者位于渔人码头，背景可见蓝白渔船、船舷和系泊设施，字幕确认地点为蟳埔码头。取景为人眼高度，港池岸线没有完整入镜。用于蓝白船体和码头系泊关系，不支持顺济宫或蚵壳厝立面。"
+      },
+      {
+        "url": "https://wxqz2.qztv.cn/index/News/detail/id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoHCmcKEwobDjMKWwoLDjHFw.html",
+        "title": "〖防御台风“海葵”〗丰泽严阵以待全力备战台风“海葵”",
+        "kind": "frame",
+        "time": "00:00:38",
+        "note": "验收复看校正后的正片画面。可见混凝土高桩码头侧面、35号和36号泊位牌、护栏、车辆和棕榈。该帧不是沿岸船列及高层建筑全景，不据牌号推算泊位宽度或总长度。"
+      },
+      {
+        "url": "https://tv.cctv.com/2025/04/14/VIDESVDCOBHDZDazQGIhwPXE250414.shtml",
+        "title": "《地理·中国》 20250414 探访神奇古厝2",
+        "author": "央视网",
+        "kind": "preview",
+        "time": "05:20.000",
+        "note": "公开视频时码预览为宽阔水道或河口背景，可见弯曲滨水道路、停泊船只、树木和远处现代建筑。只用于低置信度岸线背景关系，画面没有给出准确机位或岸线尺寸。"
+      },
+      {
+        "url": "https://www.mnw.cn/quanzhou/news/1927066.html",
+        "title": "泉州丰泽蟳埔渔人码头300米主体工程已完工并交付使用",
+        "kind": "text",
+        "time": "",
+        "note": "泉州晚报报道记载码头位于晋江下游北侧岸线，工程包括步道平台、装卸码头、渔船停靠区平台和斜坡码头；文中另记施工桩基。本文用于确认设施类型，不把全线规模套给本地模型段。"
+      }
+    ]
+  },
+  {
+    "id": "fz-linhai",
+    "name": "法石—临海街道办公区街坊",
+    "district": "丰泽区",
+    "town": "临海街道",
+    "lon": 118.61967,
+    "lat": 24.88274,
+    "yaw": 0,
+    "door": [
+      0,
+      22
+    ],
+    "radius": 72,
+    "summary": "2025年新设临海街道的办事处与法石社区周边街坊抽象场景，包含旧街小庙、闽南住宅、现代安置住宅和生活型沿街店铺，不外推为中央商务区的完整模型。",
+    "style": {
+      "visibleFeatures": [
+        "法石旧街与石材铺地线索",
+        "低层闽南住宅和小型庙宇",
+        "现代安置住宅塔楼",
+        "沿街便民商业"
+      ],
+      "approximateDimensionsM": {
+        "oldStreetHouse": [
+          5,
+          10,
+          6
+        ],
+        "residentialTower": [
+          28,
+          42,
+          62
+        ],
+        "lane": [
+          4,
+          6
+        ]
+      },
+      "palette": [
+        "灰白石材",
+        "红砖",
+        "灰黑瓦",
+        "浅灰住宅墙",
+        "沿街店招色"
+      ],
+      "evidenceLevel": "2025-official-boundary+map+regional-text",
+      "method": "行政范围按2025年区划公告列出的临海街道及九个社区。锚点采用临海街道办事处OSM具名节点WGS84 118.61967, 24.88274。法石石头街约1.5公里的文字记载只作风貌提示；塔楼体量、周边布局均是程序化概括。",
+      "viewDirection": "局部+Z朝南，按通港西街一侧临街方向近似；需地图路网和街景共同校正。"
+    },
+    "sources": [
+      {
+        "url": "https://www.openstreetmap.org/node/14303815429",
+        "title": "OpenStreetMap：临海街道办事处节点 14303815429",
+        "kind": "map",
+        "time": "",
+        "note": "具名办公地点的WGS84坐标为118.61967, 24.88274。"
+      },
+      {
+        "url": "https://www.qzfz.gov.cn/zwgk/zfxxgkzl/zfxxgkml/yzdgkdqtzfxx/202504/P020250407564385951310.pdf#page=1",
+        "title": "丰泽区政府：东海、城东、华大等三个街道行政区划调整公告",
+        "kind": "text",
+        "time": "",
+        "note": "2025-03-18公告确认设立临海街道，并列出大坪、云谷、云山、宝山、法石、后亭、千亿、宝珊花园、海景九社区和办事处地址。"
+      },
+      {
+        "url": "https://mapcarta.com/zh/N14303815429",
+        "title": "临海街道办事处OpenStreetMap衍生地图",
+        "kind": "map",
+        "time": "",
+        "note": "公开地图点位加公开Plus Code近似解码得到坐标，精度按约百米记录。"
+      },
+      {
+        "url": "https://mnwhstq.com/bhqgk/201703/t20170330_123383.htm",
+        "title": "闽南文化生态保护区：泉州展示点图览",
+        "kind": "text",
+        "time": "",
+        "note": "文字提到法石俗称石头街、长约1.5公里；该资料不能证明当前沿街建筑保存状态。"
+      }
+    ]
+  }
+]

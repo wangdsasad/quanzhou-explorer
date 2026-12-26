@@ -1,0 +1,83 @@
+{
+  "id": "inferred:663542380:813.66",
+  "street": "jn-r2-road-9aeb4168d7633cc8",
+  "basis": "按连续道路推估，桥型未核实",
+  "mid": [
+    654.4940835,
+    7303.264485
+  ],
+  "distance": 6.015607066473022,
+  "x": 654.806,
+  "z": 7309.272,
+  "ground": [
+    {
+      "name": "road",
+      "y": 0.06499999761581421,
+      "kind": "road",
+      "link": false,
+      "parents": [
+        "泉州 · 百镇漫游"
+      ],
+      "flags": {
+        "inferredCrossing": true
+      },
+      "roofCandidate": false,
+      "meshId": 22249,
+      "faceIndex": 24,
+      "material": "MeshLambertMaterial",
+      "color": "#c7bda8"
+    },
+    {
+      "name": "mesh",
+      "y": 0.06400000303983688,
+      "kind": "mesh",
+      "link": false,
+      "parents": [
+        "泉州 · 百镇漫游"
+      ],
+      "flags": {},
+      "roofCandidate": false,
+      "meshId": 22249,
+      "faceIndex": 16,
+      "material": "MeshLambertMaterial",
+      "color": "#898a80"
+    },
+    {
+      "name": "mesh",
+      "y": -0.01600000000162165,
+      "kind": "mesh",
+      "link": false,
+      "parents": [
+        "泉州 · 百镇漫游"
+      ],
+      "flags": {},
+      "roofCandidate": false,
+      "meshId": 219,
+      "faceIndex": 4323,
+      "material": "MeshPhongMaterial",
+      "color": "#5b9787"
+    },
+    {
+      "name": "grass",
+      "y": -0.07000000000162165,
+      "kind": "grass",
+      "link": false,
+      "parents": [
+        "泉州 · 百镇漫游"
+      ],
+      "flags": {},
+      "roofCandidate": false,
+      "meshId": 90,
+      "faceIndex": 1670,
+      "material": "MeshLambertMaterial",
+      "color": "#99a77b"
+    }
+  ],
+  "surface": {
+    "floor": 0,
+    "wall": false,
+    "clearanceWall": false,
+    "walkable": true,
+    "inBounds": true
+  }
+}

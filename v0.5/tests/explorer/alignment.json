@@ -1,0 +1,6943 @@
+{
+  "summary": {
+    "source": "sceneGeometry.json",
+    "ready": true,
+    "buildingParts": 20127,
+    "buildingIds": 20052,
+    "roadParts": 13426,
+    "roadIds": 13290,
+    "linkCount": 554,
+    "detourCount": 6,
+    "invalidBuildings": 0,
+    "invalidRoads": 0,
+    "invalidLinks": 0,
+    "duplicateLinks": [],
+    "unmatchedLinks": [],
+    "reviewedBuildings": 556,
+    "reviewedStreets": 90,
+    "inferredSpans": 32,
+    "crossingStreets": 32,
+    "unmatchedCrossingStreets": [],
+    "missingGeometry": [],
+    "missingLinks": [
+      "base-lot:1542",
+      "base-lot:1543"
+    ],
+    "pois": 135,
+    "streets": 4979,
+    "menu": 5114,
+    "missingStreets": []
+  },
+  "sample": {
+    "id": "lc-bld-osm-way-1509403883-p01-lc",
+    "navigation": {
+      "ok": true,
+      "door": [
+        279.82087,
+        -54.80419
+      ],
+      "last": [
+        279.82087,
+        -54.80419
+      ],
+      "distance": 572.0139738155681
+    },
+    "landingError": 0,
+    "flightOffset": 86,
+    "flightHeadingError": 1.7208456881689926e-15
+  },
+  "unchecked": [],
+  "streetMisses": [],
+  "consistency": [],
+  "pending": [
+    "base-lot:1542",
+    "base-lot:1543"
+  ],
+  "water": [
+    {
+      "id": "jn-r2-road-007239151722e6e4",
+      "notice": "跨水 4.036 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 4.036,
+      "spanIDs": [
+        "inferred:306824148:1388.256"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-024024ac993285d4",
+      "notice": "九十九溪 · 跨水 45.777 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 45.777,
+      "spanIDs": [
+        "inferred:1103899586:78.587"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-17adef58bf548598",
+      "notice": "跨水 3.614 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 3.614,
+      "spanIDs": [
+        "inferred:1564800993:184.805"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-251742018378d77f",
+      "notice": "跨水 3.5 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 3.5,
+      "spanIDs": [
+        "inferred:1457433219:909.038"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-35ec09edb730485c",
+      "notice": "跨水 3.512 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 3.512,
+      "spanIDs": [
+        "inferred:663542374:1084.502"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-409819ecdd926229",
+      "notice": "跨水 3.501 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 3.501,
+      "spanIDs": [
+        "inferred:1457433219:2012.935"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-55d8fbf1355b2430",
+      "notice": "跨水 4.275 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 4.275,
+      "spanIDs": [
+        "inferred:363724496:137.625"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-97c8998326d30d34",
+      "notice": "跨水 4.275 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 4.275,
+      "spanIDs": [
+        "inferred:363724496:137.625"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-c1a4d1595f876bbc",
+      "notice": "跨水 4.275 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 4.275,
+      "spanIDs": [
+        "inferred:363724496:137.625"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-5640b784618413cb",
+      "notice": "跨水合计 7.001 米\n按连续道路推估跨水路面 · 桥型未核实\n第 1 处 · 3.501 米\n第 2 处 · 3.5 米",
+      "wetMeters": 7.001,
+      "spanIDs": [
+        "inferred:1067869413:283.273",
+        "inferred:1067869413:722.872"
+      ],
+      "count": 2
+    },
+    {
+      "id": "jn-r2-road-5c2fcf12e04e1f4c",
+      "notice": "跨水 4.962 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 4.962,
+      "spanIDs": [
+        "inferred:1185232530:507.921"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-64a7d395232d8e8c",
+      "notice": "跨水 3.548 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 3.548,
+      "spanIDs": [
+        "inferred:1561388899:96.018"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-65f3ca2e719c76ba",
+      "notice": "跨水 4.257 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 4.257,
+      "spanIDs": [
+        "inferred:1185232529:1028.936"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-6841e5165d365052",
+      "notice": "跨水 8.052 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 8.052,
+      "spanIDs": [
+        "inferred:204533608:613.621"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-6f2e861a336fe81d",
+      "notice": "跨水 3.511 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 3.511,
+      "spanIDs": [
+        "inferred:1184677799:817.58"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-7a0c463ca9d7f80f",
+      "notice": "跨水 8.011 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 8.011,
+      "spanIDs": [
+        "inferred:650129777:222.925"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-8a69216a4a204286",
+      "notice": "九十九溪 · 跨水合计 96.361 米\n按连续道路推估跨水路面 · 桥型未核实\n第 1 处 · 52.33 米\n第 2 处 · 44.031 米",
+      "wetMeters": 96.361,
+      "spanIDs": [
+        "inferred:1090938933:54.584",
+        "inferred:1090938933:249.02"
+      ],
+      "count": 2
+    },
+    {
+      "id": "jn-r2-road-9aeb4168d7633cc8",
+      "notice": "跨水 3.505 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 3.505,
+      "spanIDs": [
+        "inferred:663542380:813.66"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-a786dd14f8c08b7d",
+      "notice": "跨水 8.034 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 8.034,
+      "spanIDs": [
+        "inferred:1107056542:232.071"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-b2d36b76228ca15d",
+      "notice": "跨水 3.512 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 3.512,
+      "spanIDs": [
+        "inferred:663542375:774.119"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-b9897fc46bc5b9c0",
+      "notice": "跨水 8.041 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 8.041,
+      "spanIDs": [
+        "inferred:204533607:504.766"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-c49840c8731d3d7d",
+      "notice": "跨水 3.795 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 3.795,
+      "spanIDs": [
+        "inferred:590137458:656.136"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-cad3d81898493f16",
+      "notice": "跨水 8.005 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 8.005,
+      "spanIDs": [
+        "inferred:328903127:183.173"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-cfd3285f50e794f7",
+      "notice": "跨水 3.505 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 3.505,
+      "spanIDs": [
+        "inferred:833213314:504.337"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-d388b8978e3ee3d4",
+      "notice": "跨水 3.53 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 3.53,
+      "spanIDs": [
+        "inferred:1457433218:261.604"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-dc222dd63642a12a",
+      "notice": "跨水 3.586 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 3.586,
+      "spanIDs": [
+        "inferred:1457433217:162.312"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-de41dcc1fd04be80",
+      "notice": "跨水 8.001 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 8.001,
+      "spanIDs": [
+        "inferred:472159278:730.534"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-df423c5c3dd250a0",
+      "notice": "跨水 8.012 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 8.012,
+      "spanIDs": [
+        "inferred:328910075:102.058"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-e9089c47adeb5827",
+      "notice": "跨水 8.038 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 8.038,
+      "spanIDs": [
+        "inferred:1112176447:46.188"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-e9ef6c2df5a14a02",
+      "notice": "跨水 8 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 8,
+      "spanIDs": [
+        "inferred:471396012:443.813"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-f2fcbfaf5a18190e",
+      "notice": "跨水 8 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 8,
+      "spanIDs": [
+        "inferred:471396013:524.491"
+      ],
+      "count": 1
+    },
+    {
+      "id": "jn-r2-road-ffa02b0c8eb08683",
+      "notice": "跨水 3.559 米\n按连续道路推估跨水路面 · 桥型未核实\n查看跨水位置",
+      "wetMeters": 3.559,
+      "spanIDs": [
+        "inferred:1457433218:871.822"
+      ],
+      "count": 1
+    }
+  ],
+  "layouts": [
+    {
+      "width": 1200,
+      "height": 750,
+      "buttons": 4,
+      "visible": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "buttons": 4,
+      "visible": true
+    },
+    {
+      "width": 1024,
+      "height": 720,
+      "buttons": 4,
+      "visible": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "buttons": 4,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "buttons": 4,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "buttons": 4,
+      "visible": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "buttons": 4,
+      "visible": true
+    }
+  ],
+  "streets": [
+    {
+      "id": "fz-r2-0fcb917a4de66a",
+      "changed": false,
+      "original": 448.66276906434206,
+      "overlay": "street",
+      "originalPoints": 11,
+      "currentPoints": 11,
+      "pieces": 1,
+      "current": 448.66276906434206,
+      "displayed": 448.66276906434416
+    },
+    {
+      "id": "fz-r2-5693460d04c032",
+      "changed": false,
+      "original": 297.25834015137207,
+      "overlay": "street",
+      "originalPoints": 5,
+      "currentPoints": 5,
+      "pieces": 1,
+      "current": 297.25834015137207,
+      "displayed": 297.25834015137207
+    },
+    {
+      "id": "fz-r2-5b31659a63e2fe",
+      "changed": true,
+      "original": 622.1321183767496,
+      "overlay": "walking-detour",
+      "originalPoints": 8,
+      "currentPoints": 13,
+      "pieces": 1,
+      "current": 661.5632249891211,
+      "displayed": 661.5632249891206,
+      "reason": "闽台缘博物馆环路按场景内侧园路外缘和南广场铺装纠偏，绕过四角绿地、石栏及南台阶，和东侧支路共用新路口。原线穿过花坛和台阶，保留待核。"
+    },
+    {
+      "id": "fz-r2-8b9739462e03f0",
+      "changed": false,
+      "original": 731.010848534964,
+      "overlay": "street",
+      "originalPoints": 13,
+      "currentPoints": 13,
+      "pieces": 1,
+      "current": 731.010848534964,
+      "displayed": 731.0108485349629
+    },
+    {
+      "id": "fz-r2-981575f21e7f72",
+      "changed": true,
+      "original": 115.2148710019675,
+      "overlay": "walking-detour",
+      "originalPoints": 2,
+      "currentPoints": 6,
+      "pieces": 1,
+      "current": 106.00341776816414,
+      "displayed": 106.0034177681641,
+      "reason": "东侧支路原终点在闽台缘博物馆东南花坛内，沿两段院墙之间通道到达花坛外环路新路口，南端仍接原路。"
+    },
+    {
+      "id": "fz-r2-a6616973aaafef",
+      "changed": false,
+      "original": 74.77662605452136,
+      "overlay": "street",
+      "originalPoints": 4,
+      "currentPoints": 4,
+      "pieces": 1,
+      "current": 74.77662605452136,
+      "displayed": 74.77662605452132
+    },
+    {
+      "id": "fz-r2-c8e595fb0100e1",
+      "changed": false,
+      "original": 436.96399695242064,
+      "overlay": "street",
+      "originalPoints": 3,
+      "currentPoints": 3,
+      "pieces": 1,
+      "current": 436.96399695242064,
+      "displayed": 436.9639969524231
+    },
+    {
+      "id": "fz-r2-c9e6d097d0ad96",
+      "changed": true,
+      "original": 130.85139785244448,
+      "overlay": "walking-detour",
+      "originalPoints": 9,
+      "currentPoints": 11,
+      "pieces": 1,
+      "current": 136.1537983033253,
+      "displayed": 136.15379830332503,
+      "reason": "泉州博物馆前院西侧沿现有花圃南侧铺装绕至西侧园路，保留园门、花圃和两端连接。"
+    },
+    {
+      "id": "fz-r2-ecf87b7174247a",
+      "changed": false,
+      "original": 420.97569497773225,
+      "overlay": "street",
+      "originalPoints": 26,
+      "currentPoints": 26,
+      "pieces": 1,
+      "current": 420.97569497773225,
+      "displayed": 420.97569497773264
+    },
+    {
+      "id": "jn-r2-road-007239151722e6e4",
+      "changed": false,
+      "original": 477.4217488314353,
+      "overlay": "street",
+      "originalPoints": 8,
+      "currentPoints": 8,
+      "pieces": 1,
+      "current": 477.4217488314353,
+      "displayed": 477.42174883143565
+    },
+    {
+      "id": "jn-r2-road-024024ac993285d4",
+      "changed": false,
+      "original": 661.4998320181056,
+      "overlay": "street",
+      "originalPoints": 8,
+      "currentPoints": 8,
+      "pieces": 1,
+      "current": 661.4998320181056,
+      "displayed": 661.4998320181115
+    },
+    {
+      "id": "jn-r2-road-17139f123b3bd5f3",
+      "changed": false,
+      "original": 1618.1386341866282,
+      "overlay": "street",
+      "originalPoints": 20,
+      "currentPoints": 20,
+      "pieces": 1,
+      "current": 1618.1386341866282,
+      "displayed": 1618.1386341866184
+    },
+    {
+      "id": "jn-r2-road-17adef58bf548598",
+      "changed": false,
+      "original": 631.1813838198645,
+      "overlay": "street",
+      "originalPoints": 11,
+      "currentPoints": 11,
+      "pieces": 1,
+      "current": 631.1813838198645,
+      "displayed": 631.1813838198597
+    },
+    {
+      "id": "jn-r2-road-186cb40e940b41f3",
+      "changed": false,
+      "original": 2189.372565010333,
+      "overlay": "street",
+      "originalPoints": 21,
+      "currentPoints": 21,
+      "pieces": 1,
+      "current": 2189.372565010333,
+      "displayed": 2189.3725650103406
+    },
+    {
+      "id": "jn-r2-road-18e23470d9cee192",
+      "changed": false,
+      "original": 694.2351683894874,
+      "overlay": "street",
+      "originalPoints": 11,
+      "currentPoints": 11,
+      "pieces": 1,
+      "current": 694.2351683894874,
+      "displayed": 694.2351683894896
+    },
+    {
+      "id": "jn-r2-road-23d0015935b8390a",
+      "changed": false,
+      "original": 724.7644628872252,
+      "overlay": "street",
+      "originalPoints": 6,
+      "currentPoints": 6,
+      "pieces": 1,
+      "current": 724.7644628872252,
+      "displayed": 724.7644628872262
+    },
+    {
+      "id": "jn-r2-road-251742018378d77f",
+      "changed": false,
+      "original": 491.5312347361796,
+      "overlay": "street",
+      "originalPoints": 4,
+      "currentPoints": 4,
+      "pieces": 1,
+      "current": 491.5312347361796,
+      "displayed": 491.53123473617717
+    },
+    {
+      "id": "jn-r2-road-2b1f422b9ab5276d",
+      "changed": false,
+      "original": 634.3185814102072,
+      "overlay": "street",
+      "originalPoints": 14,
+      "currentPoints": 14,
+      "pieces": 1,
+      "current": 634.3185814102072,
+      "displayed": 634.3185814102061
+    },
+    {
+      "id": "jn-r2-road-35ec09edb730485c",
+      "changed": false,
+      "original": 1849.9382199564513,
+      "overlay": "street",
+      "originalPoints": 12,
+      "currentPoints": 12,
+      "pieces": 1,
+      "current": 1849.9382199564513,
+      "displayed": 1849.9382199564304
+    },
+    {
+      "id": "jn-r2-road-3844b67138499e3b",
+      "changed": false,
+      "original": 2025.7807389002442,
+      "overlay": "street",
+      "originalPoints": 19,
+      "currentPoints": 19,
+      "pieces": 1,
+      "current": 2025.7807389002442,
+      "displayed": 2025.7807389002614
+    },
+    {
+      "id": "jn-r2-road-38b17fcd27eca25f",
+      "changed": false,
+      "original": 1435.230387249746,
+      "overlay": "street",
+      "originalPoints": 13,
+      "currentPoints": 13,
+      "pieces": 1,
+      "current": 1435.230387249746,
+      "displayed": 1435.2303872497732
+    },
+    {
+      "id": "jn-r2-road-409733d1e280a467",
+      "changed": false,
+      "original": 238.80761168476994,
+      "overlay": "street",
+      "originalPoints": 9,
+      "currentPoints": 9,
+      "pieces": 1,
+      "current": 238.80761168476994,
+      "displayed": 238.8076116847698
+    },
+    {
+      "id": "jn-r2-road-409819ecdd926229",
+      "changed": false,
+      "original": 1167.8048529457365,
+      "overlay": "street",
+      "originalPoints": 5,
+      "currentPoints": 5,
+      "pieces": 1,
+      "current": 1167.8048529457365,
+      "displayed": 1167.8048529457121
+    },
+    {
+      "id": "jn-r2-road-55d8fbf1355b2430",
+      "changed": false,
+      "original": 279.9925219962176,
+      "overlay": "street",
+      "originalPoints": 8,
+      "currentPoints": 8,
+      "pieces": 1,
+      "current": 279.9925219962176,
+      "displayed": 279.9925219962178
+    },
+    {
+      "id": "jn-r2-road-5640b784618413cb",
+      "changed": false,
+      "original": 636.4919187940438,
+      "overlay": "street",
+      "originalPoints": 4,
+      "currentPoints": 4,
+      "pieces": 1,
+      "current": 636.4919187940438,
+      "displayed": 636.4919187940404
+    },
+    {
+      "id": "jn-r2-road-5c2fcf12e04e1f4c",
+      "changed": false,
+      "original": 536.0271187907335,
+      "overlay": "street",
+      "originalPoints": 17,
+      "currentPoints": 17,
+      "pieces": 1,
+      "current": 536.0271187907335,
+      "displayed": 536.0271187907344
+    },
+    {
+      "id": "jn-r2-road-612dce473bf29de2",
+      "changed": false,
+      "original": 1550.8810033757225,
+      "overlay": "street",
+      "originalPoints": 16,
+      "currentPoints": 16,
+      "pieces": 1,
+      "current": 1550.8810033757225,
+      "displayed": 1550.8810033757493
+    },
+    {
+      "id": "jn-r2-road-63112508454ddd45",
+      "changed": false,
+      "original": 230.3076255096762,
+      "overlay": "street",
+      "originalPoints": 4,
+      "currentPoints": 4,
+      "pieces": 1,
+      "current": 230.3076255096762,
+      "displayed": 230.3076255096769
+    },
+    {
+      "id": "jn-r2-road-64a7d395232d8e8c",
+      "changed": false,
+      "original": 243.23358176863653,
+      "overlay": "street",
+      "originalPoints": 2,
+      "currentPoints": 2,
+      "pieces": 1,
+      "current": 243.23358176863653,
+      "displayed": 243.2335817686369
+    },
+    {
+      "id": "jn-r2-road-65f3ca2e719c76ba",
+      "changed": false,
+      "original": 2433.051799125364,
+      "overlay": "street",
+      "originalPoints": 48,
+      "currentPoints": 48,
+      "pieces": 1,
+      "current": 2433.051799125364,
+      "displayed": 2433.051799125386
+    },
+    {
+      "id": "jn-r2-road-66c788c26732f808",
+      "changed": false,
+      "original": 1431.7022439899035,
+      "overlay": "street",
+      "originalPoints": 19,
+      "currentPoints": 19,
+      "pieces": 1,
+      "current": 1431.7022439899035,
+      "displayed": 1431.7022439899063
+    },
+    {
+      "id": "jn-r2-road-6841e5165d365052",
+      "changed": false,
+      "original": 1126.449164783385,
+      "overlay": "street",
+      "originalPoints": 10,
+      "currentPoints": 10,
+      "pieces": 1,
+      "current": 1126.449164783385,
+      "displayed": 1126.44916478338
+    },
+    {
+      "id": "jn-r2-road-6f2e861a336fe81d",
+      "changed": false,
+      "original": 176.77581869824454,
+      "overlay": "street",
+      "originalPoints": 4,
+      "currentPoints": 4,
+      "pieces": 1,
+      "current": 176.77581869824454,
+      "displayed": 176.77581869824465
+    },
+    {
+      "id": "jn-r2-road-7a0c463ca9d7f80f",
+      "changed": false,
+      "original": 609.7065260492143,
+      "overlay": "street",
+      "originalPoints": 6,
+      "currentPoints": 6,
+      "pieces": 1,
+      "current": 609.7065260492143,
+      "displayed": 609.7065260492201
+    },
+    {
+      "id": "jn-r2-road-82b2ddb65c397a41",
+      "changed": false,
+      "original": 769.3608062576712,
+      "overlay": "street",
+      "originalPoints": 13,
+      "currentPoints": 13,
+      "pieces": 1,
+      "current": 769.3608062576712,
+      "displayed": 769.3608062576706
+    },
+    {
+      "id": "jn-r2-road-874bda3c40d90255",
+      "changed": false,
+      "original": 627.4107983143886,
+      "overlay": "street",
+      "originalPoints": 10,
+      "currentPoints": 10,
+      "pieces": 1,
+      "current": 627.4107983143886,
+      "displayed": 627.4107983143925
+    },
+    {
+      "id": "jn-r2-road-8a69216a4a204286",
+      "changed": false,
+      "original": 302.1284075983153,
+      "overlay": "street",
+      "originalPoints": 5,
+      "currentPoints": 5,
+      "pieces": 1,
+      "current": 302.1284075983153,
+      "displayed": 302.1284075983147
+    },
+    {
+      "id": "jn-r2-road-97c8998326d30d34",
+      "changed": false,
+      "original": 140.594576786642,
+      "overlay": "street",
+      "originalPoints": 3,
+      "currentPoints": 3,
+      "pieces": 1,
+      "current": 140.594576786642,
+      "displayed": 140.59457678664216
+    },
+    {
+      "id": "jn-r2-road-9aeb4168d7633cc8",
+      "changed": false,
+      "original": 440.40793405283296,
+      "overlay": "street",
+      "originalPoints": 15,
+      "currentPoints": 15,
+      "pieces": 1,
+      "current": 440.40793405283296,
+      "displayed": 440.4079340528335
+    },
+    {
+      "id": "jn-r2-road-9b43f67fb1ce1531",
+      "changed": true,
+      "original": 154.24527661537317,
+      "overlay": "walking-detour",
+      "originalPoints": 8,
+      "currentPoints": 40,
+      "pieces": 1,
+      "current": 578.3608761770794,
+      "displayed": 578.360876177078,
+      "reason": "湖面 1569167894 没有桥标，沿西侧现有园路绕湖，原有两岸道路和入口保留。"
+    },
+    {
+      "id": "jn-r2-road-a786dd14f8c08b7d",
+      "changed": false,
+      "original": 477.94073283589444,
+      "overlay": "street",
+      "originalPoints": 4,
+      "currentPoints": 4,
+      "pieces": 1,
+      "current": 477.94073283589444,
+      "displayed": 477.9407328358938
+    },
+    {
+      "id": "jn-r2-road-b2d36b76228ca15d",
+      "changed": false,
+      "original": 1859.1703773803458,
+      "overlay": "street",
+      "originalPoints": 13,
+      "currentPoints": 13,
+      "pieces": 1,
+      "current": 1859.1703773803458,
+      "displayed": 1859.1703773803222
+    },
+    {
+      "id": "jn-r2-road-b9897fc46bc5b9c0",
+      "changed": false,
+      "original": 1127.1097898768496,
+      "overlay": "street",
+      "originalPoints": 13,
+      "currentPoints": 13,
+      "pieces": 1,
+      "current": 1127.1097898768496,
+      "displayed": 1127.1097898768528
+    },
+    {
+      "id": "jn-r2-road-be90e360db6849ea",
+      "changed": false,
+      "original": 1644.4659115916788,
+      "overlay": "street",
+      "originalPoints": 14,
+      "currentPoints": 14,
+      "pieces": 1,
+      "current": 1644.4659115916788,
+      "displayed": 1644.4659115917077
+    },
+    {
+      "id": "jn-r2-road-bea0ccfd6e902519",
+      "changed": false,
+      "original": 847.1553716202966,
+      "overlay": "street",
+      "originalPoints": 9,
+      "currentPoints": 9,
+      "pieces": 1,
+      "current": 847.1553716202966,
+      "displayed": 847.1553716203082
+    },
+    {
+      "id": "jn-r2-road-c1a4d1595f876bbc",
+      "changed": false,
+      "original": 2223.0524894174055,
+      "overlay": "street",
+      "originalPoints": 25,
+      "currentPoints": 25,
+      "pieces": 1,
+      "current": 2223.0524894174055,
+      "displayed": 2223.0524894174296
+    },
+    {
+      "id": "jn-r2-road-c49840c8731d3d7d",
+      "changed": false,
+      "original": 164.27068667294319,
+      "overlay": "street",
+      "originalPoints": 2,
+      "currentPoints": 2,
+      "pieces": 1,
+      "current": 164.27068667294319,
+      "displayed": 164.27068667294276
+    },
+    {
+      "id": "jn-r2-road-ca4aca8e905d5bf7",
+      "changed": false,
+      "original": 315.17513424802445,
+      "overlay": "street",
+      "originalPoints": 8,
+      "currentPoints": 8,
+      "pieces": 1,
+      "current": 315.17513424802445,
+      "displayed": 315.175134248024
+    },
+    {
+      "id": "jn-r2-road-cad3d81898493f16",
+      "changed": false,
+      "original": 308.8719166374945,
+      "overlay": "street",
+      "originalPoints": 4,
+      "currentPoints": 4,
+      "pieces": 1,
+      "current": 308.8719166374945,
+      "displayed": 308.87191663749616
+    },
+    {
+      "id": "jn-r2-road-cae70387e10fb815",
+      "changed": false,
+      "original": 1425.8096008981863,
+      "overlay": "street",
+      "originalPoints": 16,
+      "currentPoints": 16,
+      "pieces": 1,
+      "current": 1425.8096008981863,
+      "displayed": 1425.8096008981736
+    },
+    {
+      "id": "jn-r2-road-cb059a8beea99db4",
+      "changed": false,
+      "original": 790.4902829088492,
+      "overlay": "street",
+      "originalPoints": 12,
+      "currentPoints": 12,
+      "pieces": 1,
+      "current": 790.4902829088492,
+      "displayed": 790.4902829088489
+    },
+    {
+      "id": "jn-r2-road-cfd3285f50e794f7",
+      "changed": false,
+      "original": 136.9558341218076,
+      "overlay": "street",
+      "originalPoints": 2,
+      "currentPoints": 2,
+      "pieces": 1,
+      "current": 136.9558341218076,
+      "displayed": 136.95583412180758
+    },
+    {
+      "id": "jn-r2-road-d388b8978e3ee3d4",
+      "changed": false,
+      "original": 374.2405612578042,
+      "overlay": "street",
+      "originalPoints": 3,
+      "currentPoints": 3,
+      "pieces": 1,
+      "current": 374.2405612578042,
+      "displayed": 374.240561257806
+    },
+    {
+      "id": "jn-r2-road-d41ff1869ba2b37d",
+      "changed": false,
+      "original": 1039.832938672924,
+      "overlay": "street",
+      "originalPoints": 10,
+      "currentPoints": 10,
+      "pieces": 1,
+      "current": 1039.832938672924,
+      "displayed": 1039.8329386729133
+    },
+    {
+      "id": "jn-r2-road-dc222dd63642a12a",
+      "changed": false,
+      "original": 424.0554503831533,
+      "overlay": "street",
+      "originalPoints": 3,
+      "currentPoints": 3,
+      "pieces": 1,
+      "current": 424.0554503831533,
+      "displayed": 424.0554503831542
+    },
+    {
+      "id": "jn-r2-road-de41dcc1fd04be80",
+      "changed": false,
+      "original": 615.021890470113,
+      "overlay": "street",
+      "originalPoints": 12,
+      "currentPoints": 12,
+      "pieces": 1,
+      "current": 615.021890470113,
+      "displayed": 615.0218904701181
+    },
+    {
+      "id": "jn-r2-road-df423c5c3dd250a0",
+      "changed": false,
+      "original": 355.5952828676144,
+      "overlay": "street",
+      "originalPoints": 3,
+      "currentPoints": 3,
+      "pieces": 1,
+      "current": 355.5952828676144,
+      "displayed": 355.59528286761395
+    },
+    {
+      "id": "jn-r2-road-e0adf01eedbff800",
+      "changed": false,
+      "original": 5576.531874333308,
+      "overlay": "street",
+      "originalPoints": 35,
+      "currentPoints": 35,
+      "pieces": 1,
+      "current": 5576.531874333308,
+      "displayed": 5576.531874333161
+    },
+    {
+      "id": "jn-r2-road-e4e01b0e75b12d2d",
+      "changed": false,
+      "original": 1950.527560358045,
+      "overlay": "street",
+      "originalPoints": 18,
+      "currentPoints": 18,
+      "pieces": 1,
+      "current": 1950.527560358045,
+      "displayed": 1950.527560358028
+    },
+    {
+      "id": "jn-r2-road-e6750a39107f808c",
+      "changed": false,
+      "original": 1000.8513455752416,
+      "overlay": "street",
+      "originalPoints": 9,
+      "currentPoints": 9,
+      "pieces": 1,
+      "current": 1000.8513455752416,
+      "displayed": 1000.851345575251
+    },
+    {
+      "id": "jn-r2-road-e8797e53abb6134e",
+      "changed": false,
+      "original": 846.1174216955068,
+      "overlay": "street",
+      "originalPoints": 8,
+      "currentPoints": 8,
+      "pieces": 1,
+      "current": 846.1174216955068,
+      "displayed": 846.1174216955018
+    },
+    {
+      "id": "jn-r2-road-e9089c47adeb5827",
+      "changed": false,
+      "original": 211.8335698136629,
+      "overlay": "street",
+      "originalPoints": 2,
+      "currentPoints": 2,
+      "pieces": 1,
+      "current": 211.8335698136629,
+      "displayed": 211.83356981366248
+    },
+    {
+      "id": "jn-r2-road-e9ef6c2df5a14a02",
+      "changed": false,
+      "original": 933.614900857568,
+      "overlay": "street",
+      "originalPoints": 8,
+      "currentPoints": 8,
+      "pieces": 1,
+      "current": 933.614900857568,
+      "displayed": 933.6149008575643
+    },
+    {
+      "id": "jn-r2-road-e9f883083f574b9a",
+      "changed": false,
+      "original": 1080.359959562418,
+      "overlay": "street",
+      "originalPoints": 20,
+      "currentPoints": 20,
+      "pieces": 1,
+      "current": 1080.359959562418,
+      "displayed": 1080.3599595624119
+    },
+    {
+      "id": "jn-r2-road-ec19fbbe6d508d5b",
+      "changed": true,
+      "original": 1037.570685591982,
+      "overlay": "walking-detour",
+      "originalPoints": 14,
+      "currentPoints": 13,
+      "pieces": 1,
+      "current": 1033.3826072737077,
+      "displayed": 1033.382607273707,
+      "reason": "涵沟前止于现有公共次干道交点，沟内的末端通向私人支路。"
+    },
+    {
+      "id": "jn-r2-road-f2fcbfaf5a18190e",
+      "changed": false,
+      "original": 917.3725235983068,
+      "overlay": "street",
+      "originalPoints": 6,
+      "currentPoints": 6,
+      "pieces": 1,
+      "current": 917.3725235983068,
+      "displayed": 917.3725235983043
+    },
+    {
+      "id": "jn-r2-road-f6c419a7ed6aa7a3",
+      "changed": false,
+      "original": 2170.8890413309214,
+      "overlay": "street",
+      "originalPoints": 18,
+      "currentPoints": 18,
+      "pieces": 1,
+      "current": 2170.8890413309214,
+      "displayed": 2170.8890413309127
+    },
+    {
+      "id": "jn-r2-road-f714f7050d9623cd",
+      "changed": false,
+      "original": 2492.1813344871534,
+      "overlay": "street",
+      "originalPoints": 35,
+      "currentPoints": 35,
+      "pieces": 1,
+      "current": 2492.1813344871534,
+      "displayed": 2492.181334487199
+    },
+    {
+      "id": "jn-r2-road-ffa02b0c8eb08683",
+      "changed": false,
+      "original": 662.1680708721732,
+      "overlay": "street",
+      "originalPoints": 6,
+      "currentPoints": 6,
+      "pieces": 1,
+      "current": 662.1680708721732,
+      "displayed": 662.1680708721722
+    },
+    {
+      "id": "js-r2-241af86f9d3126",
+      "changed": true,
+      "original": 65.23769232583383,
+      "overlay": "walking-detour",
+      "originalPoints": 2,
+      "currentPoints": 2,
+      "pieces": 1,
+      "current": 61.73787693142661,
+      "displayed": 61.737876931426676,
+      "reason": "疏解公路交点移至同岸两条现有路面重叠处。"
+    },
+    {
+      "id": "js-r2-a2a4d422007133",
+      "changed": false,
+      "original": 197.79792747615747,
+      "overlay": "street",
+      "originalPoints": 7,
+      "currentPoints": 7,
+      "pieces": 1,
+      "current": 197.79792747615747,
+      "displayed": 197.79792747615747
+    },
+    {
+      "id": "lc-r2-osm-road-lc-095fb722e79d6377",
+      "changed": false,
+      "original": 1272.0604097495116,
+      "overlay": "street",
+      "originalPoints": 18,
+      "currentPoints": 18,
+      "pieces": 1,
+      "current": 1272.0604097495116,
+      "displayed": 1272.0604097495045
+    },
+    {
+      "id": "lc-r2-osm-road-lc-10794e8162edfc28",
+      "changed": false,
+      "original": 3153.220203656664,
+      "overlay": "street",
+      "originalPoints": 19,
+      "currentPoints": 19,
+      "pieces": 1,
+      "current": 3153.220203656664,
+      "displayed": 3153.2202036567123
+    },
+    {
+      "id": "lc-r2-osm-road-lc-1ba15c837c5437e1",
+      "changed": false,
+      "original": 2174.6749130710164,
+      "overlay": "street",
+      "originalPoints": 22,
+      "currentPoints": 22,
+      "pieces": 1,
+      "current": 2174.6749130710164,
+      "displayed": 2174.67491307101
+    },
+    {
+      "id": "lc-r2-osm-road-lc-2cbfb2d65d3564a0",
+      "changed": false,
+      "original": 964.4758702396331,
+      "overlay": "street",
+      "originalPoints": 22,
+      "currentPoints": 22,
+      "pieces": 1,
+      "current": 964.4758702396331,
+      "displayed": 964.4758702396388
+    },
+    {
+      "id": "lc-r2-osm-road-lc-4c5a23ba5b3aba83",
+      "changed": false,
+      "original": 1197.8836046189053,
+      "overlay": "street",
+      "originalPoints": 25,
+      "currentPoints": 25,
+      "pieces": 1,
+      "current": 1197.8836046189053,
+      "displayed": 1197.883604618906
+    },
+    {
+      "id": "lc-r2-osm-road-lc-5cf85a8dd187cc67",
+      "changed": false,
+      "original": 1410.0002696569763,
+      "overlay": "street",
+      "originalPoints": 10,
+      "currentPoints": 10,
+      "pieces": 1,
+      "current": 1410.0002696569763,
+      "displayed": 1410.0002696569732
+    },
+    {
+      "id": "lc-r2-osm-road-lc-607e2f6f1c0bf521",
+      "changed": false,
+      "original": 859.7347072704848,
+      "overlay": "street",
+      "originalPoints": 11,
+      "currentPoints": 11,
+      "pieces": 1,
+      "current": 859.7347072704848,
+      "displayed": 859.7347072704947
+    },
+    {
+      "id": "lc-r2-osm-road-lc-6e7a56f0aa2d83dc",
+      "changed": false,
+      "original": 1309.8022705421668,
+      "overlay": "street",
+      "originalPoints": 23,
+      "currentPoints": 23,
+      "pieces": 1,
+      "current": 1309.8022705421668,
+      "displayed": 1309.8022705421545
+    },
+    {
+      "id": "lc-r2-osm-road-lc-712ff5e83c875efc",
+      "changed": false,
+      "original": 835.6296353402346,
+      "overlay": "street",
+      "originalPoints": 8,
+      "currentPoints": 8,
+      "pieces": 1,
+      "current": 835.6296353402346,
+      "displayed": 835.6296353402307
+    },
+    {
+      "id": "lc-r2-osm-road-lc-77c29bb465ca0de3",
+      "changed": false,
+      "original": 237.2973798447466,
+      "overlay": "street",
+      "originalPoints": 3,
+      "currentPoints": 3,
+      "pieces": 1,
+      "current": 237.2973798447466,
+      "displayed": 237.29737984474633
+    },
+    {
+      "id": "lc-r2-osm-road-lc-78334728758d9aa6",
+      "changed": false,
+      "original": 1152.9608938172971,
+      "overlay": "street",
+      "originalPoints": 12,
+      "currentPoints": 12,
+      "pieces": 1,
+      "current": 1152.9608938172971,
+      "displayed": 1152.9608938172976
+    },
+    {
+      "id": "lc-r2-osm-road-lc-84b80317ed17a2f1",
+      "changed": false,
+      "original": 1397.4995285905418,
+      "overlay": "street",
+      "originalPoints": 12,
+      "currentPoints": 12,
+      "pieces": 1,
+      "current": 1397.4995285905418,
+      "displayed": 1397.4995285905388
+    },
+    {
+      "id": "lc-r2-osm-road-lc-884580011d94f2b0",
+      "changed": false,
+      "original": 795.7735338081231,
+      "overlay": "street",
+      "originalPoints": 11,
+      "currentPoints": 11,
+      "pieces": 1,
+      "current": 795.7735338081231,
+      "displayed": 795.7735338081245
+    },
+    {
+      "id": "lc-r2-osm-road-lc-913baf9f2aac8fd8",
+      "changed": false,
+      "original": 2182.540544463592,
+      "overlay": "street",
+      "originalPoints": 11,
+      "currentPoints": 11,
+      "pieces": 1,
+      "current": 2182.540544463592,
+      "displayed": 2182.5405444636044
+    },
+    {
+      "id": "lc-r2-osm-road-lc-a93391f795348954",
+      "changed": false,
+      "original": 6485.767876131052,
+      "overlay": "street",
+      "originalPoints": 70,
+      "currentPoints": 70,
+      "pieces": 1,
+      "current": 6485.767876131052,
+      "displayed": 6485.76787613104
+    },
+    {
+      "id": "lc-r2-osm-road-lc-b44d2e871eff76ef",
+      "changed": false,
+      "original": 1153.0785144059294,
+      "overlay": "street",
+      "originalPoints": 19,
+      "currentPoints": 19,
+      "pieces": 1,
+      "current": 1153.0785144059294,
+      "displayed": 1153.0785144059237
+    },
+    {
+      "id": "lc-r2-osm-road-lc-ce4e659f2f21a71a",
+      "changed": false,
+      "original": 3164.9179754277093,
+      "overlay": "street",
+      "originalPoints": 16,
+      "currentPoints": 16,
+      "pieces": 1,
+      "current": 3164.9179754277093,
+      "displayed": 3164.917975427722
+    },
+    {
+      "id": "lc-r2-osm-road-lc-eb12d9f282ce70cf",
+      "changed": false,
+      "original": 1404.3619234138753,
+      "overlay": "street",
+      "originalPoints": 28,
+      "currentPoints": 28,
+      "pieces": 1,
+      "current": 1404.3619234138753,
+      "displayed": 1404.3619234138764
+    },
+    {
+      "id": "lc-r2-osm-road-lc-f6360b1909e8f5a6",
+      "changed": false,
+      "original": 3286.492645570555,
+      "overlay": "street",
+      "originalPoints": 27,
+      "currentPoints": 27,
+      "pieces": 1,
+      "current": 3286.492645570555,
+      "displayed": 3286.492645570531
+    }
+  ],
+  "buildings": [
+    {
+      "id": "base-lot:1024",
+      "parts": 1,
+      "door": [
+        -302.76238,
+        2269.22601
+      ],
+      "roadId": "base:713",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1025",
+      "parts": 1,
+      "door": [
+        -304.93917,
+        2272.52388
+      ],
+      "roadId": "base:713",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1053",
+      "parts": 1,
+      "door": [
+        -289.69149,
+        2075.71669
+      ],
+      "roadId": "base:713",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1076",
+      "parts": 1,
+      "door": [
+        237.75257,
+        1634.24693
+      ],
+      "roadId": "base:6553",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1082",
+      "parts": 1,
+      "door": [
+        205.34811,
+        1673.87544
+      ],
+      "roadId": "base:7719",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1083",
+      "parts": 1,
+      "door": [
+        167.6944,
+        1714.38852
+      ],
+      "roadId": "base:2178",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1151",
+      "parts": 1,
+      "door": [
+        -14204.57289,
+        17818.33001
+      ],
+      "roadId": "base:4819",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1152",
+      "parts": 1,
+      "door": [
+        -14163.94623,
+        17749.42782
+      ],
+      "roadId": "base:4819",
+      "linked": true
+    },
+    {
+      "id": "base-lot:117",
+      "parts": 1,
+      "door": [
+        -315.02777,
+        41761.00195
+      ],
+      "roadId": "base:2154",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1189",
+      "parts": 1,
+      "door": [
+        308.28517,
+        1655.88811
+      ],
+      "roadId": "base:7849",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1191",
+      "parts": 1,
+      "door": [
+        238.9366,
+        1643.62429
+      ],
+      "roadId": "base:6553",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1195",
+      "parts": 1,
+      "door": [
+        256.73852,
+        1689.83596
+      ],
+      "roadId": "base:7849",
+      "linked": true
+    },
+    {
+      "id": "base-lot:134",
+      "parts": 1,
+      "door": [
+        -480.95586,
+        41858.80085
+      ],
+      "roadId": "base:2156",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1395",
+      "parts": 1,
+      "door": [
+        -624.02471,
+        9079.00058
+      ],
+      "roadId": "base:3242",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1399",
+      "parts": 1,
+      "door": [
+        -673.5815,
+        9048.35962
+      ],
+      "roadId": "base:7820",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1407",
+      "parts": 1,
+      "door": [
+        -924.2906,
+        9034.37458
+      ],
+      "roadId": "base:7827",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1533",
+      "parts": 1,
+      "door": [
+        75.51301,
+        1783.36389
+      ],
+      "roadId": "base:838",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1536",
+      "parts": 1,
+      "door": [
+        -36.27435,
+        1786.75234
+      ],
+      "roadId": "base:571",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1542",
+      "parts": 1,
+      "linked": false
+    },
+    {
+      "id": "base-lot:1543",
+      "parts": 1,
+      "linked": false
+    },
+    {
+      "id": "base-lot:1555",
+      "parts": 1,
+      "door": [
+        -10.2581,
+        1740.6084
+      ],
+      "roadId": "base:838",
+      "linked": true
+    },
+    {
+      "id": "base-lot:160",
+      "parts": 1,
+      "door": [
+        233.62606,
+        2000.17812
+      ],
+      "roadId": "base:221",
+      "linked": true
+    },
+    {
+      "id": "base-lot:177",
+      "parts": 1,
+      "door": [
+        448.55129,
+        37873.2562
+      ],
+      "roadId": "base:2406",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1772",
+      "parts": 1,
+      "door": [
+        -505.86842,
+        1733.65416
+      ],
+      "roadId": "base:8495",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1773",
+      "parts": 1,
+      "door": [
+        -549.17645,
+        1772.80576
+      ],
+      "roadId": "base:4877",
+      "linked": true
+    },
+    {
+      "id": "base-lot:179",
+      "parts": 1,
+      "door": [
+        506.76757,
+        37962.0823
+      ],
+      "roadId": "base:2406",
+      "linked": true
+    },
+    {
+      "id": "base-lot:180",
+      "parts": 1,
+      "door": [
+        422.59869,
+        37952.51408
+      ],
+      "roadId": "base:2406",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1821",
+      "parts": 1,
+      "door": [
+        8058.09863,
+        4629.92853
+      ],
+      "roadId": "base:1410",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1830",
+      "parts": 1,
+      "door": [
+        8122.42681,
+        4987.26428
+      ],
+      "roadId": "base:8648",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1832",
+      "parts": 1,
+      "door": [
+        8651.29135,
+        5296.95746
+      ],
+      "roadId": "base:1726",
+      "linked": true
+    },
+    {
+      "id": "base-lot:1903",
+      "parts": 1,
+      "door": [
+        -4098.6212,
+        4142.98724
+      ],
+      "roadId": "base:8687",
+      "linked": true
+    },
+    {
+      "id": "base-lot:198",
+      "parts": 1,
+      "door": [
+        9012.36151,
+        4028.99393
+      ],
+      "roadId": "base:3525",
+      "linked": true
+    },
+    {
+      "id": "base-lot:2000",
+      "parts": 1,
+      "door": [
+        -628.22633,
+        1250.1722
+      ],
+      "roadId": "base:8885",
+      "linked": true
+    },
+    {
+      "id": "base-lot:2007",
+      "parts": 1,
+      "door": [
+        -3607.21296,
+        4105.33487
+      ],
+      "roadId": "base:8934",
+      "linked": true
+    },
+    {
+      "id": "base-lot:2008",
+      "parts": 1,
+      "door": [
+        -3664.53374,
+        4020.78934
+      ],
+      "roadId": "base:8934",
+      "linked": true
+    },
+    {
+      "id": "base-lot:2009",
+      "parts": 1,
+      "door": [
+        -3738.38879,
+        4198.72341
+      ],
+      "roadId": "base:8932",
+      "linked": true
+    },
+    {
+      "id": "base-lot:2010",
+      "parts": 1,
+      "door": [
+        -3782.29555,
+        4230.68523
+      ],
+      "roadId": "base:8931",
+      "linked": true
+    },
+    {
+      "id": "base-lot:202",
+      "parts": 1,
+      "door": [
+        9333.46381,
+        3851.31373
+      ],
+      "roadId": "base:1692",
+      "linked": true
+    },
+    {
+      "id": "base-lot:229",
+      "parts": 1,
+      "door": [
+        8837.56217,
+        5491.25369
+      ],
+      "roadId": "base:1708",
+      "linked": true
+    },
+    {
+      "id": "base-lot:23",
+      "parts": 1,
+      "door": [
+        6641.39128,
+        4475.07857
+      ],
+      "roadId": "base:1546",
+      "linked": true
+    },
+    {
+      "id": "base-lot:253",
+      "parts": 1,
+      "door": [
+        8866.50874,
+        5551.10444
+      ],
+      "roadId": "base:1708",
+      "linked": true
+    },
+    {
+      "id": "base-lot:493",
+      "parts": 1,
+      "door": [
+        -16977.69511,
+        15488.71283
+      ],
+      "roadId": "base:1224",
+      "linked": true
+    },
+    {
+      "id": "base-lot:498",
+      "parts": 1,
+      "door": [
+        -13150.39364,
+        17754.83
+      ],
+      "roadId": "base:3782",
+      "linked": true
+    },
+    {
+      "id": "base-lot:519",
+      "parts": 1,
+      "door": [
+        -5403.99891,
+        18988.79474
+      ],
+      "roadId": "base:2233",
+      "linked": true
+    },
+    {
+      "id": "base-lot:521",
+      "parts": 1,
+      "door": [
+        -6069.87967,
+        19205.34711
+      ],
+      "roadId": "base:2310",
+      "linked": true
+    },
+    {
+      "id": "base-lot:531",
+      "parts": 3,
+      "door": [
+        -7019.01547,
+        18816.47268
+      ],
+      "roadId": "base:5136",
+      "linked": true
+    },
+    {
+      "id": "base-lot:578",
+      "parts": 1,
+      "door": [
+        606.04814,
+        41440.90253
+      ],
+      "roadId": "base:5591",
+      "linked": true
+    },
+    {
+      "id": "base-lot:586",
+      "parts": 1,
+      "door": [
+        8492.94574,
+        34830.38043
+      ],
+      "roadId": "base:2439",
+      "linked": true
+    },
+    {
+      "id": "base-lot:595",
+      "parts": 1,
+      "door": [
+        -7297.5271,
+        -2852.92009
+      ],
+      "roadId": "base:1334",
+      "linked": true
+    },
+    {
+      "id": "base-lot:598",
+      "parts": 1,
+      "door": [
+        -7177.55412,
+        -2329.09564
+      ],
+      "roadId": "base:1330",
+      "linked": true
+    },
+    {
+      "id": "base-lot:620",
+      "parts": 1,
+      "door": [
+        8297.39761,
+        4914.89263
+      ],
+      "roadId": "base:1415",
+      "linked": true
+    },
+    {
+      "id": "base-lot:624",
+      "parts": 1,
+      "door": [
+        7910.52038,
+        4851.67458
+      ],
+      "roadId": "base:1411",
+      "linked": true
+    },
+    {
+      "id": "base-lot:651",
+      "parts": 1,
+      "door": [
+        -12670.55277,
+        20986.00214
+      ],
+      "roadId": "base:3876",
+      "linked": true
+    },
+    {
+      "id": "base-lot:654",
+      "parts": 1,
+      "door": [
+        -12659.52531,
+        20982.72064
+      ],
+      "roadId": "base:3876",
+      "linked": true
+    },
+    {
+      "id": "base-lot:655",
+      "parts": 1,
+      "door": [
+        -12658.33005,
+        21048.52795
+      ],
+      "roadId": "base:6596",
+      "linked": true
+    },
+    {
+      "id": "base-lot:659",
+      "parts": 1,
+      "door": [
+        -12658.33005,
+        21048.52795
+      ],
+      "roadId": "base:6596",
+      "linked": true
+    },
+    {
+      "id": "base-lot:661",
+      "parts": 1,
+      "door": [
+        -12628.4719,
+        21029.21659
+      ],
+      "roadId": "base:452",
+      "linked": true
+    },
+    {
+      "id": "base-lot:663",
+      "parts": 1,
+      "door": [
+        -12637.44577,
+        21007.95557
+      ],
+      "roadId": "base:452",
+      "linked": true
+    },
+    {
+      "id": "base-lot:664",
+      "parts": 1,
+      "door": [
+        -12658.8867,
+        20993.30211
+      ],
+      "roadId": "base:3876",
+      "linked": true
+    },
+    {
+      "id": "base-lot:665",
+      "parts": 1,
+      "door": [
+        -12660.68083,
+        21000.38372
+      ],
+      "roadId": "base:3876",
+      "linked": true
+    },
+    {
+      "id": "base-lot:666",
+      "parts": 1,
+      "door": [
+        -12671.65186,
+        21023.38101
+      ],
+      "roadId": "base:3876",
+      "linked": true
+    },
+    {
+      "id": "base-lot:691",
+      "parts": 1,
+      "door": [
+        -13311.09124,
+        22593.66148
+      ],
+      "roadId": "base:4330",
+      "linked": true
+    },
+    {
+      "id": "base-lot:698",
+      "parts": 1,
+      "door": [
+        -14220.37138,
+        17789.84848
+      ],
+      "roadId": "base:4819",
+      "linked": true
+    },
+    {
+      "id": "base-lot:703",
+      "parts": 1,
+      "door": [
+        -14213.67781,
+        18051.59493
+      ],
+      "roadId": "base:7354",
+      "linked": true
+    },
+    {
+      "id": "base-lot:71",
+      "parts": 1,
+      "door": [
+        -346.96604,
+        41810.63996
+      ],
+      "roadId": "base:2153",
+      "linked": true
+    },
+    {
+      "id": "base-lot:835",
+      "parts": 1,
+      "door": [
+        8413.74571,
+        4161.28294
+      ],
+      "roadId": "base:555",
+      "linked": true
+    },
+    {
+      "id": "base-lot:886",
+      "parts": 1,
+      "door": [
+        5429.38417,
+        5100.26265
+      ],
+      "roadId": "base:3928",
+      "linked": true
+    },
+    {
+      "id": "base-lot:93",
+      "parts": 1,
+      "door": [
+        -455.14115,
+        41932.61403
+      ],
+      "roadId": "base:2158",
+      "linked": true
+    },
+    {
+      "id": "base-lot:95",
+      "parts": 1,
+      "door": [
+        -441.24526,
+        41911.27336
+      ],
+      "roadId": "base:2156",
+      "linked": true
+    },
+    {
+      "id": "base-lot:97",
+      "parts": 1,
+      "door": [
+        -420.07233,
+        41919.89418
+      ],
+      "roadId": "base:2158",
+      "linked": true
+    },
+    {
+      "id": "fz-r2-b-43311985125b98e1",
+      "parts": 1,
+      "door": [
+        6238.90516,
+        -728.80315
+      ],
+      "roadId": "region:1735",
+      "linked": true
+    },
+    {
+      "id": "fz-r2-b-95d31d5c9e2ce97d",
+      "parts": 1,
+      "door": [
+        6230.11586,
+        -744.11237
+      ],
+      "roadId": "region:1735",
+      "linked": true
+    },
+    {
+      "id": "fz-r2-b-e2d1ad0724207fdb",
+      "parts": 1,
+      "door": [
+        919.31989,
+        1957.46755
+      ],
+      "roadId": "base:7815",
+      "linked": true
+    },
+    {
+      "id": "fz-r2-i-281a9343911c1075",
+      "parts": 1,
+      "door": [
+        6206.49509,
+        -1490.28152
+      ],
+      "roadId": "region:1723",
+      "linked": true
+    },
+    {
+      "id": "fz-r2-i-60e4263fa9a45b33",
+      "parts": 1,
+      "door": [
+        -2021.09442,
+        -3585.34605
+      ],
+      "roadId": "region:1327",
+      "linked": true
+    },
+    {
+      "id": "fz-r2-i-65bdc1f5d18adedb",
+      "parts": 1,
+      "door": [
+        3404.10122,
+        -1593.94973
+      ],
+      "roadId": "region:148",
+      "linked": true
+    },
+    {
+      "id": "fz-r2-i-6e95c36a1e7cf3c2",
+      "parts": 1,
+      "door": [
+        3761.39282,
+        -1677.09088
+      ],
+      "roadId": "region:148",
+      "linked": true
+    },
+    {
+      "id": "fz-r2-i-8bfb81594cb99049",
+      "parts": 1,
+      "door": [
+        -1711.60412,
+        -2961.55309
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "fz-r2-i-c842a88cdfbba195",
+      "parts": 1,
+      "door": [
+        -2830.97605,
+        -5127.04749
+      ],
+      "roadId": "base:7250",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1315123275-p01-lc",
+      "parts": 1,
+      "door": [
+        -320.07786,
+        408.04498
+      ],
+      "roadId": "west:1194723515",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1509403875-p01-lc",
+      "parts": 1,
+      "door": [
+        190.089,
+        21.63206
+      ],
+      "roadId": "west:294840483",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1509403880-p01-lc",
+      "parts": 1,
+      "door": [
+        126.23166,
+        18.29042
+      ],
+      "roadId": "west:548159188",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1509403883-p01-lc",
+      "parts": 1,
+      "door": [
+        279.82087,
+        -54.80419
+      ],
+      "roadId": "region:66",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1509435145-p01-lc",
+      "parts": 1,
+      "door": [
+        118.1392,
+        121.63344
+      ],
+      "roadId": "west:1446174498",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1509435150-p01-lc",
+      "parts": 1,
+      "door": [
+        144.27861,
+        61.29895
+      ],
+      "roadId": "west:905026236",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1509435151-p01-lc",
+      "parts": 1,
+      "door": [
+        134.0973,
+        102.59538
+      ],
+      "roadId": "west:1446174498",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1510168180-p01-lc",
+      "parts": 1,
+      "door": [
+        139.99236,
+        158.83202
+      ],
+      "roadId": "west:1446174498",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1510172056-p01-lc",
+      "parts": 1,
+      "door": [
+        -330.26281,
+        -99.46804
+      ],
+      "roadId": "west:294840501",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1512085427-p01-lc",
+      "parts": 1,
+      "door": [
+        190.19533,
+        -84.18447
+      ],
+      "roadId": "west:294840483",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1519091757-p01-lc",
+      "parts": 1,
+      "door": [
+        -568.97754,
+        -334.74273
+      ],
+      "roadId": "west:905707009",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1526307222-p01-lc",
+      "parts": 1,
+      "door": [
+        -541.16006,
+        -331.66095
+      ],
+      "roadId": "west:905707008",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1526307226-p01-lc",
+      "parts": 1,
+      "door": [
+        -665.53134,
+        -295.94641
+      ],
+      "roadId": "west:905707011",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1526329781-p01-lc",
+      "parts": 1,
+      "door": [
+        -426.10098,
+        -391.73046
+      ],
+      "roadId": "west:1188016981",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1526329806-p01-lc",
+      "parts": 1,
+      "door": [
+        -441.2366,
+        -419.87555
+      ],
+      "roadId": "west:1188016981",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1558895229-p01-lc",
+      "parts": 1,
+      "door": [
+        -876.91819,
+        198.78024
+      ],
+      "roadId": "region:838",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1558895230-p01-lc",
+      "parts": 1,
+      "door": [
+        -811.35554,
+        178.68969
+      ],
+      "roadId": "west:1194723508",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1558895246-p01-lc",
+      "parts": 1,
+      "door": [
+        -806.05098,
+        -78.7726
+      ],
+      "roadId": "west:1558895245",
+      "linked": true
+    },
+    {
+      "id": "lc-bld-osm-way-1558895254-p01-lc",
+      "parts": 1,
+      "door": [
+        -745.78665,
+        -55.5181
+      ],
+      "roadId": "west:1194723519",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-03f116beaa9dd44d-01",
+      "parts": 1,
+      "door": [
+        -681.60185,
+        -324.29467
+      ],
+      "roadId": "west:1194723519",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-03f116beaa9dd44d-02",
+      "parts": 1,
+      "door": [
+        -685.9041,
+        -305.19649
+      ],
+      "roadId": "west:1194723519",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-03f116beaa9dd44d-03",
+      "parts": 1,
+      "door": [
+        -673.59862,
+        -359.82368
+      ],
+      "roadId": "west:1194723519",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-05c003800299dac2-03",
+      "parts": 1,
+      "door": [
+        87.96207,
+        351.06708
+      ],
+      "roadId": "west:1582797709",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-175b22be5e6f4da4-01",
+      "parts": 1,
+      "door": [
+        -687.35037,
+        304.62069
+      ],
+      "roadId": "west:1194723516",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-175b22be5e6f4da4-02",
+      "parts": 1,
+      "door": [
+        -717.7134,
+        312.90332
+      ],
+      "roadId": "west:1194723508",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-175b22be5e6f4da4-03",
+      "parts": 1,
+      "door": [
+        -677.42406,
+        306.01539
+      ],
+      "roadId": "west:1194723516",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-22ca8a6d0e92d5e1-01",
+      "parts": 1,
+      "door": [
+        -633.35309,
+        70.5203
+      ],
+      "roadId": "west:1188017005",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-32058d71fe471f69-03",
+      "parts": 1,
+      "door": [
+        -815.39787,
+        -391.05312
+      ],
+      "roadId": "west:295690206",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-32058d71fe471f69-04",
+      "parts": 1,
+      "door": [
+        -809.40053,
+        -395.85362
+      ],
+      "roadId": "west:295690206",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-32058d71fe471f69-05",
+      "parts": 1,
+      "door": [
+        -874.99501,
+        -379.12355
+      ],
+      "roadId": "region:109",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-3c36ed5470e8b294-01",
+      "parts": 1,
+      "door": [
+        -342.19813,
+        -462.30399
+      ],
+      "roadId": "west:1188016982",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-3c36ed5470e8b294-02",
+      "parts": 1,
+      "door": [
+        -331.44892,
+        -469.07388
+      ],
+      "roadId": "west:1188016982",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-3c36ed5470e8b294-03",
+      "parts": 1,
+      "door": [
+        -348.70363,
+        -462.45221
+      ],
+      "roadId": "west:1188016982",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-4608b465ee4dc3bf-04",
+      "parts": 1,
+      "door": [
+        -426.57053,
+        86.26151
+      ],
+      "roadId": "west:294973992",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-5faecc6f96df0c83-01",
+      "parts": 1,
+      "door": [
+        73.03052,
+        456.36815
+      ],
+      "roadId": "region:93",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-5faecc6f96df0c83-02",
+      "parts": 1,
+      "door": [
+        33.75137,
+        456.2135
+      ],
+      "roadId": "region:93",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-5faecc6f96df0c83-04",
+      "parts": 1,
+      "door": [
+        20.65404,
+        452.53457
+      ],
+      "roadId": "west:294973999",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-5faecc6f96df0c83-06",
+      "parts": 1,
+      "door": [
+        -10.03775,
+        433.19289
+      ],
+      "roadId": "region:93",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-01",
+      "parts": 1,
+      "door": [
+        75.76754,
+        225.5054
+      ],
+      "roadId": "west:1446174498",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-02",
+      "parts": 1,
+      "door": [
+        51.29633,
+        253.04758
+      ],
+      "roadId": "west:1446174495",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-03",
+      "parts": 1,
+      "door": [
+        85.45307,
+        244.11302
+      ],
+      "roadId": "west:1194043362",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-04",
+      "parts": 1,
+      "door": [
+        77.63376,
+        249.71779
+      ],
+      "roadId": "west:1194043362",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-6e7ac06264aa055a-05",
+      "parts": 1,
+      "door": [
+        45.80166,
+        229.18454
+      ],
+      "roadId": "west:1194043362",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-6e80ba715bad7eb4-01",
+      "parts": 1,
+      "door": [
+        -167.9463,
+        45.33932
+      ],
+      "roadId": "west:1194723511",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-6e80ba715bad7eb4-02",
+      "parts": 1,
+      "door": [
+        -164.02052,
+        46.63164
+      ],
+      "roadId": "west:1194723511",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-6e80ba715bad7eb4-03",
+      "parts": 1,
+      "door": [
+        -177.0728,
+        25.20169
+      ],
+      "roadId": "west:470674205",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-8739e70d22bb3f29-01",
+      "parts": 1,
+      "door": [
+        -419.80463,
+        349.66612
+      ],
+      "roadId": "west:1194043337",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-8739e70d22bb3f29-02",
+      "parts": 1,
+      "door": [
+        -433.34384,
+        345.39034
+      ],
+      "roadId": "west:1194043337",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-93126e55bad1c4cc-01",
+      "parts": 1,
+      "door": [
+        -549.25057,
+        269.66477
+      ],
+      "roadId": "west:543830131",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-93126e55bad1c4cc-02",
+      "parts": 1,
+      "door": [
+        -566.0527,
+        264.07466
+      ],
+      "roadId": "west:543830131",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-93126e55bad1c4cc-03",
+      "parts": 1,
+      "door": [
+        -550.22072,
+        245.71821
+      ],
+      "roadId": "west:543830131",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-94866a100224e3d8-01",
+      "parts": 1,
+      "door": [
+        -136.04457,
+        -443.48763
+      ],
+      "roadId": "west:1194723518",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-94866a100224e3d8-02",
+      "parts": 1,
+      "door": [
+        -141.77064,
+        -445.27044
+      ],
+      "roadId": "west:1194723518",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-94866a100224e3d8-03",
+      "parts": 1,
+      "door": [
+        -140.09534,
+        -429.14021
+      ],
+      "roadId": "west:1194723518",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-94866a100224e3d8-04",
+      "parts": 1,
+      "door": [
+        -147.6017,
+        -424.71968
+      ],
+      "roadId": "west:1194723518",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-94866a100224e3d8-05",
+      "parts": 1,
+      "door": [
+        -130.52945,
+        -463.16993
+      ],
+      "roadId": "west:1194723518",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-94866a100224e3d8-06",
+      "parts": 1,
+      "door": [
+        -135.16532,
+        -468.85964
+      ],
+      "roadId": "west:1194723518",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-98c52d9fa49d083b-01",
+      "parts": 1,
+      "door": [
+        -280.83134,
+        176.58479
+      ],
+      "roadId": "west:294973988",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-98c52d9fa49d083b-04",
+      "parts": 1,
+      "door": [
+        -277.6851,
+        151.84487
+      ],
+      "roadId": "west:294973988",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-98c52d9fa49d083b-05",
+      "parts": 1,
+      "door": [
+        -296.97166,
+        152.92127
+      ],
+      "roadId": "west:294973990",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-98c52d9fa49d083b-06",
+      "parts": 1,
+      "door": [
+        -275.38421,
+        133.75515
+      ],
+      "roadId": "west:294973988",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-01",
+      "parts": 1,
+      "door": [
+        -385.48621,
+        -192.72686
+      ],
+      "roadId": "west:294840501",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-02",
+      "parts": 1,
+      "door": [
+        -383.01379,
+        -202.18314
+      ],
+      "roadId": "west:294840501",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-03",
+      "parts": 1,
+      "door": [
+        -379.62686,
+        -167.89354
+      ],
+      "roadId": "west:294840501",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-04",
+      "parts": 1,
+      "door": [
+        -383.71328,
+        -178.01037
+      ],
+      "roadId": "west:294840501",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-05",
+      "parts": 1,
+      "door": [
+        -386.79055,
+        -204.50757
+      ],
+      "roadId": "west:294840501",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-9cb2b7f7b3017ca4-06",
+      "parts": 1,
+      "door": [
+        -384.54942,
+        -215.32935
+      ],
+      "roadId": "west:294840501",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-9d8017826f0173af-01",
+      "parts": 1,
+      "door": [
+        -211.48686,
+        412.87041
+      ],
+      "roadId": "west:294973994",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-9d8017826f0173af-02",
+      "parts": 1,
+      "door": [
+        -197.8015,
+        416.77738
+      ],
+      "roadId": "west:294973994",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-9d8017826f0173af-03",
+      "parts": 1,
+      "door": [
+        -229.13129,
+        407.82754
+      ],
+      "roadId": "west:294973994",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-aa3da208fed9e9fa-01",
+      "parts": 1,
+      "door": [
+        -392.51625,
+        29.74475
+      ],
+      "roadId": "west:1194043310",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-bb1f821305968c0a-01",
+      "parts": 1,
+      "door": [
+        -241.65897,
+        169.25597
+      ],
+      "roadId": "west:470674205",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-bb1f821305968c0a-02",
+      "parts": 1,
+      "door": [
+        -244.98032,
+        161.36044
+      ],
+      "roadId": "west:470674205",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-bb1f821305968c0a-03",
+      "parts": 1,
+      "door": [
+        -247.40101,
+        181.84075
+      ],
+      "roadId": "west:470674205",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-bb1f821305968c0a-04",
+      "parts": 1,
+      "door": [
+        -243.39306,
+        151.2663
+      ],
+      "roadId": "west:470674205",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-c05900a10c9b57a6-01",
+      "parts": 1,
+      "door": [
+        -725.60018,
+        390.51899
+      ],
+      "roadId": "west:905662259",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-c05900a10c9b57a6-02",
+      "parts": 1,
+      "door": [
+        -728.42081,
+        411.32218
+      ],
+      "roadId": "west:905662259",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-c05900a10c9b57a6-03",
+      "parts": 1,
+      "door": [
+        -741.93095,
+        379.50116
+      ],
+      "roadId": "west:905662259",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-cc1fffe693c924fb-01",
+      "parts": 1,
+      "door": [
+        -258.27786,
+        -216.98533
+      ],
+      "roadId": "west:294840498",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-cc1fffe693c924fb-02",
+      "parts": 1,
+      "door": [
+        -262.80271,
+        -217.08016
+      ],
+      "roadId": "west:294840498",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-cc1fffe693c924fb-03",
+      "parts": 1,
+      "door": [
+        -262.21355,
+        -184.7083
+      ],
+      "roadId": "west:294840498",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-d014e49ee0036b1f-02",
+      "parts": 1,
+      "door": [
+        -593.5938,
+        -488.10032
+      ],
+      "roadId": "west:1194043299",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-d16311a23d3562d3-01",
+      "parts": 1,
+      "door": [
+        -331.22351,
+        -349.66603
+      ],
+      "roadId": "west:294840500",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-d16311a23d3562d3-02",
+      "parts": 1,
+      "door": [
+        -341.39232,
+        -333.88504
+      ],
+      "roadId": "west:294840500",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-d1636b2ee11b2068-04",
+      "parts": 1,
+      "door": [
+        -175.70104,
+        -161.89255
+      ],
+      "roadId": "west:295690205",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-d1636b2ee11b2068-06",
+      "parts": 1,
+      "door": [
+        -196.63487,
+        -155.98481
+      ],
+      "roadId": "west:295690205",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-d49d0f06d678f511-01",
+      "parts": 1,
+      "door": [
+        -237.52313,
+        -446.32022
+      ],
+      "roadId": "west:1194723514",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-d49d0f06d678f511-02",
+      "parts": 1,
+      "door": [
+        -241.67425,
+        -454.51993
+      ],
+      "roadId": "west:1194723514",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-d49d0f06d678f511-03",
+      "parts": 1,
+      "door": [
+        -244.25316,
+        -430.43682
+      ],
+      "roadId": "west:1194723514",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-d4b0258c580735d5-01",
+      "parts": 1,
+      "door": [
+        -538.52741,
+        -352.50956
+      ],
+      "roadId": "west:294840499",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-d4b0258c580735d5-02",
+      "parts": 1,
+      "door": [
+        -522.78272,
+        -347.22104
+      ],
+      "roadId": "west:294840499",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-e39a79436cdb19dd-01",
+      "parts": 1,
+      "door": [
+        -106.26583,
+        107.63078
+      ],
+      "roadId": "west:1194043324",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-e39a79436cdb19dd-02",
+      "parts": 1,
+      "door": [
+        -101.32917,
+        111.45344
+      ],
+      "roadId": "west:1194043324",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-e39a79436cdb19dd-03",
+      "parts": 1,
+      "door": [
+        -114.32698,
+        107.92268
+      ],
+      "roadId": "west:1194043324",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-ea29686788a53928-02",
+      "parts": 1,
+      "door": [
+        -512.31132,
+        206.94265
+      ],
+      "roadId": "west:294974000",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-ea29686788a53928-03",
+      "parts": 1,
+      "door": [
+        -497.03517,
+        187.86425
+      ],
+      "roadId": "west:294973992",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-eeae79be42a4bbe5-01",
+      "parts": 1,
+      "door": [
+        -107.89018,
+        -241.16418
+      ],
+      "roadId": "west:294840504",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-eeae79be42a4bbe5-02",
+      "parts": 1,
+      "door": [
+        -110.93121,
+        -248.13878
+      ],
+      "roadId": "west:294840504",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-f12682f5789fd801-01",
+      "parts": 1,
+      "door": [
+        -324.67772,
+        179.48025
+      ],
+      "roadId": "west:1194043311",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-f12682f5789fd801-03",
+      "parts": 1,
+      "door": [
+        -309.21217,
+        209.10789
+      ],
+      "roadId": "west:294973990",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-f3f86ca0403165f1-01",
+      "parts": 1,
+      "door": [
+        -165.53503,
+        216.52443
+      ],
+      "roadId": "west:470674206",
+      "linked": true
+    },
+    {
+      "id": "lc-inferred-osm-road-lc-f3f86ca0403165f1-03",
+      "parts": 1,
+      "door": [
+        -177.62572,
+        196.43115
+      ],
+      "roadId": "west:1194043323",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1346845888-p01-lc",
+      "parts": 1,
+      "door": [
+        -5578.55044,
+        494.50892
+      ],
+      "roadId": "base:7093",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1509403877-p01-lc",
+      "parts": 1,
+      "door": [
+        275.93436,
+        -4.397
+      ],
+      "roadId": "region:105",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1509403887-p01-lc",
+      "parts": 1,
+      "door": [
+        316.77226,
+        -73.08408
+      ],
+      "roadId": "region:105",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1509432271-p01-lc",
+      "parts": 1,
+      "door": [
+        219.59837,
+        -73.37649
+      ],
+      "roadId": "region:66",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1510168192-p01-lc",
+      "parts": 1,
+      "door": [
+        197.0013,
+        335.75072
+      ],
+      "roadId": "west:294973998",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1510172058-p01-lc",
+      "parts": 1,
+      "door": [
+        -325.29773,
+        -110.74343
+      ],
+      "roadId": "west:294840501",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1510178299-p01-lc",
+      "parts": 1,
+      "door": [
+        129.90816,
+        -85.63611
+      ],
+      "roadId": "west:294931672",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1510178307-p01-lc",
+      "parts": 1,
+      "door": [
+        126.39277,
+        -67.80601
+      ],
+      "roadId": "west:294931672",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1512085416-p01-lc",
+      "parts": 1,
+      "door": [
+        159.33242,
+        -28.94803
+      ],
+      "roadId": "west:294840483",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1512085417-p01-lc",
+      "parts": 1,
+      "door": [
+        113.18513,
+        -8.34032
+      ],
+      "roadId": "west:548159188",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1512085418-p01-lc",
+      "parts": 1,
+      "door": [
+        47.14122,
+        -74.3599
+      ],
+      "roadId": "west:294931672",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1512085422-p01-lc",
+      "parts": 1,
+      "door": [
+        113.54464,
+        -58.90384
+      ],
+      "roadId": "west:294840483",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1512085429-p01-lc",
+      "parts": 1,
+      "door": [
+        101.68315,
+        -10.14737
+      ],
+      "roadId": "west:548159188",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1512085437-p01-lc",
+      "parts": 1,
+      "door": [
+        56.34101,
+        -40.33598
+      ],
+      "roadId": "west:548159188",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1521976982-p01-lc",
+      "parts": 1,
+      "door": [
+        130.92084,
+        -259.03288
+      ],
+      "roadId": "west:294931672",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1521976989-p01-lc",
+      "parts": 1,
+      "door": [
+        191.14312,
+        -258.43356
+      ],
+      "roadId": "region:67",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1521980958-p01-lc",
+      "parts": 1,
+      "door": [
+        526.10153,
+        175.67434
+      ],
+      "roadId": "region:247",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1526329782-p01-lc",
+      "parts": 1,
+      "door": [
+        272.3877,
+        -192.61669
+      ],
+      "roadId": "west:294840483",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1526329790-p01-lc",
+      "parts": 1,
+      "door": [
+        288.5271,
+        -178.58762
+      ],
+      "roadId": "region:66",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1526329793-p01-lc",
+      "parts": 1,
+      "door": [
+        -472.60214,
+        -410.42574
+      ],
+      "roadId": "west:1188016981",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1526329797-p01-lc",
+      "parts": 1,
+      "door": [
+        312.22642,
+        -296.46932
+      ],
+      "roadId": "west:lc-r2-osm-road-lc-8fbcf4792ca5fadb-extension-8",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1526329801-p01-lc",
+      "parts": 1,
+      "door": [
+        356.85109,
+        -280.69208
+      ],
+      "roadId": "west:lc-r2-osm-road-lc-8fbcf4792ca5fadb-extension-8",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1556515156-p01-lc",
+      "parts": 1,
+      "door": [
+        -4595.39675,
+        575.10355
+      ],
+      "roadId": "base:7665",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1558895182-p01-lc",
+      "parts": 1,
+      "door": [
+        216.15783,
+        379.4482
+      ],
+      "roadId": "region:92",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1558895183-p01-lc",
+      "parts": 1,
+      "door": [
+        168.98358,
+        344.60758
+      ],
+      "roadId": "west:1582797709",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1558895193-p01-lc",
+      "parts": 1,
+      "door": [
+        -176.84583,
+        406.01207
+      ],
+      "roadId": "west:294973994",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1558895195-p01-lc",
+      "parts": 1,
+      "door": [
+        -269.46167,
+        411.78036
+      ],
+      "roadId": "west:294973994",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1558895233-p01-lc",
+      "parts": 1,
+      "door": [
+        -728.16926,
+        92.03871
+      ],
+      "roadId": "west:1188017005",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1558895253-p01-lc",
+      "parts": 1,
+      "door": [
+        -753.40769,
+        -26.10859
+      ],
+      "roadId": "west:1194723519",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1561751630-p01-fz",
+      "parts": 1,
+      "door": [
+        491.74182,
+        2461.25961
+      ],
+      "roadId": "base:2148",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1561751639-p01-fz",
+      "parts": 1,
+      "door": [
+        547.22888,
+        2520.429
+      ],
+      "roadId": "base:1534",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1561751640-p01-fz",
+      "parts": 1,
+      "door": [
+        489.72924,
+        2481.97746
+      ],
+      "roadId": "base:2148",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1561752416-p01-fz",
+      "parts": 1,
+      "door": [
+        466.7093,
+        2458.06009
+      ],
+      "roadId": "base:2148",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1561752420-p01-fz",
+      "parts": 1,
+      "door": [
+        451.25034,
+        2479.10171
+      ],
+      "roadId": "base:2148",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1561752421-p01-fz",
+      "parts": 1,
+      "door": [
+        546.9612,
+        2497.0942
+      ],
+      "roadId": "base:1534",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1561752426-p01-fz",
+      "parts": 1,
+      "door": [
+        505.10316,
+        2516.77262
+      ],
+      "roadId": "base:1534",
+      "linked": true
+    },
+    {
+      "id": "osm-way-1566539566-p01-lc",
+      "parts": 1,
+      "door": [
+        303.27703,
+        -227.88879
+      ],
+      "roadId": "region:67",
+      "linked": true
+    },
+    {
+      "id": "osm-way-294840505-p01-lc",
+      "parts": 1,
+      "door": [
+        -50.39549,
+        -137.73649
+      ],
+      "roadId": "west:1563209191",
+      "linked": true
+    },
+    {
+      "id": "osm-way-974394807-p01-js",
+      "parts": 1,
+      "door": [
+        -7786.13119,
+        7444.58906
+      ],
+      "roadId": "base:4172",
+      "linked": true
+    },
+    {
+      "id": "osm-way-974394809-p01-js",
+      "parts": 1,
+      "door": [
+        -7841.42333,
+        7506.46992
+      ],
+      "roadId": "base:4172",
+      "linked": true
+    },
+    {
+      "id": "osm-way-974394810-p01-js",
+      "parts": 1,
+      "door": [
+        -7944.43031,
+        7551.03253
+      ],
+      "roadId": "base:4172",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10698",
+      "parts": 1,
+      "door": [
+        -826.93242,
+        -3423.37201
+      ],
+      "roadId": "region:1390",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10714",
+      "parts": 1,
+      "door": [
+        143.32934,
+        -3374.29508
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10718",
+      "parts": 1,
+      "door": [
+        246.22696,
+        -3377.84106
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10720",
+      "parts": 1,
+      "door": [
+        306.40403,
+        -3376.82106
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10728",
+      "parts": 1,
+      "door": [
+        -715.13254,
+        -3349.73563
+      ],
+      "roadId": "region:1391",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10739",
+      "parts": 1,
+      "door": [
+        302.33134,
+        -3347.21705
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10740",
+      "parts": 1,
+      "door": [
+        335.04633,
+        -3347.86329
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10746",
+      "parts": 1,
+      "door": [
+        -1217.81552,
+        -3329.06703
+      ],
+      "roadId": "region:1498",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10752",
+      "parts": 1,
+      "door": [
+        -451.5973,
+        -3329.07319
+      ],
+      "roadId": "region:1394",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10755",
+      "parts": 1,
+      "door": [
+        -76.37886,
+        -3318.69692
+      ],
+      "roadId": "region:1441",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10756",
+      "parts": 1,
+      "door": [
+        -47.04424,
+        -3324.92651
+      ],
+      "roadId": "region:1441",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10759",
+      "parts": 1,
+      "door": [
+        45.14172,
+        -3327.61896
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10762",
+      "parts": 1,
+      "door": [
+        331.92721,
+        -3313.41351
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10763",
+      "parts": 1,
+      "door": [
+        377.69658,
+        -3315.61287
+      ],
+      "roadId": "region:1330",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10764",
+      "parts": 1,
+      "door": [
+        408.6179,
+        -3329.50487
+      ],
+      "roadId": "region:1330",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10765",
+      "parts": 1,
+      "door": [
+        430.92969,
+        -3331.06763
+      ],
+      "roadId": "region:1330",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10768",
+      "parts": 1,
+      "door": [
+        529.56295,
+        -3317.91638
+      ],
+      "roadId": "region:1330",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10773",
+      "parts": 1,
+      "door": [
+        -1096.45689,
+        -3291.07442
+      ],
+      "roadId": "region:1498",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10776",
+      "parts": 1,
+      "door": [
+        -940.89206,
+        -3279.23944
+      ],
+      "roadId": "region:1391",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10780",
+      "parts": 1,
+      "door": [
+        -451.36254,
+        -3294.54542
+      ],
+      "roadId": "region:1395",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10781",
+      "parts": 1,
+      "door": [
+        -261.99461,
+        -3290.61392
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10784",
+      "parts": 1,
+      "door": [
+        -77.05486,
+        -3286.9642
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10785",
+      "parts": 1,
+      "door": [
+        -44.77187,
+        -3285.38204
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10786",
+      "parts": 1,
+      "door": [
+        -15.98321,
+        -3286.12272
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10787",
+      "parts": 1,
+      "door": [
+        21.88414,
+        -3298.61009
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10789",
+      "parts": 1,
+      "door": [
+        79.96291,
+        -3298.85127
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10792",
+      "parts": 1,
+      "door": [
+        337.05221,
+        -3281.71666
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10793",
+      "parts": 1,
+      "door": [
+        366.08589,
+        -3280.46676
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10797",
+      "parts": 1,
+      "door": [
+        -1097.11349,
+        -3263.2296
+      ],
+      "roadId": "region:1498",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10803",
+      "parts": 1,
+      "door": [
+        -453.46454,
+        -3250.88966
+      ],
+      "roadId": "region:1396",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10804",
+      "parts": 1,
+      "door": [
+        -294.20724,
+        -3262.34864
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10808",
+      "parts": 1,
+      "door": [
+        27.53837,
+        -3266.22129
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10810",
+      "parts": 1,
+      "door": [
+        80.47168,
+        -3265.19206
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10815",
+      "parts": 1,
+      "door": [
+        341.59314,
+        -3250.64089
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10826",
+      "parts": 1,
+      "door": [
+        -452.1457,
+        -3217.86074
+      ],
+      "roadId": "region:1392",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10827",
+      "parts": 1,
+      "door": [
+        -260.93501,
+        -3233.32097
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10828",
+      "parts": 1,
+      "door": [
+        -233.8466,
+        -3229.99096
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10830",
+      "parts": 1,
+      "door": [
+        -47.20214,
+        -3226.72943
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10833",
+      "parts": 1,
+      "door": [
+        38.2233,
+        -3218.30478
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10834",
+      "parts": 1,
+      "door": [
+        82.93546,
+        -3237.97118
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10837",
+      "parts": 1,
+      "door": [
+        185.00289,
+        -3233.54059
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10842",
+      "parts": 1,
+      "door": [
+        -1187.72373,
+        -3191.7029
+      ],
+      "roadId": "region:1498",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10848",
+      "parts": 1,
+      "door": [
+        -259.78165,
+        -3198.52954
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10849",
+      "parts": 1,
+      "door": [
+        -231.48051,
+        -3198.06707
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10850",
+      "parts": 1,
+      "door": [
+        -204.51652,
+        -3202.51073
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10852",
+      "parts": 1,
+      "door": [
+        -20.95334,
+        -3192.06074
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10854",
+      "parts": 1,
+      "door": [
+        39.88425,
+        -3195.47108
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10855",
+      "parts": 1,
+      "door": [
+        68.83253,
+        -3185.56413
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10856",
+      "parts": 1,
+      "door": [
+        114.80381,
+        -3201.20733
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10857",
+      "parts": 1,
+      "door": [
+        140.87585,
+        -3202.63844
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10858",
+      "parts": 1,
+      "door": [
+        171.25216,
+        -3199.30837
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10860",
+      "parts": 1,
+      "door": [
+        222.71999,
+        -3202.27723
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10873",
+      "parts": 1,
+      "door": [
+        -366.19921,
+        -3164.65602
+      ],
+      "roadId": "region:1392",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10874",
+      "parts": 1,
+      "door": [
+        -318.57238,
+        -3166.11248
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10875",
+      "parts": 1,
+      "door": [
+        -288.6082,
+        -3168.25581
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10876",
+      "parts": 1,
+      "door": [
+        -256.21258,
+        -3166.32696
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10877",
+      "parts": 1,
+      "door": [
+        -229.04966,
+        -3166.54988
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10881",
+      "parts": 1,
+      "door": [
+        38.14688,
+        -3154.19528
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10882",
+      "parts": 1,
+      "door": [
+        69.40178,
+        -3156.72778
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10883",
+      "parts": 1,
+      "door": [
+        95.87433,
+        -3156.40386
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10884",
+      "parts": 1,
+      "door": [
+        142.00361,
+        -3167.22015
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10885",
+      "parts": 1,
+      "door": [
+        167.30996,
+        -3167.0563
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10886",
+      "parts": 1,
+      "door": [
+        197.4763,
+        -3169.80401
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10887",
+      "parts": 1,
+      "door": [
+        225.70934,
+        -3167.39746
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10889",
+      "parts": 1,
+      "door": [
+        307.29686,
+        -3167.85917
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10892",
+      "parts": 1,
+      "door": [
+        -1188.8631,
+        -3134.48637
+      ],
+      "roadId": "region:1498",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10893",
+      "parts": 1,
+      "door": [
+        -1162.0949,
+        -3128.42145
+      ],
+      "roadId": "region:1498",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10900",
+      "parts": 1,
+      "door": [
+        -369.54104,
+        -3132.85667
+      ],
+      "roadId": "region:1392",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10901",
+      "parts": 1,
+      "door": [
+        -288.85621,
+        -3138.10022
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10902",
+      "parts": 1,
+      "door": [
+        -261.65764,
+        -3136.19075
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10903",
+      "parts": 1,
+      "door": [
+        -200.40584,
+        -3135.01015
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10908",
+      "parts": 1,
+      "door": [
+        67.14341,
+        -3119.69201
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10909",
+      "parts": 1,
+      "door": [
+        125.89514,
+        -3125.2984
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10910",
+      "parts": 1,
+      "door": [
+        174.66263,
+        -3137.26121
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10911",
+      "parts": 1,
+      "door": [
+        200.61545,
+        -3139.70197
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10912",
+      "parts": 1,
+      "door": [
+        229.82217,
+        -3138.95144
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10913",
+      "parts": 1,
+      "door": [
+        262.79083,
+        -3138.68857
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10915",
+      "parts": 1,
+      "door": [
+        313.75151,
+        -3138.31055
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10923",
+      "parts": 1,
+      "door": [
+        -1014.87124,
+        -3103.20883
+      ],
+      "roadId": "region:1391",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10927",
+      "parts": 1,
+      "door": [
+        -509.69905,
+        -3105.75836
+      ],
+      "roadId": "region:1392",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10928",
+      "parts": 1,
+      "door": [
+        -457.35616,
+        -3105.04582
+      ],
+      "roadId": "region:1392",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10929",
+      "parts": 1,
+      "door": [
+        -425.7562,
+        -3102.14205
+      ],
+      "roadId": "region:1392",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10930",
+      "parts": 1,
+      "door": [
+        -394.0562,
+        -3101.36884
+      ],
+      "roadId": "region:1392",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10931",
+      "parts": 1,
+      "door": [
+        -369.20285,
+        -3100.67249
+      ],
+      "roadId": "region:1392",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10932",
+      "parts": 1,
+      "door": [
+        -339.25804,
+        -3092.13105
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10933",
+      "parts": 1,
+      "door": [
+        -288.95527,
+        -3101.51314
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10934",
+      "parts": 1,
+      "door": [
+        -265.39207,
+        -3102.21844
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10935",
+      "parts": 1,
+      "door": [
+        -232.99636,
+        -3102.42065
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10936",
+      "parts": 1,
+      "door": [
+        -205.61785,
+        -3103.02044
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10937",
+      "parts": 1,
+      "door": [
+        -175.12991,
+        -3101.19818
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10940",
+      "parts": 1,
+      "door": [
+        39.83047,
+        -3093.93498
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10941",
+      "parts": 1,
+      "door": [
+        64.11627,
+        -3090.74545
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10942",
+      "parts": 1,
+      "door": [
+        95.93935,
+        -3093.80727
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10943",
+      "parts": 1,
+      "door": [
+        123.14125,
+        -3088.98729
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10944",
+      "parts": 1,
+      "door": [
+        152.42436,
+        -3093.79492
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10945",
+      "parts": 1,
+      "door": [
+        198.64653,
+        -3106.5793
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10946",
+      "parts": 1,
+      "door": [
+        232.17138,
+        -3103.28618
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10947",
+      "parts": 1,
+      "door": [
+        258.58302,
+        -3109.04686
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10948",
+      "parts": 1,
+      "door": [
+        290.77557,
+        -3103.92425
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10949",
+      "parts": 1,
+      "door": [
+        343.40125,
+        -3108.26109
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10950",
+      "parts": 1,
+      "door": [
+        375.64237,
+        -3104.98458
+      ],
+      "roadId": "region:1324",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10955",
+      "parts": 1,
+      "door": [
+        -1034.67959,
+        -3070.54903
+      ],
+      "roadId": "region:1498",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10956",
+      "parts": 1,
+      "door": [
+        -989.89576,
+        -3072.62829
+      ],
+      "roadId": "region:1391",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10960",
+      "parts": 1,
+      "door": [
+        -509.25709,
+        -3072.47137
+      ],
+      "roadId": "region:1392",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10961",
+      "parts": 1,
+      "door": [
+        -483.70129,
+        -3074.6401
+      ],
+      "roadId": "region:1392",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10962",
+      "parts": 1,
+      "door": [
+        -449.52415,
+        -3056.00931
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10963",
+      "parts": 1,
+      "door": [
+        -419.78744,
+        -3054.63533
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10964",
+      "parts": 1,
+      "door": [
+        -395.01935,
+        -3058.91523
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10965",
+      "parts": 1,
+      "door": [
+        -365.18461,
+        -3061.92587
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10966",
+      "parts": 1,
+      "door": [
+        -288.80601,
+        -3074.95026
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10967",
+      "parts": 1,
+      "door": [
+        -204.11099,
+        -3072.00078
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10968",
+      "parts": 1,
+      "door": [
+        -170.47361,
+        -3069.42669
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10975",
+      "parts": 1,
+      "door": [
+        154.61391,
+        -3059.15383
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10976",
+      "parts": 1,
+      "door": [
+        185.58281,
+        -3060.15077
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10977",
+      "parts": 1,
+      "door": [
+        257.86689,
+        -3076.83131
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10978",
+      "parts": 1,
+      "door": [
+        286.22625,
+        -3072.63694
+      ],
+      "roadId": "region:1322",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10982",
+      "parts": 1,
+      "door": [
+        -1158.71059,
+        -3037.93447
+      ],
+      "roadId": "region:1498",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10989",
+      "parts": 1,
+      "door": [
+        -683.83878,
+        -3029.63064
+      ],
+      "roadId": "region:1391",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10990",
+      "parts": 1,
+      "door": [
+        -600.86596,
+        -3042.25724
+      ],
+      "roadId": "region:1392",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10992",
+      "parts": 1,
+      "door": [
+        -474.05291,
+        -3022.01987
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10993",
+      "parts": 1,
+      "door": [
+        -450.13899,
+        -3026.13211
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10994",
+      "parts": 1,
+      "door": [
+        -417.36106,
+        -3026.15522
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10995",
+      "parts": 1,
+      "door": [
+        -392.80798,
+        -3025.65708
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10996",
+      "parts": 1,
+      "door": [
+        -203.20701,
+        -3040.29858
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:10997",
+      "parts": 1,
+      "door": [
+        -175.87183,
+        -3040.0579
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11001",
+      "parts": 1,
+      "door": [
+        124.38647,
+        -3031.09969
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11002",
+      "parts": 1,
+      "door": [
+        153.60213,
+        -3028.97346
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11003",
+      "parts": 1,
+      "door": [
+        214.14597,
+        -3027.60822
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11004",
+      "parts": 1,
+      "door": [
+        261.83409,
+        -3027.37776
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11005",
+      "parts": 1,
+      "door": [
+        293.75809,
+        -3025.75886
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11007",
+      "parts": 1,
+      "door": [
+        377.1135,
+        -3041.95854
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11011",
+      "parts": 1,
+      "door": [
+        -1179.36227,
+        -3007.53163
+      ],
+      "roadId": "region:1337",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11012",
+      "parts": 1,
+      "door": [
+        -1133.7173,
+        -3000.33305
+      ],
+      "roadId": "region:1498",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11017",
+      "parts": 1,
+      "door": [
+        -741.59858,
+        -3009.35292
+      ],
+      "roadId": "region:1391",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11020",
+      "parts": 1,
+      "door": [
+        -585.01506,
+        -3008.3164
+      ],
+      "roadId": "region:1392",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11021",
+      "parts": 1,
+      "door": [
+        -549.10332,
+        -2999.26383
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11023",
+      "parts": 1,
+      "door": [
+        -494.57473,
+        -2995.13773
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11024",
+      "parts": 1,
+      "door": [
+        -473.47515,
+        -2994.96434
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11025",
+      "parts": 1,
+      "door": [
+        -450.50223,
+        -2989.31642
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11026",
+      "parts": 1,
+      "door": [
+        -424.31396,
+        -2998.1272
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11027",
+      "parts": 1,
+      "door": [
+        -392.62776,
+        -2998.67624
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11028",
+      "parts": 1,
+      "door": [
+        -229.89865,
+        -3004.48995
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11029",
+      "parts": 1,
+      "door": [
+        -201.37748,
+        -3006.40468
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11033",
+      "parts": 1,
+      "door": [
+        156.34422,
+        -2995.0313
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11034",
+      "parts": 1,
+      "door": [
+        184.29143,
+        -2996.43206
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11035",
+      "parts": 1,
+      "door": [
+        260.89095,
+        -2996.14246
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11036",
+      "parts": 1,
+      "door": [
+        289.29602,
+        -2999.6835
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11037",
+      "parts": 1,
+      "door": [
+        317.90993,
+        -2994.03826
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11038",
+      "parts": 1,
+      "door": [
+        332.97776,
+        -2993.19714
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11039",
+      "parts": 1,
+      "door": [
+        377.81534,
+        -3008.52669
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11046",
+      "parts": 1,
+      "door": [
+        -797.61166,
+        -2960.52912
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11047",
+      "parts": 1,
+      "door": [
+        -769.15517,
+        -2981.76884
+      ],
+      "roadId": "region:1391",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11048",
+      "parts": 1,
+      "door": [
+        -742.98344,
+        -2980.56346
+      ],
+      "roadId": "region:1391",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11050",
+      "parts": 1,
+      "door": [
+        -650.694,
+        -2975.06307
+      ],
+      "roadId": "region:1391",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11051",
+      "parts": 1,
+      "door": [
+        -607.57768,
+        -2965.99421
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11052",
+      "parts": 1,
+      "door": [
+        -547.83515,
+        -2969.23785
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11057",
+      "parts": 1,
+      "door": [
+        -259.61144,
+        -2977.67623
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11058",
+      "parts": 1,
+      "door": [
+        -230.88841,
+        -2972.25472
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11059",
+      "parts": 1,
+      "door": [
+        -201.58524,
+        -2972.54278
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11060",
+      "parts": 1,
+      "door": [
+        -173.29142,
+        -2974.039
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11061",
+      "parts": 1,
+      "door": [
+        -142.21761,
+        -2975.31437
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11064",
+      "parts": 1,
+      "door": [
+        125.82538,
+        -2963.6826
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11065",
+      "parts": 1,
+      "door": [
+        186.04891,
+        -2965.65988
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11066",
+      "parts": 1,
+      "door": [
+        212.99341,
+        -2968.06536
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11067",
+      "parts": 1,
+      "door": [
+        259.50803,
+        -2962.5216
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11068",
+      "parts": 1,
+      "door": [
+        292.71453,
+        -2964.454
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11077",
+      "parts": 1,
+      "door": [
+        -1177.94534,
+        -2939.61045
+      ],
+      "roadId": "region:1337",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11080",
+      "parts": 1,
+      "door": [
+        -800.55566,
+        -2938.12826
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11082",
+      "parts": 1,
+      "door": [
+        -740.84623,
+        -2929.52019
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11083",
+      "parts": 1,
+      "door": [
+        -717.20832,
+        -2931.65197
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11084",
+      "parts": 1,
+      "door": [
+        -683.56545,
+        -2929.28499
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11085",
+      "parts": 1,
+      "door": [
+        -657.87722,
+        -2930.62698
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11086",
+      "parts": 1,
+      "door": [
+        -627.07344,
+        -2927.05522
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11087",
+      "parts": 1,
+      "door": [
+        -575.50228,
+        -2929.44565
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11088",
+      "parts": 1,
+      "door": [
+        -546.78995,
+        -2934.34958
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11094",
+      "parts": 1,
+      "door": [
+        -233.39649,
+        -2938.88754
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11095",
+      "parts": 1,
+      "door": [
+        -206.26056,
+        -2943.80072
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11099",
+      "parts": 1,
+      "door": [
+        98.74713,
+        -2928.81992
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11102",
+      "parts": 1,
+      "door": [
+        180.66369,
+        -2933.95467
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11103",
+      "parts": 1,
+      "door": [
+        211.46023,
+        -2930.88004
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11104",
+      "parts": 1,
+      "door": [
+        258.38764,
+        -2926.09883
+      ],
+      "roadId": "region:217",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11106",
+      "parts": 1,
+      "door": [
+        320.98953,
+        -2933.93903
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11107",
+      "parts": 1,
+      "door": [
+        351.15706,
+        -2932.66217
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11110",
+      "parts": 1,
+      "door": [
+        515.34579,
+        -2944.64611
+      ],
+      "roadId": "region:1502",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11112",
+      "parts": 1,
+      "door": [
+        -1177.93168,
+        -2914.66102
+      ],
+      "roadId": "region:1337",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11116",
+      "parts": 1,
+      "door": [
+        -681.3253,
+        -2897.98997
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11117",
+      "parts": 1,
+      "door": [
+        -651.78488,
+        -2897.09341
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11118",
+      "parts": 1,
+      "door": [
+        -629.21675,
+        -2896.8502
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11119",
+      "parts": 1,
+      "door": [
+        -579.26838,
+        -2901.0228
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11124",
+      "parts": 1,
+      "door": [
+        -366.52724,
+        -2909.75431
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11125",
+      "parts": 1,
+      "door": [
+        -336.7372,
+        -2910.26665
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11126",
+      "parts": 1,
+      "door": [
+        -200.84972,
+        -2909.7483
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11127",
+      "parts": 1,
+      "door": [
+        -174.90267,
+        -2912.11254
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11128",
+      "parts": 1,
+      "door": [
+        -147.96167,
+        -2912.18192
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11130",
+      "parts": 1,
+      "door": [
+        122.06473,
+        -2903.80338
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11132",
+      "parts": 1,
+      "door": [
+        231.31349,
+        -2893.88949
+      ],
+      "roadId": "region:217",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11134",
+      "parts": 1,
+      "door": [
+        319.74241,
+        -2902.38108
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11135",
+      "parts": 1,
+      "door": [
+        348.06949,
+        -2901.17191
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11142",
+      "parts": 1,
+      "door": [
+        -591.76926,
+        -2867.2025
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11149",
+      "parts": 1,
+      "door": [
+        -368.1387,
+        -2876.25523
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11150",
+      "parts": 1,
+      "door": [
+        -336.72012,
+        -2881.98628
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11151",
+      "parts": 1,
+      "door": [
+        -264.14323,
+        -2866.51358
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11152",
+      "parts": 1,
+      "door": [
+        -236.37869,
+        -2864.99408
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11153",
+      "parts": 1,
+      "door": [
+        -205.52345,
+        -2863.99088
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11154",
+      "parts": 1,
+      "door": [
+        -176.94357,
+        -2877.96622
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11155",
+      "parts": 1,
+      "door": [
+        -144.04131,
+        -2884.62257
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11156",
+      "parts": 1,
+      "door": [
+        -89.86854,
+        -2882.41043
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11158",
+      "parts": 1,
+      "door": [
+        129.22372,
+        -2876.13944
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11162",
+      "parts": 1,
+      "door": [
+        318.84073,
+        -2868.08612
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11163",
+      "parts": 1,
+      "door": [
+        349.23854,
+        -2871.70254
+      ],
+      "roadId": "region:37",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11167",
+      "parts": 1,
+      "door": [
+        551.4809,
+        -2866.96056
+      ],
+      "roadId": "region:1525",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11176",
+      "parts": 1,
+      "door": [
+        -452.78264,
+        -2844.70257
+      ],
+      "roadId": "region:1455",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11177",
+      "parts": 1,
+      "door": [
+        -391.82619,
+        -2831.99325
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11178",
+      "parts": 1,
+      "door": [
+        -364.96481,
+        -2836.72377
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11179",
+      "parts": 1,
+      "door": [
+        -307.35438,
+        -2836.94462
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11180",
+      "parts": 1,
+      "door": [
+        -261.58017,
+        -2834.4346
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11181",
+      "parts": 1,
+      "door": [
+        -231.31315,
+        -2835.43434
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11182",
+      "parts": 1,
+      "door": [
+        -176.46158,
+        -2834.50229
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11184",
+      "parts": 1,
+      "door": [
+        -117.56414,
+        -2847.99532
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11185",
+      "parts": 1,
+      "door": [
+        -87.37393,
+        -2845.90602
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11189",
+      "parts": 1,
+      "door": [
+        128.27959,
+        -2839.13891
+      ],
+      "roadId": "region:1405",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11192",
+      "parts": 1,
+      "door": [
+        229.93598,
+        -2833.43406
+      ],
+      "roadId": "region:217",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11193",
+      "parts": 1,
+      "door": [
+        255.92044,
+        -2836.70569
+      ],
+      "roadId": "region:217",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11194",
+      "parts": 1,
+      "door": [
+        270.99451,
+        -2834.45781
+      ],
+      "roadId": "region:217",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11195",
+      "parts": 1,
+      "door": [
+        299.20319,
+        -2836.02229
+      ],
+      "roadId": "region:217",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11203",
+      "parts": 1,
+      "door": [
+        -1002.59719,
+        -2798.79764
+      ],
+      "roadId": "region:1548",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11204",
+      "parts": 1,
+      "door": [
+        -972.67239,
+        -2817.79375
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11205",
+      "parts": 1,
+      "door": [
+        -936.41665,
+        -2816.19539
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11206",
+      "parts": 1,
+      "door": [
+        -900.37176,
+        -2818.61132
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11211",
+      "parts": 1,
+      "door": [
+        -388.3588,
+        -2801.02416
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11212",
+      "parts": 1,
+      "door": [
+        -363.46771,
+        -2802.29904
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11213",
+      "parts": 1,
+      "door": [
+        -333.67407,
+        -2801.01804
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11214",
+      "parts": 1,
+      "door": [
+        -308.99232,
+        -2799.13694
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11219",
+      "parts": 1,
+      "door": [
+        -150.42457,
+        -2800.81388
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11222",
+      "parts": 1,
+      "door": [
+        -59.13121,
+        -2819.92392
+      ],
+      "roadId": "region:1331",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11233",
+      "parts": 1,
+      "door": [
+        -1001.70627,
+        -2775.23134
+      ],
+      "roadId": "region:1548",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11234",
+      "parts": 1,
+      "door": [
+        -934.74377,
+        -2787.5383
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11237",
+      "parts": 1,
+      "door": [
+        -769.12143,
+        -2783.79103
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11258",
+      "parts": 1,
+      "door": [
+        -950.3416,
+        -2742.83131
+      ],
+      "roadId": "region:1548",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11259",
+      "parts": 1,
+      "door": [
+        -917.77863,
+        -2736.07124
+      ],
+      "roadId": "region:1548",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11260",
+      "parts": 1,
+      "door": [
+        -887.07756,
+        -2752.74231
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11261",
+      "parts": 1,
+      "door": [
+        -844.01781,
+        -2753.89231
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11262",
+      "parts": 1,
+      "door": [
+        -786.02608,
+        -2757.17866
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11263",
+      "parts": 1,
+      "door": [
+        -758.93831,
+        -2752.99635
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11264",
+      "parts": 1,
+      "door": [
+        -727.35008,
+        -2755.62132
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11272",
+      "parts": 1,
+      "door": [
+        -249.39217,
+        -2743.75816
+      ],
+      "roadId": "region:1334",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11281",
+      "parts": 1,
+      "door": [
+        -947.48543,
+        -2717.19911
+      ],
+      "roadId": "region:1548",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11282",
+      "parts": 1,
+      "door": [
+        -922.60569,
+        -2712.60315
+      ],
+      "roadId": "region:1548",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11283",
+      "parts": 1,
+      "door": [
+        -871.15411,
+        -2726.60698
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11284",
+      "parts": 1,
+      "door": [
+        -846.35057,
+        -2723.84911
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11285",
+      "parts": 1,
+      "door": [
+        -816.96249,
+        -2721.43906
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11286",
+      "parts": 1,
+      "door": [
+        -790.08172,
+        -2726.10256
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11287",
+      "parts": 1,
+      "door": [
+        -753.04618,
+        -2719.26979
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11288",
+      "parts": 1,
+      "door": [
+        -726.67236,
+        -2721.96782
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11289",
+      "parts": 1,
+      "door": [
+        -696.90487,
+        -2719.46322
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11290",
+      "parts": 1,
+      "door": [
+        -668.08795,
+        -2718.32903
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11291",
+      "parts": 1,
+      "door": [
+        -646.61397,
+        -2719.61064
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11296",
+      "parts": 1,
+      "door": [
+        287.60994,
+        -2705.13539
+      ],
+      "roadId": "region:1448",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11297",
+      "parts": 1,
+      "door": [
+        317.51651,
+        -2719.24411
+      ],
+      "roadId": "region:217",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11300",
+      "parts": 1,
+      "door": [
+        503.70319,
+        -2722.43267
+      ],
+      "roadId": "region:1502",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11304",
+      "parts": 1,
+      "door": [
+        -1148.33734,
+        -2677.58021
+      ],
+      "roadId": "region:1333",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11306",
+      "parts": 1,
+      "door": [
+        -976.26082,
+        -2676.32551
+      ],
+      "roadId": "region:1548",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11307",
+      "parts": 1,
+      "door": [
+        -948.80961,
+        -2684.57425
+      ],
+      "roadId": "region:1548",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11308",
+      "parts": 1,
+      "door": [
+        -917.11892,
+        -2686.52289
+      ],
+      "roadId": "region:1548",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11309",
+      "parts": 1,
+      "door": [
+        -893.52854,
+        -2687.83514
+      ],
+      "roadId": "region:1548",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11310",
+      "parts": 1,
+      "door": [
+        -843.26078,
+        -2690.88591
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11311",
+      "parts": 1,
+      "door": [
+        -816.36311,
+        -2690.24098
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11312",
+      "parts": 1,
+      "door": [
+        -782.71711,
+        -2692.27017
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11313",
+      "parts": 1,
+      "door": [
+        -760.41026,
+        -2691.6084
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11314",
+      "parts": 1,
+      "door": [
+        -722.77214,
+        -2692.35675
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11315",
+      "parts": 1,
+      "door": [
+        -671.35901,
+        -2692.83944
+      ],
+      "roadId": "region:1335",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11323",
+      "parts": 1,
+      "door": [
+        532.38882,
+        -2675.24124
+      ],
+      "roadId": "region:217",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11325",
+      "parts": 1,
+      "door": [
+        -1003.99229,
+        -2647.74882
+      ],
+      "roadId": "region:1548",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11326",
+      "parts": 1,
+      "door": [
+        -973.67854,
+        -2641.09352
+      ],
+      "roadId": "region:1548",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11327",
+      "parts": 1,
+      "door": [
+        -948.34253,
+        -2640.10919
+      ],
+      "roadId": "region:1548",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11328",
+      "parts": 1,
+      "door": [
+        -923.33672,
+        -2654.10309
+      ],
+      "roadId": "region:1548",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11329",
+      "parts": 1,
+      "door": [
+        -886.46991,
+        -2644.94998
+      ],
+      "roadId": "region:290",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11330",
+      "parts": 1,
+      "door": [
+        -815.00206,
+        -2645.14806
+      ],
+      "roadId": "region:293",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11332",
+      "parts": 1,
+      "door": [
+        -753.33659,
+        -2645.2015
+      ],
+      "roadId": "region:926",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11333",
+      "parts": 1,
+      "door": [
+        -728.20288,
+        -2640.42744
+      ],
+      "roadId": "region:926",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11334",
+      "parts": 1,
+      "door": [
+        -697.41998,
+        -2644.60828
+      ],
+      "roadId": "region:926",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11339",
+      "parts": 1,
+      "door": [
+        -917.10614,
+        -2613.14212
+      ],
+      "roadId": "region:290",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11340",
+      "parts": 1,
+      "door": [
+        -883.5693,
+        -2607.51663
+      ],
+      "roadId": "region:293",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11341",
+      "parts": 1,
+      "door": [
+        -841.24674,
+        -2607.95588
+      ],
+      "roadId": "region:293",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11342",
+      "parts": 1,
+      "door": [
+        -827.22776,
+        -2606.755
+      ],
+      "roadId": "region:293",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11343",
+      "parts": 1,
+      "door": [
+        -796.3864,
+        -2608.81575
+      ],
+      "roadId": "region:293",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11344",
+      "parts": 1,
+      "door": [
+        -770.75702,
+        -2608.92339
+      ],
+      "roadId": "region:293",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11345",
+      "parts": 1,
+      "door": [
+        -723.54769,
+        -2610.50923
+      ],
+      "roadId": "region:926",
+      "linked": true
+    },
+    {
+      "id": "region-lot:11346",
+      "parts": 1,
+      "door": [
+        -694.49118,
+        -2612.94766
+      ],
+      "roadId": "region:926",
+      "linked": true
+    },
+    {
+      "id": "region-lot:1684",
+      "parts": 1,
+      "door": [
+        697.12417,
+        852.63496
+      ],
+      "roadId": "region:229",
+      "linked": true
+    },
+    {
+      "id": "region-lot:1830",
+      "parts": 1,
+      "door": [
+        200.93812,
+        -151.23302
+      ],
+      "roadId": "west:294840483",
+      "linked": true
+    },
+    {
+      "id": "region-lot:1831",
+      "parts": 1,
+      "door": [
+        206.21733,
+        -204.9034
+      ],
+      "roadId": "region:66",
+      "linked": true
+    },
+    {
+      "id": "region-lot:1834",
+      "parts": 1,
+      "door": [
+        235.96311,
+        -349.32896
+      ],
+      "roadId": "region:67",
+      "linked": true
+    },
+    {
+      "id": "region-lot:193",
+      "parts": 1,
+      "door": [
+        223.32926,
+        -434.91483
+      ],
+      "roadId": "region:733",
+      "linked": true
+    },
+    {
+      "id": "region-lot:2004",
+      "parts": 1,
+      "door": [
+        -875.70493,
+        -182.26608
+      ],
+      "roadId": "west:lc-r2-osm-road-lc-831fa50039f958f3-extension-5",
+      "linked": true
+    },
+    {
+      "id": "region-lot:2087",
+      "parts": 1,
+      "door": [
+        221.78633,
+        401.38252
+      ],
+      "roadId": "west:294973998",
+      "linked": true
+    },
+    {
+      "id": "region-lot:2723",
+      "parts": 1,
+      "door": [
+        227.77778,
+        216.38026
+      ],
+      "roadId": "region:179",
+      "linked": true
+    },
+    {
+      "id": "region-lot:2724",
+      "parts": 1,
+      "door": [
+        192.77708,
+        203.18931
+      ],
+      "roadId": "region:179",
+      "linked": true
+    },
+    {
+      "id": "region-lot:2980",
+      "parts": 1,
+      "door": [
+        -846.91724,
+        515.75145
+      ],
+      "roadId": "region:225",
+      "linked": true
+    },
+    {
+      "id": "region-lot:2981",
+      "parts": 1,
+      "door": [
+        -829.2144,
+        481.61853
+      ],
+      "roadId": "region:225",
+      "linked": true
+    },
+    {
+      "id": "region-lot:347",
+      "parts": 1,
+      "door": [
+        483.36179,
+        753.13708
+      ],
+      "roadId": "region:229",
+      "linked": true
+    },
+    {
+      "id": "region-lot:3684",
+      "parts": 1,
+      "door": [
+        -279.40581,
+        -559.62502
+      ],
+      "roadId": "region:315",
+      "linked": true
+    },
+    {
+      "id": "region-lot:3685",
+      "parts": 1,
+      "door": [
+        -269.64307,
+        -580.82695
+      ],
+      "roadId": "west:lc-r2-osm-road-lc-c9b0cb42a9c335a3-extension-13",
+      "linked": true
+    },
+    {
+      "id": "region-lot:3689",
+      "parts": 1,
+      "door": [
+        -365.79862,
+        -554.00609
+      ],
+      "roadId": "region:315",
+      "linked": true
+    },
+    {
+      "id": "region-lot:3693",
+      "parts": 1,
+      "door": [
+        -471.29937,
+        -578.9849
+      ],
+      "roadId": "west:lc-r2-osm-road-lc-c9b0cb42a9c335a3-extension-10",
+      "linked": true
+    },
+    {
+      "id": "region-lot:3694",
+      "parts": 1,
+      "door": [
+        -498.8734,
+        -574.07087
+      ],
+      "roadId": "west:lc-r2-osm-road-lc-c9b0cb42a9c335a3-extension-10",
+      "linked": true
+    },
+    {
+      "id": "region-lot:3833",
+      "parts": 1,
+      "door": [
+        -839.99022,
+        -219.7904
+      ],
+      "roadId": "region:360",
+      "linked": true
+    },
+    {
+      "id": "region-lot:3835",
+      "parts": 1,
+      "door": [
+        -881.66239,
+        -228.16444
+      ],
+      "roadId": "region:360",
+      "linked": true
+    },
+    {
+      "id": "region-lot:410",
+      "parts": 1,
+      "door": [
+        -298.5641,
+        565.94984
+      ],
+      "roadId": "region:60",
+      "linked": true
+    },
+    {
+      "id": "region-lot:417",
+      "parts": 1,
+      "door": [
+        -882.96361,
+        505.52413
+      ],
+      "roadId": "west:470674203",
+      "linked": true
+    },
+    {
+      "id": "region-lot:426",
+      "parts": 1,
+      "door": [
+        -891.34348,
+        -23.472
+      ],
+      "roadId": "region:516",
+      "linked": true
+    },
+    {
+      "id": "region-lot:429",
+      "parts": 1,
+      "door": [
+        -850.32719,
+        -35.04255
+      ],
+      "roadId": "region:516",
+      "linked": true
+    },
+    {
+      "id": "region-lot:4297",
+      "parts": 1,
+      "door": [
+        -847.02381,
+        -109.93522
+      ],
+      "roadId": "west:1194043339",
+      "linked": true
+    },
+    {
+      "id": "region-lot:4298",
+      "parts": 1,
+      "door": [
+        -893.55145,
+        -112.38006
+      ],
+      "roadId": "region:517",
+      "linked": true
+    },
+    {
+      "id": "region-lot:43",
+      "parts": 1,
+      "door": [
+        581.70994,
+        -2440.2159
+      ],
+      "roadId": "region:220",
+      "linked": true
+    },
+    {
+      "id": "region-lot:4351",
+      "parts": 1,
+      "door": [
+        6.78528,
+        500.43407
+      ],
+      "roadId": "region:1235",
+      "linked": true
+    },
+    {
+      "id": "region-lot:4393",
+      "parts": 1,
+      "door": [
+        -850.49889,
+        337.98807
+      ],
+      "roadId": "region:1076",
+      "linked": true
+    },
+    {
+      "id": "region-lot:4394",
+      "parts": 1,
+      "door": [
+        -312.90549,
+        490.98823
+      ],
+      "roadId": "region:551",
+      "linked": true
+    },
+    {
+      "id": "region-lot:4395",
+      "parts": 1,
+      "door": [
+        -331.17364,
+        501.82116
+      ],
+      "roadId": "region:551",
+      "linked": true
+    },
+    {
+      "id": "region-lot:482",
+      "parts": 1,
+      "door": [
+        765.16267,
+        -841.08705
+      ],
+      "roadId": "region:607",
+      "linked": true
+    },
+    {
+      "id": "region-lot:487",
+      "parts": 1,
+      "door": [
+        732.76453,
+        -915.70447
+      ],
+      "roadId": "region:607",
+      "linked": true
+    },
+    {
+      "id": "region-lot:5108",
+      "parts": 1,
+      "door": [
+        112.12469,
+        500.44354
+      ],
+      "roadId": "west:1554532924",
+      "linked": true
+    },
+    {
+      "id": "region-lot:5109",
+      "parts": 1,
+      "door": [
+        64.08657,
+        510.02994
+      ],
+      "roadId": "region:750",
+      "linked": true
+    },
+    {
+      "id": "region-lot:5180",
+      "parts": 1,
+      "door": [
+        -872.59612,
+        95.49072
+      ],
+      "roadId": "region:838",
+      "linked": true
+    },
+    {
+      "id": "region-lot:5626",
+      "parts": 1,
+      "door": [
+        -777.69938,
+        471.16404
+      ],
+      "roadId": "region:1232",
+      "linked": true
+    },
+    {
+      "id": "region-lot:5627",
+      "parts": 1,
+      "door": [
+        -755.04454,
+        494.81153
+      ],
+      "roadId": "west:1582797701",
+      "linked": true
+    },
+    {
+      "id": "region-lot:612",
+      "parts": 1,
+      "door": [
+        391.01996,
+        -3256.92651
+      ],
+      "roadId": "region:1547",
+      "linked": true
+    },
+    {
+      "id": "region-lot:6355",
+      "parts": 1,
+      "door": [
+        -716.48051,
+        -3387.2076
+      ],
+      "roadId": "region:1391",
+      "linked": true
+    },
+    {
+      "id": "region-lot:6356",
+      "parts": 1,
+      "door": [
+        -667.86367,
+        -3401.98003
+      ],
+      "roadId": "region:1391",
+      "linked": true
+    },
+    {
+      "id": "region-lot:667",
+      "parts": 1,
+      "door": [
+        5413.59255,
+        -862.56882
+      ],
+      "roadId": "region:1815",
+      "linked": true
+    },
+    {
+      "id": "region-lot:687",
+      "parts": 1,
+      "door": [
+        6968.41807,
+        -991.10819
+      ],
+      "roadId": "region:1910",
+      "linked": true
+    },
+    {
+      "id": "region-lot:761",
+      "parts": 1,
+      "door": [
+        -728.79708,
+        -588.46666
+      ],
+      "roadId": "region:0",
+      "linked": true
+    },
+    {
+      "id": "region-lot:8315",
+      "parts": 1,
+      "door": [
+        8816.33506,
+        -4033.23552
+      ],
+      "roadId": "region:1630",
+      "linked": true
+    },
+    {
+      "id": "region-lot:86",
+      "parts": 1,
+      "door": [
+        328.18913,
+        -355.70984
+      ],
+      "roadId": "west:lc-r2-osm-road-lc-8fbcf4792ca5fadb-extension-9",
+      "linked": true
+    }
+  ],
+  "errors": []
+}

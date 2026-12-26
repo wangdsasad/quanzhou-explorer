@@ -1,0 +1,578 @@
+[
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 1,
+    "fps": 12,
+    "frames": 5491,
+    "maxDelta": 1.1666666666728847,
+    "seconds": 457.5833333333333
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 5,
+    "fps": 12,
+    "frames": 1157,
+    "maxDelta": 5.833333333339688,
+    "seconds": 96.41666666666667
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 20,
+    "fps": 12,
+    "frames": 345,
+    "maxDelta": 23.33333333333788,
+    "seconds": 28.75
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 60,
+    "fps": 12,
+    "frames": 182,
+    "maxDelta": 58.515049938769636,
+    "seconds": 15.166666666666666
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 1,
+    "fps": 30,
+    "frames": 13725,
+    "maxDelta": 0.4666666666731433,
+    "seconds": 457.5
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 5,
+    "fps": 30,
+    "frames": 2891,
+    "maxDelta": 2.3333333333390547,
+    "seconds": 96.36666666666666
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 20,
+    "fps": 30,
+    "frames": 860,
+    "maxDelta": 9.333333333338013,
+    "seconds": 28.666666666666668
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 60,
+    "fps": 30,
+    "frames": 453,
+    "maxDelta": 23.406019975506513,
+    "seconds": 15.1
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 1,
+    "fps": 60,
+    "frames": 27448,
+    "maxDelta": 0.23333333334036904,
+    "seconds": 457.46666666666664
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 5,
+    "fps": 60,
+    "frames": 5781,
+    "maxDelta": 1.1666666666735854,
+    "seconds": 96.35
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 20,
+    "fps": 60,
+    "frames": 1718,
+    "maxDelta": 4.666666666672034,
+    "seconds": 28.633333333333333
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 60,
+    "fps": 60,
+    "frames": 904,
+    "maxDelta": 11.703009987756607,
+    "seconds": 15.066666666666666
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 1,
+    "fps": 120,
+    "frames": 54894,
+    "maxDelta": 0.11666666667389214,
+    "seconds": 457.45
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 5,
+    "fps": 120,
+    "frames": 11560,
+    "maxDelta": 0.5833333333406641,
+    "seconds": 96.33333333333333
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 20,
+    "fps": 120,
+    "frames": 3434,
+    "maxDelta": 2.3333333333394677,
+    "seconds": 28.616666666666667
+  },
+  {
+    "id": "shijing",
+    "reverse": false,
+    "rate": 60,
+    "fps": 120,
+    "frames": 1806,
+    "maxDelta": 5.851504993882007,
+    "seconds": 15.05
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 1,
+    "fps": 12,
+    "frames": 5491,
+    "maxDelta": 1.1666666666728847,
+    "seconds": 457.5833333333333
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 5,
+    "fps": 12,
+    "frames": 1157,
+    "maxDelta": 5.8333333333378175,
+    "seconds": 96.41666666666667
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 20,
+    "fps": 12,
+    "frames": 345,
+    "maxDelta": 23.33333333333788,
+    "seconds": 28.75
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 60,
+    "fps": 12,
+    "frames": 182,
+    "maxDelta": 58.515049938767575,
+    "seconds": 15.166666666666666
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 1,
+    "fps": 30,
+    "frames": 13725,
+    "maxDelta": 0.4666666666731433,
+    "seconds": 457.5
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 5,
+    "fps": 30,
+    "frames": 2891,
+    "maxDelta": 2.3333333333389783,
+    "seconds": 96.36666666666666
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 20,
+    "fps": 30,
+    "frames": 860,
+    "maxDelta": 9.333333333338013,
+    "seconds": 28.666666666666668
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 60,
+    "fps": 30,
+    "frames": 453,
+    "maxDelta": 23.40601997550703,
+    "seconds": 15.1
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 1,
+    "fps": 60,
+    "frames": 27448,
+    "maxDelta": 0.23333333334036904,
+    "seconds": 457.46666666666664
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 5,
+    "fps": 60,
+    "frames": 5781,
+    "maxDelta": 1.1666666666714607,
+    "seconds": 96.35
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 20,
+    "fps": 60,
+    "frames": 1718,
+    "maxDelta": 4.666666666672035,
+    "seconds": 28.633333333333333
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 60,
+    "fps": 60,
+    "frames": 904,
+    "maxDelta": 11.703009987753514,
+    "seconds": 15.066666666666666
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 1,
+    "fps": 120,
+    "frames": 54894,
+    "maxDelta": 0.11666666667389214,
+    "seconds": 457.45
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 5,
+    "fps": 120,
+    "frames": 11560,
+    "maxDelta": 0.5833333333406641,
+    "seconds": 96.33333333333333
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 20,
+    "fps": 120,
+    "frames": 3434,
+    "maxDelta": 2.333333333338232,
+    "seconds": 28.616666666666667
+  },
+  {
+    "id": "shijing",
+    "reverse": true,
+    "rate": 60,
+    "fps": 120,
+    "frames": 1806,
+    "maxDelta": 5.851504993878882,
+    "seconds": 15.05
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 1,
+    "fps": 12,
+    "frames": 2507,
+    "maxDelta": 1.166666666672112,
+    "seconds": 208.91666666666666
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 5,
+    "fps": 12,
+    "frames": 561,
+    "maxDelta": 5.8333333333396595,
+    "seconds": 46.75
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 20,
+    "fps": 12,
+    "frames": 196,
+    "maxDelta": 23.333333333336334,
+    "seconds": 16.333333333333332
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 60,
+    "fps": 12,
+    "frames": 182,
+    "maxDelta": 26.278182528405537,
+    "seconds": 15.166666666666666
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 1,
+    "fps": 30,
+    "frames": 6265,
+    "maxDelta": 0.466666666672686,
+    "seconds": 208.83333333333334
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 5,
+    "fps": 30,
+    "frames": 1399,
+    "maxDelta": 2.333333333338498,
+    "seconds": 46.63333333333333
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 20,
+    "fps": 30,
+    "frames": 487,
+    "maxDelta": 9.333333333336057,
+    "seconds": 16.233333333333334
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 60,
+    "fps": 30,
+    "frames": 453,
+    "maxDelta": 10.51127301136258,
+    "seconds": 15.1
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 1,
+    "fps": 60,
+    "frames": 12527,
+    "maxDelta": 0.23333333334040324,
+    "seconds": 208.78333333333333
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 5,
+    "fps": 60,
+    "frames": 2797,
+    "maxDelta": 1.166666666671678,
+    "seconds": 46.61666666666667
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 20,
+    "fps": 60,
+    "frames": 972,
+    "maxDelta": 4.666666666669574,
+    "seconds": 16.2
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 60,
+    "fps": 60,
+    "frames": 904,
+    "maxDelta": 5.255636505683095,
+    "seconds": 15.066666666666666
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 1,
+    "fps": 120,
+    "frames": 25052,
+    "maxDelta": 0.11666666667291845,
+    "seconds": 208.76666666666668
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 5,
+    "fps": 120,
+    "frames": 5591,
+    "maxDelta": 0.5833333333384055,
+    "seconds": 46.59166666666667
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 20,
+    "fps": 120,
+    "frames": 1942,
+    "maxDelta": 2.3333333333376864,
+    "seconds": 16.183333333333334
+  },
+  {
+    "id": "nanpu",
+    "reverse": false,
+    "rate": 60,
+    "fps": 120,
+    "frames": 1806,
+    "maxDelta": 2.627818252842437,
+    "seconds": 15.05
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 1,
+    "fps": 12,
+    "frames": 2507,
+    "maxDelta": 1.166666666672112,
+    "seconds": 208.91666666666666
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 5,
+    "fps": 12,
+    "frames": 561,
+    "maxDelta": 5.8333333333396595,
+    "seconds": 46.75
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 20,
+    "fps": 12,
+    "frames": 196,
+    "maxDelta": 23.333333333337816,
+    "seconds": 16.333333333333332
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 60,
+    "fps": 12,
+    "frames": 182,
+    "maxDelta": 26.27818252840222,
+    "seconds": 15.166666666666666
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 1,
+    "fps": 30,
+    "frames": 6265,
+    "maxDelta": 0.466666666672686,
+    "seconds": 208.83333333333334
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 5,
+    "fps": 30,
+    "frames": 1399,
+    "maxDelta": 2.3333333333400437,
+    "seconds": 46.63333333333333
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 20,
+    "fps": 30,
+    "frames": 487,
+    "maxDelta": 9.333333333335421,
+    "seconds": 16.233333333333334
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 60,
+    "fps": 30,
+    "frames": 453,
+    "maxDelta": 10.511273011366605,
+    "seconds": 15.1
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 1,
+    "fps": 60,
+    "frames": 12527,
+    "maxDelta": 0.23333333334040324,
+    "seconds": 208.78333333333333
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 5,
+    "fps": 60,
+    "frames": 2797,
+    "maxDelta": 1.166666666672112,
+    "seconds": 46.61666666666667
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 20,
+    "fps": 60,
+    "frames": 972,
+    "maxDelta": 4.666666666667711,
+    "seconds": 16.2
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 60,
+    "fps": 60,
+    "frames": 904,
+    "maxDelta": 5.255636505683486,
+    "seconds": 15.066666666666666
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 1,
+    "fps": 120,
+    "frames": 25052,
+    "maxDelta": 0.11666666667291845,
+    "seconds": 208.76666666666668
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 5,
+    "fps": 120,
+    "frames": 5591,
+    "maxDelta": 0.5833333333396755,
+    "seconds": 46.59166666666667
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 20,
+    "fps": 120,
+    "frames": 1942,
+    "maxDelta": 2.3333333333376585,
+    "seconds": 16.183333333333334
+  },
+  {
+    "id": "nanpu",
+    "reverse": true,
+    "rate": 60,
+    "fps": 120,
+    "frames": 1806,
+    "maxDelta": 2.6278182528451786,
+    "seconds": 15.05
+  }
+]

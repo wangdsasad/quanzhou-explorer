@@ -1,0 +1,78 @@
+{
+ "baselineCount": 149,
+ "branches": 55,
+ "linksAtGrade": 47,
+ "overpasses": 8,
+ "physicalSamples": 181190,
+ "linkMetres": 36213.097,
+ "heightSamples": 724694,
+ "maxStepMeters": 0.03411291078457657,
+ "ownRouteSamples": 18286770,
+ "ownRouteCount": 149,
+ "mergedReport": "../14/all",
+ "mergedConfirmed": 149,
+ "mergedSamples": 23721986,
+ "unresolved": [],
+ "deckMapChecks": 8,
+ "groupCounts": {
+  "官桥镇": 2,
+  "水头镇": 26,
+  "诗山镇": 3,
+  "东岭镇": 5,
+  "东桥镇": 1,
+  "净峰镇": 5,
+  "山霞镇": 3,
+  "螺阳镇": 19,
+  "辋川镇": 5,
+  "深沪镇": 2,
+  "金井镇": 1,
+  "陈埭镇": 1,
+  "张坂镇": 3,
+  "洛阳镇": 13,
+  "南埔镇": 10,
+  "涂岭镇": 20,
+  "界山镇": 1,
+  "永宁镇": 1,
+  "祥芝镇": 2,
+  "蚶江镇": 3,
+  "锦尚镇": 3,
+  "鸿山镇": 6,
+  "青阳街道": 2,
+  "西滨镇": 1,
+  "英林镇": 2,
+  "东石镇": 7,
+  "磁灶镇": 2
+ },
+ "heightDataSha256": "bdfbdc8717d7c7ecd24211482f1a7c6e2523674bdb8821ce7ecfaf72f0c15f21",
+ "rampRegression": {
+  "579": {
+   "staged": false,
+   "oldId": "Luoyang ground segment",
+   "bridge": "network:rw11-579",
+   "problem": [
+    14381.463979591837,
+    -4398.905142029785
+   ],
+   "maxBefore": 1.3739149120407204,
+   "maxAfter": 0,
+   "upperMaxStep": 0.16349452059822855
+  },
+  "666": {
+   "staged": false,
+   "oldId": "q5-c-db571c290dd916d2",
+   "entry": [
+    21415.4677,
+    -12412.2468
+   ],
+   "bridge": "network:rw11-666",
+   "problem": [
+    21382.708605,
+    -12394.485814
+   ],
+   "maxBefore": 0.8121183339640208,
+   "maxAfter": 0,
+   "upperMaxStep": 0.1462391197626971
+  }
+ },
+ "routeReportScope": "Pre-ramp-change 149 targets. Use team 14/17 final reports for full-scene confirmation."
+}
