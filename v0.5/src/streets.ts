@@ -1,3 +1,4 @@
+import {relief} from './terrain/height'
 import {footageCorrections,footageInfo,footageFieldState,footageStreets,footageBuildings,footageFrames,footageVideos,footageForBuilding,footageForStreet,footageFrame,footageProblems} from '../expansion/footage'
 import type {Pair} from './geometry'
 import {inferredCrossings,surveyedWaterCuts} from '../expansion/world/crossings'
@@ -202,6 +203,15 @@ function alignment<T>(name:string,empty:T):T{
 }
 const extraLinkFiles=import.meta.glob<string>('./sceneLinks5.json',{eager:true,query:'?raw',import:'default'})
 const oldLinks=alignment<BuildingLink[]>('buildingLinks',[])
+const campus=relief?.campus
+if(campus){
+ const gate=oldLinks.find(q=>q.id===campus.id)
+ if(gate&&sameLine(gate.path,campus.path.slice(1))){
+  gate.path=campus.path
+  gate.inferred=true
+  gate.source='据 OSM '+campus.source+' 建筑外轮廓，将原道路接点经庭院连到墙前。入口为游戏推定。'
+ }
+}
 export const buildingLinks=oldLinks.concat(readArrays<BuildingLink>(extraLinkFiles,'sceneLinks5'))
 const courtyardLinks=buildingLinks.slice(oldLinks.length).filter(row=>row.id==='base-lot:1542'||row.id==='base-lot:1543')
 const byBuilding=new Map<string,BuildingLink>()
@@ -212,7 +222,14 @@ for(const link of buildingLinks){
 export function buildingLink(id:string){return byBuilding.get(id)}
 let geometry:SceneGeometry|undefined
 export function sceneGeometry(){
- return geometry??=alignment<SceneGeometry>('sceneGeometry',{buildings:[],roads:[]})
+ if(!geometry){
+  geometry=alignment<SceneGeometry>('sceneGeometry',{buildings:[],roads:[]})
+  if(campus){
+   const building=geometry.buildings.find(b=>b.id===campus.id)
+   if(building&&sameLine(building.ring,campus.former))building.ring=campus.ring
+  }
+ }
+ return geometry
 }
 // Single-item QA lookups are frequent during a full town audit. Do not
 // rescan all footprints or road fragments for every clicked building.

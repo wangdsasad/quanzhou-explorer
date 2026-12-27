@@ -1,6 +1,6 @@
 #terrainMeter{display:inline-flex;align-items:center;gap:6px;color:#ffe2a7;white-space:nowrap;cursor:pointer;pointer-events:auto;padding:0 12px;height:40px;font-variant-numeric:tabular-nums}
 #terrainMeter svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
-#terrainPanel{max-height:90dvh;width:min(550px,94vw);padding:24px;border:1px solid #d3c19773;border-radius:18px;box-sizing:border-box;color:#fff5e5;background:linear-gradient(145deg,#203e37,#10282b 66%);font:15px/1.55 "Microsoft YaHei",sans-serif;box-shadow:0 24px 85px #061a1b66}
+#terrainPanel{max-height:90dvh;width:min(570px,94vw);padding:24px;border:1px solid #d3c19773;border-radius:18px;box-sizing:border-box;color:#fff5e5;background:linear-gradient(145deg,#203e37,#10282b 66%);font:15px/1.55 "Microsoft YaHei",sans-serif;box-shadow:0 24px 85px #061a1b66}
 #terrainPanel::backdrop{background:#0a21254d;backdrop-filter:blur(4px)}
 #terrainPanel [hidden]{display:none!important}
 #terrainPanel h2{font-size:26px;letter-spacing:.035em;margin:3px 0}
@@ -14,7 +14,7 @@
 #terrainPanel .ridgeProfile{background:#091e2099;border-radius:10px;padding:12px 16px;font-size:13px;color:#cde2d9}
 #terrainPanel .ridgeProfile svg{width:100%;height:auto;display:block;margin:7px auto;border-bottom:1px solid #a4c7ad44;stroke:none;stroke-width:0}
 #terrainPanel .ridgeProfile svg path{fill:#d3ad6222}
-#ridgeStops{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:14px 0}
+#ridgeStops{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0}
 #ridgeStops button{font-size:13px;padding:8px 0}
 #terrainPanel small,#terrainPanel details{font-size:12px;color:#b2c7c3}
 #ridgeStops small{display:block;font-variant-numeric:tabular-nums}
@@ -24,4 +24,40 @@
 #terrainPanel details{margin-top:8px;cursor:pointer}
 #terrainPanel a{font-size:13px}
 #ridgeHere{display:flex;gap:8px;margin-top:10px}
-@media(max-width:760px){#terrainPanel{padding:16px}#ridgeStops{grid-template-columns:repeat(3,1fr)}#terrainMeter{padding:0 7px;height:32px}#terrainMeter kbd{display:none}#terrainPanel h2{font-size:22px}}
+@media(max-width:760px){#terrainPanel{padding:16px}#ridgeStops{grid-template-columns:repeat(4,1fr)}#terrainMeter{padding:0 7px;height:32px}#terrainMeter kbd{display:none}#terrainPanel h2{font-size:22px}}
+#ridgePick{margin-top:8px;font-size:13px;color:#f2d7a0}
+#ridgeRoutes{display:flex;gap:6px;margin:8px 0}
+#ridgeRoutes button{flex:1;padding:6px;font-size:14px}
+#ridgeStops button{font-variant-numeric:tabular-nums}
+#ridgeStops:has(>:nth-child(11):last-child)>:last-child{grid-column:span 2}
+#ridgeStops:has(>:nth-child(13):last-child)>:last-child{grid-column:1/-1}
+#ridgeStops>:last-child small{display:inline;margin-left:6px}
+#terrainPanel .ridgeActions{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;font-size:14px}
+#terrainPanel .ridgeProfile svg{max-height:86px}
+@media(max-width:460px){
+ #terrainPanel .ridgeActions{font-size:13px}
+ #ridgeStops:has(>:nth-child(11):last-child){grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:355px){#terrainPanel .ridgeActions{grid-template-columns:repeat(2,1fr)}}
+#terrainPanel .ridgeProfile .ridgeRow:nth-of-type(2) span:first-child{flex:1}
+#terrainPanel .ridgeProfile .ridgeRow:nth-of-type(2){gap:12px}
+#terrainPanel .ridgeRow span{white-space:nowrap}
+@media(max-width:460px){
+ #terrainPanel{padding:14px;font-size:14px}
+ #ridgeStops{gap:4px;margin:10px 0}
+ #ridgeStops button{font-size:12px;padding:6px 0}
+ #terrainPanel .ridgeProfile{padding:10px}
+ #terrainPanel .ridgeActions button{padding:9px 3px}
+ #terrainPanel .ridgeHint{margin:10px 0}
+ #ridgePick{font-size:12px}
+}
+@media(max-height:780px){
+ #terrainPanel{padding:14px 18px;max-height:96dvh}
+ #terrainPanel h2{font-size:22px}
+ #terrainPanel p,#terrainPanel .ridgeHint{margin:4px 0 8px}
+ #terrainPanel .ridgeProfile{padding:8px 12px}
+ #terrainPanel .ridgeProfile svg{margin:2px auto}
+ #ridgeStops{margin:8px 0}
+ #ridgeStops button{padding:5px 0}
+ #ridgeHere{margin:6px 0}
+}

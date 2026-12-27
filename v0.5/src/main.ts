@@ -1,8 +1,11 @@
-import {mountainRoute,names as ridgeNames} from './terrain/route'
+import {mountainRoute} from './terrain/route'
 import {woodland} from './terrain/forest'
 import {trailPanel} from './terrain/panel'
-import {relief,terrainY,lift,grade} from './terrain/height'
+import {relief,terrainY,lift as liftLevel,grade} from './terrain/height'
 import {mountains} from './terrain/land'
+import {mountainStone} from './terrain/stone'
+import {tunnelLining} from './terrain/tunnels'
+import {plotStats} from './terrain/foundation'
 import {alignWorld} from './terrain/drape'
 import './style.css'
 import {addFootagePanel} from './footagePanel'
@@ -166,7 +169,7 @@ async function start(){
  renderer.getContext().flush()
  markBoot('city')
  let townMap:ReturnType<typeof drawMaps>|undefined
- const region=regionWorld(scene,walls,baseArea,arcadeLots(data)),air=views(cam,world,baseArea)
+ const region=regionWorld(scene,walls,{...baseArea,terrainCampus:relief?.campus},arcadeLots(data)),air=views(cam,world,baseArea)
  markBoot('county')
  const god=createGodFlight(cam,world,region.bounds,{exit:()=>exitFlight(),land:landFlight,map:openExplorer,shoot})
  const flightFocus=new T.Vector3()
@@ -180,15 +183,20 @@ async function start(){
  const sceneLinkRoots=new WeakSet<T.Object3D>()
  {
   const existing=new Set(scene.children)
-  installSceneLinks(scene)
+  installSceneLinks(scene,relief?.campus)
   for(const root of scene.children)if(!existing.has(root)){
    sceneLinkRoots.add(root)
    if(!root.name)root.name='sceneLinks'
    root.traverse(obj=>{if(obj instanceof T.Mesh&&!obj.name)obj.name='sceneLinks · 楼前接路'})
   }
  }
+ const stone=mountainStone(scene,(x,z)=>{
+  const near=closestStreet(x,z)
+  return !near||near.distance>Math.max(2.25,near.street.width*.5+.8)
+ })
+ const lift=(x:number,z:number,level:number|null)=>stone.surface(x,z,liftLevel(x,z,level))
  const groundAt=(x:number,z:number)=>lift(x,z,region.floor(x,z))
- const drawLand=mountains(scene)
+ const drawLand=mountains(scene),tunnels=tunnelLining(scene)
  const groundEye=new T.Vector3(),orbitEye=new T.Vector3(),orbitAim=new T.Vector3()
  const orbitRotation=new T.Quaternion()
  const trip=new Cycling(area.sites[0],walls,region.floor)
@@ -912,7 +920,7 @@ async function start(){
     samples++
     if(!passable(a,b))return result('地面或墙体受阻',[a,b])
     previousLevel=layerFloor(a,b,previousLevel)??region.floor(a,b)!
-    const h=previousLevel+terrainY(a,b)
+    const h=stone.surface(a,b,previousLevel+terrainY(a,b))!
     if(previous!==undefined&&abs(previous-h)>.54)return result('地面高差超出步行范围',[a,b])
     previous=h
    }
@@ -1689,14 +1697,20 @@ async function start(){
   // No parked bike in the narrow turning apron. E still summons it.
   bike.visible=false;follow.streetLift=.094
   ridge.start(s,sign)
-  notify((ridgeNames[ridge.stops.indexOf(s)]??'清源山')+'　正在带路 · WASD 接管')
+  notify(s>=ridge.stops.at(-2)!?'峰顶模拟段 · 实地路线未核实　WASD 接管':(ridge.names[ridge.stops.indexOf(s)]??'清源山')+'　正在带路 · WASD 接管')
  }
  function lakeLook(){
   cleanup();clearNavigation();air.close();startFlight()
   god.inspect([-791,14,-1486],[-449,15,-1732],'西湖望山')
  }
+ function summitLook(){
+  if(!relief||sailing)return
+  cleanup();clearNavigation();air.close();startFlight()
+  const [x,z]=relief.branch.peak
+  god.inspect([x-110,108,z-148],[x,3,z],'清源山主峰 · 空中俯瞰')
+ }
  const hill=trailPanel(ridge,{
-  hold:pauseInput,lake:lakeLook,go:walkRidge,
+  hold:pauseInput,lake:lakeLook,peak:summitLook,go:walkRidge,
   resume:d=>{
    if(ride||transfer||motion.jumping){notify('请先下车站稳');return}
    const here=ridge.nearest(pos.x,pos.z)
@@ -2293,6 +2307,8 @@ async function start(){
   stations.update(eye.x,eye.z,hour,time)
   const rainLevel=weather.update(wet,dt)
   drawLand(eye,rainLevel)
+  stone.update(eye.x,eye.z)
+  tunnels.update(eye.x,eye.z)
   drawWoods(eye,world.height/(2*Math.tan(cam.fov*PI/360)))
   daylight(hour,time,rainLevel,wide,god.active?flightFocus.set(eye.x,terrainY(eye.x,eye.z),eye.z):air.active?(relief?orbitAim:air.target):undefined)
   weather.uniforms.skyShade.value.copy(scene.fog!.color)
@@ -2305,6 +2321,7 @@ async function start(){
    air.readout(region.levels[air.current])
   }
  }
+  const terrainTest=new URLSearchParams(location.search).has('terrainTest')
   Object.assign(window,{quanzhou:Object.defineProperties({
   get props(){return props.state},
   get car(){return vehicles.state},
@@ -2353,12 +2370,19 @@ async function start(){
   probeSurface,inspectPath,inspectGround,
   floorAt:groundAt,
   terrain:{enabled:!!relief,cells:relief?.cells??0,fingerprint:relief?.fingerprint,at:terrainY,
-   get path(){return structuredClone(relief?.path)},get breaks(){return relief?.breaks.slice()},
-   get direction(){return ridge.direction},seams:relief?.inspectSeams,
+   ...(terrainTest?{waterAt:relief?.waterSample,waterCells:relief?.waterCount,wetCampus:relief?.campus?.source}:{}),
+   get path(){return structuredClone(ridge.path)},get breaks(){return ridge.stops.slice()},get route(){return ridge.index},
+   get direction(){return ridge.direction},seams:relief?.inspectSeams,stepCount:stone.count,
    get startup(){return {...bootTimes}},
-   ...(new URLSearchParams(location.search).has('terrainTest')?{walkRidge,advance:(frames:number)=>{
+   // A spread evaluates a getter once. Read each live checkpoint on demand.
+   ...(terrainTest?{walkRidge,selectRoute:ridge.select,peak:relief?.branch.peak.slice(),linings:()=>tunnels.visible,flights:structuredClone(stone.flights),
+    plotStats,viewSite:(x:number,z:number,height=120,shift=90)=>{
+     if(!relief||sailing||![x,z,height,shift].every(Number.isFinite))return false
+     if(!god.active){cleanup();clearNavigation();air.close();startFlight()}
+     return god.inspect([x+shift,height,z+shift],[x,1,z],'地形核对')
+    },advance:(frames:number)=>{
     let peak=0,drift=0
-    for(let i=0;i<Math.min(frames,150000)&&ridge.direction;i++){
+    for(let i=0;i<Math.min(frames,360000)&&ridge.direction;i++){
      const previous=floor
      update(1/120)
      peak=max(peak,abs(previous-floor))
@@ -2391,7 +2415,13 @@ async function start(){
   if(location.hash==='#fireworks'){hour=20;tracking=false}
   else if(['#market','#bag','#garage'].includes(location.hash))tracking=true
   else if(relief&&location.hash==='#qingyuan')walkRidge(ridge.stops[3],1)
+  else if(relief&&location.hash==='#ridge')walkRidge(ridge.stops[4],1)
   else if(relief&&location.hash==='#downhill')walkRidge(ridge.end,-1)
+  else if(relief&&location.hash==='#summit')walkRidge(ridge.stops[7],1)
+  else if(relief&&location.hash==='#laojun'){ridge.select(1);walkRidge(0,1)}
+  else if(relief&&location.hash==='#statue'){ridge.select(1);walkRidge(ridge.end,-1)}
+  else if(relief&&location.hash==='#crest')walkRidge(ridge.stops.at(-2)!,1)
+  else if(relief&&location.hash==='#peak')summitLook()
   else if(relief&&location.hash==='#xihu')lakeLook()
   else if(location.hash==='#bus'){
    const clockStop=transit.points.find(p=>p.name==='钟楼')

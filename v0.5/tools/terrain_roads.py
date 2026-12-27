@@ -27,11 +27,17 @@ def split_segments(edges):
 def fit_roads(land, x0, z0, fixed, inputs):
     # These are scene targets, not surveyed grades or access restrictions.
     grades = dict(primary=.13, secondary=.14, tertiary=.17, residential=.22,
-                  unclassified=.23, living_street=.23, service=.24, track=.26)
+                  unclassified=.23, living_street=.23, service=.24, track=.26,
+                  # Allow real walking gradients, suppress isolated DEM spikes.
+                  footway=.405, path=.44, steps=.53)
     segments = []
     for path in inputs:
         for road in json.loads(path.read_text(encoding='utf-8-sig')):
             grade = grades.get((road.get('highway') or '').removesuffix('_link'))
+            if road.get('wayId') in (519038381,519038383,1065150667,519038922):
+                grade = .23 if road['wayId']==519038922 else .28
+            if road.get('wayId') in (519038387,519038371):
+                grade = .475
             if not grade or road.get('bridge') or road.get('tunnel'):
                 continue
             line = road['points']

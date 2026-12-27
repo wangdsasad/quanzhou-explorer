@@ -8,10 +8,26 @@ type Clearing={x:number,z:number,radius:number}
 export function woodland(scene:T.Scene,clearings:Clearing[]=[]){
  const field=relief
  if(!field)return ()=>{}
+ const memory=typeof navigator==='undefined'?undefined:(navigator as Navigator&{deviceMemory?:number}).deviceMemory
+ const compact=!!memory&&memory<=4||typeof matchMedia==='function'&&matchMedia('(pointer: coarse) and (max-width: 900px)').matches
  const live=new Map<number,T.Group>(),groves=new Map<number,number[]>()
  const side=200,id=(x:number,z:number)=>x+z*4096
  const reserved=new Map<number,Clearing[]>()
- for(const area of clearings){
+ // Reserve a continuous overhang margin at the upper switchbacks.
+ const trail:Clearing[]=[]
+ const [px,pz]=field.branch.peak
+ // Reserve the crest and one sightline south over the city at both LODs.
+ trail.push({x:px,z:pz,radius:12})
+ for(let j=1;j<=10;j++)trail.push({x:px+j*2.45,z:pz+j*6.5,radius:8+j*1.24})
+ const [cx,cz]=field.branch.path[0]
+ trail.push({x:cx,z:cz-8,radius:23},{x:cx+20,z:cz-19,radius:16})
+ for(const route of [field,field.branch])for(let i=1;i<route.path.length;i++){
+  const [x,z,s]=route.path[i-1],[u,v,e]=route.path[i]
+  if(route===field?e<field.breaks[3]:s>=route.breaks[4])continue
+  const n=Math.ceil((e-s)/4)
+  for(let j=0;j<n;j++)trail.push({x:x+(u-x)*j/n,z:z+(v-z)*j/n,radius:5.1})
+ }
+ for(const area of [...clearings,...trail]){
   const {x,z,radius:r}=area
   for(let i=Math.floor((x-r)/side);i<=Math.floor((x+r)/side);i++)
    for(let j=Math.floor((z-r)/side);j<=Math.floor((z+r)/side);j++){
@@ -53,6 +69,8 @@ export function woodland(scene:T.Scene,clearings:Clearing[]=[]){
     float border=dot(p,p);
     if(border>.91+.08*sin(11.*p.x)*cos(13.*p.y))discard;
     vec3 c=rgb*(.95-.33*p.y-.15*p.x-.35*border)*(.06+1.25*haze);
+    float fade=smoothstep(690.,1490.,dist);
+    c=mix(c,vec3(.073,.19,.112)*(.24+1.1*haze),fade);
     gl_FragColor=vec4(mix(c,haze,1.-exp(-dist*.00022)),1.);
     #include <colorspace_fragment>
    }`
@@ -118,8 +136,8 @@ export function woodland(scene:T.Scene,clearings:Clearing[]=[]){
   for(let i=Math.floor(u/2)-8;i<=Math.floor(u/2)+8;i++)
    for(let j=Math.floor(v/2)-8;j<=Math.floor(v/2)+8;j++){
     const d=Math.hypot(i*2+1-u,j*2+1-v)*100
-    if(d>1700)continue
-    const near=d<330,key=2*id(i,j)+Number(near)
+    if(d>(compact?1200:1700))continue
+    const near=d<(compact?235:330),key=2*id(i,j)+Number(near)
     next.add(key)
     if(live.has(key))continue
     const tile=create(i,j,near)

@@ -1,0 +1,432 @@
+{
+  "地图基线": "c5c3acd26cd8151434272744a3d019322f9067a3",
+  "离线字节": 90932220,
+  "包体": {
+    "地形版本": 3,
+    "共用地形": true,
+    "地形文件": "faacd415ddd5d55ab5851ee13a998d0748d41b81a872f4091eacbd519cfe7375",
+    "离线": "c3c612a468c8e680869c78390bf478f8ca0efa2d1ebdfa9814b24a4b0ec63d9a",
+    "网页入口": "1787d89464a56bcabafd75a71761cbf7f4b3a3ebb07d49e3d8dd8f669b6833d5",
+    "建筑候选": 57,
+    "主线终点": [
+      1713.2689,
+      -4640.2218,
+      4633.2351
+    ],
+    "支线终点": [
+      1713.2689,
+      -4640.2218,
+      2340.0748
+    ]
+  },
+  "地图输入": 36,
+  "清单SHA256": "9595a0e45e394458b0e75ae2d9387cb878aebd8ccb0da5343f08b7b6e8626564",
+  "场景校验": {
+    "artifacts": 3,
+    "shared": 7,
+    "inputs": 127
+  },
+  "地形复算一致": true,
+  "单测": {
+    "Python地形生成": 17,
+    "Node地形": 7,
+    "主线既有预览兼容性": 21
+  },
+  "桥岸": {
+    "测线": {
+      "A": {
+        "count": 12,
+        "beforeMax": 2.74408,
+        "afterMax": 0.5583,
+        "interiorMax": 0.5583
+      },
+      "B": {
+        "count": 73,
+        "beforeMax": 4.2847,
+        "afterMax": 0.32095,
+        "interiorMax": 0.54427
+      }
+    },
+    "分类": {
+      "明示桥梁": 52,
+      "游戏推估步桥沿线": 24,
+      "岸线过渡": 9
+    },
+    "桥梁道路段": 14,
+    "分片数": 16,
+    "组内最大值": 0.80625,
+    "39片常规": 3959,
+    "39片加密": 22285
+  },
+  "水域": {
+    "totals": {
+      "A": {
+        "scope": 784,
+        "count": 42460,
+        "before": 105,
+        "after": 89,
+        "added": 0
+      },
+      "B": {
+        "scope": 39,
+        "count": 22285,
+        "before": 73,
+        "after": 0,
+        "added": 0
+      }
+    },
+    "areas": 18,
+    "samples": 103,
+    "tileEdges": 4728,
+    "cells": 1182,
+    "minMM": -6800,
+    "maxMM": 0,
+    "maxGap": 0.5583
+  },
+  "实景": {
+    "点数": 2163,
+    "覆有绿地的采样点": 849,
+    "被绿地遮挡": 0,
+    "漏测": 0,
+    "最大点差m": 0.0008254040152948505,
+    "最大线内起伏m": 0.5582952426068459
+  },
+  "东海校舍": {
+    "centre": [
+      118.6671429,
+      24.8695829
+    ],
+    "before": 19095.472859993577,
+    "after": 9275.759526461363,
+    "pondArea": 30103.403627496213,
+    "beforeOverlap": 1357.3020729236305,
+    "oldRatio": 0.07107978330127024,
+    "afterOverlap": 0,
+    "gap": 32.59233962934694,
+    "nearest": [
+      [
+        8086.8227,
+        5147.349
+      ],
+      [
+        8100.160565839145,
+        5177.087223507326
+      ]
+    ],
+    "extension": 33.29066977991222,
+    "pathLength": 33.67507173425135,
+    "pondDeviation": 0.0006403124237601023,
+    "schoolDeviation": 0.0,
+    "plot": {
+      "ids": [
+        "base-lot:1830"
+      ],
+      "low": 16.392737003517112,
+      "high": 28.390574127124527,
+      "datum": 27.940574127124528,
+      "matches": 28,
+      "vertices": 42414,
+      "error": 1.865314224858139e-06,
+      "terrace": {
+        "tiers": 5,
+        "rise": 2.85,
+        "panels": 1719,
+        "samples": 6340,
+        "low": 16.296000324391674,
+        "footGap": -0.30194209921481274,
+        "porch": {
+          "floor": 22.474583060260105,
+          "height": 2.68,
+          "gap": 1.3600027161160133,
+          "clearance": 0.9000027161160133
+        }
+      }
+    },
+    "there": {
+      "ok": true,
+      "reason": "",
+      "samples": 170,
+      "distance": 33.675071734251325
+    },
+    "back": {
+      "ok": true,
+      "reason": "",
+      "samples": 170,
+      "distance": 33.67507173425132
+    },
+    "pavingPoints": 33
+  },
+  "无轴水域": {
+    "片数": 18,
+    "原线数": 932,
+    "原超线数": 129,
+    "新超线数": 0,
+    "加密线数": 3724,
+    "加密最大m": 0.5793
+  },
+  "过水位置": {
+    "核对数量": 15,
+    "可见桥面": 15,
+    "步桥": {
+      "id": "network:rw12-608",
+      "count": 289,
+      "low": 0.83706480269141,
+      "error": 2.884636973732313e-13
+    }
+  },
+  "遗留": {
+    "常规未纳入本批": 89,
+    "常规涉及分片": 42,
+    "95片复查": {
+      "本批18片": 18,
+      "通过": 59,
+      "P95通过但有个别超线": 12,
+      "无有效配对": 4,
+      "不足10条": 2
+    },
+    "其他对岸超线数": 28,
+    "新增": 0
+  },
+  "两版": {
+    "web": {
+      "terrain": 8050,
+      "flat": 6886,
+      "model": {
+        "enabled": true,
+        "cells": 8640,
+        "fingerprint": "477275e20b7fb2d5ed9ed95e39132d1b8e5ecca2a8913715b5983b40d16addb2",
+        "seams": {
+          "count": 19702,
+          "edges": 78808,
+          "worst": 3.0273438824224286e-05
+        },
+        "bounds": [
+          -46300.22,
+          -44197.51,
+          48354.254,
+          44889.18
+        ],
+        "roads": 22571,
+        "lots": 13396,
+        "water": 1765,
+        "trees": 40807,
+        "streets": 16012,
+        "towns": 100,
+        "pois": 135,
+        "crossings": 49,
+        "roadLinks": 338,
+        "layers": 39,
+        "ferries": 2,
+        "requested": 40439,
+        "retained": 39414
+      },
+      "streets": {
+        "total": 16012,
+        "failed": [],
+        "min": 0,
+        "max": 804.8594072000001
+      },
+      "doors": {
+        "total": 74174,
+        "failed": [],
+        "samples": 3157078
+      },
+      "survey": {
+        "streets": 16012,
+        "maxStep": 0.12563592574178983,
+        "samples": 40469327,
+        "min": -0.45201409090896044,
+        "max": 813.9831600000005,
+        "length": 8081356.741242723,
+        "steep": 64,
+        "vertical": 0,
+        "highLandings": 103
+      },
+      "walks": [
+        [
+          {
+            "ok": true,
+            "reason": "",
+            "samples": 23239,
+            "distance": 4633.234970624513
+          },
+          {
+            "ok": true,
+            "reason": "",
+            "samples": 23239,
+            "distance": 4633.23497062466
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "reason": "",
+            "samples": 11759,
+            "distance": 2340.074846295588
+          },
+          {
+            "ok": true,
+            "reason": "",
+            "samples": 11759,
+            "distance": 2340.07484629565
+          }
+        ]
+      ],
+      "newFailures": {
+        "towns": [],
+        "layers": [],
+        "ferries": [],
+        "streets": [],
+        "doors": []
+      }
+    },
+    "offline": {
+      "terrain": 6992,
+      "flat": 6295,
+      "model": {
+        "enabled": true,
+        "cells": 8640,
+        "fingerprint": "477275e20b7fb2d5ed9ed95e39132d1b8e5ecca2a8913715b5983b40d16addb2",
+        "seams": {
+          "count": 19702,
+          "edges": 78808,
+          "worst": 3.0273438824224286e-05
+        },
+        "bounds": [
+          -46300.22,
+          -44197.51,
+          48354.254,
+          44889.18
+        ],
+        "roads": 22571,
+        "lots": 13396,
+        "water": 1765,
+        "trees": 40807,
+        "streets": 16012,
+        "towns": 100,
+        "pois": 135,
+        "crossings": 49,
+        "roadLinks": 338,
+        "layers": 39,
+        "ferries": 2,
+        "requested": 40439,
+        "retained": 39414
+      },
+      "streets": {
+        "total": 16012,
+        "failed": [],
+        "min": 0,
+        "max": 804.8594072000001
+      },
+      "doors": {
+        "total": 74174,
+        "failed": [],
+        "samples": 3157078
+      },
+      "survey": {
+        "streets": 16012,
+        "maxStep": 0.12563592574178983,
+        "samples": 40469327,
+        "min": -0.45201409090896044,
+        "max": 813.9831600000005,
+        "length": 8081356.741242723,
+        "steep": 64,
+        "vertical": 0,
+        "highLandings": 103
+      },
+      "walks": [
+        [
+          {
+            "ok": true,
+            "reason": "",
+            "samples": 23239,
+            "distance": 4633.234970624513
+          },
+          {
+            "ok": true,
+            "reason": "",
+            "samples": 23239,
+            "distance": 4633.23497062466
+          }
+        ],
+        [
+          {
+            "ok": true,
+            "reason": "",
+            "samples": 11759,
+            "distance": 2340.074846295588
+          },
+          {
+            "ok": true,
+            "reason": "",
+            "samples": 11759,
+            "distance": 2340.07484629565
+          }
+        ]
+      ],
+      "newFailures": {
+        "towns": [],
+        "layers": [],
+        "ferries": [],
+        "streets": [],
+        "doors": [],
+        "axes": []
+      }
+    }
+  },
+  "双向轴线": {
+    "flat": {
+      "total": 32024,
+      "samples": 80970682,
+      "failed": []
+    },
+    "terrain": {
+      "total": 32024,
+      "samples": 80970682,
+      "failed": []
+    }
+  },
+  "入口和路网": {
+    "changed": 7,
+    "baseline": 90,
+    "baselineChanged": 6,
+    "additionalChanged": [
+      "fz-r2-d632f7368420bf"
+    ],
+    "network": 338,
+    "legacyCrossings": 32,
+    "addedCrossings": 17,
+    "crossings": 49,
+    "crossingBlocked": 0,
+    "detourBlocked": 0,
+    "originalBlocked": 6,
+    "currentBlocked": 0,
+    "missing": 0,
+    "pending": 0,
+    "clear": 556,
+    "blocked": 0
+  },
+  "启动测试": {
+    "首次": {
+      "耗时毫秒": 8054,
+      "门槛毫秒": 8000,
+      "并发全图检查": true,
+      "西街入口": "等待加载标记消失超过 12 秒",
+      "通过": false
+    },
+    "单独复测": {
+      "耗时毫秒": 7843,
+      "门槛毫秒": 8000,
+      "外网请求": 0,
+      "运行错误": [],
+      "通过": true
+    }
+  },
+  "复测程序退出码": {
+    "webfull": 0,
+    "banks": 0,
+    "smoke": 1,
+    "offlinefull": 0,
+    "standalone": 0
+  }
+}

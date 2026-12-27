@@ -29,10 +29,17 @@ function approachMaterial(){
 
 /** The exporter has already clipped each strip against pavement, ground, water
  * and obstacles. No collider, walk mask, terrain height or road graph is added. */
-export function installSceneLinks(scene:T.Scene):void{
+export function installSceneLinks(scene:T.Scene,courtyard?:{id:string,path:[number,number][],sill?:[number,number]}|null):void{
   installPassages(scene)
   scene.add(createArcade())
   const strips=JSON.parse(raw) as Strip[]
+  // Only the new, pack-checked part of the approach needs paving. The
+  // original road and network slabs remain in the shared flat export.
+  if(courtyard){
+    // Complete the final metre to the sill without moving the safe spawn.
+    const [x,z]=courtyard.sill??courtyard.path[0],[u,v]=courtyard.path[1]
+    strips.push([courtyard.id,x,z,u,v,1.5,'building'])
+  }
   if(!strips.length)return
   const tiles=new Map<string,Tile>()
   const material=surface(new T.MeshLambertMaterial({vertexColors:true,depthFunc:T.LessDepth}))

@@ -1,5 +1,7 @@
 import * as T from 'three'
-import {relief,terrainY,fineCell} from './height'
+import {relief,terrainY,fineCell,waterY,waterCell} from './height'
+import {carvedStone} from './monument'
+import {rigidHeights} from './foundation'
 
 // Cut the *existing* indexed pavement, including junctions, painted lines and
 // entrance links. Retain the original winding, local floor, UVs and colours.
@@ -7,6 +9,9 @@ import {relief,terrainY,fineCell} from './height'
 type Point={x:number,z:number,y:number,id:number}
 type Poly=Point[]
 function drape(mesh:T.Mesh,all=false){
+ const wet=mesh.userData.waterBody===true||mesh.userData.groundCover===true
+ const elevation=wet?waterY:terrainY
+ const detail=wet?waterCell:fineCell
  const geo=mesh.geometry,pos=geo.getAttribute('position') as T.BufferAttribute
  const index=geo.getIndex()
  if(!pos)return
@@ -33,7 +38,7 @@ function drape(mesh:T.Mesh,all=false){
     // Pin intersections to the seam even for very long near-horizontal edges.
     if(axis===0)q.x=at
     if(axis===1)q.z=at
-    added.push(q.x,q.y+terrainY(q.x,q.z),q.z)
+    added.push(q.x,q.y+elevation(q.x,q.z),q.z)
     for(const {attr,values} of attributes){
      const w=attr.itemSize
      for(let k=0;k<w;k++){
@@ -64,7 +69,7 @@ function drape(mesh:T.Mesh,all=false){
   if(v>(j+1)*step+1e-6){
    cut(p,1,Math.max(j+1,Math.round((v+z)/2/step))*step,a=>split(a,step));return
   }
-  if(step===25&&fineCell(i*25,j*25)){split(p,1);return}
+  if(step===25&&detail(i*25,j*25)){split(p,1);return}
   const diagonal=(i+j+1)*step
   if(p.some(q=>q.x+q.z>diagonal)&&p.some(q=>q.x+q.z<diagonal))cut(p,2,diagonal,emit)
   else emit(p)
@@ -80,7 +85,7 @@ function drape(mesh:T.Mesh,all=false){
     if(all||Math.max(Math.abs(x-xb),Math.abs(x-xc),Math.abs(z-zb),Math.abs(z-zc))>.52){
      const X=25*Math.floor(x/25),Z=25*Math.floor(z/25),D=X+Z+25
      if(xb<X||xb>X+25||xc<X||xc>X+25||zb<Z||zb>Z+25||zc<Z||zc>Z+25||
-        fineCell(X,Z)||(Math.min(x+z,xb+zb,xc+zc)<D&&Math.max(x+z,xb+zb,xc+zc)>D)){
+        detail(X,Z)||(Math.min(x+z,xb+zb,xc+zc)<D&&Math.max(x+z,xb+zb,xc+zc)>D)){
       split([point(a),point(b),point(c)],25)
       continue
      }
@@ -89,7 +94,8 @@ function drape(mesh:T.Mesh,all=false){
    indices.push(a,b,c)
   }
  }
- for(let k=0;k<count;k++)pos.setY(k,pos.getY(k)+terrainY(pos.getX(k),pos.getZ(k)))
+ const anchored=all?undefined:rigidHeights(mesh,pos)
+ for(let k=0;k<count;k++)pos.setY(k,pos.getY(k)+(anchored?.get(k)??elevation(pos.getX(k),pos.getZ(k))))
  if(added.length){
   const p=new Float32Array(count*3+added.length)
   p.set(pos.array);p.set(added,count*3)
@@ -148,6 +154,8 @@ function sheetTiles(source:T.Mesh){
   geo.setAttribute('position',new T.Float32BufferAttribute(arr,3))
   geo.setIndex(Array.from({length:arr.length/3},(_,i)=>i));geo.computeVertexNormals()
   const m=new T.Mesh(geo,source.material)
+  m.userData.waterBody=source.userData.waterBody
+  m.userData.groundCover=source.userData.groundCover
   m.name=source.name;m.receiveShadow=source.receiveShadow;parts.push(m)
  }
  return parts
@@ -172,6 +180,11 @@ export function alignWorld(scene:T.Scene,links:WeakSet<T.Object3D>){
   if(item.geometry instanceof T.ShapeGeometry&&item.position.y<-.06&&item.material instanceof T.MeshLambertMaterial){
    item.visible=false;done.add(item);continue
   }
+  // A forest/park polygon may span a stream. Its negative local offset
+  // must stay below the water even where the walkable bank is higher.
+  // Mark before the matrix is baked and carry it through sheetTiles.
+  if(item.geometry instanceof T.ShapeGeometry&&item.position.y<-.016&&!item.userData.waterBody)
+   item.userData.groundCover=true
   item.updateMatrix()
   item.geometry.applyMatrix4(item.matrix)
   item.rotation.set(0,0,0);item.position.set(0,0,0)
@@ -201,6 +214,7 @@ export function alignWorld(scene:T.Scene,links:WeakSet<T.Object3D>){
  function align(item:T.Object3D){
   if(done.has(item)||item===extras)return
   done.add(item)
+  if(item.userData.placeId==='fz-qingyuan')carvedStone(item)
   if(item.userData.placeId||item.position.x||item.position.z){
    item.position.y+=terrainY(item.position.x,item.position.z)
   }else if(item instanceof T.Mesh)drape(item)

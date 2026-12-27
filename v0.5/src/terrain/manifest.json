@@ -11,8 +11,10 @@
     "v0.5/expansion/lc/corridors.json": "a3d1ba1212cdf6fdb234d7da7639cef5a4faf5ce3ea04cf4728ebecaf6c473d9",
     "v0.5/expansion/lc/places.json": "0ae69353a82eebccb07a6f70aa6abee3015e9e425a08e28365e577efc6c1b178",
     "v0.5/expansion/region5/base.json": "bde543c31bd5b78cf8c339d4f5aef79c1d05d7dd5d4004d6813102ef9090466a",
+    "v0.5/expansion/region5/coastalWater.json": "e9be62471de0ffc0f309a255ebaf827fef0457bf2454ac71b07ff7410dbb685c",
     "v0.5/expansion/region5/corridors.json": "1b3811670598db6034128b0d33bb21830d324072f62fe41106e221c467af120e",
     "v0.5/expansion/region5/roadMeta.json": "fe5f496770f8e7a2b8a0ee1985daf06579f1e523b4108948a7a4bc6986838f87",
+    "v0.5/expansion/region5/streams.json": "499ef01aeefebb38f4531d3989f7263e62368f54334518440394feed32f44520",
     "v0.5/expansion/region5/streets.json": "f0c05a8d07e5d4591467d15d90652e0a6fb7857ce0cad9479d58d66a792160f9",
     "v0.5/expansion/region5/towns.json": "025aaa1f3656be0d424358d4634040b05a3f00ff6fe338ee481d365faa634832",
     "v0.5/expansion/world/buildingLinks.json": "b3cc61e6d1b6820cce96e5f25ea2e18150fac7f56d3f83202bb34eba067d3d80",
@@ -35,5 +37,5 @@
     "v0.5/src/roadRouterTowns.json": "e6e193eee708668f09c1c11fa914f4f8d5da74c9e0652b13ab54ff7cada61a1a",
     "v0.5/src/sceneLinks5.json": "af7af43d569be7b9a944416605553939bf0026eb5c77eecf6de4e802f86b6604"
   },
-  "sha256": "889ac85b65fffc0bc9a2baa97b1e567df23504cdf9c63d1e67acf7c44f69f207"
+  "sha256": "faacd415ddd5d55ab5851ee13a998d0748d41b81a872f4091eacbd519cfe7375"
 }

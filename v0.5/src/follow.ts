@@ -13,6 +13,7 @@ export class FollowCamera {
  private zoom=1
  private scale=1
  private mounted=0
+ private gradeAngle=0
  private landmark=0
  private facingTower=0
  private temple=0
@@ -111,7 +112,13 @@ export class FollowCamera {
   this.up=blend(this.up,jump*.46-.074*motion.landing-.032*motion.impact,damp(16))
   // Vertical drag orbits the player. At the lower limit, pan the gaze further up.
   const slope=Math.atan2(height-1.24,distance)
-  const orbit=clamp(slope-this.offset,-.95,1.24)
+  // Sample several metres across the player's position, not individual
+  // risers. Downhill the camera must clear the hillside behind the player.
+  const rise=(terrainY(x+3*a,z+3*b)-terrainY(x-3*a,z-3*b))/6
+  const grade=clamp(Math.atan(rise),-.66,.52)
+  this.gradeAngle=blend(this.gradeAngle,grade*smooth(.055,.27,Math.abs(rise))*(1-frame),damp(5.2))
+  const incline=this.gradeAngle*(this.gradeAngle>0?.66:.86)
+  const orbit=clamp(slope-this.offset-incline,-.95,1.24)
   const arm=hypot(distance,height-1.24)*this.scale
   const back=arm*cos(orbit)
   const end=max(.34,1.24+arm*sin(orbit))+this.up
@@ -141,7 +148,7 @@ export class FollowCamera {
   const top=Math.atan2(spireHeight-eye,max(.01,ahead+armZ))-extent
   const bottom=extent-Math.atan2(eye,armZ)
   const framed=blend(elevation,min(max(top,elevation),bottom),this.facingTower*(1-near))
-  const ideal=framed+this.offset+this.temple*(.54+.46*m)+this.streetLift*(1-t)*(1-m)
+  const ideal=framed+incline+this.offset+this.temple*(.54+.46*m)+this.streetLift*(1-t)*(1-m)
   const center=Math.atan2(1.02+jump-y,this.back)
   const shift=1-smooth(.62,1.4,this.back)
   this.pitch=blend(blend(ideal,center,near),clamp(ideal,-.85,.7),shift)

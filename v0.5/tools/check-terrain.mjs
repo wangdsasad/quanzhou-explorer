@@ -1,4 +1,4 @@
-// npm run test:terrain -- [--web] [--full] [--survey] [--out=directory]
+// npm run test:terrain -- [--web] [--full] [--survey] [--axes] [--out=directory]
 // Uses the built application, including its authored walls, floor and locomotion.
 import {chromium} from 'playwright'
 import {mkdir,writeFile,readFile} from 'node:fs/promises'
@@ -152,6 +152,25 @@ async function run(on){
   })
   console.log('entrances',r.doors.total,'failed',r.doors.failed.length)
   await save()
+  if(args.includes('--axes')){
+   // A street axis may cross mapped walls or water. Compare the same
+   // directions in the unmodified mode before attributing a block to relief.
+   r.axes=await page.evaluate(()=>{
+    const q=window.quanzhou,ids=q.streetIds,failed=[]
+    let samples=0
+    for(const id of ids){
+     const points=q.getStreet(id).points
+     for(const d of [1,-1]){
+      const result=q.inspectPath(d===1?points:points.slice().reverse(),.2)
+      samples+=result.samples
+      if(!result.ok)failed.push({id,d,reason:result.reason,point:result.point,distance:result.distance})
+     }
+    }
+    return {total:ids.length*2,samples,failed}
+   })
+   console.log('centreline contacts',r.axes.total,'blocked',r.axes.failed.length,'samples',r.axes.samples)
+   await save()
+  }
  }
  if(on){
   if(args.includes('--survey')){
@@ -159,20 +178,100 @@ async function run(on){
    console.log('centreline survey',audit.summary)
    if(out)await writeFile(join(out,name+'-survey.json'),JSON.stringify(audit,null,2))
    assert.equal(audit.summary.vertical,0)
+   assert.deepEqual(audit.bad.filter(c=>!['footway','path','steps'].includes(c.type)).map(c=>c.id),[],'Check road and footway junctions')
    assert.ok(audit.coast.every(v=>v.up.ok&&v.down.ok))
   }
+  r.roads=await page.evaluate(()=>{
+   const q=window.quanzhou
+   const ids=['q5-c-b3d4d10648d2a637','jn-r2-road-f0ef30e93a537819','q5-c-9694a38fd567f03c',
+    'q5-c-a0e834a8e5d46dd1','jn-r2-road-f7d22059fffc51bb']
+   // Long and curved stops at Changfu, Wupushan, Xiaocuo and Aofeng.
+   ids.push('q5-c-819b0e70a6f23f59','q5-c-717a66e7a96e396e','q5-c-3b336c0bc287623b','q5-c-17502cc38a05252a')
+   ids.push('q5-c-11ece6da0b12e155','q5-c-a22778b3cb335a1d','q5-c-bef2540f97838c9d','q5-c-44985753596a3431')
+   ids.push('q5-c-29eb82c2c2d28201','q5-c-ac16a9bb06435a94','q5-c-d79abde5e739e768')
+   const limits=[.20,.35,.35,.23,.34,.35,.35,.35,.35,.68,.54,.28,.28,.32,.28,.32]
+   if(limits.length!==ids.length)throw Error('Missing road grade limit')
+   return ids.map((id,i)=>{
+    const {points,town}=q.getStreet(id)
+    let grade=0
+    for(let i=1;i<points.length;i++){
+     const [x,z]=points[i-1],[u,v]=points[i],len=Math.hypot(u-x,v-z),n=Math.ceil(len/.2)
+     let prev=q.terrain.at(x,z)
+     for(let j=1;j<=n;j++){
+      const h=q.terrain.at(x+(u-x)*j/n,z+(v-z)*j/n)
+      grade=Math.max(grade,Math.abs(h-prev)*n/len);prev=h
+     }
+    }
+    return {town,id,grade,limit:limits[i],up:q.inspectPath(points),down:q.inspectPath(points.slice().reverse())}
+   })
+  })
+  console.log('reviewed roads',r.roads.map(v=>[v.town,(v.grade*100).toFixed(2)]))
+  assert.ok(r.roads.every(v=>v.up.ok&&v.down.ok&&v.grade<v.limit),JSON.stringify(r.roads.filter(v=>!v.up.ok||!v.down.ok||v.grade>=v.limit)))
   r.route=await page.evaluate(()=>{
    const q=window.quanzhou,t=q.terrain,path=t.path.map(([x,z])=>[x,z])
    const checks=[q.inspectPath(path),q.inspectPath(path.slice().reverse())],runs=[]
+   const peak=t.peak,road=t.path.find(v=>v[2]===t.breaks.at(-2)),roadGap=Math.hypot(road[0]-peak[0],road[1]-peak[1])
+   const summitGap=Math.hypot(path.at(-1)[0]-peak[0],path.at(-1)[1]-peak[1])
+   const link=t.path.filter(v=>v[2]>=road[2]).map(p=>p.slice(0,2))
+   const finalLeg={up:q.inspectPath(link,.05),down:q.inspectPath(link.slice().reverse(),.05),rise:t.at(...peak)-t.at(road[0],road[1]),summitGap}
    for(const d of [1,-1]){
     t.walkRidge(d===1?0:t.breaks.at(-1),d)
-    const start=q.motion.y,end=t.advance(140000)
+    const start=q.motion.y,end=t.advance(330000)
     runs.push({start,...end,d,gain:end.floor-start})
    }
-   return {checks,runs}
+   return {checks,runs,breaks:t.breaks,stepCount:t.stepCount,flights:t.flights.length,roadGap,finalLeg,peakHeight:t.at(...peak)}
   })
   console.log('Qingyuan',r.route.runs.map(v=>[v.s,v.gain]))
-  assert.ok(r.route.checks.every(v=>v.ok)&&r.route.runs.every(v=>!v.dir&&v.d*v.gain>28&&v.peak<.54&&v.drift<.8))
+  const stops=r.route.breaks
+  assert.ok(Math.abs(stops[4]-stops[3]-220)<.001&&Math.abs(stops[7]-stops[3]-1254.73)<.1)
+  const completes=trip=>trip.checks.every(v=>v.ok)&&trip.runs.every(v=>
+   !v.dir&&v.d*v.gain>400&&v.peak<.54&&v.drift<.8&&Math.abs(v.s-(v.d===1?trip.breaks.at(-1):0))<.1)
+  assert.ok(stops.length===13&&stops.at(-2)>4450&&r.route.roadGap>75&&r.route.roadGap<90)
+  const leg=r.route.finalLeg
+  assert.ok(leg.summitGap<.01&&leg.up.ok&&leg.down.ok&&leg.rise>8&&leg.rise<17&&
+   leg.up.distance>=r.route.roadGap&&leg.up.distance<110&&Math.abs(leg.up.distance-(stops.at(-1)-stops.at(-2)))<.01,JSON.stringify(leg))
+  assert.ok(Math.abs(r.route.peakHeight-494)<12&&completes(r.route),JSON.stringify(r.route))
+  r.statue=await page.evaluate(()=>{
+   const q=window.quanzhou,t=q.terrain
+   const original=t.path.filter(p=>p[2]>=t.breaks[6])
+   t.selectRoute(1)
+   const path=t.path.map(([x,z])=>[x,z]),shared=path.slice(-original.length)
+   const joined=original.every(([x,z],i)=>x===shared[i][0]&&z===shared[i][1])
+   const checks=[q.inspectPath(path),q.inspectPath(path.slice().reverse())],runs=[]
+   const [x,z]=path[0]
+   for(const d of [1,-1]){
+    t.walkRidge(d===1?0:t.breaks.at(-1),d)
+    const start=q.motion.y,end=t.advance(340000)
+    runs.push({start,...end,d,gain:end.floor-start})
+   }
+   const delta=Math.abs(t.at(x,z-14)-q.floorAt(x,z))
+   return {checks,runs,breaks:t.breaks,joined,x,z,delta}
+  })
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()))))
+  console.log('Laojun',r.statue.runs.map(v=>[v.s,v.gain]))
+  assert.ok(r.statue.joined&&r.statue.breaks.length===11&&r.statue.delta<.01&&completes(r.statue),JSON.stringify(r.statue))
+  r.statue.paving=await page.evaluate(()=>{
+   const q=window.quanzhou,{x,y,z}=q.motion
+   return q.inspectGround(x,z).filter(v=>v.parents.some(n=>n.includes('山门步道'))).map(v=>v.y-y)
+  })
+  assert.ok(r.statue.paving.length&&r.statue.paving.every(v=>Math.abs(v)<.08),JSON.stringify(r.statue.paving))
+  await page.evaluate(()=>window.quanzhou.terrain.selectRoute(0))
+  assert.ok(r.route.stepCount>0&&r.route.flights>0)
+  await page.evaluate(()=>window.quanzhou.terrain.walkRidge(3265,1))
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()))))
+  await page.keyboard.press('w')
+  r.steps=await page.evaluate(()=>{
+   const q=window.quanzhou,t=q.terrain,tests=[]
+   for(const f of t.flights){
+    const k=f.levels.findIndex(y=>Number.isFinite(y))
+    if(k<0)continue
+    const s=(k+.5)*f.pitch,x=f.x+s*f.dx,z=f.z+s*f.dz
+    const hit=q.inspectGround(x,z).find(h=>h.name==='清源山 · 踏面')
+    tests.push({x,z,h:f.levels[k],floor:q.floorAt(x,z),mesh:hit?.y})
+   }
+   return tests
+  })
+  assert.ok(r.steps.length>0&&r.steps.every(p=>Math.abs(p.h-p.floor)<.002&&Math.abs(p.h-p.mesh)<.002))
   await page.keyboard.press('l')
   await page.locator('#terrainPanel[open]').waitFor()
   await page.locator('#terrainPanel [data-start]').click()
@@ -216,6 +315,7 @@ try{
  if(full){
   report.newFailures.streets=diff(f.streets.failed,t.streets.failed,id=>id)
   report.newFailures.doors=diff(f.doors.failed,t.doors.failed,p=>p.id+' '+p.d)
+  if(t.axes)report.newFailures.axes=diff(f.axes.failed,t.axes.failed,p=>p.id+' '+p.d+' '+p.reason+' '+p.distance.toFixed(2))
  }
  console.log('new failures',Object.entries(report.newFailures).map(([k,v])=>[k,v.length]))
  assert.ok(Object.values(report.newFailures).every(v=>!v.length))

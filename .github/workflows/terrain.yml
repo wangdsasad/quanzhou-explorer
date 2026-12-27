@@ -1,0 +1,75 @@
+name: Terrain and map verification
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'v0.5/**'
+      - 'v0.3/expansion/geo/base.json'
+      - '.github/workflows/terrain.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'v0.5/**'
+      - 'v0.3/expansion/geo/base.json'
+      - '.github/workflows/terrain.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: v0.5
+    env:
+      BROWSER: chromium
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.x'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install build dependencies
+        run: |
+          npm ci --prefix ..
+          npm ci
+          python -m pip install numpy opencv-python-headless pillow
+          npx playwright install --with-deps chromium
+      - name: Adapt to the checked out map in this runner only
+        run: |
+          python -B -m unittest discover -s tools -p "test_terrain_*.py"
+          mkdir -p ../terrain-reports
+          python -B tools/terrain-pack.py --from-git HEAD --dem "$RUNNER_TEMP/qz-dem" --fetch --water-report ../terrain-reports/water.json
+          npm run check:terrain
+          node --experimental-strip-types --test src/terrain/foundation.test.mjs
+          # The v0.4 frozen crossing digest includes its original Windows line ending.
+          # Recreate those checkout bytes only in this runner. Keep the digest check.
+          python - <<'PY'
+          from pathlib import Path
+          frozen = Path('../v0.4/expansion/world/waterCrossings.json')
+          frozen.write_bytes(frozen.read_bytes().replace(b'\r\n', b'\n').replace(b'\n', b'\r\n'))
+          PY
+          node tools/check-voice-data.mjs
+          npm run build
+      - name: Test both game builds and both height modes
+        run: |
+          npm run test:terrain -- --web --full --survey --out=../terrain-reports
+          npm run test:terrain -- --full --survey --axes --out=../terrain-reports
+      - name: Save the validated terrain pair and regression reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: terrain-${{ github.sha }}
+          path: |
+            v0.5/src/terrain/height.json
+            v0.5/src/terrain/manifest.json
+            v0.5/地形接入.md
+            terrain-reports
+          if-no-files-found: error
+          retention-days: 14

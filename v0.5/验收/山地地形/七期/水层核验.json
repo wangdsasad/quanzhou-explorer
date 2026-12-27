@@ -1,0 +1,25 @@
+{
+ "totals": {
+  "A": {
+   "scope": 784,
+   "count": 42460,
+   "before": 105,
+   "after": 89,
+   "added": 0
+  },
+  "B": {
+   "scope": 39,
+   "count": 22285,
+   "before": 73,
+   "after": 0,
+   "added": 0
+  }
+ },
+ "areas": 18,
+ "samples": 103,
+ "tileEdges": 4728,
+ "cells": 1182,
+ "minMM": -6800,
+ "maxMM": 0,
+ "maxGap": 0.5583
+}

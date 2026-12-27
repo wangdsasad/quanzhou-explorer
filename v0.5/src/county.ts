@@ -22,6 +22,7 @@ import * as reserveRoutes from '../../v0.3/src/rideSurvey'
 import type {Corridor,GeoFootprint,GeoStreet,StreetBuilding} from '../expansion/world/streets'
 
 export type Area={
+ terrainCampus?:{id:string,lot:number[],ring:Pair[]}|null,
  sites:V[], water:Pair[][][], parks:Pair[][][], lots:House[], trees:V[],
  roads:[number,number,number,Pair[]][]
 }
@@ -404,7 +405,13 @@ export function county(scene:T.Scene,walls:Bounds,data:Area,options:CountyOption
   if(land)group.add(land)
  }
  const water=textureWater(false),tide=textureWater(true)
- data.water.forEach((body,i)=>{const mesh=sheet(body,i===0?tide:water,districtLand.length?-.016:i===0?-1.4:-.016);if(mesh)group.add(mesh)})
+ data.water.forEach((body,i)=>{
+  const mesh=sheet(body,i===0?tide:water,districtLand.length?-.016:i===0?-1.4:-.016)
+  if(mesh){
+   mesh.userData.waterBody=true
+   group.add(mesh)
+  }
+ })
  const green=surface(new T.MeshLambertMaterial({color:0x8cab65}))
  for(const rings of data.parks){const mesh=sheet(rings,green,-.048);if(mesh)group.add(mesh)}
 
@@ -555,6 +562,17 @@ export function county(scene:T.Scene,walls:Bounds,data:Area,options:CountyOption
  if(options.baseLotOffset!==undefined)for(const correction of retainedLots as unknown as Correction[]){
   const lot=data.lots[options.baseLotOffset+Number(correction.id.slice(9))]
   if(lot)actualLots.set(lot,correction)
+ }
+ // The pack validates the original lot, shore, nearby streets and approach.
+ // Use the same source polygon for the visible envelope and solid walls.
+ const campus=data.terrainCampus
+ let campusLot:House|undefined
+ if(campus&&options.baseLotOffset!==undefined){
+  const lot=data.lots[options.baseLotOffset+Number(campus.id.slice(9))]
+  if(lot&&campus.lot.every((v,i)=>lot[i]===v)){
+   campusLot=lot
+   actualLots.set(lot,{id:campus.id,parts:[campus.ring],fronts:[]})
+  }
  }
  for(const row of footageBuildings){
   const found=/^(region|base)-lot:(\d+)$/.exec(row.buildingId)
@@ -1315,7 +1333,28 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
     for(const ring of parts){
      const part={x,z,yaw:-a,ring}
      const crown=survey?.profile==='southStand'&&lod!==2?.388:survey?.profile==='eastPavilion'&&lod!==2?h-.666:survey?hallHeight(survey.profile,h):h
-     extrudedFootprint(p,part,lot===passageLot?arcade13.ceiling:crown,col)
+     extrudedFootprint(p,part,lot===passageLot?arcade13.ceiling:crown,lot===campusLot?0xe2d1b6:col)
+     if(lot===campusLot&&lod<2){
+      // Preserve the mapped wings and inner corners at all streaming levels.
+      // The window rhythm is decorative, independent of the collision ring.
+      for(let k=0;k<ring.length;k++){
+       const [u,v]=ring[k],[s,t]=ring[(k+1)%ring.length],len=hypot(s-u,t-v)
+       if(len<2.4)continue
+       p.at((s+u)/2,(t+v)/2,atan2(t-v,s-u))
+       p.box(0,crown-.33,0,len,.32,.36,0xa85c45)
+       const n=Math.max(1,Math.floor(len/3.8))
+       for(let level=0;level<3;level++){
+        const y=(level+.58)*crown/3
+        if(lod===1)p.box(0,y,0,len-.8,1.36,.12,0x627579)
+        else for(let j=0;j<n;j++){
+         const x=len*((j+.5)/n-.5),width=Math.min(len/n-.8,2.45)
+         p.box(x,y,0,width,1.65,.16,0x48626a)
+         p.box(x,y-.85,0,width+.19,.14,.36,0xffecd4)
+         p.box(x,y,0,.09,1.66,.21,0xe6decd)
+        }
+       }
+      }
+     }
      if(lot!==passageLot)extrudedFootprint(p,part,.22,survey?.profile.startsWith('hall')?0xb8b5b1:roof,crown)
     }
     continue

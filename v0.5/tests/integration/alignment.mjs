@@ -60,7 +60,7 @@ export async function checkAlignment(page,{release=false}={}){
   })
   const roads=await hash(Array.from({length:q.worldSummary.roads},(_,i)=>q.getAreaRoad(i)))
   const digest=rows=>hash(rows.map(({id,points,reason,source})=>({id,points,reason,source})).sort((a,b)=>a.id.localeCompare(b.id)))
-  return {avoided,roads,exportWater0:await hash(combined.surfaceCorrections.water0),water:await hash(q.surfaceWater),increment:await hash(increment.water),scene:q.sceneLinksInstalled,files:q.alignmentFiles,problems:q.alignmentProblems,
+  return {terrain:!!q.terrain?.enabled,avoided,roads,exportWater0:await hash(combined.surfaceCorrections.water0),water:await hash(q.surfaceWater),increment:await hash(increment.water),scene:q.sceneLinksInstalled,files:q.alignmentFiles,problems:q.alignmentProblems,
    map:m.summary(),ids:m.reviewIDs(),ray:hits,surface:q.probeSurface(x,z),
    links:await hash(q.buildingLinks),geometry:await hash(q.sceneGeometry),
    network:await hash(q.roadLinks),crossings:await hash(q.waterCrossings),cuts:await hash(q.waterCuts),cuts5:await hash(q.waterCuts5),
@@ -81,6 +81,16 @@ export async function checkAlignment(page,{release=false}={}){
  assert.ok(inventory.ray.some(hit=>Math.abs(hit.y-inventory.surface.floor)<.2),'no vertical ray hit at start')
  assert.deepEqual(inventory.ids.buildings.sort(),buildings.slice().sort())
  assert.deepEqual(inventory.ids.streets.sort(),old.details.map(row=>row.id).sort())
+ // In 3D only, independently reconstruct the one approved terrain overlay
+ // before hashing the full inventory. The flat export remains authoritative.
+ const campus=inventory.terrain?(await json('src/terrain/height.json')).campus:null
+ if(campus){
+  const {school}=await json('tools/terrain-survey.json')
+  assert.equal(campus.source,school.source)
+  assert.deepEqual(campus.ring,school.ring)
+  assert.deepEqual(campus.former,school.former)
+  assert.deepEqual(campus.path.slice(1),school.road.path)
+ }
  for(const [file,digest] of [['buildingLinks.json',inventory.links],['sceneGeometry.json',inventory.geometry],['waterCrossings.json',inventory.crossings],['waterCuts.json',inventory.cuts],['waterCuts5.json',inventory.cuts5]]){
   if(!release&&!inventory.files.includes(file))continue
   let expected=await json('expansion/world/'+file)
@@ -88,7 +98,20 @@ export async function checkAlignment(page,{release=false}={}){
    assert.equal(expected.length,554)
    const additions=await json('src/sceneLinks5.json')
    if(release)assert.ok(additions.length>0,'no new model approaches in release')
+   if(campus){
+    const link=expected.find(r=>r.id===campus.id)
+    assert.deepEqual(link.path,campus.path.slice(1))
+    link.path=campus.path
+    link.inferred=true
+    link.source='据 OSM '+campus.source+' 建筑外轮廓，将原道路接点经庭院连到墙前。入口为游戏推定。'
+   }
    expected=expected.concat(additions)
+  }
+  if(campus&&file==='sceneGeometry.json'){
+   const plots=expected.buildings.filter(r=>r.id===campus.id)
+   assert.equal(plots.length,1)
+   assert.deepEqual(plots[0].ring,campus.former)
+   plots[0].ring=campus.ring
   }
   assert.equal(digest,sha(JSON.stringify(expected)),file+' mismatched with runtime')
  }
@@ -99,6 +122,10 @@ export async function checkAlignment(page,{release=false}={}){
    const group=strip[0].startsWith('q5-')?'region5-'+strip[6]:strip[6],rows=selected.get(group)??[]
    if(rows.length<2&&!rows.some(row=>row[0]===strip[0]))rows.push(strip)
    selected.set(group,rows)
+  }
+  if(campus){
+   const [x,z]=campus.sill??campus.path[0],[u,v]=campus.path[1]
+   selected.set('courtyard',[[campus.id,x,z,u,v,1.5,'building']])
   }
   const from=await page.evaluate(data=>{
    const q=window.quanzhou

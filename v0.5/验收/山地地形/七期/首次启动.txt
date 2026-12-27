@@ -1,0 +1,46 @@
+Offline startup ms 8054
+Alignment {
+  changed: 7,
+  baseline: 90,
+  baselineChanged: 6,
+  additionalChanged: [ 'fz-r2-d632f7368420bf' ],
+  network: 338,
+  legacyCrossings: 32,
+  addedCrossings: 17,
+  crossings: 49,
+  crossingBlocked: 0,
+  detourBlocked: 0,
+  originalBlocked: 6,
+  currentBlocked: 0,
+  missing: 0,
+  pending: 0,
+  clear: 556,
+  blocked: 0
+} mesh true ray [
+  [ 'mesh', 1.6566795668370264 ],
+  [ 'mesh', 1.581719190888158 ],
+  [ 'mesh', 1.5755742507937436 ],
+  [ 'mesh', 1.566122402875323 ],
+  [ 'mesh', 1.5182257006545212 ],
+  [ 'mesh', 0.6760633573681771 ],
+  [ 'mesh', 0.34257598900794983 ],
+  [ 'mesh', 0.3321799881458283 ]
+]
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.waitForSelector: Timeout 12000ms exceeded.
+Call log:
+  - waiting for locator('#loading') to be detached
+    27 × locator resolved to visible <div id="loading">…</div>
+
+    at v0.5\tools\check-offline.mjs:102:17 {
+  log: [
+    "  - waiting for locator('#loading') to be detached",
+    '    27 × locator resolved to visible <div id="loading">…</div>'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v22.23.2

@@ -1,0 +1,66 @@
+{
+  "source": "ESA_WorldCover_10m_2021_v200_N24E117_Map.tif",
+  "sha256": "99cbc3abd8b76a1bcb81e1e614323506807076dad6799b0727644cbf6a4024c1",
+  "credit": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "note": "Class 80 sampled on the local 5 m lattice from nominal 10 m pixels. No added resolution.",
+  "spacing": 5,
+  "blocks": [
+    {
+      "ways": [
+        71538971,
+        166256031,
+        360056307
+      ],
+      "anchor": [
+        -12243.779,
+        -6603.647
+      ],
+      "origin": [
+        -14075,
+        -7220
+      ],
+      "shape": [
+        260,
+        431
+      ],
+      "bits": "eNrtWj2O3TYQJkMj3MIwXW6xAPcILrcIQBu+iLu0LlOFAly49BFyFVVJ6SsISA6guJIBgsyTtNKThqREfkgWKValnkbf6Jv/eWTs+Xq+nq//0cVDC0iJ0ABSMnSAlII01JCGJiAc2uARMgLwYeIi1UBYkIYeMVcAzGwgNuxFqq+WCoiGfNTQ1Uq9GjUcaqXuRg6rqX/QiIYfOcCG6DiApVoBsKEbDkiZKVJqfePXyTkqsYRjvB5LDgxgw/ZTLFdijfa1tSlgKgzVfjgVBlvrGzrMKaBOalLNVnLIJ5Ba79UjSLUfmslQZ2y8jDJ8x8798DbK1e2cfCPfePninr0f76tIETMXE53IALc3b9nn8b6OFLGzJ5noh9E1r9dAs65/FO7jgnG9emKtWWVFvfcnu5MKlMJhthrx3l/2Qp5q3z9KBVpk8ljqkTu+L2CcCnlKYZso54JKOVq4mkV82DrnEZZYNd6zaw6x1to/fcibrIJ7K68hPD7nP6T9IrLy9Wv0phZFX7U81a9e08e9gwlpLN5RgKVayseO4KLwFrKb69xKQXt9/6jGq9XEbgs5PSVX0y62nV3o+/btlkqpZqUqw4BfFJ0v4jc+w4Db+yIJV5cxbLe740mnNmQM2+7uuEyn9nov9o2kgGYfDos/3O/zxF+EH5KF2nRwEH48yUJNMjg8SQKOhF46kw2E1G5Phk+Hb09Ibfdtq0smGDdxxVZH3lCo9zEqSDRJv3kVyQ3JXEH76K1KVGGZTJg3endPUv9SyYT52uzuKepfYr7xrknVlmabyTtasAb2Kar2Ww3pZxFXIST1W6Kjl6ZHmFWpiIwJa0gPdOuTkYITVp8ezRbaeIi+gqcbFeHN+jqZL7ZUQ2fX71KxPcXfmTH2+jE20USwu/wgGP5cFaST5EN+EAy/R25SMKqOHHxNOPfxqHrhgP+WcO4zrF6muoETrNCpZB92guVtqg87w3JxkjtdY2Rao5M1RqY1KsVqICyGYLUMwapbtNQyuCtkbd3KpJbBLZZjCNZQuUCq88G9hi2C5RmCVTl5AmRcfaOHsDpIqnrhV03hGikdQ9ho6/eE1etWjpCx5I2BIWz0DGGjq92nIxQqhMIFC1ghV69NORCSqLk0RLxBiBeQ70rIdw0SyEs2dJCCRcTf00mpSOotreRPkEENUoR4QPKugEqXerrS9XNAiP+KVH+BdF2bZs0jDNZ81mCBz+I90uEJqAWVUAuqA0KGCQAZUBPPkdlEQLOJPFiYlzBRTgYPCJQ42M0XkV5cg/jRkj1XQ/44WkZn1ftytIwuVK8stuJ1eVM32FWEsQag9OcAMGhUqGcw/g/gE8BEEX/xPweQkKsOxUICY68osXBMYAkZBmLQIgwKKETkv6NgAyj4oj5FXwrCDQOisUUyO5Q5+1sks3dvioQ+aKSItAYoIjIgtVtBe8Xdn2VAlzCwH/7T9ZuAWn2J9KkC2fNtjMWQRR829jTIKNJCc1kDKOg/5p/5Mcu764oPimwYPIqpB2SIli4XWUdQasgweFhKY0XsuYI8UkQU9MMisr8s8AsZ2V8VBJYKGSc8JEP7NIXHzYhxaQqPM7Qdkv50kqCj33nBGMKj31VBuhCRlClQMDaXLZiTYnPZgnyh0xSe5AvTp1LNWWG8S1aTs/HvIX32ELhU9UlbAeHIHtIOOT+c+1O+oC546Nixqz+ejxwgFtARZxmQQ9gYGRYhQ0BkyICcElcQloawTEBO9VvIdwNiLh6ezlwKolBDHl/asv4D+SPRiA=="
+    },
+    {
+      "ways": [
+        360056307
+      ],
+      "anchor": [
+        -10497.092,
+        -13981.236
+      ],
+      "origin": [
+        -12060,
+        -14075
+      ],
+      "shape": [
+        431,
+        428
+      ],
+      "bits": "eNrtmz+O1TAQh20ZrSkWhRIkhK9AtVARjvI6WsotEI601+AwrrgGvsGmQimimCS8pUPa+SIN5uH0o89v/PP8s58xj/liyUb8+bLIjapHBYKypXJUJCjfUMdQHUIVguoJyjXU30CVUgaipRGhTOWoRFBzQ/1W4IjEjlCJoEaEAvneA9Ia2YmRH4jVLTGyCPXCtK99/8uXiNE1sHEOod4QI4dc8YEYPSFGb0lgcreVo96jrcrtDLavfX8+ICdidYNYEzHqUJWFjJ7qrQ+5IhCUJShLqnxDGoq1JUMDxETmSzNxekH+I67wC2qTslpeRCn4IynMrj4TFDLySQ31DVXDKEJf5ld5y22/EquXRIB+RrGibpTvCOoTSQavSYS29wVlkEwyCEkG/YIyMDlVZSIksr9wujnrDVIzQbErxoHob0KXcULUK3IFahO5bX2+r0+4VXavG9mlAVKtLMDYH7uUhE4Pp01Kk7wlCGJPrN2HFTu9HzfUKD0bu5RA9yEWbSyDnORXh4t/1HZ25ZFiPbvySLGeDXD9GTerLD8b4J5rMyrgakwendeILj/ym/8mYiSPzpGg0PZ2ZHst2ahVtEATtpB7/kDu+T1R0rZVM1nfTNI8WF8PlLQZLaRMAlsVyfo8epIRyd27J1K36HFFIOtbUdM7grob5K7ISh0Baz4cQvUE1SGUXp3OWoKo0xKs3zNy6s13gkIBsEMBhmRtVovwsmdEKFMxyqC80+mluKKmQE9T8GLqrbv3wjYR/zEU2qrxIlGJoObaUUPFJ5jnEKXM2FD/1Bv0qaEObLBec4qGS/ucaDg4kjqRkdQVmgN+IXNAnx9dj4hTo0Mjx91ovgaDNvEW70bSLVZEhQI8aH8ZjQ31YLSg9WWCygS1GDWUUIFn1FQtqico11DHUD1RoCOH8awKISqgc6/3qx5QiaDmalGFBPZwILDXi4rE6x55PRIB+gM5ZELpCpU+iaBmo4DypPI57xXpKMSNSCRVquIjhkD8Z/EjBqXmpSfTVEv8tztwIY26vKftSfvsCh18ZzILXNDcNpP1Ma8jFHpGI5/2RoIK5IBY9HYpkPVZ5ApFVKx8gxVRHYpLhT7kEqO6ylEWJe5A4pJ2jTDpJe7RVFtYFPxQdKlcSiOSUu15MZGtmpEqUt3Ph8WqcEiAPYm1DoX1SNbn8VPgpPK+2eMMrFOuK3Yund47Gvxqu6DbzExUsaD11S4l1JmOqK5FUqq9R9JRLWsXFZt0vddzDqH4EAEFGFRWsG4xXVqA0ZOS4j+MFKWEcr35CeqT080="
+    },
+    {
+      "ways": [
+        360057084
+      ],
+      "anchor": [
+        -12.303,
+        -22358.952
+      ],
+      "origin": [
+        -410,
+        -22555
+      ],
+      "shape": [
+        127,
+        98
+      ],
+      "bits": "eNqNlDFOxDAQRR1Zwh1ut0DsFZCokJDCUfYYdInEAZYjmQZKjkAqaL1dkKx8nMSe+SsRQaqfyTz/GXtiY/g5kN6R9r1qO9AHkG4DAZGAJDIQcEP6nmBvWnHYBz9W7aKdJCcZ1JIstDyLoOUhmqodkomikf3WpwFeqzYdTkcxRvoSM+AuiAHAWtrMOlEcFJdKu6wHMQBG0hPlV6DN8jTUQrPBo64DR/olyDqIh9plBnYKgw2CGpQWlvzSgocCFgoUHXWdBSjhNQ6JW/O+6rnNcLvqqboWtlgtZpbihuICBEoaKGnUBvCpDeO7p0p77bgcQqfwunX1EFoCPAGWtKGtWIFkFEg0CX9s/FpspBFJOqgCNwTPSdMDzc4zAT1pQ3DQydahdWq21Ke/MgGeAHsOJAYMAYGSBkoa/wNsrNqpth9nQCRAYYuNJGxY2/Ok38vYXLUl7QluCM4np24VcOFKzqGJrpHy5lGobvPAVOAyv7wVbY/5ihC3djT7epH4KR9vL/f6hR/kXm+eRrq2r0m7BfgBpQjyEQ=="
+    }
+  ]
+}
