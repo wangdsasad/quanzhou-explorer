@@ -1,71 +1,18 @@
 *{box-sizing:border-box}
-:root{--paper:#f6f2e7;--ink:#193b36;--glass:#102f2ce0;--mint:#a6f2d9;--gold:#f4d39f;--red:#a63e29;--edge:clamp(16px,2.15vw,38px);--bottom:clamp(31px,4.6vh,54px)}
+:root{--paper:#f6f2e7;--ink:#193b36;--glass:#171427e8;--mint:#62f4dd;--gold:#ffbd88;--red:#a63e29;--edge:clamp(16px,2.15vw,38px);--bottom:clamp(31px,4.6vh,54px)}
 [hidden]{display:none!important}
 body{margin:0;overflow:hidden;font:15px "Microsoft YaHei UI","PingFang SC",sans-serif;color:#fffcf4;user-select:none;background:#385552}
 button,a{font:inherit;color:inherit;cursor:pointer}
 button{border:0;background:none;padding:0;transition:background .15s,color .15s,box-shadow .15s}
-button:focus-visible,a:focus-visible{outline:2px solid #f6b766;outline-offset:2px}
+button:focus-visible,a:focus-visible{outline:2px solid #ff9e95;outline-offset:2px}
 a{text-decoration:none}a:hover{text-decoration:underline}
 svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
 kbd{display:inline-block;border:1px solid #fff7de59;border-bottom-width:2px;color:#fffbeb;background:#fffbef12;font:600 12px/18px Arial,"Microsoft YaHei UI";padding:0 5px;min-width:21px;text-align:center;border-radius:4px;white-space:nowrap}
 #world,#hud,#loading{position:fixed;inset:0;width:100%;height:100%}
 #world{cursor:grab;touch-action:none}#world:active{cursor:grabbing}
-#hud{pointer-events:none;background:linear-gradient(#10252b19,transparent 18%,transparent 76%,#10252427)}
-#hud button,#hud a{pointer-events:auto}
-header,#mission,#mini,#tools,#context,footer,#guide,#photo,#notice{position:absolute}
-.glass,#context:not(:has(#prompt:empty)),#tips:not(:empty){background:var(--glass);border:1px solid #fff5dc3b;border-radius:9px;backdrop-filter:blur(11px);box-shadow:0 3px 16px #14212420}
 .seal{display:inline-grid;place-items:center;font:700 22px/1 KaiTi,serif;width:30px;height:30px;color:#fff7d7;border-radius:5px 3px 4px 3px;background:#ad422c;outline:1px solid #ffedcbb0;outline-offset:-3px;transform:rotate(-4deg);flex:none}
-header,#location,#time,#mission,#context,#prompt,nav,nav button,#tips,#tips span,.bar,.bar button,.intro,.source,#legend,#legend span,#keys span{display:flex;align-items:center}
-header{left:var(--edge);top:var(--edge);padding:8px 0 8px 10px;gap:11px;height:50px}
-#location{font-size:16px;font-weight:600;gap:11px;letter-spacing:.06em}
-#location i{width:1px;height:14px;display:block;background:#fff4dd54;transform:skew(-16deg)}
-#location small{font-size:14px;color:var(--gold)}
-#time{position:relative;gap:8px;padding:0 15px;height:48px;border-radius:0 9px 9px 0;margin-left:4px}
-#time:before{content:'';position:absolute;left:0;width:1px;height:18px;background:#fff4dd49}
-#time svg{color:#ffcd7f;width:18px;height:18px}
-#time strong{font:600 16px/1 Arial;letter-spacing:.04em}
-#mission{right:var(--edge);top:var(--edge);text-align:left;gap:13px;padding:12px 17px 12px 14px;border-left:4px solid #e79762;min-height:64px}
-#mission:hover,#time:hover,nav button:hover,#context button:hover,#weather[aria-pressed=true]{background:#275551f2}
-.stamp{display:grid;place-items:center;color:var(--gold);width:30px;height:30px}
-.stamp svg{width:27px;height:27px;stroke-width:1.6}
-.objective{display:grid;gap:3px;letter-spacing:.055em}
-#job{font:500 12px/1.3 "Microsoft YaHei UI",sans-serif;color:var(--gold);letter-spacing:.13em}
-#task{font-size:15px;line-height:1.5}
-#distance{font:600 21px/1.3 Arial,sans-serif;letter-spacing:.02em;color:var(--mint);padding-left:13px;border-left:1px solid #d5e4ce38;white-space:nowrap}
-#distance:empty{display:none}
-#mission.roam{border-left-color:#82ceb5}
-#mini{left:var(--edge);bottom:var(--bottom);width:clamp(152px,12.55vw,206px)}
-#locate{width:100%;display:block;position:relative;overflow:hidden;border-radius:18px;border:2px solid #fff6dedb;box-shadow:0 4px 18px #122e2e4a,0 0 0 3px #162f3055;background:#e2dbc7}
-#locate:hover{box-shadow:0 0 0 3px #ffecd4b8}
-#radar{display:block;width:100%;height:auto}
-#locate b{position:absolute;top:8%;left:9%;background:#163631e6;color:#fff4d8;border-radius:50%;width:20px;font:700 12px/20px Georgia}
-#locate>span{position:relative;min-height:clamp(23px,2.1vw,34px);background:#153834;display:flex;justify-content:center;align-items:center;font:bold clamp(15px,1.16vw,19px) KaiTi,serif;letter-spacing:3px;gap:8px}
-#locate span svg{color:var(--gold);width:30px}
-footer{bottom:7px;left:var(--edge);font:11px/1.5 Arial,sans-serif;text-shadow:0 1px 3px #10202a,1px 0 3px #12151c;color:#fff}
-#tools{right:var(--edge);bottom:var(--bottom);display:grid;justify-items:end;gap:8px}
-nav{padding:0 3px;font-size:14px;min-height:42px}
-nav button{gap:8px;justify-content:center;padding:0 11px;height:36px;border-radius:6px}
-nav button+button{border-left:1px solid #f7f2da19}
-nav svg{width:18px;height:18px;color:#f4e9d1}
-#tips:not(:empty){font-size:12px;gap:14px;padding:7px 12px;background:#142f2ca8;animation:hint 9s both}
-#tips span{gap:5px}
-@keyframes hint{0%,70%{opacity:1}100%{opacity:0}}
-#context,#notice,#photo{left:50%;transform:translateX(-50%);white-space:nowrap;text-align:center}
-#context{bottom:var(--bottom);overflow:hidden}
-#prompt button,#drive:not(:empty){padding:0 15px;line-height:42px;font-size:14px}
-#prompt button+button,#drive:not(:empty){border-left:1px solid #f6f9df24}
-#prompt kbd{background:#f6d6a0;color:#213c36;margin-right:9px;font:bold 13px/20px Arial}
-#drive:not(:empty){color:var(--mint);font-variant-numeric:tabular-nums;font-weight:bold;border-right:1px solid #f6f9df24}
-#notice{top:15%;padding:10px 18px;letter-spacing:.04em;opacity:0;transition:opacity .3s;pointer-events:none;z-index:10}
-#guide{display:flex;gap:7px;align-items:center;transform:translate(-50%,-100%);color:#fff5da;background:#193a35ed;border:1px solid #fff3d682;border-radius:7px;font-size:13px;padding:6px 10px;box-shadow:0 2px 8px #1f291f36}
-#guide:after{content:'';position:absolute;bottom:-7px;left:calc(50% - 7px);border-top:7px solid #193a35ed;border-left:7px solid transparent;border-right:7px solid transparent}
-#guide svg{color:var(--gold);width:17px;height:17px}
-#guide.edge{padding:8px;border-radius:50%}
-#guide.edge svg{color:var(--mint);width:22px;height:22px}
-#guide.edge:after,#guide.edge span{display:none}
-#photo{bottom:5%;padding:15px 25px;font-size:14px}
-#photo button{margin-top:13px;padding:8px 17px;background:#ffe3ac;color:#263638;font-weight:bold;border-radius:6px}
-#photo #quit{background:none;color:white}
+.bar,.bar button,.source,#legend,#legend span,.detailKicker,.rideStats{display:flex;align-items:center}
+footer{position:absolute;bottom:7px;left:var(--edge);font:11px/1.5 Arial,sans-serif;text-shadow:0 1px 3px #10202a,1px 0 3px #12151c;color:#fff}
 dialog{width:min(924px,94vw,124vh);padding:0;border:1px solid #f6ebd56b;border-radius:16px;background:var(--paper);color:var(--ink);max-height:94vh;box-shadow:0 12px 64px #09191670}
 #panel:not([open]){display:none}
 #panel[open]{width:min(1450px,98vw,145vh);max-height:94vh;display:flex;flex-direction:column;overflow:hidden}
@@ -103,44 +50,19 @@ dialog p,.source{font-size:13px;color:#58635b;line-height:1.75}
 .source{grid-column:1/-1;font:12px/1.6 Arial,"Microsoft YaHei UI"}
 .source a{text-decoration:underline}
 .source span{margin-left:auto}
-#instructions{padding:24px 30px 18px;overflow:auto}
-.intro{gap:18px}
-.intro svg{width:52px;height:34px;color:#9d462b}
-#keys{display:grid;margin:18px 0;grid-template-columns:repeat(3,1fr);gap:14px 12px;background:#e9e6da;border-radius:10px;padding:20px 22px;font-size:14px}
-#keys span{gap:9px}
-#keys kbd{color:#244841;background:#fff9ee;border-color:#ccc4af;font-size:12px;line-height:21px;min-width:26px}
-#instructions .source{border-top:1px solid #ded8c9;margin-top:14px;padding-top:13px}
-#loading{background:#203d39;display:grid;place-content:center;text-align:center;z-index:30}
-#loading div{display:flex;align-items:center;justify-content:center;gap:13px;font:700 40px KaiTi;letter-spacing:3px}
-#loading p{font-size:13px;letter-spacing:3px;color:var(--gold);margin-top:17px}
-.clean #godFlight,.clean #hud>*:not(footer),.clean #notice{display:none!important}
 @media(max-width:1060px),(max-height:650px){
- #mini{width:136px}
- header,#mission,#tools{scale:.87}
- header{transform-origin:top left}#mission{transform-origin:top right}#tools{transform-origin:bottom right}
- #context{font-size:13px;bottom:calc(var(--bottom) + 2px)}
- #prompt button,#drive:not(:empty){padding:0 10px;line-height:35px;font-size:13px}
  #atlas{grid-template-columns:minmax(0,1fr) 175px;gap:10px 16px;padding:14px 18px}
- #keys{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:870px){
- #tools kbd,#tips,nav button:first-child svg,nav button:nth-child(2) svg{display:none}
- #context{bottom:calc(var(--bottom) + 56px)}
- #mini{width:118px}
  #atlas{display:block}#atlas aside{margin:12px 0}
  #go{grid-template-columns:1fr 1fr}
  .bar{padding:8px 13px;gap:6px}.bar button{padding:5px}
 }
 @media(max-width:610px){
- header,#mission{scale:.78}#mission{top:64px}#mini{width:108px}
- #keys{grid-template-columns:1fr}
- #context{bottom:calc(var(--bottom) + 130px)}
- #tools{scale:.8}.bar kbd,.bar .seal{display:none}
- #notice{top:24%;font-size:12px}#go button{padding:0 6px}
- #photo{white-space:normal;width:90%}
+ .bar kbd,.bar .cityMark{display:none}
+ #go button{padding:0 6px}
  .source{flex-wrap:wrap}
 }
-
 #wardrobe{width:min(94vw,169vh,1740px);max-width:none;overflow:hidden;color:#26443f;background:#f7f4ec;border:0;box-shadow:0 25px 90px #0b211c66}
 #wardrobe::backdrop{background:#10262285;backdrop-filter:blur(8px)}
 .castTop,.castBottom,.castBottom>span,#poses{display:flex;align-items:center}
@@ -200,20 +122,14 @@ dialog p,.source{font-size:13px;color:#58635b;line-height:1.75}
 @media(min-width:861px) and (max-height:690px){
  #castCanvas{height:min(37vw,calc(93vh - 245px))}
 }
-@media(max-width:920px) and (min-width:871px){
- #tools kbd{display:none}
-}
-
-
 /* The same camera and canvas power the landmark tour and street mode. */
 #aerial{position:fixed;inset:0;pointer-events:none;--ocean:#122f32e3;--butter:#f9dfaa;color:#fffdf4;background:linear-gradient(180deg,#091e305f,transparent 21%,transparent 68%,#1222266e)}
 #aerial button,#aerial a{pointer-events:auto}
 #viewBrand,#airActions,#viewTools,#airFoot{position:absolute}
 #viewBrand,#airActions,#airActions button,.brandLine,.airHint,#airHeight,#stops,#stops button,.orbitKeys button{display:flex;align-items:center}
 #viewBrand{top:var(--edge);left:var(--edge);gap:14px;text-shadow:0 2px 6px #1224318c}
-#viewBrand .seal{width:46px;height:49px;font-size:29px;border-radius:6px 3px;outline-offset:-4px;box-shadow:0 3px 12px #22181030}
 .brandLine{font-size:13px;letter-spacing:3px;gap:10px;font-weight:600}
-.brandLine i,.airHint i{width:1px;height:11px;background:#fffff59c;transform:rotate(18deg)}
+.brandLine i{width:1px;height:11px;background:#fffff59c;transform:rotate(18deg)}
 #locality{letter-spacing:2px;font-size:12px;color:#fff4d9}
 #landmarkName{margin:5px 0 0;font:700 clamp(21px,2.12vw,35px)/1.16 STSong,'Songti SC',SimSun,serif;letter-spacing:.08em}
 #airActions{top:var(--edge);right:var(--edge);gap:11px}
@@ -239,8 +155,6 @@ dialog p,.source{font-size:13px;color:#58635b;line-height:1.75}
 #heightValue{font:600 14px Arial}
 .clean #aerial{background:none}
 .clean #aerial>*:not(footer){display:none}
-#locate #mapCaption{display:block;background:none}
-#skyView{color:#f4d39f}
 #cityAtlas{display:grid;grid-template-columns:minmax(0,1fr) minmax(330px,420px);align-items:stretch;gap:16px 24px;padding:18px 22px 14px;flex:1;min-height:0;height:min(78vh,740px);overflow:hidden}
 #cityAtlas[hidden]{display:none}
 #cityAtlas .mapStage{position:relative;min-width:0;align-self:center}
@@ -336,7 +250,6 @@ dialog p,.source{font-size:13px;color:#58635b;line-height:1.75}
  #cityAtlas aside{max-height:none;margin-top:0}
  #placeDetails{max-height:12vh}
  #viewBrand{gap:9px}
- #viewBrand .seal{height:40px;width:37px;font-size:24px}
  #viewTools button{height:34px;width:38px;font-size:12px}
  #panel h2{display:none}
  #panel .bar button{padding:7px;font-size:13px}
@@ -346,7 +259,6 @@ dialog p,.source{font-size:13px;color:#58635b;line-height:1.75}
 @media(max-width:610px){
  .streetFilters{grid-template-columns:1fr 1fr}
  .streetFilters label:last-child{grid-column:1/-1}
- #viewBrand .seal{display:none}
  .brandLine{font-size:11px;gap:6px}
  #landmarkName{font-size:19px;letter-spacing:.025em}
  #airActions{gap:5px}
@@ -361,7 +273,6 @@ dialog p,.source{font-size:13px;color:#58635b;line-height:1.75}
  #viewTools{right:10px}
  #cityGo{grid-template-columns:1fr;max-height:23vh}
  #cityGo button{padding:9px}
- #tools nav button{padding:0 7px}
 }
 @media(max-height:535px){
  #viewTools{display:flex;align-items:flex-start;gap:5px}
@@ -370,51 +281,10 @@ dialog p,.source{font-size:13px;color:#58635b;line-height:1.75}
  #stops button{height:36px;flex-direction:row}
  #stops button svg,.airHint{display:none}
  #airFoot{bottom:23px}
- #viewBrand .seal{display:none}
 }
 
 
 
-/* Clock tower – museum ride */
-#rideNav,#rideConsole{position:absolute;color:#fffaf0;background:#123632f1;border:1px solid #fff5df47;box-shadow:0 6px 20px #0b251e30;backdrop-filter:blur(13px);border-radius:13px}
-#rideNav{top:var(--edge);right:var(--edge);width:284px}
-#rideOverview{display:block;width:100%;padding:16px 17px 13px;text-align:left;border-radius:12px}
-#rideOverview:hover,#mount:hover{background:#28534b}
-#rideStop{position:absolute;top:5px;right:5px;width:30px;height:30px;border-radius:8px;color:#ffffe8b3;font:22px/30px Arial}
-#rideStop:hover{background:#ffffff21}
-.rideMain,.rideInfo,.detailKicker,.rideStats,#rideConsole,#rideConsole button,#fromClock{display:flex;align-items:center}
-.rideMain{gap:13px;min-height:58px}
-.rideMain svg{width:44px;height:42px;stroke-width:4.15;color:#95f0ce}
-.rideMain strong,.rideMain b{display:block}
-.rideMain strong{font:700 23px/1.25 Arial,'Microsoft YaHei UI',sans-serif;letter-spacing:.01em}
-.rideMain b{font-size:14px;line-height:1.45;margin-top:4px;letter-spacing:.03em}
-.rideDivider{display:block;margin:13px 0 11px;height:4px;background:#fff9df24;border-radius:3px;overflow:hidden}
-#rideProgress{height:100%;display:block;background:#8cebc3;transform:scaleX(0);transform-origin:left;transition:transform .17s}
-.rideInfo{color:#e9e8da;gap:6px;font-size:13px}
-.rideInfo svg{width:16px;height:16px;color:#f6cd8f}
-.rideInfo b{margin-left:auto;font-variant-numeric:tabular-nums;font-size:13px;color:#fff}
-#rideConsole{left:45%;bottom:var(--bottom);transform:translateX(-50%);gap:6px;padding:6px 9px 6px 17px;white-space:nowrap}
-.meter{padding-right:13px;color:#d2e3d6;font:12px Arial}
-.meter strong{font:bold 23px/1 Arial;font-variant-numeric:tabular-nums;color:white}
-.meter b{font:600 11px/1.3 'Microsoft YaHei UI',sans-serif;display:block;color:#9aeccd;letter-spacing:.06em;margin-top:3px}
-#rideConsole button{gap:8px;height:43px;padding:0 13px;border-radius:8px;justify-content:center;font-size:14px;font-weight:600}
-#rideAction{color:#183e34;background:#ffe2ad}
-#rideAction kbd{background:#fffbf0;color:#314f43;border-color:#be9967}
-#rideAction:hover{background:#fff1d2}
-#rideAction.on{background:#a5efcf}
-#rideConsole #mount{padding:0 8px}
-#hud.cycling #context,#hud.cycling #mission{display:none}
-#hud.cycling #tools nav{min-height:42px}
-#hud.cycling #tools nav kbd{display:none}
-#hud.cycling #tools nav button{padding:0 10px}
-#hud.cycling #mini{width:clamp(158px,14vw,245px)}
-#hud.cycling #locate{border-radius:18px}
-#hud.cycling #locate>span{font:600 13px 'Microsoft YaHei UI',sans-serif;letter-spacing:.08em}
-#hud.cycling #locate>span svg{display:none}
-#hud.cycling #locate>span #mapCaption{height:auto;letter-spacing:.06em;font:600 13px 'Microsoft YaHei UI',sans-serif}
-#hud.cycling #tips{animation:none}
-#fromClock{padding:12px 17px;gap:10px;color:#ffdfa7;font-size:14px}
-#fromClock:hover{background:#2a5247}
 #cyclingPlan{display:grid;grid-template-columns:minmax(0,.92fr) minmax(295px,1fr);gap:16px 29px;padding:23px 26px 16px}
 #ridePlan{width:100%;height:auto;align-self:center;max-height:calc(91vh - 158px);object-fit:contain;border-radius:10px;background:#e7e3d3}
 .rideDetails{align-self:center}
@@ -435,97 +305,18 @@ dialog p,.source{font-size:13px;color:#58635b;line-height:1.75}
 #rideCancel{color:#9c4937;background:#eae5d8;margin-top:7px;padding:8px}
 #rideCancel:hover{background:#e1dbcb}
 @media(max-width:1100px){
- #rideConsole{left:44%;padding:5px 7px 5px 12px;gap:3px}
- #rideNav{scale:.91;transform-origin:right top}
- #rideConsole button{padding:0 9px;font-size:13px}
- #hud.cycling #tools nav button{padding:0 8px}
- #hud.cycling #mini{width:145px}
  #panel .bar button{padding:8px 9px}
 }
 @media(max-width:870px){
- #rideConsole{left:auto;right:var(--edge);bottom:calc(var(--bottom) + 55px);transform:none}
- #rideNav{scale:.83}
- #hud.cycling #mini{width:121px}
  #panel .bar kbd{display:none}
  #cyclingPlan{padding:16px;gap:13px}
 }
 @media(max-width:660px){
- #rideNav{top:68px;scale:.77}
  #cyclingPlan{display:block}
  #ridePlan{max-height:37vh}
  .rideDetails{margin:10px 0}
  #itinerary{margin:8px 0}
  #itinerary li{padding-top:3px;padding-bottom:3px}
- #rideConsole{scale:.86;transform-origin:right bottom}
  #panel .bar{padding:7px}
  #panel .bar button{padding:7px 5px;font-size:12px}
- #hud.cycling #mini{bottom:calc(var(--bottom) + 50px);width:108px}
-}
-@media(max-width:428px){
- #rideConsole{bottom:calc(var(--bottom) + 51px);scale:.78}
- #hud.cycling #mini{width:92px}
- #rideConsole #mount{font-size:0;gap:0;padding:0 6px}
- .meter{padding-right:7px}
-}
-
-/* Keep the route name and stop control readable over the 3D scene. */
-#mission:has(+ #clearNav:not([hidden])){padding-right:52px;border-left-color:#79ebce}
-#mission .objective{min-width:0}
-#task,#location-name,#landmarkName{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
-#task{max-width:min(24vw,22em)}
-#location-name{max-width:24vw}
-#clearNav{position:absolute;right:calc(var(--edge) + 9px);top:calc(var(--edge) + 15px);height:34px;width:34px;font:22px/1 Arial;background:#ffffff19;box-shadow:none}
-#clearNav:hover{background:#a53f32}
-#guide span{max-width:32vw;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
-#locate #mapCaption{white-space:nowrap;max-width:90%;overflow:hidden;text-overflow:ellipsis;height:auto}
-#viewBrand{max-width:calc(100vw - 435px)}
-#viewBrand>div{min-width:0}
-#godView svg{color:var(--mint)}
-#tools nav button{white-space:nowrap}
-@media(max-width:1490px){
- #tools nav button{padding:0 8px;gap:5px}
- #tools nav kbd{display:none}
- #context{left:46%}
-}
-@media(max-width:1180px){
- #context{bottom:calc(var(--bottom) + 58px);left:42%}
- #tools nav button{padding:0 7px}
- #hud.cycling #rideConsole{left:auto;right:var(--edge);bottom:calc(var(--bottom) + 55px);transform:none}
-}
-@media(max-width:1060px),(max-height:650px){
- #clearNav{scale:.87;transform-origin:top right;top:calc(var(--edge) + 13px)}
-}
-@media(max-width:880px){
- #viewBrand{max-width:calc(100vw - 355px)}
- #context{left:45%}
- #tools nav button svg{display:none}
- #tools nav :is(#camera,#weather) svg{display:block}
- #fromClock{padding:9px 12px}
- #hud:not(.cycling) #context{bottom:calc(var(--bottom) + 102px)}
- #tools #tips{display:none}
- #task{max-width:20vw}
-}
-@media(max-width:660px){
- #viewBrand{max-width:calc(100vw - 2 * var(--edge))}
- #airActions{top:calc(var(--edge) + 64px)}
- #hud #locate>span svg{display:none}
- #hud #locate #mapCaption{font-size:12px;letter-spacing:1px}
- #hud #mini{bottom:calc(var(--bottom) + 52px);width:98px}
- #hud:not(.cycling) #context{left:auto;right:var(--edge);transform:none;scale:.8;transform-origin:bottom right;bottom:calc(var(--bottom) + 94px)}
- #tools nav button,#hud.cycling #tools nav button{padding:0 clamp(5px,1.7vw,10px)}
- #location-name{max-width:47vw}
- #notice{max-width:90vw;white-space:normal}
- #context #drive:not(:empty){padding:0 8px}
- #prompt button{padding:0 8px}
-}
-@media(max-width:610px){
- #clearNav{scale:.78;top:76px;right:calc(var(--edge) + 7px)}
- #task{max-width:42vw}
- #mission{gap:8px;max-width:118vw}
-}
-@media(max-width:440px){
- #hud:not(.cycling) #context{scale:.74}
- #hud #context #drive:not(:empty){display:none}
- #viewBrand .brandLine{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
- #tools nav,#hud.cycling #tools nav{justify-content:space-evenly;width:calc((100vw - 2 * var(--edge)) / .8)}
 }

@@ -104,7 +104,8 @@ export async function checkAlignment(page,{release=false}={}){
    const q=window.quanzhou
    return data.map(([id,x,z,u,v,width,kind,height=-.009])=>{
     const hits=q.inspectGround((x+u)/2,(z+v)/2)
-    const road=hits.find(hit=>hit.link&&hit.tileLinkIds?.includes(id)&&Math.abs(hit.y-height)<.001)
+    const worldY=height+(q.terrain?.at((x+u)/2,(z+v)/2)??0)
+    const road=hits.find(hit=>hit.link&&hit.tileLinkIds?.includes(id)&&Math.abs(hit.y-worldY)<.001)
     return {id,kind,width,height,detected:!!road,name:road?.name,y:road?.y}
    })
   },[...selected.values()].flat())
@@ -271,9 +272,10 @@ export async function walkApproach(p){
   const {ring}=q.getSceneBuilding(id)
   const center=ring.reduce(([a,b],[x,z])=>[a+x/ring.length,b+z/ring.length],[0,0])
   return {road:q.inspectGround(...road),paving:q.inspectGround((x+u)*.5,(z+v)*.5),
+   base:q.terrain?.at((x+u)*.5,(z+v)*.5)??0,
    center,overBuilding:q.inspectGround(...center),wall:q.wallAt(...center)}
  },{road,strip,id})
- assert.ok(ground.paving.some(hit=>hit.link&&hit.tileLinkIds.includes(id)&&Math.abs(hit.y-(strip[7]??-.009))<.001),'missing loaded approach paving')
+ assert.ok(ground.paving.some(hit=>hit.link&&hit.tileLinkIds.includes(id)&&Math.abs(hit.y-ground.base-(strip[7]??-.009))<.001),'missing loaded approach paving')
  assert.ok(ground.road.some(h=>h.kind==='road'||h.kind==='sidewalk'||h.kind==='oldPaving'||h.link),'missing loaded road geometry')
  assert.ok(ground.overBuilding.some(h=>h.roofCandidate&&h.footprintIds.includes(id)),'no elevated mesh above loaded building footprint')
  const atRoad=await walk(road)

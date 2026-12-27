@@ -1,0 +1,27 @@
+#terrainMeter{display:inline-flex;align-items:center;gap:6px;color:#ffe2a7;white-space:nowrap;cursor:pointer;pointer-events:auto;padding:0 12px;height:40px;font-variant-numeric:tabular-nums}
+#terrainMeter svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
+#terrainPanel{max-height:90dvh;width:min(550px,94vw);padding:24px;border:1px solid #d3c19773;border-radius:18px;box-sizing:border-box;color:#fff5e5;background:linear-gradient(145deg,#203e37,#10282b 66%);font:15px/1.55 "Microsoft YaHei",sans-serif;box-shadow:0 24px 85px #061a1b66}
+#terrainPanel::backdrop{background:#0a21254d;backdrop-filter:blur(4px)}
+#terrainPanel [hidden]{display:none!important}
+#terrainPanel h2{font-size:26px;letter-spacing:.035em;margin:3px 0}
+#terrainPanel p{margin:5px 0 16px;color:#c3d5c9;font-size:14px}
+#terrainPanel button{color:inherit;background:#ffffff0a;border:1px solid #b7d1bb35;cursor:pointer;border-radius:9px;font:inherit;padding:8px}
+#terrainPanel button:disabled{opacity:.38;cursor:default}
+#terrainPanel button:enabled:hover,#terrainPanel [aria-pressed=true]{background:#f1cd8d1a;border-color:#ffda96;color:#ffda96}
+#terrainPanel .ridgeRow{display:flex;justify-content:space-between;align-items:center;gap:8px}
+#terrainPanel .ridgeTag,#terrainPanel a{color:#f1cf92}
+#terrainPanel [data-close]{font-size:24px;line-height:16px}
+#terrainPanel .ridgeProfile{background:#091e2099;border-radius:10px;padding:12px 16px;font-size:13px;color:#cde2d9}
+#terrainPanel .ridgeProfile svg{width:100%;height:auto;display:block;margin:7px auto;border-bottom:1px solid #a4c7ad44;stroke:none;stroke-width:0}
+#terrainPanel .ridgeProfile svg path{fill:#d3ad6222}
+#ridgeStops{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:14px 0}
+#ridgeStops button{font-size:13px;padding:8px 0}
+#terrainPanel small,#terrainPanel details{font-size:12px;color:#b2c7c3}
+#ridgeStops small{display:block;font-variant-numeric:tabular-nums}
+#terrainPanel [data-start]{background:#ffd798;color:#243d36;font-weight:bold}
+#terrainPanel .ridgeActions button,#ridgeHere button{flex:1}
+#terrainPanel .ridgeHint{margin:14px 0;font-size:13px;line-height:1.75}
+#terrainPanel details{margin-top:8px;cursor:pointer}
+#terrainPanel a{font-size:13px}
+#ridgeHere{display:flex;gap:8px;margin-top:10px}
+@media(max-width:760px){#terrainPanel{padding:16px}#ridgeStops{grid-template-columns:repeat(3,1fr)}#terrainMeter{padding:0 7px;height:32px}#terrainMeter kbd{display:none}#terrainPanel h2{font-size:22px}}

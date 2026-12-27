@@ -1,0 +1,171 @@
+{
+  "mapFilesChecked": 127,
+  "mapFilesChanged": [],
+  "terrainInputs": 34,
+  "terrain": {
+    "sha256": "889ac85b65fffc0bc9a2baa97b1e567df23504cdf9c63d1e67acf7c44f69f207",
+    "bytes": 9339744
+  },
+  "before": {
+    "sha256": "51ac2dfc58a771a79e760f017866aa53f0e728f1dc6108f059ff4caec94eb047",
+    "bytes": 68010819
+  },
+  "game": {
+    "sha256": "506cd100e3bf8edb1c0deecae8592f6876b9204bf16051f5fd839c6e22950241",
+    "bytes": 78004759
+  },
+  "web": {
+    "dist\\assets\\arcades-BTrX8_Gn.webp": {
+      "sha256": "dff2fdb467ec65258f05346b4b01177631fd46e6c0ac19af9a00fd418f8f1a62",
+      "bytes": 529124
+    },
+    "dist\\assets\\craft-Bxc-7UqH.webp": {
+      "sha256": "0e357eae3fc1423c0ae7d512be76f0ba9bcba9d865dd7464ca1fc50a1bdd20e2",
+      "bytes": 614268
+    },
+    "dist\\assets\\foliage-BAriO_6R.webp": {
+      "sha256": "baa0a8d0d2d4f02340c46a7cc9efd9b6cc50885f21edc59f53ebc2962a540271",
+      "bytes": 648520
+    },
+    "dist\\assets\\food-DLGzPic8.webp": {
+      "sha256": "85542bcf0da3f95c95b20c7245c36b44cc1c4e45549bf6475dece739893e01f5",
+      "bytes": 524048
+    },
+    "dist\\assets\\front-DvSCzFxP.png": {
+      "sha256": "05d14d7d8bca68add5fbe5ec8af05943dd19efc519ec5a08cd7319ff6c0c3274",
+      "bytes": 2848117
+    },
+    "dist\\assets\\geography-0-9jrHabrI.bin": {
+      "sha256": "e1cfa5db1301d6b822dff68f41bbe8aecebf7e5540f96c368771a21c2f4423eb",
+      "bytes": 282847
+    },
+    "dist\\assets\\geography-1-BmrFelwC.bin": {
+      "sha256": "f85c4cdc2e206b70fe8bc54f0f1df3ea4325b8191a4e81ce0b8275e1a9498351",
+      "bytes": 302587
+    },
+    "dist\\assets\\geography-10-BudG0IpE.bin": {
+      "sha256": "dba869d580d07960390f9447d41d71b5d88d496e57ba3ff3f0e3e12df12fc12a",
+      "bytes": 1466228
+    },
+    "dist\\assets\\geography-11-fcUupLAR.bin": {
+      "sha256": "320a1925bc92d7657069f73fae00cfb9c02c85a24f36ab0697c61595ca813b77",
+      "bytes": 29477
+    },
+    "dist\\assets\\geography-12-CRuNQl0Q.bin": {
+      "sha256": "6c7cd1dcd9517d6f41ca12af2a2a61a404f840254d7181d19cbc5966461a7872",
+      "bytes": 1061790
+    },
+    "dist\\assets\\geography-13-Cn0QJRYb.bin": {
+      "sha256": "1f9c35ba6a6c2a5fcd2aafe54a42817e00e2aee45922c14f9991a5520642faf2",
+      "bytes": 1135612
+    },
+    "dist\\assets\\geography-14-CfSZSFKO.bin": {
+      "sha256": "71ee7a43fdacf9138fdb8a3c6f63ab9f4a99b40dedda8c2537e9747a3834badb",
+      "bytes": 7025777
+    },
+    "dist\\assets\\geography-15-yvKxgzPC.bin": {
+      "sha256": "a2aed0017b1ee2707bfa577b3bdb76bd3dda3876fc891a25f3c5d20ac4194520",
+      "bytes": 2084140
+    },
+    "dist\\assets\\geography-16-CcKwnnkC.bin": {
+      "sha256": "f85b02fb197f6e153110f134996492f34fd9775f250833fb8905ab870d1f04c5",
+      "bytes": 4407209
+    },
+    "dist\\assets\\geography-17-DgHufWnR.bin": {
+      "sha256": "8a278846c38410c533a6dbc821058d150b8fa7187e775d1f53ddb1bad5fb2cb3",
+      "bytes": 4169501
+    },
+    "dist\\assets\\geography-18-CcRK2gIh.bin": {
+      "sha256": "0e002248fac74c196a245abd1cffdf26cdc26f1fd4ca58d560a44ee4603fae9e",
+      "bytes": 21537160
+    },
+    "dist\\assets\\geography-2-z1FteokZ.bin": {
+      "sha256": "b2652c055b577c07413c25c31414df945f5980972663705206b0be731a7ee47b",
+      "bytes": 226385
+    },
+    "dist\\assets\\geography-3-Cf9JrsnG.bin": {
+      "sha256": "f42e4b2dbe80ffad6f0ed890778486b4abd7dd252591f4a4cfab4817a02c0780",
+      "bytes": 172779
+    },
+    "dist\\assets\\geography-4-CTSf7Rcw.bin": {
+      "sha256": "d25b7ba7a0676102a42196d0b2891241b42a72a87eabc4d22666750356e2900c",
+      "bytes": 1362658
+    },
+    "dist\\assets\\geography-5-HFIpgeoe.bin": {
+      "sha256": "8c73f48af4b52b6fcc2a994af0ecf2bc26dfad13c9fb35d51d050f4d185f1cc2",
+      "bytes": 371633
+    },
+    "dist\\assets\\geography-6-CrVQeXVt.bin": {
+      "sha256": "21dfd3081a5347d1da42611b08efe5376f7a515f478437e701b4bc451d1010d0",
+      "bytes": 46395
+    },
+    "dist\\assets\\geography-7-DGu_cYNC.bin": {
+      "sha256": "b4dc05c665b17d8b0e6b6ef244eb1514b3854ddf2357ef6fafce325168714ab7",
+      "bytes": 169948
+    },
+    "dist\\assets\\geography-8-CXz7NMI3.bin": {
+      "sha256": "880d15b5f7247563d1b3154f749f2766056dbcae0c32d04a3a0603e62c566f01",
+      "bytes": 192930
+    },
+    "dist\\assets\\geography-9-By6rWin_.bin": {
+      "sha256": "88acd1c5df1032f4b28b28297a2f2c922d4207af43ea1ac2d30450687935778f",
+      "bytes": 652944
+    },
+    "dist\\assets\\homes-DtbdCRDC.webp": {
+      "sha256": "59d07f08ca19012d247ce559466cfb057f39d17c1a2e718268a320b16d7eca6b",
+      "bytes": 688720
+    },
+    "dist\\assets\\index-DDrBVVgt.js": {
+      "sha256": "f81e681cc199940bb1827bc95b6d4871dd3cd2e45636665fdef9df07cd481eb6",
+      "bytes": 3032593
+    },
+    "dist\\assets\\index-DFrq4zwu.css": {
+      "sha256": "1fadc434d91b1b7aa7ce222f78f5457cb65ab1895146aaa676468eeaa0a14202",
+      "bytes": 145922
+    },
+    "dist\\assets\\masonry-DEOuLTbk.webp": {
+      "sha256": "df3ed6aebaecf2e7ddf087aca14752b6b6c44ba8233cbfba6d10ac8cd6547c80",
+      "bytes": 607634
+    },
+    "dist\\assets\\neighborhood-BLc4AoTv.webp": {
+      "sha256": "b1d68ca976bffed7835437d4a1b46e5d25772e178e75b528f139aee7416442ad",
+      "bytes": 561812
+    },
+    "dist\\assets\\services-CC3k40tc.webp": {
+      "sha256": "b0e8f31f14b2fc7fe7496951669e86bf8014fe5a6d2953cc0ef1c594ab45471c",
+      "bytes": 497476
+    },
+    "dist\\assets\\street-DjgjEQmQ.webp": {
+      "sha256": "2f1200d4d7fb80aa0a08478b818c1e86077a556499c3b787b75b660e598dda16",
+      "bytes": 364054
+    },
+    "dist\\assets\\west100-CYOFDv9M.js": {
+      "sha256": "45cc29946c9f3af84a1d9e8e0f51a3aa7a2e68436357e01f6cacc8d8a76e09ea",
+      "bytes": 9503
+    },
+    "dist\\index.html": {
+      "sha256": "eedfbf22ebfd4dcaff06e002f9c27254c45d8a710519ac165684ded609c801ac",
+      "bytes": 22398
+    },
+    "dist\\region.json": {
+      "sha256": "69aa42b8fa7c5e70dc7032d7088999c3e33ea7158423cdce5cca520876ca8ebe",
+      "bytes": 1486693
+    },
+    "dist\\west.json": {
+      "sha256": "d6edc866ca86d66e7ccd6329219dc11056c69b06df3d9ab31c634ad75f2932ad",
+      "bytes": 567502
+    }
+  },
+  "startupMs": 7871,
+  "surveyBefore": {
+    "主要公路": 27,
+    "其他道路": 49,
+    "步行与台阶": 67
+  },
+  "surveyAfter": {
+    "主要公路": 0,
+    "其他道路": 5,
+    "步行与台阶": 67
+  },
+  "flaggedNew": []
+}

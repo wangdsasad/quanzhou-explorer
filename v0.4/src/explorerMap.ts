@@ -2,6 +2,8 @@ import type {Pair} from './geometry'
 import type {ExplorerOptions,Live,POI} from './explorerTypes'
 import {buildingDirectory,buildingID,inside,landmarkAnchors,reviewed,sceneData,streetPaint,type BuildingLink} from './explorerScene'
 import {aqua,color,glyph,gold,gps,isFront,symbol} from './explorerIcons'
+import {lines,matchesLine,routeStops} from './transit/routes'
+import {viaPoints} from './transit/shape'
 
 type Pen=CanvasRenderingContext2D
 type Rect=[number,number,number,number]
@@ -19,6 +21,17 @@ const extent=(line:Pair[]):Rect=>{
 }
 const tau=2*Math.PI
 const font='"Microsoft YaHei UI","PingFang SC",sans-serif'
+const cityInks={
+  ground:'#1d292e',water:['#154859','#286073'],park:['#29493e','#365a49'],
+  block:['#344148','#48545a'],front:['#665840','#ac9160'],lane:'#66908d',
+  roads:['#526269','#64747b','#849199','#a9b2b2'],curb:'#142024'
+}
+const radarInks={
+  ground:'#211d38',water:['#16465f','#216582'],park:['#284758','#396174'],
+  block:['#40385c','#51486c'],front:['#604466','#8c6480'],lane:'#706595',
+  roads:['#6b628b','#887da5','#aa9fca','#cdc3ea'],curb:'#171329',
+  route:'#ff6595',cursor:'#62f4dd'
+}
 function circle(g:Pen,x:number,y:number,r:number,fill:string,stroke='',width=1){
   g.beginPath();g.arc(x,y,r,0,tau);g.fillStyle=fill;g.fill()
   if(stroke){g.strokeStyle=stroke;g.lineWidth=width;g.stroke()}
@@ -132,22 +145,24 @@ export function cartography(o:ExplorerOptions){
 
   function base(g:Pen,v:View,mini=false){
     g.save()
-    const {w,h,k}=v,visible=bounds(v,22)
-    g.fillStyle='#1d292e';g.fillRect(0,0,w,h)
+    const {w,h,k}=v,visible=bounds(v,22),inks=mini?radarInks:cityInks
+    g.fillStyle=inks.ground;g.fillRect(0,0,w,h)
     g.translate(w/2,h/2);g.scale(k,k);g.translate(-v.x,-v.z)
     g.lineJoin='round';g.lineCap='round'
     const patches=land.near(visible)
     for(const water of [false,true]){
-      g.fillStyle=water?'#154859':'#29493e';g.strokeStyle=water?'#286073':'#365a49';g.lineWidth=.9/k
+      const [fill,stroke]=water?inks.water:inks.park
+      g.fillStyle=fill;g.strokeStyle=stroke;g.lineWidth=.9/k
       for(const shape of patches)if(shape.water===water){g.fill(shape.path,'evenodd');g.stroke(shape.path)}
     }
     const {shapes,local,paths}=baseLayer(v)
     if(k>=.13){
       for(const special of [false,true]){
+        const [fill,stroke]=special?inks.front:inks.block
         g.beginPath()
         for(const h of shapes)if(h.special===special){trace(g,h.ring);g.closePath()}
-        g.fillStyle=special?'#665840':'#344148';g.fill()
-        if(k>.42){g.strokeStyle=special?'#ac9160':'#48545a';g.lineWidth=.65/k;g.stroke()}
+        g.fillStyle=fill;g.fill()
+        if(k>.42){g.strokeStyle=stroke;g.lineWidth=.65/k;g.stroke()}
       }
     }
 
@@ -165,9 +180,9 @@ export function cartography(o:ExplorerOptions){
           if(!widths.has(width))widths.set(width,[])
           widths.get(width)!.push(r)
         }
-        g.strokeStyle=layer?['#526269','#64747b','#849199','#a9b2b2'][i]:'#142024'
+        g.strokeStyle=layer?inks.roads[i]:inks.curb
         for(const [metres,rows] of widths){
-          const width=Math.max([.9,1.45,2.1,3.4][i]*(k<.07?.48:mini?1.55:1),metres*k)
+          const width=Math.max([.9,1.45,2.1,3.4][i]*(k<.07?.48:mini?2.3:1),metres*k)
           g.lineWidth=(width+(layer?0:Math.min(3,width*.64)))/k
           g.beginPath()
           for(const r of rows)trace(g,r.line)
@@ -182,7 +197,7 @@ export function cartography(o:ExplorerOptions){
     }
     g.setLineDash([]);g.lineCap='round'
     if(paths.length){
-      g.strokeStyle='#66908d';g.lineWidth=Math.max(.95/k,.98);g.beginPath()
+      g.strokeStyle=inks.lane;g.lineWidth=Math.max(.95/k,.98);g.beginPath()
       for(const link of paths)trace(g,link.path)
       g.stroke()
     }
@@ -215,9 +230,9 @@ export function cartography(o:ExplorerOptions){
   }
   function guidance(g:Pen,v:View,live:Live,mini=false){
     if(live.route?.ok){
-      line(g,v,live.route.path,gps,mini?9:5)
+      line(g,v,live.route.path,mini?radarInks.route:gps,mini?9:5)
       const last=live.route.path.at(-1)
-      if(last)circle(g,...project(v,{x:last[0],z:last[1]}),mini?8:5,'#412d68','#f1e4ff',2)
+      if(last)circle(g,...project(v,{x:last[0],z:last[1]}),mini?8:5,mini?radarInks.route:'#412d68','#f1e4ff',2)
     }
     if(!live.waypoint)return
     const id=buildingID(live.waypoint)
@@ -225,25 +240,28 @@ export function cartography(o:ExplorerOptions){
     const [x,y]=id?project(v,{x:live.waypoint.door[0],z:live.waypoint.door[1]}):project(v,live.waypoint)
     if(mini){
       const a=v.w/2,b=v.h/2,dx=x-a,dy=y-b
-      const f=Math.max(1,Math.abs(dx)/(a*.79),Math.abs(dy)/(dy>0?b*.53:b*.76))
+      // Clamp along the bearing, leaving room for the diamond and compass rim.
+      const f=Math.max(1,Math.hypot(dx,dy)/(Math.min(a,b)*.82))
       g.save();g.translate(a+dx/f,b+dy/f);g.rotate(Math.PI/4)
-      g.fillStyle=gps;g.strokeStyle='#fff';g.lineWidth=3;g.fillRect(-10,-10,20,20);g.strokeRect(-10,-10,20,20);g.restore()
+      g.fillStyle=radarInks.route;g.strokeStyle=radarInks.curb;g.lineWidth=8;g.strokeRect(-10,-10,20,20)
+      g.strokeStyle='#fff';g.lineWidth=3;g.fillRect(-10,-10,20,20);g.strokeRect(-10,-10,20,20);g.restore()
     }else circle(g,x,y,24,'#bc91ff30',gps,2.5)
   }
   function cursor(g:Pen,v:View,live:Live,mini=false){
     const [x,y]=project(v,live)
     g.save();g.translate(x,y);g.rotate(Math.PI-live.yaw)
-    if(mini)g.scale(1.8,1.8)
+    if(mini)g.scale(2,2)
     const grad=g.createRadialGradient(0,0,0,0,0,69)
-    grad.addColorStop(0,'#39e5e6a6');grad.addColorStop(1,'#39e5e600')
+    const glow=mini?radarInks.cursor:'#39e5e6'
+    grad.addColorStop(0,glow+(mini?'dc':'a6'));grad.addColorStop(1,glow+'00')
     g.beginPath();g.moveTo(0,0);g.arc(0,0,69,-2.22,-.92);g.fillStyle=grad;g.fill()
-    circle(g,0,0,18,'#3cdcdc32','#67f8f685')
+    if(mini)circle(g,0,0,18,'#211d3866',glow+'80')
+    else circle(g,0,0,18,'#3cdcdc32','#67f8f685')
     g.beginPath();g.moveTo(0,-13);g.lineTo(8.8,8.8);g.lineTo(0,5);g.lineTo(-8.8,8.8);g.closePath()
-    g.lineJoin='round';g.strokeStyle='#0b2f39';g.lineWidth=5;g.stroke()
-    g.fillStyle='#33dedf';g.fill();g.strokeStyle='#efffff';g.lineWidth=2;g.stroke();g.restore()
+    g.lineJoin='round';g.strokeStyle=mini?radarInks.curb:'#0b2f39';g.lineWidth=mini?6:5;g.stroke()
+    g.fillStyle=mini?radarInks.cursor:'#33dedf';g.fill();g.strokeStyle='#efffff';g.lineWidth=2;g.stroke();g.restore()
   }
-  function badge(g:Pen,x:number,y:number,p:POI,r:number,active=false){
-    const ink=active?gold:color(p)
+  function badge(g:Pen,x:number,y:number,p:POI,r:number,active=false,ink=active?gold:color(p)){
     circle(g,x,y,r+2,'#101a20cf')
     circle(g,x,y,r,active?ink:'#17242b',ink,active?2.5:1.6)
     g.save();g.translate(x,y);g.scale(r/16,r/16);g.translate(-12,-12)
@@ -278,6 +296,7 @@ export function cartography(o:ExplorerOptions){
   }
   function pick(v:View,x:number,y:number){
     const hit=hits.find(h=>Math.hypot(h.x-x,h.y-y)<h.r+5||h.label&&overlaps(h.label,box(x,y,1)))
+    if(hit?.points[0].category==='公交站')return hit.points
     const [wx,wz]=unproject(v,x,y)
     if(v.k>=1.25||selectedBuilding){
       const found=buildings.near(box(wx,wz,.01)).filter(b=>directory.has(b.id)&&inside(b.ring,wx,wz))
@@ -296,7 +315,48 @@ export function cartography(o:ExplorerOptions){
     }
     return nearest?[nearest]:[]
   }
-  function draw(g:Pen,v:View,live:Live,chosen:POI|undefined,allowed:Set<POI>|undefined,avoid:Rect[]){
+  // These are schematic connections between stops, never walking directions.
+  // Keep parallel services distinct on common segments, even in reverse order.
+  function transitLayer(g:Pen,v:View,lineId:string){
+    const stops=new Map(o.bus.points.map(p=>[p.name,project(v,p)]))
+    const links=new Map<string,{a:Pair;b:Pair;colors:string[]}>()
+    const active=new Set<string>()
+    for(const row of lines){
+      if(!matchesLine(row,lineId))continue
+      const path=routeStops(row)
+      for(const name of path)active.add(name)
+      for(let i=1;i<path.length;i++){
+        const u=path[i-1],w=path[i],a=stops.get(u),b=stops.get(w)
+        if(!a||!b)continue
+        const route=[a,...viaPoints(u,w).map(([x,z])=>project(v,{x,z})),b]
+        for(let j=1;j<route.length;j++){
+          const a=route[j-1],b=route[j]
+          const key=[a.join(','),b.join(',')].sort().join('|')
+          if(!links.has(key))links.set(key,{a,b,colors:[]})
+          const palette=links.get(key)!.colors
+          if(!palette.includes(row.color))palette.push(row.color)
+        }
+      }
+    }
+    g.save();g.lineCap='round'
+    for(const edging of [true,false])for(const {a,b,colors} of links.values()){
+      const dx=b[0]-a[0],dy=b[1]-a[1],d=Math.hypot(dx,dy)||1
+      const stroke=(offset:number,ink:string,width:number)=>{
+        const x=dy/d*offset,y=-dx/d*offset
+        g.beginPath();g.moveTo(a[0]+x,a[1]+y);g.lineTo(b[0]+x,b[1]+y)
+        g.strokeStyle=ink;g.lineWidth=width;g.stroke()
+      }
+      const width=Math.min(4,1.7+v.k*20,12/colors.length)
+      if(edging)stroke(0,'#ebfff7bf',colors.length*width+1.6)
+      else colors.forEach((ink,i)=>stroke((i-(colors.length-1)/2)*width,ink,width))
+    }
+    for(const [name,p] of stops){
+      if(!active.has(name))continue
+      circle(g,...p,v.k<.032?2.4:4.5,'#e5fff2','#1b373b',1.7)
+    }
+    g.restore()
+  }
+  function draw(g:Pen,v:View,live:Live,chosen:POI|undefined,allowed:Set<POI>|undefined,avoid:Rect[],busLine?:string){
     const {k,w,h}=v
     rendered=base(g,v)
     visibleRoads=streetLines.near(bounds(v,22)).filter(r=>!allowed||!!r.street&&allowed.has(r.street))
@@ -311,13 +371,15 @@ export function cartography(o:ExplorerOptions){
         circle(g,...project(v,{x,z}),5,'#17252b','#ffbf78',2)
       }
     }
+    if(busLine!==undefined)transitLayer(g,v,busLine)
     guidance(g,v,live)
     selectedBuilding=buildingID(chosen)||buildingID(live.waypoint)
     highlightBuilding(g,v,selectedBuilding)
     const [px,py]=project(v,live),occupied:Rect[]=[box(px,py,21),...avoid]
     const vacant=(b:Rect)=>b[0]>2&&b[1]>2&&b[2]<w-2&&b[3]<h-2&&!occupied.some(other=>overlaps(b,other))
     hits=[]
-    const visible=k<.09&&!allowed?landmarks:marks.near(bounds(v,38))
+    const overview=busLine!==undefined&&k<.032
+    const visible=busLine!==undefined?o.bus.points:k<.09&&!allowed?landmarks:marks.near(bounds(v,38))
     const candidates=visible.filter(p=>(!allowed||allowed.has(p))&&p.id!==chosen?.id&&p.id!==live.waypoint?.id)
     const rank=(p:POI)=>p.kind==='street'?2:isFront(p)?1:0
     const primary=(p:POI)=>p.kind==='site'||p.kind==='old'&&p.index!==undefined
@@ -330,7 +392,7 @@ export function cartography(o:ExplorerOptions){
       if(x< -30||y< -30||x>w+30||y>h+30)continue
       const active=priority.includes(p),level=rank(p)
       if(!active&&!allowed&&(level===2&&k<.42||level===1&&k<1.35))continue
-      const r=active?17:level===0?14:level===1?11:9
+      const r=active?17:p.category==='公交站'&&k<.14?8:level===0?14:level===1?11:9
       let anchor:Pair|undefined
       const d=Math.hypot(x-px,y-py)
       if(d<r+23){
@@ -366,9 +428,11 @@ export function cartography(o:ExplorerOptions){
       }
       if(active)circle(g,x,y,25,'#ffd18b24',gold,1.5)
       if(points.length>1){
-        circle(g,x,y,15,'#17242b',color(p),2)
-        circle(g,x,y,11,color(p)+'22')
-        text(g,String(points.length),x,y+1,color(p),12)
+        circle(g,x,y,overview?10:15,'#17242b',color(p),2)
+        circle(g,x,y,overview?7:11,color(p)+'22')
+        text(g,String(points.length),x,y+1,color(p),overview?10:12)
+      }else if(p.category==='公交站'&&r===8){
+        circle(g,x,y,overview?4:6,aqua,'#192d32',1.8)
       }else if(rank(p)===2&&!active&&!allowed&&p!==live.waypoint){
         circle(g,x,y,4,'#9cbfd7','#202d36',1.6)
       }else badge(g,x,y,p,r,active)
@@ -411,6 +475,7 @@ export function cartography(o:ExplorerOptions){
 
   // A larger north-up backing canvas allows smooth movement without re-tracing the city.
   const backing=document.createElement('canvas'),buffer=backing.getContext('2d')!
+  const radarMarks:{x:number,y:number,r:number,p:POI}[]=[]
   let previous:View|undefined,lastFrame='',lastRoute:Pair[]|undefined
   function radar(canvas:HTMLCanvasElement){
     const live=o.live(),{width:w,height:h}=canvas
@@ -423,20 +488,32 @@ export function cartography(o:ExplorerOptions){
       previous={...v,w:w*2,h:h*2};backing.width=w*2;backing.height=h*2
       canvas.dataset.extentMeters=String(Math.round(w/k))
       base(buffer,previous,true)
+      radarMarks.length=0
       const done:Rect[]=[]
-      const points=marks.near(bounds(previous)).filter(p=>p.kind!=='street')
+      const points=[...o.bus.points,...marks.near(bounds(previous)).filter(p=>p.kind!=='street')]
       for(const p of points.sort((a,b)=>Number(isFront(a))-Number(isFront(b)))){
         const [x,y]=project(previous,p),r=isFront(p)?6:21
+        if(x<0||y<0||x>previous.w||y>previous.h)continue
         const b=box(x,y,r+4)
         if(done.some(rect=>overlaps(b,rect)))continue
         done.push(b)
-        if(r===6)circle(buffer,x,y,r,aqua,'#1c282e',3)
-        else badge(buffer,x,y,p,r)
+        radarMarks.push({x,y,r,p})
       }
     }
     g.save();g.setTransform(1,0,0,1,0,0)
     const [u,t]=project(previous,live)
     g.drawImage(backing,u-w/2,t-h/2,w,h,0,0,w,h)
+    // Keep symbols whole at the moving circular edge and clear of the player.
+    const radius=Math.min(w,h)/2
+    for(const {x,y,r,p} of radarMarks){
+      const dx=x-u,dy=y-t,d=Math.hypot(dx,dy)
+      const room=Math.min(d-32,radius-d-4)-r
+      if(room<=0||p.id===live.waypoint?.id)continue
+      g.globalAlpha=Math.min(1,room/12)
+      if(r===6)circle(g,w/2+dx,h/2+dy,r,aqua,radarInks.curb,3)
+      else badge(g,w/2+dx,h/2+dy,p,r,true,color(p))
+    }
+    g.globalAlpha=1
     guidance(g,v,live,true);highlightBuilding(g,v,buildingID(live.waypoint),true);cursor(g,v,live,true);g.restore()
   }
   const visibleIDs=()=>({buildings:drawnBuildings,roads:drawnRoads,links:drawnLinks,radar:{buildings:radarBuildings,roads:radarRoads,links:radarLinks}})

@@ -1,8 +1,8 @@
 #godFlight {
-  --gf-glass: #102f2eef;
+  --gf-glass: #19152cee;
   --gf-edge: clamp(12px, 2vw, 34px);
-  --gf-mint: #a6f2d9;
-  --gf-paper: #fae6bd;
+  --gf-mint: #62f4dd;
+  --gf-paper: #ffb499;
   position: fixed;
   inset: 0;
   z-index: 3;
@@ -15,7 +15,7 @@
 #godFlight[hidden], #godFlight [hidden] { display: none }
 #godFlight :is(button,a) { pointer-events: auto }
 #godFlight button { font-weight: 600; white-space: nowrap; border-radius: 8px; touch-action: manipulation }
-#godFlight button:hover { background: #315752 }
+#godFlight button:hover { background: #453153 }
 #godFlight button:disabled { opacity: .35; cursor: default }
 #godFlight :is(.gf-panel,.gf-actions button,.gf-touch button,.gf-target) {
   background: var(--gf-glass);
@@ -52,7 +52,7 @@
 #godFlight .gf-actions { gap: 8px }
 #godFlight .gf-actions button { gap: 7px; height: 44px; padding: 0 14px }
 #godFlight .gf-actions svg { width: 18px; height: 18px }
-#godFlight .gf-actions [data-gf=land], #godFlight .gf-rates [aria-pressed=true] { background: var(--gf-paper); color: #193b36 }
+#godFlight .gf-actions [data-gf=land], #godFlight .gf-rates [aria-pressed=true] { background: var(--gf-paper); color: #19152c }
 #godFlight .gf-actions [data-gf=land]:hover, #godFlight .gf-rates [aria-pressed=true]:hover { background: #fff0d4 }
 #godFlight [data-gf=land] kbd { border-color: #4a5d4b66; color: inherit }
 #godFlight .gf-target { grid-column: 1; justify-self: start; max-width: min(80vw,420px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 7px 13px; color: var(--gf-paper); font-size: 13px }
@@ -65,8 +65,7 @@
   justify-items: center;
   gap: 10px;
 }
-#godFlight .gf-help { gap: 17px; text-shadow: 0 1px 3px #0f2529, 0 1px 6px #031b22; font-size: 13px }
-#godFlight .gf-help kbd { background: #132e2cb3 }
+#godFlight .gf-help {gap:8px;font-size:13px;padding:8px 14px}
 #godFlight .gf-rates { padding: 5px; gap: 3px }
 #godFlight .gf-rates button { min-width: 62px; height: 38px }
 #godFlight .gf-adjust { border-left: 1px solid #fff3; margin-left: 4px; padding-left: 6px }
@@ -85,8 +84,6 @@
   #godFlight .gf-actions button { height: 39px; font-size: 13px }
 }
 @media (max-width: 610px) {
-  #godFlight .gf-help { display: grid; grid-template-columns: auto auto; gap: 5px 20px }
-  #godFlight .gf-help span:last-child { grid-column: span 2; text-align: center }
   #godFlight .gf-compass { display: none }
   #godFlight .gf-instruments { gap: 7px }
   #godFlight .gf-reading { padding-left: 7px; min-width: 60px; font-size: 11px }
@@ -105,10 +102,9 @@
   #godFlight .gf-adjust button { min-width: 33px }
 }
 @media (pointer: coarse) {
-  #godFlight .gf-help { display: none }
   #godFlight .gf-touch {
     position: absolute;
-    inset: auto var(--gf-edge) 98px;
+    inset: auto var(--gf-edge) calc(max(32px,4.6vh) + 107px);
     display: grid;
     grid-template-columns: repeat(3,44px) 1fr 44px;
     gap: 5px;
@@ -123,7 +119,7 @@
   #godFlight [data-hold=KeyD] { grid-area: 2 / 3 }
 }
 @media (max-height: 510px) {
-  #godFlight .gf-touch { bottom: 89px }
-  #godFlight .gf-help, #godFlight .gf-target { display: none }
+  #godFlight .gf-touch { bottom: 129px }
+  #godFlight .gf-target { display: none }
   #godFlight .gf-dock { bottom: 28px }
 }

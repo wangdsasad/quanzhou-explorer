@@ -1,0 +1,188 @@
+#busPanel{
+  --bp-ink:#163f39;--bp-accent:#176451;--bp-muted:#60736b;--bp-line:#dddcd0;--bp-gold:#ffe0a3;--bp-pad:clamp(20px,3vw,34px);
+  padding:0;width:min(904px,95vw);height:min(662px,93dvh);max-width:none;max-height:none;
+  border:1px solid #f6ebd55c;border-radius:19px;background:#fffdf7;color:var(--bp-ink);box-shadow:0 18px 65px #09272180;
+  overflow:hidden;font:14px/1.5 "Microsoft YaHei UI","PingFang SC",sans-serif;color-scheme:light
+}
+#busPanel::backdrop{background:#0c252758;backdrop-filter:blur(5px)}
+#busPanel[open]{display:flex;flex-direction:column}
+#busPanel [hidden]{display:none!important}
+#busPanel button{font:inherit;cursor:pointer;color:inherit;background:none;border:none;padding:0;display:flex;align-items:center;gap:8px}
+#busPanel button:focus-visible,#busPanel summary:focus-visible{outline:2px solid #b2682a;outline-offset:-2px}
+#busPanel small{font-size:12px;color:var(--bp-muted)}
+#busPanel .bp-hero{position:relative;flex:none;overflow:hidden;background:linear-gradient(117deg,#113d38,#1b5a50);color:#fff8e5;padding:18px var(--bp-pad) 21px}
+#busPanel .bp-postcard{position:absolute;bottom:0;right:0;width:auto;height:100%;max-width:58%;fill:none;stroke:none;stroke-width:1;pointer-events:none;mask-image:linear-gradient(90deg,transparent,#000 29%)}
+#busPanel .bp-brand,#busPanel .bp-title,#busPanel .bp-title button{position:relative;display:flex;align-items:center;gap:10px}
+#busPanel .bp-brand{font-size:14px;letter-spacing:.13em;color:var(--bp-gold);font-weight:700}
+#busPanel .bp-brand span{font:600 10px Arial,sans-serif;opacity:.85;letter-spacing:.17em}
+#busPanel .bp-brand svg{width:22px;height:22px}
+#busPanel .bp-title{margin-top:10px;outline:none;line-height:1.3;width:fit-content}
+#busPanel .bp-title strong{font-size:26px;letter-spacing:.04em}
+#busPanel .bp-title span{font-size:12px;letter-spacing:.04em;border:1px solid #e3edd85c;padding:3px 7px;border-radius:5px;color:#f5f5db;white-space:nowrap}
+#busPanel .bp-title button:hover{color:var(--bp-gold)}
+#busPanel [data-bus-action=close]{position:absolute;top:16px;right:18px;justify-content:center;width:36px;height:36px;border-radius:50%;background:#08292378;border:1px solid #ffffff47}
+#busPanel [data-bus-action=close]:hover{background:#17483c}
+#busPanel .bp-body{flex:1;display:grid;grid-template-columns:38% 1fr;min-height:0}
+#busPanel .bp-directory,#busPanel .bp-side{display:flex;flex-direction:column;min-width:0;min-height:0}
+#busPanel .bp-directory{border-right:1px solid var(--bp-line);background:#f3f1e8}
+#busPanel .bp-tabs{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 20px;border-bottom:1px solid var(--bp-line)}
+#busPanel .bp-tabs button{justify-content:center;font-weight:600;height:51px;position:relative;color:var(--bp-muted)}
+#busPanel .bp-tabs button:hover,#busPanel .bp-tabs button[aria-pressed=true]{color:var(--bp-accent)}
+#busPanel .bp-tabs button[aria-pressed=true]:after{content:"";position:absolute;background:var(--bp-accent);height:3px;width:64%;border-radius:2px;bottom:-1px}
+#busPanel .bp-search{margin:15px 18px 10px;border:1px solid #cfcec1;border-radius:10px;display:flex;align-items:center;background:#fffef9;gap:9px;padding:0 12px;height:40px;flex:none;color:var(--bp-muted)}
+#busPanel .bp-search:focus-within{border-color:var(--bp-accent);box-shadow:0 0 0 2px #23645514}
+#busPanel .bp-search input{border:none;outline:none;font:inherit;width:100%;min-width:0;height:100%;padding:0;color:var(--bp-ink);background:none}
+#busPanel .bp-search input::-webkit-search-cancel-button{display:none}
+#busPanel .bp-search svg{width:17px;height:17px}
+#busPanel .bp-search button{height:100%}
+#busPanel .bp-list,#busPanel .bp-detail{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-color:#bacac0 transparent;scrollbar-width:thin}
+#busPanel .bp-list{padding:0 10px 10px}
+#busPanel .bp-list button,#busPanel .bp-routes button{width:100%;min-height:49px;padding:11px 13px;text-align:left;border-radius:10px}
+#busPanel .bp-list button:hover,#busPanel .bp-routes button:hover,#busPanel .bp-diagram button:enabled:hover{background:#e8eae0}
+#busPanel .bp-list button[aria-pressed=true]{background:#d8e8dc;box-shadow:inset 3px 0 0 var(--bp-accent)}
+#busPanel .bp-name{display:block;flex:auto;min-width:0}
+#busPanel .bp-name strong{display:block;font-size:15px;font-weight:600;line-height:1.4}
+#busPanel .bp-name small{display:block;margin-top:3px}
+#busPanel .bp-meta{font-size:12px;color:#466659;white-space:nowrap}
+#busPanel .bp-list button>svg,#busPanel .bp-routes button>svg{opacity:.63;width:15px;height:15px}
+#busPanel .bp-empty{padding:24px 5px;text-align:center;color:var(--bp-muted)}
+#busPanel .bp-detail{padding:24px var(--bp-pad)}
+#busPanel .bp-heading,#busPanel .bp-detail-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#busPanel .bp-heading{font-size:18px;font-weight:bold}
+#busPanel .bp-heading small{font-size:13px;font-weight:500}
+#busPanel .bp-heading strong,#busPanel .bp-multi>span,#busPanel .bp-multi+.bp-options .bp-choices{display:none}
+#busPanel .bp-multi strong{display:block}
+#busPanel .bp-options select{display:none;max-width:100%;font:inherit;font-size:13px;border:1px solid #b4c9ba;border-radius:7px;background:#edf4ea;color:var(--bp-accent);margin-top:10px;height:36px;padding:0 6px}
+#busPanel .bp-multi+.bp-options select{display:block;width:100%}
+#busPanel .bp-place{display:flex;align-items:center;gap:15px;padding:3px 0 22px;margin-bottom:21px;border-bottom:1px dashed #cacabb}
+#busPanel .bp-place .bp-name strong{font-size:23px}
+#busPanel .bp-place svg{width:43px;height:43px;padding:10px;color:var(--bp-accent);background:#e4ecdf;border-radius:50%}
+#busPanel .bp-routes{margin-top:12px;display:grid;gap:6px}
+#busPanel .bp-routes button{background:#f5f3eb;gap:16px}
+#busPanel .bp-list [data-bus-line] .bp-name strong,#busPanel .bp-routes .bp-name strong{font-size:13px}
+#busPanel .bp-badge{display:inline-grid;place-items:center;white-space:nowrap;color:white;background:var(--bus-color);font:700 13px/22px "Microsoft YaHei UI",sans-serif;border-radius:5px;padding:1px 8px}
+#busPanel .bp-list .bp-badge,#busPanel .bp-routes .bp-badge{min-width:64px;font-size:12px;line-height:25px}
+#busPanel .bp-choices{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+#busPanel .bp-choices button{border:1px solid var(--bp-line);background:#f7f6ef;display:grid;gap:5px;border-radius:9px;padding:8px;justify-items:center}
+#busPanel .bp-choices button{min-width:0;max-width:100%}
+#busPanel .bp-choices button>span{display:flex;gap:3px;align-items:center;flex-wrap:wrap;justify-content:center}
+#busPanel .bp-choices button:hover{border-color:var(--bp-muted)}
+#busPanel .bp-choices button[aria-pressed=true]{background:#edf4ea;border-color:var(--bp-accent);box-shadow:inset 0 0 0 .5px var(--bp-accent)}
+#busPanel .bp-choices .bp-badge,#busPanel .bp-connect .bp-badge{font-size:12px;padding:0 6px;line-height:22px}
+#busPanel .bp-choices svg{width:14px;height:14px}
+#busPanel .bp-journey{margin-top:22px}
+#busPanel .bp-leg,#busPanel .bp-arrival{position:relative;padding-left:35px}
+#busPanel .bp-leg{padding-bottom:24px}
+#busPanel .bp-leg:before,#busPanel .bp-diagram button:before{content:"";position:absolute;left:10px;top:13px;bottom:-13px;background:var(--bus-color);width:4px;opacity:.8}
+#busPanel .bp-point{display:flex;align-items:flex-start;gap:10px;line-height:26px;font-size:17px}
+#busPanel .bp-point:before,#busPanel .bp-diagram button:after,#busPanel .bp-via:before{content:"";position:absolute;left:4px;top:5px;border-radius:50%;width:16px;height:16px;box-sizing:border-box;border:4px solid var(--bus-color);background:#fffdf7}
+#busPanel .bp-point>span:last-child{flex:none;font-size:12px;color:#406458;background:#e3eee5;line-height:21px;margin-top:2px;border-radius:5px;padding:0 7px}
+#busPanel .bp-arrival{--bus-color:#ac4c33}
+#busPanel .bp-arrival .bp-name{flex:none;max-width:calc(100% - 55px)}
+#busPanel .bp-arrival .bp-name strong{font-size:17px;line-height:26px}
+#busPanel .bp-arrival>span:last-child{color:#983d2d;background:#f8e6da}
+#busPanel .bp-direction{display:flex;align-items:center;gap:10px;font-size:14px}
+#busPanel .bp-leg .bp-direction{margin-top:10px}
+#busPanel .bp-journey summary{margin-top:12px;display:flex;align-items:center;gap:6px;width:fit-content;list-style:none;cursor:pointer;font-size:13px;color:var(--bp-muted)}
+#busPanel .bp-journey summary:hover{color:var(--bp-accent)}
+#busPanel .bp-journey summary svg{width:14px;height:14px}
+#busPanel .bp-journey details[open] svg{transform:rotate(180deg)}
+#busPanel .bp-multi~.bp-journey{margin-top:16px}
+#busPanel .bp-multi~.bp-journey .bp-leg{padding-bottom:15px}
+#busPanel .bp-multi~.bp-journey .bp-direction{margin-top:5px}
+#busPanel .bp-multi~.bp-journey summary{margin-top:5px}
+@media(min-width:761px){
+  #busPanel .bp-multi~.bp-journey .bp-direction{padding-right:116px}
+  #busPanel .bp-multi~.bp-journey summary{position:absolute;right:0;top:28px;min-height:24px}
+}
+#busPanel .bp-via{position:relative;width:100%;justify-content:space-between;text-align:left;color:#38554b;min-height:35px;margin-top:3px;border-radius:6px}
+#busPanel .bp-via em{font:600 12px/24px "Microsoft YaHei UI",sans-serif;color:#166251;border-radius:6px;padding:0 8px;background:#e3efe6;white-space:nowrap}
+#busPanel .bp-via:hover em{color:white;background:#166251}
+#busPanel .bp-via:before{left:-28.5px;top:calc(50% - 5.5px);width:11px;height:11px;border-width:2px}
+#busPanel .bp-actions{flex:none;display:flex;gap:12px;padding:17px var(--bp-pad) 22px;border-top:1px dashed #cacabb;background:#faf8f0}
+#busPanel .bp-actions button{border-radius:10px;flex:1;justify-content:center;font-weight:600;min-height:46px;border:1px solid #b6c2b5}
+#busPanel .bp-actions button:hover{background:#e7ebde}
+#busPanel .bp-actions button:last-child{flex:1.4;color:#fffdf5;background:var(--bp-accent);border-color:transparent}
+#busPanel .bp-actions button:last-child:hover{background:#105246}
+#busPanel .bp-actions [data-bus-action=local]{background:#fbedcb;border-color:#dfc280;color:#604520}
+#busPanel .bp-actions [data-bus-action=local]:hover{background:#f9df9b}
+@media(max-width:830px){#busPanel .bp-actions:has([data-bus-action=local]) button{font-size:13px;gap:4px}}
+@media(max-width:760px){#busPanel .bp-actions:has([data-bus-action=local]) svg{display:none}}
+#busPanel [data-bus-action=reverse]{border-radius:7px;padding:5px 10px;gap:5px;background:#e3ece0;color:var(--bp-accent);font-weight:600;white-space:nowrap;font-size:13px}
+#busPanel [data-bus-action=reverse] span{font:18px/1 Arial}
+#busPanel .bp-note{color:var(--bp-muted);font-size:13px;margin-top:12px}
+#busPanel .bp-diagram{margin:15px -8px 0}
+#busPanel .bp-diagram button{position:relative;min-height:43px;width:100%;text-align:left;padding:8px 10px 8px 38px;gap:6px;flex-wrap:wrap;border-radius:7px}
+#busPanel .bp-diagram button:before{left:14px;top:0;bottom:0}
+#busPanel .bp-diagram button:first-child:before{top:50%}
+#busPanel .bp-diagram button:last-child:before{bottom:50%}
+#busPanel .bp-diagram button:after{left:9px;width:14px;height:14px;top:calc(50% - 7px);border-width:3px}
+#busPanel .bp-diagram button:disabled{cursor:default;color:var(--bus-color);background:#f1efe7}
+#busPanel .bp-diagram button em{font:600 12px "Microsoft YaHei UI",sans-serif}
+#busPanel .bp-connect{display:flex;flex-wrap:wrap;margin-left:auto;gap:4px}
+#busPanel .bp-connect .bp-badge{font-size:11px;line-height:20px}
+@media(max-width:760px),(max-height:630px){
+  #busPanel{--bp-pad:18px}
+  #busPanel .bp-hero{padding:10px var(--bp-pad) 12px}
+  #busPanel .bp-title{margin-top:5px}
+  #busPanel .bp-title strong{font-size:20px}
+  #busPanel .bp-tabs button{height:40px}
+  #busPanel .bp-search{margin:10px 12px;height:36px}
+  #busPanel .bp-detail{padding:16px var(--bp-pad)}
+  #busPanel .bp-list button,#busPanel .bp-routes button{padding:8px;gap:5px}
+  #busPanel .bp-list .bp-badge{min-width:54px;padding:0 4px}
+  #busPanel .bp-actions{padding:11px var(--bp-pad);gap:8px}
+  #busPanel .bp-actions button{min-height:40px}
+  #busPanel .bp-diagram button{min-height:39px}
+}
+@media(max-width:650px) and (orientation:portrait),(max-width:540px){
+  #busPanel{width:97vw;height:96dvh;--bp-pad:15px}
+  #busPanel .bp-postcard{max-width:43%;height:auto}
+  #busPanel .bp-title strong{font-size:17px}
+  #busPanel .bp-title button{gap:5px}
+  #busPanel .bp-title{background:linear-gradient(90deg,#14423c 60%,transparent);text-shadow:0 1px 3px #103b33}
+  #busPanel [data-bus-action=close]{width:30px;height:30px;top:10px;right:10px}
+  #busPanel .bp-body{grid-template-columns:1fr;grid-template-rows:36% 64%}
+  #busPanel .bp-directory{border:none;border-bottom:1px solid var(--bp-line)}
+  #busPanel .bp-tabs{padding:0 10px}
+  #busPanel .bp-tabs button{height:36px}
+  #busPanel .bp-search{margin:7px 14px}
+  #busPanel .bp-list button{min-height:39px;padding:6px 10px}
+  #busPanel .bp-list .bp-name small{display:none}
+  #busPanel .bp-place{padding-bottom:12px;margin-bottom:12px;gap:10px}
+  #busPanel .bp-place .bp-name strong{font-size:19px}
+  #busPanel .bp-routes button{gap:10px}
+  #busPanel .bp-choices{margin-top:10px;gap:5px}
+  #busPanel .bp-choices button{padding:6px}
+  #busPanel .bp-journey{margin-top:15px}
+  #busPanel .bp-leg{padding-bottom:17px}
+  #busPanel .bp-heading{font-size:16px}
+  #busPanel .bp-direction{font-size:13px}
+}
+@media(max-height:480px){
+  #busPanel{width:98vw;height:98dvh;border-radius:10px;--bp-pad:12px}
+  #busPanel .bp-hero{padding:6px 12px}
+  #busPanel .bp-brand,#busPanel .bp-postcard{display:none}
+  #busPanel .bp-title{margin:0}
+  #busPanel .bp-title strong{font-size:16px}
+  #busPanel [data-bus-action=close]{width:29px;height:29px;top:4px;right:8px}
+  #busPanel .bp-actions{padding:6px 12px}
+  #busPanel .bp-tabs button{height:32px}
+  #busPanel .bp-search{margin:5px 12px;height:31px}
+  #busPanel .bp-body{grid-template-rows:1fr;grid-template-columns:38% 1fr}
+  #busPanel .bp-list button>svg,#busPanel .bp-list .bp-meta,#busPanel .bp-list .bp-name small{display:none}
+  #busPanel .bp-list [data-bus-line]{display:block}
+}
+@media(max-width:760px),(max-height:630px){
+  #busPanel .bp-heading>span,#busPanel .bp-choices{display:none}
+  #busPanel .bp-heading strong{display:block;font-size:16px}
+  #busPanel .bp-heading small{white-space:nowrap;font-size:12px}
+  #busPanel .bp-options select{display:block}
+}
+@media(max-width:460px) and (max-height:480px){
+  #busPanel .bp-body{grid-template-rows:max(36%,110px) 1fr;grid-template-columns:1fr}
+  #busPanel .bp-tabs{padding:0 5px}
+  #busPanel .bp-list [data-bus-line]{display:flex}
+  #busPanel .bp-detail{padding:9px 13px}
+  #busPanel .bp-title strong{font-size:14px}
+}

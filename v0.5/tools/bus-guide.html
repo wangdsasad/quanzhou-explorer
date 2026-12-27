@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公交扩图手册 · 网上泉州 v0.5 百镇漫游</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f4f3ec;--ink:#183a34;--jade:#156653;--red:#a5422c;--muted:#5e7169;--line:#d6ddd3;--serif:"STSong","SimSun",serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.83 "Microsoft YaHei UI","PingFang SC",sans-serif}
+button,select,input{font:inherit;color:inherit}
+button,select{cursor:pointer}
+a{color:var(--jade);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--red)}
+:focus-visible{outline:3px solid #df9b41;outline-offset:3px}
+button{background:none;border:0;padding:0}
+.wrapper{max-width:1210px;width:93%;margin:auto}
+header,.brand,.tools,.jump,.foot,.download{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{justify-content:space-between;padding:22px 0}
+.brand{gap:10px;font-size:20px;font-weight:bold;letter-spacing:2px}
+.brand small{font:normal 13px/1.3 "Microsoft YaHei UI",sans-serif;border-left:1px solid #9baea4;padding-left:12px;color:var(--muted);letter-spacing:1px}
+.brand svg{width:31px;color:var(--jade)}
+.tools{font-size:14px;gap:23px}
+.tools a,.tools button,.jump a,.foot a{text-decoration:none;font-weight:600}
+.tools a:last-child{border:1px solid #afc3b8;border-radius:7px;padding:4px 12px}
+.cover{overflow:hidden;border-radius:17px;background:#0b4139;color:#fffff4;display:grid;grid-template-columns:42% 58%}
+.cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 57%}
+.cover .text{padding:clamp(24px,3vw,46px);background:linear-gradient(130deg,#0a4941,#113931)}
+.kicker{display:flex;align-items:center;gap:9px;color:#f4d493;font-size:12px;letter-spacing:2px;font-weight:bold}
+.kicker:before{content:"";width:27px;height:2px;background:currentColor}
+h1,h2,h3,p,figure,ul,ol{margin:0}
+h1{font:bold clamp(32px,3.35vw,48px)/1.28 var(--serif);margin:12px 0;letter-spacing:1px}
+.cover p{color:#d8e9dc;font-size:15px;text-align:justify;line-height:1.8}
+.counts{display:flex;gap:25px;padding-top:18px;margin:21px 0;border-top:1px solid #f2ead237}
+.counts div{color:#bfd9cd;font-size:12px}
+.counts b{display:block;color:#fff9df;font:600 25px/1.3 Georgia,serif}
+.jump{gap:20px;font-size:14px}
+.jump a{color:#e8eee9}
+.jump a:first-child{padding:8px 16px;border-radius:7px;background:#fee1a5;color:#234537}
+.jump a:hover{color:#b34123}
+.layout{display:grid;grid-template-columns:232px minmax(0,1fr);gap:clamp(34px,5vw,80px);padding:44px 0 65px}
+aside{align-self:start;position:sticky;top:16px;max-height:95vh;overflow:auto;scrollbar-width:thin}
+aside p{padding:0 0 13px 14px;color:var(--muted);font-size:13px;letter-spacing:3px}
+nav a{display:flex;gap:11px;align-items:center;padding:10px 11px 10px 14px;border-radius:6px;color:#34554b;text-decoration:none;font-size:14px}
+nav a span{font:14px Georgia,serif;color:#7d9086}
+nav a:last-child{margin-top:16px;border-top:1px solid var(--line);border-radius:0}
+nav a[aria-current],nav a:hover{background:#dee9de;color:#135548;font-weight:bold}
+nav a[aria-current] span{color:var(--red)}
+section{scroll-margin-top:26px}
+section+section{margin-top:50px;padding-top:34px;border-top:1px solid #bfcac0}
+h2{display:flex;align-items:center;gap:15px;margin-bottom:18px;font:bold clamp(23px,2vw,31px)/1.42 var(--serif)}
+h2 span{border:1px solid #c6ab8e;color:var(--red);padding:5px 8px;font:600 17px Georgia,serif;border-radius:6px}
+h3{margin:28px 0 12px;color:var(--jade);font-size:19px}
+main p,li{margin-bottom:14px}
+main p,a,li,td,code{overflow-wrap:anywhere}
+strong{font-weight:700;color:#12544a}
+ul,ol{padding-left:23px}
+li::marker{color:var(--red);font-weight:bold}
+code{padding:1px 4px;background:#e4e9de;border-radius:3px;color:#174d40;font-size:.93em}
+table{font-size:15px;border-collapse:separate;border-spacing:0;background:#fffefa;width:100%;border:1px solid var(--line);border-radius:11px;overflow:hidden;line-height:1.68;margin:21px 0}
+th,td{text-align:left;vertical-align:top;padding:13px 16px}
+th{background:#e3eae0;color:#275947;font-size:14px}
+td{border-top:1px solid #e1e5db}
+td:first-child{width:20%;font-weight:bold}
+td:nth-child(2){width:35%}
+tr:hover td{background:#fbf8f0}
+figure{margin:23px 0}
+.zoom{display:block;width:100%;border-radius:12px;overflow:hidden;cursor:zoom-in}
+.zoom img{width:100%;height:auto;display:block}
+figcaption{color:var(--muted);font-size:13px;text-align:center;margin-top:9px}
+dialog{max-width:97vw;max-height:97dvh;background:#0b2b27;padding:0;border:none;border-radius:9px;color:white}
+dialog::backdrop{background:#081e1ef2}
+dialog img{display:block;max-width:96vw;max-height:92dvh;object-fit:contain}
+dialog button{position:absolute;top:12px;right:12px;background:#0a2e2de6;border:1px solid #fff7;padding:6px 16px;border-radius:8px}
+.desk{border-radius:14px;padding:24px;background:#fffefa;border:1px solid #c9d6cb}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+label{font-weight:600;font-size:14px;min-width:0}
+input,select{width:100%;display:block;background:#fff;border:1px solid #abbfb4;border-radius:7px;padding:9px 11px;line-height:1.5;height:45px;font-size:15px;font-weight:400;margin-top:5px}
+#hint{color:var(--muted);font-size:14px;margin:17px 0 12px}
+#journey{padding:12px 14px;background:#e9f2e9;border-left:3px solid var(--jade);font-size:14px;margin:0 0 14px;border-radius:4px}
+#journey:empty{display:none}
+#journey div{display:grid;grid-template-columns:4.6em 1fr;gap:8px;line-height:1.7}
+#journey div+div{margin-top:8px}
+.line{display:grid;grid-template-columns:94px 1fr 28px 1fr;gap:12px;align-items:center;padding:9px 0;border-top:1px solid #e0e4da;text-align:center;font-size:14px}
+.line b{color:white;padding:4px 9px;border-radius:6px;font-size:13px}
+.line button{line-height:1.5;color:var(--jade);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#97baa7}
+.line button:hover{text-decoration-color:var(--red);color:var(--red)}
+.line span{color:#71877b;font-size:13px}
+.line em{font-style:normal;font-size:18px;color:#a1482b}
+.download{padding-top:18px;border-top:1px solid var(--line);margin-top:10px;align-items:flex-end}
+.download label{flex:1;min-width:190px}
+.download button{color:#fff;background:#125846;padding:9px 21px;height:45px;border-radius:7px;font-size:15px;font-weight:600}
+.download button:disabled{opacity:.5;cursor:default}
+.desk p{font-size:13px;color:var(--muted);margin:13px 0 0}
+.foot{padding:24px 0 42px;border-top:1px solid var(--line);justify-content:space-between;color:var(--muted);font-size:14px}
+@media(max-width:1030px){
+ .layout{grid-template-columns:1fr;gap:26px;padding-top:22px}
+ aside{position:static;max-height:none}aside p{display:none}
+ nav{display:flex;gap:2px;flex-wrap:wrap;border-block:1px solid var(--line);padding:8px 0}
+ nav a{padding:6px 10px}nav a:last-child{border:0;margin:0}
+ .cover{grid-template-columns:47% 53%}
+}
+@media(max-width:730px){
+ body{font-size:15px}.wrapper{width:91%}
+ .brand{font-size:18px}.brand small{font-size:12px}
+ header{padding:15px 0;gap:10px}.tools{gap:13px;font-size:13px}
+ .cover{display:flex;flex-direction:column-reverse}.cover .text{padding:22px}.cover p{font-size:14px}.cover img{height:auto}
+ .counts{margin:14px 0;padding-top:9px}.counts b{font-size:21px}
+ nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ nav a{font-size:13px;padding:6px 2px;gap:6px}
+ section+section{margin-top:30px;padding-top:24px}
+ h2{gap:9px;font-size:22px}h2 span{font-size:15px;padding:3px 6px}
+ table,tbody,tr,td{display:block;width:100%!important}
+ thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+ td{padding:7px 14px;border:none;font-size:14px}td:first-child{background:#e3eae0!important}
+ tr+tr{margin-top:9px}
+ td:not(:first-child):before{display:block;content:attr(data-label);font-size:12px;font-weight:bold;color:#697e73}
+ .desk{padding:14px}.fields{grid-template-columns:1fr;gap:12px}
+ .line{grid-template-columns:74px 1fr 16px 1fr;gap:6px;font-size:13px}
+ .line b{font-size:12px;padding-inline:3px}
+ .download{display:block}.download button{margin-top:12px;width:100%}
+ .foot{font-size:13px}
+}
+@media print{
+ body{background:white;font-size:11pt}
+ .wrapper{width:100%}
+ .tools,aside,#lookup,.jump,.foot,.brand small,dialog{display:none}
+ .layout{display:block}
+ .cover{color:inherit;background:none;display:grid;grid-template-columns:52% 48%}
+ .cover p,.cover b,.cover .kicker,.counts div{color:inherit}.cover .text{background:white;padding:10px}
+ h2,h3,th{break-after:avoid}
+ tr,figure{break-inside:avoid}
+ figure{max-width:80%;margin:10px auto}
+}
+</style>
+</head>
+<body id="top">
+<div class="wrapper">
+<header><div class="brand"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="4" y="3" width="24" height="23" rx="5"/><path d="M4 9h24M4 18h24M8 26v4m16-4v4M10 22h3m6 0h3M13 6h6"/></svg>网上泉州 <small>百镇漫游　v0.5</small></div><div class="tools"><a href="公交线路.md">全网站序</a><a href="公交扩图手册.md">文字版</a><button id="print">打印</button><a href="../网上泉州·百镇漫游.html#bus">从钟楼试玩 ↗</a></div></header>
+<div class="cover"><div class="text">
+<div class="kicker">站点选址　线路设计　实机验收</div>
+<h1>公交扩图手册</h1><p><!--lead--></p>
+<div class="counts"><!--counts--></div>
+<div class="jump"><a href="#lookup">查接入站，生成任务单 ↘</a><a href="公交扩图任务单.md" download>下载空白模板</a></div>
+</div><img src="<!--cover-->" alt="钟楼站的双屏候车亭"></div>
+<div class="layout">
+<aside><p>手册目录</p><nav><!--nav--><a href="#lookup"><span>＋</span>查站与任务单</a></nav></aside>
+<main>
+<!--html-->
+<section id="lookup">
+<h2><span>＋</span>查站与任务单</h2>
+<p>选一个已有站作为新区接入点，先看它与钟楼之间的往返方案。下方按线路表顺序列出前后站，单箭头表示单向环线。点相邻站可继续查找。</p>
+<div class="desk">
+<div class="fields">
+<label>搜索站名、村落或线路<input type="search" id="search" placeholder="如 省新镇园内村、南安26路" autocomplete="off"></label>
+<label>现网接入站<select id="stop"></select></label>
+</div>
+<div id="hint" role="status"></div>
+<div id="journey"></div>
+<div id="routes"></div>
+<div class="download"><label>计划扩展的区域<input id="area" maxlength="48" placeholder="填写区域名，可稍后补充"></label>
+<button id="save">下载扩图任务单</button></div>
+<p>下载的 Markdown 任务单会填入往返路线、当前线路和邻站。数据来自本版游戏，站位按底图近似布置。查询与下载都在本机完成。</p>
+</div>
+</section>
+</main>
+</div>
+<div class="foot"><span>网上泉州 · 公交设计档案　/　地图数据 © OpenStreetMap contributors</span><a href="#top">回到页首 ↑</a></div>
+</div>
+<dialog id="photo"><img alt=""><button aria-label="关闭大图">关闭</button></dialog>
+<script id="network" type="application/json"><!--data--></script>
+<script>
+const byId=id=>document.getElementById(id)
+const {stops,task,lines}=JSON.parse(byId('network').textContent)
+const search=byId('search'),stop=byId('stop'),save=byId('save')
+const index=new Map(stops.map(s=>[s.name,s]))
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[\s·（）()]/g,'')
+function create(tag,content){
+ const el=document.createElement(tag)
+ el.textContent=content
+ return el
+}
+function neighbor(name,placeholder){
+ if(!name)return create('span',placeholder)
+ const btn=create('button',name)
+ btn.onclick=()=>{search.value='';filter(name);stop.focus({preventScroll:true})}
+ return btn
+}
+function show(){
+ const site=index.get(stop.value)
+ const results=byId('routes')
+ const journey=byId('journey')
+ journey.replaceChildren()
+ results.replaceChildren()
+ save.disabled=!site
+ byId('hint').textContent=site?site.name+'　·　'+site.services.length+' 条线路　·　'+site.sites+' 处配置站位'+(site.hint?'　·　'+site.hint:''):'没有匹配的现网站点，请更换关键词或下载空白模板。'
+ if(!site)return
+ for(const [label,route] of [['钟楼出发',site.out],['返回钟楼',site.back]]){
+  const row=document.createElement('div')
+  row.append(create('strong',label),create('span',route))
+  journey.append(row)
+ }
+ for(const {town,village,first,other,scope} of site.walks){
+  const row=document.createElement('div')
+  const distance=other?'两侧站台分别约 '+first+' 米和 '+other+' 米':scope+'约 '+first+' 米'
+  row.append(create('strong','下车步行'),create('span',town+village+(scope==='游戏村口接驳场'?'门楼，':'街段入口，')+distance))
+  journey.append(row)
+ }
+ for(const s of site.services){
+  const row=document.createElement('div')
+  row.className='line'
+  const badge=create('b',s.id)
+  badge.style.background=s.color
+  const dir=create('em',s.loop?'→':'⇄')
+  dir.title=s.loop?'单向环线':'双向'
+  row.append(badge,neighbor(s.before,'区间起点'),dir,neighbor(s.after,'区间终点'))
+  results.append(row)
+ }
+}
+function filter(preferred){
+ const q=norm(search.value)
+ const line=q&&lines.find(l=>norm(l.id)===q||norm(l.id)===q+'路')
+ const list=line?line.stops.map(name=>index.get(name)):stops.filter(s=>[s.name,s.hint,...s.walks.map(w=>w.town+w.village),...s.services.map(l=>l.id)].some(v=>norm(v).includes(q)))
+ stop.replaceChildren(...list.map(s=>new Option(s.name+'　('+s.services.length+' 条)',s.name)))
+ const exact=list.find(s=>norm(s.name)===q)??list.find(s=>s.walks.some(w=>[norm(w.village),norm(w.town+w.village)].includes(q)))
+ if(exact)stop.value=exact.name
+ else if(list.some(s=>s.name===preferred))stop.value=preferred
+ show()
+}
+search.oninput=()=>filter()
+stop.onchange=show
+filter('福厦高铁泉州东站')
+save.onclick=()=>{
+ const site=index.get(stop.value)
+ if(!site)return
+ const area=byId('area').value.trim()||'待填区域'
+ const references=site.services.map(s=>'  - '+s.id+'　'+[s.before||'〔区间起点〕',site.name,s.after||'〔区间终点〕'].join(s.loop?' → ':' ⇄ ')).join('\n')
+ const filled=task.replace('待填区域',()=>area).replace('现网接入站｜待选',()=> '现网接入站｜'+site.name)
+  .replace('现有停靠线路｜待查',()=> '现有停靠线路｜'+site.services.length+' 条，以下为游戏站序节选\n'+references)
+  .replace('钟楼至接入站｜待查',()=> '钟楼至接入站｜'+site.out)
+  .replace('接入站至钟楼｜待查',()=> '接入站至钟楼｜'+site.back)
+ const url=URL.createObjectURL(new Blob([filled],{type:'text/markdown;charset=utf-8'}))
+ const link=document.createElement('a')
+ link.href=url
+ link.download='公交扩图任务单·'+area.replace(/[\\/:*?"<>|]/g,'_')+'·'+site.name+'.md'
+ link.click()
+ setTimeout(()=>URL.revokeObjectURL(url),15000)
+}
+byId('print').onclick=()=>window.print()
+const photo=byId('photo')
+for(const btn of document.querySelectorAll('.zoom')){
+ btn.onclick=()=>{
+  const src=btn.querySelector('img'),large=photo.querySelector('img')
+  large.src=src.src;large.alt=src.alt
+  photo.showModal()
+ }
+}
+photo.onclick=()=>photo.close()
+const links=Array.from(document.querySelectorAll('nav a'))
+function highlight(){
+ const link=links.filter(el=>byId(el.hash.slice(1)).getBoundingClientRect().top<110).at(-1)??links[0]
+ const current=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-5?links.at(-1):link
+ for(const item of links){
+  if(item===current)item.setAttribute('aria-current','location')
+  else item.removeAttribute('aria-current')
+ }
+}
+window.addEventListener('scroll',highlight,{passive:true})
+highlight()
+</script>
+</body>
+</html>

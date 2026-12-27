@@ -40,7 +40,7 @@ export function trail(scene:T.Scene,ride:Cycling,ground:(x:number,z:number)=>num
  const chev=new T.InstancedMesh(new T.ShapeGeometry(s).rotateX(PI/2),new T.MeshBasicMaterial({color:0xf8ffe4,side:T.DoubleSide,transparent:true,opacity:.98,depthWrite:false}),18)
  chev.frustumCulled=false;chev.renderOrder=6;g.add(chev)
  const ring=new T.Mesh(new T.RingGeometry(1.52,1.83,64),new T.MeshBasicMaterial({color:0xffbd57,side:T.DoubleSide,transparent:true,opacity:.96}))
- ring.rotation.x=-PI/2;ring.position.set(ride.end[0],.218,ride.end[1]);g.add(ring)
+ ring.rotation.x=-PI/2;ring.position.set(ride.end[0],.218+(ground(...ride.end)??0),ride.end[1]);g.add(ring)
  const flag=new T.Matrix4()
  return (x:number,z:number,visible:boolean)=>{
   g.visible=visible&&ride.active&&!ride.arrived

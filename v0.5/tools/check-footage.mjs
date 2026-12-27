@@ -5,6 +5,7 @@ import {createHash} from 'node:crypto'
 import {pathToFileURL} from 'node:url'
 import {canonicalVideo,frameKey,parseFootage,describeFootage} from '../expansion/footage/catalog.ts'
 import assert from 'node:assert/strict'
+import {isDeepStrictEqual} from 'node:util'
 const read=async p=>JSON.parse(await readFile(p,'utf8'))
 const folder='tests/footage/16/',source='expansion/footage/',base='验收/实拍复核/首测/'
 const count=(arr,fn)=>new Set(arr.map(fn)).size
@@ -21,7 +22,8 @@ export async function footageDigest(){
  for(const file of files)hash.update(file+'\0').update(await readFile(file)).update('\0')
  return hash.digest('hex')
 }
-export async function auditFootage({save=false,overrides}={}){
+export async function auditFootage({save=false,overrides,allowSourceIndex=false}={}){
+ if(allowSourceIndex&&(save||overrides))throw Error('Review and source changes require original frames')
  if(save&&overrides)throw Error('Cannot write review tables for unmerged data')
  const fingerprint=await footageDigest()
  const files={}
@@ -53,12 +55,22 @@ export async function auditFootage({save=false,overrides}={}){
   const file=JSON.parse(raw),n=name.slice(0,2)
   for(const id of [...file.videos,...file.frames].map(v=>v.id))if(!id?.startsWith('g'+n+'-')&&!id?.startsWith('g'+n+'b-'))problems.push(name+' 未使用分组 ID '+id)
  }
+ // The repository omits local video stills. A game-only build can verify an
+ // exact archived timestamp record, in addition to the scene source hashes.
+ // Auditing and regenerating the index itself always require the local media.
+ let index,usedIndex=0
  for(const frame of sourceRows){
   const proof=frame.proof.split('#')[0].replaceAll('\\','/')
   if(!/^tests\/footage\/1[1-7]\//.test(proof)||proof.includes('..')||!(/\.(?:jpg|jpeg|png|webp|html|md|json|csv)$/i.test(proof))){problems.push(frame.id+' 复查路径无效');continue}
   const meta=await stat(proof).catch(()=>undefined)
+  if(!meta&&allowSourceIndex&&/\.(?:jpg|jpeg|png|webp)$/i.test(proof)){
+   index??=new Map((await read(folder+'sources.json')).flatMap(s=>s.timestamps).map(f=>[f.id,f]))
+   const {video,...entry}=frame
+   if(isDeepStrictEqual(index.get(frame.id),entry)){usedIndex++;continue}
+  }
   if(!meta?.isFile()||!meta.size)problems.push(frame.id+' 缺少实际复查图或索引 '+proof)
  }
+ if(usedIndex)console.info('使用已归档的逐帧索引校验 '+usedIndex+' 条实拍记录，未复查原图')
  const rendered=[],standalone=[],manual=[],bindings=[]
  for(const a of data.streets.values())if(!sid.has(a.streetId))problems.push(a.streetId+' 超出三地范围')
  for(const row of data.buildings.values()){

@@ -30,7 +30,7 @@
   const light = sky(scene, cam), region = regionWorld(scene, walls, base)
   const actions = []
   const flight = createGodFlight(cam, canvas, region.bounds,
-    Object.fromEntries(['map','land','shoot','exit'].map(key => [key, () => actions.push(key)])))
+    Object.fromEntries(['map','land','shoot','exit','help'].map(key => [key, () => actions.push(key)])))
   function draw() {
     cam.aspect = innerWidth/innerHeight
     cam.updateProjectionMatrix()

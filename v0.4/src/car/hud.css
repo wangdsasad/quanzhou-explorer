@@ -1,0 +1,59 @@
+#driveSites,#parkCar,.driveTitle,#backToCar{display:flex;align-items:center;gap:7px}
+#hud:not(.driving) :is(#driveSites,#carSpeed,#driveKeys,#carStatus){display:none}
+#driveSites,#driveKeys{position:absolute;bottom:var(--bottom);font-size:14px;font-weight:600}
+#driveSites{right:calc(var(--edge) + 100px);padding:9px 13px}
+#driveSites svg{color:var(--mint);height:19px;width:19px}
+#driveKeys{right:var(--edge)}
+#parkCar{padding:9px 14px}
+#driveSites:hover,#driveKeys:hover{background:#41314e}
+#carSpeed{
+ position:absolute;bottom:calc(var(--bottom) + 55px);right:var(--edge);
+ width:clamp(136px,12vw,190px);aspect-ratio:1;border-radius:50%;
+ background:radial-gradient(circle at 50% 87%,#8f446ad9,#1d1633ed 70%);border:2px solid #ffadad;
+ box-shadow:var(--shadow);text-align:center;container-type:inline-size
+}
+#carSpeed #carDial{position:absolute;inset:0;width:100%;height:100%;stroke-width:4.6}
+#carArc{stroke:var(--mint)}
+.braking #carArc{stroke:#ff9876}
+#carSpeed strong,#carSpeed small,#carGear,#carWheel{position:absolute;left:0;width:100%;font-family:Arial,sans-serif}
+#carSpeed strong{top:33%;line-height:1;font-size:30cqw;font-style:italic;letter-spacing:-.05em;padding-right:2%}
+#carSpeed small{top:65%;font-size:9cqw;color:#fff1eb}
+#carGear{top:15.5%;left:42.5%;width:15%;font:bold 10cqw/1.36 Arial;color:#241532;border-radius:4px;background:var(--mint)}
+#carGear.reverse{background:#ffd48a}
+#carWheel{top:78%;height:16%;color:var(--mint)}
+#carWheel svg{width:100%;height:100%}
+.braking #carWheel{color:#ff996e}
+#carStatus{position:absolute;top:18%;left:50%;transform:translateX(-50%);padding:8px 16px;border-radius:10px;background:var(--glass);color:#ffdfac;font-size:14px;white-space:nowrap}
+#hud:not(.carNav) #carStatus{
+ top:auto;bottom:calc(var(--bottom) + var(--radar) * .5);
+ left:calc(var(--edge) + var(--radar) + var(--gap));transform:translateY(50%);
+ border:var(--hud-border);color:#fff2ed;
+}
+#carStatus::before{content:"";display:inline-block;width:6px;height:6px;margin:0 8px 2px 0;border-radius:50%;background:var(--coral)}
+#carMenu{padding:0;width:min(590px,94vw);max-height:92vh;border:var(--hud-border);border-radius:17px;color:#fff8f9;background:var(--night);box-shadow:0 22px 65px #100e2d70}
+#carMenu::backdrop{background:#100d2488;backdrop-filter:blur(6px)}
+.driveTitle{padding:15px 21px;gap:12px;font-size:21px;background:#141126;letter-spacing:.1em}
+.driveTitle svg{width:28px;height:28px;color:var(--mint)}
+#carClose{margin-left:auto;border-radius:50%;width:34px;height:34px;background:#fff1;font-size:26px}
+#carPlaces{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding:18px}
+#carPlaces button{display:flex;align-items:center;text-align:left;gap:11px;padding:14px 10px;border:var(--hud-border);background:#ffffff0a;border-radius:10px}
+#carPlaces b{color:#ff9999;font:italic bold 18px var(--display)}
+#carPlaces span{font-size:16px;font-weight:700}
+#carPlaces small{display:block;font-size:12px;font-weight:400;margin-top:5px;line-height:1.6;color:#d1c6df}
+#carPlaces button:hover,#backToCar:hover{background:#ffffff18;border-color:var(--coral)}
+#backToCar{margin:0 18px 14px;font-weight:600;font-size:14px;padding:5px 8px}
+@media(max-width:730px),(max-height:570px){
+ #driveSites,#driveKeys{font-size:12px}
+ #driveSites{padding:7px 9px;right:calc(var(--edge) + 81px)}
+ #driveSites svg{display:none}
+ #parkCar{padding:7px 9px}
+ #carSpeed{width:105px;bottom:calc(var(--bottom) + 46px)}
+ #carPlaces{grid-template-columns:1fr;padding:10px;gap:5px}
+ #carPlaces button{padding:8px 12px}
+}
+@media(max-width:550px){
+ #hud:not(.carNav) #carStatus{bottom:calc(var(--bottom) + var(--radar) + 25px);left:var(--edge);transform:none}
+ #hud.carNav #carSpeed{width:80px;bottom:var(--bottom);left:var(--edge);right:auto}
+ #hud.carNav:has(#mission:not([hidden])) :is(#mini,#guidance){--bottom:121px}
+ #carStatus{font-size:12px;top:25%}
+}

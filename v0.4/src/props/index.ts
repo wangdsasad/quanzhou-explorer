@@ -86,10 +86,9 @@ export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCan
   const shooting=id===1,firing=id===3
   const hit=shooting&&!!soup?.lastHit&&now-soup.hitTime<.86
   hint.classList.toggle('hit',hit)
-  set(hint,shooting?(held&&!rapid?'预计落点 · '+soup!.target+' '+soup!.distance.toFixed(1)+' 米':hit?'命中'+soup!.lastHit+' · '+(rapid?'按住连续发射':'按住蓄力，松开发射'):
-   rapid?'拖动瞄准，按住连续发射':'拖动瞄准，按住蓄力后松开'):
-   firing?(fuse?'引线已点燃':rocketWait?'烟花升空中…':'拖动选方向，按 P 可合影'):
-   burning?'移动留下金色火花 · '+Math.ceil(burning)+' 秒':'点燃后挥动，按 N 切换到夜晚')
+  set(hint,shooting?(held&&!rapid?'预计落点 · '+soup!.target+' '+soup!.distance.toFixed(1)+' 米':hit?'命中'+soup!.lastHit:''):
+   firing?(fuse?'引线已点燃':rocketWait?'烟花升空中…':''):
+   burning?'燃烧剩余 '+Math.ceil(burning)+' 秒':'')
   set(act,shooting?(charge>0?Math.round(charge*100)+'%':rapid?'连发':'发射'):firing?'放烟花':burning?'挥舞':'点燃')
   set(variant,shooting?(rapid?'切单发':'切连发'):flowers[flower])
   power.style.transform='scaleX('+(shooting?charge:firing?rocketWait/1.4:burning/16)+')'
@@ -232,10 +231,10 @@ export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCan
    }
   }
  }
- function tick(dt:number,t:number,root:T.Group,photo:boolean,clean:boolean){
+ function tick(dt:number,t:number,root:T.Group,photo:boolean,clean:boolean,stowed=false){
   now=t;sparks?.setTime(t)
   if(soup&&(id===1||soup.active))soup.tick(dt,t)
-  if(carry){
+  if(carry&&!stowed){
    tip.copy(id===1?gun!.tip:id===2?wand!.tip:tube!.tip)
    carry.model.localToWorld(tip)
    if(id===1){
@@ -265,7 +264,7 @@ export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCan
   fireworks(dt)
   sparks?.flush()
  }
- return {key,release,cancel,enable,reset,pose,camera,tick,get id(){return id},
+ return {key,release,cancel,enable,reset,pose,camera,tick,detach:()=>{carry?.model.removeFromParent();soup?.hideSight()},get id(){return id},
   get state(){return {id,name:names[id],held,rapid,charge,burning,fuse,flower:flowers[flower],launched,bursts,lastFlower,
    rockets:rockets.filter(r=>r.age>=0).length,sparks:!!sparks?.active,tip:tip.toArray(),soup:soup?.state}}}
 }

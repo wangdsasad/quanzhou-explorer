@@ -6,6 +6,8 @@ import {expansionPlaces} from './expansion'
 import {buildingID,crossingsFor,polyLength,range,reviewed,reviewedStreets,sceneData} from './explorerScene'
 import {streetChange} from './streets'
 import './explorer.css'
+import {lines,lineGroup,matchesLine,routeStops} from './transit/routes'
+import {viaPoints} from './transit/shape'
 
 function catalogue(o:ExplorerOptions){
   const indexed=new Set(o.pois.filter(p=>p.kind==='street').map(p=>p.streetId))
@@ -26,10 +28,10 @@ const category=(p:POI)=>p.kind==='street'?'街段':isFront(p)?'立面':'地标'
 
 export function createExplorer(options:ExplorerOptions){
   const points=catalogue(options),map=cartography({...options,pois:points})
-  const records=points.map(p=>{
+  const records=points.concat(options.bus.points).map(p=>{
     const crossing=p.kind==='street'&&p.streetId?crossingsFor(p.streetId):undefined
     const words=normalize([p.name,p.district,p.town,p.category,category(p),p.streetId??'',p.id,
-      crossing?.waterName??'',crossing?.notice??''].join(' '))
+      crossing?.waterName??'',crossing?.notice??'',p.searchTerms??''].join(' '))
     return {p,words}
   })
   const streetLines=new Map(options.corridors.map(c=>[c.id,c.points]))
@@ -42,13 +44,18 @@ export function createExplorer(options:ExplorerOptions){
     <canvas id="explorerMap" tabindex="0" aria-label="泉州互动地图，可用方向键平移，加减键缩放"></canvas>
     <div class="ex-rail">
       <div class="ex-header">
-        <svg class="ex-emblem" viewBox="0 0 42 42" aria-hidden="true"><path d="M3 33h36M7 29h28M11 25v-5m5 5v-5m10 5v-5m5 5v-5M4 18q9 0 17-8 8 8 17 8H4ZM12 12l9-6 9 6M21 3v4M5 24l5-3m27 3-5-3M18 29v-6h6v6M12 37h18"/></svg>
+        <svg class="ex-emblem" aria-hidden="true"><use href="#i-city"/></svg>
         <div><strong>泉州地图</strong><small>QUANZHOU</small></div>
         ${button('fold','down','展开或收起地点列表')}
       </div>
       <div class="ex-search">${icon('search')}<input type="search" enterkeyhint="search" placeholder="搜索地标、街道或楼栋 ID" aria-label="搜索地点" autocomplete="off" spellcheck="false">${button('erase','close','清空搜索')}</div>
-      <div class="ex-tabs">${['全部','地标','立面','街段'].map(s=>`<button type="button" data-group="${s}">${s}</button>`).join('')}
+      <div class="ex-tabs">${['全部','地标','立面','街段','公交'].map(s=>`<button type="button" data-group="${s}">${s}</button>`).join('')}
         <label class="ex-filter" title="按类别筛选">${icon('filter')}<select aria-label="地点类别"><option value="">所有类别</option><option value="受检楼栋">受检楼栋</option><option value="复核街段">复核街段</option><option value="推估跨水路面">推估跨水路面</option>${[...new Set(points.map(p=>p.category))].map(s=>`<option>${clean(s)}</option>`).join('')}</select></label>
+      </div>
+      <div class="ex-transit" hidden>
+        <div>${lines.length} 条线路 · ${options.bus.points.length} 站 · 示意图${button('busTable','bus','站序表',true)}</div>
+        <nav aria-label="公交类型">${['全网','市区','跨区','晋江','特色','接驳'].map(n=>`<button data-network="${n}">${n}</button>`).join('')}</nav>
+        <div class="ex-bus-lines">${lines.map(l=>`<button data-line="${l.id}" data-section="${lineGroup(l)}" style="--line:${l.color}">${l.id}</button>`).join('')}</div>
       </div>
       <div class="ex-card" hidden></div>
       <div class="ex-heading"><span></span><small></small></div>
@@ -73,6 +80,7 @@ export function createExplorer(options:ExplorerOptions){
   let chosen:POI|undefined,group='全部',allowed:Set<POI>|undefined
   let results:POI[]=[],shown=0,frame=0,dpr=1,minScale=.006,error=''
   let cluster:POI[]|undefined
+  let busLine='',busGroup=''
   const maxScale=12
   function draw(){
     frame=0
@@ -82,7 +90,7 @@ export function createExplorer(options:ExplorerOptions){
       const b=el.getBoundingClientRect()
       return [b.left-5,b.top-5,b.right+5,b.bottom+5] as [number,number,number,number]
     })
-    map.draw(g,view,options.live(),chosen,allowed,avoid)
+    map.draw(g,view,options.live(),chosen,allowed,avoid,group==='公交'?busLine||busGroup:undefined)
     const max=92/view.k,unit=10**Math.floor(Math.log10(max))
     const bar=unit*(max/unit>=5?5:max/unit>=2?2:1)
     get('.ex-scale span').textContent=distance(bar)
@@ -189,7 +197,9 @@ export function createExplorer(options:ExplorerOptions){
        ${gap>.1?'<div class="ex-warning">部分路面尚待核对，已分段显示。</div>':''}
        <div class="ex-message" role="status" data-error="${!!error}">${clean(info)}</div>
        </div>
-       <div class="ex-actions">${id&&!entry?'':(active?button('clear','close','清除导航',true):button('route','route','设为目的地',true))+button('walk','walk',id?'步行到楼前':'步行',true)}${button('fly','camera','航拍',true)}${button('god','plane',entry?'飞到楼前':'飞到此处',true)}</div>`
+       <div class="ex-actions">${p.category==='公交站'?
+        button('walk','walk','到站步行',true)+button('busTable','bus','查看公交',true)+(active?button('clear','close','清除导航',true):button('route','route','导航至站台',true))+button('fly','camera','航拍',true):
+        (id&&!entry?'':(active?button('clear','close','清除导航',true):button('route','route','设为目的地',true))+button('walk','walk',id?'步行到楼前':'步行',true))+button('fly','camera','航拍',true)+button('god','plane',entry?'飞到楼前':'飞到此处',true)}</div>`
     card.scrollTop=0
     measureSheet()
   }
@@ -229,7 +239,7 @@ export function createExplorer(options:ExplorerOptions){
     repaint()
   }
   function appendRows(){
-    const p=options.live(),end=Math.min(shown+50,results.length)
+    const p=options.live(),end=group==='公交'?results.length:Math.min(shown+50,results.length)
     let html=''
     for(;shown<end;shown++){
       const r=results[shown]
@@ -239,13 +249,26 @@ export function createExplorer(options:ExplorerOptions){
   }
   function filter(){
     const q=normalize(search.value),live=options.live()
+    const bus=group==='公交'
+    get('.ex-transit').hidden=!bus
+    if(!bus)busLine=busGroup=''
+    for(const el of modal.querySelectorAll<HTMLElement>('[data-network]'))el.setAttribute('aria-pressed',String(el.dataset.network===(busGroup||'全网')))
+    for(const el of modal.querySelectorAll<HTMLElement>('[data-line]')){
+      el.hidden=!!busGroup&&el.dataset.section!==busGroup
+      el.setAttribute('aria-pressed',String(el.dataset.line===busLine))
+    }
+    search.placeholder=bus?'搜索站名、景点或线路':'搜索地标、街道或楼栋 ID'
+    const line=lines.find(l=>l.id===busLine)
+    const filtered=bus?new Set(lines.filter(l=>matchesLine(l,busLine||busGroup)).flatMap(l=>l.stops)):undefined
     const raw=search.value.trim()
-    const byId=map.directory.get(raw.replace(/^building:/,''))??indexedStreets.get(raw.replace(/^street:/,''))
+    const byId=bus?undefined:map.directory.get(raw.replace(/^building:/,''))??indexedStreets.get(raw.replace(/^street:/,''))
     const matches=select.value==='受检楼栋'?reviewRows.filter(p=>!q||normalize(p.id+p.name+p.town).includes(q)).map(p=>({p})):
-      records.filter(({p,words})=>(group==='全部'||category(p)===group)&&(!select.value||p.category===select.value||
+      records.filter(({p,words})=>bus?p.category==='公交站'&&filtered!.has(p.name)&&words.includes(q):
+       p.category!=='公交站'&&(group==='全部'||category(p)===group)&&(!select.value||p.category===select.value||
         select.value==='复核街段'&&p.kind==='street'&&reviewedStreets.has(p.streetId??'')||
         select.value==='推估跨水路面'&&p.kind==='street'&&!!crossingsFor(p.streetId??''))&&(!q||words.includes(q)))
     const order=(p:POI)=>{
+      if(line)return line.stops.indexOf(p.name)
       const base=Math.hypot(p.x-live.x,p.z-live.z)
       if(q){
         const name=normalize(p.name)
@@ -255,7 +278,7 @@ export function createExplorer(options:ExplorerOptions){
     }
     results=cluster??(byId?[byId]:matches.map(({p})=>({p,d:order(p)})).sort((a,b)=>a.d-b.d).map(row=>row.p))
     allowed=cluster||q||select.value||group!=='全部'?new Set(results):undefined
-    get('.ex-heading span').textContent=cluster?'重叠地点':q?'搜索结果':select.value|| (group==='全部'?'附近地点':group)
+    get('.ex-heading span').textContent=cluster?'重叠地点':q?'搜索结果':line?line.id+(line.loop?' · 单向环线':' · 往'+line.towards[0]):select.value|| (bus?(busGroup||'全网')+'站点':group==='全部'?'附近地点':group)
     get('.ex-heading small').textContent=results.length.toLocaleString('zh-CN')+' 处'
     get('[data-action="erase"]').hidden=!search.value&&!cluster
     for(const el of modal.querySelectorAll<HTMLElement>('[data-group]'))el.setAttribute('aria-pressed',String(el.dataset.group===group))
@@ -267,6 +290,19 @@ export function createExplorer(options:ExplorerOptions){
   function reset(){
     cluster=undefined;group='全部';select.value=search.value=''
     inspect(undefined);filter()
+  }
+  function showBus(name?:string,line='',section=''){
+    group='公交';cluster=undefined;select.value=search.value='';busLine=line;busGroup=section
+    inspect(undefined);filter()
+    const point=results.find(p=>p.name===name)
+    if(point){inspect(point);return}
+    expand(!mobile.matches)
+    const box:Pair[]=results.map(p=>[p.x,p.z])
+    for(const route of lines)if(matchesLine(route,line||section)){
+      const stops=routeStops(route)
+      for(let j=1;j<stops.length;j++)box.push(...viaPoints(stops[j-1],stops[j]))
+    }
+    if(box.length)fit(range(box))
   }
   function previewRoute(p:POI,result:PathResult){
     error=result.ok?'':result.reason||'此处暂无可通行的路线'
@@ -293,13 +329,14 @@ export function createExplorer(options:ExplorerOptions){
     modal.showModal();canvas.focus({preventScroll:true})
     reset();status();resize()
     const {waypoint,route}=options.live()
-    if(waypoint){inspect(waypoint);if(route)previewRoute(waypoint,route)}
+    if(waypoint){if(waypoint.category==='公交站')showBus(waypoint.name);inspect(waypoint);if(route)previewRoute(waypoint,route)}
     else locate()
   }
   function action(name:string){
     const p=chosen
     switch(name){
       case 'exit':close();break
+      case 'busTable':close();options.bus.browse(p?.category==='公交站'?p.name:undefined);break
       case 'fold':expand(!modal.classList.contains('ex-expanded'));break
       case 'erase':case 'reset':reset();expand(true);break
       case 'back':inspect(undefined);if(cluster)reset();break
@@ -337,9 +374,15 @@ export function createExplorer(options:ExplorerOptions){
       }
       return
     }
-    if(el.dataset.action)action(el.dataset.action)
+    if(el.dataset.network){
+      get('.ex-bus-lines').scrollTop=0
+      showBus(undefined,'',el.dataset.network==='全网'?'':el.dataset.network)
+    }
+    else if(el.dataset.line)showBus(undefined,busLine===el.dataset.line?'':el.dataset.line,busGroup)
+    else if(el.dataset.action)action(el.dataset.action)
     else if(el.dataset.row!==undefined)inspect(results[+el.dataset.row])
     else if(el.dataset.group){
+      if(el.dataset.group==='公交'){showBus();return}
       group=el.dataset.group;cluster=undefined;select.value='';inspect(undefined);expand(true);filter()
     }
   })
@@ -455,5 +498,5 @@ export function createExplorer(options:ExplorerOptions){
     }
   }
   Object.assign(window,{quanzhouMap:audit})
-  return {open,hide,isOpen:()=>modal.open,radar:map.radar,audit}
+  return {open,hide,showBus,isOpen:()=>modal.open,radar:map.radar,audit}
 }

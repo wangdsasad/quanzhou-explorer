@@ -71,7 +71,15 @@ export function viewPass(renderer:T.WebGLRenderer,scene:T.Scene,cam:T.Perspectiv
   }`
  })
  screen.add(new T.Mesh(new T.PlaneGeometry(2,2),mat))
- return ()=>{
+ // WebGL programs depend on the output colour space. Link both passes
+ // against their real targets while the county is being indexed.
+ renderer.compile(screen,ortho)
+ function prepare(){
+  const previous=renderer.getRenderTarget()
+  renderer.setRenderTarget(target)
+  try{renderer.compile(scene,cam)}finally{renderer.setRenderTarget(previous)}
+ }
+ function draw(){
   renderer.info.autoReset=false;renderer.info.reset()
   renderer.getDrawingBufferSize(res)
   mat.uniforms.clipRange.value.set(cam.near,cam.far)
@@ -80,4 +88,5 @@ export function viewPass(renderer:T.WebGLRenderer,scene:T.Scene,cam:T.Perspectiv
   renderer.setRenderTarget(target);renderer.render(scene,cam)
   renderer.setRenderTarget(null);renderer.render(screen,ortho)
  }
+ return Object.assign(draw,{prepare})
 }

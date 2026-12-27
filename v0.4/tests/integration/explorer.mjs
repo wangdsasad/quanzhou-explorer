@@ -75,15 +75,16 @@ export async function checkRoute(page){
  await page.keyboard.press('Escape')
  await page.locator('#clearNav').waitFor({state:'visible'})
  assert.match(await page.locator('#distance').innerText(),/\d+ m/)
+ await page.locator('#task').waitFor({state:'visible'})
  const radar=await page.evaluate(()=>{
   const map=document.querySelector('#radar'),rect=map.getBoundingClientRect()
-  const label=document.querySelector('#mapCaption')
+  const label=document.querySelector('#task'),box=label.getBoundingClientRect()
   const pixels=map.getContext('2d').getImageData(0,0,map.width,map.height)
-  return {visible:document.elementFromPoint(rect.x+rect.width/2,rect.y+rect.height/2)===map,
-   clear:label.parentElement.getBoundingClientRect().top>=rect.bottom-.5,
+  return {visible:!!document.elementFromPoint(rect.x+rect.width/2,rect.y+rect.height/2)?.closest('#locate'),
+   clear:box.left>=rect.right||box.right<=rect.left||box.top>=rect.bottom||box.bottom<=rect.top,
    text:label.innerText,colors:new Set(new Uint32Array(pixels.data.buffer)).size}
  })
- assert.ok(radar.visible&&radar.clear&&radar.text&&radar.colors>50,'radar visible and label outside map: '+JSON.stringify(radar))
+ assert.ok(radar.visible&&radar.clear&&radar.text.includes(route.name)&&radar.colors>50,'radar visible and destination outside map: '+JSON.stringify(radar))
  await page.locator('#locate').click()
  await page.locator('#explorer .ex-gps [data-action="clear"]').click()
  assert.equal(await page.evaluate(()=>window.quanzhou.state.waypoint),null)

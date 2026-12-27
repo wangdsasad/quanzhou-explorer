@@ -25,6 +25,8 @@ export class FollowCamera {
  private height=0
  private sprint=0
  private rangeIndex=1
+ private stationFrame=0
+ private hasShelter=false
  private dir=new T.Vector3()
  pitch=0
  streetLift=0
@@ -32,11 +34,18 @@ export class FollowCamera {
  constructor(private camera:T.PerspectiveCamera,private walls:Bounds,private cameraWall?:(x:number,z:number,y:number)=>boolean){}
  reset(){
   this.resetView=true
+  this.stationFrame=0
   this.offset=0
   this.streetLift=0
   this.zoom=1
   this.rangeIndex=1
   this.leadX=this.leadZ=this.sprint=0
+ }
+ // Place the arriving passenger in the gap between the route map and bench.
+ // Let walking or orbiting return to the normal player-centred camera.
+ frameStation(shelter:boolean){
+  this.hasShelter=shelter
+  this.stationFrame=1
  }
  tilt(delta:number){
   this.offset=clamp(this.offset+delta,-.97,.92)
@@ -54,6 +63,13 @@ export class FollowCamera {
   const ahead=-a*x-b*z,across=Math.abs(x*b-z*a)
   const view=(1-smooth(22,46,range))*smooth(-9,-.9,ahead)*(1-smooth(7,16,across))
   const damp=(k:number)=>this.resetView?1:1-Math.exp(-dt*k)
+  if(this.stationFrame&&(this.stationFrame<1||manual||ride||motion.speed>.05||jump||this.zoom!==1)){
+   this.stationFrame*=1-damp(6)
+   if(this.stationFrame<.001)this.stationFrame=0
+  }
+  const frame=this.stationFrame
+  const narrow=clamp((1.58-cam.aspect)/1.12,0,1)
+  const lateral=frame*(this.hasShelter?3.5-narrow*.82:.82+narrow*.46)
   this.scale=blend(this.scale,this.zoom,damp(13))
   this.landmark=blend(this.landmark,view,damp(5.4))
   this.facingTower=blend(this.facingTower,view*smooth(-3,1.5,ahead),damp(8))
@@ -88,8 +104,9 @@ export class FollowCamera {
   // Set the neutral distance first. Drag and zoom remain relative to it.
   const base=blend(5.05+3.55*m+.38*this.sprint,5.8+3.72*m+approach*(2.2+2.97*m),t)
   const distance=base+this.facingTower*max(0,15.7-max(0,ahead)-base)
+   +frame*(this.hasShelter?2+6.65*narrow*narrow:1.55*narrow*narrow)
   const height=blend(2.31+1.17*m,2.23+.39*m-(.29+.4*m)*approach,t)-this.temple*(2.27+1.78*m)
-  const elevation=blend(-10-2*m,blend(-3.1+approach*6,.9+approach*13.4,m),t)*rad
+  const elevation=blend(-10-2*m,blend(-3.1+approach*6,.9+approach*13.4,m),t)*rad+frame*(.074+.056*narrow)
   this.up=blend(this.up,jump*.46-.074*motion.landing-.032*motion.impact,damp(16))
   // Vertical drag orbits the player. At the lower limit, pan the gaze further up.
   const slope=Math.atan2(height-1.24,distance)
@@ -98,10 +115,10 @@ export class FollowCamera {
   const back=arm*cos(orbit)
   const end=max(.34,1.24+arm*sin(orbit))+this.up
   const focus=1.36+jump
-  const dx=-a*back+this.leadX,dz=-b*back+this.leadZ
+  const dx=-a*back+this.leadX-b*lateral,dz=-b*back+this.leadZ+a*lateral
   let stop=towerArmFraction(x,z,dx,dz)
   // Sweep from shoulder to lens, contract at contact, then ease back on release.
-  const steps=Math.ceil(back/.125)
+  const steps=Math.ceil(hypot(back,lateral)/.125)
   for(let i=1;i<=Math.ceil(steps*stop);i++){
    const f=min(i/steps,stop)
    const ex=x+dx*f,ez=z+dz*f,ey=blend(focus,end,f)
@@ -114,7 +131,7 @@ export class FollowCamera {
   this.back=back*this.clear
   const near=1-smooth(1.7,4.3,this.back)
   const y=blend(blend(focus,end,this.clear),1.58+jump,1-smooth(.35,1.6,this.back))
-  cam.position.set(x-a*this.back+this.leadX*this.clear,y+this.height,z-b*this.back+this.leadZ*this.clear)
+  cam.position.set(x+dx*this.clear,y+this.height,z+dz*this.clear)
   // Fit the weathervane and the player's feet into the vertical FOV.
   // If the user zooms in, keep the player in frame first.
   const extent=(fov/2-3.5)*rad

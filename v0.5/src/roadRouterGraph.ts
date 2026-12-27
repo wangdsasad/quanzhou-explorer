@@ -1,5 +1,6 @@
 import type {Pair,V} from './geometry'
 import type {Sources} from './explorerTypes'
+import {villageStops} from './transit/villageStops.ts'
 import {museumWay} from './ridePath'
 import {retiredRoads,roadLinks,separated,sceneGeometry,roadAccess,mappedCuts,SEPARATE,FORBIDDEN,type RoadLink} from './roadRouterData'
 
@@ -143,6 +144,7 @@ export function makeGraph({area,old,corridors}:Sources,links:RoadLink[]=roadLink
  }
  for(const r of old.roads)line(r.p,r.w)
  for(const c of corridors)line(c.points,c.width,separated(c),1,!!c.originalPoints)
+ if(area.sites.length)for(const {path} of villageStops.values())line(path,2.8)
  if(area.sites.length)for(const c of links)line(c.points,c.width,!!c.separated,1.18,false,true,true,c.separated?c.id:undefined)
  if(area.sites.length)for(const r of sceneGeometry().roads){
   if(r.id.startsWith('approach:'))line(r.points,r.width,true)

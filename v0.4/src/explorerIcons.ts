@@ -2,6 +2,7 @@ import type {POI} from './explorerTypes'
 
 // Single 24-unit drawing grid shared by the canvas symbols and the directory.
 const artwork = {
+  bus:'M4 16V6q0-3 8-3t8 3v10q0 3-3 3H7q-3 0-3-3ZM4 7h16M4 13h16M7 16h1m8 0h1M7 19v2m10-2v2',
   tower:'M12 2v3M8 5h8M4 9l8-4 8 4H4Zm3 1v4m10-4v4M3 15l4-2m14 2-4-2M3 15h18M6 15v6m12-6v6M4 21h16m-10 0v-4h4v4',
   clock:'M5 21V8l7-5 7 5v13M3 21h18M3 8h18m-9 2a4 4 0 1 0 .01 0M12 12v2l1.4 1',
   museum:'M2 9l10-6 10 6H2Zm3 3v6m5-6v6m4-6v6m5-6v6M3 21h18',
@@ -45,6 +46,7 @@ export function glyph(key:Icon){
 }
 export const isFront=(p:POI)=>p.kind==='facade'||p.id.startsWith('front:')
 export function symbol(p:POI):Icon {
+  if(p.category==='公交站')return 'bus'
   if(isFront(p))return 'shop'
   if(p.kind==='street')return p.streetId?'street':'pin'
   const subject=p.name+p.category
@@ -62,6 +64,7 @@ export function symbol(p:POI):Icon {
 }
 export const gold='#ffd18b',aqua='#65e4d3',gps='#c7a1ff'
 export function color(p:POI){
+  if(p.category==='公交站')return '#7ef1c9'
   if(p.kind==='street')return p.streetId?'#98c6ee':gps
   if(isFront(p))return aqua
   if(symbol(p)==='tree')return '#aade95'

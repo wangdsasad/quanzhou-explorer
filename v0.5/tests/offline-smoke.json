@@ -1,5 +1,5 @@
 {
-  "file": "C:\\Users\\Administrator\\Desktop\\网上泉州\\v0.5\\tests\\integration\\footage-fix\\网上泉州·百镇漫游.html",
+  "file": "../网上泉州·百镇漫游.html",
   "alignment": {
     "changed": 7,
     "baseline": 90,
@@ -20,8 +20,8 @@
     "clear": 556,
     "blocked": 0
   },
-  "bytes": 39409299,
-  "startupMs": 6604,
+  "bytes": 78004759,
+  "startupMs": 7871,
   "oldRegionEmbedded": true,
   "panelVisibility": {
     "default": "pass",

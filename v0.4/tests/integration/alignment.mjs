@@ -308,13 +308,13 @@ export async function crossDistrict(p,offline=false){
   button.click()
   const {x,z,street,tracking,explorer}=window.quanzhou.state
   const text=id=>document.getElementById(id).innerText
-  return {x,z,street,tracking,explorer,location:text('location'),task:text('task'),prompt:text('prompt'),caption:text('mapCaption'),
+  return {x,z,street,tracking,explorer,location:text('location'),task:text('task'),prompt:text('prompt'),
    clock:!document.getElementById('fromClock').hidden,updated:document.querySelector('#radar').toDataURL()!==before}
  },before)
  assert.ok(result.updated&&!result.clock&&!result.explorer&&!result.tracking)
  assert.ok(Math.hypot(result.x+3790.35,result.z-7372.28)<2)
  assert.match(result.location,/晋江.*池店[\s\S]*九十九溪/)
- assert.doesNotMatch([result.location,result.task,result.prompt,result.caption].join(' '),/钟楼|西街|茶铺|送信|取信|巡航/)
+ assert.doesNotMatch([result.location,result.task,result.prompt].join(' '),/钟楼|西街|茶铺|送信|取信|巡航/)
  const ground=await p.evaluate(async()=>{
   await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve())))
   const q=window.quanzhou,{x,z}=q.state

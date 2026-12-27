@@ -30,7 +30,7 @@
   "ground": [
     {
       "name": "mesh",
-      "y": 1.7384907071750495,
+      "y": 6.037051937423117,
       "kind": "mesh",
       "link": false,
       "parents": [
@@ -39,14 +39,14 @@
       ],
       "flags": {},
       "roofCandidate": false,
-      "meshId": 5866,
+      "meshId": 6265,
       "faceIndex": 174,
       "material": "MeshLambertMaterial",
       "color": "#211d1c"
     },
     {
       "name": "mesh",
-      "y": 1.6502477685592871,
+      "y": 5.948910014696446,
       "kind": "mesh",
       "link": false,
       "parents": [
@@ -55,14 +55,14 @@
       ],
       "flags": {},
       "roofCandidate": false,
-      "meshId": 5866,
+      "meshId": 6265,
       "faceIndex": 352,
       "material": "MeshLambertMaterial",
       "color": "#211d1c"
     },
     {
       "name": "mesh",
-      "y": 1.522252696705464,
+      "y": 5.82077489550082,
       "kind": "mesh",
       "link": false,
       "parents": [
@@ -70,14 +70,14 @@
       ],
       "flags": {},
       "roofCandidate": false,
-      "meshId": 5864,
+      "meshId": 6263,
       "faceIndex": 483,
       "material": "MeshLambertMaterial",
       "color": "#d99c76"
     },
     {
       "name": "mesh",
-      "y": 1.4262333013813988,
+      "y": 5.724753360919296,
       "kind": "mesh",
       "link": false,
       "parents": [
@@ -85,14 +85,14 @@
       ],
       "flags": {},
       "roofCandidate": false,
-      "meshId": 5864,
+      "meshId": 6263,
       "faceIndex": 622,
       "material": "MeshLambertMaterial",
       "color": "#e4cba4"
     },
     {
       "name": "mesh",
-      "y": 1.4217323586911816,
+      "y": 5.7202523179501625,
       "kind": "mesh",
       "link": false,
       "parents": [
@@ -100,14 +100,27 @@
       ],
       "flags": {},
       "roofCandidate": false,
-      "meshId": 5864,
+      "meshId": 6263,
       "faceIndex": 550,
       "material": "MeshLambertMaterial",
       "color": "#1e4542"
     },
     {
+      "name": "mesh",
+      "y": 5.17291272706472,
+      "kind": "mesh",
+      "link": false,
+      "parents": [],
+      "flags": {},
+      "roofCandidate": false,
+      "meshId": 6275,
+      "faceIndex": 160,
+      "material": "MeshLambertMaterial",
+      "color": "#344451"
+    },
+    {
       "name": "road",
-      "y": 0.06499999761558684,
+      "y": 4.363280171488896,
       "kind": "road",
       "link": false,
       "parents": [
@@ -117,14 +130,14 @@
         "inferredCrossing": true
       },
       "roofCandidate": false,
-      "meshId": 12185,
-      "faceIndex": 14,
+      "meshId": 12072,
+      "faceIndex": 65,
       "material": "MeshLambertMaterial",
       "color": "#c7bda8"
     },
     {
       "name": "mesh",
-      "y": 0.06400000303983688,
+      "y": 4.362280243968144,
       "kind": "mesh",
       "link": false,
       "parents": [
@@ -132,68 +145,72 @@
       ],
       "flags": {},
       "roofCandidate": false,
-      "meshId": 12185,
-      "faceIndex": 6,
+      "meshId": 12072,
+      "faceIndex": 27,
       "material": "MeshLambertMaterial",
       "color": "#898a80"
     },
     {
       "name": "mesh",
-      "y": 0.03400000184774399,
+      "y": 4.332281176531024,
       "kind": "mesh",
       "link": false,
       "parents": [],
       "flags": {},
       "roofCandidate": false,
-      "meshId": 5904,
+      "meshId": 6303,
       "faceIndex": 0,
       "material": "MeshBasicMaterial",
       "color": "#ffffff"
     },
     {
       "name": "mesh",
-      "y": -0.01600000000163691,
+      "y": 4.282284190894416,
       "kind": "mesh",
       "link": false,
       "parents": [
         "泉州 · 百镇漫游"
       ],
-      "flags": {},
+      "flags": {
+        "fitted": true
+      },
       "roofCandidate": false,
-      "meshId": 217,
-      "faceIndex": 3860,
+      "meshId": 6882,
+      "faceIndex": 3429,
       "material": "MeshPhongMaterial",
       "color": "#5b9787"
     },
     {
       "name": "grass",
-      "y": -0.048000000001636914,
+      "y": 4.250281088767906,
       "kind": "grass",
       "link": false,
       "parents": [
         "泉州 · 百镇漫游"
       ],
-      "flags": {},
+      "flags": {
+        "fitted": true
+      },
       "roofCandidate": false,
-      "meshId": 1994,
-      "faceIndex": 129,
+      "meshId": 7118,
+      "faceIndex": 4324,
       "material": "MeshLambertMaterial",
       "color": "#8cab65"
     },
     {
-      "name": "grass",
-      "y": -0.07000000000163692,
-      "kind": "grass",
+      "name": "地表 -4 / 7",
+      "y": 4.225281293928674,
+      "kind": "mesh",
       "link": false,
       "parents": [
-        "泉州 · 百镇漫游"
+        "泉州山地 · GLO-30"
       ],
       "flags": {},
       "roofCandidate": false,
-      "meshId": 88,
-      "faceIndex": 1722,
+      "meshId": 12217,
+      "faceIndex": 1137,
       "material": "MeshLambertMaterial",
-      "color": "#99a77b"
+      "color": "#ffffff"
     }
   ]
 }

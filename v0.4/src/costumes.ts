@@ -1,13 +1,8 @@
 import * as T from 'three'
 import {Pen,PI,sin,cos,V} from './geometry'
 
-export const cast=[
- {name:'阿远',role:'西街信使',shirt:0x28675e,accent:0xc38b51,denim:0x344451,boot:0xeee7d7,skin:0xd99c76,hair:0x211d1c,helmet:0xe6d6ae,shoulder:.211},
- {name:'阿蕊',role:'簪花师',shirt:0x275089,accent:0xd94136,denim:0xe3d4b4,boot:0xaa3235,skin:0xe9a37a,hair:0x211b23,helmet:0xf6dda9,shoulder:.182},
- {name:'小屿',role:'街拍青年',shirt:0xe9d7b2,accent:0x24514e,denim:0x5d694e,boot:0x814e32,skin:0xd49469,hair:0x30251e,helmet:0x25635c,shoulder:.216},
- {name:'阿晴',role:'骑行爱好者',shirt:0xd9422c,accent:0xffe3a5,denim:0x293949,boot:0xf9edd9,skin:0xe6a77b,hair:0x50281d,helmet:0xe44d31,shoulder:.188},
- {name:'泉叔',role:'茶铺掌柜',shirt:0x533648,accent:0xd7a360,denim:0x696963,boot:0x292a2c,skin:0xc58155,hair:0x514843,helmet:0x663b31,shoulder:.226}
-]
+import {cast,type Avatar} from './avatar'
+
 export type Shell=(levels:number[][],color:number,x?:number,z?:number,n?:number)=>void
 const ecru=0xffeccc,gold=0xe9b457,red=0xb32225,moss=0x2b673f,ink=0x26232a
 const petal=new T.IcosahedronGeometry(1,1)
@@ -23,11 +18,12 @@ function blossom(p:Pen,x:number,y:number,z:number,r:number,angle:number,color:nu
  }
  p.ball(x+r*.23*sin(angle),y,z+r*.23*cos(angle),r*.37,r*.37,r*.37,gold,1)
 }
-function head(p:Pen,shell:Shell,id:number){
- const {skin,hair}=cast[id],slim=id===1||id===3,old=id===4
- const cheek=slim?.088:old?.103:.094
+function head(p:Pen,shell:Shell,a:Avatar){
+ const {skin,hair,face:id}=a,slim=id===1||id===3,old=id===4
+ const cheek=[.091,.088,.098,.094,.103][id]
+ const jaw=[.062,.046,.074,.061,.066][id]
  p.cyl(0,.579,0,slim?.055:.064,slim?.061:.074,.138,skin,16)
- shell([[.58,.027,.034,.058],[.59,slim?.046:.063,.069,.044],[.623,cheek*.9,.09,.029],[.657,cheek,.101,.023],[.703,cheek,.104,.014],[.76,cheek*.94,.099,.01],[.814,.046,.062]],skin,0,0,24)
+ shell([[.58,.027,.034,.058],[.59,jaw,.069,.044],[.623,cheek*.9,.09,.029],[.657,cheek,.101,.023],[.703,cheek,.104,.014],[.76,cheek*.94,.099,.01],[.814,.046,.062]],skin,0,0,24)
  p.ball(0,.759,-.021,cheek+.012,.104,.112,hair,3)
  p.ball(0,.704,-.059,cheek+.006,.095,.077,hair,2)
  for(const s of [-1,1]){
@@ -49,26 +45,34 @@ function head(p:Pen,shell:Shell,id:number){
   p.ball(s*.033,.685,z+.009,.0024,.0024,.001,ecru,1)
   cord(p,[[s*.019,.684,.118],[s*.04,.691,.118],[s*.058,.688,.107]],slim?.0033:.0027,hair)
   cord(p,[[s*.017,old?.706:.711,.119],[s*.045,old?.715:.713,.109],[s*.064,.704,.091]],slim?.004:.0055,old?0x695a50:hair)
-  if(id===2||old){
+  if(a.glasses){
    p.primitive(new T.TorusGeometry(.031,.0036,6,24),s*.039,.682,.133,1,old?.7:.95,1,old?gold:ink,0,s*.2)
    cord(p,[[s*.069,.685,.127],[s*.09,.686,.092],[s*.104,.692,.001]],.0036,ink)
   }
   if(old)p.primitive(petal,s*.018,.627,.126,.023,.01,.008,0x6e6054,0,s*.24,-s*.35)
  }
- if(id===2||old)p.line([-.01,.687,.139],[.01,.687,.139],.0036,ink)
+ if(a.glasses)p.line([-.01,.687,.139],[.01,.687,.139],.0036,ink)
  p.ball(0,.658,.122,slim?.011:.016,.021,.014,skin,2)
  cord(p,[[-.022,.629,.12],[0,.621,.122],[.022,.629,.12]],slim?.0048:.0034,slim?0xa03a37:0x823e2c)
- if(id===3){
+ if(a.cut===0){
+  for(let k=0;k<35;k++){
+   const t=k*2.4,h=.08*(k%9)/9,r=Math.sqrt(1-(h/.123)**2)
+   p.ball(.086*cos(t)*r,.75+h,.103*sin(t)*r-.01,.034,.032,.031,hair,1,undefined,t)
+  }
+ }else if(a.cut===1){
+  p.ball(0,.755,-.113,.104,.104,.097,hair,3)
+  p.ball(0,.757,.082,.095,.041,.038,hair,2)
+ }else if(a.cut===2){
   // The low bob and loose locks stay clear of the open-face helmet.
   shell([[.535,.064,.038],[.55,.122,.071],[.589,.119,.078],[.666,.109,.076],[.728,.101,.069]],hair,0,-.073)
   for(const s of [-1,1]){
    p.primitive(petal,s*.092,.624,.001,.026,.106,.06,hair,0,0,-s*.12)
-   p.primitive(petal,s*.089,.647,.042,.013,.083,.031,0x693723,0,0,s*.02)
+   p.primitive(petal,s*.089,.647,.042,.013,.083,.031,hair,0,0,s*.02)
   }
  }
 }
-function headwear(p:Pen,shell:Shell,id:number){
- const {hair}=cast[id]
+function headwear(p:Pen,shell:Shell,{hat:id,hair}:Avatar){
+ if(!id)return
  if(id===1){
   p.ball(0,.783,-.11,.124,.136,.12,hair,3)
   for(const s of [-1,1]){
@@ -96,7 +100,7 @@ function headwear(p:Pen,shell:Shell,id:number){
  }else if(id===3){
   p.primitive(petal,.031,.766,.083,.088,.043,.047,hair,0,0,-.34)
   p.primitive(petal,-.062,.755,.069,.054,.036,.042,hair,0,0,.6)
-  p.primitive(petal,.045,.79,.087,.062,.017,.04,0x693824,0,0,-.34)
+  p.primitive(petal,.045,.79,.087,.062,.017,.04,hair,0,0,-.34)
   for(let j=0;j<2;j++)p.box(-.078,.739+j*.014,.093,.038,.007,.009,j?ecru:gold,0,-.63,.45)
   p.ball(0,.814,-.115,.069,.074,.072,hair,2)
   p.cyl(0,.8,-.108,.059,.056,.024,0xffb740,16)
@@ -117,8 +121,8 @@ function headwear(p:Pen,shell:Shell,id:number){
  }
 }
 
-function clothes(p:Pen,shell:Shell,id:number){
- const {shirt,shoulder:w,accent,denim}=cast[id],slim=id===1||id===3
+function clothes(p:Pen,shell:Shell,a:Avatar){
+ const {shirt,accent,denim,jacket:id}=a,w=cast[id].shoulder,slim=id===1||id===3
  const hem=id===4?-.034:id===3?.068:.002,mid=id===4?.203:id===1?.141:id===3?.183:.17
  const depth=id===4?.151:id===3?.134:.116
  shell([[-.081,.061,.055],[-.058,.136,.09],[.05,.17,.109],[.123,.15,.094]],denim)
@@ -132,7 +136,7 @@ function clothes(p:Pen,shell:Shell,id:number){
   return mix(3)+mix(2)*Math.sqrt(Math.max(0,1-(x/mix(1))**2))+lift
  }
  p.cyl(0,.539,0,slim?.073:.082,slim?.088:.096,.051,shirt,20)
- p.cyl(0,.565,0,slim?.073:.082,slim?.075:.084,.008,id===2?0x94ad95:accent,20)
+ p.cyl(0,.565,0,slim?.073:.082,slim?.075:.084,.008,accent,20)
  if(id===1){
   shell([[.009,.199,.138],[.027,.199,.138]],0x96c3cf,0,0,28)
   shell([[.033,.196,.136],[.039,.194,.136]],ecru,0,0,28)
@@ -157,7 +161,7 @@ function clothes(p:Pen,shell:Shell,id:number){
   const lining=new T.BufferGeometry()
   lining.setAttribute('position',new T.Float32BufferAttribute(v,3))
   lining.setIndex(index);lining.computeVertexNormals()
-  p.primitive(lining,0,0,0,1,1,1,0x28534b)
+  p.primitive(lining,0,0,0,1,1,1,accent)
   for(const s of [-1,1]){
    const lapel:V[]=[]
    for(let k=0;k<=7;k++){
@@ -180,7 +184,7 @@ function clothes(p:Pen,shell:Shell,id:number){
   p.cyl(-.006,.255,.25,.038,.038,.006,0x233541,22,PI/2)
   p.ball(-.018,.268,.254,.01,.008,.003,0x79afbc,1)
  }else if(id===3){
-  for(let j=0;j<3;j++)shell([[.068+j*.013,.2,.157],[.081+j*.013,.2,.157]],j===1?0xe26034:0xffe8ba,0,0,28)
+  for(let j=0;j<3;j++)shell([[.068+j*.013,.2,.157],[.081+j*.013,.2,.157]],j===1?0xe26034:accent,0,0,28)
   for(const s of [-1,1]){
    p.primitive(petal,s*.095,.526,-.023,.081,.057,.147,0xf6d69a,0,s*-.4)
    cord(p,[[s*.043,.534,.093],[s*.057,.479,.132],[s*.057,.397,.157]],.006,ecru)
@@ -243,22 +247,28 @@ function pack(p:Pen,shell:Shell,id:number,fit:ReturnType<typeof clothes>){
  // Centres of the mission envelope and seal, on the outside face of each bag.
  return {x,y,z:z-(id===2||id===4?.092:.07)}
 }
-export function costume(p:Pen,shell:Shell,id:number){
- const fit=clothes(p,shell,id)
- const pocket=pack(p,shell,id,fit),body=p.finish()
- const pivot=new T.Group()
- pivot.position.y=.581
- head(p,shell,id)
- const face=p.finish()
- headwear(p,shell,id)
- const hat=p.finish()
- face.position.y=hat.position.y=-pivot.position.y
- pivot.add(face,hat);body.add(pivot)
+export function costume(p:Pen,shell:Shell,a:Avatar){
+ const fit=clothes(p,shell,a)
+ const pocket=a.bag?pack(p,shell,a.jacket,fit):{x:0,y:.25,z:a.jacket===3?-.218:-.17}
+ const body=p.finish()
+ const {hat,pivot}=makeHead(p,shell,a)
+ body.add(pivot)
  return {body,pocket,hat,pivot}
 }
+export function makeHead(p:Pen,shell:Shell,a:Avatar){
+ const pivot=new T.Group()
+ pivot.position.y=.581
+ head(p,shell,a)
+ const face=p.finish()
+ headwear(p,shell,a)
+ const hat=p.finish()
+ face.position.y=hat.position.y=-pivot.position.y
+ pivot.add(face,hat)
+ return {hat,pivot}
+}
 
-export function sleeve(p:Pen,id:number,side:number){
- const {shirt,skin,accent}=cast[id],color=id===3?0xffe1b4:shirt
+export function sleeve(p:Pen,{shirt,skin,accent,jacket:id}:Avatar,side:number){
+ const color=id===3?0xffe1b4:shirt
  const r=[0,.07,.083,.077,.086][id]
  p.ball(0,-.019,0,r,r,r*1.1,color,2)
  p.cyl(0,-.139,0,r*.99,r*.85,.262,color,16)
@@ -266,21 +276,21 @@ export function sleeve(p:Pen,id:number,side:number){
  p.cyl(0,-.285,0,.045,.044,.034,skin,12)
  if(id===3){
   for(const j of [0,1])p.cyl(0,-.11-j*.026,0,.079,.077,.014,shirt,16)
-  p.ball(side*.072,-.169,0,.006,.034,.036,0xb3362b,1)
+  p.ball(side*.072,-.169,0,.006,.034,.036,accent,1)
   p.ball(side*.078,-.168,0,.004,.023,.024,gold,1)
  }else{
   p.cyl(0,-.257,0,r*.96,r*.95,.066,id===2?0xd1b98c:color,14)
   p.cyl(0,-.277,0,r*.97,r*.97,.011,id===1?ecru:accent,14)
  }
 }
-export function forearm(p:Pen,id:number){
+export function forearm(p:Pen,{jacket:id,shirt,accent}:Avatar){
  if(id===3){
   p.cyl(0,-.105,0,.071,.054,.222,0xffe1b4,16)
   p.cyl(0,-.228,0,.048,.045,.043,0xbc3026,16)
   p.cyl(0,-.23,0,.048,.047,.009,ecru,16)
  }else if(id===1||id===4){
-  p.cyl(0,-.06,0,.063,.068,.139,cast[id].shirt,16)
+  p.cyl(0,-.06,0,.063,.068,.139,shirt,16)
   p.cyl(0,-.121,0,.07,.07,.021,id===1?ecru:0xc59363,16)
-  p.cyl(0,-.097,0,.07,.07,.009,cast[id].accent,16)
+  p.cyl(0,-.097,0,.07,.07,.009,accent,16)
  }
 }

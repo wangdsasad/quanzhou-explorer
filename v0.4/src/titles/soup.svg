@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 46" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="lacquer" x2="0" y2="1">
+      <stop stop-color="#227265"/>
+      <stop offset=".28" stop-color="#15483e"/>
+      <stop offset=".8" stop-color="#0b322e"/>
+      <stop offset="1" stop-color="#15564c"/>
+    </linearGradient>
+    <linearGradient id="brass" x2=".13" y2="1">
+      <stop stop-color="#fff1af"/>
+      <stop offset=".38" stop-color="#ebb052"/>
+      <stop offset=".66" stop-color="#ffdf85"/>
+      <stop offset="1" stop-color="#c48231"/>
+    </linearGradient>
+    <radialGradient id="celadon" cx=".32" cy=".14" r=".85">
+      <stop stop-color="#f3ffed"/>
+      <stop offset=".55" stop-color="#98e1c7"/>
+      <stop offset="1" stop-color="#22877d"/>
+    </radialGradient>
+  </defs>
+  <!-- Inset corners leave the centre clear for live type. -->
+  <path d="M20 5h136q2 6 11 6v23q-9 0-11 7H20Z" fill="url(#brass)" stroke="#412411" stroke-width="1.7"/>
+  <path d="M21 7h134q2 5 10 6v19q-8 1-10 7H21Z" fill="url(#lacquer)"/>
+  <path d="M29 9h124q3 5 10 6v15q-7 2-10 7H29" fill="none" stroke="#efbd61" stroke-width=".85"/>
+  <path d="M134 6h18l4 4 5 2-9-1-2-3h-16Z" fill="#db4833"/>
+  <path d="M158 32q6-1 9-7l1 6q-6 5-13 5Z" fill="#b23522"/>
+  <!-- A gilt ruyi cloud, curling round the right end of the tablet. -->
+  <path d="M152 29c6-1 6-5 11-5-2-6 3-10 8-8 3 1 4 4 3 6 5 0 7 8 0 10-7 2-11-5-22-3Z" fill="url(#brass)" stroke="#6d381a" stroke-width="1.1"/>
+  <path d="M158 28c8-5 13 5 17 0 1-2-1-4-3-3m-9 1c-5-7 7-13 9-6 .9 4-5 5-5 1" fill="none" stroke="#fff1b4" stroke-width="1.4"/>
+  <path d="M156 13q.8 4.5 4 5-3.2.5-4 5-.8-4.5-4-5 3.2-.5 4-5ZM172 4q.7 4 3.8 4.5-3.1.5-3.8 4.5-.7-4-3.8-4.5Q171.3 8 172 4Z" fill="#fff1af" stroke="#bc7226" stroke-width=".7"/>
+  <!-- Porcelain spoon and the back lip of the bowl. -->
+  <ellipse cx="22" cy="22" rx="20" ry="6" fill="#ffdf98" stroke="#56311d" stroke-width="1.4"/>
+  <path d="m25 19 12-16c3-3 7 .8 4 4L27 22Z" fill="#fff4ce" stroke="#704421" stroke-width="1.4"/>
+  <path d="M38 7 28 18" stroke="#75b4ac" stroke-width="1.7"/>
+  <circle cx="39" cy="5" r="1.1" fill="#dc462e"/>
+  <!-- Watermelon, ice, melon, amber jelly and red beans. -->
+  <path d="M4 17 17 6l3 16q-11 4-16-5Z" fill="#ff534b" stroke="#703320" stroke-width="1.3"/>
+  <path d="M4 17q5 8 16 5" fill="none" stroke="#32884d" stroke-width="3.6"/>
+  <path d="M5 16q6 7 14 4" fill="none" stroke="#eff698" stroke-width="1.6"/>
+  <path d="m11 15 .6.7m3-3 .6.7m-.1 3 .7.5" stroke="#521d1c" stroke-width="1.3"/>
+  <path d="m18 11 8-3 5 5-2 8-9 1Z" fill="#a3e0e7" stroke="#346c71"/>
+  <path d="m19 11 7-2 4 4-7 2Z" fill="#fcffff"/>
+  <path d="m23 16 .5 4" stroke="#e7ffff" stroke-width="1.6"/>
+  <circle cx="34" cy="18" r="5" fill="#a7d657" stroke="#425e27"/>
+  <path d="M31.5 17q.7-1.6 2.2-1.6" fill="none" stroke="#fbffa2" stroke-width="1.6"/>
+  <rect x="17.5" y="17.5" width="9" height="8" rx="1.5" fill="#ffab20" stroke="#a64b15" transform="rotate(-17 22 21)"/>
+  <path d="m19 20 4-1.2" stroke="#fff4aa" stroke-width="1.5"/>
+  <g fill="#8e3037" stroke="#622026">
+    <ellipse cx="29" cy="22" rx="3" ry="2.5"/>
+    <ellipse cx="14" cy="23" rx="3" ry="2.2"/>
+    <circle cx="35" cy="23" r="2.4"/>
+  </g>
+  <path d="M12 22h1m15-1h1m5 1h1" stroke="#ffad87"/>
+  <!-- Glazed bowl with a cinnabar rosette. -->
+  <path d="M14 38h16v4q-8 3-16 0Z" fill="url(#brass)" stroke="#56311d" stroke-width="1.4"/>
+  <path d="M2 22q20 8 40 0c-4 25-35 25-40 0Z" fill="url(#celadon)" stroke="#46351f" stroke-width="1.6"/>
+  <path d="M3 23q19 7.7 38 0" fill="none" stroke="#ffe492" stroke-width="2"/>
+  <path d="M5 27q17 6 34 0" fill="none" stroke="#197b72" stroke-width="1.6"/>
+  <path d="M10 31q2 3 5 4" fill="none" stroke="#ecffef" stroke-width="2"/>
+  <path d="M22 28c0 3 4 2 3 5 3 0 3 3 0 3l-3 2-3-2c-3 0-3-3 0-3-1-3 3-2 3-5Z" fill="#d9422d" stroke="#fff1af" stroke-width=".8"/>
+  <circle cx="22" cy="34" r="1.4" fill="#ffd158"/>
+</svg>

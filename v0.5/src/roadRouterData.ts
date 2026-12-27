@@ -10,13 +10,20 @@ const repairs=import.meta.glob<RoadLink[]>('./roadRouterLinks.json',{eager:true,
 export const roadLinks=Object.values(repairs).flat()
 
 type LegacyAccess={start:number,end:number,ban:number[],trunk:number[],raised:number[]}
-type SourceRoad={baseIndex:number,walkable:boolean,highway:string,layer:string|number,bridge:boolean,tunnel:boolean}
+type SourceRoad={baseIndex:number,walkable:boolean,highway:string,layer:string|number,bridge:boolean,tunnel:boolean,oneway?:string}
 const restrictions=import.meta.glob<LegacyAccess>('./roadRouterAccess.json',{eager:true,import:'default'})
 const metadata=import.meta.glob<string>('../expansion/region5/roadMeta.json',{eager:true,query:'?raw',import:'default'})
 // Store one byte per source road, retaining the original stable indices. Do
 // not ship a second copy of all surveyed polylines as part of the graph.
 export const FORBIDDEN=1,SEPARATE=2
 let access:Uint8Array|undefined
+let directions:Int8Array|undefined
+// Read vehicle directions in the same pass as the pedestrian restrictions.
+// Keep these separate so a one-way street is still walkable both ways.
+export function roadDirections(count:number){
+ roadAccess(count)
+ return directions?.length===count?directions:undefined
+}
 export function mappedCuts(roads:Area['roads']){
  const policy=Object.values(restrictions)[0]
  if(!policy||roads.length<policy.end)return
@@ -27,6 +34,7 @@ export function roadAccess(count:number){
  if(!legacy||count<legacy.end)return new Uint8Array(count)
  if(access?.length===count)return access
  const flags=new Uint8Array(count)
+ directions=new Int8Array(count)
  for(const k of legacy.ban)flags[k]|=FORBIDDEN
  for(const k of legacy.trunk)flags[k]|=FORBIDDEN
  for(const k of legacy.raised)flags[k]|=SEPARATE
@@ -37,6 +45,7 @@ export function roadAccess(count:number){
    const r=meta[i],index=i+legacy.end
    if(r.baseIndex!==index-legacy.start)throw Error('步行道路索引不一致 '+index)
    if(!r.walkable)flags[index]|=FORBIDDEN
+   directions[index]=r.oneway==='yes'?1:r.oneway==='-1'?-1:0
    if(r.bridge||r.tunnel||Number(r.layer))flags[index]|=SEPARATE
   }
  }

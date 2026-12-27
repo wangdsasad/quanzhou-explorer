@@ -1,0 +1,27 @@
+/* Fixed to the projected crown so walking and orbiting the camera carry the call along. */
+#hud .fistOffer{
+ position:absolute;top:0;left:0;display:grid;grid-template-columns:auto auto;
+ align-items:center;justify-items:start;column-gap:7px;row-gap:2px;
+ background:linear-gradient(145deg,#154d41f7,#0b2f2bf7);
+ border:1px solid #ffe5a3cc;border-radius:12px;padding:6px 11px 7px 8px;
+ color:#ffdf97;white-space:nowrap;line-height:1.35;
+ box-shadow:0 3px 12px #081c204d;will-change:transform;touch-action:manipulation
+}
+.fistOffer::after{
+ content:'';position:absolute;top:100%;left:50%;width:9px;height:9px;
+ background:#0c342e;border-right:1px solid #ffe5a3cc;border-bottom:1px solid #ffe5a3cc;
+ transform:translate(-50%,-43%) rotate(45deg)
+}
+.fistOffer svg{grid-row:span 2;width:25px;height:25px;stroke-width:1.9;fill:#b65332}
+.fistOffer span{font-size:13px;font-weight:700}
+.fistOffer small{font-size:11px;color:#d4ece1}
+.fistOffer kbd{font-size:12px;line-height:17px;border-color:#ffefc6;color:#15352e;background:#ffe2a2}
+#hud .fistOffer:disabled{cursor:default;pointer-events:none;color:#e2e5da;border-color:#e7ebdb80}
+#hud .nearJoin[data-ready=true]{z-index:1;border-color:#ffda80;box-shadow:0 0 0 2px #f3a85455,0 4px 12px #081c2066}
+#hud .fistOffer:enabled:hover{background:#236151}
+#hud:has(#nearHost:not([hidden]),.nearJoin.overTitle:not([hidden])) #playerTitle{visibility:hidden}
+@media(max-width:580px){
+ #hud .fistOffer{padding:5px 8px;column-gap:4px}
+ .fistOffer svg{width:18px;height:18px}
+ .fistOffer span{font-size:12px}
+}

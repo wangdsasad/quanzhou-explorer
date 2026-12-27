@@ -1,0 +1,136 @@
+
+> quanzhou-town-roam-v05@0.5.0 test:bus
+> node tools/check-bus.mjs
+
+Verified 261632 pairs of stops including all direct services and 512 announcements
+百镇漫游 {"world":{"bounds":[-46300.22,-44197.51,48354.254,44889.18],"roads":22571,"lots":13396,"water":1765,"trees":40807,"streets":16012,"towns":100,"pois":135,"crossings":49,"roadLinks":338,"layers":39,"ferries":2,"requested":40439,"retained":39414},"count":1002,"shelters":990,"dual":990,"places":43,"worst":506,"blocked":[],"missing":[]}
+Street approaches verified for 781 new platforms, longest checked walk 791 m
+19 entrance checks and 4 village doors on both sides passed [
+  63, 67, 62, 66,
+  51, 47, 75, 71
+]
+Verified 53 previous and 57 new village approaches, 113 new alighting points, longest 393 m
+Verified 123 villages, 464 walks, longest 793 m
+Verified town access for 100 towns
+Mid-ride [ 2.84, true ]
+Transfers, skips, return and station interaction passed
+Regional transfers and early alighting passed
+K501 intermediate stop and K16 to 泉港6路 passed
+Donghai transfer and Wulin sightseeing service passed
+707 transfer, early alighting and Nanan hill service passed
+K208 to Hongmei and Nanan rural transfers passed
+Scenic transfer and early village stop passed
+Nanan village search, onward travel and intermediate alighting passed
+Village court, gate navigation and return journey passed
+Early alighting, pause, local stops, express return and loop passed
+Verified line 21路 西湖公园 泉州师院
+Verified line 旅游5路 客运中心站南门 清源山风景区
+Verified line 旅游1路 清源山风景区 东宏路公交首末站
+Verified line 旅游4路 北门街 福厦高铁泉州东站
+Verified line 203路 福厦铁路泉州站 世界城东门
+Verified line K608路 文化宫 安平桥公园
+Verified line 4路 客运中心站东门 成辉国际
+Verified line 14路 蔬菜公司 泉州师院
+Verified line 22路 福厦铁路泉州站 客运中心站东门
+Verified line 24路 市中医院首末站 客运中心站南门
+Verified line K602路 福厦铁路泉州站 泉州晋江国际机场
+Verified line K607路 洛江区政府 福厦高铁泉州南站
+Verified line 晋江3路 泉州晋江国际机场 安平桥公园
+Verified line 晋江5路 福厦高铁泉州南站 西滨镇政府
+Verified line 晋江14路 曾井公交站 岭畔
+Verified line 晋江15路 福厦高铁泉州南站 晋江动车站
+Verified line 晋江23路 曾井公交站 紫帽山
+Verified line 晋江33路 华侨职校 深沪公交站
+Verified line 晋江36路 晋江动车站 福州大学晋江校区公交站
+Verified line 晋江46路 晋江动车站 福厦高铁泉州南站
+Verified line 11路复线 客运中心站南门 罗溪
+Verified line E5路 东宏路公交首末站 泉港区大众公交总站
+Verified line K201路 泉州客运中心站 南安客运中心站
+Verified line 石狮801路 福厦高铁泉州南站 永宁公交站
+Verified line 惠安K19路 百崎回族乡 城北交通枢纽站
+Verified line 惠安K11路 惠安动车站 崇武公交站
+Verified line 南安183路 南安客运中心站 华美村
+Verified line 小白1号 关帝庙 文化宫
+Verified line 小白2号 金洲街 源和堂1916
+Verified line 蟳埔专线 蟳埔菜市 蟳埔渔人码头
+Verified line 滨海专线 福州大学晋江校区公交站 自在海
+Verified line 深沪接驳 深沪公交站 自在海
+Verified line 江南接驳 浮桥街口 王宫
+Verified line 北峰接驳 北峰工业区 西湖公园
+Verified line 桥南接驳 华洲 池店
+Verified line 磁灶接驳 金交椅山窑址 晋江动车站
+Verified line 青阳接驳 梅岭街道 福埔
+Verified line K501路 文化宫 福厦高铁泉州东站
+Verified line K202路 笋江公园 蔡氏古民居建筑群
+Verified line K207路 温陵路公交首末站 南安石井泉金客运码头
+Verified line K901路 福厦铁路泉州站 石狮服装城客运站
+Verified line K902路 海峡体育中心首末站 石狮服装城客运站
+Verified line 石狮12路 福厦高铁泉州南站 古浮村
+Verified line 泉港6路 泉港区大众公交总站 峰尾诚峰一级渔港码头
+Verified line 惠安K16路 惠安动车站 福厦高铁泉港站
+Verified line 师院微公交 泉州师院 市井十洲城
+Verified line 蟳埔微公交 蟳埔菜市 市井十洲城
+Verified line 晋江工业游2号 福厦高铁泉州南站 福州大学晋江校区公交站
+Verified line 晋江32路 曾井公交站 衙口风景区
+Verified line 南安151路 南安客运中心站 梅山汽车站
+Verified line 南安152路 工业学校 九都镇政府
+Verified line 302路 罗溪 松角山首末站
+Verified line 惠安25路 惠安中医院公交站 小岞公交站
+Verified line 27路 西湖公园 清濛唐厝村
+Verified line 35路 云谷公交首末站 泉州开发区管委会
+Verified line 707路 福厦高铁泉州东站 龟山湾旅游区
+Verified line 惠安23路 上坂公交站 东岭公交站
+Verified line 石狮18路 服装城公交站 鸿山公交站
+Verified line 南安117路 南安客运中心站 天山村委会
+Verified line 南安118路 南安客运中心站 申鹭达
+Verified line 泉港9路 锦绣公园公交首末站 鸠林南庄村路口
+Verified line K208路 福厦铁路泉州站 洪濑汽车站
+Verified line 南安13路 河滨公园西 东田桃园
+Verified line 南安翔云班线 河滨公园西 翔云镇政府
+Verified line 南安码头班线 南安客运中心站 码头镇政府
+Verified line 南安洪梅班线 洪濑汽车站 洪梅镇政府
+Verified line 南安乐峰班线 梅山汽车站 乐峰街
+Verified line 南安向阳班线 南安客运中心站 向阳乡政府
+Verified line 南安21路 必利达大厦 满山红
+Verified line 南安23路 必利达大厦 省东路口
+Verified line 南安117路支线 观山村口 小眉小学
+Verified line 晋江31路 龙西 晋江博物馆
+Verified line 福林接驳 西吴村 福林村
+Verified line 旅游7路 清源山风景区 九日山
+Verified line 南安126路 南安客运中心站 石井客运站
+Verified line 南安107路 官桥汽车站 黄山村村口
+Verified line 崇武古城专线 雕艺文创园公交站 崇武古城东门
+Verified line 惠安221路 崇武公交站 大岞公交站
+Verified line 石狮7路 服装城公交站 石湖港（六胜塔公园）
+Verified line 石狮滨海1号 洛伽寺 石渔村（林銮渡）
+Verified line 南安4路 南安客运中心站 一中江北校区
+Verified line 南安7路 南安市医院 湖山村委会
+Verified line 南安10路 南安市医院 金枝
+Verified line 南安11路 西美树旗站 南安市医院
+Verified line 南安26路 南安客运中心站 南安北站
+Verified line 南安27路 南安职专 露江工业区
+Verified line 美林接驳 李西路口 坵洋村
+Verified line 英都接驳 英都中学 坪山村
+Verified line 翔山接驳 云山村 沙溪村
+Verified line 金淘接驳 亭川村 盖溪村
+Verified line 杏山接驳 盖溪村 杏山村
+Verified line 诗山接驳 社二村 西上村
+Verified line 蓬华接驳 蓬华镇政府 苏厝村
+Verified line 码头接驳 坑内村 杏东村
+Verified line 梅山接驳 埔仔村村口 工业学校
+Verified line 洪梅接驳 洪梅镇政府 高塘村
+Verified line 康美接驳 兰田村 康美园内村
+Verified line 梅魁接驳 康美镇政府 梅魁村
+Verified line 官桥接驳 霞光社区 成竹村村口
+Verified line 眉山接驳 小眉小学 太山村
+Verified line 向阳接驳 旗星村 杏田村
+Verified line 南湖接驳 眉山家风记忆馆 钱山村
+Verified line 水口接驳 诗溪村 芸塘村
+Verified line 宫占接驳 码头镇政府 枫树村
+Verified line 仑苍接驳 大宇村三落 辉煌村
+Arrived 旅游1路 蟳埔菜市
+Arrived 旅游4路 洛阳桥（桥南）
+Arrived 203路 华侨大学
+Arrived K608路 安平桥公园
+百镇漫游 {"world":{"bounds":[-46300.22,-44197.51,48354.254,44889.18],"roads":22571,"lots":13396,"water":1765,"trees":40807,"streets":16012,"towns":100,"pois":135,"crossings":49,"roadLinks":338,"layers":39,"ferries":2,"requested":40439,"retained":39414},"count":1002,"shelters":990,"dual":990,"places":43,"worst":506,"blocked":[],"missing":[]}
+Offline transit passed on desktop and mobile

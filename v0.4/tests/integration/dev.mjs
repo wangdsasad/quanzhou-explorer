@@ -121,6 +121,7 @@ try{
  assert.ok(pin.navOk?pin.path.length>=2:pin.navDistance===0&&pin.path.length===0)
  await p.locator('#explorer .ex-gps [data-action="clear"]').click()
  await p.keyboard.press('Escape')
+ await p.locator('#menuToggle').click()
  await p.locator('#godView').click()
  assert.ok((await state()).god)
  await p.keyboard.press('Escape')
@@ -136,6 +137,7 @@ try{
  }
  await p.setViewportSize({width:390,height:844})
  await p.evaluate(()=>window.quanzhou.spawn())
+ await p.locator('#menuToggle').click()
  await p.locator('#fromClock').click()
  await snap('phone')
  await openMap(p);await snap('phone-map')

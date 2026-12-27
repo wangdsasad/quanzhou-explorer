@@ -1,6 +1,7 @@
 import {build} from 'vite'
+import {terrainGate} from './terrain-gate.mjs'
 import {auditFootage,footageDigest} from './check-footage.mjs'
-import {webDir,checkBuildScene} from './footage-candidate.mjs'
+import {webDir,checkBuildScene,candidate} from './footage-candidate.mjs'
 import {readFile} from 'node:fs/promises'
 import {gzipSync} from 'node:zlib'
 
@@ -54,9 +55,9 @@ function webReader(files,images){
   return value
  }}
 }
-const footage=await auditFootage()
+const footage=await auditFootage({allowSourceIndex:!candidate})
 if(footage.problems.length)throw Error('Unverified footage dependencies: '+footage.problems.join(', '))
 await checkBuildScene('web')
-await build({configFile:false,plugins:[geo],build:{outDir:webDir}})
+await build({configFile:false,resolve:{dedupe:['three']},plugins:[terrainGate(),geo],build:{outDir:webDir}})
 await checkBuildScene('web')
 if(footage.fingerprint!==await footageDigest())throw Error('The footage dataset changed during packaging')

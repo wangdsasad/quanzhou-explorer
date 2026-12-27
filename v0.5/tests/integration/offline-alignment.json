@@ -758,7 +758,7 @@
         ],
         "flags": {},
         "roofCandidate": false,
-        "meshId": 5874,
+        "meshId": 6273,
         "faceIndex": 110,
         "material": "MeshLambertMaterial",
         "color": "#e6d6ae"
@@ -774,7 +774,7 @@
         ],
         "flags": {},
         "roofCandidate": false,
-        "meshId": 5866,
+        "meshId": 6265,
         "faceIndex": 1015,
         "material": "MeshLambertMaterial",
         "color": "#24211d"
@@ -790,7 +790,7 @@
         ],
         "flags": {},
         "roofCandidate": false,
-        "meshId": 5866,
+        "meshId": 6265,
         "faceIndex": 2695,
         "material": "MeshLambertMaterial",
         "color": "#211e1a"
@@ -806,7 +806,7 @@
         ],
         "flags": {},
         "roofCandidate": false,
-        "meshId": 5874,
+        "meshId": 6273,
         "faceIndex": 346,
         "material": "MeshLambertMaterial",
         "color": "#253331"
@@ -822,7 +822,7 @@
         ],
         "flags": {},
         "roofCandidate": false,
-        "meshId": 5866,
+        "meshId": 6265,
         "faceIndex": 3627,
         "material": "MeshLambertMaterial",
         "color": "#211d1c"
@@ -835,7 +835,7 @@
         "parents": [],
         "flags": {},
         "roofCandidate": false,
-        "meshId": 5908,
+        "meshId": 6307,
         "faceIndex": 1523,
         "material": "MeshLambertMaterial",
         "color": "#372d29"
@@ -848,7 +848,7 @@
         "parents": [],
         "flags": {},
         "roofCandidate": false,
-        "meshId": 5908,
+        "meshId": 6307,
         "faceIndex": 2860,
         "material": "MeshLambertMaterial",
         "color": "#4f5250"
@@ -861,7 +861,7 @@
         "parents": [],
         "flags": {},
         "roofCandidate": false,
-        "meshId": 5908,
+        "meshId": 6307,
         "faceIndex": 3608,
         "material": "MeshLambertMaterial",
         "color": "#272a2b"
@@ -874,7 +874,7 @@
         "parents": [],
         "flags": {},
         "roofCandidate": false,
-        "meshId": 5908,
+        "meshId": 6307,
         "faceIndex": 1092,
         "material": "MeshLambertMaterial",
         "color": "#344449"
@@ -887,7 +887,7 @@
         "parents": [],
         "flags": {},
         "roofCandidate": false,
-        "meshId": 5856,
+        "meshId": 6255,
         "faceIndex": 0,
         "material": "MeshBasicMaterial",
         "color": "#12584e"
@@ -900,7 +900,7 @@
         "parents": [],
         "flags": {},
         "roofCandidate": false,
-        "meshId": 5907,
+        "meshId": 6306,
         "faceIndex": 0,
         "material": "MeshBasicMaterial",
         "color": "#ffffff"
@@ -913,7 +913,7 @@
         "parents": [],
         "flags": {},
         "roofCandidate": false,
-        "meshId": 20,
+        "meshId": 21,
         "faceIndex": 10681,
         "material": "MeshLambertMaterial",
         "color": "#dddcd0"
@@ -928,7 +928,7 @@
           "paving": "asphalt"
         },
         "roofCandidate": false,
-        "meshId": 16,
+        "meshId": 17,
         "faceIndex": 415,
         "material": "MeshLambertMaterial",
         "color": "#ffffff"
@@ -941,44 +941,31 @@
         "parents": [],
         "flags": {},
         "roofCandidate": false,
-        "meshId": 14,
+        "meshId": 15,
         "faceIndex": 1,
         "material": "MeshLambertMaterial",
         "color": "#ffffff"
       },
       {
-        "name": "grass",
-        "y": -0.0700000000000018,
-        "kind": "grass",
+        "name": "地表 0 / 0",
+        "y": -0.0729999989271164,
+        "kind": "mesh",
         "link": false,
         "parents": [
-          "泉州 · 百镇漫游"
+          "泉州山地 · GLO-30"
         ],
         "flags": {},
         "roofCandidate": false,
-        "meshId": 85,
-        "faceIndex": 523,
+        "meshId": 7710,
+        "faceIndex": 0,
         "material": "MeshLambertMaterial",
-        "color": "#99a77b"
-      },
-      {
-        "name": "grass",
-        "y": -0.07300000000000179,
-        "kind": "grass",
-        "link": false,
-        "parents": [
-          "泉州 · 百镇漫游"
-        ],
-        "flags": {},
-        "roofCandidate": false,
-        "meshId": 83,
-        "faceIndex": 46,
-        "material": "MeshLambertMaterial",
-        "color": "#99a77b"
+        "color": "#ffffff"
       }
     ],
     "surface": {
       "floor": 0,
+      "base": 0,
+      "level": 0,
       "wall": false,
       "clearanceWall": false,
       "walkable": true,
@@ -1001,7 +988,7 @@
         "height": -0.009,
         "detected": true,
         "name": "接路石板 · -1,-7",
-        "y": -0.008999999612569809
+        "y": 3.851000070572127
       },
       {
         "id": "fz-r2-8d2f1269cf9312",
@@ -1010,7 +997,7 @@
         "height": 0.053,
         "detected": true,
         "name": "接路石板 · -2,-7",
-        "y": 0.05299999937415123
+        "y": 3.9130001068115234
       },
       {
         "id": "network:fz-r2-30cbe1cdad6e93",
@@ -1019,7 +1006,7 @@
         "height": -0.009,
         "detected": true,
         "name": "接路石板 · 12,1",
-        "y": -0.008999999612569809
+        "y": 14.639039941404462
       },
       {
         "id": "network:fz-r2-3a12c7be02029d",
@@ -1028,7 +1015,7 @@
         "height": -0.009,
         "detected": true,
         "name": "接路石板 · 17,2",
-        "y": -0.008999999612569809
+        "y": 6.9741126432275
       },
       {
         "id": "lc-bld-osm-way-1509403883-p01-lc",
@@ -1046,7 +1033,7 @@
         "height": -0.009,
         "detected": true,
         "name": "接路石板 · 9,-5",
-        "y": -0.008999999612569809
+        "y": 40.566247299339466
       },
       {
         "id": "q5-i-2c1c2f11652227e2",
@@ -1055,7 +1042,7 @@
         "height": -0.009,
         "detected": true,
         "name": "接路石板 · 镇街 5,5",
-        "y": -0.008999999612569809
+        "y": 6.953278005723178
       },
       {
         "id": "q5-i-534954efd3974324",
@@ -1064,7 +1051,7 @@
         "height": -0.009,
         "detected": true,
         "name": "接路石板 · 镇街 10,4",
-        "y": -0.008999999612569809
+        "y": 9.735984324254787
       }
     ]
   },
@@ -1121,6 +1108,7 @@
           "x": -93.76,
           "z": -2452.76,
           "floor": null,
+          "level": null,
           "blocked": false
         }
       },
@@ -1171,6 +1159,7 @@
           "x": -98.50275862068966,
           "z": -2446.384827586207,
           "floor": null,
+          "level": null,
           "blocked": false
         }
       },
@@ -1239,6 +1228,7 @@
           "x": -558.98,
           "z": -2494.5899999999997,
           "floor": null,
+          "level": null,
           "blocked": false
         }
       },
@@ -1829,6 +1819,7 @@
           "x": -2236.897142857143,
           "z": 2942.212857142857,
           "floor": null,
+          "level": null,
           "blocked": false
         }
       },
@@ -2293,6 +2284,7 @@
           "x": -288.46,
           "z": 13403.68,
           "floor": null,
+          "level": null,
           "blocked": false
         }
       },
@@ -2397,6 +2389,7 @@
           "x": -13674.46,
           "z": 11324.48,
           "floor": null,
+          "level": null,
           "blocked": false
         }
       },

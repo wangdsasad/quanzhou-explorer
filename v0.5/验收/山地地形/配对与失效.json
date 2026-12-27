@@ -1,0 +1,37 @@
+[
+  {
+    "scenario": "paired",
+    "message": "",
+    "fallback": false,
+    "issue": "",
+    "stopped": ""
+  },
+  {
+    "scenario": "map",
+    "message": "地形与地图未配对，使用同版平地图。请重新生成地形包。v0.5/expansion/region5/corridors.json",
+    "fallback": true,
+    "issue": "v0.5/expansion/region5/corridors.json",
+    "stopped": ""
+  },
+  {
+    "scenario": "lost",
+    "message": "地形与地图未配对，使用同版平地图。请重新生成地形包。Simulated missing height.json",
+    "fallback": true,
+    "issue": "Simulated missing height.json",
+    "stopped": ""
+  },
+  {
+    "scenario": "damaged",
+    "message": "地形与地图未配对，使用同版平地图。请重新生成地形包。height.json",
+    "fallback": true,
+    "issue": "height.json",
+    "stopped": ""
+  },
+  {
+    "scenario": "changedDuringBuild",
+    "message": "",
+    "fallback": false,
+    "issue": "",
+    "stopped": "地图或地形在构建过程中改变，请重新打包"
+  }
+]

@@ -1,0 +1,223 @@
+import {chromium} from 'playwright'
+import {resolve} from 'node:path'
+import {pathToFileURL} from 'node:url'
+import {mkdir,writeFile} from 'node:fs/promises'
+import assert from 'node:assert/strict'
+const dir='tests/drive',file=pathToFileURL(resolve('../网上泉州·轿车试驾.html')).href
+const browser=await chromium.launch({channel:process.env.BROWSER||'msedge',args:['--ignore-gpu-blocklist','--enable-unsafe-swiftshader']})
+const errors=[],runs={}
+await mkdir(dir,{recursive:true})
+try{
+ const p=await browser.newPage({offline:true,viewport:{width:1160,height:700}})
+ p.on('pageerror',e=>{console.error(e);errors.push(String(e))})
+ p.on('console',m=>{if(m.type()==='error'){console.log(m.text());errors.push(m.text())}})
+ p.on('request',r=>{if(/^https?:/.test(r.url()))errors.push(r.url())})
+ // Step the production animation loop at known times. No game state injection.
+ await p.addInitScript(()=>{
+  const native=window.requestAnimationFrame.bind(window)
+  let time,loop
+  window.requestAnimationFrame=fn=>{
+   if(window.quanzhou&&(!loop||loop===fn)){loop=fn;return -1}
+   return native(fn)
+  }
+  window.advanceDrive=(steps)=>{
+   time??=performance.now()
+   const samples=[]
+   while(steps>0){
+    const n=Math.min(15,steps)
+    loop(time+=n*1000/120);steps-=n
+    const q=window.quanzhou
+    samples.push({...q.car,yaw:q.state.yaw,cam:q.state.cam})
+   }
+   return samples
+  }
+ })
+ const click=s=>p.locator(s).click({timeout:12000})
+ const key=k=>p.keyboard.press(k)
+ const shot=name=>p.screenshot({path:dir+'/'+name+'.jpg',quality:91,timeout:25000})
+ let held=''
+ async function go(keys,steps,name){
+  for(const k of held)if(!keys.includes(k))await p.keyboard.up(k)
+  for(const k of keys)if(!held.includes(k))await p.keyboard.down(k)
+  held=keys
+  const states=await p.evaluate(n=>window.advanceDrive(n),steps)
+  const last=states.at(-1)
+  if(name){
+   runs[name]={...last,hits:states.filter(q=>q.blocked||q.clearance).length}
+   console.log(name,last.x.toFixed(2),last.z.toFixed(2),last.kmh.toFixed(1),last.gear,last.blocked||'',runs[name].hits,'hits',last.pedestrians.active[0]?.phase||'')
+  }
+  return last
+ }
+ async function place(i){
+  await go('',1)
+  await click('#driveSites')
+  await click('#carPlaces [data-site="'+i+'"]')
+  const q=await go('',1)
+  assert.equal(q.index,i);assert.ok(q.driving)
+ }
+ await p.goto(file)
+ await p.waitForFunction(()=>!!window.quanzhou&&!document.querySelector('#loading'),null,{polling:100,timeout:30000})
+ assert.ok((await go('',1,'start')).driving)
+ await shot('东街出发')
+ // Turn from Dongjie without lifting, then let the rack centre.
+ await go('w',390,'approach')
+ await shot('钟楼起转点')
+ await go('wd',114,'corner');await shot('钟楼快转')
+ await go('wd',78,'bend')
+ await go('w',100,'north');await shot('中山北路')
+ assert.ok(!runs.corner.hits&&Math.abs(runs.corner.kmh-60)<.01&&Math.abs(runs.north.kmh-60)<.01)
+ assert.ok(runs.north.z< -20&&runs.north.x>6&&runs.north.x<14)
+ await go('',1)
+ await key('f');await shot('试驾地点')
+ await click('#carPlaces [data-site="1"]')
+ await go('',1,'lane');await shot('镇抚司')
+ await go('zw',1200,'creep')
+ await go('',102,'hold')
+ await go('zs',800,'reverse');await shot('倒车挪车')
+ await go('zs',400)
+ await go('',105,'return')
+ assert.ok(Math.abs(runs.creep.kmh-3.6)<.01&&runs.reverse.gear==='R')
+ assert.ok(Math.abs(runs.hold.travel-runs.creep.travel-.25)<.02)
+ assert.ok(Math.hypot(runs.return.x-runs.lane.x,runs.return.z-runs.lane.z)<.05)
+ await key('e');await go('',50,'walk');await shot('下车')
+ await key('e');await go('',12,'reenter')
+ assert.ok(!runs.walk.driving&&runs.reenter.driving)
+ await go('zwd',480,'tight')
+ await go('',100);await go('zs',100,'clearCorner')
+ assert.ok(runs.tight.blocked&&runs.tight.speed===0&&!runs.clearCorner.blocked&&runs.clearCorner.speed<0)
+ await shot('巷口回退')
+ await go('',100);await key('r');await go('',20,'recover')
+ await place(3)
+ const ring=[['w',565],['wd',78],['w',49],['wa',51],['w',38],['wa',53],['w',38],
+  ['wa',53],['w',132],['wd',28],['w',120],['wd',82],['w',200]]
+ for(const [i,[keys,steps]] of ring.entries()){
+  await go(keys,steps,'ring'+i)
+  if(i===5)await shot('朝天门环岛')
+ }
+ await shot('泉山路')
+ assert.ok(runs.ring12.z< -1140&&Math.abs(runs.ring12.kmh-60)<.1)
+ for(const [id,run] of Object.entries(runs))if(id.startsWith('ring')||['approach','bend','north','creep','hold','reverse','return'].includes(id))assert.equal(run.hits,0,id)
+ await go('s',200,'brakingToReverse')
+ await go('s',49,'back')
+ await go('s',90,'fastReverse')
+ await go('w',107,'directForward')
+ assert.ok(runs.brakingToReverse.speed>0&&runs.back.speed<0&&runs.back.gear==='R')
+ assert.ok(Math.abs(runs.fastReverse.kmh-22)<.01&&runs.directForward.speed>0)
+ await go('',220)
+ await place(4)
+ await p.keyboard.down('Shift');await go('w',800,'fast')
+ await shot('泉山路加速')
+ await go('wd',32,'right')
+ await go('wda',2,'counter')
+ await go('wa',30);await go('w',80,'straight')
+ await go('wa',32);await go('wd',32);await go('w',400,'slalom')
+ await p.keyboard.up('Shift')
+ assert.ok(runs.fast.kmh>99&&runs.right.steer<0&&runs.counter.steer>0&&runs.counter.a>runs.right.a)
+ assert.ok(Math.abs(runs.straight.a-runs.fast.a)<.012&&Math.abs(runs.slalom.a-runs.fast.a)<.001)
+ assert.ok(Math.abs(runs.slalom.kmh-100)<.01)
+ for(const id of ['fast','right','counter','straight','slalom'])assert.equal(runs[id].hits,0,id)
+ await place(5)
+ await go('zw',1320,'west')
+ assert.match(runs.west.blocked,/西街步行区/)
+ assert.ok(runs.west.x> -15)
+ await shot('西街入口')
+ await go('',120);await go('zs',145,'retreat')
+ assert.ok(runs.retreat.speed<0&&runs.retreat.x>runs.west.x)
+ await place(2)
+ // Long left, then D while A is still held. The car and camera must
+ // turn right together even before the old key is released.
+ await go('w',55);await go('wa',113,'longLeft')
+ await go('wad',1,'firstRight')
+ await go('wad',3,'overlap')
+ await go('wd',110,'backRight')
+ const {longLeft,firstRight,overlap,backRight}=runs
+ assert.ok(longLeft.steer>0&&firstRight.steer<0&&firstRight.a<longLeft.a)
+ assert.ok(overlap.yaw<longLeft.yaw&&overlap.a<firstRight.a&&backRight.a<overlap.a-.9)
+ assert.ok(!longLeft.hits&&!firstRight.hits&&!overlap.hits&&!backRight.hits)
+ await place(2)
+ await go('w',55);await go('wa',113,'beforeTap')
+ await key('ArrowRight');await go('wa',4,'tapRight')
+ assert.ok(runs.tapRight.steer<0&&runs.tapRight.a<runs.beforeTap.a)
+ await place(2)
+ await go('w',295);await go('wa',310,'kerb')
+ await go('wd',150,'escapeKerb')
+ assert.ok(runs.kerb.blocked&&!runs.escapeKerb.blocked&&runs.escapeKerb.kmh>20&&!runs.escapeKerb.clearance)
+ await place(2)
+ await go('w',415,'cruise')
+ await go('wa',50);await go('w',8);await go('wd',50);await go('w',8,'laneChange')
+ const {cruise,laneChange}=runs
+ const moved=(laneChange.x-cruise.x)*Math.cos(cruise.a)-(laneChange.z-cruise.z)*Math.sin(cruise.a)
+ assert.ok(Math.abs(moved-3.23)<.03&&Math.abs(cruise.a-laneChange.a)<.01)
+ await go('',5);await key('n');await key('n');await key('b')
+ await go('',140,'rain');await shot('雨夜')
+ await go(' ',240,'stop')
+ await key('e');await go('',50)
+ await go('w',200)
+ assert.equal(await p.evaluate(()=>window.quanzhou.motion.mode),'walk')
+ await go('',120)
+ await key('e');await go('',130)
+ assert.equal(await p.evaluate(()=>window.quanzhou.motion.mode),'ride')
+ await key('m');await click('[data-group="公交"]')
+ await click('.ex-list [data-id="bus:钟楼"]');await click('.ex-card [data-action=walk]')
+ await go('',40);await key('Enter')
+ await click('[data-bus-stop="闽台缘博物馆"]')
+ await p.locator('[data-bus-choice]').filter({hasText:'西湖公园换乘'}).click()
+ await click('#busPanel [data-bus-action="ride"]')
+ await go('',95);await key('Space');await go('',30)
+ console.log('bus',await p.evaluate(()=>window.quanzhou.bus.nearby))
+ assert.equal(await p.evaluate(()=>window.quanzhou.bus.nearby),'西湖公园')
+ assert.equal(await p.evaluate(()=>window.quanzhou.bus.transfer[0].line.id),'旅游5路')
+ await key('Enter');await click('#busPanel [data-bus-action="ride"]')
+ await go('',95);await key('Space');await go('',30)
+ console.log('bus transfer',await p.evaluate(()=>window.quanzhou.bus.nearby))
+ assert.equal(await p.evaluate(()=>window.quanzhou.bus.nearby),'闽台缘博物馆')
+ await click('#menuToggle');await click('#tryCar');await click('#backToCar');await go('',50,'backToCar')
+ assert.equal(runs.backToCar.x,runs.stop.x)
+ assert.equal(runs.backToCar.z,runs.stop.z)
+ await key('t');await go('',120);await shot('远景')
+ await key('p');await go('',1);assert.equal(await p.evaluate(()=>window.quanzhou.state.photo),true)
+ await key('p');await go('',1)
+ await place(0)
+ await p.setViewportSize({width:1366,height:768})
+ await go('',24);await shot('钟楼试驾')
+ await place(1)
+ await p.keyboard.down('z');await key('w');await p.keyboard.up('z')
+ await go('',100,'tap')
+ assert.ok(runs.tap.travel>.01&&runs.tap.travel<.08&&runs.tap.speed===0)
+ await go('zw',180);await go('w',90,'gentle');assert.ok(runs.gentle.kmh<=3.6)
+ await go('',120);await go('a',100,'steerStill')
+ assert.equal(runs.steerStill.a,runs.lane.a)
+ await go('zas',92,'turnBack')
+ await shot('转向倒车')
+ await go('',100)
+ await key('f');await key('Escape');await go('',1)
+ assert.ok(!(await p.locator('#carMenu').isVisible()))
+ await p.goto(file)
+ await p.waitForFunction(()=>!!window.quanzhou&&!document.querySelector('#loading'),null,{polling:100,timeout:30000})
+ await go('',1130)
+ await go('w',364);await go('s',170,'braking')
+ await go('d',108);await shot('钟楼转弯')
+ await go('d',45,'closeTurn')
+ await go('w',137,'beforeContact');await go('w',21,'pedestrian')
+ assert.ok(!runs.braking.hits&&!runs.closeTurn.hits)
+ assert.equal(runs.beforeContact.pedestrians.count,0)
+ assert.ok(runs.pedestrian.kmh>40&&!runs.pedestrian.brake&&runs.pedestrian.pedestrians.count===1)
+ await go(' ',85,'air');await shot('行人腾空')
+ await go(' ',103,'land');await shot('行人落地')
+ await go(' ',110,'rise');await shot('行人起身')
+ await go('',80,'walkAgain');await shot('行人继续走')
+ for(const [name,phase] of [['air','air'],['land','land'],['rise','rise'],['walkAgain','walk']])
+  assert.equal(runs[name].pedestrians.active[0].phase,phase)
+ assert.ok(runs.air.pedestrians.active[0].y>2&&runs.walkAgain.pedestrians.recovered===1)
+ await go('',915,'joined')
+ assert.equal(runs.joined.pedestrians.active.length,0)
+ assert.equal(runs.joined.pedestrians.count,1)
+ await go('w',140,'afterCrossing')
+ assert.ok(runs.afterCrossing.z< -22&&!runs.afterCrossing.hits)
+ await key('e');await go('',360,'autoPark')
+ assert.ok(!runs.autoPark.driving)
+ assert.deepEqual(errors,[])
+}finally{
+ await writeFile(dir+'/results.json',JSON.stringify({runs,errors},null,2))
+ await browser.close()
+}

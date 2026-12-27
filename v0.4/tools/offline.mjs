@@ -4,7 +4,8 @@ import {resolve} from 'node:path'
 
 const root=process.cwd()
 const sample=process.argv.includes('--west100')
-const outputPath=resolve(root,sample?'../网上泉州·西街100米样板.html':'../网上泉州·逐街漫游.html')
+const car=process.argv.includes('--drive')
+const outputPath=resolve(root,car?'../网上泉州·轿车试驾.html':sample?'../网上泉州·西街100米样板.html':'../网上泉州·逐街漫游.html')
 const output=await build({
  configFile:false,
  root,
@@ -39,6 +40,10 @@ const [west,region,license,template]=await Promise.all([
  read('index.html')
 ])
 let html=template
+if(car){
+ html=html.replace('<body data-start="ride">','<body data-start="drive">')
+  .replace(/<title>.*?<\/title>/,'<title>网上泉州 · 轿车试驾</title>')
+}
 if(sample){
  html=html.replace('<body data-start="ride">','<body data-start="west">')
   .replace(/<title>.*?<\/title>/,'<title>网上泉州 · 西街 100 米样板</title>')

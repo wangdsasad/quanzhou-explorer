@@ -1,0 +1,162 @@
+#fieldGuide {
+  display:grid;
+  grid-template-columns:clamp(144px,20%,178px) minmax(0,1fr);
+  grid-template-rows:minmax(0,1fr);
+  min-width:0;
+  min-height:0;
+  flex:1;
+  color:#fff8f5;
+  background:#19152c;
+}
+#fieldGuide [role=tablist],#fg-page {
+  overflow:auto;
+  overscroll-behavior:contain;
+  scrollbar-width:thin;
+  scrollbar-color:#9181ad66 transparent;
+}
+#fieldGuide [role=tablist] {
+  display:flex;
+  flex-direction:column;
+  padding:12px 10px;
+  gap:3px;
+  border-right:1px solid #f4d9ff15;
+  background:#120f22;
+}
+#fieldGuide [role=tab] {
+  flex:1 0 36px;
+  max-height:52px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:0 11px;
+  border-radius:7px;
+  color:#cac4dd;
+  font-size:14px;
+  font-weight:600;
+  white-space:nowrap;
+}
+#fieldGuide [role=tab] svg {width:18px;height:18px}
+#fieldGuide [role=tab] svg:last-child {width:14px;margin-left:auto;visibility:hidden}
+#fieldGuide [role=tab]:hover {background:#fff5fe11;color:#fff8f5}
+#fieldGuide [role=tab][aria-selected=true] {
+  color:#21152a;
+  background:linear-gradient(110deg,#ffb376,#ff8191 65%,#ff709a);
+  font-weight:800;
+}
+#fieldGuide [role=tab][aria-selected=true] svg:last-child {visibility:visible}
+#fieldGuide :focus-visible {outline:2px solid #62f4dd;outline-offset:-2px}
+#fg-page {
+  container-type:inline-size;
+  background:linear-gradient(155deg,#271d3c,transparent 57%);
+}
+#fieldGuide .fg-intro {
+  position:relative;
+  isolation:isolate;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:5px;
+  min-height:104px;
+  padding:15px 29% 15px 4%;
+  overflow:hidden;
+  border-bottom:1px solid #ffa2bd29;
+  background:radial-gradient(ellipse 60% 120% at 90% 100%,#dc587866,transparent),linear-gradient(116deg,#332248,#492650);
+}
+#fieldGuide .fg-skyline {
+  position:absolute;
+  z-index:-1;
+  width:min(31%,232px);
+  height:auto;
+  right:-1%;
+  bottom:-1px;
+  color:#19152c;
+  stroke:none;
+  fill:currentColor;
+}
+#fieldGuide h3 {
+  margin:0;
+  color:#fff8f5;
+  font:900 24px/1.3 "Microsoft YaHei UI","PingFang SC",sans-serif;
+  letter-spacing:.035em;
+  transform:skewX(-6deg);
+}
+#fieldGuide p {margin:0;color:#edddeb;font-size:13px;line-height:1.65}
+#fieldGuide .fg-groups {
+  padding:20px 4%;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:20px 5%;
+}
+#fieldGuide h4 {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin:0 0 8px;
+  color:#ffad99;
+  font-size:15px;
+  letter-spacing:.045em;
+}
+#fieldGuide h4::before {
+  content:"";
+  width:4px;
+  height:13px;
+  transform:skewX(-13deg);
+  background:linear-gradient(#ffb376,#ff709a);
+}
+#fieldGuide dl,#fieldGuide dd {margin:0}
+#fieldGuide dl>div {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:7px;
+  min-height:40px;
+  padding:7px 0;
+  font-size:13px;
+  line-height:1.5;
+}
+#fieldGuide dl>div+div {border-top:1px solid #ecdaff17}
+#fieldGuide dd {white-space:nowrap;color:#ac97bc}
+#fieldGuide kbd {
+  min-width:26px;
+  padding:1px 7px;
+  font:650 12px/19px Arial,"Microsoft YaHei UI",sans-serif;
+  color:#fff8f5;
+  background:#ffffff0c;
+  border:1px solid #dfd4fe47;
+  border-bottom-width:2px;
+  border-radius:5px;
+}
+@media (max-height:570px) {
+  #fieldGuide [role=tablist] {padding:7px}
+  #fieldGuide [role=tab] {flex-basis:32px}
+  #fieldGuide .fg-intro {min-height:86px;padding-block:9px}
+  #fieldGuide .fg-skyline {max-width:196px}
+  #fieldGuide .fg-groups {padding-block:12px}
+  #fieldGuide dl>div {min-height:34px;padding:4px 0}
+}
+@media (max-width:680px) {
+  #fieldGuide {grid-template-columns:100%;grid-template-rows:auto minmax(0,1fr)}
+  #fieldGuide [role=tablist] {
+    flex-direction:row;
+    padding:7px;
+    border-right:none;
+    border-bottom:1px solid #f4d9ff15;
+  }
+  #fieldGuide [role=tab] {flex:0 0 auto;gap:6px;padding:0 9px;height:34px;font-size:13px}
+  #fieldGuide [role=tab] svg:last-child {display:none}
+}
+@media (max-width:680px) and (min-height:480px) {
+  #fieldGuide [role=tablist] {display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  #fieldGuide [role=tab] {justify-content:center;padding:0 2px;height:32px}
+  #fieldGuide [role=tab] svg {width:16px;height:16px}
+}
+@container (max-width:565px) {
+  #fieldGuide .fg-groups {grid-template-columns:100%;padding-block:16px}
+  #fieldGuide dl>div {min-height:36px;padding:5px 0}
+  #fieldGuide h3 {font-size:21px}
+  #fieldGuide .fg-intro {min-height:86px}
+}
+@container (max-width:390px) {
+  #fieldGuide .fg-skyline {display:none}
+  #fieldGuide .fg-intro {padding-right:4%}
+}

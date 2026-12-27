@@ -1,7 +1,10 @@
+import {villageStops} from './transit/villageStops'
+import {courtHouses} from './transit/villageCourt'
 import {transport,drawLayers,drawShipping,waterColor} from './explorerTransport'
 import type {RegionSpot} from './explorerTowns'
 import type {Pair} from './geometry'
 import type {ExplorerOptions,Live,POI} from './explorerTypes'
+import type {BusNetwork} from './explorerBus'
 import {footageName} from './explorerFootageNames'
 import {pavementPaint,crossingAnchor,streamNotice,compactName,buildingDirectory,buildingID,inside,landmarkAnchors,sceneData,streetPaint,type BuildingLink} from './explorerScene'
 import {aqua,color,glyph,gold,gps,isFront,symbol} from './explorerIcons'
@@ -22,6 +25,37 @@ const extent=(line:Pair[]):Rect=>{
 }
 const tau=2*Math.PI
 const font='"Microsoft YaHei UI","PingFang SC",sans-serif'
+// Local courtyards remain visible when the player leaves the bus layer to walk.
+function drawCourts(g:Pen,v:View){
+  if(v.k<.5)return
+  for(const {x,z,gate,path} of villageStops.values()){
+    const [u,w]=project(v,{x,z}),k=v.k
+    if(u<-32*k||w<-32*k||u>v.w+32*k||w>v.h+32*k)continue
+    g.save()
+    g.translate(u,w);g.scale(k,k)
+    g.fillStyle='#314843'
+    g.beginPath();g.roundRect(-20,-17,52,50,7);g.fill()
+    g.fillStyle='#526267'
+    g.beginPath();g.roundRect(-17.7,-16.4,39.4,15.4,7.7);g.fill()
+    g.fillStyle='#a87158'
+    for(const [a,b,width,depth] of courtHouses)g.fillRect(a-width/2,b-depth/2,width,depth)
+    g.lineWidth=3;g.lineJoin='round';g.strokeStyle='#c7c4a7'
+    g.beginPath()
+    for(const [a,b] of path)g.lineTo(a-x,b-z)
+    g.stroke()
+    g.fillStyle=gold
+    g.fillRect(gate[0]-x-3,gate[1]-z-.6,6,1.2)
+    g.restore()
+    if(k>=3){
+      const [a,b]=project(v,{x:gate[0],z:gate[1]})
+      g.save()
+      g.font='bold 12px "Microsoft YaHei", sans-serif';g.textAlign='left'
+      g.lineWidth=3;g.strokeStyle='#182b2d';g.fillStyle='#ffdf9b'
+      g.strokeText('门楼',a+8,b-6);g.fillText('门楼',a+8,b-6)
+      g.restore()
+    }
+  }
+}
 function circle(g:Pen,x:number,y:number,r:number,fill:string,stroke='',width=1){
   g.beginPath();g.arc(x,y,r,0,tau);g.fillStyle=fill;g.fill()
   if(stroke){g.strokeStyle=stroke;g.lineWidth=width;g.stroke()}
@@ -353,6 +387,7 @@ export function cartography(o:ExplorerOptions){
     g.restore()
   }
   let hits:Hit[]=[],visibleRoads:Road[]=[],rendered:Road[]=[],selectedBuilding=''
+  let busMode=false
   function distanceTo(r:Road,x:number,z:number){
     let best=Infinity
     for(let i=1;i<r.line.length;i++){
@@ -364,6 +399,7 @@ export function cartography(o:ExplorerOptions){
   }
   function pick(v:View,x:number,y:number){
     const hit=hits.find(h=>Math.hypot(h.x-x,h.y-y)<h.r+5||h.label&&overlaps(h.label,box(x,y,1)))
+    if(busMode||hit?.points[0].category==='公交站')return hit?.points??[]
     const [wx,wz]=unproject(v,x,y)
     if(v.k>=1.25||selectedBuilding){
       const found=buildings.near(box(wx,wz,.01)).filter(b=>directory.has(b.id)&&inside(b.ring,wx,wz))
@@ -415,8 +451,9 @@ export function cartography(o:ExplorerOptions){
     }
     g.restore()
   }
-  function draw(g:Pen,v:View,live:Live,chosen:POI|undefined,allowed:Set<POI>|undefined,avoid:Rect[],spots?:RegionSpot[],featured?:POI,streamFilter=false,filmFilter=false,filmName?:(p:POI)=>string|undefined){
+  function draw(g:Pen,v:View,live:Live,chosen:POI|undefined,allowed:Set<POI>|undefined,avoid:Rect[],spots?:RegionSpot[],featured?:POI,streamFilter=false,filmFilter=false,filmName?:(p:POI)=>string|undefined,network?:BusNetwork){
     const {k,w,h}=v
+    busMode=!!network
     rendered=base(g,v)
     visibleRoads=k<.085?[]:streetLines.near(bounds(v,22)).filter(r=>!allowed||!!r.street&&allowed.has(r.street))
     const selected=chosen?.streetId&&corridors.get(chosen.streetId)
@@ -437,6 +474,8 @@ export function cartography(o:ExplorerOptions){
         circle(g,...project(v,{x,z}),5,'#17252b','#ffbf78',2)
       }
     }
+    drawCourts(g,v)
+    network?.paint(g,v)
     guidance(g,v,live)
     selectedBuilding=buildingID(chosen)||buildingID(live.waypoint)
     highlightBuilding(g,v,selectedBuilding)
@@ -446,10 +485,11 @@ export function cartography(o:ExplorerOptions){
     // Reserve the gold entry halo before choosing a side for the stream
     // caption. It can sit just above a short street on a portrait screen.
     const reserved=[chosen,live.waypoint,featured].filter((p):p is POI=>!!p).map(p=>box(...project(v,p),28))
-    if(filmFilter)streamHits=[]
+    if(filmFilter||network)streamHits=[]
     else drawStreams(g,v,chosen,allowed,streamFilter,occupied,b=>vacant(b)&&(b[2]-b[0]<=16||!reserved.some(r=>overlaps(b,r))))
     const houseView=allowed&&buildingID(allowed.values().next().value)
-    const visible=streamFilter||spots||k<.2&&chosen&&live.route?.ok&&live.waypoint?.id===chosen.id?[]:
+    const overview=network&&k<.032
+    const visible=network?o.bus.points:streamFilter||spots||k<.2&&chosen&&live.route?.ok&&live.waypoint?.id===chosen.id?[]:
       filmFilter&&allowed?[...allowed].filter(p=>Math.abs(p.x-v.x)*k<w/2+35&&Math.abs(p.z-v.z)*k<h/2+35):
       houseView&&allowed?k>=1.25?[]:[...allowed].filter(p=>Math.abs(p.x-v.x)*k<w/2+35&&Math.abs(p.z-v.z)*k<h/2+35):
       k<.09&&!allowed?landmarks:allowed&&allowed.size<500?[...allowed]:marks.near(bounds(v,38))
@@ -457,8 +497,9 @@ export function cartography(o:ExplorerOptions){
     const rank=(p:POI)=>p.kind==='street'?2:isFront(p)?1:0
     const primary=(p:POI)=>p.kind==='site'||p.kind==='old'&&p.index!==undefined
     candidates.sort((a,b)=>rank(a)-rank(b)||Number(primary(b))-Number(primary(a))||a.id.localeCompare(b.id))
-    const ports=filmFilter?[]:docks.filter(p=>(k>.018||live.route?.ferries?.some(f=>p.id.startsWith('dock:'+f.id+':'))||p.id.startsWith('dock:'+live.ferry?.id+':'))&&p.id!==chosen?.id&&p.id!==live.waypoint?.id)
-    const priority=[chosen,live.waypoint,featured,...ports].filter((p,i,arr):p is POI=>!!p&&arr.findIndex(r=>r?.id===p.id)===i)
+    const ports=filmFilter||network?[]:docks.filter(p=>(k>.018||live.route?.ferries?.some(f=>p.id.startsWith('dock:'+f.id+':'))||p.id.startsWith('dock:'+live.ferry?.id+':'))&&p.id!==chosen?.id&&p.id!==live.waypoint?.id)
+    const waypoint=network&&(live.waypoint?.category!=='公交站'||!network.stops.has(live.waypoint.name))?undefined:live.waypoint
+    const priority=[chosen,waypoint,featured,...ports].filter((p,i,arr):p is POI=>!!p&&arr.findIndex(r=>r?.id===p.id)===i)
     const bins=new Map<number,Hit[]>()
     for(const p of [...priority,...candidates]){
       if(buildingID(p)&&(priority.includes(p)?v.k>=.35:v.k>=1.25))continue
@@ -466,7 +507,7 @@ export function cartography(o:ExplorerOptions){
       if(x< -30||y< -30||x>w+30||y>h+30)continue
       const active=priority.includes(p),level=rank(p)
       if(!active&&!allowed&&(level===2&&k<.42||level===1&&k<1.35))continue
-      const r=p.category==='渡口'?13:active?17:level===0?14:level===1?11:9
+      const r=p.category==='渡口'?13:active?17:p.category==='公交站'&&k<.14?8:level===0?14:level===1?11:9
       let anchor:Pair|undefined
       const d=Math.hypot(x-px,y-py)
       if(p.category==='渡口'){
@@ -512,9 +553,11 @@ export function cartography(o:ExplorerOptions){
       }
       if(active)circle(g,x,y,25,'#ffd18b24',gold,1.5)
       if(points.length>1){
-        circle(g,x,y,15,'#17242b',color(p),2)
-        circle(g,x,y,11,color(p)+'22')
-        text(g,String(points.length),x,y+1,color(p),12)
+        circle(g,x,y,overview?10:15,'#17242b',color(p),2)
+        circle(g,x,y,overview?7:11,color(p)+'22')
+        text(g,String(points.length),x,y+1,color(p),overview?10:12)
+      }else if(p.category==='公交站'&&r===8){
+        circle(g,x,y,overview?4:6,aqua,'#192d32',1.8)
       }else if(rank(p)===2&&!active&&!allowed&&p!==live.waypoint&&p.category!=='渡口'){
         circle(g,x,y,4,'#9cbfd7','#202d36',1.6)
       }else badge(g,x,y,p,r,active)
@@ -583,9 +626,10 @@ export function cartography(o:ExplorerOptions){
       canvas.dataset.extentMeters=String(Math.round(w/k))
       base(buffer,previous,true)
       const done:Rect[]=[]
-      const points=marks.near(bounds(previous)).filter(p=>p.kind!=='street')
+      const points=[...o.bus.points,...marks.near(bounds(previous)).filter(p=>p.kind!=='street')]
       for(const p of points.sort((a,b)=>Number(isFront(a))-Number(isFront(b)))){
         const [x,y]=project(previous,p),r=isFront(p)?6:21
+        if(x<0||y<0||x>previous.w||y>previous.h)continue
         const b=box(x,y,r+4)
         if(done.some(rect=>overlaps(b,rect)))continue
         done.push(b)

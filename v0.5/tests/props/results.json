@@ -20,7 +20,7 @@
         0
       ],
       "mode": "idle",
-      "draw": 578,
+      "draw": 464,
       "visible": true,
       "photo": false
     },
@@ -54,7 +54,7 @@
         "pools": 0
       },
       "mode": "idle",
-      "draw": 595,
+      "draw": 482,
       "visible": true,
       "photo": false
     },
@@ -88,7 +88,7 @@
         "pools": 1
       },
       "mode": "idle",
-      "draw": 603,
+      "draw": 490,
       "visible": true,
       "photo": false
     },
@@ -122,7 +122,7 @@
         "pools": 1
       },
       "mode": "idle",
-      "draw": 586,
+      "draw": 487,
       "visible": true,
       "photo": false
     },
@@ -156,7 +156,7 @@
         "pools": 8
       },
       "mode": "idle",
-      "draw": 604,
+      "draw": 505,
       "visible": true,
       "photo": false
     },
@@ -190,7 +190,7 @@
         "pools": 0
       },
       "mode": "idle",
-      "draw": 647,
+      "draw": 416,
       "visible": true,
       "photo": false
     },
@@ -224,7 +224,7 @@
         "pools": 0
       },
       "mode": "idle",
-      "draw": 673,
+      "draw": 442,
       "visible": true,
       "photo": false
     },
@@ -258,7 +258,7 @@
         "pools": 0
       },
       "mode": "idle",
-      "draw": 632,
+      "draw": 442,
       "visible": true,
       "photo": false
     },
@@ -292,7 +292,7 @@
         "pools": 0
       },
       "mode": "idle",
-      "draw": 616,
+      "draw": 441,
       "visible": true,
       "photo": true
     },
@@ -326,7 +326,7 @@
         "pools": 1
       },
       "mode": "idle",
-      "draw": 893,
+      "draw": 799,
       "visible": true,
       "photo": false
     },
@@ -360,7 +360,7 @@
         "pools": 0
       },
       "mode": "idle",
-      "draw": 575,
+      "draw": 580,
       "visible": true,
       "photo": false
     },
@@ -394,7 +394,7 @@
         "pools": 0
       },
       "mode": "idle",
-      "draw": 581,
+      "draw": 586,
       "visible": true,
       "photo": false
     },
@@ -428,7 +428,7 @@
         "pools": 0
       },
       "mode": "idle",
-      "draw": 519,
+      "draw": 542,
       "visible": true,
       "photo": false
     },
@@ -462,7 +462,7 @@
         "pools": 0
       },
       "mode": "idle",
-      "draw": 522,
+      "draw": 545,
       "visible": true,
       "photo": false
     }

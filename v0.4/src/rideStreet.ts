@@ -3,6 +3,8 @@ import {Pen,Bounds,clamp,random,type Region,type Pair} from './geometry'
 import type {Area} from './area'
 import {oldRoad,northbound,southbound,hillEast,hillWest,mainEast,mainWest,bayNorth,baySouth,arms} from './rideStreetLine'
 import {gate,streetBoard,traffic,shadeTree,lamp,signpost} from './rideStreetCraft'
+import {roadEdges} from './car/contact'
+import {type Sample,lineDistance,rideSamples as sample,rideOpening as open} from './traffic/sampling'
 
 /* 钟楼 → 朝天门 → 泉山路 → 北清东路。世界单位为米，地面基准 y=0。
  * 双幅路使用两组实测图线内插，车道数、路幅与岛内轮廓据 OSM。
@@ -13,45 +15,7 @@ import {gate,streetBoard,traffic,shadeTree,lamp,signpost} from './rideStreetCraf
 const {sin,cos,atan2,min,max,PI,hypot,abs}=Math
 const kerb=0xc0b8a9,stone=0xb8afa0,white=0xeeeada,yellow=0xe7b640,asphalt=0x63676b
 const cx=91.85,cz=-1076.4
-type Sample={x:number,z:number,a:number,d:number,half:number,median:number}
 const point=(s:Sample,offset:number):Pair=>[s.x-sin(s.a)*offset,s.z+cos(s.a)*offset]
-const between=(a:Pair,b:Pair,f:number):Pair=>[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f]
-function length(a:Pair,b:Pair){return hypot(b[0]-a[0],b[1]-a[1])}
-function lineDistance(p:Pair,path:Pair[]){
- let best=Infinity
- for(let i=1;i<path.length;i++){
-  const [x,z]=path[i-1],dx=path[i][0]-x,dz=path[i][1]-z
-  const t=clamp(((p[0]-x)*dx+(p[1]-z)*dz)/(dx*dx+dz*dz),0,1)
-  best=min(best,hypot(p[0]-x-t*dx,p[1]-z-t*dz))
- }
- return best
-}
-function sample(right:Pair[],left:Pair[]|null,width:number){
- const path:Pair[]=[right[0]]
- for(let i=1;i<right.length-1;i++){
-  const a=right[i-1],b=right[i],c=right[i+1]
-  const d=min(6,length(a,b)*.36,length(b,c)*.36)
-  const u=between(b,a,d/length(a,b)),v=between(b,c,d/length(b,c))
-  path.push(u,between(b,between(u,v,.5),.5),v)
- }
- path.push(right[right.length-1])
- const pts:Pair[]=[path[0]]
- for(let i=1;i<path.length;i++){
-  const n=Math.ceil(length(path[i-1],path[i])/3.26)
-  for(let k=1;k<=n;k++)pts.push(between(path[i-1],path[i],k/n))
- }
- const result:Sample[]=[]
- let d=0
- for(let i=0;i<pts.length;i++){
-  const u=pts[max(0,i-1)],v=pts[min(pts.length-1,i+1)]
-  const a=atan2(v[1]-u[1],v[0]-u[0])
-  const distance=left?lineDistance(pts[i],left):0
-  const centre=distance*.5,half=centre+width
-  if(i)d+=length(pts[i],pts[i-1])
-  result.push({x:pts[i][0]+sin(a)*centre,z:pts[i][1]-cos(a)*centre,d,a,half,median:max(0,centre-width)})
- }
- return result
-}
 // Draw a ribbon with shared edges across bends. Stamp one quad at a time directly
 // in the existing colour batch so lane lines do not pile up at the corners.
 const quad=new T.PlaneGeometry()
@@ -79,19 +43,6 @@ function transport(p:Pen,points:Pair[],width:number,h:number,paint:boolean){
   strip(p,a,b,-a.half,a.half,-b.half,b.half,h,asphalt)
   if(paint&&a.d>7&&i+3<list.length)dash(p,a,b,0,0,.115,.062,white)
  }
-}
-type Portal=[number,number,number]
-// Openings at mapped side streets and pedestrian approaches. Include cross streets
-// beyond a given road's last station to keep terminal curbs clear.
-const openings:Portal[]=[
- [17,-62,5],[59.6,-183,7],[99,-233,5],[101,-250,4],[127,-392,5],[133,-477,5],
- [131,-588,12],[132,-664,9],[120,-813,10],[110,-869,8],[93,-981,10],
- [170,-1310,9],[155,-1398,12],[151,-1379,7],[154,-1448,9],[171,-1557,15],
- [208,-1721,12],[221,-1733,12],[233,-1816,42],[96,-2065,12],[-141,-2324,10],
- [-215,-2362,28],[-238,-2368,17]
-]
-function open(s:Sample,extra=0){
- return openings.some(([x,z,d])=>hypot(x-s.x,z-s.z)<d+extra)
 }
 const isEntry=(x:number,z:number)=>x< -180&&x> -247&&z< -2338&&z> -2390
 function cross(p:Pen,s:Sample,size=3.6){
@@ -132,6 +83,7 @@ function turnLines(p:Pen){
  }
 }
 function roundabout(p:Pen,walls:Bounds){
+ const edges=roadEdges(walls)
  for(let i=0;i<arms.length;i++)transport(p,arms[i],i<2?8.56:i>=6?9.64:10.25,.042+i*.0006,false)
  p.at(cx,cz)
  p.cyl(0,-.012,0,34.15,34.15,.127,asphalt,96)
@@ -146,6 +98,7 @@ function roundabout(p:Pen,walls:Bounds){
   if(!exit(cx+35.6*cosA,cz+35.6*sinA)){
    p.box(0,.051,36.22,1.7,.124,4.41,stone)
    p.box(0,.113,34.12,1.514,.137,.316,kerb)
+   edges.kerb.add(...p.point(0,34.12),1.54,.316,a-PI/2,.19)
   }
  }
  // Tapered pedestrian refuges between the inbound and outbound approaches.
@@ -154,6 +107,11 @@ function roundabout(p:Pen,walls:Bounds){
   p.at(x,z,a)
   const outline=new T.Shape([new T.Vector2(-w,.18),new T.Vector2(0,-d),new T.Vector2(w,.18)])
   const island=new T.ExtrudeGeometry(outline,{depth:.14,bevelEnabled:false}).rotateX(-PI/2)
+  // The extruded shape points along local +Z after its quarter turn.
+  const steps=Math.ceil(d/.4),step=(d+.18)/steps
+  for(let i=0;i<steps;i++){
+   edges.median.add(...p.point(0,(i+.5)*step-.18),2*w*(1-(i+.5)/steps),step+.01,a,.14)
+  }
   p.primitive(island,0,0,0,1,1,1,kerb)
   p.primitive(island,0,.018,.43,.79,1,.8,0x84955b)
   island.dispose()
@@ -192,6 +150,7 @@ function entry(p:Pen,area:Area){
 type Prop={x:number,z:number,angle:number,which:0|1,side:number,seed:number,scale:number,classic:boolean}
 type Block={x:number,z:number,items:Prop[],level:number,models:(T.Group|undefined)[]}
 function streets(p:Pen,walls:Bounds,area:Area){
+ const edges=roadEdges(walls)
  const blocks=new Map<string,Block>()
  const prng=random(720932)
  function station(s:Sample,side:number,kind:0|1,classic:boolean){
@@ -238,6 +197,7 @@ function streets(p:Pen,walls:Bounds,area:Area){
     const [ax,az]=point(a,t*(a.half+.065)),[bx,bz]=point(b,t*(b.half+.065))
     p.at((ax+bx)/2,(az+bz)/2,atan2(bz-az,bx-ax))
     p.box(0,.063,0,hypot(bx-ax,bz-az)+.014,.115,.132,0xb8ac9b)
+    edges.kerb.add((ax+bx)/2,(az+bz)/2,hypot(bx-ax,bz-az)+.014,.132,atan2(bz-az,bx-ax),.12)
     if(i%2===0){
      p.at(a.x,a.z,a.a)
      patch(p,0,t*(a.half+sideWidth/2),.025,sideWidth,.121,0x9e9485)
@@ -261,6 +221,7 @@ function streets(p:Pen,walls:Bounds,area:Area){
    if(zebra)continue
    if(mid>.54){
     strip(p,a,b,-a.median,a.median,-b.median,b.median,.16,0x7e894d)
+    edges.median.add((a.x+b.x)/2,(a.z+b.z)/2,b.d-a.d+.03,mid*2+.19,atan2(b.z-a.z,b.x-a.x),.22)
     for(const t of [-1,1]){
      const [u,v]=point(a,a.median*t),[x,z]=point(b,b.median*t)
      p.at((x+u)/2,(v+z)/2,atan2(z-v,x-u))

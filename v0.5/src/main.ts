@@ -1,3 +1,9 @@
+import {mountainRoute,names as ridgeNames} from './terrain/route'
+import {woodland} from './terrain/forest'
+import {trailPanel} from './terrain/panel'
+import {relief,terrainY,lift,grade} from './terrain/height'
+import {mountains} from './terrain/land'
+import {alignWorld} from './terrain/drape'
 import './style.css'
 import {addFootagePanel} from './footagePanel'
 import {footageView,footageInfo,footageFieldState,footageVideos,footageFrames,footageBuildings,footageStreets,footageForBuilding,footageForStreet} from '../expansion/footage'
@@ -8,7 +14,7 @@ import {FerryTrip,boardingAt,lineLength} from './ferryMotion'
 import {ferryConsole} from './ferryView'
 import {createFerryFleet} from './sceneLinksFerry'
 import {layerFloor,layers5} from '../expansion/world/layers5'
-import {roadLinks} from './roadRouterData'
+import {roadLinks,roadAccess,roadDirections} from './roadRouterData'
 import {createRoadRouter} from './roadRouter'
 import {buildPOIs} from './poiCatalog'
 import type {POI,PathResult,Live} from './explorerTypes'
@@ -27,6 +33,7 @@ import {windows} from './junction/materials'
 import {shopGlass} from './storefront'
 import {wall,leaf} from './streetscape/materials'
 import {city} from './city'
+import {createCrowd} from './crowd'
 import {arcadeLots} from './arcadePlan'
 import {monastery,clockTower} from './landmarks'
 import {protagonist,scooter,traveler,streetLife,letterBox} from './actors'
@@ -44,10 +51,12 @@ import {rideOld} from './rideOld'
 import {rideNorth} from './rideNorth'
 import {Cycling,metres} from './ridePath'
 import {rideGuide,trail} from './rideGuide'
-import {busStops} from './rideStops'
+import {icon} from './explorerIcons'
+import {createStations} from './transit/stations'
+import {createTransit} from './transit'
 import {expansionPlaces,landingFor,mergeExpansionBase,expansionBase,placeSurface,legacySources,type ExpansionPlace,type Evidence,type LegacySourceRecord} from './expansion'
 import {installSceneLinks} from './sceneLinks'
-import {inferredCrossings} from '../expansion/world/crossings'
+import {inferredCrossings,roadSlices} from '../expansion/world/crossings'
 const $=<A extends HTMLElement=HTMLElement>(id:string)=>document.getElementById(id) as A
 const world=$<HTMLCanvasElement>('world'),panel=$<HTMLDialogElement>('panel')
 const angle=(a:number)=>atan2(sin(a),cos(a))
@@ -62,7 +71,7 @@ function notify(msg:string){
 }
 function shortcuts(items:string[][]){return items.map(([k,v])=>'<span><kbd>'+k+'</kbd>'+v+'</span>').join('')}
 const info=[['W A S D','移动'],['Shift','奔跑'],['空格','跳跃'],['E','骑车 / 下车'],['拖动','环顾'],['滚轮','拉近 / 拉远'],['W / S','加速 / 刹车倒车'],['A / D','转向'],['F','沿西街巡航'],['空格','手刹'],['M','地图 / 快速前往'],['N','切换时段'],['P','拍照 / 退出拍照'],['R','复位到钟楼'],['H','打开操作指南'],['V','上帝飞行 / 返回原位'],['Enter','飞行时安全落地'],['空格','飞行时慢速精检'],['U','隐藏 / 恢复界面'],['B','切换晴雨'],['Esc','关闭面板'],['Q / E','拍照时升降'],['Enter','拍照时保存'],['双击','镜头回正'],['C','选择角色']]
-$('keys').innerHTML=shortcuts([...info,['B','码头登船 / 靠岸下船'],['空格','切换渡运倍速'],['R','航行中返航'],['Y','四果汤店接单'],['G','航拍 / 落地'],['1 / 2 / 3','航拍近、中、远景'],['Z / Q','按住缓步 / 慢跑'],['T','切换跟随距离'],['K','脚步与道具音效开关'],
+$('keys').innerHTML=shortcuts([...info,['O','公交线路和站点'],['Enter','站旁乘车 / 继续换乘'],['X','乘车时选择中途站'],['空格','跳过车程 / 下一站'],['B','码头登船 / 靠岸下船'],['空格','切换渡运倍速'],['R','航行中返航'],['Y','四果汤店接单'],['G','航拍 / 落地'],['1 / 2 / 3','航拍近、中、远景'],['Z / Q','按住缓步 / 慢跑'],['T','切换跟随距离'],['K','游戏音效开关'],
  ['1','步行 · 四果汤发射器'],['2','步行 · 手持仙女棒'],['3','步行 · 升空烟花'],['J','使用 / 按住蓄力后松开'],['L','切换发射模式或烟花花型'],['X','收起道具'],['P → J','装备烟花后取景燃放'],['C','持道具拍照时显隐人物']])
 function hints(ride:boolean){
  const tips=$('tips')
@@ -70,6 +79,9 @@ function hints(ride:boolean){
  for(const animation of tips.getAnimations()){animation.currentTime=0;animation.play()}
 }
 async function start(){
+ const bootTimes:Record<string,number>={}
+ const markBoot=(key:string)=>{bootTimes[key]=Math.round(performance.now())}
+ markBoot('data')
  const artwork=prepareArt()
  const embedded=document.getElementById('district')?.textContent
  const data:Region=embedded?JSON.parse(embedded):await (await fetch('/west.json')).json()
@@ -133,15 +145,24 @@ async function start(){
  const sample=import.meta.env.VITE_WEST100
  const west100=sample==='on'||(sample!=='off'&&location.hash==='#west100')?await import('./west100/index'):undefined
  await artwork
- // Upload shared atlases while the CPU constructs the road grid and walls.
- for(const material of [labels,windows,shopGlass,wall,leaf])if(material.map)renderer.initTexture(material.map)
- renderer.getContext().flush()
+ markBoot('textures')
  const quarter=new T.Scene()
  scene.add(quarter)
  const walls=new Bounds(),stream=city(quarter,data,walls,west100),clock=clockTower(quarter,walls),temple=monastery(quarter,data,walls)
  const daylight=sky(scene,cam,west100?.sunPatch)
+ const uplight=new T.PointLight(0xffbf64,0,17,1.7)
+ uplight.position.set(6.1,6.5,3.2);scene.add(uplight)
+ // Start linking the old-city materials while the CPU builds county indices.
+ // The actual first frame still waits for the complete playable world.
+ if(!location.hash||location.hash==='#west')stream(places[0][1],places[0][2])
+ // Leave GPU uploads until after city() has read the CPU paving textures.
+ for(const material of [labels,windows,shopGlass,wall,leaf])if(material.map)renderer.initTexture(material.map)
+ draw.prepare()
+ renderer.getContext().flush()
+ markBoot('city')
  let townMap:ReturnType<typeof drawMaps>|undefined
  const region=regionWorld(scene,walls,baseArea,arcadeLots(data)),air=views(cam,world,baseArea)
+ markBoot('county')
  const god=createGodFlight(cam,world,region.bounds,{exit:()=>exitFlight(),land:landFlight,map:openExplorer,shoot})
  const flightFocus=new T.Vector3()
  const fleet=createFerryFleet(scene,ferryRoutes)
@@ -149,7 +170,7 @@ async function start(){
  let ferryOrbit=0,ferryLift=0,ferryZoom=1
  let parkedBike=false,lastPointer=0
  let waypoint:POI|undefined,navRoute:PathResult|undefined,aerialPoint:POI|undefined
- const sections=[rideStreet(data,area,walls,scene),rideOld(data,area,walls,scene),rideNorth(data,area,walls,scene),busStops(scene,walls)]
+ const sections=[rideStreet(data,area,walls,scene),rideOld(data,area,walls,scene),rideNorth(data,area,walls,scene)]
  // A single installation, outside per-frame streaming and map redraws.
  const sceneLinkRoots=new WeakSet<T.Object3D>()
  {
@@ -161,8 +182,12 @@ async function start(){
    root.traverse(obj=>{if(obj instanceof T.Mesh&&!obj.name)obj.name='sceneLinks · 楼前接路'})
   }
  }
+ const groundAt=(x:number,z:number)=>lift(x,z,region.floor(x,z))
+ const drawLand=mountains(scene)
+ const groundEye=new T.Vector3(),orbitEye=new T.Vector3(),orbitAim=new T.Vector3()
+ const orbitRotation=new T.Quaternion()
  const trip=new Cycling(area.sites[0],walls,region.floor)
- const travelMap=rideGuide(trip,area,data),paintRoute=trail(scene,trip,region.floor)
+ const travelMap=rideGuide(trip,area,data),paintRoute=trail(scene,trip,groundAt)
  const follow=new FollowCamera(cam,walls,region.cameraWall)
  let selectedPlace:ExpansionPlace|undefined
  let selectedStreetId:string|undefined
@@ -180,14 +205,25 @@ async function start(){
  const life=streetLife(quarter,data,walls,bike)
  recipient.root.position.set(-560.1,0,-97);recipient.root.rotation.y=-.48
  scene.add(player.root,bike,recipient.root)
- const uplight=new T.PointLight(0xffbf64,0,17,1.7)
- uplight.position.set(6.1,6.5,3.2);scene.add(uplight)
  walls.add(-560.1,-97,.43,.38,-.48,1.73)
- const arrows=directions(scene)
+ markBoot('links')
+ const stations=createStations(scene,walls,region.floor,data,area)
+ markBoot('stations')
+ const drawWoods=woodland(scene,stations.clearings)
+ const fitWorld=alignWorld(scene,sceneLinkRoots)
+ markBoot('alignment')
+ const markers=new T.Scene()
+ scene.add(markers)
+ const arrows=directions(markers)
  const [left,north,right,south]=data.limits
  const pos={x:0,z:0},free=new T.Vector3(),dir=new T.Vector3()
+ const ridge=mountainRoute()
  const inTown=()=>pos.x>=left&&pos.x<=right&&pos.z>=north&&pos.z<=south
  let floor=0
+ // Collision, map routing and level selection keep their existing local Y.
+ // Contacts, movement and renderable objects use physical world Y.
+ const localLevel=()=>floor-terrainY(pos.x,pos.z)
+ const surfaceAt=(x:number,z:number,previous:number)=>lift(x,z,layerFloor(x,z,previous)??region.floor(x,z))
  let yaw=0,pitch=.065,heading=0,stage=0,hour=15.64,time=0,jump=0,ride=false,speed=0,drag=false,photo=false,cruise=0,lastDrag=-100
  let oldYaw=0,borderTime=-5,lean=0,turnOff=Infinity
  const west=data.roads.find(v=>v.id==='166164157')!.p
@@ -195,12 +231,28 @@ async function start(){
  const plan=planner(data,walls,track)
  let manual=-1,tracking=true,route:{path:Pair[],distance:number}={path:[],distance:0}
  let hudTime=-1,wet=false
+ const pedestrians=createCrowd(scene,cam,data,walls,bike,life,stations.platforms,{
+  roads:area.roads,offset:baseArea.roads.length,corridors,floor:region.floor,
+  cuts:roadSlices(area.roads,baseArea.roads.length,true),access:roadAccess(area.roads.length),
+  directions:roadDirections(area.roads.length)
+ },closestStreet)
+ // Compile traffic, paving and the terrain against the same off-screen
+ // pass before preparing the search and transit indices.
+ if(!location.hash||location.hash==='#west'){
+  const origin=new T.Vector3(places[0][1],0,places[0][2])
+  drawLand(origin,0)
+  drawWoods(origin,world.height)
+  draw.prepare()
+  renderer.getContext().flush()
+ }
+ markBoot('ground')
  const steps=makeFootsteps(scene,data,area)
- const props=createProps(scene,cam,world,{walls,floor:region.floor,structure:region.cameraWall,
-  bike,people:life.neighbors,splash:life.splash},steps,notify)
+ const props=createProps(scene,cam,world,{
+  walls:{obstructed:(x,z,y,r)=>walls.obstructed(x,z,y-terrainY(x,z),r)},floor:groundAt,structure:(x,z,y)=>region.cameraWall(x,z,y-terrainY(x,z)),
+  bike,people:pedestrians.people,splash:pedestrians.splash},steps,notify)
  const wharf=expansionPlaces.find(p=>p.id==='fz-donghai-wharf')
- const motion=new Locomotion((x,z)=>layerFloor(x,z,floor)??region.floor(x,z),(x,y,z,strength,side)=>{
-  const deck=wharf!==undefined&&abs(y-.06)<.001&&hypot(x-wharf.x,z-wharf.z)<36
+ const motion=new Locomotion((x,z)=>surfaceAt(x,z,localLevel()),(x,y,z,strength,side)=>{
+  const deck=wharf!==undefined&&abs(y-terrainY(x,z)-.06)<.001&&hypot(x-wharf.x,z-wharf.z)<36
   steps.contact(x,y,z,strength,side,wet,deck)
  })
  type SeatChange={x:number,z:number,y:number,a:number,bx:number,bz:number,by:number,ba:number,progress:number}
@@ -221,10 +273,11 @@ async function start(){
   return [-.56,0,.56].every(d=>!walls.obstructed(x+d*sin(a),z+d*cos(a),0,.34)&&region.floor(x+d*sin(a),z+d*cos(a))!==null)
  }
  function spawn(i=0,landmark=-1,landing?:{x:number,z:number,a:number}){
+  ridge.stop()
   props.reset();life.clear()
   const [,u,v,b]=places[i]
   const {x,z,a}=landing??(landmark<0?{x:u,z:v,a:b}:region.spawn(landmark))
-  floor=region.floor(x,z)??0
+  floor=groundAt(x,z)??terrainY(x,z)
   pos.x=x;pos.z=z;yaw=heading=a;follow.reset()
   speed=jump=cruise=lean=crowd=tapTime=0;ride=false;lastDrag=-100;hints(false)
   brakeToPark=false;transfer=undefined;motion.reset(x,z,floor,a)
@@ -233,7 +286,7 @@ async function start(){
   for(const offset of [1.47,-1.47,2.1,-2.1]){
    const u=x-cos(a)*offset,v=z+sin(a)*offset
    if(clearBike(u,v,a+.88)){
-    bike.position.set(u,(region.floor(u,v)??floor)+.009,v);bike.rotation.set(0,a+.88,0,'YXZ');bike.visible=true
+    bike.position.set(u,(groundAt(u,v)??floor)+.009,v);bike.rotation.set(-Math.atan(grade(u,v,a+.88)),a+.88,0,'YXZ');bike.visible=true
     break
    }
   }
@@ -269,6 +322,7 @@ async function start(){
   trip.clear();setRidingUI()
  }
  function beginRide(initial=false){
+  ridge.stop()
   if(panel.open)panel.close()
   if(waypoint)clearNavigation()
   keys.clear();drag=false;manual=-1;cruise=0
@@ -295,6 +349,7 @@ async function start(){
  }
  $('rideOverview').onclick=()=>open('route')
  function cleanup(){
+  ridge.stop()
   props.reset();life.clear()
   if(explorer.isOpen())closeExplorer()
   if(god.active)exitFlight(false)
@@ -504,6 +559,8 @@ async function start(){
   const {x,z}=pos
   if(trip.active&&trip.away<49)return trip.street
   if(sailing)return sailing.route.name
+  const platform=transit.nearby()
+  if(platform)return platform.name
   const entrance=nearbyEntrance(x,z)
   if(entrance)return entrance.name
   const span=crossingAt(x,z)
@@ -550,13 +607,14 @@ async function start(){
   let y=floor
   for(let i=1;i<=n;i++){
    const u=pos.x+(x-pos.x)*i/n,v=pos.z+(z-pos.z)*i/n
-   const h=region.floor(u,v)
+   const h=groundAt(u,v)
    if(h===null||abs(h-y)>.21||abs(h-floor)>.29||!passable(u,v,.326))return
    y=h
   }
   return y
  }
  function toggleRide(){
+  ridge.stop()
   if(motion.jumping||god.active||air.active||photo)return
   if(transfer){ride=!ride;cruise=0;hints(ride);return}
   if(ride&&abs(speed)>.5){
@@ -592,7 +650,7 @@ async function start(){
   motion.reset(x,z,y,a)
   motion.mountSide=Math.sign((x-bx)*cos(ba)-(z-bz)*sin(ba))||1
   motion.seat=progress;motion.park=progress
-  bike.visible=true;bike.position.set(bx,by+.009,bz);bike.rotation.set(0,ba,0,'YXZ')
+  bike.visible=true;bike.position.set(bx,by+.009,bz);bike.rotation.set(-Math.atan(grade(bx,bz,ba)),ba,0,'YXZ')
   hints(ride)
  }
  function changeSeat(dt:number,moving:boolean){
@@ -797,7 +855,7 @@ async function start(){
  // Validate the whole approach against the actual world, including the same
  // maximum floor change enforced by the walking loop. Never smooth across a bend.
  function inspectPath(path:Pair[],spacing=.2){
-  let samples=0,distance=0,previous:number|undefined
+  let samples=0,distance=0,previous:number|undefined,previousLevel:number|undefined
   const result=(reason:string,point?:Pair)=>({ok:!reason,reason,point,samples,distance})
   if(!Array.isArray(path)||path.length<2||path.some(p=>!Array.isArray(p)||p.length!==2||!p.every(Number.isFinite)))return result('路径无效')
   const step=Number.isFinite(spacing)?clamp(spacing,.05,1):.2
@@ -809,7 +867,8 @@ async function start(){
     if(j)distance+=length/count
     samples++
     if(!passable(a,b))return result('地面或墙体受阻',[a,b])
-    const h=layerFloor(a,b,previous)??region.floor(a,b)!
+    previousLevel=layerFloor(a,b,previousLevel)??region.floor(a,b)!
+    const h=previousLevel+terrainY(a,b)
     if(previous!==undefined&&abs(previous-h)>.54)return result('地面高差超出步行范围',[a,b])
     previous=h
    }
@@ -859,22 +918,22 @@ async function start(){
    if(seen.has(key))continue
    seen.add(key)
    // The inferred crossing top has its own finish and elevation in county.ts.
-   if((hex==='c7bda8'||hex==='929697')&&abs(y-.065)<.0001)flags.inferredCrossing=true
+   if((hex==='c7bda8'||hex==='929697')&&abs(y-terrainY(x,z)-.065)<.0001)flags.inferredCrossing=true
    const kind=flags.ferryId?(flags.deckHeight!==undefined?'ferry':'dock'):link?'sceneLink':flags.inferredCrossing||['d4c9b2','a7a398','7e8485'].includes(hex??'')?'road':
     ['99a77b','8cab65'].includes(hex??'')?'grass':hex==='a79f8f'?'sidewalk':
     mesh.parent===quarter&&mat.map&&abs(y)<.08?'oldPaving':'mesh'
-   const roofCandidate=kind==='mesh'&&footprintIds.size>0&&y>2
+   const roofCandidate=kind==='mesh'&&footprintIds.size>0&&y-terrainY(x,z)>2
    surfaces.push({name:mesh.name||mesh.geometry.name||mat.name||kind,y,kind,link,parents,flags,
     roofCandidate,footprintIds:roofCandidate?[...footprintIds]:undefined,
     tileLinkIds:link&&Array.isArray(mesh.userData.linkIds)?mesh.userData.linkIds.slice():undefined,
     meshId:mesh.id,instanceId:hit.instanceId,faceIndex:hit.faceIndex,material:mat.name||mat.type,color:hex?'#'+hex:null})
   }
   if(surfaces.length<=32)return surfaces
-  const ground=region.floor(x,z)??0
+  const ground=groundAt(x,z)??0
   return surfaces.filter((hit,i)=>i<12||hit.link||abs(hit.y-ground)<.5).slice(0,32)
  }
  function probeSurface(x:number,z:number){
-  return {floor:region.floor(x,z),deck:layerFloor(x,z),placeFloor:placeSurface(x,z),wall:walls.obstructed(x,z,0,.31),
+  return {floor:groundAt(x,z),base:terrainY(x,z),level:region.floor(x,z),deck:layerFloor(x,z),placeFloor:placeSurface(x,z),wall:walls.obstructed(x,z,0,.31),
    clearanceWall:walls.obstructed(x,z,0,.65),walkable:passable(x,z),inBounds:x>=minX&&x<=maxX&&z>=minZ&&z<=maxZ}
  }
  function approachFor(point:POI){
@@ -970,7 +1029,7 @@ async function start(){
   manual=-1;tracking=false;bike.visible=recipient.root.visible=false
   selectedStreetId=undefined;selectedPlace=undefined
   ferryOrbit=ferryLift=0;ferryZoom=1
-  sailing=new FerryTrip(boarding,[pos.x,pos.z],floor,region.floor(...to)!)
+  sailing=new FerryTrip(boarding,[pos.x,pos.z],floor,groundAt(...to)!)
   document.body.classList.remove('clean')
   motion.reset(pos.x,pos.z,floor,heading)
   if(waypoint)recalculate()
@@ -1048,7 +1107,7 @@ async function start(){
   if(!waypoint)return
   const {x,z}=position()
   lastOrigin=sailing?sailing.to:[x,z];lastPlan=time
-  router??=createRoadRouter(sources,passable,{level:()=>floor})
+  router??=createRoadRouter(sources,passable,{level:localLevel})
   const approach=approachFor(waypoint)
   navRoute=approach?approachRoute(lastOrigin,approach):journey(router,lastOrigin,waypoint.door)
   hudTime=-1
@@ -1089,6 +1148,7 @@ async function start(){
   if(navRoute.ok?drift>=1.05&&time-lastPlan>=.2:drift>=6&&time-lastPlan>=3)recalculate()
  }
  function pauseInput(){
+  ridge.stop()
   props.cancel()
   keys.clear();drag=false;god.pause()
   motion.halt();tapTime=0
@@ -1131,8 +1191,10 @@ async function start(){
    // free-map destinations keep their existing facing rules.
    const dock=point.id.startsWith('dock:')?ferryRoutes.find(r=>point.id==='dock:'+r.id+':0'||point.id==='dock:'+r.id+':1'):undefined
    const berth=dock?.water.at(point.id.endsWith(':1')?-1:0)
-   const a=berth?atan2(berth[0]-door[0],berth[1]-door[1]):street?.a??(hypot(x-door[0],z-door[1])>.1?atan2(x-door[0],z-door[1]):yaw)
+   const platform=point.category==='公交站'?stations.platforms.find(p=>p.name===point.name&&p.x===x&&p.z===z):undefined
+   const a=berth?atan2(berth[0]-door[0],berth[1]-door[1]):platform?.angle??street?.a??(hypot(x-door[0],z-door[1])>.1?atan2(x-door[0],z-door[1]):yaw)
    spawn(0,-1,{x:door[0],z:door[1],a})
+   if(platform){bike.visible=false;follow.frameStation(platform.shelter)}
    recipient.root.visible=player.root.visible=true
    notify('已到达 · '+name);return
   }
@@ -1160,6 +1222,7 @@ async function start(){
   }
  }
  function startFlight(point?:POI){
+  ridge.stop()
   if(sailing){closeExplorer();notify('请先靠岸下船');return}
   const here=position()
   closeExplorer()
@@ -1232,7 +1295,32 @@ async function start(){
   spawn(0,-1,{x:door[0],z:door[1],a});player.root.visible=recipient.root.visible=true
   notify('已安全落地')
  }
- const explorer=createExplorer({...sources,pois,accepted,live,select:selectPoint,clear:clearNavigation,visit:visitPoint,god:startFlight,close:closeExplorer})
+ const transit=createTransit({
+  platforms:stations.platforms,renderer,sound:steps,notify,
+  position:()=>({...pos,floor:localLevel(),walk:!ride&&!transfer&&!motion.jumping&&!photo&&!air.active&&!god.active&&!sailing,hour,rain:wet}),
+  pause:()=>{pauseInput();props.enable(false);cruise=speed=0},
+  leave:()=>{pauseInput();hudTime=-1},
+  landing:door=>landingNear(door,2),
+  arrive:(door,stop,msg)=>{
+   clearNavigation();cleanup()
+   selectedPlace=undefined;selectedStreetId=undefined;plans?.highlightStreet()
+   spawn(0,-1,{x:door[0],z:door[1],a:stop.angle})
+   follow.frameStation(stop.shelter)
+   bike.visible=false
+   player.root.visible=recipient.root.visible=true
+   notify(msg)
+  },
+  navigate:p=>{
+   const result=selectPoint(p)
+   if(!result.ok){openExplorer();notify(result.reason||'暂无可行路线');return}
+   notify('前往公交站 · '+p.name)
+  },
+  locate:name=>{openExplorer();explorer.showBus(name)}
+ })
+ const explorer=createExplorer({...sources,pois,accepted,live,select:selectPoint,clear:clearNavigation,visit:visitPoint,god:startFlight,close:closeExplorer,
+  bus:{points:transit.points,browse:transit.open}})
+ $('busOpen').insertAdjacentHTML('afterbegin',icon('bus'))
+ $('busOpen').onclick=()=>transit.open()
  $('godView').onclick=()=>startFlight()
  $('airGod').onclick=()=>startFlight()
  $('clearNav').onclick=clearNavigation
@@ -1488,7 +1576,14 @@ async function start(){
  }
  $('camera').onclick=togglePhoto;$('quit').onclick=togglePhoto
  function shoot(){
-  draw()
+  if(air.active&&relief){
+   orbitEye.copy(cam.position);orbitRotation.copy(cam.quaternion)
+   orbitAim.copy(air.target);orbitAim.y+=terrainY(orbitAim.x,orbitAim.z)
+   cam.position.y=max(cam.position.y+terrainY(air.target.x,air.target.z),terrainY(cam.position.x,cam.position.z)+.72)
+   cam.lookAt(orbitAim);cam.updateMatrixWorld()
+   draw()
+   cam.position.copy(orbitEye);cam.quaternion.copy(orbitRotation);cam.updateMatrixWorld()
+  }else draw()
   const out=document.createElement('canvas');out.width=world.width;out.height=world.height
   const ctx=out.getContext('2d')!
   ctx.drawImage(world,0,0);ctx.font='14px Arial';ctx.fillStyle='#0008';ctx.fillRect(0,out.height-26,274,26)
@@ -1497,12 +1592,25 @@ async function start(){
   notify('照片已保存')
  }
  $('shoot').onclick=shoot
+ const pickRay=new T.Raycaster(),pickAt=new T.Vector2()
+ let busPointer:Pair|undefined
+ world.addEventListener('pointerup',e=>{
+  const start=busPointer
+  busPointer=undefined
+  if(!start||sailing||photo||god.active||air.active||hypot(e.clientX-start[0],e.clientY-start[1])>5)return
+  const p=transit.nearby()
+  if(!p)return
+  const rect=world.getBoundingClientRect()
+  pickRay.setFromCamera(pickAt.set(2*(e.clientX-rect.left)/rect.width-1,1-2*(e.clientY-rect.top)/rect.height),cam)
+  if(stations.onDisplay(p,pickRay))$('busNearby').click()
+ })
  world.addEventListener('pointerdown',e=>{
+  busPointer=e.button===0&&transit.nearby()?[e.clientX,e.clientY]:undefined
   steps.unlock()
   lastPointer=e.pointerId
   if(!air.active&&!god.active&&!explorer.isOpen()){world.setPointerCapture(e.pointerId);drag=true}
  })
- world.addEventListener('lostpointercapture',()=>drag=false)
+ world.addEventListener('lostpointercapture',()=>{drag=false;busPointer=undefined})
  world.addEventListener('pointermove',e=>{
   if(drag&&sailing){ferryOrbit-=e.movementX*.004;ferryLift=clamp(ferryLift+e.movementY*.018,-2.5,10);return}
   if(drag){yaw-=e.movementX*.0041;if(photo)pitch=clamp(pitch-e.movementY*.0034,-1.55,1.55);else follow.tilt(-e.movementY*.0034);lastDrag=time}
@@ -1516,6 +1624,29 @@ async function start(){
   else follow.wheel(e.deltaY)
  }
  const shop=createDessertShop(steps)
+ function walkRidge(s:number,sign:number){
+  if(!relief||sailing||s<0||s>ridge.end||!Number.isFinite(s)||abs(sign)!==1)return
+  const {x,z}=ridge.at(s),a=ridge.yaw(s,sign)
+  if(!passable(x,z)){notify('当前起点不可通行，请改选附近路段');return}
+  cleanup();clearNavigation();air.close();selectedPlace=undefined;selectedStreetId=undefined;plans?.highlightStreet()
+  spawn(0,-1,{x,z,a});player.root.visible=true;recipient.root.visible=false
+  // No parked bike in the narrow turning apron. E still summons it.
+  bike.visible=false;follow.streetLift=.094
+  ridge.start(s,sign)
+  notify((ridgeNames[ridge.stops.indexOf(s)]??'清源山')+'　正在带路 · WASD 接管')
+ }
+ function lakeLook(){
+  cleanup();clearNavigation();air.close();startFlight()
+  god.inspect([-791,14,-1486],[-449,15,-1732],'西湖望山')
+ }
+ const hill=trailPanel(ridge,{
+  hold:pauseInput,lake:lakeLook,go:walkRidge,
+  resume:d=>{
+   if(ride||transfer||motion.jumping){notify('请先下车站稳');return}
+   const here=ridge.nearest(pos.x,pos.z)
+   if(here.offset<=1.7){clearNavigation();ridge.start(here.s,d)}
+  }
+ })
  function visitShop(){
   if(sailing||photo||god.active||air.active||explorer.isOpen()||panel.open||closet.active||shop.active)return
   pauseInput();cruise=speed=0
@@ -1550,11 +1681,20 @@ async function start(){
    return
   }
   if(k==='KeyB'&&!e.repeat&&!photo&&!air.active&&!god.active&&dockHere()){boardOrLeave();return}
+  if(k==='Enter'&&e.target instanceof HTMLButtonElement&&e.target.closest('#tools')&&!transit.nearby())return
   if(e.repeat&&!keys.has(k))return
   if(['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Enter'].includes(k))e.preventDefault()
   keys.add(k)
   if(e.repeat)return
   if(!god.active&&!air.active&&!photo){
+   if(k==='KeyL'){hill.open();return}
+   if(['KeyW','KeyS','KeyA','KeyD','Space','ArrowUp','ArrowDown','ArrowRight','ArrowLeft','Escape'].includes(k))ridge.stop()
+   if(k==='KeyO'){transit.open();return}
+   if(k==='Enter'&&transit.nearby()){
+    if(ride||transfer||motion.jumping)notify('按 E 下车，站稳后按 Enter 乘车')
+    else transit.open()
+    return
+   }
    if(k==='KeyY'){visitShop();return}
    if(k==='KeyK'){notify(steps.toggle()?'脚步与道具音效已开启':'脚步与道具音效已关闭');return}
    if(k==='KeyT'){notify('跟随镜头 · '+follow.cycle());return}
@@ -1613,7 +1753,7 @@ async function start(){
    const facing=forward*cos(yaw-heading)+right*sin(yaw-heading)
    const hurdle=facing>.8*hypot(forward,right)&&!motion.jumping?lowObstacle(heading,d=>{
     const x=pos.x+sin(heading)*d,z=pos.z+cos(heading)*d,h=region.floor(x,z)
-    if(h===null||abs(h-floor)>.04||x<minX||z<minZ||x>maxX||z>maxZ||
+    if(h===null||abs(h-localLevel())>.04||x<minX||z<minZ||x>maxX||z>maxZ||
      touchesBlockedPlaceSurface(x,z,.31)||walls.obstructed(x,z,.92,.32)||
      bike.visible&&hypot(x-bike.position.x,z-bike.position.z)<1.16)return 'blocked'
     return walls.obstructed(x,z,0,.32)?'low':'free'
@@ -1640,7 +1780,9 @@ async function start(){
   if(photo){
    const k=dt*(run?21:6)
    free.x+=k*(f*sin(yaw)-s*cos(yaw));free.z+=k*(f*cos(yaw)+s*sin(yaw));free.y+=k*(held('KeyE')-held('KeyQ'))
-   free.y=clamp(free.y,.32,82);free.x=clamp(free.x,pos.x-75,pos.x+75);free.z=clamp(free.z,pos.z-75,pos.z+75)
+   free.x=clamp(free.x,pos.x-75,pos.x+75);free.z=clamp(free.z,pos.z-75,pos.z+75)
+   const ground=terrainY(free.x,free.z)
+   free.y=clamp(free.y,ground+.32,ground+82)
    return
   }
   if(transfer){changeSeat(dt,!!(f||s||cruise));return}
@@ -1694,7 +1836,14 @@ async function start(){
     yaw=mixAngle(yaw,along,min(1,dt*3))
    }
    const top=held('KeyZ')?gaitSpeeds.careful:run?gaitSpeeds.run:held('KeyQ')?gaitSpeeds.jog:gaitSpeeds.walk
-   motion.plan(dt,heading,sin(yaw)*f-cos(yaw)*s,cos(yaw)*f+sin(yaw)*s,top,floor)
+   const assisted=ridge.steer(pos.x,pos.z,held('KeyZ')?gaitSpeeds.careful:run?gaitSpeeds.run:held('KeyQ')?gaitSpeeds.walk:gaitSpeeds.jog,dt)
+   if(assisted&&typeof assisted!=='string'){
+    if(!drag&&time-lastDrag>.75)yaw=mixAngle(yaw,assisted.yaw,min(1,6*dt))
+    motion.plan(dt,heading,sin(assisted.yaw),cos(assisted.yaw),assisted.speed,floor)
+   }else{
+    if(assisted)notify(assisted)
+    motion.plan(dt,heading,sin(yaw)*f-cos(yaw)*s,cos(yaw)*f+sin(yaw)*s,top,floor)
+   }
    heading=motion.heading;jump=motion.height
    pos.x+=motion.vx*dt;pos.z+=motion.vz*dt
   }
@@ -1726,7 +1875,7 @@ async function start(){
    // Use the same collision surface for all three render levels. Try sliding along
    // an edge if the full movement would cross a pool, wall or landing parapet.
    const valid=(x:number,z:number)=>{
-    const h=layerFloor(x,z,floor)??region.floor(x,z)
+    const h=surfaceAt(x,z,floor-terrainY(oldX,oldZ))
     if(h===null||abs(h-floor)>.54)return false
     if(ride&&!clearBike(x,z,heading))return false
     floor=h;return true
@@ -1786,7 +1935,7 @@ async function start(){
    dir.set(sin(yaw)*cos(pitch),sin(pitch),cos(yaw)*cos(pitch))
    cam.position.copy(free);cam.lookAt(dir.add(free));cam.updateMatrixWorld()
   }else{
-   player.root.visible=follow.follow(pos.x,pos.z,yaw,jump,ride,dt,motion,floor,drag||time-lastDrag<.68)
+   player.root.visible=follow.follow(pos.x,pos.z,yaw,jump,ride,dt,motion,floor,(drag&&!busPointer)||time-lastDrag<.68)
    props.camera(dt,follow.back,follow.pitch)
    if(ride||transfer)bike.visible=player.root.visible
   }
@@ -1795,6 +1944,8 @@ async function start(){
  function ui(){
   const {x,z}=pos
   const clean=photo||air.active||god.active||document.body.classList.contains('clean')
+  if(!clean&&!sailing)hill.tick(time,x,z,heading)
+  transit.update(clean||!!sailing)
   paintRoute(x,z,!clean)
   if(clean){ferryHUD(undefined,undefined,false);arrows([],0,false);return}
   if(sailing){
@@ -1862,6 +2013,16 @@ async function start(){
   const distance=navRoute?.ferries?.length?lineLength(path):(navRoute??route).distance
   const end=waypoint?(navRoute?.ok?path.at(-1):undefined):target()
   arrows(path,distance,!!end)
+  if(relief&&end)for(const arrow of markers.children[0].children){
+   if(!arrow.visible)continue
+   const {x,z}=arrow.position
+   const y=surfaceAt(x,z,localLevel())??terrainY(x,z)
+   if(arrow instanceof T.Mesh)arrow.position.y=y+.059
+   else{
+    const a=arrow.rotation.y
+    arrow.position.y=y;arrow.rotation.set(-Math.atan(grade(x,z,a)),a,0,'YXZ')
+   }
+  }
   guide.hidden=true
   if(!end||path.length<2)return
   const [u,v]=along(path,Math.min(10,distance))
@@ -1876,7 +2037,7 @@ async function start(){
     guide.style.left=side>0?'96%':'4%';guide.style.top='50%'
     guideIcon.style.transform=side>0?'':'rotate(180deg)'
    }else{
-    projected.set(end[0],(region.floor(...end)??0)+2.32+.07*sin(2*time),end[1]).project(cam)
+    projected.set(end[0],(groundAt(...end)??0)+2.32+.07*sin(2*time),end[1]).project(cam)
     guide.style.left=clamp((projected.x+1)*50,8,92)+'%'
     guide.style.top=clamp((1-projected.y)*50,23,68)+'%'
     guideIcon.style.transform=''
@@ -1892,23 +2053,25 @@ async function start(){
  let lastSun=-1,lastSize='',wasAir=false
  function frame(now:number){
   requestAnimationFrame(frame)
+  if(hill.active){last=now;return}
   if(shop.active){last=now;shop.frame(now);return}
+  if(transit.frame(now)){last=now;return}
   if(explorer.isOpen()||panel.open||closet.active){last=now;return}
   // On a cold start the first RAF timestamp may predate the synchronous
   // initial render. Negative simulation time delays every timed HUD update.
-  const dt=clamp((now-last)/1000,0,.125);last=now
+  const elapsed=max(0,(now-last)/1000),dt=min(elapsed,.125);last=now
   time+=dt
   const flying=air.active||god.active
   if(!flying){
    if(!photo)hour=(hour+dt/163)%24
    if(sailing)sail(dt)
    else for(let remain=dt;remain>1e-8;remain-=1/120)update(min(remain,1/120))
-   player.root.position.set(pos.x,floor,pos.z);player.root.rotation.set(0,heading,ride?lean:0,'YXZ')
+   player.root.position.set(pos.x,floor,pos.z);player.root.rotation.set(ride?-Math.atan(grade(pos.x,pos.z,heading)):0,heading,ride?lean:0,'YXZ')
    player.letter.visible=stage===1;player.badge.visible=stage===2
    props.enable(!sailing&&!ride&&!transfer)
    player.perform(motion,props.pose(dt,time,heading,photo?oldYaw:yaw,follow.pitch,player.root))
    bike.userData.mounted(motion.seat>.54)
-   if(ride&&!transfer){bike.position.set(pos.x,floor+.009,pos.z);bike.rotation.set(0,heading,lean,'YXZ')}
+   if(ride&&!transfer){bike.position.set(pos.x,floor+.009,pos.z);bike.rotation.set(-Math.atan(grade(pos.x,pos.z,heading)),heading,lean,'YXZ')}
   }
   fleet.update(dt,sailing?{id:sailing.route.id,x:sailing.vessel[0],z:sailing.vessel[1],yaw:sailing.yaw,speed:sailing.speed}:null)
   camera(dt)
@@ -1917,26 +2080,52 @@ async function start(){
   const size=world.width+'/'+world.height+'/'+cam.fov
   if(air.active&&wasAir&&!wet&&weather.uniforms.amount.value<.001&&hour===lastSun&&size===lastSize&&lastView.equals(cam.matrixWorld))return
   wasAir=air.active;lastSun=hour;lastView.copy(cam.matrixWorld);lastSize=size
-  const near=flying?clamp(eye.y*.007,.14,3.6):.075
-  const far=god.active?max(2580,eye.y+1400):air.active?max(2580,eye.distanceTo(air.target)+1250):wide?2580:550
+  // OrbitControls owns a relative camera and target. Transform only the
+  // render pose so that panning cannot accumulate a new elevation each frame.
+  if(air.active&&relief){
+   orbitEye.copy(eye);orbitRotation.copy(cam.quaternion)
+   orbitAim.copy(air.target);orbitAim.y+=terrainY(orbitAim.x,orbitAim.z)
+   eye.y=Math.max(eye.y+terrainY(air.target.x,air.target.z),terrainY(eye.x,eye.z)+.72)
+   cam.lookAt(orbitAim);cam.updateMatrixWorld()
+  }
+  groundEye.copy(eye);groundEye.y-=terrainY(eye.x,eye.z)
+  const near=flying?clamp(groundEye.y*.007,.14,3.6):.075
+  const far=relief?12500:god.active?max(2580,eye.y+1400):air.active?max(2580,eye.distanceTo(air.target)+1250):wide?2580:550
   if(cam.near!==near||cam.far!==far){cam.near=near;cam.far=far;cam.updateProjectionMatrix()}
   quarter.visible=hypot(eye.x+300,eye.z+25)<1530
   if(quarter.visible){
    stream(flying||photo?eye.x:pos.x,flying||photo?eye.z:pos.z,flying)
    if(flying)temple(-558,-164);else temple(eye.x,eye.z)
-   crowd=life(flying?1e5:pos.x,pos.z,time,heading);clock(hour)
-  }else crowd=0
-  region.update(eye,wide,flying)
+   crowd=life(flying||sailing?1e5:pos.x,pos.z,time,heading,pedestrians.low);clock(hour)
+  }else{crowd=0;life.neighbors.length=0}
+  region.update(groundEye,wide,flying)
+  if(!bootTimes.firstFrame)markBoot('cells')
+  const avoid=pedestrians.update(dt,elapsed,hour,time,pos,heading,ride,flying||!!sailing)
+  if(abs(avoid)>abs(crowd))crowd=avoid
   if(!flying&&!sailing)props.tick(dt,time,player.root,photo,document.body.classList.contains('clean'))
   for(const section of sections)section(eye.x,eye.z)
-  if(air.active)air.readout(region.levels[air.current])
-  daylight(hour,time,weather.update(wet,dt),wide,god.active?flightFocus.set(eye.x,0,eye.z):air.active?air.target:undefined)
+  if(!bootTimes.firstFrame)markBoot('crowd')
+  fitWorld(eye,flying?2950:wide?1600:685)
+  if(!bootTimes.firstFrame)markBoot('pavement')
+  stations.update(eye.x,eye.z,hour,time)
+  const rainLevel=weather.update(wet,dt)
+  drawLand(eye,rainLevel)
+  drawWoods(eye,world.height/(2*Math.tan(cam.fov*PI/360)))
+  daylight(hour,time,rainLevel,wide,god.active?flightFocus.set(eye.x,terrainY(eye.x,eye.z),eye.z):air.active?(relief?orbitAim:air.target):undefined)
   weather.uniforms.skyShade.value.copy(scene.fog!.color)
   uplight.intensity=clamp((abs(hour-12)-5.6)*1.5,0,1)*145;ui()
+  if(!bootTimes.firstFrame)markBoot('draw')
   draw()
+  if(air.active){
+   if(relief){eye.copy(orbitEye);cam.quaternion.copy(orbitRotation);cam.updateMatrixWorld()}
+   air.readout(region.levels[air.current])
+  }
  }
   Object.assign(window,{quanzhou:Object.defineProperties({
   get props(){return props.state},
+  get traffic(){return pedestrians.traffic.snapshot()},
+  get crowd(){return pedestrians.snapshot()},
+  get bus(){return transit.state},
   get motion(){
    return {mode:transfer?(ride?'mount':'dismount'):ride?'ride':motion.mode,seat:motion.seat,
     x:pos.x,z:pos.z,y:floor,yaw,heading,look,ride,velocity:ride?speed:motion.speed,travel:motion.travel,
@@ -1975,11 +2164,26 @@ async function start(){
   get sceneLinksInstalled(){return scene.children.some(node=>sceneLinkRoots.has(node))},
   get surfaceWater(){return structuredClone(area.water)},
   probeSurface,inspectPath,inspectGround,
-  floorAt:(x:number,z:number)=>region.floor(x,z),
+  floorAt:groundAt,
+  terrain:{enabled:!!relief,cells:relief?.cells??0,fingerprint:relief?.fingerprint,at:terrainY,
+   get path(){return structuredClone(relief?.path)},get breaks(){return relief?.breaks.slice()},
+   get direction(){return ridge.direction},seams:relief?.inspectSeams,
+   get startup(){return {...bootTimes}},
+   ...(new URLSearchParams(location.search).has('terrainTest')?{walkRidge,advance:(frames:number)=>{
+    let peak=0,drift=0
+    for(let i=0;i<Math.min(frames,150000)&&ridge.direction;i++){
+     const previous=floor
+     update(1/120)
+     peak=max(peak,abs(previous-floor))
+     drift=max(drift,ridge.nearest(pos.x,pos.z).offset)
+    }
+    return {...pos,floor,peak,drift,s:ridge.nearest(pos.x,pos.z).s,dir:ridge.direction}
+   }}:{}),
+   get slope(){return grade(pos.x,pos.z,heading)},get eye(){return groundEye.toArray()}},
   wallAt:(x:number,z:number,r=.31)=>walls.obstructed(x,z,0,r),
   get state(){const snapshot=structuredClone(live());return {...pos,ferry:sailing?.snapshot()??null,god:god.active,viewingFacade:viewingFacade??null,camDirection:cam.getWorldDirection(new T.Vector3()).toArray(),camFov:cam.fov,explorer:explorer.isOpen(),waypoint:snapshot.waypoint??null,navOk:snapshot.waypoint?snapshot.route?.ok??false:false,navDistance:snapshot.waypoint?snapshot.route?.distance??0:0,live:snapshot,look,ride,speed,stage,jump,yaw,heading,hour,photo,cruise,wet,manual,tracking,distance:snapshot.route?.distance??route.distance,path:snapshot.route?.path??structuredClone(route.path),cam:cam.position.toArray(),airTarget:air.active?[air.target.x,air.target.z]:null,back:follow.back,pitch:follow.pitch,visible:player.root.visible,draw:renderer.info.render.calls,tris:renderer.info.render.triangles,air:air.active,landmark:air.current,levels:region.levels.slice(),floor,worldBounds:region.bounds.slice(),cycling:trip.active,arrived:trip.arrived,covered:trip.at,offRoad:trip.away,street:selectedStreetId,streetIds:streetIds.slice()}},get streetIds(){return streetIds.slice()},spawn:toTown,flyTo,landAt,flyPlace:(id:string)=>{const p=expansionPlaces.find(v=>v.id===id);if(p)flyPlace(p)},walkPlace:(id:string)=>{const p=expansionPlaces.find(v=>v.id===id);if(p)walkToPlace(p)},landingPlace:landingFor,placeSurface,
   isWalkable:(x:number,z:number)=>passable(x,z,.31),
-  probePoint:(x:number,z:number)=>({floor:region.floor(x,z),blocked:walls.obstructed(x,z,0,.65)}),streetLanding:(id:string)=>structuredClone(safeStreetLanding(id)),streetRuntimeLanding:declaredStreetLanding,flyStreet,walkStreet,getStreet:(id:string)=>structuredClone(streetById(id)),evidenceForStreet:evidenceByIdForStreet,get streetEvidence(){return streetEvidence},get streetRenderStats(){return countyStreetStats},getStreetRenderStatus:(id:string)=>streetRenderById.get(id)
+  probePoint:(x:number,z:number)=>({floor:groundAt(x,z),level:region.floor(x,z),blocked:walls.obstructed(x,z,0,.65)}),streetLanding:(id:string)=>structuredClone(safeStreetLanding(id)),streetRuntimeLanding:declaredStreetLanding,flyStreet,walkStreet,getStreet:(id:string)=>structuredClone(streetById(id)),evidenceForStreet:evidenceByIdForStreet,get streetEvidence(){return streetEvidence},get streetRenderStats(){return countyStreetStats},getStreetRenderStatus:(id:string)=>streetRenderById.get(id)
  },Object.getOwnPropertyDescriptors(alignmentQA))})
  function openStreetHash(){
   const footage=location.hash.startsWith('#footage=')
@@ -1997,10 +2201,18 @@ async function start(){
  }
  const streetStart=location.hash.startsWith('#street=')||location.hash.startsWith('#footage=')
  if(!previewCast&&!streetStart){
-  if(initial>=0)flyTo(initial)
+  if(relief&&location.hash==='#qingyuan')walkRidge(ridge.stops[3],1)
+  else if(relief&&location.hash==='#downhill')walkRidge(ridge.end,-1)
+  else if(relief&&location.hash==='#xihu')lakeLook()
+  else if(location.hash==='#bus'){
+   const clockStop=transit.points.find(p=>p.name==='钟楼')
+   if(clockStop)visitPoint(clockStop,'walk')
+  }else if(initial>=0)flyTo(initial)
   else if(location.hash==='#ride'||document.body.dataset.start==='ride'&&!west100&&!clockStart&&location.hash!=='#west')beginRide(true)
  }
+ markBoot('ready')
  frame(last)
+ markBoot('firstFrame')
  if(previewCast)choosePlayer()
  else{addEventListener('hashchange',openStreetHash);if(streetStart)openStreetHash()}
  $('loading').remove()

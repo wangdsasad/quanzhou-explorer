@@ -1,0 +1,15 @@
+{
+  "origin": [118.5865803, 24.9153194],
+  "walk": "766fb24558d16444c10ba4e249be204d4859f22f26c8b67d425efaf3e8b78c8a",
+  "dem": {
+    "N24E118": "9b4f96fbe1f09a4ed64f8a8e8e49dad2e0b2eef17d3842692be252ee92e0c8a6",
+    "N24E119": "334b6baa7abe77dff0388495f2f162dad45d4e8a7308af00239660b35ab67079",
+    "N25E118": "d1e385b6ab6d3b330b700f50233934a866d278263ca61722cdbd0d01e937057a",
+    "N25E119": "8ba795063ccb48130723016764096c8d2624363600d55edc6d4bb4f540c2f2a6"
+  },
+  "local": {
+    "public/region.json": "fafb569b8fa149ad851528e3a1031dab39c5372336f2037b9b4268c77b2de55e",
+    "expansion/region5/corridors.json": "b2a1f0d555f50525754a869b7bf7257b537e8ae85aa00afb9d1963d30b1ab985",
+    "expansion/world/sceneGeometry.json": "0f8aae58b37d90dfce699096c016a58cb8a6890968920a702ae383baddca104b"
+  }
+}

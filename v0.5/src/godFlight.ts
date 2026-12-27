@@ -1,3 +1,4 @@
+import {terrainY} from './terrain/height'
 import {MathUtils, Vector3, type PerspectiveCamera} from 'three'
 import {flightHud, type FlightEvents} from './godFlightHud'
 import {nearbyEntrance} from './godFlightArea'
@@ -76,7 +77,7 @@ export function createGodFlight(
     // World north is -Z. Convert to a clockwise compass bearing.
     const bearing = MathUtils.euclideanModulo(Math.round(180 - radToDeg(yaw)), 360)
     if (target && Math.hypot(x - target.x, z - target.z) > 350) target = undefined
-    hud.update(x, y, z, bearing, actual, state, target?.name, target ? '' : nearby(x,z))
+    hud.update(x, y-terrainY(x,z), z, bearing, actual, state, target?.name, target ? '' : nearby(x,z))
   }
   function start(x: number, z: number, heading: number) {
     if (!active) {
@@ -90,7 +91,7 @@ export function createGodFlight(
     target = undefined
     yaw = heading
     pitch = degToRad(-32)
-    cam.position.set(clamp(x, minX, maxX), 46, clamp(z, minZ, maxZ))
+    cam.position.set(clamp(x, minX, maxX), terrainY(x,z)+46, clamp(z, minZ, maxZ))
     orient()
     setSpeed(cruise)
     readout(0, '悬停')
@@ -108,11 +109,11 @@ export function createGodFlight(
     let dx = -Math.sin(yaw) * 86 * scale, dz = -Math.cos(yaw) * 86 * scale
     if (x + dx < minX || x + dx > maxX) dx = -dx
     if (z + dz < minZ || z + dz > maxZ) dz = -dz
-    cam.position.set(clamp(x + dx, minX, maxX), 104 * scale, clamp(z + dz, minZ, maxZ))
+    cam.position.set(clamp(x + dx, minX, maxX), Math.max(terrainY(x,z)+104*scale,terrainY(x+dx,z+dz)+minHeight), clamp(z + dz, minZ, maxZ))
     dx = x - cam.position.x
     dz = z - cam.position.z
     yaw = Math.atan2(dx, dz)
-    pitch = Math.atan2(7 - cam.position.y, Math.hypot(dx, dz))
+    pitch = Math.atan2(terrainY(x,z)+7 - cam.position.y, Math.hypot(dx, dz))
     orient()
     readout(0, '悬停')
   }
@@ -124,11 +125,11 @@ export function createGodFlight(
         || x<minX || x>maxX || z<minZ || z>maxZ || y<minHeight || y>maxHeight || Math.hypot(dx,dy,dz)<.1) return false
     pause()
     target = {x:look[0],z:look[2],name}
-    cam.position.set(x,y,z)
+    cam.position.set(x,Math.max(terrainY(look[0],look[2])+y,terrainY(x,z)+minHeight),z)
     cam.fov=56
     cam.updateProjectionMatrix()
     yaw=Math.atan2(dx,dz)
-    pitch=Math.atan2(dy,Math.hypot(dx,dz))
+    pitch=Math.atan2(terrainY(look[0],look[2])+look[1]-cam.position.y,Math.hypot(dx,dz))
     orient()
     setSpeed(precision)
     readout(0,'精检')
@@ -162,7 +163,8 @@ export function createGodFlight(
     const nx = x + (forward * sin - right * cos) * distance
     const nz = z + (forward * cos + right * sin) * distance
     const ny = y + up * Math.min(distance,1600 * dt / magnitude)
-    cam.position.set(clamp(nx, minX, maxX), clamp(ny, minHeight, maxHeight), clamp(nz, minZ, maxZ))
+    const base=terrainY(nx,nz)
+    cam.position.set(clamp(nx, minX, maxX), clamp(ny, base+minHeight, base+maxHeight), clamp(nz, minZ, maxZ))
     cam.updateMatrixWorld()
     const p = cam.position
     const actual = Math.hypot(p.x - x, p.y - y, p.z - z) / dt

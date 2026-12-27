@@ -1,9 +1,10 @@
 import flightStyle from './godFlight.css?inline'
 
-export type FlightEvents = Record<'exit' | 'land' | 'map' | 'shoot', () => void>
+export type FlightEvents = Record<'exit' | 'land' | 'map' | 'shoot' | 'help', () => void>
 
 const compass = ['北', '东北', '东', '东南', '南', '西南', '西', '西北']
 const icons = {
+  help: '<path d="M2 4h5q5 0 5 3 0-3 5-3h5v15h-5q-5 0-5 2 0-2-5-2H2ZM12 7v14"/>',
   map: '<path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16M15 5v16"/>',
   shoot: '<path d="M3 6.5h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/>',
   land: '<path d="M12 3v13m-6-6 6 6 6-6M3 17v4h18v-4"/>',
@@ -49,10 +50,7 @@ export function flightHud(events: FlightEvents, change: (dir: number) => void,
       <div class="gf-target" hidden></div>
     </div>
     <div class="gf-dock">
-      <div class="gf-help">
-        <span><kbd>W A S D</kbd> 平移</span><span><kbd>Q</kbd> 降 <kbd>E</kbd> 升</span>
-        <span><kbd>Shift</kbd> 加速</span><span><kbd>空格</kbd> 慢飞</span><span>拖动环顾 · 滚轮调速</span>
-      </div>
+      <button class="gf-panel gf-help" data-gf="help" title="飞行指南 (H)"><svg viewBox="0 0 24 24" aria-hidden="true">${icons.help}</svg>指南 <kbd>H</kbd></button>
       <div class="gf-panel gf-rates" role="group" aria-label="飞行速度">
         ${['精检','巡飞','跨区'].map((label, i) =>
           `<button type="button" data-rate="${presets[i]}" title="${label} · ${presets[i]} m/s">${label}</button>`
@@ -73,6 +71,7 @@ export function flightHud(events: FlightEvents, change: (dir: number) => void,
   document.body.append(root)
   const find = (selector: string) => root.querySelector<HTMLElement>(selector)!
   for (const [key] of actions) find(`[data-gf="${key}"]`).onclick = events[key]
+  find('[data-gf="help"]').onclick = events.help
   const rates = root.querySelectorAll<HTMLButtonElement>('[data-rate]')
   for (const button of rates) button.onclick = () => select(Number(button.dataset.rate))
   const [minus, plus] = root.querySelectorAll<HTMLButtonElement>('.gf-adjust button')

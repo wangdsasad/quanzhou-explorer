@@ -1,0 +1,77 @@
+.nameplate{
+ position:absolute;left:0;top:0;pointer-events:none;display:grid;justify-items:center;
+ gap:1px;line-height:1.2;white-space:nowrap;
+ font-size:clamp(14px,2.2vh,18px);font-weight:700
+}
+.titleBadge{
+ display:grid;place-items:center;width:10em;aspect-ratio:180/46;
+ padding-left:.83em;background:center / contain no-repeat;
+ color:#ffe6a1;letter-spacing:.05em;white-space:nowrap;
+ font:700 1em/1 "Microsoft YaHei UI","PingFang SC",sans-serif;
+ text-shadow:0 1px 1px #341908
+}
+#playerTitle{color:#fffdf4;text-shadow:0 2px 3px #091714,0 0 2px #061512}
+#playerTitle span{-webkit-text-stroke:3px #102320d9;paint-order:stroke fill;font-size:.92em;letter-spacing:.04em}
+#playerTitle.mounted{font-size:clamp(13px,1.8vh,15px)}
+#castLine{position:relative}
+#titlePreview{font-size:clamp(16px,2.35vh,20px)}
+#titlePreview span{color:#254940;font-size:.94em;letter-spacing:.06em}
+#wardrobe #manageTitles{
+ padding:8px 13px;border-radius:6px;color:#235249;background:#e1e9de;
+ font-size:14px;white-space:nowrap
+}
+#wardrobe #manageTitles:hover{background:#cadbcf}
+#wardrobe #manageTitles[aria-pressed=true]{color:white;background:#27554b}
+#wardrobe #titlePanel{
+ width:clamp(315px,37%,520px);padding:clamp(18px,2.6vw,44px);
+ background:linear-gradient(165deg,#fdfbf5,#f9f6ed)
+}
+.titleHeading{display:flex;align-items:center;justify-content:space-between;margin:0 0 20px}
+#wardrobe #titleHeading{font:700 24px/1.2 KaiTi,serif;letter-spacing:.06em;color:#214941;margin:0}
+#titleCount{font-weight:600;color:#567469}
+#titleList{display:grid;gap:10px}
+#titleList button{
+ display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;
+ border:1px solid #d9dcd1;background:#fffdf8;padding:15px 16px;
+ font-size:16px;font-weight:600;letter-spacing:.04em;border-radius:10px;text-align:left
+}
+#titleList button:hover{background:#eff2e8}
+#titleList button[aria-pressed=true]{border-color:#487c69;background:#e4efe4;box-shadow:inset 0 0 0 1px #487c69}
+#titleList small{display:flex;align-items:center;gap:6px;white-space:nowrap;color:#557268;font-size:13px}
+#titleList small:before{content:'';width:12px;height:12px;border:1px solid #99aaa2;border-radius:50%}
+#titleList [aria-pressed=true] small:before{border-color:#236659;background:#236659;box-shadow:inset 0 0 0 2px #fff}
+#titlePanel p{margin-top:18px;line-height:1.8;text-wrap:pretty}
+@media(max-width:1100px),(max-height:680px){
+ #wardrobe #manageTitles{font-size:12px;padding:7px 8px}
+ #wardrobe #titlePanel{padding:18px}
+}
+@media(max-width:960px),(max-height:550px){
+ #wardrobe .castTop #poses{min-width:0;flex:1}
+ #wardrobe .castTop #poses button{flex:1}
+}
+@media(max-width:720px),(max-height:550px){
+ #titlePreview{font-size:14px}
+ #wardrobe #titlePanel{padding:12px 16px}
+ #wardrobe #titleHeading{font-size:19px}
+ .titleHeading{margin-bottom:10px}
+ #titleList{gap:7px}
+ #titleList button{padding:8px 13px;font-size:14px}
+ #titlePanel p{font-size:12px;margin-top:9px;line-height:1.55}
+}
+@media(max-width:720px){
+ #wardrobe #titlePanel{width:100%;border-left:0}
+ #wardrobe .castTop #poses{flex-basis:100%;order:1}
+ #wardrobe .castTop #cancelCast{margin-left:auto}
+}
+@media(max-width:560px){
+ #wardrobe[open] .castTop{grid-template-columns:auto auto 1fr}
+}
+@media(min-width:630px) and (max-height:550px){
+ #wardrobe:has(#titlePanel:not([hidden])) .castWorkspace{flex-direction:row}
+ #wardrobe:has(#titlePanel:not([hidden])) #poses{flex-basis:0;order:0}
+ #wardrobe:has(#titlePanel:not([hidden])) #castCanvas{height:max(136px,calc(94vh - 170px))}
+ #wardrobe:has(#titlePanel:not([hidden])):has(#previewBar:not([hidden])) #castCanvas{height:max(124px,calc(94vh - 224px))}
+ #wardrobe #titlePanel{width:clamp(240px,38%,320px);max-height:calc(94vh - 120px)}
+ #titleList button{padding:7px 9px}
+ #titlePanel p{display:none}
+}

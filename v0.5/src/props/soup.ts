@@ -3,7 +3,7 @@ import {Bounds,PI,sin,cos,random,clamp} from '../geometry'
 import {fruit,melon,scoop} from './models'
 
 export type Surface={
- walls:Bounds
+ walls:Pick<Bounds,'obstructed'>
  floor:(x:number,z:number)=>number|null
  structure:(x:number,z:number,y:number)=>boolean
  bike:T.Group

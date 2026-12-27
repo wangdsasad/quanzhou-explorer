@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {relief,terrainY} from './terrain/height'
 import {PI,cos,sin,clamp,lit,labels,solid,glow} from './geometry'
 import {shopGlass} from './storefront'
 import {windows} from './junction/materials'
@@ -84,13 +85,13 @@ export function sky(scene:T.Scene,camera:T.PerspectiveCamera,localLight?:(x:numb
   if(wide){
    const dist=focus?camera.position.distanceTo(focus):0
    haze.near=(focus?Math.max(148,dist*.77):75)*(1-rain*.54)
-   haze.far=(focus?Math.max(1080,dist+635):770)*(1-rain*.44)
+   haze.far=(relief?(focus?Math.max(4350,dist+2750):2950):focus?Math.max(1080,dist+635):770)*(1-rain*.44)
    mix(haze.color,0x2a375a,0xc5dfe7,0xf6aa76)
    mix(uniforms.top.value,0x07132f,0x247abe,0x836ca4)
   }
   dome.scale.setScalar(wide?4.54:1)
-  uniforms.ridge.value=wide?clamp(1-Math.abs(camera.position.x)/6000,.19,1):0
-  uniforms.height.value=camera.position.y
+  uniforms.ridge.value=!relief&&wide?clamp(1-Math.abs(camera.position.x)/6000,.19,1):0
+  uniforms.height.value=camera.position.y-terrainY(camera.position.x,camera.position.z)
   haze.color.lerp(color.set(0x9baeb7).multiplyScalar(.085+day*.93),rain*.86)
   uniforms.top.value.lerp(color.set(0x8096a3).multiplyScalar(.06+day*.94),rain*.92)
   uniforms.cloud.value.lerp(haze.color,rain*.72)
@@ -105,16 +106,17 @@ export function sky(scene:T.Scene,camera:T.PerspectiveCamera,localLight?:(x:numb
    sun.shadow.bias=wide?-.000116:-.00018
    lastRadius=radius
   }
-  sun.target.position.set(x,0,z)
-  sun.position.set(x+60,46+sunHeight*42,z+25)
-  if(wide)sun.position.set(x-201,128+sunHeight*93,z+52)
+  const base=terrainY(x,z)
+  sun.target.position.set(x,base,z)
+  sun.position.set(x+60,base+46+sunHeight*42,z+25)
+  if(wide)sun.position.set(x-201,base+128+sunHeight*93,z+52)
   sun.intensity=(.26+day*2.8)*(1-.82*rain)+.28*clear
   ambient.intensity=.98+.56*day+.27*rain*day+.38*clear
   if(wide){ambient.intensity+=.24*day;sun.intensity+=.22*day}
   mix(ambient.color,0x849dde,0xd8e7ff,0xffe5df)
   mix(ambient.groundColor,0x534d73,0xe6ded1,0xffaf7c)
   mix(sun.color,0x899ce2,0xffefd5,0xffbe87)
-  rim.position.set(0,0,-4).applyMatrix4(camera.matrixWorld);rim.position.y=3.7;rim.intensity=(1-day)*24
+  rim.position.set(0,0,-4).applyMatrix4(camera.matrixWorld);rim.position.y=base+3.7;rim.intensity=(1-day)*24
   glow.opacity=(1-day)*.39+dusk*.085+rain*.04
   glow.visible=glow.opacity>.002
   labels.emissive.set(0xffcf86);labels.emissiveMap=labels.map;labels.emissiveIntensity=.13+(1-day)*.67

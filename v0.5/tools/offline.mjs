@@ -1,4 +1,5 @@
 import {candidate,game,checkBuildScene} from './footage-candidate.mjs'
+import {terrainGate} from './terrain-gate.mjs'
 import {offlineData} from './offline-data.mjs'
 import {createHash} from 'node:crypto'
 import {build} from 'vite'
@@ -14,12 +15,12 @@ if(candidate&&sample)throw Error('Candidate target is the main game only')
 const outputPath=resolve(root,sample?'tests/integration/west100-v05.html':game)
 let footage
 if(!sample){
- footage=await auditFootage()
+ footage=await auditFootage({allowSourceIndex:!candidate})
  if(footage.problems.length)throw Error('Unverified footage dependencies: '+footage.problems.join(', '))
  await verifyTowns();await checkTransport();await checkBuildScene('offline')}
 const data=offlineData()
 const output=await build({
- plugins:[data.plugin],
+ plugins:[terrainGate(),data.plugin],
  configFile:false,
  root,
  logLevel:'error',

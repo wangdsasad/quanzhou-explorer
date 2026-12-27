@@ -1,0 +1,81 @@
+#busNearby,#busRide button{display:flex;align-items:center;justify-content:center;gap:8px}
+#busNearby:hover,#busRide button:hover{background:#21604f}
+#busNearby{position:absolute;left:50%;transform:translate(-50%);bottom:calc(var(--bottom) + 86px);background:#113732f2;border-radius:14px;
+  padding:10px 17px 10px 12px;color:#fff8e5;border:1px solid #b8ebce8c;box-shadow:0 5px 28px #10292044;gap:13px;text-align:left}
+#busNearby svg{width:36px;height:36px;border-radius:10px;padding:6px;background:#b6f1d7;color:#1a4a3c}
+#busNearby small,#busNearby strong{display:block}
+#busNearby small{font-size:12px;line-height:1.6;color:#b4ddc9}
+#busNearby strong{font-size:17px;letter-spacing:.02em}
+#busNearby kbd{color:#21392c;background:#efdaa8;font-size:13px;line-height:22px}
+#hud:has(#busNearby:not([hidden])) #playerTitle{font-size:clamp(10px,min(1.64vh,2.7vw),16px)}
+.bus-riding :is(#hud,#notice,#photo){visibility:hidden}
+#busRide{position:fixed;inset:0;z-index:100;background:linear-gradient(180deg,#0f20202b,transparent 26%,transparent 80%,#0f18193b);color:#fff9ed}
+#busRide .br-ticket{position:absolute;top:var(--edge);left:var(--edge);display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:13px;row-gap:3px;
+  padding:12px 20px 14px 13px;border-radius:11px;overflow:hidden;background:#122c29ed;box-shadow:0 4px 20px #17231933;max-width:90vw}
+#busRide [hidden]{display:none!important}
+#busRide .br-ticket b{font-size:19px;grid-row:span 2;padding:8px 11px;background:var(--ticket);box-shadow:inset 0 0 0 1px #fff4;white-space:nowrap;border-radius:7px}
+#busRide .br-ticket span{font-size:16px;font-weight:700}
+#busRide .br-ticket strong{font-size:13px;color:#b4e6d5;font-weight:500}
+#busRide .br-ticket i{position:absolute;bottom:0;width:100%;height:3px;background:#ffd494;transform-origin:left}
+#busRide .br-fade{position:absolute;inset:0;background:#0d211e;pointer-events:none}
+#busRide .br-sounds{display:flex;gap:8px;position:absolute;right:var(--edge);bottom:var(--bottom)}
+#busRide button{font-size:14px;min-height:40px;padding:6px 15px;border-radius:9px;border:1px solid #fffc;background:#102e2dea}
+#busRide button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;flex:none}
+#busRide button:focus-visible{outline:3px solid #e7aa58;outline-offset:2px}
+#busRide [data-ride-stops],#busRide [data-alight]{background:#ffe1a6;color:#28382d;border-color:#fff1cd;font-weight:700;box-shadow:0 3px 12px #1c180931}
+#busRide [data-ride-stops]:hover,#busRide [data-alight]:hover{background:#ffedc2}
+#busRide [data-ride-stops] kbd{background:#8d651e21;color:inherit}
+#busRide .br-dwell{position:absolute;bottom:var(--bottom);left:50%;transform:translateX(-50%);width:max-content;max-width:94vw;display:flex;align-items:center;gap:10px;background:#0d302ef7;border:1px solid #ffffff40;padding:13px 16px;border-radius:15px;box-shadow:0 6px 30px #0d261f4a}
+#busRide .br-dwell div{padding:0 12px 0 2px}
+#busRide .br-dwell strong{display:block;font-size:19px;margin-top:2px}
+#busRide .br-dwell small{color:#b0dfca;font-size:12px}
+#busRide .br-dwell button{min-height:43px}
+#busRide [data-continue]{background:#286154;border-color:#73bea5}
+#busRide [data-express]{border:none;color:#dcfff2;padding:5px}
+#busRide .br-dwell :is([data-express],[data-continue]):hover{background:#367362}
+#brSelect{width:min(448px,94vw);max-height:min(680px,90dvh);border:1px solid #fff7;border-radius:18px;padding:0;overflow:hidden;background:#fffdf6;color:#173e36;box-shadow:0 17px 65px #05292466;font:15px/1.45 "Microsoft YaHei UI","PingFang SC",sans-serif}
+#brSelect::backdrop{background:#0b27294f;backdrop-filter:blur(5px)}
+#brSelect[open]{display:flex;flex-direction:column}
+#brSelect .br-head,#brSelect .br-foot{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:16px 21px}
+#brSelect .br-head{background:linear-gradient(112deg,#113e36,#206250);color:#fff9e9}
+#brSelect h2{font-size:21px;margin:5px 0 0}
+#brSelect .br-head small{color:#ffe4ac;font-weight:600}
+#busRide #brSelect .br-head button{border:1px solid #ffffff40;border-radius:50%;padding:0;min-height:36px;width:36px;flex:none;color:white;background:#0c362d80}
+#brSelect .br-list{padding:9px 11px 12px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#a5beaf transparent}
+#busRide #brSelect [data-exit]{position:relative;width:100%;padding:9px 12px;min-height:55px;gap:14px;justify-content:flex-start;text-align:left;border:none;color:inherit;background:transparent;line-height:1.5}
+#busRide #brSelect [data-exit]:is(:hover,:focus-visible){background:#e3efe6;outline:none}
+#brSelect [data-exit] i{font:600 12px/22px Arial;border-radius:50%;color:white;background:var(--ticket);text-align:center;width:22px;flex:none}
+#brSelect [data-exit]:not(:last-child)::after{content:"";position:absolute;left:22px;width:2px;top:calc(50% + 12px);height:calc(100% - 24px);background:var(--ticket);opacity:.55}
+#brSelect [data-exit] span{font-size:16px;font-weight:600}
+#brSelect [data-exit] small{display:block;font-size:12px;font-weight:400;color:#587169}
+#brSelect [data-exit] em{margin-left:auto;display:flex;align-items:center;white-space:nowrap;font-size:13px;font-style:normal;color:#176452}
+#brSelect .br-foot{padding:12px 18px;border-top:1px dashed #c7cfc4;background:#f6f4eb;font-size:13px;color:#516b60}
+#busRide #brSelect .br-foot button{background:#185847;color:white}
+@media(max-width:800px),(max-height:490px){
+ #busRide .br-dwell{flex-wrap:wrap;justify-content:center;gap:7px;padding:10px 12px;width:min(94vw,500px)}
+ #busRide .br-dwell div{width:100%;padding:0;text-align:center}
+ #busRide .br-dwell strong{font-size:16px}
+ #busRide .br-dwell button{padding:6px 10px;font-size:13px;min-height:36px}
+ #busRide .br-sounds{gap:5px}
+ #busRide .br-sounds button{min-height:39px;padding:6px 10px;font-size:13px;gap:4px}
+ #busRide .br-sounds kbd{display:none}
+ #brSelect .br-head,#brSelect .br-foot{padding:10px 14px}
+ #brSelect h2{font-size:18px;margin-top:2px}
+}
+@media(max-width:950px){
+ #busNearby{bottom:calc(var(--bottom) + 152px);max-width:87vw;width:max-content}
+ #busNearby small{font-size:11px}
+ #busNearby strong{font-size:15px}
+}
+@media(max-width:650px),(max-height:500px){
+
+ #busNearby{top:66%;bottom:auto;padding:6px 10px;gap:8px}
+ #busNearby svg{width:28px;height:28px}
+ #busNearby small{max-width:55vw}
+ #busRide .br-ticket span,#busRide .br-ticket b{font-size:14px}
+ #busRide .br-ticket{padding:9px 13px 10px 9px;column-gap:8px}
+}
+@media(max-height:500px){
+ #busNearby{top:auto;bottom:23%}
+ #busNearby small{display:none}
+}

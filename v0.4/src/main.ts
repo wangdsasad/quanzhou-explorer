@@ -1,4 +1,5 @@
 import './style.css'
+import {createFieldGuide} from './fieldGuide'
 import {createExplorer} from './explorer'
 import {createGodFlight} from './godFlight'
 import {createRoadRouter} from './roadRouter'
@@ -7,6 +8,8 @@ import type {POI,PathResult,Live} from './explorerTypes'
 import {rain} from './rain'
 import {planner,directions,along} from './navigation'
 import {FollowCamera} from './follow'
+import {createDrive} from './car/drive'
+import {drivingUI} from './car/hud'
 import {Locomotion,gaitSpeeds,lowObstacle} from './locomotion'
 import {makeFootsteps} from './footsteps'
 import {createProps} from './props'
@@ -15,11 +18,17 @@ import * as T from 'three'
 import {Region,Bounds,Pair,clamp,min,max,abs,hypot,atan2,PI,sin,cos} from './geometry'
 import {prepareArt} from './art'
 import {city} from './city'
+import {createCrowd} from '../../v0.5/src/crowd'
 import {arcadeLots} from './arcadePlan'
 import {monastery,clockTower} from './landmarks'
 import {protagonist,scooter,traveler,streetLife,letterBox} from './actors'
 import {wardrobe} from './wardrobe'
-import {cast} from './costumes'
+import {loadTitle,saveTitle,nameplate} from './titles'
+import {cast,isCustom,saveLocal,loadAvatar} from './avatar'
+import {actionControls} from './actions/controls'
+import {createDuel} from './duel'
+import {createNearby,type LiveRound} from './duel/nearby'
+import {streetDuel} from './duel/street'
 import {sky} from './sky'
 import {drawMaps,places,stops,destinations} from './map'
 import type {Area} from './area'
@@ -32,10 +41,13 @@ import {rideOld} from './rideOld'
 import {rideNorth} from './rideNorth'
 import {Cycling,metres} from './ridePath'
 import {rideGuide,trail} from './rideGuide'
-import {busStops} from './rideStops'
+import {createStations} from './transit/stations'
+import {createTransit} from './transit'
+import {icon} from './explorerIcons'
 import {expansionPlaces,landingFor,mergeExpansionBase,expansionBase,placeSurface,legacySources,type ExpansionPlace,type Evidence,type LegacySourceRecord} from './expansion'
 import {installSceneLinks} from './sceneLinks'
-import {inferredCrossings} from '../expansion/world/crossings'
+import {inferredCrossings,roadSlices} from '../expansion/world/crossings'
+import './hud.css'
 const $=<A extends HTMLElement=HTMLElement>(id:string)=>document.getElementById(id) as A
 const world=$<HTMLCanvasElement>('world'),panel=$<HTMLDialogElement>('panel')
 const angle=(a:number)=>atan2(sin(a),cos(a))
@@ -48,15 +60,18 @@ function notify(msg:string){
  set('notice',msg);$('notice').style.opacity='1'
  clearTimeout(noticeTimer);noticeTimer=window.setTimeout(()=>$('notice').style.opacity='0',2300)
 }
-function shortcuts(items:string[][]){return items.map(([k,v])=>'<span><kbd>'+k+'</kbd>'+v+'</span>').join('')}
-const info=[['W A S D','移动'],['Shift','奔跑'],['空格','跳跃'],['E','骑车 / 下车'],['拖动','环顾'],['滚轮','拉近 / 拉远'],['W / S','加速 / 刹车倒车'],['A / D','转向'],['F','沿西街巡航'],['空格','手刹'],['M','地图 / 快速前往'],['N','切换时段'],['P','拍照 / 退出拍照'],['R','复位到钟楼'],['H','打开操作指南'],['V','上帝飞行 / 返回原位'],['Enter','飞行时安全落地'],['空格','飞行时慢速精检'],['U','隐藏 / 恢复界面'],['B','切换晴雨'],['Esc','关闭面板'],['Q / E','拍照时升降'],['Enter','拍照时保存'],['双击','镜头回正'],['C','选择角色']]
-$('keys').innerHTML=shortcuts([...info,['G','航拍 / 落地'],['1 / 2 / 3','航拍近、中、远景'],['Z / Q','按住缓步 / 慢跑'],['T','切换跟随距离'],['K','脚步与道具音效开关'],
- ['1','步行 · 四果汤发射器'],['2','步行 · 手持仙女棒'],['3','步行 · 升空烟花'],['J','使用 / 按住蓄力后松开'],['L','切换发射模式或烟花花型'],['X','收起道具'],['P → J','装备烟花后取景燃放'],['C','持道具拍照时显隐人物']])
-function hints(ride:boolean){
- const tips=$('tips')
- tips.innerHTML=shortcuts(ride?[['W S','加减速'],['A D','转向'],['空格','手刹']]:[info[0],info[1],info[2]])
- for(const animation of tips.getAnimations()){animation.currentTime=0;animation.play()}
-}
+const showChapter=createFieldGuide($('fieldGuide'))
+const menu=$('quickMenu')
+const meter=document.querySelector<HTMLElement>('#context .meter')!
+
+// Dismiss before handing focus to a new dialog or returning to the street.
+menu.addEventListener('click',e=>{
+ if(e.target instanceof Element&&e.target.closest('button')){
+  menu.hidePopover()
+  $('menuToggle').blur()
+ }
+},true)
+
 async function start(){
  const embedded=document.getElementById('district')?.textContent
  const data:Region=embedded?JSON.parse(embedded):await (await fetch('/west.json')).json()
@@ -88,11 +103,13 @@ async function start(){
  const daylight=sky(scene,cam,west100?.sunPatch)
  let townMap:ReturnType<typeof drawMaps>|undefined
  const region=regionWorld(scene,walls,baseArea,arcadeLots(data)),air=views(cam,world,baseArea)
- const god=createGodFlight(cam,world,region.bounds,{exit:()=>exitFlight(),land:landFlight,map:openExplorer,shoot})
+ const god=createGodFlight(cam,world,region.bounds,{exit:()=>exitFlight(),land:landFlight,map:openExplorer,shoot,help:()=>open('help')})
  const flightFocus=new T.Vector3()
  let parkedBike=false,lastPointer=0
  let waypoint:POI|undefined,navRoute:PathResult|undefined,aerialPoint:POI|undefined
- const sections=[rideStreet(data,area,walls,scene),rideOld(data,area,walls,scene),rideNorth(data,area,walls,scene),busStops(scene,walls)]
+ const sections=[rideStreet(data,area,walls,scene),rideOld(data,area,walls,scene),rideNorth(data,area,walls,scene)]
+ const stations=createStations(scene,walls,region.floor,data,area)
+ sections.push((x,z)=>stations.update(x,z,hour,time))
  // A single installation, outside per-frame streaming and map redraws.
  const sceneLinkRoots=new WeakSet<T.Object3D>()
  {
@@ -116,8 +133,10 @@ async function start(){
   else if(i===5)toTown(3)
   else {const place=expansionPlaces[i-6];if(place)flyPlace(place)}
  },expansionPlaces,expansionBase?.boundaries?.filter(boundary=>['丰泽区','鲤城区','晋江市'].includes(boundary.name)),expansionBase?.shorelines,corridors)
- let look=0,player=protagonist()
- const players=[player]
+ let avatar=loadAvatar(),look=avatar.template,player=protagonist(look,avatar)
+ let equipped=loadTitle()
+ const titleElement=$('playerTitle'),plate=nameplate(titleElement)
+ plate.set(equipped,avatar)
  const bike=scooter(0x68a89e),recipient=traveler(0xb95539,false,0xecc17a,2)
  letterBox(quarter,walls)
  const life=streetLife(quarter,data,walls,bike)
@@ -138,9 +157,16 @@ async function start(){
  const plan=planner(data,walls,track)
  let manual=-1,tracking=true,route:{path:Pair[],distance:number}={path:[],distance:0}
  let hudTime=-1,wet=false
+ const pedestrians=createCrowd(scene,cam,data,walls,bike,life,stations.platforms,{
+  roads:area.roads,offset:baseArea.roads.length,corridors,floor:region.floor,
+  cuts:roadSlices(area.roads,baseArea.roads.length)
+ })
  const steps=makeFootsteps(scene,data,area)
+ const drive=createDrive(scene,cam,walls,region.floor,region.bounds,data,region.cameraWall,steps,life.bump)
+ const car=drive.car
+ const cockpit=drivingUI(carMenu,driveTo,exitCar)
  const props=createProps(scene,cam,world,{walls,floor:region.floor,structure:region.cameraWall,
-  bike,people:life.neighbors,splash:life.splash},steps,notify)
+  bike,people:pedestrians.people,splash:pedestrians.splash},steps,notify)
  const wharf=expansionPlaces.find(p=>p.id==='fz-donghai-wharf')
  const motion=new Locomotion(region.floor,(x,y,z,strength,side)=>{
   const deck=wharf!==undefined&&abs(y-.06)<.001&&hypot(x-wharf.x,z-wharf.z)<36
@@ -148,6 +174,64 @@ async function start(){
  })
  type SeatChange={x:number,z:number,y:number,a:number,bx:number,bz:number,by:number,ba:number,progress:number}
  let transfer:SeatChange|undefined,brakeToPark=false
+ motion.setStyle(avatar.gait)
+ const actions=actionControls(pauseInput,()=>{
+  if(air.active||god.active)return '请先退出飞行再做单人动作，划拳可直接开始'
+  if(ride||transfer)return '单人动作需先下车，按 I 可直接划拳'
+  if(photo&&props.id)return '请先收起拍照道具，按 I 可直接划拳'
+  if(motion.jumping||motion.speed>.12||motion.stumble>.01||motion.brace>.1)return '请站稳再做单人动作，按 I 可直接划拳'
+  return ''
+ },()=>{
+  if(props.id)props.key('KeyX',false)
+  if(photo){
+   $('photoPerson').hidden=false;$('photoFire').hidden=true
+   if(!actions.player.clip)framePortrait()
+   showPhotographer(true)
+  }
+ },local=>{
+  if(local||photo||air.active||god.active)openDuel()
+  else{document.body.classList.remove('clean');nearby.host()}
+ })
+ // A round only takes control of the two poses and the camera arm. The
+ // world's existing render loop, weather, lighting and passers-by stay live.
+ const street=streetDuel(scene,cam,world,{
+  floor:region.floor,free:passable,
+  wall:(x,z,y)=>walls.obstructed(x,z,y,.19)||region.cameraWall(x,z,y)
+ })
+ const parked={position:new T.Vector3(),rotation:new T.Euler(),visible:false}
+ const duel=createDuel(steps,()=>{
+  bike.position.copy(parked.position);bike.rotation.copy(parked.rotation)
+  bike.visible=parked.visible;bike.userData.mounted(motion.seat>.54)
+  pauseInput();hudTime=-1
+ },street)
+ function openDuel(link?:LiveRound){
+  if(drive.active){notify('请先按 E 停车下车');return}
+  if(explorer.isOpen()||panel.open||closet.active||duel.active)return
+  if(actions.active)actions.close()
+  if(!link)nearby.cancel()
+  pauseInput();props.detach();hudTime=-1
+  // The walker stays exactly where they are. In free flight, use the ground
+  // below the current view and keep the original flight pose for the return.
+  const aerial=god.active?cam.position:air.active?air.target:undefined
+  const ground=aerial?landingNear([aerial.x,aerial.z],42):undefined
+  const [x,z]=ground??[pos.x,pos.z]
+  cam.getWorldDirection(dir)
+  const anchor=link?.site??{x,y:ground?(region.floor(x,z)??0):floor,z,bearing:atan2(-dir.x,-dir.z)}
+  const site=street.place(player,anchor.x,anchor.y,anchor.z,anchor.bearing)
+  parked.position.copy(bike.position);parked.rotation.copy(bike.rotation);parked.visible=bike.visible
+  // Put the scooter on its stand only when it occupies the playing space.
+  if(bike.visible&&(ride||transfer||hypot(site.x-bike.position.x,site.z-bike.position.z)<1.89)){
+   bike.visible=false;bike.userData.mounted(false)
+   for(const offset of [-1.7,1.7,-2.5,2.5]){
+    const a=site.yaw,u=site.x+offset*cos(a)-1.3*sin(a),v=site.z-offset*sin(a)-1.3*cos(a)
+    if(!clearBike(u,v,a+1.16))continue
+    bike.position.set(u,(region.floor(u,v)??floor)+.009,v)
+    bike.rotation.set(0,a+1.16,0,'YXZ');bike.visible=true;break
+   }
+  }
+  duel.open(avatar,link)
+ }
+ $('duelRide').onclick=()=>openDuel()
  let crowd=0
  let tapTime=0,tapForward=0,tapSide=0
  let refreshLandingHUD:(()=>void)|undefined
@@ -161,15 +245,16 @@ async function start(){
   return b+(x-a)*(d-b)/(c-a)
  }
  function clearBike(x:number,z:number,a:number){
-  return [-.56,0,.56].every(d=>!walls.obstructed(x+d*sin(a),z+d*cos(a),0,.34)&&region.floor(x+d*sin(a),z+d*cos(a))!==null)
+  return [-.56,0,.56].every(d=>!drive.inside(x+d*sin(a),z+d*cos(a),.34)&&!walls.obstructed(x+d*sin(a),z+d*cos(a),0,.34)&&region.floor(x+d*sin(a),z+d*cos(a))!==null)
  }
  function spawn(i=0,landmark=-1,landing?:{x:number,z:number,a:number}){
-  props.reset();life.clear()
+  if(drive.active){drive.park();cockpit.mode(false)}
+  actions.player.stop(true);props.reset();life.clear()
   const [,u,v,b]=places[i]
   const {x,z,a}=landing??(landmark<0?{x:u,z:v,a:b}:region.spawn(landmark))
   floor=region.floor(x,z)??0
   pos.x=x;pos.z=z;yaw=heading=a;follow.reset()
-  speed=jump=cruise=lean=crowd=tapTime=0;ride=false;lastDrag=-100;hints(false)
+  speed=jump=cruise=lean=crowd=tapTime=0;ride=false;lastDrag=-100
   brakeToPark=false;transfer=undefined;motion.reset(x,z,floor,a)
   hudTime=-1;drag=false;$('notice').style.opacity='0'
   bike.visible=false
@@ -204,14 +289,13 @@ async function start(){
   $('locate').title='查看全城地图 (M)'
   $('locate').setAttribute('aria-label','打开全城地图')
   $('guide').hidden=true;arrows([],0,false);hudTime=-1
-  if(trip.active)$('tips').innerHTML=shortcuts([['W','前进'],['A D','转向'],['空格','刹车']])
-  else hints(ride)
  }
  function endRide(){
   if(cruise===2){cruise=0;speed=0}
   trip.clear();setRidingUI()
  }
  function beginRide(initial=false){
+  if(drive.active){panel.close();notify('请先按 E 停车下车，再开始骑行');return}
   if(panel.open)panel.close()
   if(waypoint)clearNavigation()
   keys.clear();drag=false;manual=-1;cruise=0
@@ -238,7 +322,8 @@ async function start(){
  }
  $('rideOverview').onclick=()=>open('route')
  function cleanup(){
-  props.reset();life.clear()
+  if(drive.active){drive.park();cockpit.mode(false)}
+  actions.player.stop(true);props.reset();life.clear()
   if(explorer.isOpen())closeExplorer()
   if(god.active)exitFlight(false)
   aerialPoint=undefined
@@ -418,23 +503,35 @@ async function start(){
  $('toStreet').onclick=()=>toTown()
  $('airPhoto').onclick=shoot
  document.querySelectorAll<HTMLButtonElement>('#stops [data-site]').forEach(b=>b.onclick=()=>flyTo(Number(b.dataset.site)))
- if(matchMedia('(pointer:coarse)').matches)set('airTips','单指旋转　双指缩放或平移　双击复位')
  const hashes=['#mintai','#museum','#pavilion','#luoyang']
  const initial=hashes.indexOf(location.hash)
- const closet=wardrobe(id=>{
-  if(id===look)return
-  scene.remove(player.root)
-  player=players[id]??=protagonist(id)
-  scene.add(player.root);look=id;motion.setStyle(id)
-  notify('现在是'+cast[id].name+' · '+cast[id].role)
+ const closet=wardrobe((next,title)=>{
+  const changed=title!==equipped
+  equipped=title
+  const titleSaved=saveTitle(equipped)
+  const saved=saveLocal('avatar.v1',next)
+  if(JSON.stringify(next)!==JSON.stringify(avatar)){
+   // Props own their own meshes, detach before releasing the old avatar.
+   props.detach()
+   scene.remove(player.root);player.dispose()
+   avatar=next;look=next.template;player=protagonist(look,avatar)
+   scene.add(player.root);motion.setStyle(next.gait)
+  }
+  plate.set(equipped,avatar)
+  notify(!saved||!titleSaved?'已应用，浏览器未允许保存':changed?(title?'已佩戴 · '+title.name:'已卸下称号'):
+   isCustom(next)?'个人造型已保存':'现在是'+cast[look].name+' · '+cast[look].role)
  })
  function choosePlayer(){
   pauseInput()
-  closet.open(look)
+  closet.open(avatar,equipped)
  }
  $('cast').onclick=choosePlayer
  const locationName=()=>{
   const {x,z}=pos
+  if(drive.placed){
+   if(hypot(x-91.85,z+1076.4)<37)return '朝天门环岛'
+   if(x<55&&x>-42&&abs(z+182.7-(x-59.62)*.267)<3.5)return '镇抚司'
+  }
   if(trip.active&&trip.away<49)return trip.street
   const span=crossingAt(x,z)
   if(span?.water===6967611)return '九十九溪 · 跨水路面'
@@ -486,9 +583,55 @@ async function start(){
   }
   return y
  }
+ function carMenu(){
+  if(transfer||god.active||air.active||photo||motion.jumping)return
+  pauseInput();cockpit.show(drive.placed&&!drive.active)
+ }
+ function syncCar(){
+  pos.x=car.x;pos.z=car.z;heading=car.a;floor=region.floor(pos.x,pos.z)??0
+ }
+ function driveTo(i:number){
+  if(i<0&&!drive.placed||transfer||motion.jumping)return
+  if(i>=0&&!drive.start(i)){notify('试驾点被占用，请选择其他位置');return}
+  if(i<0)drive.resume()
+  if(navigator.userActivation?.isActive)steps.unlock()
+  $('notice').style.opacity='0'
+  if(document.activeElement instanceof HTMLButtonElement)document.activeElement.blur()
+  actions.player.stop(true);props.reset();props.enable(false);nearby.cancel()
+  clearNavigation();tracking=false;manual=-1;selectedStreetId=undefined;selectedPlace=undefined
+  cruise=speed=lean=jump=tapTime=0;ride=brakeToPark=false
+  keys.clear();drag=false;lastDrag=-100
+  syncCar();yaw=heading;motion.reset(pos.x,pos.z,floor,heading)
+  player.root.visible=bike.visible=false;cockpit.mode(true);hudTime=-1
+  document.body.classList.remove('clean')
+ }
+ function exitCar(){
+  if(!drive.active)return
+  if(abs(car.speed)>.02){car.parking=!car.parking;return}
+  const c=cos(car.a),s=sin(car.a)
+  for(const lateral of [1.54,-1.54,1.33,-1.33])for(const along of [.26,-.63,1.17,-1.4]){
+   const x=car.x+lateral*c+along*s,z=car.z-lateral*s+along*c,h=region.floor(x,z)
+   if(h===null||abs(h-floor)>.23||!passable(x,z,.36)||
+    pedestrians.people.some(n=>hypot(n.position.x-x,n.position.z-z)<.72)||
+    walls.obstructed(x-.21*Math.sign(lateral)*c,z+.21*Math.sign(lateral)*s,0,.26))continue
+   drive.park();cockpit.mode(false);keys.clear();tapTime=0
+   pos.x=x;pos.z=z;floor=h;yaw=heading=car.a
+   motion.reset(x,z,h,heading);follow.reset();player.root.visible=true
+   hudTime=-1;lastDrag=-100
+   return
+  }
+  car.parking=false
+  notify('车门旁没有落脚处，请往前挪一点')
+ }
+ function interact(){
+  if(drive.active){exitCar();return}
+  if(!ride&&!transfer&&drive.door(pos.x,pos.z)){driveTo(-1);return}
+  toggleRide()
+ }
  function toggleRide(){
+  if(drive.active)return
   if(motion.jumping||god.active||air.active||photo)return
-  if(transfer){ride=!ride;cruise=0;hints(ride);return}
+  if(transfer){ride=!ride;cruise=0;return}
   if(ride&&abs(speed)>.5){
    brakeToPark=!brakeToPark;cruise=0
    notify(brakeToPark?'正在刹车，停稳后下车':'继续骑行')
@@ -516,14 +659,13 @@ async function start(){
    }
    if(!change){notify('请在宽一点的地方下车');return}
   }
-  props.enable(false)
+  actions.player.stop();props.enable(false)
   transfer=change;lean=cruise=speed=tapTime=0;ride=!ride;brakeToPark=false
   const {x,z,y,a,bx,bz,by,ba,progress}=change
   motion.reset(x,z,y,a)
   motion.mountSide=Math.sign((x-bx)*cos(ba)-(z-bz)*sin(ba))||1
   motion.seat=progress;motion.park=progress
   bike.visible=true;bike.position.set(bx,by+.009,bz);bike.rotation.set(0,ba,0,'YXZ')
-  hints(ride)
  }
  function changeSeat(dt:number,moving:boolean){
   const t=transfer!
@@ -546,6 +688,7 @@ async function start(){
  const atGate=()=>hypot(pos.x+562,pos.z+96.5)<12&&abs(pos.x+562)<7
  const canCruise=()=>pos.x<=24&&pos.x>=-719&&(abs(pos.z-routeZ(pos.x))<=5.2||atGate())
  function auto(){
+  if(drive.active)return
   if(cruise){cruise=0;notify('已退出巡航');return}
   if(trip.active){
    if(trip.arrived){notify('已抵达闽台缘博物馆');return}
@@ -577,10 +720,21 @@ async function start(){
   if(manual===-1&&tracking&&stage===0&&pos.x< -142)cruise=1
   notify(cruise===1?'沿西街返回钟楼':'沿西街向西骑行')
  }
+ function guideChapter(){
+  if(photo)return 'photo'
+  if(air.active||god.active)return 'air'
+  if(drive.active)return 'car'
+  if(ride)return 'ride'
+  if(props.id)return 'props'
+  if(actions.player.clip)return 'actions'
+  return 'street'
+ }
  function open(kind:string){
   const help=kind==='help',cycling=kind==='route'||trip.active&&['map','mission','locate'].includes(kind)
   const regional=!cycling&&(kind==='city'||!help&&kind!=='town'&&(air.active||!inTown()))
   pauseInput()
+  panel.classList.toggle('readingGuide',help)
+  set('panelTitle',help?'漫游指南':'网上泉州')
   $('instructions').hidden=!help;$('atlas').hidden=help||regional||cycling;$('cityAtlas').hidden=!regional
   $('cyclingPlan').hidden=!cycling
   $('rideTab').setAttribute('aria-pressed',String(cycling))
@@ -621,6 +775,7 @@ async function start(){
    })
   }
   if(!panel.open)panel.showModal()
+  if(help)showChapter(guideChapter())
  }
  places.forEach(([title],i)=>{
   const row=document.createElement('div'),b=document.createElement('button'),n=document.createElement('button')
@@ -916,6 +1071,7 @@ async function start(){
   if(navRoute.ok?drift>=1.05&&time-lastPlan>=.2:drift>=6&&time-lastPlan>=3)recalculate()
  }
  function pauseInput(){
+  drive.pause()
   props.cancel()
   keys.clear();drag=false;god.pause()
   motion.halt();tapTime=0
@@ -951,8 +1107,13 @@ async function start(){
    clearNavigation();cleanup();air.close()
    selectedStreetId=point.streetId;plans?.highlightStreet(selectedStreetId)
    selectedPlace=kind==='place'&&index!==undefined?expansionPlaces[index]:undefined
-   const a=street?.a??(hypot(x-door[0],z-door[1])>.1?atan2(x-door[0],z-door[1]):yaw)
+   const platform=point.category==='公交站'?stations.platforms.find(p=>p.name===point.name&&p.x===x&&p.z===z):undefined
+   const a=platform?.angle??street?.a??(hypot(x-door[0],z-door[1])>.1?atan2(x-door[0],z-door[1]):yaw)
    spawn(0,-1,{x:door[0],z:door[1],a})
+   if(platform){
+    bike.visible=false
+    follow.frameStation(platform.shelter)
+   }
    recipient.root.visible=player.root.visible=true
    notify('已到达 · '+name);return
   }
@@ -983,7 +1144,7 @@ async function start(){
   const here=position()
   closeExplorer()
   if(!god.active){
-   props.reset();life.clear()
+   actions.player.stop(true);props.reset();life.clear()
    if(photo)togglePhoto()
    resumeOrbit=air.active?suspendOrbit():undefined
    parkedBike=bike.visible||ride;cruise=speed=0
@@ -1018,7 +1179,53 @@ async function start(){
   spawn(0,-1,{x:door[0],z:door[1],a});player.root.visible=recipient.root.visible=true
   notify('已安全落地')
  }
- const explorer=createExplorer({...sources,pois,accepted,live,select:selectPoint,clear:clearNavigation,visit:visitPoint,god:startFlight,close:closeExplorer})
+ const transit=createTransit({
+  platforms:stations.platforms,renderer,sound:steps,notify,
+  position:()=>({...pos,floor,walk:!drive.active&&!ride&&!transfer&&!motion.jumping&&!photo&&!air.active&&!god.active,hour,rain:wet}),
+  pause:()=>{pauseInput();cruise=speed=0},
+  leave:()=>{pauseInput();hudTime=-1},
+  landing:door=>landingNear(door,2),
+  arrive:(door,stop,msg)=>{
+   clearNavigation();cleanup()
+   selectedPlace=undefined;selectedStreetId=undefined;plans?.highlightStreet()
+   spawn(0,-1,{x:door[0],z:door[1],a:stop.angle})
+   follow.frameStation(stop.shelter)
+   bike.visible=false
+   player.root.visible=recipient.root.visible=true
+   notify(msg)
+  },
+  navigate:p=>{
+   const result=selectPoint(p)
+   if(!result.ok){openExplorer();notify(result.reason||'暂无可行路线');return}
+   notify('前往公交站 · '+p.name)
+  },
+  locate:name=>{openExplorer();explorer.showBus(name)}
+ })
+ const explorer=createExplorer({...sources,pois,accepted,live,select:selectPoint,clear:clearNavigation,visit:visitPoint,god:startFlight,close:closeExplorer,
+  bus:{points:transit.points,browse:transit.open}})
+ const nearby=createNearby({
+  scene,cam,map:west100?'west100':'city',notify,start:openDuel,end:duel.close,receive:duel.receive,
+  local:()=>({
+   x:pos.x,y:floor,z:pos.z,heading,lift:jump+motion.groundOffset,braking:!!transfer||ride&&abs(speed)>.25,bearing:atan2(cam.matrixWorld.elements[8],cam.matrixWorld.elements[10]),avatar,
+   free:!menu.matches(':popover-open')&&!drive.active&&!cockpit.open&&!duel.active&&!transit.active&&!explorer.isOpen()&&!panel.open&&!closet.active&&!actions.active&&
+    !photo&&!air.active&&!god.active&&!document.body.classList.contains('clean')
+  })
+ })
+ $('busOpen').insertAdjacentHTML('afterbegin',icon('bus'))
+ $('busOpen').onclick=()=>transit.open()
+ // Use the same station for a click in the world and the nearby Enter cue.
+ const pickRay=new T.Raycaster(),pickAt=new T.Vector2()
+ let busPointer:Pair|undefined
+ world.addEventListener('pointerdown',e=>{
+  busPointer=e.button===0&&transit.nearby()?[e.clientX,e.clientY]:undefined
+ })
+ world.addEventListener('pointerup',e=>{
+  const start=busPointer,p=transit.nearby()
+  busPointer=undefined
+  if(!start||!p||Math.hypot(e.clientX-start[0],e.clientY-start[1])>5||photo||god.active||air.active)return
+  pickRay.setFromCamera(pickAt.set(2*e.clientX/innerWidth-1,1-2*e.clientY/innerHeight),cam)
+  if(stations.onDisplay(p,pickRay))$('busNearby').click()
+ })
  $('godView').onclick=()=>startFlight()
  $('airGod').onclick=()=>startFlight()
  $('clearNav').onclick=clearNavigation
@@ -1210,11 +1417,12 @@ async function start(){
   const r=panel.getBoundingClientRect()
   if(e.target===panel&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))panel.close()
  }
- $('help').onclick=()=>open('help')
+ for(const id of ['help','photoHelp','airHelp'])$(id).onclick=()=>open('help')
  for(const id of ['locate','map','mission'])$(id).onclick=openExplorer
  $('prompt').onclick=e=>{
   const btn=(e.target as Element).closest('button')
   if(btn?.dataset.action==='ride')toggleRide()
+  if(btn?.dataset.action==='car')interact()
   if(btn?.dataset.action==='auto')auto()
  }
  const changeWeather=()=>{
@@ -1230,17 +1438,27 @@ async function start(){
   player.root.visible=show
   set('photoPerson',show?'隐藏人物　C':'显示人物　C')
  }
+ $('faceLens').onclick=()=>actions.face(atan2(free.x-pos.x,free.z-pos.z)-heading)
  $('photoPerson').onclick=()=>showPhotographer(!player.root.visible)
+ function framePortrait(){
+  const dx=pos.x-free.x,dz=pos.z-free.z,dy=floor+.63-free.y
+  yaw=atan2(dx,dz);pitch=atan2(dy,hypot(dx,dz))
+  cam.fov=clamp(360/PI*Math.atan(2.02/hypot(dx,dy,dz)),24,87)
+  cam.updateProjectionMatrix()
+ }
  function togglePhoto(){
   photo=!photo;pauseInput()
   if(photo){
    oldYaw=yaw;pitch=Math.asin(clamp(cam.getWorldDirection(dir).y,-1,1));yaw=atan2(dir.x,dir.z);free.copy(cam.position)
+   if(actions.player.clip)framePortrait()
   }else{
    yaw=oldYaw;cam.fov=60;cam.updateProjectionMatrix()
   }
   $('hud').hidden=photo;$('photo').hidden=!photo
-  $('photoPerson').hidden=!props.id;$('photoFire').hidden=props.id!==3
-  showPhotographer(!photo||!!props.id)
+  actions.setPhoto(photo,!drive.active&&!ride&&!transfer&&!props.id)
+  const portrait=!!props.id||!!actions.player.clip
+  $('photoPerson').hidden=!portrait;$('photoFire').hidden=props.id!==3
+  showPhotographer(!drive.active&&(!photo||portrait))
   if(ride)bike.visible=!photo
   $('notice').style.opacity='0'
  }
@@ -1262,41 +1480,69 @@ async function start(){
  })
  world.addEventListener('lostpointercapture',()=>drag=false)
  world.addEventListener('pointermove',e=>{
-  if(drag){yaw-=e.movementX*.0041;if(photo)pitch=clamp(pitch-e.movementY*.0034,-1.55,1.55);else follow.tilt(-e.movementY*.0034);lastDrag=time}
+  if(drag){yaw-=e.movementX*.0041;if(photo)pitch=clamp(pitch-e.movementY*.0034,-1.55,1.55);else (drive.active?drive.chase:follow).tilt(-e.movementY*.0034);lastDrag=time}
  })
- world.ondblclick=()=>{if(god.active||explorer.isOpen())return;if(air.active)air.preset(0);else if(!photo){follow.reset();yaw=heading;lastDrag=-100}}
+ world.ondblclick=()=>{if(god.active||explorer.isOpen())return;if(air.active)air.preset(0);else if(!photo){(drive.active?drive.chase:follow).reset();yaw=heading;lastDrag=-100}}
  world.oncontextmenu=e=>e.preventDefault()
  world.onwheel=e=>{
   if(air.active||god.active||explorer.isOpen())return
   if(photo){cam.fov=clamp(cam.fov+e.deltaY*.036,24,94);cam.updateProjectionMatrix()}
-  else follow.wheel(e.deltaY)
+  else (drive.active?drive.chase:follow).wheel(e.deltaY)
  }
  addEventListener('keydown',e=>{
   if(e.ctrlKey||e.metaKey||e.altKey)return
   const k=e.code
-  if(e.defaultPrevented||explorer.isOpen()||closet.active)return
+  if(e.defaultPrevented||explorer.isOpen()||closet.active||cockpit.open)return
+  if(duel.active){
+   if(e.repeat||e.target instanceof HTMLSelectElement&&k.startsWith('Arrow'))return
+   if(k==='KeyN')changeTime()
+   if(k==='KeyB')changeWeather()
+   if(k==='KeyP')shoot()
+   if(k==='KeyW'||k.startsWith('Arrow'))duel.close()
+   else return
+  }
+  if(actions.active)return
   if(e.target instanceof Element&&e.target.closest('dialog:not(#panel)'))return
   if(panel.open){
    if(e.target instanceof HTMLInputElement||e.target instanceof HTMLSelectElement)return
-   if(!e.repeat&&k==='KeyM')openExplorer()
+   if(!e.repeat&&k==='KeyM'&&!photo)openExplorer()
    if(!e.repeat&&k==='KeyH'){
     if($('instructions').hidden)open('help')
     else panel.close()
    }
    return
   }
+  if(k==='Enter'&&e.target instanceof HTMLButtonElement&&e.target.closest('#tools')&&!transit.nearby())return
+  if(menu.matches(':popover-open')){
+   if(['Tab','Enter','Space'].includes(k)||k.startsWith('Arrow'))return
+   menu.hidePopover()
+   if(k==='Escape'){e.preventDefault();return}
+  }
+  if(k==='KeyH'){if(!e.repeat)open('help');return}
+  if(drive.active&&k==='KeyY')return
+  if(k==='KeyY'&&!e.repeat){actions.open(true);return}
+  if(k==='KeyI'&&!e.repeat){openDuel();return}
+  if(photo&&e.target instanceof HTMLInputElement&&k.startsWith('Arrow'))return
   if(e.repeat&&!keys.has(k))return
-  if(['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Enter'].includes(k))e.preventDefault()
+  if(['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Enter'].includes(k)||
+     drive.active&&!photo&&['KeyA','KeyD','KeyS','KeyW','KeyZ'].includes(k))e.preventDefault()
   keys.add(k)
   if(e.repeat)return
   if(!god.active&&!air.active&&!photo){
-   if(k==='KeyK'){notify(steps.toggle()?'脚步与道具音效已开启':'脚步与道具音效已关闭');return}
-   if(k==='KeyT'){notify('跟随镜头 · '+follow.cycle());return}
+   if(k==='KeyK'){notify(steps.toggle()?'游戏音效已开启':'游戏音效已关闭');return}
+   if(k==='KeyO'){transit.open();return}
+   if(k==='Enter'&&transit.nearby()){
+    if(drive.active||ride||transfer||motion.jumping)notify('按 E 下车，站稳后按 Enter 乘车')
+    else transit.open()
+    return
+   }
+   if(k==='KeyT'){notify('跟随镜头 · '+(drive.active?drive.chase:follow).cycle());return}
    const direction=['KeyW','KeyA','KeyS','KeyD','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(k)
+   if(direction||k==='Space'||k==='KeyX')actions.player.stop()
    if(!ride&&(direction||k==='Space')||k==='KeyE')steps.unlock()
    // An entire key tap may happen between two browser frames. Preserve one
    // short first step, but never append a delay to release while running.
-   if(direction&&!ride&&!transfer&&motion.speed<.08){
+   if(direction&&!drive.active&&!ride&&!transfer&&motion.speed<.08){
     tapForward=held('KeyW','ArrowUp')-held('KeyS','ArrowDown')
     tapSide=held('KeyD','ArrowRight')-held('KeyA','ArrowLeft')
     tapTime=.082
@@ -1313,7 +1559,6 @@ async function start(){
   }
   if(air.active){
    if(k==='KeyG')landCamera()
-   if(k==='KeyH')open('help')
    if(k==='KeyP')shoot()
    if(k==='Escape'&&document.body.classList.contains('clean'))document.body.classList.toggle('clean')
    if(k==='KeyN')changeTime()
@@ -1327,8 +1572,17 @@ async function start(){
   if(k==='KeyB'){changeWeather();return}
   if(photo){
    if(k==='Enter')shoot()
-   if(k==='KeyC'&&props.id)showPhotographer(!player.root.visible)
+   if(k==='KeyC'&&(props.id||actions.player.clip))showPhotographer(!player.root.visible)
    props.key(k,true)
+   return
+  }
+  if(drive.active){
+   drive.press(k,!!held('KeyZ'))
+   if(k==='KeyR'){
+    keys.clear();drive.recover();syncCar();yaw=heading;lastDrag=-100;hudTime=-1;notify('已回到最近的安全位置')
+   }
+   if(k==='KeyE')exitCar()
+   if(k==='KeyF'||k==='Escape')carMenu()
    return
   }
   props.key(k,false)
@@ -1339,8 +1593,8 @@ async function start(){
     cruise=speed=0;follow.reset();yaw=heading;lastDrag=-100;notify('镜头已回正')
    }else{manual=-1;spawn();notify('已回到钟楼')}
   }
-  if(k==='KeyH'||k==='Escape')open('help')
-  if(k==='KeyE')toggleRide()
+  if(k==='Escape')open('help')
+  if(k==='KeyE')interact()
   if(k==='KeyF')auto()
   if(k==='Space'&&!ride&&!transfer){
    const forward=held('KeyW','ArrowUp')-held('KeyS','ArrowDown'),right=held('KeyD','ArrowRight')-held('KeyA','ArrowLeft')
@@ -1358,6 +1612,10 @@ async function start(){
  addEventListener('keyup',e=>{
   if(e.code==='KeyJ'&&keys.has(e.code))props.release()
   keys.delete(e.code)
+  if(drive.active){
+   if(!held('KeyS','ArrowDown'))car.release(-1)
+   if(!held('KeyW','ArrowUp'))car.release(1)
+  }
  })
  addEventListener('blur',()=>{pauseInput();cruise=0;speed=0})
  function touchesBlockedPlaceSurface(x:number,z:number,radius:number){
@@ -1375,6 +1633,11 @@ async function start(){
    const k=dt*(run?21:6)
    free.x+=k*(f*sin(yaw)-s*cos(yaw));free.z+=k*(f*cos(yaw)+s*sin(yaw));free.y+=k*(held('KeyE')-held('KeyQ'))
    free.y=clamp(free.y,.32,82);free.x=clamp(free.x,pos.x-75,pos.x+75);free.z=clamp(free.z,pos.z-75,pos.z+75)
+   return
+  }
+  if(drive.active){
+   drive.step(dt);syncCar()
+   if(car.parking&&!car.speed)exitCar()
    return
   }
   if(transfer){changeSeat(dt,!!(f||s||cruise));return}
@@ -1439,6 +1702,7 @@ async function start(){
     pos.x+=dx;pos.z+=dz;walls.solve(pos,.336,0);pos.x-=dx;pos.z-=dz
    }
   }else{
+   if(drive.inside(pos.x,pos.z,.31)){pos.x=oldX;pos.z=oldZ}
    if(bike.visible&&jump<.89){
     const a=bike.rotation.y,dx=pos.x-bike.position.x,dz=pos.z-bike.position.z
     const k=clamp(dx*sin(a)+dz*cos(a),-.55,.55)
@@ -1518,27 +1782,46 @@ async function start(){
   if(photo){
    dir.set(sin(yaw)*cos(pitch),sin(pitch),cos(yaw)*cos(pitch))
    cam.position.copy(free);cam.lookAt(dir.add(free));cam.updateMatrixWorld()
+  }else if(drive.active){
+   player.root.visible=false
+   if(!drag&&car.speed&&car.steer)lastDrag=-100
+   yaw=drive.chase.follow(car,floor,yaw,dt,drag||time-lastDrag<(car.speed?.35:.95))
   }else{
-   player.root.visible=follow.follow(pos.x,pos.z,yaw,jump,ride,dt,motion,floor,drag||time-lastDrag<.68)
+   player.root.visible=follow.follow(pos.x,pos.z,yaw,jump,ride,dt,motion,floor,(drag&&!busPointer)||time-lastDrag<.68)
    props.camera(dt,follow.back,follow.pitch)
    if(ride||transfer)bike.visible=player.root.visible
   }
  }
  let prompt=''
+ function updateClock(){
+   $('time').querySelector('strong')!.textContent=[Math.floor(hour),Math.floor(hour*60)%60].map(n=>String(n).padStart(2,'0')).join(':')
+   $('time').querySelector('use')!.setAttribute('href',hour>=6&&hour<18.5?'#i-sun':'#i-moon')
+ }
  function ui(){
   const {x,z}=pos
+  if(duel.active){
+   if(hudTime<0||time-hudTime>=.09){
+    hudTime=time;transit.update(true);paintRoute(x,z,false);arrows([],0,false);updateClock()
+   }
+   return
+  }
   const clean=photo||air.active||god.active||document.body.classList.contains('clean')
+  transit.update(clean)
   paintRoute(x,z,!clean)
   if(clean){arrows([],0,false);return}
+  if(drive.active){
+   const cue=x>8&&x<60&&abs(z)<22&&sin(heading)<-.6?'钟楼右转':
+    z< -976&&z> -1101&&x>60&&x<130?'环岛第二出口':drive.index===1&&z< -175&&z> -210&&x<56?'低速挪车':''
+   cockpit.update(car,!!waypoint,drive.gap,waypoint?'':cue)
+  }
   if(hudTime<0||time-hudTime>=.09){
    hudTime=time
    progressNavigation()
    navigate()
    const town=inTown(),end=target()
-   if(trip.active)travelMap.update(x,z,yaw,speed,cruise===2)
+   if(trip.active)travelMap.update(x,z,yaw)
    explorer.radar(radar)
    $('location').querySelector('small')!.textContent=areaLabel(x,z,town)
-   set('mapCaption',trip.active?trip.street:waypoint?'地点导航':town?'西街见':'网上泉州')
    $('fromClock').hidden=!!waypoint||trip.active||z< -2420||trip.way.nearest(x,z).d>35
    if(trip.active){
     set('rideActionName',trip.arrived?'完成骑行':cruise===2?'暂停巡航':'自动巡航')
@@ -1547,28 +1830,30 @@ async function start(){
     $('rideAction').querySelector('kbd')!.hidden=trip.arrived
     $('location').querySelector('small')!.textContent=z< -1100?'丰泽':'鲤城'
    }
-   $('time').querySelector('strong')!.textContent=[Math.floor(hour),Math.floor(hour*60)%60].map(n=>String(n).padStart(2,'0')).join(':')
-   $('time').querySelector('use')!.setAttribute('href',hour>=6&&hour<18.5?'#i-sun':'#i-moon')
-   set('drive',ride?(cruise?'巡航　':'')+Math.round(abs(speed)*3.6)+' km/h':'')
+   updateClock()
+   meter.hidden=!ride
+   if(ride){
+    const kmh=Math.round(abs(speed)*3.6)
+    set('rideSpeed',String(kmh))
+    set('rideStatus',trip.arrived?'骑行完成':cruise?'自动巡航':'手动骑行')
+    meter.style.setProperty('--speed',Math.min(100,kmh*100/45)+'%')
+   }
    set('location-name',locationName())
    const active=manual>=0
-   set('job',active?'地点导航':stage===2?'西街信使':!tracking?'鲤城漫游':'西街来信　'+(stage+1)+' / 2')
-   set('task',active?'前往'+label():stage===2?'家书已送达':!tracking?'自由漫游':stage?'送至开元寺山门':'到西街茶铺取信')
+   set('job',active?'地点导航':stage===2?'西街信使':'西街来信　'+(stage+1)+' / 2')
+   set('task',active?'前往'+label():stage===2?'家书已送达':!end?'':stage?'送至开元寺山门':'到西街茶铺取信')
    set('distance',end?(route.distance?Math.round(route.distance)+' m':'请回主路'):stage===2?'✓':'')
-   $('mission').classList.toggle('roam',!end||active)
+   $('mission').hidden=trip.active||!waypoint&&(drive.active||!town||!end&&stage!==2)
    $('mission').querySelector('use')!.setAttribute('href',active?'#i-route':end?'#i-mail':'#i-eaves')
-   if(!town){
-    set('job','全城地标　·　M');set('task','前往其他地点');set('distance','')
-    $('mission').querySelector('use')!.setAttribute('href','#i-map')
-   }
    $('clearNav').hidden=!waypoint
    if(waypoint){
-    set('job',navRoute?.ok?'沿路导航 · M':'暂无可行路线 · M')
+    set('job',navRoute?.ok?drive.active?'步行路线参考':'沿路导航':'暂无可行路线')
     set('task',waypoint.name);set('distance',navRoute?.ok?metres(navRoute.distance):'')
     $('mission').querySelector('use')!.setAttribute('href','#i-route')
     $('mission').title=navRoute?.reason||'查看路线 · '+waypoint.name
    }else $('mission').title='查看路线 (M)'
-   const next='<button data-action="ride"><kbd>E</kbd>'+(ride?'下车':'骑车')+'</button>'+
+   const next=trip.active||drive.active?'':!ride&&drive.door(pos.x,pos.z)?'<button data-action="car"><kbd>E</kbd>驾驶轿车</button>':
+    '<button data-action="ride"><kbd>E</kbd>'+(ride?'下车':'骑车')+'</button>'+
     (!waypoint&&(cruise||canCruise())?'<button data-action="auto"><kbd>F</kbd>'+(cruise?'停止巡航':'西街巡航')+'</button>':'')
    if(next!==prompt){prompt=next;$('prompt').innerHTML=prompt}
   }
@@ -1605,54 +1890,81 @@ async function start(){
  let lastSun=-1,lastSize='',wasAir=false
  function frame(now:number){
   requestAnimationFrame(frame)
-  if(explorer.isOpen()||panel.open||closet.active){last=now;return}
+  if(transit.frame(now)){last=now;return}
+  if(explorer.isOpen()||panel.open||closet.active||actions.active||cockpit.open){last=now;return}
   // On a cold start the first RAF timestamp may predate the synchronous
   // initial render. Negative simulation time delays every timed HUD update.
-  const dt=clamp((now-last)/1000,0,.125);last=now
+  const elapsed=max(0,(now-last)/1000),dt=min(elapsed,.125);last=now
   time+=dt
-  const flying=air.active||god.active
-  if(!flying){
+  const playing=duel.active,flying=!playing&&(air.active||god.active)
+  const center=playing?street.site:pos
+  let pose:ReturnType<typeof actions.tick>
+  if(playing){
+   hour=(hour+dt/163)%24
+   duel.tick(dt,elapsed)
+  }else if(!flying){
    if(!photo)hour=(hour+dt/163)%24
+   if(drive.active&&!photo)drive.input(keys)
    for(let remain=dt;remain>1e-8;remain-=1/120)update(min(remain,1/120))
    player.root.position.set(pos.x,floor,pos.z);player.root.rotation.set(0,heading,ride?lean:0,'YXZ')
    player.letter.visible=stage===1;player.badge.visible=stage===2
-   props.enable(!ride&&!transfer)
-   player.perform(motion,props.pose(dt,time,heading,photo?oldYaw:yaw,follow.pitch,player.root))
+   props.enable(!drive.active&&!ride&&!transfer)
+   if(props.id)actions.player.stop(true)
+   player.root.rotation.y+=actions.angle
+   const carry=props.pose(dt,time,heading,photo?oldYaw:yaw,follow.pitch,player.root)
+   pose=actions.tick(dt)
+   player.perform(motion,carry,pose)
    bike.userData.mounted(motion.seat>.54)
    if(ride&&!transfer){bike.position.set(pos.x,floor+.009,pos.z);bike.rotation.set(0,heading,lean,'YXZ')}
   }
-  camera(dt)
-  steps.tick(dt,!flying&&!photo)
-  const wide=flying||trip.active||!inTown(),eye=cam.position
+  drive.render(dt,hour,wet,!playing&&!flying&&!photo)
+  if(!playing)camera(dt)
+  if(playing||flying||photo||nearby.hosting||!player.root.visible||props.id===1){
+   if(!titleElement.hidden)titleElement.hidden=true
+  }else plate.place(cam,innerWidth,innerHeight,player.root.position,avatar,jump+motion.groundOffset,motion.seat,pose)
+  nearby.tick(dt)
+  steps.tick(dt,!flying&&!photo&&!playing)
+  const wide=flying||trip.active||!inTown()||playing&&(air.active||god.active),eye=cam.position
   const size=world.width+'/'+world.height+'/'+cam.fov
-  if(air.active&&wasAir&&!wet&&weather.uniforms.amount.value<.001&&hour===lastSun&&size===lastSize&&lastView.equals(cam.matrixWorld))return
-  wasAir=air.active;lastSun=hour;lastView.copy(cam.matrixWorld);lastSize=size
+  if(!playing&&air.active&&wasAir&&!wet&&weather.uniforms.amount.value<.001&&hour===lastSun&&size===lastSize&&lastView.equals(cam.matrixWorld))return
+  wasAir=!playing&&air.active;lastSun=hour;lastView.copy(cam.matrixWorld);lastSize=size
   const near=flying?clamp(eye.y*.007,.14,3.6):.075
-  const far=god.active?max(2580,eye.y+1400):wide?2580:550
+  const far=flying&&god.active?max(2580,eye.y+1400):wide?2580:550
   if(cam.near!==near||cam.far!==far){cam.near=near;cam.far=far;cam.updateProjectionMatrix()}
   quarter.visible=hypot(eye.x+300,eye.z+25)<1530
   if(quarter.visible){
-   stream(flying||photo?eye.x:pos.x,flying||photo?eye.z:pos.z,flying)
+   const focus=flying||photo&&!playing?eye:center
+   stream(focus.x,focus.z,flying)
    if(flying)temple(-558,-164);else temple(eye.x,eye.z)
-   crowd=life(flying?1e5:pos.x,pos.z,time,heading);clock(hour)
-  }else crowd=0
+   crowd=life(flying?1e5:center.x,center.z,time,heading,playing?1.57:drive.active?0:1.12,drive.placed?car:undefined);clock(hour)
+  }else{crowd=0;life.neighbors.length=0}
   region.update(eye,wide,flying)
-  if(!flying)props.tick(dt,time,player.root,photo,document.body.classList.contains('clean'))
+  const avoid=pedestrians.update(dt,elapsed,hour,time,center,heading,ride,flying,drive.placed?car:undefined,playing)
+  if(abs(avoid)>abs(crowd))crowd=avoid
+  if(!flying)props.tick(dt,time,player.root,photo,document.body.classList.contains('clean'),playing)
   for(const section of sections)section(eye.x,eye.z)
-  if(air.active)air.readout(region.levels[air.current])
-  daylight(hour,time,weather.update(wet,dt),wide,god.active?flightFocus.set(eye.x,0,eye.z):air.active?air.target:undefined)
+  if(!playing&&air.active)air.readout(region.levels[air.current])
+  daylight(hour,time,weather.update(wet,dt),wide,playing?undefined:god.active?flightFocus.set(eye.x,0,eye.z):air.active?air.target:undefined)
   weather.uniforms.skyShade.value.copy(scene.fog!.color)
   uplight.intensity=clamp((abs(hour-12)-5.6)*1.5,0,1)*145;ui()
   draw()
  }
   Object.assign(window,{quanzhou:Object.defineProperties({
   get props(){return props.state},
+  get traffic(){return pedestrians.traffic.snapshot()},
+  get crowd(){return pedestrians.snapshot()},
+  get car(){return {...drive.snapshot(),pedestrians:life.impacts()}},
+  get bus(){return transit.state},
+  get avatar(){return {...avatar}},
+  get duel(){return duel.state},
+  get nearby(){return nearby.state},
+  get action(){const p=actions.player;return {id:p.clip?.id??null,time:p.time,paused:p.paused,angle:actions.angle}},
   get motion(){
-   return {mode:transfer?(ride?'mount':'dismount'):ride?'ride':motion.mode,seat:motion.seat,
-    x:pos.x,z:pos.z,y:floor,yaw,heading,look,ride,velocity:ride?speed:motion.speed,travel:motion.travel,
+   return {mode:drive.active?'drive':transfer?(ride?'mount':'dismount'):ride?'ride':motion.mode,seat:motion.seat,
+    x:pos.x,z:pos.z,y:floor,yaw,heading,look,ride,velocity:drive.active?car.speed:ride?speed:motion.speed,travel:drive.active?car.travel:motion.travel,
     phase:motion.beat,contacts:motion.contacts,air:motion.height,compression:motion.landing,
     lean:motion.lean,impact:motion.impact,brace:motion.brace,avoid:motion.avoid,vault:motion.vault,stumble:motion.stumble,
-    back:follow.back,fov:cam.fov,audio:steps.enabled,audioActive:steps.active,surface:steps.surface,
+    back:drive.active?drive.chase.back:follow.back,fov:cam.fov,audio:steps.enabled,audioActive:steps.active,surface:steps.surface,
     feet:motion.feet.map(({x,y,z,fixed})=>({x,y,z,fixed:!transfer&&!ride&&fixed})),...player.jointState()}
   },
   get pois(){return structuredClone(pois)},
@@ -1661,12 +1973,16 @@ async function start(){
   probeSurface,inspectPath,inspectGround,
   floorAt:(x:number,z:number)=>region.floor(x,z),
   wallAt:(x:number,z:number,r=.31)=>walls.obstructed(x,z,0,r),
-  get state(){const snapshot=structuredClone(live());return {...pos,god:god.active,explorer:explorer.isOpen(),waypoint:snapshot.waypoint??null,navOk:snapshot.waypoint?snapshot.route?.ok??false:false,navDistance:snapshot.waypoint?snapshot.route?.distance??0:0,live:snapshot,look,ride,speed,stage,jump,yaw,heading,hour,photo,cruise,wet,manual,tracking,distance:snapshot.route?.distance??route.distance,path:snapshot.route?.path??structuredClone(route.path),cam:cam.position.toArray(),airTarget:air.active?[air.target.x,air.target.z]:null,back:follow.back,pitch:follow.pitch,visible:player.root.visible,draw:renderer.info.render.calls,tris:renderer.info.render.triangles,air:air.active,landmark:air.current,levels:region.levels.slice(),floor,worldBounds:region.bounds.slice(),cycling:trip.active,arrived:trip.arrived,covered:trip.at,offRoad:trip.away,street:selectedStreetId,streetIds:streetIds.slice()}},get streetIds(){return streetIds.slice()},spawn:toTown,flyTo,landAt,flyPlace:(id:string)=>{const p=expansionPlaces.find(v=>v.id===id);if(p)flyPlace(p)},walkPlace:(id:string)=>{const p=expansionPlaces.find(v=>v.id===id);if(p)walkToPlace(p)},landingPlace:landingFor,placeSurface,
+  get state(){const snapshot=structuredClone(live());return {...pos,god:god.active,explorer:explorer.isOpen(),waypoint:snapshot.waypoint??null,navOk:snapshot.waypoint?snapshot.route?.ok??false:false,navDistance:snapshot.waypoint?snapshot.route?.distance??0:0,live:snapshot,look,ride,driving:drive.active,speed:drive.active?car.speed:speed,stage,jump,yaw,heading,hour,photo,cruise,wet,manual,tracking,distance:snapshot.route?.distance??route.distance,path:snapshot.route?.path??structuredClone(route.path),cam:cam.position.toArray(),airTarget:air.active?[air.target.x,air.target.z]:null,back:drive.active?drive.chase.back:follow.back,pitch:drive.active?drive.chase.pitch:follow.pitch,visible:player.root.visible,draw:renderer.info.render.calls,tris:renderer.info.render.triangles,air:air.active,landmark:air.current,levels:region.levels.slice(),floor,worldBounds:region.bounds.slice(),cycling:trip.active,arrived:trip.arrived,covered:trip.at,offRoad:trip.away,street:selectedStreetId,streetIds:streetIds.slice()}},get streetIds(){return streetIds.slice()},spawn:toTown,flyTo,landAt,flyPlace:(id:string)=>{const p=expansionPlaces.find(v=>v.id===id);if(p)flyPlace(p)},walkPlace:(id:string)=>{const p=expansionPlaces.find(v=>v.id===id);if(p)walkToPlace(p)},landingPlace:landingFor,placeSurface,
   isWalkable:(x:number,z:number)=>passable(x,z,.31),
   probePoint:(x:number,z:number)=>({floor:region.floor(x,z),blocked:walls.obstructed(x,z,0,.65)}),streetLanding:(id:string)=>structuredClone(safeStreetLanding(id)),streetRuntimeLanding:declaredStreetLanding,flyStreet,walkStreet,getStreet:(id:string)=>structuredClone(streetById(id)),evidenceForStreet:evidenceByIdForStreet,get streetEvidence(){return streetEvidence},get streetRenderStats(){return countyStreetStats},getStreetRenderStatus:(id:string)=>streetRenderById.get(id)
  },Object.getOwnPropertyDescriptors(alignmentQA))})
  if(!previewCast){
-  if(initial>=0)flyTo(initial)
+  if(location.hash==='#drive'||document.body.dataset.start==='drive'&&!location.hash)driveTo(0)
+  else if(location.hash==='#bus'){
+   const clockStop=transit.points.find(p=>p.name==='钟楼')
+   if(clockStop)visitPoint(clockStop,'walk')
+  }else if(initial>=0)flyTo(initial)
   else if(location.hash==='#ride'||document.body.dataset.start==='ride'&&!west100&&!clockStart&&location.hash!=='#west')beginRide(true)
  }
  frame(last)

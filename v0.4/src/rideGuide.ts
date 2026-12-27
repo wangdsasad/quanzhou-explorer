@@ -163,7 +163,7 @@ export function rideGuide(trip:Cycling,area:Area,town:Region){
    title.textContent=name;detail.textContent=metres(dist[i]);row.append(title,detail);$('itinerary').append(row)
   }
  }
- function update(x:number,z:number,yaw:number,speed:number,auto:boolean){
+ function update(x:number,z:number,yaw:number){
   if(!trip.active)return
   const next=trip.next,remaining=trip.distance
   const a=trip.sample(6),reverse=!trip.arrived&&absAngle(yaw,Math.atan2(a[0]-x,a[1]-z))>2.14
@@ -173,9 +173,7 @@ export function rideGuide(trip:Cycling,area:Area,town:Region){
   put('rideTurn',trip.arrived?'已抵达':reverse?'请掉头':soon<5?'现在':metres(soon)+' 后')
   put('rideInstruction',trip.arrived?'闽台缘博物馆':reverse?'沿引导线回到骑行方向':next.title)
   put('rideRemaining',trip.arrived?'全程 '+metres(trip.way.size):'剩余 '+metres(remaining))
-  put('rideStatus',trip.arrived?'骑行完成':auto?'自动巡航':'手动骑行')
   $('rideProgress').style.transform='scaleX('+(trip.arrived?1:clamp(trip.at/trip.way.size,0,1))+')'
-  put('rideSpeed',String(Math.round(Math.abs(speed)*3.6)))
  }
  return {update,overview}
 }

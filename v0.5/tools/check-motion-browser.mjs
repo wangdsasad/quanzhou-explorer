@@ -126,7 +126,8 @@ try{
  await p.evaluate(()=>window.quanzhou.landAt(2))
  await key.down('Shift');await key.down('w')
  const stairs=await frames(2700,100)
- assert.ok(stairs.y>1&&stairs.y<2.5,'pavilion stairs: '+stairs.y)
+ const baseY=await p.evaluate(({x,z})=>window.quanzhou.terrain?.at(x,z)??0,stairs)
+ assert.ok(stairs.y-baseY>1&&stairs.y-baseY<2.5,'pavilion stairs: '+(stairs.y-baseY))
  await key.up('Shift')
  let levels=0
  for(let i=0;i<15;i++){

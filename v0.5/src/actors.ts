@@ -627,18 +627,36 @@ export function streetLife(scene:T.Scene,data:Region,walls?:Bounds,parked?:T.Gro
  const path=west.p,entry=westEntrance(west)
  const passers:((x:number,z:number,t:number)=>void)[]=[]
  const reactions=new Map<T.Group,(t:number)=>void>(),splashes=new Map<T.Group,number>()
+ // Keep the original 45 schedules and bollard turns. Only nearby walkers
+ // need articulated models. Return them to the pool outside the street.
+ type Actor=ReturnType<typeof traveler>
+ const available:Actor[]=[]
+ let lightweight=false
  for(let i=0;i<45;i++){
   const outfit=[0xc95536,0x356d75,0xeeb453,0xdac4a6,0xa4bc9e,0x5e687b,0xc57560][i%7]
-  const {root,pose,surprised}=traveler(outfit,false,i%5?0:i%2?0xeac07c:0x38524c,i%6)
-  reactions.set(root,surprised)
-  root.scale.setScalar(.888+rng()*.137);root.scale.x*=(.86+rng()*.23)
-  scene.add(root)
+  let actor:Actor|undefined
+  const height=.888+rng()*.137,width=.86+rng()*.23
   const side=i%2?1:-1,off=side*(1.43+rng()*1.18),speed=side*(.82+rng()*.64)
   const k=i<8?i*4+rng()*5:i<18?49+(i-8)*8+rng()*4:i*15
   passers.push((x:number,z:number,t:number)=>{
    const u=-14-(((k+t*speed)%690+690)%690)
-   root.visible=hypot(x-u,z-u*.155)<74
-   if(!root.visible)return
+   if(hypot(x-u,z-u*.155)>(lightweight?36:52)||neighbors.length>=(lightweight?3:8)){
+    if(actor){
+     actor.root.visible=false;splashes.delete(actor.root)
+     available.push(actor);actor=undefined
+    }
+    return
+   }
+   if(!actor){
+    actor=available.pop()
+    if(!actor){
+     actor=traveler(outfit,false,i%5?0:i%2?0xeac07c:0x38524c,i%6)
+     reactions.set(actor.root,actor.surprised);scene.add(actor.root)
+    }
+    actor.root.scale.set(height*width,height,height)
+   }
+   const {root,pose}=actor
+   root.visible=true
    const j=path.findIndex(p=>p[0]<u),[x0,z0]=path[j-1],[x1,z1]=path[j]
    const lane=z0+(u-x0)*(z1-z0)/(x1-x0)
    const shift=Math.min(1,Math.abs(u+138)*.22)
@@ -660,7 +678,7 @@ export function streetLife(scene:T.Scene,data:Region,walls?:Bounds,parked?:T.Gro
   const [u,v]=gathering[j]
   root.position.set(u,0,v);root.rotation.y=[-.54,2.69,-1.65,-1.4,-1.18,-.4][j]
   passers.push((x,z,t)=>{
-   root.visible=hypot(x-u,z-v)<67
+   root.visible=hypot(x-u,z-v)<(lightweight?48:67)
    if(!root.visible)return
    root.position.set(u,0,v)
    if(j!==2&&j!==3&&j!==4)pose(0,0,0)
@@ -699,7 +717,8 @@ export function streetLife(scene:T.Scene,data:Region,walls?:Bounds,parked?:T.Gro
   }
   neighbors.push(root)
  }
- function update(x:number,z:number,t:number,heading:number){
+ function update(x:number,z:number,t:number,heading:number,low=false){
+  lightweight=low
   neighbors.length=0
   passers.forEach(f=>f(x,z,t))
   for(const [person,at] of splashes){
