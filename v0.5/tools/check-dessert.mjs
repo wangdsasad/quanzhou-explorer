@@ -6,7 +6,8 @@ import {mkdir,writeFile} from 'node:fs/promises'
 import assert from 'node:assert/strict'
 import {ingredients,snacks,advance,newDish,startSnack,orderFor,evaluate,capacity,nextStep,prices,bowlPrices,cookState,heatRate,frySeconds} from '../src/dessert/game.ts'
 
-const dir='tests/dessert'
+const preview=process.env.QZ_OFFLINE_PREVIEW
+const dir=preview?resolve(preview,'验收','四果汤'):'tests/dessert'
 await mkdir(dir,{recursive:true})
 const expected='马蹄爆珠 哈密瓜 西米 小丸子 石花膏 布丁 葡萄干 西瓜 带馅芋圆 珍珠 椰果 烧仙草 菠萝 木瓜 芋圆 花生阿达子 薏米 小麦 芒果 火龙果丁 彩色椰果 芋泥 绿豆 红豆'.split(' ')
 assert.deepEqual(ingredients,expected)
@@ -49,6 +50,7 @@ startSnack(dish,0);advance(dish,12)
 assert.equal(dish.doneness,.6);assert.equal(cookState(dish.doneness),'金黄')
 advance(dish,6);dish.frying=false
 assert.equal(evaluate(first,dish).score,100)
+assert.equal(evaluate(first,dish).amount,140)
 assert.match(nextStep(dish),/餐盘/)
 dish.plate[1]=true;assert.match(nextStep(dish),/炸物/)
 dish.plate[0]=true;assert.equal(nextStep(dish),'')
@@ -60,7 +62,8 @@ async function play(sample){
  const p=await browser.newPage({offline:true,viewport:{width:1440,height:810}})
  p.on('pageerror',e=>{errors.push(String(e));console.log(e)})
  p.on('request',r=>{if(/^https?:/.test(r.url()))errors.push('Network: '+r.url())})
- const file=sample?'tests/integration/west100-v05.html':'../网上泉州·百镇漫游.html'
+ const file=preview?resolve(preview,sample?'west100-v05.html':'网上泉州·百镇漫游.html'):
+  sample?'tests/integration/west100-v05.html':'../网上泉州·百镇漫游.html'
  const url=pathToFileURL(resolve(file)).href
  const loaded=()=>p.waitForFunction(()=>!!window.quanzhou&&document.querySelector('#loading')===null,null,{timeout:45000})
  await p.clock.install()
@@ -119,6 +122,12 @@ async function play(sample){
   assert.equal(await text('qs-heatstate'),'焦了')
   assert.equal(await text('qs-lift'),'重炸')
   await click('take');await fast(2000);assert.equal(await text('qs-lift'),'起锅')
+  await click('take');await fast(1200)
+  assert.equal(await text('qs-lift'),'回锅')
+  assert.equal(await btn('boat').isDisabled(),true)
+  const beforeReheat=parseInt(await text('qs-percent'))
+  await click('take');await fast(10000)
+  assert.ok(parseInt(await text('qs-percent'))>beforeReheat+50)
   await click('take');await click('ice',3);await click('spice',0);await fast(1700)
   await click('boat');await click('bowl');await click('serve');await waitStation('result');await paid()
   assert.doesNotMatch(await text('bill'),/100\s*分/)
@@ -164,7 +173,7 @@ async function play(sample){
  await paid();assert.match(await text('bill'),/100/)
  await p.waitForTimeout(440);await shot('paying')
  await p.waitForTimeout(930);await shot('result')
- assert.equal(await text('dailySales'),'¥14');assert.equal(await text('cashValue'),'¥14')
+ assert.equal(await text('dailySales'),'140');assert.equal(await text('cashValue'),'140')
  await size(390,844);await shot('phone-result');await size()
  await click('primary');assert.equal(await station(),'prep')
  assert.match(await text('ticketGuest'),/02/)
@@ -172,7 +181,7 @@ async function play(sample){
  await click('size',count-4)
  for(const elt of await p.locator('#ticketItems span').all())await click('item',Number(await elt.getAttribute('data-id')))
  await click('primary');await waitStation('cook')
- assert.equal(await text('qs-wallet'),'¥14');assert.equal(await text('qs-percent'),'0%')
+ assert.equal(await text('qs-wallet'),'140');assert.equal(await text('qs-percent'),'0%')
  assert.equal(await text('qs-tip'),'拖到餐盘')
  for(const n of [1,2,3]){
   await click('urn',n);await fast(3200)
@@ -189,10 +198,10 @@ async function play(sample){
  await p.waitForFunction(()=>window.quanzhou.props.id===1,null,{timeout:5000})
  await key('x')
  await p.reload();await loaded();await key('y')
- assert.equal(await text('cashValue'),'¥14');assert.equal(await text('dailySales'),'¥0')
+ assert.equal(await text('cashValue'),'140');assert.equal(await text('dailySales'),'0')
  await key('Escape');await key('Escape')
  assert.equal(await p.locator('#soupShop').isVisible(),false)
- results.savedWallet=14
+ results.savedWallet=140
  await p.close()
 }
 try{

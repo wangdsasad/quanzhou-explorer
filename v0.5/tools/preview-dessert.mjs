@@ -78,7 +78,7 @@ try{
  await drag('#qs-boat',0)
  await wait(390);await press('serve',undefined,4640)
  assert.match(await p.locator('#bill').innerText(),/100/)
- assert.equal(await p.locator('#cashValue').innerText(),'¥14')
+ assert.equal(await p.locator('#cashValue').innerText(),'140')
  await capture.send('Page.stopScreencast')
  const cues=await p.evaluate(()=>window.captureCues())
  const sound=resolve(tmp,'shop.webm')

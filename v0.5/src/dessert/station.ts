@@ -54,7 +54,7 @@ export function cookStation(root:HTMLElement,sound:(s:CueSound)=>void,message:(s
    const span=document.createElement('span');span.textContent=ingredients[i];return span
   }))
   txt('side',snacks[order.snack]+' 1 份');txt('flavor',spices[order.spice])
-  txt('wallet','¥'+wallet);txt('price','¥'+(bowlPrices[order.size]+prices[order.snack]))
+  txt('wallet',String(wallet));txt('price',String(bowlPrices[order.size]+prices[order.snack]))
   bowl.style.setProperty('--portion',String([.9,.95,1][d.size]))
   refresh()
  }
@@ -70,7 +70,7 @@ export function cookStation(root:HTMLElement,sound:(s:CueSound)=>void,message:(s
   meter.setAttribute('aria-valuenow',String(shown))
   txt('percent',shown+'%');txt('heatstate',word)
   get('#qs-heatstate').style.color=gold?'#aaf6bc':d.doneness>goldenEnd?'#ffad91':'#ffdf98'
-  txt('lift',d.snack<0?'下锅':ready?'重炸':liftAt>=0?'沥油':'起锅')
+  txt('lift',d.snack<0?'下锅':ready?(d.doneness<goldenStart?'回锅':'重炸'):liftAt>=0?'沥油':'起锅')
   byId('lift').classList.toggle('qs-gold',gold&&d.frying)
   byId('lift').disabled=liftAt>=0||d.plate[0]||dropAt>=0
  }
@@ -98,7 +98,7 @@ export function cookStation(root:HTMLElement,sound:(s:CueSound)=>void,message:(s
   bowl.hidden=d.plate[1];boat.hidden=d.plate[0]
   bowl.setAttribute('aria-label',ready(1)?'四果汤，拖动或点一下装盘':'四果汤，点饮料桶接取汤底')
   boat.disabled=!ready(0)
-  txt('draintext',d.plate[0]?'已装盘':liftAt>=0?'沥油中':d.snack<0||d.frying?'沥油区':spices[d.spice]+snacks[d.snack])
+  txt('draintext',d.plate[0]?'已装盘':liftAt>=0?'沥油中':d.snack<0||d.frying?'沥油区':d.doneness<goldenStart?'未熟，点回锅':spices[d.spice]+snacks[d.snack])
   paintBowl()
   drawFood(board(boat,260,152),0,{x:130,y:84},232)
   slots.forEach((el,i)=>{
@@ -114,7 +114,7 @@ export function cookStation(root:HTMLElement,sound:(s:CueSound)=>void,message:(s
   oilPaint(wok,t,d,dropAt,liftAt,shakeStart,reduced.matches)
  }
  function ready(k:Item){
-  if(k===0)return d.snack>=0&&!d.frying&&liftAt<0
+  if(k===0)return d.snack>=0&&!d.frying&&d.doneness>=goldenStart&&liftAt<0
   return d.ice>=0&&d.water===1&&!d.pouring&&iceAt<0
  }
  function locked(k:Item){
@@ -130,6 +130,7 @@ export function cookStation(root:HTMLElement,sound:(s:CueSound)=>void,message:(s
  function lift(){
   if(liftAt>=0||dropAt>=0)return
   d.frying=false;liftAt=t;sound('ceramic')
+  if(d.doneness<goldenStart)message('还没炸熟，点「回锅」继续，保留当前火候')
   if(reduced.matches)land()
  }
  function land(){liftAt=-1;spiceAt=reduced.matches?-1:t;sound('sprinkle')}
@@ -155,7 +156,7 @@ export function cookStation(root:HTMLElement,sound:(s:CueSound)=>void,message:(s
     if(d.frying)lift();else fry(d.snack)
     break
    case 'shake':
-    if(!d.frying){message(d.snack<0?'先点上方的炸物下锅':'从沥油区将炸物拖到餐盘');return}
+    if(!d.frying){message(ready(0)?'从沥油区将炸物拖到餐盘':hint(0));return}
     if(!reduced.matches)shakeStart=t
     sound('fry');break
    case 'spice':
@@ -183,7 +184,7 @@ export function cookStation(root:HTMLElement,sound:(s:CueSound)=>void,message:(s
   refresh()
  }
  function hint(k:Item){
-  if(!k)return d.snack<0?'先点一份炸物下锅':liftAt>=0?'正在沥油':'先把炸物起锅'
+  if(!k)return d.snack<0?'先点一份炸物下锅':liftAt>=0?'正在沥油':d.frying?'先把炸物起锅':'点「回锅」继续炸到金黄'
   return d.water<1?d.pouring?'等汤底接满':d.base===0?'按泵后点补水':'点饮料桶或蜂蜜泵':d.ice<0?'选好冰量就能装盘':'正在加冰'
  }
  function pos(el:HTMLElement,rx=.5,ry=.5){

@@ -15,8 +15,8 @@
 @keyframes plate-food{from{opacity:0;translate:12vw -12vh;rotate:14deg}to{opacity:1;translate:0 0;rotate:0deg}}
 @keyframes place-bowl{from{translate:18vw 12vh;rotate:5deg;scale:1.07}55%{translate:2vw -3vh;rotate:-3deg}to{translate:0 0;rotate:0deg;scale:1}}
 @media(min-aspect-ratio:11/10){
- #soupShop[data-present=taste] #guestPortrait{animation:guest-close-up 1.58s both;transform-origin:50% 26%}
- #soupShop[data-present=taste] .result-place,#soupShop[data-present=taste] #soupBowl{animation-name:push-order;animation-duration:1.58s;animation-fill-mode:both}
+ #soupShop[data-present=taste] #guestPortrait{animation:guest-close-up .92s both;transform-origin:50% 26%}
+ #soupShop[data-present=taste] .result-place,#soupShop[data-present=taste] #soupBowl{animation-name:push-order;animation-duration:.92s;animation-fill-mode:both}
  #soupShop[data-present=taste] #soupBowl{animation-name:bowl-close-up}
  @keyframes guest-close-up{
   0%{translate:24vw 0;scale:.92}

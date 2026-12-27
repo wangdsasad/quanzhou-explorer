@@ -10,8 +10,8 @@ export const bases=['蜂蜜水','奶茶','椰奶','鲜牛奶']
 export const sizes=['小碗','中碗','大碗'],ice=['去冰','少冰','正常冰','多冰']
 export const sugar=['未压','少糖','半糖','全糖'],spices=['原味','微辣','香辣']
 export const heat=['小火','中火','大火']
-export const prices=[8,5,6,8,6,6,5,5,8,8]
-export const bowlPrices=[6,8,10]
+export const prices=[80,50,60,80,60,60,50,50,80,80]
+export const bowlPrices=[60,80,100]
 export const capacity=(size:number)=>size+4
 export const limits=[40,30,20,10]
 export const criteria=['选料与碗型','汤底与冰量','炸物火候','调味']
@@ -61,11 +61,14 @@ export function resetDrink(d:Dish){
  d.plate[1]=d.pouring=false;d.base=-1;d.water=d.pumps=0
 }
 export function startSnack(d:Dish,index:number){
- d.plate[0]=false;d.snack=index;d.doneness=0;d.frying=true
+ // Re-frying the same undercooked snack preserves time already spent on it.
+ if(d.snack!==index||d.doneness>=goldenStart)d.doneness=0
+ d.plate[0]=false;d.snack=index;d.frying=true
 }
 export function nextStep(d:Dish){
  if(d.items.length<capacity(d.size))return '还差 '+(capacity(d.size)-d.items.length)+' 种配料'
  if(d.snack<0)return '点选一种炸物下锅'
+ if(!d.frying&&d.doneness<goldenStart)return '炸物未熟，点「回锅」继续炸到金黄'
  if(d.frying&&d.doneness>=goldenStart)return '点击起锅，锁定火候'
  if(d.base<0)return '点饮料桶接汤底，或按蜂蜜泵'
  if(d.base===0&&!d.pumps)return '先按蜂蜜泵'
@@ -86,8 +89,10 @@ export function evaluate(order:Order,d:Dish){
  const spice=d.spice===order.spice?10:0
  const points=[selection,drink,fry,spice],score=points.reduce((sum,n)=>sum+n,0)
  const grade=score>=95?'S':score>=85?'A':score>=70?'B':'C'
- const bowl=Math.round(bowlPrices[order.size]*(selection+drink)/70)
- const snack=d.snack===order.snack?Math.round(prices[order.snack]*(fry+spice)/30):0
+ // Keep the original rounding for each component, then convert to coins.
+ const ready=!d.frying&&d.doneness>=goldenStart
+ const bowl=ready?Math.round(bowlPrices[order.size]/10*(selection+drink)/70)*10:0
+ const snack=ready&&d.snack===order.snack?Math.round(prices[order.snack]/10*(fry+spice)/30)*10:0
  let comment='好呷！炸得刚刚好！'
  if(score<95){
   if(selection<40)comment='下次再对一下碗和配料哦。'

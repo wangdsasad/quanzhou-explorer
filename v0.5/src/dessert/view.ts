@@ -33,7 +33,7 @@ function cookPlace(){
         </div>
         <div class="qs-fried"><strong id="qs-side">醋肉 1 份</strong><span id="qs-flavor">微辣</span></div>
       </div>
-      <div class="qs-cash"><span class="qs-coin">¥</span><div><small>钱包</small><strong id="qs-wallet">¥0</strong></div><button id="qs-pause" data-do="menu" aria-label="暂停或收摊" title="暂停或收摊 (Esc)"><svg viewBox="0 0 24 24"><path d="M9 7v10m6-10v10" stroke-width="3"/></svg></button></div>
+      <div class="qs-cash"><span class="qs-coin">泉</span><div><small>金币</small><strong id="qs-wallet">0</strong></div><button id="qs-pause" data-do="menu" aria-label="暂停或收摊" title="暂停或收摊 (Esc)"><svg viewBox="0 0 24 24"><path d="M9 7v10m6-10v10" stroke-width="3"/></svg></button></div>
     </div>
     <div class="qs-work">
       <section class="qs-hot" aria-label="闽南小吃和炸锅">
@@ -94,7 +94,7 @@ function cookPlace(){
       </div>
       <div class="qs-serve">
         <div id="qs-tip" aria-live="polite"><svg viewBox="0 0 28 28"><path d="M11 15V5a2 2 0 0 1 4 0v8-2a2 2 0 0 1 4 0v3-1a2 2 0 0 1 4 0v4c0 6-3 8-8 8-4 0-6-2-8-5l-3-4c-2-3 1-5 3-3l4 4M7 8a6 6 0 0 1 12-3"/></svg><span>拖到餐盘</span></div>
-        <button id="qs-serve" data-do="serve" aria-disabled="true"><strong>出餐</strong><span id="qs-price">¥14</span></button>
+        <button id="qs-serve" data-do="serve" aria-disabled="true"><strong>出餐</strong><span id="qs-price" title="满分可得金币">140</span></button>
       </div>
     </div>
     <canvas id="qs-fx" aria-hidden="true"></canvas>
@@ -111,7 +111,7 @@ export function layout(){
     <span class="seal">泉</span><small>鲤城</small><i></i>天后路四果汤<span id="streetTime"></span>
   </div>
   <div class="activity-stats activity-glass">
-   <span>营业额 <strong id="dailySales">¥0</strong></span><span>钱包 <strong id="cashValue">¥0</strong></span>
+   <span>营业额 <strong id="dailySales">0</strong></span><span>金币 <strong id="cashValue">0</strong></span>
   </div>
   <div class="activity-stations activity-glass">
    <button data-do="prep"><kbd>1</kbd>选料台</button><button data-do="cook"><kbd>2</kbd>炸物调饮台</button>

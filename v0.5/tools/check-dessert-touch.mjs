@@ -88,7 +88,7 @@ try{
  await touch('serve')
  await p.locator('#soupShop[data-present="paid"]').waitFor({timeout:6500})
  await layout('result')
- assert.equal(await p.locator('#cashValue').innerText(),'¥14')
+ assert.equal(await p.locator('#cashValue').innerText(),'140')
  await touch('back');await touch('leave')
  await p.waitForTimeout(300)
  if(errors.length)console.error(JSON.stringify(errors))

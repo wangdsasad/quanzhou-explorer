@@ -39,7 +39,7 @@ export function feedback(root:HTMLElement,audio:GameAudio){
  let cash:{started:number,amount:number,till:number,balance:number,count:number,hit:number}|undefined
  const daily=root.querySelector<HTMLElement>('#dailySales')!,wallet=root.querySelector<HTMLElement>('#cashValue')!
  function show(till:number,balance:number){
-  daily.textContent='¥'+till;wallet.textContent='¥'+balance
+  daily.textContent=String(till);wallet.textContent=String(balance)
  }
  function reset(){
   cash=undefined;layer.replaceChildren()
@@ -57,7 +57,7 @@ export function feedback(root:HTMLElement,audio:GameAudio){
   cash={started:performance.now(),amount,till,balance,count,hit:0}
   for(let i=0;i<count;i++){
    const coin=document.createElement('b')
-   coin.className='activity-coin';coin.textContent='¥';layer.append(coin)
+   coin.className='activity-coin';coin.textContent='泉';layer.append(coin)
    const x1=Math.max(25,edge-38-(i%3)*9)
    const k=(x:number,y:number,r:number,s:number)=>'translate('+x+'px,'+y+'px) rotateY('+r+'deg) scale('+s+')'
    const anim=coin.animate([
