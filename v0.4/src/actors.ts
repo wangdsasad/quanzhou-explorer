@@ -1,8 +1,10 @@
 import * as T from 'three'
 import type {Locomotion} from './locomotion'
-import {costume,makeHead,sleeve,forearm} from './costumes'
+import {costume,makeHead,sleeve,forearm,skirt} from './costumes'
 import {cast,template,type Avatar} from './avatar'
-import {skeleton} from './rig'
+import {fitOutfit,skeleton} from './rig'
+import {customUpper,customLower} from './sleeves'
+import {headphones,neckwear} from './accessories'
 import type {Sample} from './actions/motion'
 import {westEntrance} from './clockJunction'
 import {carImpacts} from './car/pedestrians'
@@ -82,6 +84,9 @@ export function traveler(outfit=0x28675e,hero=true,hat=0xffcc6b,style=0,avatar:A
   g.setAttribute('position',new T.Float32BufferAttribute(v,3));g.setIndex(indices);g.computeVertexNormals()
   p.primitive(g,x,0,z,1,1,1,c)
  }
+ const wearingSkirt=hero&&pants>=5
+ if(wearingSkirt)skirt(p,avatar)
+ if(hero)neckwear(p,avatar)
  const costumeParts=variant?costume(p,shell,avatar):null
  let head=costumeParts?.pivot??new T.Group(),headwear=costumeParts?.hat
  if(costumeParts)body.add(costumeParts.body)
@@ -92,8 +97,10 @@ export function traveler(outfit=0x28675e,hero=true,hat=0xffcc6b,style=0,avatar:A
  p.cyl(0,.533,0,.087,.099,.028,hero?0x1e4542:outfit,18)
  if(hero){
   p.cyl(0,.547,0,.077,.085,.009,trim,18)
-  p.line([0,.515,.093],[0,.383,.131],.013,0x20423d)
-  for(let j=0;j<3;j++)p.ball(0,.49-j*.043,.112+j*.012,.005,.005,.005,cream,1)
+  if(!avatar.neckwear){
+   p.line([0,.515,.093],[0,.383,.131],.013,0x20423d)
+   for(let j=0;j<3;j++)p.ball(0,.49-j*.043,.112+j*.012,.005,.005,.005,cream,1)
+  }
  }
  if(hero)body.add(p.finish())
  if(hero&&(avatar.face!==0||avatar.cut!==0||avatar.hat||avatar.glasses)){
@@ -136,7 +143,7 @@ export function traveler(outfit=0x28675e,hero=true,hat=0xffcc6b,style=0,avatar:A
  p.ball(0,.663,.12,.015,.023,.016,face,1)
  if(hero)for(const s of [-1,1])p.line([s*.019,.631,.123],[0,.626,.124],.0035,0x874e38)
  else p.line([-.019,.631,.123],[.019,.631,.123],.0035,0x874e38)
- if(hero){const features=p.finish();features.position.y=-head.position.y;head.add(features)}
+ if(hero){headphones(p,avatar);const features=p.finish();features.position.y=-head.position.y;head.add(features)}
  }
  if(hero&&avatar.bag){
   for(const i of [-1,1]){
@@ -214,21 +221,26 @@ export function traveler(outfit=0x28675e,hero=true,hat=0xffcc6b,style=0,avatar:A
   helmet.position.y=-head.position.y
   head.add(helmet)
  }else body.add(helmet)
- body.scale.set(rig.width,rig.torso,1)
+ if(hero)fitOutfit(body,head,avatar,rig)
+ const legColor=wearingSkirt?0x34303c:denim
  const limbs=[-1,1].map(i=>{
-  shell([[-.451,.049,.05],[-.424,.069,.068],[-.395,.066,.074],[-.367,.071,.071],[-.347,.067,.07],[-.105,.091,.099],[.016,hero?.081:.09,hero?.082:.092]],denim)
-  p.ball(0,-.418,0,.069,.069,.069,denim,1)
+  shell([[-.451,.049,.05],[-.424,.069,.068],[-.395,.066,.074],[-.367,.071,.071],[-.347,.067,.07],[-.105,.091,.099],[.016,hero?.081:.09,hero?.082:.092]],legColor)
+  p.ball(0,-.418,0,.069,.069,.069,legColor,1)
   if(pants===2){
    p.box(i*.077,-.226,.002,.048,.152,.145,0x515d45)
    p.box(i*.094,-.17,.002,.031,.046,.162,0x727a57)
    p.ball(i*.111,-.174,0,.005,.009,.009,0xb5a37a,1)
   }
   const thigh=p.finish()
-  shell([[-.407,.053,.052],[-.385,.063,.064],[-.355,.061,.059],[-.341,.066,.064],[-.32,.059,.06],[-.139,.073,.08,-.009],[0,.065,.069]],denim)
-  p.cyl(0,-.39,0,.065,.064,.021,pants?denim:hero?0x4b5b68:denim,12)
+  shell([[-.407,.053,.052],[-.385,.063,.064],[-.355,.061,.059],[-.341,.066,.064],[-.32,.059,.06],[-.139,.073,.08,-.009],[0,.065,.069]],legColor)
+  p.cyl(0,-.39,0,.065,.064,.021,pants?legColor:hero?0x4b5b68:denim,12)
   if(pants===1||pants===4)shell([[-.376,.086,.08],[-.33,.087,.086],[-.065,.079,.086],[0,.075,.076]],denim)
   const shin=p.finish()
   if(pants===3){thigh.scale.x=.91;shin.scale.x=.88}
+  if(wearingSkirt){
+   thigh.scale.x=thigh.scale.z=.85
+   shin.scale.x=shin.scale.z=.81
+  }
   if(pants===1||pants===4)thigh.scale.x=1.07
   p.ball(0,-.016,.038,.068,.054,.139,boot,2)
   p.ball(0,-.046,.043,.07,.025,.143,hero?0xbfb4a2:0x81776d,2)
@@ -248,7 +260,10 @@ export function traveler(outfit=0x28675e,hero=true,hat=0xffcc6b,style=0,avatar:A
    for(let j=0;j<2;j++)p.box(i*.065,.003,.015+.033*j,.009,.054,.015,avatar.shirt,.42)
   }
   const shoe=p.finish()
-  if(variant)sleeve(p,avatar,i)
+  // The character faces +Z. Its left arm is on the viewer's right.
+  const style=hero?(i>0?avatar.sleeveLeft:avatar.sleeveRight):0
+  if(style)customUpper(p,avatar,style)
+  else if(variant)sleeve(p,avatar,i)
   else{
   p.ball(0,-.023,0,.078,.081,.088,outfit,2)
   p.cyl(0,-.098,0,.077,.072,.164,outfit,14)
@@ -260,10 +275,11 @@ export function traveler(outfit=0x28675e,hero=true,hat=0xffcc6b,style=0,avatar:A
   const arm=p.finish()
   p.line([0,0,0],[0,-.074,0],.042,face,12,1.1)
   p.line([0,-.074,0],[0,-.254,0],.046,face,12,.63)
-  if(variant)forearm(p,avatar)
-  if(id===1&&i===1)p.cyl(0,-.206,0,.042,.042,.023,0x5fb292,18)
-  if(id===4&&i===1)for(let j=0;j<12;j++)p.ball(.039*sin(j*PI/6),-.208,.039*cos(j*PI/6),.012,.012,.012,j%3?0x6e3721:0xeea63e,1)
-  if(hero&&i===-1&&id!==1&&id!==3){
+  if(style)customLower(p,avatar,style)
+  else if(variant)forearm(p,avatar)
+  if(!style&&id===1&&i===1)p.cyl(0,-.206,0,.042,.042,.023,0x5fb292,18)
+  if(!style&&id===4&&i===1)for(let j=0;j<12;j++)p.ball(.039*sin(j*PI/6),-.208,.039*cos(j*PI/6),.012,.012,.012,j%3?0x6e3721:0xeea63e,1)
+  if(!style&&hero&&i===-1&&id!==1&&id!==3){
    p.cyl(0,-.224,0,.035,.035,.031,black,12)
    p.box(-.034,-.224,0,.012,.036,.035,0xb9b3a1)
   }
@@ -289,6 +305,14 @@ export function traveler(outfit=0x28675e,hero=true,hat=0xffcc6b,style=0,avatar:A
   for(let j=0;j<4;j++)p.ball(.02*j-.03,.004,.026,.012,.033,.016,face,1)
   p.ball(-i*.035,-.008,-.019,.019,.022,.034,face,1)
   const fist=p.finish()
+  if(hero){
+   for(const leg of [thigh,shin]){
+    leg.scale.x*=avatar.legWidth/100
+    leg.scale.z*=avatar.legWidth/100
+   }
+   for(const segment of [arm,elbow])segment.scale.x=segment.scale.z=avatar.armWidth/100
+   palm.scale.set(100/avatar.armWidth,1,100/avatar.armWidth)
+  }
   thigh.scale.y=shin.scale.y=rig.legs
   arm.scale.y=elbow.scale.y=rig.arms
   root.add(thigh,shin,shoe,arm,elbow,fist)
@@ -337,7 +361,9 @@ export function traveler(outfit=0x28675e,hero=true,hat=0xffcc6b,style=0,avatar:A
    hand.position.y=.254;hand.scale.y=1;palm.quaternion.identity()
    const target=portrait?portraitPose.wrist[i===1?1:0]:null
    if(target){
-    goal.fromArray(target).applyQuaternion(body.quaternion).add(body.position)
+   goal.fromArray(target)
+   goal.x*=rig.width;goal.y*=rig.torso
+   goal.applyQuaternion(body.quaternion).add(body.position)
     outward.set(i*(id===3?1.42:.48),-1,id===1?.22:id===2?.04:-.48)
     reach(arm,elbow,goal,outward,rig.arm,rig.forearm)
    }else if(ride){

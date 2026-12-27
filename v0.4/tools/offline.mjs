@@ -5,7 +5,10 @@ import {resolve} from 'node:path'
 const root=process.cwd()
 const sample=process.argv.includes('--west100')
 const car=process.argv.includes('--drive')
-const outputPath=resolve(root,car?'../网上泉州·轿车试驾.html':sample?'../网上泉州·西街100米样板.html':'../网上泉州·逐街漫游.html')
+const looks=process.argv.includes('--looks')
+if([looks,car,sample].filter(Boolean).length>1)throw new Error('Choose one offline edition')
+const edition=looks?'自由造型':car?'轿车试驾':sample?'西街100米样板':'逐街漫游'
+const outputPath=resolve(root,looks&&process.env.LOOK_FILE||'../网上泉州·'+edition+'.html')
 const output=await build({
  configFile:false,
  root,
@@ -40,6 +43,10 @@ const [west,region,license,template]=await Promise.all([
  read('index.html')
 ])
 let html=template
+if(looks){
+ html=html.replace('<body data-start="ride">','<body data-start="looks">')
+  .replace(/<title>.*?<\/title>/,'<title>网上泉州 · 自由造型</title>')
+}
 if(car){
  html=html.replace('<body data-start="ride">','<body data-start="drive">')
   .replace(/<title>.*?<\/title>/,'<title>网上泉州 · 轿车试驾</title>')

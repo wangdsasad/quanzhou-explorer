@@ -61,10 +61,16 @@ function studio(canvas:HTMLCanvasElement){
   }
   const riding=view==='ride',walking=view==='walk'||view==='run',detail=view==='detail'
   const action=view==='action',count=focus<0?figures.length:1
+  const rise=({avatar:a}:typeof figures[number])=>.79*(a.legs/100-1)*(riding?0:1)+.581*(a.torso/100-1)
+  const extra=focus<0?Math.max(0,...figures.map(rise)):rise(figures[focus])
+  const breadth=({avatar:a}:typeof figures[number])=>a.cut===5?1.04+Math.max(0,a.hairSpread-92)*.008+
+   (a.hairLayers>=3?.18:0)*a.hairVolume/100:1.03
+  const wide=focus<0?Math.max(...figures.map(breadth)):breadth(figures[focus])
   // Keep the framing identical while trying a title on and taking it off.
   const reserved=plate?(h<300?59:76):0
-  const span=Math.max((detail?.96:action?2.55:2.09)*h/(h-reserved),(riding?1.94:detail?.72:walking?1.28:action?1.78:1.03)*count*h/w)
-  const column=span*w/(count*h),y=detail?(plate?1.51:1.44):riding?.86:action?1.1:.91
+  const span=Math.max((detail?.96:(action?2.55:2.09)+Math.max(0,extra))*h/(h-reserved),
+   (riding?1.94:detail?.72:walking?Math.max(1.28,wide):action?1.78:wide)*count*h/w)
+  const column=span*w/(count*h),y=detail?(plate?1.51:1.44)+extra:(riding?.86:action?1.1:.91)+extra*.5
   camera.left=-span*w/h/2;camera.right=-camera.left
   camera.top=span/2*(1+reserved/h);camera.bottom=camera.top-span
   camera.position.set(0,y+(detail?.37:riding?1.9:1.21),10);camera.lookAt(0,y,0)
@@ -125,6 +131,7 @@ export function wardrobe(apply:(avatar:Avatar,title:Title)=>void){
   $('applyCast').textContent=picker.changed?(picker.value?'佩戴并出发':'卸下并出发'):
    isCustom(drafts[id])?'保存造型并出发':'以'+cast[id].name+'的身份出发'
  }
+ let dressPage=0
  function select(i:number){
   id=i
   choices.forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)))
@@ -133,7 +140,7 @@ export function wardrobe(apply:(avatar:Avatar,title:Title)=>void){
   label()
   if(!dress.hidden)dressForm(dress,drafts[i],a=>{
    drafts[i]=a;scene!.update(i,a);label();render()
-  })
+  },dressPage,index=>{dressPage=index})
   render()
  }
  function render(dt=0){
@@ -178,12 +185,13 @@ export function wardrobe(apply:(avatar:Avatar,title:Title)=>void){
   if(v==='action')preview.play(library.find(c=>c.id===clips.value)??library[0])
   render();frame=requestAnimationFrame(animate)
  }
- function open(a:Avatar,title:Title){
+ function open(a:Avatar,title:Title,showDress=false){
+  dressPage=0
   picker.reset(title)
   drafts=cast.map((_,i)=>i===a.template?{...a}:template(i))
   dialog.showModal();scene??=studio(canvas)
   drafts.forEach((v,i)=>scene!.update(i,v))
-  id=a.template;populate(library[0]);panels(isCustom(a)?'dress':'none');change('front')
+  id=a.template;populate(library[0]);panels(showDress||isCustom(a)?'dress':'none');change('front')
   choices[id].focus({preventScroll:true})
  }
  for(const b of views)b.onclick=()=>change(b.dataset.view as View)

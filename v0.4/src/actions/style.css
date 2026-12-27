@@ -102,18 +102,34 @@
 }
 #wardrobe aside h3{margin:16px 0 8px;font-size:13px;color:#8b4d2a;font-weight:600;letter-spacing:.07em}
 .lookItems,.lookColors,.sliders{display:grid;gap:9px}
+#lookPresets{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:11px}
+#lookPresets button{padding:8px 0;display:flex;align-items:center;justify-content:center;gap:4px;background:#f4f2ea;border:1px solid #dbdfd2;border-radius:7px;white-space:nowrap;font-size:12px}
+#lookPresets button::before{content:"";width:13px;height:13px;border-radius:50%;border:1px solid #26362e24;background:linear-gradient(135deg,var(--top-color) 50%,var(--bottom-color) 50%)}
+#lookPresets button:hover{background:#e2eadf}
+#lookPresets button[aria-pressed=true]{color:white;background:#27554b;border-color:#27554b}
+.lookTabs{display:flex;background:#fcfaf4;position:sticky;top:-1px;z-index:1;border-bottom:1px solid #deded5;margin:6px 0 12px}
+.lookTabs button{flex:1;padding:9px 0;border-bottom:2px solid transparent;color:#606a61}
+.lookTabs button:hover{color:#215c4e}
+.lookTabs button[aria-pressed=true]{color:#205849;border-bottom-color:#276254;font-weight:700}
+.bodySliders{padding-top:8px;row-gap:16px}
+.resetBody{display:block;margin:19px auto 5px;background:#edf1e8;color:#28574e;padding:8px 16px;border-radius:6px}
+.resetBody:hover{background:#dce8dd}
+.lookLengths{margin-top:14px}
+.sliders.lookLengths label{grid-template-columns:40px 1fr 56px}
 .lookItems{grid-template-columns:1fr 1fr}
 .lookItems label{display:flex;align-items:center;justify-content:space-between;gap:5px;min-width:0;white-space:nowrap}
 #wardrobe select{padding:6px 5px;background:#f3f3ec;color:#244c44;font:inherit;border:1px solid #ced6ca;border-radius:6px;min-width:0;cursor:pointer}
 .lookItems select{flex:1;width:0}
 #wardrobe input{cursor:pointer;accent-color:#28695b;min-width:0;margin:0}
-.lookColors{grid-template-columns:repeat(7,1fr);gap:5px}
+.lookColors{gap:5px}
 .lookColors label{font-size:12px;text-align:center;display:flex;flex-direction:column-reverse;align-items:center;gap:5px}
 .lookColors input{width:30px;height:30px;border:1px solid #c7cdc3;background:white;border-radius:50%;padding:2px}
 .lookColors ::-webkit-color-swatch-wrapper{padding:0}
 .lookColors ::-webkit-color-swatch{border:0;border-radius:50%}
 .sliders label{display:grid;align-items:center;grid-template-columns:40px 1fr 45px;gap:6px}
 .sliders output{text-align:right;font-variant-numeric:tabular-nums}
+#lookGroup1 .lookColors input{width:50px;border-radius:7px}
+#lookGroup1 .lookColors ::-webkit-color-swatch{border-radius:4px}
 #previewBar,.editRow,#marks{display:flex;align-items:center;gap:8px}
 #previewBar{padding:10px 20px;background:#ebece3;font-size:14px;justify-content:center;flex-wrap:wrap}
 #previewTime{flex:1;max-width:435px}
@@ -168,4 +184,7 @@
  #wardrobe.single #characters{padding-bottom:7px}
  #wardrobe.single #characters b{font-size:14px}
  #wardrobe aside{max-height:29vh}
+ #wardrobe #dress{max-height:clamp(190px,calc(65dvh - 210px),420px)}
+ #dress .lookTabs{top:-12px}
+ #dress .lookPage{padding-bottom:6px}
 }

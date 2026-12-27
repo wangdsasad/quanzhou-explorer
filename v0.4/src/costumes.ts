@@ -2,6 +2,8 @@ import * as T from 'three'
 import {Pen,PI,sin,cos,V} from './geometry'
 
 import {cast,type Avatar} from './avatar'
+import {longHair} from './hair'
+import {headphones} from './accessories'
 
 export type Shell=(levels:number[][],color:number,x?:number,z?:number,n?:number)=>void
 const ecru=0xffeccc,gold=0xe9b457,red=0xb32225,moss=0x2b673f,ink=0x26232a
@@ -69,7 +71,7 @@ function head(p:Pen,shell:Shell,a:Avatar){
    p.primitive(petal,s*.092,.624,.001,.026,.106,.06,hair,0,0,-s*.12)
    p.primitive(petal,s*.089,.647,.042,.013,.083,.031,hair,0,0,s*.02)
   }
- }
+ }else if(a.cut>=4)longHair(p,a)
 }
 function headwear(p:Pen,shell:Shell,{hat:id,hair}:Avatar){
  if(!id)return
@@ -119,6 +121,44 @@ function headwear(p:Pen,shell:Shell,{hat:id,hair}:Avatar){
   }
   p.primitive(new T.CircleGeometry(1,36),0,.74,0,.257,.251,1,0xb47e3f,PI/2)
  }
+}
+
+// One low-poly skirt around the waist. Sample the same folds for fabric and
+// piping so changing the length always keeps the hem and both stripes aligned.
+export function skirt(p:Pen,a:Avatar){
+ const pleated=a.trousers===5,n=pleated?48:24,length=a.skirtLength/100
+ const waist=.068,flare=pleated?.129:.154
+ function ring(drop:number):V[]{
+  const t=drop/length,bell=Math.pow(t,pleated?1:1.45)
+  return Array.from({length:n},(_,i)=>{
+   const theta=i*2*PI/n,fold=pleated&&i%3===0?.027*t:0
+   return [(.18+flare*bell-fold)*cos(theta),waist-drop,(.142+flare*bell-fold)*sin(theta)+.027*t]
+  })
+ }
+ const fabric:number[]=[],trim:number[]=[]
+ let prev=ring(0)
+ function band(drop:number,vertices:number[]){
+  const row=ring(drop)
+  for(let i=0;i<n;i++){
+   const j=(i+1)%n
+   vertices.push(...row[i],...prev[i],...row[j],...row[j],...prev[i],...prev[j])
+  }
+  prev=row
+ }
+ band(.023,trim)
+ band(length*.48,fabric)
+ band(length-.046,fabric)
+ band(length-.038,trim)
+ band(length-.023,fabric)
+ band(length-.006,trim)
+ band(length,fabric)
+ function draw(vertices:number[],color:number){
+  const geo=new T.BufferGeometry()
+  geo.setAttribute('position',new T.Float32BufferAttribute(vertices,3))
+  geo.computeVertexNormals()
+  p.primitive(geo,0,0,0,1,1,1,color)
+ }
+ draw(fabric,a.denim);draw(trim,a.accent)
 }
 
 function clothes(p:Pen,shell:Shell,a:Avatar){
@@ -259,6 +299,7 @@ export function makeHead(p:Pen,shell:Shell,a:Avatar){
  const pivot=new T.Group()
  pivot.position.y=.581
  head(p,shell,a)
+ headphones(p,a)
  const face=p.finish()
  headwear(p,shell,a)
  const hat=p.finish()

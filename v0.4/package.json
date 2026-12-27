@@ -8,6 +8,8 @@
     "typecheck": "tsc --noEmit",
     "build:web": "npm run typecheck && vite build",
     "build:offline": "node tools/offline.mjs",
+    "build:looks": "npm run typecheck && node tools/offline.mjs --looks",
+    "test:looks": "node tools/check-looks.mjs",
     "build:drive": "npm run typecheck && node tools/offline.mjs --drive",
     "test:drive": "node tools/check-drive-motion.mjs && node tools/check-car-contact.mjs && node tools/check-drive.mjs",
     "test:traffic": "node tools/check-traffic-flow.mjs && node tools/bench-traffic.mjs && node tools/check-traffic.mjs && node tools/check-traffic.mjs --drive && node tools/check-traffic.mjs --west",

@@ -41,7 +41,7 @@ export function nameplate(el:HTMLElement){
   // Anchor to the root, not the animated head. Ignore breathing, footfalls and
   // shoulder sway, but keep jumps, steps, changes of posture and body size.
   const hip=.868+.79*(a.legs/100-1)
-  const crown=(a.hat===1 ? .93 : .89)*a.torso/100
+  const crown=(a.hat===1 ? .93 : .89)+.581*(a.torso/100-1)
   anchor.copy(root)
   anchor.y+=hip+(.84-hip)*seat+crown+lift
   if(action)anchor.y+=action.pose.hip[1]*action.weight*a.legs/100

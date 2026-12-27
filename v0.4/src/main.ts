@@ -24,7 +24,7 @@ import {monastery,clockTower} from './landmarks'
 import {protagonist,scooter,traveler,streetLife,letterBox} from './actors'
 import {wardrobe} from './wardrobe'
 import {loadTitle,saveTitle,nameplate} from './titles'
-import {cast,isCustom,saveLocal,loadAvatar} from './avatar'
+import {cast,isCustom,saveLocal,loadAvatar,showcase} from './avatar'
 import {actionControls} from './actions/controls'
 import {createDuel} from './duel'
 import {createNearby,type LiveRound} from './duel/nearby'
@@ -133,7 +133,9 @@ async function start(){
   else if(i===5)toTown(3)
   else {const place=expansionPlaces[i-6];if(place)flyPlace(place)}
  },expansionPlaces,expansionBase?.boundaries?.filter(boundary=>['丰泽区','鲤城区','晋江市'].includes(boundary.name)),expansionBase?.shorelines,corridors)
- let avatar=loadAvatar(),look=avatar.template,player=protagonist(look,avatar)
+ const previewLooks=location.hash==='#looks'||(!location.hash&&document.body.dataset.start==='looks')
+ let avatar=loadAvatar(previewLooks?showcase():undefined)
+ let look=avatar.template,player=protagonist(look,avatar)
  let equipped=loadTitle()
  const titleElement=$('playerTitle'),plate=nameplate(titleElement)
  plate.set(equipped,avatar)
@@ -281,6 +283,7 @@ async function start(){
   follow.wheel(365)
   tracking=false
  }else spawn(previewCast?1:0)
+ if(previewLooks)follow.wheel(-390)
  let rideHintTime=-8,blockedTime=0
  function setRidingUI(){
   $('hud').classList.toggle('cycling',trip.active)
@@ -1977,7 +1980,7 @@ async function start(){
   isWalkable:(x:number,z:number)=>passable(x,z,.31),
   probePoint:(x:number,z:number)=>({floor:region.floor(x,z),blocked:walls.obstructed(x,z,0,.65)}),streetLanding:(id:string)=>structuredClone(safeStreetLanding(id)),streetRuntimeLanding:declaredStreetLanding,flyStreet,walkStreet,getStreet:(id:string)=>structuredClone(streetById(id)),evidenceForStreet:evidenceByIdForStreet,get streetEvidence(){return streetEvidence},get streetRenderStats(){return countyStreetStats},getStreetRenderStatus:(id:string)=>streetRenderById.get(id)
  },Object.getOwnPropertyDescriptors(alignmentQA))})
- if(!previewCast){
+ if(!previewCast&&!previewLooks){
   if(location.hash==='#drive'||document.body.dataset.start==='drive'&&!location.hash)driveTo(0)
   else if(location.hash==='#bus'){
    const clockStop=transit.points.find(p=>p.name==='钟楼')
@@ -1987,6 +1990,7 @@ async function start(){
  }
  frame(last)
  if(previewCast)choosePlayer()
+ if(previewLooks)closet.open(avatar,equipped,true)
  $('loading').remove()
 }
 start().catch(e=>{console.error(e);$('loading').querySelector('p')!.textContent='场景载入失败，请确认浏览器已启用 WebGL 2 并刷新。'})
