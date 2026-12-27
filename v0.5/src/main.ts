@@ -24,6 +24,10 @@ import {FollowCamera} from './follow'
 import {Locomotion,gaitSpeeds,lowObstacle} from './locomotion'
 import {makeFootsteps} from './footsteps'
 import {createProps} from './props'
+import {ledger} from './activities/ledger'
+import {createVehicles} from './market/vehicles'
+import {createMarket} from './market'
+import {products,productById,type Product} from './market/catalog'
 import {createDessertShop} from './dessert'
 import {viewPass} from './grade'
 import * as T from 'three'
@@ -73,7 +77,7 @@ function notify(msg:string){
 function shortcuts(items:string[][]){return items.map(([k,v])=>'<span><kbd>'+k+'</kbd>'+v+'</span>').join('')}
 const info=[['W A S D','移动'],['Shift','奔跑'],['空格','跳跃'],['E','骑车 / 下车'],['拖动','环顾'],['滚轮','拉近 / 拉远'],['W / S','加速 / 刹车倒车'],['A / D','转向'],['F','沿西街巡航'],['空格','手刹'],['M','地图 / 快速前往'],['N','切换时段'],['P','拍照 / 退出拍照'],['R','复位到钟楼'],['H','打开操作指南'],['V','上帝飞行 / 返回原位'],['Enter','飞行时安全落地'],['空格','飞行时慢速精检'],['U','隐藏 / 恢复界面'],['B','切换晴雨'],['Esc','关闭面板'],['Q / E','拍照时升降'],['Enter','拍照时保存'],['双击','镜头回正'],['C','选择角色']]
 $('keys').innerHTML=shortcuts([...info,['O','公交线路和站点'],['Enter','站旁乘车 / 继续换乘'],['X','乘车时选择中途站'],['空格','跳过车程 / 下一站'],['B','码头登船 / 靠岸下船'],['空格','切换渡运倍速'],['R','航行中返航'],['Y','四果汤店接单'],['G','航拍 / 落地'],['1 / 2 / 3','航拍近、中、远景'],['Z / Q','按住缓步 / 慢跑'],['T','切换跟随距离'],['K','游戏音效开关'],
- ['1','步行 · 四果汤发射器'],['2','步行 · 手持仙女棒'],['3','步行 · 升空烟花'],['4','步行 · 烟花工坊（34 款）'],['[ / ]','调整摆放距离'],['I','旋转地面烟花'],['J','使用 / 按住蓄力后松开'],['L','切换发射模式或烟花花型'],['X','收起道具'],['P → J','装备烟花后取景燃放'],['C','持道具拍照时显隐人物']])
+ ['5','刺桐商行 · 买东西 / 赚金币'],['6','我的背包 · 装备 / 提车'],['1','步行 · 四果汤发射器'],['2','步行 · 手持仙女棒'],['3','步行 · 升空烟花'],['4','步行 · 烟花工坊（34 款）'],['[ / ]','调整摆放距离'],['I','旋转地面烟花'],['J','使用 / 按住蓄力后松开'],['L','切换发射模式或烟花花型'],['X','收起道具'],['P → J','装备烟花后取景燃放'],['C','持道具拍照时显隐人物']])
 function hints(ride:boolean){
  const tips=$('tips')
  tips.innerHTML=shortcuts(ride?[['W S','加减速'],['A D','转向'],['空格','手刹']]:[info[0],info[1],info[2]])
@@ -251,6 +255,22 @@ async function start(){
  const props=createProps(scene,cam,world,{
   walls:{obstructed:(x,z,y,r)=>walls.obstructed(x,z,y-terrainY(x,z),r)},floor:groundAt,structure:(x,z,y)=>region.cameraWall(x,z,y-terrainY(x,z)),
   bike,people:pedestrians.people,splash:pedestrians.splash},steps,notify,pauseInput)
+ const book=ledger('street')
+ const vehicles=createVehicles({scene,cam,bike,walls,groundAt,data,region,notify,onExit:exitCar,getHour:()=>hour,
+  owns:id=>book.count(id)>0,character:()=>({look,head:player.root.getObjectByName('head')!})})
+ function restoreEquipment(){
+  vehicles.equip(book.bike)
+  props.setSkin(book.skin)
+ }
+ restoreEquipment();book.watch(restoreEquipment)
+ let showToken='',pendingUse:(()=>void)|undefined
+ let parcel:{from:number,to:number,passed:boolean,ready:boolean}|undefined
+ function resetProps(){
+  pendingUse=undefined
+  props.reset()
+  if(showToken){book.cancelShow(showToken);showToken=''}
+ }
+ window.addEventListener('pagehide',()=>{if(showToken)resetProps()})
  const wharf=expansionPlaces.find(p=>p.id==='fz-donghai-wharf')
  const motion=new Locomotion((x,z)=>surfaceAt(x,z,localLevel()),(x,y,z,strength,side)=>{
   const deck=wharf!==undefined&&abs(y-terrainY(x,z)-.06)<.001&&hypot(x-wharf.x,z-wharf.z)<36
@@ -274,8 +294,9 @@ async function start(){
   return [-.56,0,.56].every(d=>!walls.obstructed(x+d*sin(a),z+d*cos(a),0,.34)&&region.floor(x+d*sin(a),z+d*cos(a))!==null)
  }
  function spawn(i=0,landmark=-1,landing?:{x:number,z:number,a:number},parkLeft=false){
+  vehicles.leave();parcel=undefined
   ridge.stop()
-  props.reset();life.clear()
+  resetProps();life.clear()
   const [,u,v,b]=places[i]
   const {x,z,a}=landing??(landmark<0?{x:u,z:v,a:b}:region.spawn(landmark))
   floor=groundAt(x,z)??terrainY(x,z)
@@ -327,6 +348,7 @@ async function start(){
   trip.clear();setRidingUI()
  }
  function beginRide(initial=false){
+  parcel=undefined
   ridge.stop()
   if(panel.open)panel.close()
   if(waypoint)clearNavigation()
@@ -354,8 +376,9 @@ async function start(){
  }
  $('rideOverview').onclick=()=>open('route')
  function cleanup(){
+  parcel=undefined
   ridge.stop()
-  props.reset();life.clear()
+  resetProps();life.clear()
   if(explorer.isOpen())closeExplorer()
   if(god.active)exitFlight(false)
   aerialPoint=undefined
@@ -626,6 +649,11 @@ async function start(){
  function toggleRide(){
   ridge.stop()
   if(motion.jumping||god.active||air.active||photo)return
+  if(vehicles.active){exitCar();return}
+  if(!ride&&!transfer&&!trip.active&&!parcel&&vehicles.near(pos.x,pos.z)){
+   if(vehicles.enter()){pauseInput();props.enable(false);bike.visible=player.root.visible=false}
+   return
+  }
   if(transfer){ride=!ride;cruise=0;hints(ride);return}
   if(ride&&abs(speed)>.5){
    brakeToPark=!brakeToPark;cruise=0
@@ -684,6 +712,7 @@ async function start(){
  const atGate=()=>hypot(pos.x+562,pos.z+96.5)<12&&abs(pos.x+562)<7
  const canCruise=()=>pos.x<=24&&pos.x>=-719&&(abs(pos.z-routeZ(pos.x))<=5.2||atGate())
  function auto(){
+  if(parcel?.ready){deliver();return}
   if(cruise){cruise=0;notify('已退出巡航');return}
   if(trip.active){
    if(trip.arrived){notify('已抵达闽台缘博物馆');return}
@@ -697,6 +726,11 @@ async function start(){
   if(waypoint){notify('自选路线请手动骑行，按 M 查看路线');return}
   if(!canCruise()){notify('回到西街主路上即可巡航');return}
   turnOff=Infinity
+  if(parcel){
+   if(!ride)toggleRide()
+   if(ride){keys.clear();cruise=Math.sign(parcel.to-pos.x);lastDrag=-100;notify('西街跑腿 · 转向或刹车可接管')}
+   return
+  }
   if(manual===2||manual>=4){
    navigate()
    const off=route.path.findIndex(([x,z])=>abs(z-routeZ(x))>4.6)
@@ -1034,7 +1068,7 @@ async function start(){
   const from=reverse?route.island:route.main,to=reverse?route.main:route.island
   if(!passable(...from,.65)||!passable(...to,.65)){notify('码头净空不足，暂时无法登船');return}
   pauseInput()
-  props.reset();props.enable(false);life.clear()
+  parcel=undefined;resetProps();props.enable(false);life.clear()
   transfer=undefined;brakeToPark=false;speed=jump=lean=cruise=0
   manual=-1;tracking=false;bike.visible=recipient.root.visible=false
   selectedStreetId=undefined;selectedPlace=undefined
@@ -1123,6 +1157,7 @@ async function start(){
   hudTime=-1
  }
  function clearNavigation(){
+  parcel=undefined
   if(trip.active)endRide()
   tracking=false
   waypoint=undefined;navRoute=undefined
@@ -1237,7 +1272,7 @@ async function start(){
   const here=position()
   closeExplorer()
   if(!god.active){
-   props.reset();life.clear()
+   parcel=undefined;resetProps();life.clear()
    if(photo)togglePhoto()
    resumeOrbit=air.active?suspendOrbit():undefined
    parkedBike=bike.visible||ride;cruise=speed=0
@@ -1307,7 +1342,7 @@ async function start(){
  }
  const transit=createTransit({
   platforms:stations.platforms,renderer,sound:steps,notify,
-  position:()=>({...pos,floor:localLevel(),walk:!ride&&!transfer&&!motion.jumping&&!photo&&!air.active&&!god.active&&!sailing,hour,rain:wet}),
+  position:()=>({...pos,floor:localLevel(),walk:!vehicles.active&&!ride&&!transfer&&!motion.jumping&&!photo&&!air.active&&!god.active&&!sailing,hour,rain:wet}),
   pause:()=>{pauseInput();props.enable(false);cruise=speed=0},
   leave:()=>{pauseInput();hudTime=-1},
   landing:door=>landingNear(door,2),
@@ -1551,7 +1586,9 @@ async function start(){
   if(e.target===panel&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))panel.close()
  }
  $('help').onclick=()=>open('help')
- for(const id of ['locate','map','mission'])$(id).onclick=openExplorer
+ for(const id of ['locate','map'])$(id).onclick=openExplorer
+ $('mission').onclick=()=>{if(parcel)auto();else openExplorer()}
+ $('cancelParcel').onclick=()=>{parcel=undefined;hudTime=-1;cruise=speed=0;notify('本单已取消，随时可以重新接单')}
  $('prompt').onclick=e=>{
   const btn=(e.target as Element).closest('button')
   if(btn?.dataset.action==='ride')toggleRide()
@@ -1625,11 +1662,18 @@ async function start(){
  world.addEventListener('lostpointercapture',()=>{drag=false;busPointer=propPointer=undefined})
  world.addEventListener('pointermove',e=>{
   if(drag&&sailing){ferryOrbit-=e.movementX*.004;ferryLift=clamp(ferryLift+e.movementY*.018,-2.5,10);return}
-  if(drag){yaw-=e.movementX*.0041;if(photo)pitch=clamp(pitch-e.movementY*.0034,-1.55,1.55);else follow.tilt(-e.movementY*.0034);lastDrag=time}
+  if(drag){
+   yaw-=e.movementX*.0041
+   if(vehicles.active)vehicles.tilt(-e.movementY*.0034)
+   else if(photo)pitch=clamp(pitch-e.movementY*.0034,-1.55,1.55)
+   else follow.tilt(-e.movementY*.0034)
+   lastDrag=time
+  }
  })
- world.ondblclick=()=>{if(sailing){ferryOrbit=ferryLift=0;ferryZoom=1;return}if(god.active||explorer.isOpen())return;if(air.active)air.preset(0);else if(!photo){follow.reset();yaw=heading;lastDrag=-100}}
+ world.ondblclick=()=>{if(vehicles.active){vehicles.recenter();yaw=heading;lastDrag=-100;return}if(sailing){ferryOrbit=ferryLift=0;ferryZoom=1;return}if(god.active||explorer.isOpen())return;if(air.active)air.preset(0);else if(!photo){follow.reset();yaw=heading;lastDrag=-100}}
  world.oncontextmenu=e=>e.preventDefault()
  world.onwheel=e=>{
+  if(vehicles.active){vehicles.zoom(e.deltaY);return}
   if(air.active||god.active||explorer.isOpen())return
   if(sailing){ferryZoom=clamp(ferryZoom+e.deltaY*.0008,.68,2.1);return}
   if(photo){cam.fov=clamp(cam.fov+e.deltaY*.036,24,94);cam.updateProjectionMatrix()}
@@ -1666,10 +1710,90 @@ async function start(){
   shop.open(cast[look].name,$('time').querySelector('strong')!.textContent||'',hour)
  }
  $('openDessert').onclick=visitShop
+ function exitCar(){
+  const p=vehicles.exit()
+  if(!p)return
+  spawn(0,-1,p);restoreEquipment();bike.visible=false;player.root.visible=true
+  notify('已停好'+vehicles.name+' · 车旁按 E 上车')
+ }
+ function marketLanding(){
+  cleanup();clearNavigation();air.close()
+  selectedPlace=undefined;selectedStreetId=undefined;plans?.highlightStreet()
+  player.root.visible=true
+ }
+ function onFootUse(fn:()=>void){
+  if(ride)toggleRide()
+  if(ride||motion.jumping){notify('请先找个开阔的地方站稳，物品仍在背包里');return}
+  if(transfer){pendingUse=fn;return}
+  props.enable(true);fn()
+ }
+ function useProduct(p:Product,venue:boolean){
+  if(p.kind==='bike'){notify('已换上'+p.name+(ride?'':' · 按 E 骑行'));return}
+  if(p.kind==='car'){
+   const bay=vehicles.summon(p.id)
+   if(!bay)return
+   marketLanding();spawn(0,-1,bay)
+   if(vehicles.enter()){
+    bike.visible=player.root.visible=false;props.enable(false)
+    notify(p.name+' · W / S 前进倒车 · A / D 转向 · E 下车'+(p.id==='nanfeng'?' · B 开合篷':''))
+   }else notify('车辆已入库，暂时无法上车，请从背包重新提车')
+   return
+  }
+  if(p.kind==='skin'){
+   onFootUse(()=>{if(props.id!==1)props.key('Digit1',false);notify(p.name+' · 按住 J 瞄准，松开发射')})
+   return
+  }
+  if(props.showActive){notify('请等当前演出结束再摆放，演出券已保留');return}
+  if(venue){marketLanding();spawn(0,0,undefined,true);hour=20}
+  onFootUse(()=>{
+   const prepared=props.prepareShow(p.id,()=>{
+    showToken=book.startShow(p.id)
+    if(!showToken)notify(book.error)
+    return !!showToken
+   },()=>{
+    book.finishShow(showToken);showToken=''
+    notify(p.name+' · 演出结束，可保存合影')
+   })
+   notify(prepared?'绿圈时按 J 点燃 · X 收起不耗券':'请先站稳，演出券已保留')
+  })
+ }
+ function startRun(){
+  const from=pos.x< -348?-558:-138,to=from===-138?-558:-138
+  marketLanding()
+  const z=routeZ(from),d=Math.sign(to-from)*4
+  spawn(0,-1,{x:from,z,a:atan2(d,routeZ(from+d)-z)})
+  parcel={from,to,passed:false,ready:false};hudTime=-1
+  ride=true;bike.visible=true;motion.seat=motion.park=1;hints(true)
+  auto()
+ }
+ function incomeFeedback(label:string,amount:number){
+  const goal=productById(book.goal)
+  const progress=goal?(book.wallet>=goal.price?'可购买'+goal.name:goal.name+'还差 '+(goal.price-book.wallet)):'按 5 查看商场'
+  notify(`${label} +${amount} 金币 · 余额 ${book.wallet} · ${progress}`)
+ }
+ async function deliver(){
+  if(!parcel?.ready)return
+  parcel=undefined;cruise=speed=0;hudTime=-1
+  await book.exclusive(()=>book.credit(160,'西街跑腿'))
+  incomeFeedback('送货成功',160)
+ }
+ const market=createMarket(book,{
+  pause(){pauseInput();cruise=speed=0;$('notice').style.opacity='0'},
+  use:useProduct,dessert:visitShop,run:startRun,
+  workshop:()=>onFootUse(()=>props.key('Digit4',false))
+ })
+ function visitMarket(tab:'store'|'bag'|'history'|'garage'){
+  if(sailing||photo||vehicles.active||god.active||air.active||explorer.isOpen()||panel.open||closet.active||shop.active||hill.active)return
+  if(transfer||motion.jumping){notify('站稳后再打开商行');return}
+  market.open(tab)
+ }
+ $('openMarket').onclick=()=>visitMarket('store')
+ $('openBag').onclick=()=>visitMarket('bag')
+ $('qz-balance').onclick=()=>visitMarket('history')
  addEventListener('keydown',e=>{
   if(e.ctrlKey||e.metaKey||e.altKey)return
   const k=e.code
-  if(e.defaultPrevented||explorer.isOpen()||closet.active||shop.active)return
+  if(e.defaultPrevented||explorer.isOpen()||closet.active||shop.active||market.active)return
   if(e.target instanceof Element&&e.target.closest('dialog:not(#panel)'))return
   if(panel.open){
    if(e.target instanceof HTMLInputElement||e.target instanceof HTMLSelectElement)return
@@ -1692,6 +1816,16 @@ async function start(){
    }
    return
   }
+  if(vehicles.active){
+   if(['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(k))e.preventDefault()
+   keys.add(k)
+   if(!e.repeat&&k==='KeyE')exitCar()
+   if(!e.repeat&&k==='KeyB')vehicles.toggleRoof()
+   if(!e.repeat&&k==='KeyT')notify('驾驶镜头 · '+vehicles.cycle())
+   if(!e.repeat&&k==='KeyN')changeTime()
+   if(!e.repeat&&k==='KeyR'){toTown();notify('已回到钟楼 · 可从背包重新提车')}
+   return
+  }
   if(k==='KeyB'&&!e.repeat&&!photo&&!air.active&&!god.active&&dockHere()){boardOrLeave();return}
   if(k==='Enter'&&e.target instanceof HTMLButtonElement&&e.target.closest('#tools')&&!transit.nearby())return
   if(e.repeat&&!keys.has(k))return
@@ -1699,6 +1833,7 @@ async function start(){
   keys.add(k)
   if(e.repeat)return
   if(!god.active&&!air.active&&!photo){
+   if(k==='Digit5'||k==='Digit6'){visitMarket(k==='Digit5'?'store':'bag');return}
    if(k==='KeyL'&&![1,3,4].includes(props.id)){hill.open();return}
    if(['KeyW','KeyS','KeyA','KeyD','Space','ArrowUp','ArrowDown','ArrowRight','ArrowLeft','Escape'].includes(k))ridge.stop()
    if(k==='KeyO'){transit.open();return}
@@ -1797,6 +1932,12 @@ async function start(){
    free.y=clamp(free.y,ground+.32,ground+82)
    return
   }
+  if(vehicles.active){
+   vehicles.step(dt,keys)
+   const car=vehicles.state
+   pos.x=car.x;pos.z=car.z;floor=car.y;speed=car.speed;heading=car.a
+   return
+  }
   if(transfer){changeSeat(dt,!!(f||s||cruise));return}
   const oldX=pos.x,oldZ=pos.z
   if(trip.active&&!trip.arrived)trip.locate(pos.x,pos.z)
@@ -1810,7 +1951,7 @@ async function start(){
     const v=trip.drive(pos.x,pos.z,heading,speed,dt,cruise===2)
     heading=v.heading;speed=v.speed
    }else if(cruise){
-    const gate=(manual===3||manual<0&&stage===1)&&abs(pos.x+562)<6.5
+    const gate=!parcel&&(manual===3||manual<0&&stage===1)&&abs(pos.x+562)<6.5
     if(abs(pos.x-turnOff)<1.2){
      cruise=speed=0;notify('已到路口，请沿路标前往'+label())
     }else if(cruise===1&&pos.x>=16||cruise===-1&&pos.x<=-714){
@@ -1820,7 +1961,7 @@ async function start(){
      const targetZ=gate?-96.5:routeZ(targetX)
      const desired=atan2(targetX-pos.x,targetZ-pos.z)
      heading=mixAngle(heading,desired,min(1,dt*12))
-     const limit=gate?3.6:abs(pos.x-turnOff)<13?4:hypot(pos.x,pos.z)<18?6.8:stage===1&&abs(pos.x+562)<18?5:stage===0&&abs(pos.x+138)<13?6:11.5
+     const limit=parcel?7.6:gate?3.6:abs(pos.x-turnOff)<13?4:hypot(pos.x,pos.z)<18?6.8:stage===1&&abs(pos.x+562)<18?5:stage===0&&abs(pos.x+138)<13?6:11.5
      speed=clamp(limit,speed-dt*9,speed+dt*6)
     }
    }else{
@@ -1888,7 +2029,7 @@ async function start(){
    // an edge if the full movement would cross a pool, wall or landing parapet.
    const valid=(x:number,z:number)=>{
     const h=surfaceAt(x,z,floor-terrainY(oldX,oldZ))
-    if(h===null||abs(h-floor)>.54)return false
+    if(h===null||abs(h-floor)>.54||vehicles.blocks(x,z,ride?.55:.31))return false
     if(ride&&!clearBike(x,z,heading))return false
     floor=h;return true
    }
@@ -1911,6 +2052,16 @@ async function start(){
    if(cruise===2){cruise=0;notify('前方受阻，请接管方向后再开启巡航')}
    speed=0;cruise=0
   }
+  if(parcel){
+   const {from,to}=parcel
+   if(abs(pos.x-(from+to)/2)<4&&canCruise())parcel.passed=true
+   const here=hypot(pos.x-to,pos.z-routeZ(to))<3
+   if(here&&parcel.passed&&!parcel.ready){
+    cruise=speed=0;hudTime=-1;notify('到达收货点 · 按 F 交货，领取 160 金币')
+   }
+   parcel.ready=here&&parcel.passed
+   return
+  }
   if(trip.active){
    if(!trip.arrived&&hypot(pos.x-trip.end[0],pos.z-trip.end[1])<1.23){
     trip.arrived=true;trip.at=trip.way.size;speed=cruise=0;hudTime=-1
@@ -1930,6 +2081,9 @@ async function start(){
    stage++;hudTime=-1
    notify(stage===1?'收到家书，沿西街继续向西':'家书已送达 · 获得「西街信使」纪念章')
    if(stage===2){
+    void book.exclusive(()=>book.creditOnce('west-letter',200,'西街家书')).then(ok=>{
+     if(ok)incomeFeedback('西街信使纪念章',200)
+    })
     if(cruise){heading=PI;lastDrag=-100}
     cruise=speed=0
    }
@@ -1946,6 +2100,9 @@ async function start(){
   if(photo){
    dir.set(sin(yaw)*cos(pitch),sin(pitch),cos(yaw)*cos(pitch))
    cam.position.copy(free);cam.lookAt(dir.add(free));cam.updateMatrixWorld()
+  }else if(vehicles.active){
+   player.root.visible=bike.visible=false
+   yaw=vehicles.camera(dt,yaw,drag||time-lastDrag<.75)
   }else{
    player.root.visible=follow.follow(pos.x,pos.z,yaw,jump,ride,dt,motion,floor,(drag&&!busPointer)||time-lastDrag<.68)
    props.camera(dt,follow.back,follow.pitch)
@@ -1955,7 +2112,7 @@ async function start(){
  let prompt=''
  function ui(){
   const {x,z}=pos
-  const clean=photo||air.active||god.active||document.body.classList.contains('clean')
+  const clean=photo||vehicles.active||air.active||god.active||document.body.classList.contains('clean')
   if(!clean&&!sailing)hill.tick(time,x,z,heading)
   transit.update(clean||!!sailing)
   paintRoute(x,z,!clean)
@@ -1988,7 +2145,7 @@ async function start(){
    explorer.radar(radar)
    $('location').querySelector('small')!.textContent=areaLabel(x,z,town)
    set('mapCaption',trip.active?trip.street:waypoint?'地点导航':town?'西街见':'网上泉州')
-   $('fromClock').hidden=!!waypoint||trip.active||z< -2420||trip.way.nearest(x,z).d>35
+   $('fromClock').hidden=!!parcel||!!waypoint||trip.active||z< -2420||trip.way.nearest(x,z).d>35
    if(trip.active){
     set('rideActionName',trip.arrived?'完成骑行':cruise===2?'暂停巡航':'自动巡航')
     $('rideAction').classList.toggle('on',cruise===2)
@@ -2017,8 +2174,16 @@ async function start(){
     $('mission').querySelector('use')!.setAttribute('href','#i-route')
     $('mission').title=navRoute?.reason||'查看路线 · '+waypoint.name
    }else $('mission').title='查看路线 (M)'
-   const next='<button data-action="ride"><kbd>E</kbd>'+(ride?'下车':'骑车')+'</button>'+
-    (!waypoint&&(cruise||canCruise())?'<button data-action="auto"><kbd>F</kbd>'+(cruise?'停止巡航':'西街巡航')+'</button>':'')
+   $('cancelParcel').hidden=!parcel
+   if(parcel){
+    const name=parcel.to===-138?'西街茶铺':'开元寺街口'
+    set('job','西街跑腿 · 160 金币')
+    set('task',parcel.ready?'按 F 交货':name+' · '+(cruise?'暂停':'巡航')+' F')
+    set('distance',parcel.ready?'✓':Math.round(hypot(x-parcel.to,z-routeZ(parcel.to)))+' m')
+    $('mission').title=parcel.ready?'交货 (F)':'巡航 / 暂停 (F)'
+   }
+   const next='<button data-action="ride"><kbd>E</kbd>'+(ride?'下车':!parcel&&!trip.active&&vehicles.near(x,z)?'驾驶'+vehicles.name:'骑车')+'</button>'+
+    (!waypoint&&(cruise||canCruise())?'<button data-action="auto"><kbd>F</kbd>'+(parcel?.ready?'交货':cruise?'停止巡航':'西街巡航')+'</button>':'')
    if(next!==prompt){prompt=next;$('prompt').innerHTML=prompt}
   }
   const {path}=navRoute??route
@@ -2065,6 +2230,7 @@ async function start(){
  let lastSun=-1,lastSize='',wasAir=false
  function frame(now:number){
   requestAnimationFrame(frame)
+  if(market.active){last=now;market.frame(now);return}
   if(props.menuFrame(max(0,(now-last)/1000))){last=now;return}
   if(hill.active){last=now;return}
   if(shop.active){last=now;shop.frame(now);return}
@@ -2081,14 +2247,18 @@ async function start(){
    else for(let remain=dt;remain>1e-8;remain-=1/120)update(min(remain,1/120))
    player.root.position.set(pos.x,floor,pos.z);player.root.rotation.set(ride?-Math.atan(grade(pos.x,pos.z,heading)):0,heading,ride?lean:0,'YXZ')
    player.letter.visible=stage===1;player.badge.visible=stage===2
-   props.enable(!sailing&&!ride&&!transfer)
+   props.enable(!vehicles.active&&!sailing&&!ride&&!transfer)
+   if(pendingUse&&!transfer){
+    const use=pendingUse;pendingUse=undefined
+    if(!ride&&!vehicles.active&&!sailing)use()
+   }
    player.perform(motion,props.pose(dt,time,heading,photo?oldYaw:yaw,follow.pitch,player.root))
    bike.userData.mounted(motion.seat>.54)
    if(ride&&!transfer){bike.position.set(pos.x,floor+.009,pos.z);bike.rotation.set(-Math.atan(grade(pos.x,pos.z,heading)),heading,lean,'YXZ')}
   }
   fleet.update(dt,sailing?{id:sailing.route.id,x:sailing.vessel[0],z:sailing.vessel[1],yaw:sailing.yaw,speed:sailing.speed}:null)
   camera(dt)
-  steps.tick(dt,!flying&&!photo&&!sailing)
+  steps.tick(dt,!vehicles.active&&!flying&&!photo&&!sailing)
   const wide=flying||trip.active||!inTown(),eye=cam.position
   const size=world.width+'/'+world.height+'/'+cam.fov
   if(air.active&&wasAir&&!wet&&weather.uniforms.amount.value<.001&&hour===lastSun&&size===lastSize&&lastView.equals(cam.matrixWorld))return
@@ -2137,6 +2307,9 @@ async function start(){
  }
   Object.assign(window,{quanzhou:Object.defineProperties({
   get props(){return props.state},
+  get car(){return vehicles.state},
+  get market(){return {active:market.active,tab:market.tab,wallet:book.wallet,bike:book.bike,skin:book.skin,goal:book.goal,
+   items:Object.fromEntries(products.map(p=>[p.id,book.count(p.id)])),history:book.history,run:parcel?{...parcel}:null}},
   get traffic(){return pedestrians.traffic.snapshot()},
   get crowd(){return pedestrians.snapshot()},
   get bus(){return transit.state},
@@ -2216,6 +2389,7 @@ async function start(){
  const streetStart=location.hash.startsWith('#street=')||location.hash.startsWith('#footage=')
  if(!previewCast&&!streetStart){
   if(location.hash==='#fireworks'){hour=20;tracking=false}
+  else if(['#market','#bag','#garage'].includes(location.hash))tracking=true
   else if(relief&&location.hash==='#qingyuan')walkRidge(ridge.stops[3],1)
   else if(relief&&location.hash==='#downhill')walkRidge(ridge.end,-1)
   else if(relief&&location.hash==='#xihu')lakeLook()
@@ -2232,5 +2406,7 @@ async function start(){
  else{addEventListener('hashchange',openStreetHash);if(streetStart)openStreetHash()}
  if(location.hash==='#fireworks')props.key('Digit4',false)
  $('loading').remove()
+ if(location.hash==='#garage')visitMarket('garage')
+ else if(location.hash==='#market'||location.hash==='#bag')visitMarket(location.hash==='#market'?'store':'bag')
 }
 start().catch(e=>{console.error(e);$('loading').querySelector('p')!.textContent='场景载入失败，请确认浏览器已启用 WebGL 2 并刷新。'})

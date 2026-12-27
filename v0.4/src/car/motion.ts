@@ -15,17 +15,21 @@ export const idle=():Controls=>({w:false,s:false,turn:0,slow:false,fast:false,st
 
 // Signed motion at the rear axle. Model origin is midway between bumpers.
 // Midpoint integration keeps forward and reverse manoeuvres reciprocal.
-export function advance(p:Pose,d:number,k:number,out:Pose){
+export function advance(p:Pose,d:number,k:number,out:Pose,offset=rearOffset){
  const a=p.a+k*d,mid=(a+p.a)*.5
  // The parking probes cover much longer arcs than a tick.
  const chord=abs(k*d)<.01?d:2*sin(k*d*.5)/k
- out.x=p.x+sin(mid)*chord+rearOffset*(sin(a)-sin(p.a))
- out.z=p.z+cos(mid)*chord+rearOffset*(cos(a)-cos(p.a))
+ out.x=p.x+sin(mid)*chord+offset*(sin(a)-sin(p.a))
+ out.z=p.z+cos(mid)*chord+offset*(cos(a)-cos(p.a))
  out.a=a
  return out
 }
 
+type Setup={front:number,rear:number,lock:number,acceleration:number}
 export class SedanMotion {
+ // Legacy test drives use the original dimensions and power curve.
+ private readonly setup?:Setup
+ constructor(setup?:Setup){this.setup=setup}
  x=0;z=0;a=0
  speed=0;steer=0;throttle=0;accel=0;lateral=0
  reverse=false;brake=false;slow=false;parking=false
@@ -72,7 +76,8 @@ export class SedanMotion {
   if(braking)next=max(0,q-dt*this.pressure*(quick?13:c.stop?9+.14*extra:6.6+.09*extra))
   else if(powered){
    const power=this.gentle?1.8:this.reverse?8:kmh<30?5.7:kmh<60?4.7:kmh<85?3.9:3.3
-   next=min(limit,q+dt*power*this.throttle)
+   const response=this.gentle||this.reverse?1:this.setup?.acceleration??1
+   next=min(limit,q+dt*power*response*this.throttle)
   }else if(!dir||q>limit){
    const drag=this.gentle?(q>1?5:2):this.reverse?7.5:kmh>cruiseKmh+.001?3.3:roll
    next=max(dir?limit:0,q-drag*dt)
@@ -87,9 +92,11 @@ export class SedanMotion {
   this.input=to(was,c.turn,dt*(c.turn?precise?7.5:turnIn:precise?15:centre))
   if(abs(this.input-c.turn)<1e-6)this.input=c.turn
   const yawRate=1.48/(1+.007*kmh)
-  const delta=min(precise?33*Math.PI/180:lock,atan(yawRate*wheelbase/max(.01,q)))
+  const span=this.setup?this.setup.front-this.setup.rear:wheelbase
+  const fullLock=this.setup?this.setup.lock*Math.PI/180:lock
+  const delta=min(precise?33*Math.PI/180:fullLock,atan(yawRate*span/max(.01,q)))
   this.steer=delta*rack(this.input)
-  const curve=tan(delta*rack((this.input+was)*.5))/wheelbase
+  const curve=tan(delta*rack((this.input+was)*.5))/span
   this.lateral=v*v*curve
   this.accel=clamp((this.speed-v)/dt,-19,19)
   const d=(v+this.speed)*.5*dt
@@ -98,7 +105,7 @@ export class SedanMotion {
    this.blocked=!!this.jam
    return
   }
-  const p=advance(this,d,curve,this.proposal)
+  const p=advance(this,d,curve,this.proposal,this.setup?-this.setup.rear:rearOffset)
   const hit=world.test(p.x,p.z,p.a)
   if(hit){
    // At a shallow angle, keep only motion along the wall. Never push

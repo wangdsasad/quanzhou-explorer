@@ -1,0 +1,56 @@
+#s1-cockpit{
+ position:fixed;inset:0;z-index:6;pointer-events:none;user-select:none;
+ color:var(--paper);font:500 13px/1.3 "Microsoft YaHei UI",sans-serif
+}
+#s1-cockpit :is(.s1-meter,.s1-readout,.s1-arrows,.s1-pedals){
+ position:absolute;display:flex;align-items:center;gap:8px;
+ bottom:calc(var(--bottom) + 20px)
+}
+#s1-cockpit :is(.s1-meter,.s1-readout){
+ left:50%;transform:translateX(-50%);white-space:nowrap;
+ background:var(--glass);border-radius:20px
+}
+#s1-cockpit .s1-meter{
+ border:1px solid #ffffff42;padding:6px 6px 6px 18px;box-shadow:0 5px 18px #10262233
+}
+#s1-cockpit .s1-transmission{
+ padding:3px 7px;border-radius:6px;background:#ffffff17;color:var(--mint)
+}
+#s1-cockpit output{font:700 24px/1.1 system-ui;font-variant-numeric:tabular-nums;min-width:2ch;text-align:right}
+#s1-cockpit small{color:#e1ede6;font-size:12px}
+#s1-cockpit button{pointer-events:auto;touch-action:none;font-weight:600}
+#s1-cockpit .s1-exit{padding:10px 14px;background:var(--gold);color:var(--ink);border-radius:14px;margin-left:6px}
+#s1-cockpit .s1-exit:hover{background:#fff1ce}
+#s1-cockpit .s1-roof{padding:9px 12px;border:1px solid #ffffff42;border-radius:13px;color:var(--mint)}
+#s1-cockpit .s1-roof:hover{background:#ffffff20}
+@media(max-width:500px){
+ #s1-cockpit .s1-meter{padding:5px 6px 5px 10px;gap:5px;font-size:12px}
+ #s1-cockpit .s1-meter strong{max-width:24vw;overflow:hidden;text-overflow:ellipsis}
+ #s1-cockpit .s1-meter :is(.s1-exit,.s1-roof){padding:9px 7px;margin:0}
+ #s1-cockpit output{font-size:18px}
+}
+#s1-cockpit .s1-readout{
+ padding:4px 10px;bottom:calc(var(--bottom) - 8px);color:var(--paper);font-size:12px
+}
+#s1-cockpit :is(.s1-arrows,.s1-pedals),#s1-cockpit .s1-readout:empty{display:none}
+@media (any-pointer:coarse){
+ #s1-cockpit :is(.s1-arrows,.s1-pedals){
+  display:flex;bottom:max(16px,env(safe-area-inset-bottom));gap:5px
+ }
+ #s1-cockpit .s1-arrows{left:max(10px,env(safe-area-inset-left))}
+ #s1-cockpit .s1-pedals{right:max(10px,env(safe-area-inset-right))}
+ #s1-cockpit button[data-key]{
+  width:clamp(44px,15vw,62px);height:60px;border-radius:18px;background:var(--glass);
+  border:1px solid #ffffff52;box-shadow:0 2px 8px #10262230
+ }
+ #s1-cockpit .s1-arrows button{font-size:19px}
+ #s1-cockpit button[data-key="KeyW"]{color:var(--mint)}
+ #s1-cockpit button[data-key="Space"]{color:var(--gold)}
+ #s1-cockpit button[data-key].pressed{background:var(--paper);color:var(--ink)}
+ #s1-cockpit .s1-meter{bottom:max(21px,env(safe-area-inset-bottom))}
+ #s1-cockpit .s1-readout{bottom:max(80px,calc(env(safe-area-inset-bottom) + 65px))}
+}
+@media (any-pointer:coarse) and (max-width:730px){
+ #s1-cockpit .s1-meter{bottom:max(86px,calc(env(safe-area-inset-bottom) + 70px));gap:6px;padding-left:10px}
+ #s1-cockpit .s1-readout{bottom:max(142px,calc(env(safe-area-inset-bottom) + 126px))}
+}
