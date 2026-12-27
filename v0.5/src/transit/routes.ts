@@ -1,3 +1,7 @@
+import {batch11Lines,addDongtianStops} from './batch11.ts'
+import {batch10Lines} from './batch10.ts'
+import {batch9Lines} from './batch9.ts'
+import {batch8Lines} from './batch8.ts'
 import {jinjiangLines} from './jinjiangRoutes.ts'
 import {regionalLines} from './regionalRoutes.ts'
 import {northLines} from './northRoutes.ts'
@@ -30,7 +34,7 @@ export type BusLine={
  towards:[string,string] // 顺序、逆序
  retro:boolean
  loop?:boolean // 单向环线，首站不在数组尾部重复
- service?:'古城小白'|'旅游专线'|'游戏接驳'|'城乡客运'
+ service?:'古城小白'|'旅游专线'|'游戏接驳'|'城乡客运'|'跨区客运'|'游戏快线'
  regions?:string[] // 可同时按主分组和途经地区筛选，共用同一条线路
 }
 
@@ -46,7 +50,7 @@ function shuttle(id:string,color:string,stops:string[]):BusLine{
  return {id,color,stops,service:'游戏接驳',retro:false,towards:[stops.at(-1)!,stops[0]]}
 }
 
-export const lines:BusLine[]=[
+export const batch10Network:BusLine[]=[
  {
   id:'21路',color:'#087766',towards:['泉州师院','西湖公园'],retro:false,
   stops:['西湖公园','普明村',...north,'承天寺','关帝庙',...quanxiu,'真武庙',...donghai]
@@ -151,11 +155,16 @@ export const lines:BusLine[]=[
  ...nananSouthLines,
  ...coastVillageLines,
  ...southVillageLines,
- ...nananVillageLines
+ ...nananVillageLines,
+ ...batch8Lines,
+ ...batch9Lines,
+ ...batch10Lines
 ]
 
+export const lines:BusLine[]=[...batch10Network.map(addDongtianStops),...batch11Lines]
+
 export const serviceName=(line:BusLine)=>line.service??(line.retro?'铛铛车':'普通公交')
-export const lineGroup=(line:BusLine)=>line.service==='游戏接驳'?'接驳':line.service==='古城小白'||line.service==='旅游专线'?'特色':
+export const lineGroup=(line:BusLine)=>line.service==='游戏快线'?'快线':line.service==='跨区客运'?'客运':line.service==='游戏接驳'?'接驳':line.service==='古城小白'||line.service==='旅游专线'?'特色':
  line.id.startsWith('晋江')?'晋江':/^[KE]\d/.test(line.id)?'跨区':line.regions?.find(d=>line.id.startsWith(d))??'市区'
 export const lineGroups=[...new Set([...lines.map(lineGroup),...lines.flatMap(l=>l.regions??[])])]
 export const matchesLine=(line:BusLine,filter:string)=>!filter||line.id===filter||lineGroup(line)===filter||!!line.regions?.includes(filter)

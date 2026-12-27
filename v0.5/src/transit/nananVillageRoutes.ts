@@ -11,7 +11,7 @@ function link(id:string,color:string,stops:string[]):BusLine{
 
 export const nananVillageLines:BusLine[]=[
  local('南安4路','#23648c',['南安客运中心站','河滨公园西','必利达大厦','南安职专','帽山','霞西','桑林','一中江北校区']),
- local('南安7路','#48712c',['南安市医院','汤井小学','湖山村委会']),
+ local('南安7路','#48712c',['南安市医院','大埔村委会','汤井小学','湖山村委会']),
  local('南安10路','#0c735e',['南安市医院','庄顶','一中江北校区','金枝']),
  local('南安11路','#81476e',['西美树旗站','江滨小区','美林桥头','河滨公园','必利达大厦','南安市医院']),
  local('南安26路','#9c4829',['南安客运中心站','河滨公园西','河滨公园','美林桥头','江滨小区','李西路口','扶茂岭','西埔村','南安北站']),
@@ -39,7 +39,7 @@ export const nananVillageLines:BusLine[]=[
 
 // 站名与村名经常不同，保留原镇街、村名连写，供地图和乘车面板搜索。
 export const nananVillageHints:Record<string,string>={
- ...Object.fromEntries([...villageStops].map(([name,{town}])=>[name,'南安 · '+town+name+' · 游戏村口接驳场 · 往返共用站台'])),
+ ...Object.fromEntries([...villageStops].map(([name,{town,village}])=>[name,'南安 · '+town+village+' · 游戏村口接驳场 · 往返共用站台'])),
  '莲塘路口':'南安 · 溪美街道莲塘村',
  '桑林':'南安 · 柳城街道桑林村',
  '霞西':'南安 · 柳城街道霞西村',

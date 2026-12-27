@@ -1,4 +1,5 @@
 import spoken from './voice.json?raw'
+import {announcement} from './samples'
 import type {RideOptions} from './ride'
 
 type Atmosphere=Pick<RideOptions,'area'|'rain'|'night'|'retro'|'variant'>
@@ -110,12 +111,9 @@ export function busAudio(ctx:BaseAudioContext,stop:string,offset:number,scene?:A
   }
  }
  clips??=JSON.parse(spoken) as Record<string,string>
- const bytes=atob(clips[stop]),buf=ctx.createBuffer(1,bytes.length/2,16000)
+ const pcm16=announcement(clips[stop]),buf=ctx.createBuffer(1,pcm16.length,16000)
  const data=buf.getChannelData(0)
- for(let i=0;i<data.length;i++){
-  const word=bytes.charCodeAt(i*2)+256*bytes.charCodeAt(i*2+1)
-  data[i]=(word>32767?word-65536:word)/32768
- }
+ for(let i=0;i<data.length;i++)data[i]=pcm16[i]/32768
  const call=ctx.createBufferSource(),gain=ctx.createGain()
  call.buffer=buf;gain.gain.value=.96
  call.connect(gain).connect(master)

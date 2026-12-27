@@ -311,7 +311,7 @@ export function createExplorer(options:ExplorerOptions){
   // previous zoom. A large complex needs room for its actual street entrance.
   function scaleFor(p:POI){
     const vp=viewport(),across=Math.min(vp.width,vp.height)
-    if(p.category==='公交站'&&villageStops.has(p.name)||p.category==='村口'&&villageStops.has(p.name.slice(0,-2)))
+    if(p.category==='公交站'&&villageStops.has(p.name)||p.category==='村口'&&[...villageStops.values()].some(c=>c.gate[0]===p.x&&c.gate[1]===p.z))
       return Math.min(8,across/68)
     const radius=p.kind==='place'&&p.index!==undefined?expansionPlaces[p.index]?.radius??0:0
     const entry=Math.hypot(p.door[0]-p.x,p.door[1]-p.z)
@@ -648,7 +648,12 @@ export function createExplorer(options:ExplorerOptions){
       const target=villageAccess.get(p.name)?.[Number(name.slice(7))]
       if(!target)return
       const {ids,town,village}=target
-      const entries=ids.length?ids.map(id=>streetById(id)?.entry):[villageStops.get(p.name)?.gate]
+      const entries=target.entrances?target.entrances.map(e=>typeof e==='string'?streetById(e)?.entry:e):
+        ids.length?ids.map(id=>streetById(id)?.entry):[villageStops.get(p.name)?.gate]
+      if(target.entrances&&entries.length>1){
+        const {x,z}=options.live()
+        entries.sort((a,b)=>Math.hypot(a![0]-x,a![1]-z)-Math.hypot(b![0]-x,b![1]-z))
+      }
       for(const door of entries){
         if(!door)continue
         const result=options.select({id:'village:'+town+village,name:village+'入口',kind:'street',

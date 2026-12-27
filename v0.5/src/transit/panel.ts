@@ -185,7 +185,10 @@ export function createBusPanel(actions:Actions){
         ${l.loop?'':'<button type="button" data-bus-action="reverse"><span>⇄</span> 换向</button>'}
       </div>
       <div class="bp-note">${l.loop?'沿站序循环，末站后回到'+stops[0]:
-        l.service==='游戏接驳'&&l.stops.some(n=>villageStops.has(n))?'虚线段仅供乘车，村口站往返共用，回程请回原站台':
+        l.stops.some(n=>villageStops.has(n))?'虚线段仅供乘车，村口站往返共用，回程请回原站台':
+        l.id==='东田山乡接驳'?'游戏村镇接驳，西坑、格头、雪峰三村可直达南安客运中心站':
+        l.service==='游戏快线'?'游戏自设快线，只停所列大站，可任选一站下车':
+        l.service==='跨区客运'?'取材自跨区客运，站点按游戏地图选取':
         l.service==='游戏接驳'?'游戏内街区接驳，可在标注线路的站点换乘':
         l.service==='旅游专线'?'取材自特色专线，游戏内全天双向开放':
         l.service==='城乡客运'?'取材自南安城乡客运，沿途停靠站按游戏地图设置':

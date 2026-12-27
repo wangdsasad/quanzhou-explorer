@@ -12,6 +12,8 @@ import {honglaiAnchors} from './bus-honglai.mjs'
 import {nananHillsAnchors} from './bus-nanan-hills.mjs'
 import {nananMatouAnchors} from './bus-nanan-matou.mjs'
 import {nananNorthAnchors} from './bus-nanan-north.mjs'
+import {batch9Anchors,all as batch9} from './bus9-plan.mjs'
+import {batch8Anchors,villages} from './bus8-plan.mjs'
 import {nananVillageAnchors} from './bus-nanan-villages.mjs'
 import {villageAnchors} from './bus-village.mjs'
 import {nananSouthAnchors} from './bus-nanan-south.mjs'
@@ -31,6 +33,20 @@ const read=file=>JSON.parse(readFileSync(new URL('../expansion/'+file+'.json',im
 // The rail hubs use the forecourts near the coordinates of 泉州东站 and 惠安站
 // (zh.wikipedia.org/wiki/泉州东站 and /wiki/惠安站). 南安客运中心站 is near
 // OpenStreetMap node 9910606533. The 183 stop serves the S307 junction.
+// 城区旧图没有 roadMeta，指定两侧车道，避免把中央分隔带当站台。
+const batch10Anchors={
+ '东湖公园':[1120,252,['region:136','region:15']],
+ '明湖路口':[1580,1090,['region:233','region:232']],
+ '宝洲街中段':[1000,3210,[301,1536]],
+ '惠安汽车南站':[18970,-9850,'惠泉南路']
+}
+// 13路公开站序与东田美洋小学（OSM way 1305971488）附近的双侧路缘。
+const batch11Anchors={
+ '山西埔边':[-32887,2595,'S213;X305'],
+ // 取学校西北的直道，避开对向候车亭后方障碍。
+ '东田美洋小学':[-31028,1484,'S213;X305'],
+ '东田街中':[-29542,257,'S213;X305']
+}
 const anchors={
  '洛阳三角牌':[9750,-5080,'G324'],
  '洛阳镇政府':[10460,-4990,'G324'],
@@ -108,7 +124,11 @@ const anchors={
  ...nananSouthAnchors,
  ...coastVillageAnchors,
  ...southVillageAnchors,
- ...nananVillageAnchors(read('region5/corridors'))
+ ...nananVillageAnchors(read('region5/corridors')),
+ ...batch8Anchors,
+ ...batch9Anchors,
+ ...batch10Anchors,
+ ...batch11Anchors
 }
 const scene=read('world/sceneGeometry'),geo=read('geo/base'),outer=read('region5/base')
 const meta=new Map(read('region5/roadMeta').map(r=>[r.baseIndex,r]))
@@ -160,12 +180,17 @@ function inside(p,[x,z]){
 function contains(o,p){
  return inside(o.ring,p)&&!o.holes?.some(r=>inside(r,p))
 }
+const reserved=[]
 function choose(name,target){
+ const local=Object.hasOwn(batch8Anchors,name)||Object.hasOwn(batch9Anchors,name)||Object.hasOwn(batch10Anchors,name)||Object.hasOwn(batch11Anchors,name)
  const [x,z,prefer]=target
  const roads=axes.filter(({a,b})=>Math.min(a[0],b[0])<x+900&&Math.max(a[0],b[0])>x-900&&Math.min(a[1],b[1])<z+900&&Math.max(a[1],b[1])>z-900)
  const obstacles=solid.filter(p=>near(p,target,900)),objects=[...entries,...trees].filter(p=>dist(p,target)<900)
  const ids=Array.isArray(prefer)?prefer:[prefer]
- const candidates=roads.filter(r=>(r.ok||(!r.tag&&ids.includes(r.idx)))&&r.len>15&&r.width>=5&&separation(r,target)<800)
+ // 长富村只在已核对的地面支路设小型接驳，旁边的步道只供步行。
+ const narrow=r=>name==='长富村'&&r.idx===15280&&r.tag?.wayId===1064566634&&r.tag.walkable&&
+   r.tag.layer==='0'&&!r.tag.bridge&&!r.tag.tunnel&&r.width>=4
+ const candidates=roads.filter(r=>((r.ok||(!r.tag&&ids.includes(r.idx)))&&r.width>=5||narrow(r))&&r.len>15&&separation(r,target)<800)
   .map(r=>!r.tag&&ids.length>1?{...r,split:true}:r)
  const samples=[]
  for(const r of candidates){
@@ -176,13 +201,14 @@ function choose(name,target){
    const p=point(r,u)
    const preferRoad=ids.includes(r.idx)||prefer===r.tag?.name||prefer===r.tag?.ref
    // Prefer a matching main street to a parallel service road or narrow alley.
-   const score=dist(p,target)+(prefer!==undefined&&!preferRoad?380:0)+(r.width<7?140:0)
+   const score=dist(p,target)+(prefer!==undefined&&!preferRoad?380:0)+(r.width<7?(local?24:140):0)
    samples.push({r,u,p,score})
   }
  }
  function place(r,u,sign){
   const center=point(r,u),offset=r.width/2+1.25
   const curb=point(r,u,offset*sign)
+  if(local&&reserved.some(o=>dist(o,curb)<32))return
   const clear=obstacles.filter(o=>near(o,curb,15))
   // Reserve the 6 m on each side needed by the shelter and separate display.
   const onRoad=roads.some(other=>other.idx!==r.idx&&
@@ -233,8 +259,11 @@ for(const [name,target] of Object.entries(anchors)){
   if(name==='坵洋村'&&sites.length!==1)throw Error('请复查坵洋村的路侧')
   const ref=sites.length===1?9159:a.idx===b.idx?a.idx:a.idx+' / '+b.idx
   const curbs=sites.map(([x,z,h,d])=>[x-Math.sin(h)*d,z+Math.cos(h)*d])
+  reserved.push(...curbs)
   const toStreet=Math.max(...curbs.map(p=>Math.min(...entries.map(q=>dist(p,q)))))
-  if(toStreet>800)console.warn(name+' 站位距最近街段入口超过 800 米，请核对步行接驳')
+  const village=[...villages,...batch9].find(r=>r.stop===name&&r.access.roadId)
+  if(village&&curbs.some(p=>dist(p,village.access.entry)>800))throw Error(name+' 距村道入口过远')
+  if(!village&&toStreet>800)console.warn(name+' 站位距最近街段入口超过 800 米，请核对步行接驳')
   console.log(name,sites[0].slice(0,2).join(','),a.tag?.name||a.tag?.ref||a.tag?.highway||'-',ref,'距街段入口',Math.round(toStreet)+' 米')
   const prefix=typeof a.idx==='number'?'base ':''
   out.push('  '+JSON.stringify(name)+':'+JSON.stringify(sites)+', // '+prefix+ref)

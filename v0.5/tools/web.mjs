@@ -4,6 +4,7 @@ import {auditFootage,footageDigest} from './check-footage.mjs'
 import {webDir,checkBuildScene,candidate} from './footage-candidate.mjs'
 import {readFile} from 'node:fs/promises'
 import {gzipSync} from 'node:zlib'
+import {packedVoice} from './voice-data.mjs'
 
 // Use independent compressed responses so the browser can download, unzip
 // and decode geographic layers in parallel with the executable module.
@@ -15,7 +16,7 @@ const geo={
   const bytes=await readFile(id.split('?')[0])
   if(bytes.length<131072)return
   const key=assets.size
-  const ref=this.emitFile({type:'asset',name:'geography-'+key+'.bin',source:gzipSync(bytes)})
+  const ref=this.emitFile({type:'asset',name:'geography-'+key+'.bin',source:gzipSync(packedVoice(id,bytes))})
   assets.set(key,ref)
   return 'export default globalThis.__qzData.take('+key+')'
  },

@@ -3,14 +3,18 @@
 import assert from 'node:assert/strict'
 import {readFile,writeFile} from 'node:fs/promises'
 import {pathToFileURL} from 'node:url'
+import {villages as batch9Villages} from './bus9-plan.mjs'
+import {towns as batch8Towns,villages as batch8Villages} from './bus8-plan.mjs'
 
+const reviewFile=new URL('../tests/bus/南安村居选址复查.csv',import.meta.url)
 const region=name=>new URL('../expansion/region5/'+name+'.json',import.meta.url)
 const output=new URL('../tests/bus/南安村居定位待核.csv',import.meta.url)
 const read=async name=>JSON.parse(await readFile(region(name),'utf8'))
 const key=(town,name)=>town+'/'+name
 const quote=value=>'"'+String(value).replaceAll('"','""')+'"'
+const pair=p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)
 
-export function auditVillageDirectory(directory,settlements){
+export function auditVillageDirectory(directory,settlements,connections=batch8Villages,ninth=batch9Villages){
  const villages=new Map(),townCounts=new Map(),sourceOwners=new Map(),folders=new Map()
  let records=0
  for(const [town,rows] of Object.entries(directory)){
@@ -38,33 +42,70 @@ export function auditVillageDirectory(directory,settlements){
   assert.ok(villages.get(id)?.sources.has(govSource),'参考点缺少同镇同名目录来源 '+id)
   assert.ok(!located.has(id),'村居参考点重复 '+id)
   assert.ok(Number.isSafeInteger(osmNodeId)&&osmNodeId>0&&!nodes.has(osmNodeId),'参考节点无效或重复 '+id)
-  assert.ok(Array.isArray(placeXZ)&&placeXZ.length===2&&placeXZ.every(Number.isFinite),'参考坐标无效 '+id)
+  assert.ok(pair(placeXZ),'参考坐标无效 '+id)
   located.add(id)
   nodes.add(osmNodeId)
   townCounts.set(town,townCounts.get(town)+1)
  }
+ // 第八批只计游戏接入，不把道路、地标或估算点算作 settlements 底图点。
+ // 同一车站可服务不同村居，逐一按镇街和村居核对目录及定位依据。
+ const connected=new Set(),batch8Sources={}
+ const batch8ByTown=Object.fromEntries(batch8Towns.map(town=>[town,0]))
+ for(const {town,village,stop,source,point,access} of connections){
+  const id=key(town,village),record=villages.get(id)
+  assert.ok(batch8Towns.includes(town)&&record?.sources.size&&record.title.includes(town),'第八批缺少同镇同名目录来源 '+id)
+  assert.ok(!located.has(id)&&!connected.has(id),'底图或第八批重复计入村居 '+id)
+  const type=source?.match(/^(OSM(?:-way)?):[1-9]\d*(?:\s+\S.*)?$/)?.[1]??source?.match(/^(游戏|资料):\s*\S.+$/)?.[1]
+  assert.ok(type,'缺少或无法识别第八批定位依据 '+id)
+  assert.ok(stop?.trim()&&pair(point)&&pair(access?.entry)&&(access.id||access.roadId),'第八批缺少下车站或道路入口 '+id)
+  connected.add(id)
+  batch8ByTown[town]++
+  batch8Sources[type]=(batch8Sources[type]??0)+1
+ }
+ const batch9ByTown={},batch9Sources={}
+ const review=[['镇街','村居','下车站','批次','位置依据','入口类型','村居目录来源']]
+ for(const {town,village,stop,source,point,access} of ninth){
+  const id=key(town,village),record=villages.get(id)
+  assert.ok(record?.sources.size&&!batch8Towns.includes(town),'第九批非目标村居 '+id)
+  assert.ok(!located.has(id)&&!connected.has(id),'重复接入 '+id)
+  const type=source?.match(/^(OSM(?:-way)?):[1-9]\d*(?:\s+\S.*)?$/)?.[1]??source?.match(/^(游戏|资料):\s*\S.+$/)?.[1]
+  assert.ok(type&&stop?.trim()&&pair(point)&&pair(access?.entry)&&(access.id||access.roadId||access.court),'检查第九批选址 '+id)
+  connected.add(id)
+  batch9ByTown[town]=(batch9ByTown[town]??0)+1
+  batch9Sources[type]=(batch9Sources[type]??0)+1
+ }
+ for(const [batch,items] of [['第八批',connections],['第九批',ninth]]){
+  for(const {town,village,stop,source,access} of items){
+   if(!source.startsWith('OSM'))review.push([town,village,stop,batch,source,access.court?'游戏村口接驳场':access.id?'街段':'村道',[...villages.get(key(town,village)).sources].join(' ')])
+  }
+ }
  const rows=[['镇街','村居','来源链接','待核原因','目录标题','同镇街已有参考点数','其他来源链接']]
  for(const [id,{town,name,title,sources}] of villages){
-  if(located.has(id))continue
+  if(batch8Towns.includes(town))assert.ok(connected.has(id),'第八批遗漏目录村居 '+id)
+  if(located.has(id)||connected.has(id))continue
   const count=townCounts.get(town)
-  const reason=count?'本村居缺少参考坐标':'本镇街暂无村居参考坐标'
+  const reason='缺少底图参考坐标和游戏接驳定位'
   const note=title.includes(town)?'':'，公开标题未注明镇街，需核实归属'
   const [source,...others]=sources
   rows.push([town,name,source,reason+note,title,count,others.join(' ')])
  }
  const emptyTowns=[...townCounts.keys()].filter(town=>!townCounts.get(town))
  const summary={towns:townCounts.size,records,unique:villages.size,duplicates:records-villages.size,
-  located:located.size,pending:rows.length-1,emptyTowns}
- return {summary,csv:'\uFEFF'+rows.map(row=>row.map(quote).join(',')).join('\r\n')+'\r\n'}
+  located:located.size,emptyTowns,batch8:connections.length,batch8ByTown,batch8Sources,
+  batch9:ninth.length,batch9ByTown,batch9Sources,review:review.length-1,
+  accounted:located.size+connected.size,pending:rows.length-1}
+ const csv=table=>'\uFEFF'+table.map(row=>row.map(quote).join(',')).join('\r\n')+'\r\n'
+ return {summary,csv:csv(rows),review:csv(review)}
 }
 
 export async function checkVillageDirectory({check=true}={}){
- const {summary,csv}=auditVillageDirectory(await read('villageDirectory'),await read('settlements'))
- if(check){
-  const actual=await readFile(output,'utf8')
-  assert.ok(actual.replaceAll('\r\n','\n')===csv.replaceAll('\r\n','\n'),
-   '南安村居定位待核.csv 已过期，请运行 node tools/check-village-directory.mjs')
- }else await writeFile(output,csv,'utf8')
+ const {summary,csv,review}=auditVillageDirectory(await read('villageDirectory'),await read('settlements'))
+ for(const [file,data] of [[output,csv],[reviewFile,review]]){
+  if(check){
+   const actual=await readFile(file,'utf8')
+   assert.ok(actual.replaceAll('\r\n','\n')===data.replaceAll('\r\n','\n'),'村居表已过期，请运行 node tools/check-village-directory.mjs')
+  }else await writeFile(file,data,'utf8')
+ }
  return summary
 }
 

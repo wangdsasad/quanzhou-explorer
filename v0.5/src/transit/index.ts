@@ -31,6 +31,18 @@ type Options={
 function scenery({from,to,line,via}:Leg):RideOptions['area']{
  const segment=[from,...via,to]
  if(/梧林传统村落|福林村|东埔路口|崇武古城|石渔村|六胜塔|圣墓/.test(to))return 'old'
+ if(line.service==='游戏快线'||line.service==='跨区客运'){
+  if(segment.some(n=>/深沪|石井|崇武|小岞|洛伽寺|泉港|蟳埔/.test(n)))return 'coast'
+  if(segment.some(n=>/罗东|乐峰|梅山|向阳|诗山|眉山|翔云|九都|虹山|罗溪/.test(n)))return 'hills'
+  if(segment.some(n=>/霞美|丰州|洪濑|王宫/.test(n)))return 'river'
+ }
+ if(['溪美老街接驳','官桥镇区接驳','金淘镇区接驳','诗山镇区接驳'].includes(line.id))return 'old'
+ if(['南安8路','柳城接驳','溪口接驳','东溪接驳','山美湖接驳','英溪接驳','兰溪接驳'].includes(line.id))return 'river'
+ if(['南安181路','南安182路','南安130路','南安152路','南安107路'].includes(line.id))return 'hills'
+ if(['738路','江崎接驳','芯谷接驳','奎霞接驳','海联接驳','西福接驳','南安101路'].includes(line.id))return 'coast'
+ if(['K204路','南安161路','洪濑江滨接驳','金鸡接驳','仙河接驳'].includes(line.id))return 'river'
+ if(['南安112路','南安122路','南安106路'].includes(line.id))return 'hills'
+ if(line.id==='丰州古城接驳'||line.id==='水头接驳')return 'old'
  if(line.regions?.includes('南安')&&line.service==='游戏接驳')return line.id==='官桥接驳'?'old':line.id==='美林接驳'?'river':'hills'
  if(line.id==='南安7路'||line.id==='南安26路'&&segment.includes('南安北站')||line.id==='南安117路'&&segment.includes('天山村委会'))return 'hills'
  if(['南安4路','南安10路','南安11路'].includes(line.id))return 'river'

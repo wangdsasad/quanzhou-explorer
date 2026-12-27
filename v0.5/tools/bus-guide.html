@@ -81,6 +81,20 @@ input,select{width:100%;display:block;background:#fff;border:1px solid #abbfb4;b
 #journey:empty{display:none}
 #journey div{display:grid;grid-template-columns:4.6em 1fr;gap:8px;line-height:1.7}
 #journey div+div{margin-top:8px}
+#journey small{display:block;font-size:13px;color:#51665b}
+#journey .walk{border-top:1px solid #c6d9cb;padding-top:8px}
+#journey span{min-width:0;overflow-wrap:anywhere}
+#villages{border:1px solid #c9d6cb;border-radius:12px;margin:0 0 18px;background:#f8fbf5;font-size:14px}
+#villages summary{cursor:pointer;padding:12px 16px;font-weight:bold;color:var(--jade)}
+#villages>div{padding:0 16px 16px}
+#villages p{margin:10px 0 0}
+#villages label{display:block}
+#villages select{max-width:100%;width:auto}
+#villageList{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+#villageList button{border:1px solid #b2cdbb;border-radius:7px;background:#fff;padding:5px 10px;font-size:14px}
+#villageList button:hover{background:#e3eee3}
+#villageList button[data-pending]{color:#805633;background:#fcf5e8;border-color:#dbc8ac}
+#hint a,#journey a{margin-left:7px}
 .line{display:grid;grid-template-columns:94px 1fr 28px 1fr;gap:12px;align-items:center;padding:9px 0;border-top:1px solid #e0e4da;text-align:center;font-size:14px}
 .line b{color:white;padding:4px 9px;border-radius:6px;font-size:13px}
 .line button{line-height:1.5;color:var(--jade);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#97baa7}
@@ -150,9 +164,21 @@ input,select{width:100%;display:block;background:#fff;border:1px solid #abbfb4;b
 <section id="lookup">
 <h2><span>＋</span>查站与任务单</h2>
 <p>选一个已有站作为新区接入点，先看它与钟楼之间的往返方案。下方按线路表顺序列出前后站，单箭头表示单向环线。点相邻站可继续查找。</p>
+<details id="villages">
+<summary>南安村居目录 · <!--villages--> 个村居，游戏已接入 <!--checked--> 个，未接入 <!--unverified--> 个</summary>
+<div>
+<label>按镇街查村居<select id="town"></select></label>
+<div id="villageList"></div>
+<p>点击村居查看下车站和往返步行距离。同名村请带上镇街名。选址依据标为“资料估位”或“游戏选址”的村居，仍需复核实际位置。</p>
+<p><strong>第九批共接入 <!--added--> 个村居</strong>，含<!--towns-->。位置依据分为<!--locations-->。村居名录用于核对名称和所属镇街，参考点用于选取游戏入口。实际步行距离从站台算到街段、村道入口或游戏村口门楼，可能与直线距离不同。游戏入口不代表实地村界、村委会或真实公交站址。</p>
+<p>第九批可查看<a href="tests/bus/第九批村居接入.csv">逐村定位依据</a>、<a href="tests/bus/第九批村居步行复核.csv">往返步行距离</a>和<a href="tests/bus/南安村居选址复查.csv">两批估位复查清单</a>。<a href="tests/bus/第九批南安复核.md">五镇以外的21个镇街与线路资料</a></p>
+<p>查看<a href="tests/bus/第八批村居接入.csv">第八批定位依据</a>、<a href="tests/bus/第八批村居步行复核.csv">第八批往返步行表</a>和<a href="tests/bus/南安村落步行复核.csv">此前往返步行表</a>。分镇资料见<a href="tests/bus/第八批北片资料.md">丰州与洪濑</a>、<a href="https://www.nanan.gov.cn/zjna/xzjdgk/xiamei/">霞美镇名录</a>、<a href="tests/bus/第八批水头资料.md">水头</a>、<a href="tests/bus/第八批石井资料.md">石井</a>。</p>
+</div>
+</details>
 <div class="desk">
+<label>第十一批与第十批线路<select id="express"><option value="">选择线路查看沿途站</option></select></label>
 <div class="fields">
-<label>搜索站名、村落或线路<input type="search" id="search" placeholder="如 省新镇园内村、南安26路" autocomplete="off"></label>
+<label>搜索站名、村居或线路<input type="search" id="search" placeholder="如 东田镇西坑村、东田山乡接驳" autocomplete="off"></label>
 <label>现网接入站<select id="stop"></select></label>
 </div>
 <div id="hint" role="status"></div>
@@ -160,7 +186,7 @@ input,select{width:100%;display:block;background:#fff;border:1px solid #abbfb4;b
 <div id="routes"></div>
 <div class="download"><label>计划扩展的区域<input id="area" maxlength="48" placeholder="填写区域名，可稍后补充"></label>
 <button id="save">下载扩图任务单</button></div>
-<p>下载的 Markdown 任务单会填入往返路线、当前线路和邻站。数据来自本版游戏，站位按底图近似布置。查询与下载都在本机完成。</p>
+<p>下载的 Markdown 任务单会填入往返路线、当前线路、邻站及已有的村居步行记录。查询与下载都在本机完成。</p>
 </div>
 </section>
 </main>
@@ -171,14 +197,69 @@ input,select{width:100%;display:block;background:#fff;border:1px solid #abbfb4;b
 <script id="network" type="application/json"><!--data--></script>
 <script>
 const byId=id=>document.getElementById(id)
-const {stops,task,lines}=JSON.parse(byId('network').textContent)
+const {stops,task,lines,pending}=JSON.parse(byId('network').textContent)
 const search=byId('search'),stop=byId('stop'),save=byId('save')
 const index=new Map(stops.map(s=>[s.name,s]))
+const express=byId('express')
+for(const type of ['第十一批 · 游戏接驳','第十一批 · 增停线路','第十一批 · 游戏快线','第十批 · 游戏快线','第十批 · 跨区客运','第十批 · 公交选段']){
+ const group=document.createElement('optgroup')
+ group.label=type
+ for(const l of lines.filter(l=>l.group===type)){
+  group.append(new Option(l.id+'　'+l.stops[0]+' ⇄ '+l.stops.at(-1),l.id))
+ }
+ express.append(group)
+}
+express.onchange=()=>{search.value=express.value;filter()}
 const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[\s·（）()]/g,'')
 function create(tag,content){
  const el=document.createElement(tag)
  el.textContent=content
  return el
+}
+const villageName=w=>w.town+w.village
+const town=byId('town'),catalogue=new Map()
+for(const record of [...stops.flatMap(s=>s.walks),...pending]){
+ if(!catalogue.has(record.town))catalogue.set(record.town,[])
+ catalogue.get(record.town).push(record)
+}
+for(const [name,rows] of [...catalogue].sort(([a],[b])=>a.localeCompare(b,'zh-CN'))){
+ const count=rows.filter(w=>w.first).length
+ town.add(new Option(name+' · 已接入 '+count+' / '+rows.length,name))
+}
+function showTown(){
+ const rows=catalogue.get(town.value)
+ byId('villageList').replaceChildren(...rows.map(w=>{
+  const button=create('button',w.village+(w.first?'':' · 待核'))
+  if(!w.first)button.dataset.pending=''
+  button.onclick=()=>{
+   search.value=villageName(w);filter()
+   byId('villages').open=false
+   search.focus({preventScroll:true})
+   search.scrollIntoView({block:'center'})
+  }
+  return button
+ }))
+}
+town.onchange=showTown
+town.value='九都镇'
+showTown()
+function sources(container,record){
+ record.sources.forEach((url,i)=>{
+  const link=create('a','村居公开资料'+(record.sources.length>1?i+1:''))
+  link.href=url;link.target='_blank';link.rel='noopener'
+  container.append(link)
+ })
+}
+function entrance(w,id){
+ if(w.scope==='游戏村口接驳场')return '游戏村口门楼'
+ if(!id)return [...new Set([w.entry,w.second].filter(Boolean).map(key=>entrance(w,key)))].join(' / ')
+ if(/^[wvb]\d/.test(id))return '村道入口'
+ return id.startsWith('q5-c-')||w.scope!=='村道入口'?'街段入口':'村道入口'
+}
+function walking(w){
+ const text=(label,id,out,back)=>label+'到'+entrance(w,id)+' '+out+' 米，返程 '+back+' 米'
+ const first=text(w.other?'站台一':'站台',w.entry,w.first,w.back)
+ return w.other?[first,text('站台二',w.second,w.other,w.otherBack)]:[first]
 }
 function neighbor(name,placeholder){
  if(!name)return create('span',placeholder)
@@ -200,10 +281,25 @@ function show(){
   row.append(create('strong',label),create('span',route))
   journey.append(row)
  }
- for(const {town,village,first,other,scope} of site.walks){
+ const q=norm(search.value)
+ for(const w of [...site.walks].sort((a,b)=>Number(norm(villageName(b)).includes(q))-Number(norm(villageName(a)).includes(q)))){
   const row=document.createElement('div')
-  const distance=other?'两侧站台分别约 '+first+' 米和 '+other+' 米':scope+'约 '+first+' 米'
-  row.append(create('strong','下车步行'),create('span',town+village+(scope==='游戏村口接驳场'?'门楼，':'街段入口，')+distance))
+  row.className='walk'
+  const detail=create('span',villageName(w)+' · '+entrance(w))
+  for(const text of walking(w))detail.append(create('small',text))
+  if(w.basis){
+   const ref=create('small',w.batch+'定位依据 · ')
+   const osm=w.basis.match(/^OSM(-way)?:(\d+)(.*)$/)
+   if(osm){
+    const point=create('a',(osm[1]?'OSM 道路或轮廓 ':'OSM 节点 ')+osm[2])
+    point.href='https://www.openstreetmap.org/'+(osm[1]?'way/':'node/')+osm[2]
+    point.target='_blank';point.rel='noopener'
+    ref.append(point,osm[3])
+   }else ref.append(w.basis.replace(/^游戏:/,'游戏选址 · ').replace(/^资料:/,'资料估位 · '))
+   detail.append(ref)
+  }
+  sources(detail,w)
+  row.append(create('strong','下车步行'),detail)
   journey.append(row)
  }
  for(const s of site.services){
@@ -219,13 +315,31 @@ function show(){
 }
 function filter(preferred){
  const q=norm(search.value)
+ const villageQuery=q.replace(/^南安市?/,'')
+ const unchecked=pending.filter(w=>villageQuery===norm(villageName(w)))
+ const match=w=>[norm(w.village),norm(villageName(w))].includes(villageQuery)
  const line=q&&lines.find(l=>norm(l.id)===q||norm(l.id)===q+'路')
- const list=line?line.stops.map(name=>index.get(name)):stops.filter(s=>[s.name,s.hint,...s.walks.map(w=>w.town+w.village),...s.services.map(l=>l.id)].some(v=>norm(v).includes(q)))
- stop.replaceChildren(...list.map(s=>new Option(s.name+'　('+s.services.length+' 条)',s.name)))
- const exact=list.find(s=>norm(s.name)===q)??list.find(s=>s.walks.some(w=>[norm(w.village),norm(w.town+w.village)].includes(q)))
+ express.value=line?.group?line.id:''
+ const list=unchecked.length?[]:line?line.stops.map(name=>index.get(name)):stops.filter(s=>
+  [s.name,s.hint,...s.services.map(l=>l.id)].some(v=>norm(v).includes(q))||
+  s.walks.some(w=>villageQuery&&norm(villageName(w)).includes(villageQuery)))
+ stop.replaceChildren(...list.map(s=>{
+  const walk=s.walks.find(match)
+  return new Option((walk?villageName(walk)+' → ':'')+s.name+'　('+s.services.length+' 条)',s.name)
+ }))
+ stop.disabled=!list.length
+ const exact=list.find(s=>s.walks.some(match))??list.find(s=>norm(s.name)===q)
  if(exact)stop.value=exact.name
  else if(list.some(s=>s.name===preferred))stop.value=preferred
  show()
+ if(!list.length){
+  const missing=unchecked.length?unchecked:pending.filter(match)
+  if(missing.length){
+   const hint=byId('hint')
+   hint.textContent=missing.map(villageName).join('、')+' · 定位待核，暂未指定游戏下车站。'
+   for(const w of missing)sources(hint,w)
+  }
+ }
 }
 search.oninput=()=>filter()
 stop.onchange=show
@@ -235,10 +349,11 @@ save.onclick=()=>{
  if(!site)return
  const area=byId('area').value.trim()||'待填区域'
  const references=site.services.map(s=>'  - '+s.id+'　'+[s.before||'〔区间起点〕',site.name,s.after||'〔区间终点〕'].join(s.loop?' → ':' ⇄ ')).join('\n')
+ const walks=site.walks.map(w=>'  - '+villageName(w)+' · '+entrance(w)+'，'+walking(w).join('。')).join('\n')
  const filled=task.replace('待填区域',()=>area).replace('现网接入站｜待选',()=> '现网接入站｜'+site.name)
   .replace('现有停靠线路｜待查',()=> '现有停靠线路｜'+site.services.length+' 条，以下为游戏站序节选\n'+references)
   .replace('钟楼至接入站｜待查',()=> '钟楼至接入站｜'+site.out)
-  .replace('接入站至钟楼｜待查',()=> '接入站至钟楼｜'+site.back)
+  .replace('接入站至钟楼｜待查',()=> '接入站至钟楼｜'+site.back+(walks?'\n- 已复核的游戏步行记录\n'+walks:''))
  const url=URL.createObjectURL(new Blob([filled],{type:'text/markdown;charset=utf-8'}))
  const link=document.createElement('a')
  link.href=url

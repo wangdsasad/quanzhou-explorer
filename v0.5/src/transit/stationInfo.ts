@@ -8,6 +8,8 @@ import {nananHillsHints} from './nananHillsRoutes.ts'
 import {nananMatouHints} from './nananMatouRoutes.ts'
 import {nananNorthHints} from './nananNorthRoutes.ts'
 import {villageHints} from './villageRoutes.ts'
+import {batch9Hints} from './batch9.ts'
+import {batch8Hints} from './batch8.ts'
 import {villageAccess} from './villageAccess.ts'
 import {nananVillageHints} from './nananVillageRoutes.ts'
 import {nananSouthHints} from './nananSouthRoutes.ts'
@@ -24,6 +26,12 @@ import {hongshanCoastHints} from './hongshanCoastRoutes.ts'
 // Aliases are search hints. Never create a transfer by merging similarly named
 // stops, especially the two hospital stops, railway stations and terminal gates.
 export const nearby:Record<string,string>={
+ '山西埔边':'南安 · 东田镇 · 山西村西侧','东田街中':'南安 · 东田镇 · 镇区街市',
+ '东田美洋小学':'南安 · 东田镇 · 美洋小学',
+ '东湖公园':'丰泽 · 温陵北路','明湖路口':'丰泽街 · 明湖路',
+ '宝洲街中段':'丰泽 · 宝洲街','惠安汽车南站':'惠安 · 螺阳 · 汽车南站',
+ ...batch9Hints,
+ ...batch8Hints,
  ...northHints,
  ...westHints,
  ...southHints,

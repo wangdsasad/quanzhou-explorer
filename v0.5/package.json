@@ -30,6 +30,7 @@
     "check:transport": "node tools/check-transport.mjs",
     "test:ferry": "node tests/integration/ferry.mjs",
     "test:bus": "node tools/check-bus.mjs",
+    "check:express": "node tools/check-express.mjs && node tools/check-dongtian.mjs",
     "preview:bus": "node tools/preview-bus.mjs",
     "bus:guide": "node tools/build-bus-guide.mjs",
     "bus:paths": "node tools/build-bus-paths.mjs",

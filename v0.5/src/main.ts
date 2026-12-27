@@ -53,6 +53,7 @@ import {Cycling,metres} from './ridePath'
 import {rideGuide,trail} from './rideGuide'
 import {icon} from './explorerIcons'
 import {createStations} from './transit/stations'
+import {villageStops} from './transit/villageStops'
 import {createTransit} from './transit'
 import {expansionPlaces,landingFor,mergeExpansionBase,expansionBase,placeSurface,legacySources,type ExpansionPlace,type Evidence,type LegacySourceRecord} from './expansion'
 import {installSceneLinks} from './sceneLinks'
@@ -401,6 +402,11 @@ async function start(){
  // Use actual proximity, not the last map selection. Both doors share
  // the rest of their path, so the door radius stops before the junction.
  function nearbyEntrance(x:number,z:number){
+  // 村口步道不一定接入城镇街段。站牌旁显示站名，走到门楼显示目录村名。
+  for(const {gate,town,village} of villageStops.values()){
+   if(abs(x-gate[0])<20&&abs(z-gate[1])<25)
+    return {name:village+'入口',area:townLabel('南安市',town)}
+  }
   for(const id of ['base-lot:1542','base-lot:1543']){
    const door=buildingLink(id)?.path[0]
    if(door&&hypot(x-door[0],z-door[1])<=4.5)return {name:'底图楼 · '+id.slice(9)}

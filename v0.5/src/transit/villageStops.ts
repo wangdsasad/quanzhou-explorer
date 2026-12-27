@@ -1,9 +1,10 @@
+import {batch9Courts} from './batch9.ts'
 import type {Pair} from '../geometry'
 import type {Site} from './stationSites'
 
-// 南安已有聚落参考点（expansion/region5/settlements.json）。只在本地生成
+// 原有13个聚落参考点和第九批未接通公路的村居。只在本地生成
 // 一处往返共用站和一段通向门楼的步道，不往道路图中接入未经核实的村际公路。
-const references:[string,string,number,number][]=[
+const references:[string,string,number,number,string?][]=[
  ['云山村','翔云镇',-42723.4794,-4130.1481],
  ['文山村','金淘镇',-24629.8175,-18892.8869],
  ['艺林村','金淘镇',-23118.0532,-18410.262],
@@ -16,12 +17,13 @@ const references:[string,string,number,number][]=[
  ['高塘村','罗东镇',-10374.3802,-29832.5321],
  ['水口村','梅山镇',-17949.0619,-23266.0865],
  ['南湖村','眉山乡',-24610.8258,-16321.5829],
- ['旗星村','向阳乡',-9754.5215,-41445.8804]
+ ['旗星村','向阳乡',-9754.5215,-41445.8804],
+ ...batch9Courts
 ]
-export const villageStops=new Map(references.map(([name,town,u,v],index)=>{
+export const villageStops=new Map(references.map(([name,town,u,v,village=name],index)=>{
  const x=u-13,z=v-9,gate:Pair=[u,v]
  const path:Pair[]=[[x+2,z-2],[u,z-2],gate,[u,z+23]]
- return [name,{town,index,x,z,gate,path}] as const
+ return [name,{town,village,index,x,z,gate,path}] as const
 }))
 
 export const courtSites:Record<string,Site[]>=Object.fromEntries(

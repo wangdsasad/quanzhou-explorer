@@ -4,10 +4,10 @@ import type {BusLine} from './routes'
 // https://www.nanan.gov.cn/zwgk/xwzx/tzgg/202607/t20260720_3310566.htm
 export const nananNorthLines:BusLine[]=[
  {
-  // 洪濑到洪梅山溪。山溪村缺少可接入的街段，先在洪梅镇区折返。
+  // 第九批按班线明细接到洪梅山溪。
   id:'南安洪梅班线',regions:['南安'],service:'城乡客运',color:'#914553',retro:false,
-  towards:['洪梅镇政府','洪濑汽车站'],
-  stops:['洪濑汽车站','洪梅路口','三梅村','梅新社区','洪梅镇政府']
+  towards:['山溪村','洪濑汽车站'],
+  stops:['洪濑汽车站','洪梅路口','三梅村','梅新社区','洪梅镇政府','山溪村']
  },
  {
   id:'南安乐峰班线',regions:['南安'],service:'城乡客运',color:'#236879',retro:false,

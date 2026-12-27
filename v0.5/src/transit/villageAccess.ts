@@ -1,3 +1,6 @@
+import type {Pair} from '../geometry'
+import {batch9Access} from './batch9.ts'
+import {batch8Access} from './batch8.ts'
 import {villageStops} from './villageStops.ts'
 
 // 站名、镇街、村居、原街段入口、同村备用入口。优先尝试原入口，避免从对向站绕行。
@@ -115,14 +118,20 @@ const entries:[string,string,string,string,string?][]=[
  ['坑口（大泳村）','仑苍镇','大泳村','q5-c-0e3839b16aed3199']
 ]
 
-type Access={town:string,village:string,ids:string[]}
+type Access={town:string,village:string,ids:string[],entrances?:(string|Pair)[]}
 export const villageAccess=new Map<string,Access[]>()
 for(const [name,town,village,id,other] of entries){
  const targets=villageAccess.get(name)??[]
  targets.push({town,village,ids:other?[id,other]:[id]})
  villageAccess.set(name,targets)
 }
-for(const [name,{town}] of villageStops)villageAccess.set(name,[{town,village:name,ids:[]}])
+for(const [name,{town,village}] of villageStops)villageAccess.set(name,[{town,village,ids:[]}])
+
+for(const [name,town,village,entry,other] of [...batch8Access,...batch9Access]){
+ const targets=villageAccess.get(name)??[]
+ targets.push({town,village,ids:[],entrances:other?[entry,other]:[entry]})
+ villageAccess.set(name,targets)
+}
 
 export function villageMatch(stop:string,query:string){
  return villageAccess.get(stop)?.some(({town,village})=>query===village||query===town+village)

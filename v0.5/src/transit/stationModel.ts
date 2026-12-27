@@ -167,7 +167,7 @@ export function buildStation(stop:Platform,board:T.Material,directory?:T.Materia
   if(directory)kiosk(p,stop.directory,directory,false)
  }else kiosk(p,0,board,true)
  const court=villageStops.get(stop.name)
- if(court)villageCourt(p,stop.name,court.index)
+ if(court)villageCourt(p,court.village,court.index)
  const root=p.finish()
  // On gentle grades and surveyed ground, fit the paving and the ends of
  // supports to the existing terrain. Both displays and the seat stay level.

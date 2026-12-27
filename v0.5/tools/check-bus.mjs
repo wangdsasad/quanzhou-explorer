@@ -11,6 +11,8 @@ import {viaPoints,schematicOnly} from '../src/transit/shape.ts'
 import {villageAccess} from '../src/transit/villageAccess.ts'
 import {villageStops} from '../src/transit/villageStops.ts'
 import {nearby} from '../src/transit/stationInfo.ts'
+import {villages,extras,inserts} from './bus8-plan.mjs'
+import {villages as ninth,extras as additions,inserts as extensions,courtRows} from './bus9-plan.mjs'
 import {checkVillageDirectory} from './check-village-directory.mjs'
 import {villageEntries} from './bus-nanan-villages.mjs'
 import {nananVillageHints} from '../src/transit/nananVillageRoutes.ts'
@@ -18,52 +20,74 @@ import {nananVillageHints} from '../src/transit/nananVillageRoutes.ts'
 const voices=JSON.parse(await readFile('src/transit/voice.json','utf8'))
 const places=(await Promise.all(['fz','lc','jn','js'].map(async d=>JSON.parse(await readFile('expansion/'+d+'/places.json','utf8'))))).flat().map(({id,name})=>({id,name}))
 assert.equal(places.length,43)
-assert.equal(lines.length,105)
+assert.equal(lines.length,201)
 assert.equal(new Set(lines.map(l=>l.id)).size,lines.length)
-assert.equal(lines.filter(l=>!l.service).length,65)
-assert.equal(lines.filter(l=>l.service==='城乡客运').length,5)
-assert.equal(stopNames.length,512)
-assert.equal(stopNames.filter(n=>linesAt(n).length>1).length,189)
-assert.equal(Object.keys(region5Sites).length,391)
-await checkVillageDirectory()
+assert.equal(lines.filter(l=>!l.service).length,82)
+assert.equal(lines.filter(l=>l.service==='城乡客运').length,6)
+assert.equal(stopNames.length,807)
+assert.equal(stopNames.filter(n=>linesAt(n).length>1).length,357)
+assert.equal(Object.keys(region5Sites).length,618)
+assert.equal(lines.filter(l=>l.service==='游戏接驳').length,85)
+const directory=await checkVillageDirectory()
+assert.deepEqual([directory.unique,directory.batch9,directory.accounted,directory.pending],[426,193,426,0])
+const current=new Map(ninth.map(row=>[row.town+'/'+row.village,row]))
+for(const [line,after,added] of [...inserts,...extensions]){
+ const stops=lines.find(l=>l.id===line).stops
+ const i=stops.indexOf(after)
+ assert.ok(i>=0,line)
+ assert.deepEqual(stops.slice(i+1,i+1+added.length),added,line)
+}
 const nodes=JSON.parse(await readFile('expansion/region5/settlements.json','utf8'))
 const targets=[...villageAccess].flatMap(([stop,items])=>items.map(item=>({stop,...item})))
 assert.equal(nodes.length,123)
-assert.equal(villageStops.size,13)
-assert.deepEqual(targets.map(t=>t.town+t.village).sort(),nodes.map(n=>n.town+n.name).sort())
-for(const {stop,town,village,ids} of targets){
+assert.equal(villageStops.size,13+courtRows.length)
+assert.equal(targets.length,directory.accounted)
+assert.equal(new Set(villages.map(r=>r.stop)).size,110)
+assert.deepEqual(targets.map(t=>t.town+t.village).sort(),[...nodes.map(n=>n.town+n.name),...[...villages,...ninth].map(v=>v.town+v.village)].sort())
+for(const {stop,town,village,ids,entrances} of targets){
  assert.ok(nearby[stop].includes(town+village),stop)
- if(!ids.length){
-  assert.deepEqual(villageStops.get(stop).gate,nodes.find(n=>n.town===town&&n.name===village).placeXZ)
-  assert.ok(linesAt(stop).every(l=>l.service==='游戏接驳'))
+ if(!ids.length&&!entrances){
+  const ref=current.get(town+'/'+village)
+  assert.deepEqual(villageStops.get(stop).gate,ref?ref.access.entry:nodes.find(n=>n.town===town&&n.name===village).placeXZ)
+  if(ref)assert.ok(ref.access.court&&ref.stop===stop)
+  else assert.ok(linesAt(stop).every(l=>l.service==='游戏接驳'))
  }
 }
 assert.deepEqual(Object.keys(stationSites).sort(),stopNames.slice().sort())
 for(const line of lines)assert.equal(new Set(line.stops).size,line.stops.length,line.id)
 for(const [to,route] of [
- ['水口村',['21路','K201路','南安码头班线','水口接驳']],
- ['宫占村',['21路','K201路','南安码头班线','宫占接驳']],
- ['南湖村',['21路','K201路','南安183路','南湖接驳']],
- ['崇武公交站',['旅游4路','惠安K19路','惠安K11路']],
- ['崇武古城风景区',['旅游4路','惠安K19路','惠安K11路','崇武古城专线']],
- ['大岞惠女民俗风情园',['旅游4路','惠安K19路','惠安K11路','惠安221路']],
+ ['九溪村',['21路','K202路','南安107路']],
+ ['珠渊村委会',['21路','东西快线','南安8路']],
+ ['占石村委会',['21路','东西快线','南安182路']],
+ ['山溪村',['21路','深沪快线','南安洪梅班线']],
+ ['水口村',['21路','东西快线','南安码头班线','水口接驳']],
+ ['宫占村',['21路','空港快线','惠南快线','宫占接驳']],
+ ['南湖村',['21路','东西快线','南安117路支线','南湖接驳']],
+ ['崇武公交站',['21路','东西快线']],
+ ['崇武古城风景区',['旅游4路','K1路','崇武客运专线']],
+ ['大岞惠女民俗风情园',['21路','东西快线','惠安221路']],
  ['石渔村（林銮渡）',['旅游1路','K902路','石狮7路']],
- ['古浮绿地公园',['旅游4路','K607路','石狮801路','石狮滨海1号']],
+ ['古浮绿地公园',['21路','K603路','狮城快线','石狮滨海1号']],
  ['九日山',['旅游1路','旅游7路']],
  ['东埔路口',['旅游1路','K902路','晋江31路']],
- ['福林村',['旅游4路','K607路','晋江工业游2号','福林接驳']],
+ ['福林村',['21路','深沪快线','福林接驳']],
  ['黄山村村口',['21路','K202路','南安107路']],
- ['白云寺路口',['21路','K202路','南安126路']],
- ['满山红',['21路','K201路','南安21路']],
- ['省东路口',['21路','K201路','南安4路','南安23路']],
- ['眉山家风记忆馆',['21路','K201路','南安183路','南湖接驳']],
+ ['白云寺路口',['21路','东西快线','南安106路']],
+ ['清境桃源',['旅游1路','旅游7路','丰州古城接驳']],
+ ['跃进村口',['21路','深沪快线','四都接驳']],
+ ['仙河村',['21路','4路','仙河接驳']],
+ ['天心洞',['旅游1路','环湾快线','天心洞接驳']],
+ ['石井溪东',['旅游1路','环湾快线','738路']],
+ ['满山红',['21路','东西快线','南安21路']],
+ ['省东路口',['21路','东西快线','美林接驳','南安23路']],
+ ['眉山家风记忆馆',['21路','东西快线','南安117路支线']],
  ['泉港行政中心',['旅游4路','E5路']],
  ['罗溪',['21路','11路复线']],
- ['华美村',['21路','K201路','南安183路']],
- ['洛伽寺',['旅游4路','K607路','石狮801路']],
+ ['华美村',['21路','东西快线','南安183路']],
+ ['洛伽寺',['21路','K603路','狮城快线']],
  ['成辉国际',['21路','4路']],
- ['泉州行政中心',['21路','K501路']],
- ['南安石井泉金客运码头',['21路','K202路','K207路']],
+ ['泉州行政中心',['旅游1路','K1路']],
+ ['南安石井泉金客运码头',['旅游1路','东海快线','南翼快线']],
  ['石狮服装城客运站',['21路','K901路']],
  ['石狮服装城客运站',['旅游1路','K902路']],
  ['古浮村',['旅游4路','K607路','石狮12路']],
@@ -73,35 +97,50 @@ for(const [to,route] of [
  ['嘉吉路口（市井十洲城）',['旅游1路']],
  ['梧林传统村落',['旅游4路','K607路','晋江工业游2号']],
  ['衙口风景区',['21路','K608路','晋江32路']],
- ['虹山乡政府',['21路','11路复线','302路']],
- ['小岞美术馆',['旅游4路','E5路','惠安23路','惠安25路']],
+ ['虹山乡政府',['21路','11路复线','虹山快线']],
+ ['小岞美术馆',['21路','K201路','小岞定制客运','惠安25路']],
  ['龟山湾旅游区',['旅游4路','707路']],
  ['东桥镇政府',['旅游4路','E5路','惠安23路']],
  ['鸿山公交站',['旅游1路','K902路','石狮18路']],
- ['眉山乡政府',['21路','K201路','南安117路']],
- ['申鹭达',['21路','K201路','南安翔云班线']],
- ['东田镇政府',['21路','K201路','南安4路','南安13路']],
- ['南安北站',['21路','K201路','南安26路']],
- ['金枝',['21路','K201路','南安4路','南安10路']],
- ['汤井小学',['21路','K201路','南安11路','南安7路']],
+ ['眉山乡政府',['21路','东西快线']],
+ ['申鹭达',['21路','东西快线','南安翔云班线']],
+ ['东田镇政府',['21路','东西快线','狮城快线']],
+ ['南安北站',['21路','东西快线','南安26路']],
+ ['金枝',['旅游4路','东海快线','虹山快线']],
+ ['汤井小学',['旅游4路','东海快线','南翼快线','南安7路']],
  ['露江工业区',['21路','K201路','南安27路']],
- ['太山村',['21路','K201路','南安117路','眉山接驳']],
- ['沙溪村',['21路','K201路','南安翔云班线','翔山接驳']],
- ['杏田村',['21路','K201路','南安向阳班线','向阳接驳']],
- ['翔云镇政府',['21路','K201路','南安翔云班线']],
- ['码头镇政府',['21路','K201路','南安码头班线']],
- ['乐峰街',['21路','K201路','南安向阳班线']],
- ['向阳乡政府',['21路','K201路','南安向阳班线']],
- ['洪梅镇政府',['旅游1路','K602路','K208路','南安洪梅班线']],
+ ['太山村',['21路','东西快线','三凌接驳']],
+ ['沙溪村',['21路','东西快线','山海快线','翔山接驳']],
+ ['杏田村',['21路','空港快线','五台山接驳']],
+ ['翔云镇政府',['21路','东西快线','山海快线']],
+ ['码头镇政府',['21路','空港快线','惠南快线']],
+ ['乐峰街',['21路','深沪快线','南安向阳班线']],
+ ['向阳乡政府',['21路','空港快线']],
+ ['洪梅镇政府',['21路','空港快线','虹山快线']],
  ['鸠林南庄村路口',['旅游4路','E5路','泉港9路']],
- ['九都镇政府',['21路','K201路','南安151路','南安152路']],
+ ['九都镇政府',['旅游4路','东海快线','九都快线']],
  ['清濛唐厝村',['21路','27路']],
  ['泉州开发区管委会',['21路','35路']]
 ])assert.ok(trips('钟楼',to).some(t=>t.map(l=>l.line.id).join('/')===route.join('/')),to)
 // 23 路接入后，从钟楼去小岞可经 E5。原先在惠安体育馆换 K11 的
 // 行程仍应能分段乘坐，即使规划器只显示同一首程下站数更少的方案。
 for(const [from,to,line] of [
+ ['惠安动车站','罗东镇区','惠南快线'],
+ ['向阳乡政府','福厦高铁泉州南站','空港快线'],
+ ['石井客运站','泉港行政中心','环湾快线'],
+ ['泉州晋江国际机场','关帝庙','K603路'],
+ ['东湖公园','明湖路口','K1路'],
+ ['惠安汽车南站','宝洲街中段','K701路'],
+ ['福厦高铁泉州东站','福厦铁路泉州站','K507路'],
  ['南安客运中心站','观山村口','南安117路'],
+ ['蔡氏古民居建筑群','白云寺路口','南安126路'],
+ ['南安客运中心站','必利达大厦','南安4路'],
+ ['洪濑镇政府','前瑶跃进','南安112路'],
+ ['九都镇政府','金圭村三角街','南安152路'],
+ ['罗东镇区','诗山车站','罗东诗山班线'],
+ ['向阳乡政府','杏田村','向阳接驳'],
+ ['南安客运中心站','河滨公园西','南安4路'],
+ ['码头镇政府','宫占村','宫占接驳'],
  ['观山村口','眉山家风记忆馆','南安117路支线'],
  ['南安客运中心站','申鹭达','南安118路'],
  ['河滨公园西','南安客运中心站','南安151路'],
@@ -111,35 +150,44 @@ for(const [from,to,line] of [
  ['螺阳镇政府','小岞美术馆','惠安25路']
 ])assert.ok(trips(from,to).some(t=>t.length===1&&t[0].line.id===line))
 for(const [name,expected] of [
- ['展览城',['K202路','K207路','K901路','27路']],
- ['崇武公交站',['惠安K11路','惠安221路','崇武古城专线']],
+ ['山西埔边',['南安13路','东田山乡接驳']],
+ ['东田街中',['南安13路','东田山乡接驳']],
+ ['东田美洋小学',['东田山乡接驳']],
+ ['格头村',['雪峰接驳','东田山乡接驳']],
+ ['西坑村',['雪峰接驳','东田山乡接驳']],
+ ['雪峰村',['雪峰接驳','东田山乡接驳']],
+ ['明湖路口',['K1路','K603路']],
+ ['宝洲街中段',['K701路','深沪快线']],
+ ['惠安汽车南站',['K701路','环湾快线']],
+ ['展览城',['K202路','K207路','K901路','27路','空港快线','狮城快线','青阳快线']],
+ ['崇武公交站',['惠安K11路','崇武古城专线','惠安221路','崇武客运专线','惠南快线','东西快线']],
  ['石湖港（六胜塔公园）',['石狮7路','石狮滨海1号']],
- ['蔡氏古民居建筑群',['K202路','南安107路','南安126路']],
- ['西吴村',['晋江工业游2号','福林接驳']],
+ ['蔡氏古民居建筑群',['K202路','南安126路','南安107路','南安106路','官桥镇区接驳']],
+ ['西吴村',['晋江工业游2号','福林接驳','深沪快线','青阳快线']],
  ['泉州木偶剧院',['旅游1路','旅游7路']],
- ['东宏路公交首末站',['旅游1路','E5路']],
- ['梅山汽车站',['南安151路','南安152路','南安乐峰班线']],
- ['洪濑汽车站',['南安151路','K208路','南安洪梅班线','南安向阳班线']],
- ['乐峰街',['南安乐峰班线','南安向阳班线']],
- ['河滨公园西',['南安151路','南安13路','南安翔云班线','南安126路','南安4路','南安26路']],
- ['一中江北校区',['南安4路','南安10路']],
- ['南安市医院',['南安7路','南安10路','南安11路']],
- ['天山村委会',['南安117路','眉山接驳']],
- ['省新镇政府',['南安183路','南安码头班线','南安21路']],
+ ['东宏路公交首末站',['旅游1路','E5路','K1路','环湾快线']],
+ ['梅山汽车站',['南安151路','南安152路','南安乐峰班线','罗东诗山班线','诗溪接驳','芙蓉接驳','格内接驳','梅山泉州班线','惠南快线','空港快线','九都快线']],
+ ['洪濑汽车站',['南安151路','K208路','南安洪梅班线','南安向阳班线','洪濑镇区接驳','四都接驳','梅山泉州班线','深沪快线']],
+ ['乐峰街',['南安乐峰班线','南安向阳班线','卓厝接驳','厚阳接驳','惠南快线','虹山快线']],
+ ['河滨公园西',['南安151路','南安13路','南安翔云班线','南安126路','南安4路','南安26路','南安20路','东田山乡接驳','泉港快线']],
+ ['一中江北校区',['南安4路','南安10路','柳城接驳','东溪接驳']],
+ ['南安市医院',['南安7路','南安10路','南安11路','溪美老街接驳','南翼快线']],
+ ['天山村委会',['南安117路','眉山接驳','三凌接驳']],
+ ['省新镇政府',['南安183路','南安码头班线','南安21路','省新接驳','南安181路','南安182路','南北快线','九都快线']],
  ['市井十洲城',['师院微公交','蟳埔微公交']],
  ['仙公山公园',['27路','35路']],
- ['罗溪',['11路复线','302路']],
- ['涂寨镇政府',['惠安K11路','惠安25路']],
- ['福厦高铁泉港站',['惠安K16路','泉港6路']],
+ ['罗溪',['11路复线','302路','惠南快线','虹山快线']],
+ ['涂寨镇政府',['惠安K11路','惠安25路','惠南快线']],
+ ['福厦高铁泉港站',['泉港6路','惠安K16路','泉港快线']],
  ['洋下村',['K901路','石狮12路']],
- ['福厦高铁泉州东站',['旅游4路','惠安K19路','K501路','707路']],
- ['惠安体育馆',['惠安K19路','惠安K11路','惠安23路']],
+ ['福厦高铁泉州东站',['旅游4路','惠安K19路','K501路','707路','K507路','环湾快线','东西快线']],
+ ['惠安体育馆',['惠安K19路','惠安K11路','惠安23路','惠安K15路','山海快线','惠南快线','环湾快线','泉港快线']],
  ['东岭车站',['惠安25路','惠安23路']],
  ['东岭公交站',['惠安23路']],
- ['狮标',['石狮801路','K902路','石狮18路','石狮7路']],
- ['服装城公交站',['石狮18路','石狮7路']],
- ['中国水暖城',['南安117路','南安118路','南安翔云班线']],
- ['泉港行政中心',['E5路','泉港6路','泉港9路']]
+ ['狮标',['石狮801路','K902路','石狮18路','石狮7路','空港快线','狮城快线','深沪快线']],
+ ['服装城公交站',['石狮18路','石狮7路','狮城快线']],
+ ['中国水暖城',['南安117路','南安118路','南安翔云班线','水暖城接驳','蕉坑接驳','山海快线']],
+ ['泉港行政中心',['E5路','泉港6路','泉港9路','山海快线','环湾快线']]
 ])assert.deepEqual(linesAt(name).map(l=>l.id).sort(),expected.sort(),name)
 assert.ok(schematicOnly('翔山村','沙溪村')&&schematicOnly('沙溪村','翔山村'))
 assert.deepEqual(Object.keys(voices).sort(),stopNames.slice().sort())
@@ -149,6 +197,10 @@ for(const line of lines)for(const [i,b] of routeStops(line).entries()){
  if(villageStops.has(a)||villageStops.has(b))assert.ok(schematicOnly(a,b)&&schematicOnly(b,a))
  assert.ok(via.length&&via.flat().every(Number.isFinite),a+' → '+b)
  assert.deepEqual(via,viaPoints(b,a).slice().reverse())
+}
+const dongtian=new Set(['西坑村','格头村','雪峰村'])
+for(const from of dongtian)for(const to of ['南安客运中心站','东田镇政府','山西埔边','东田街中','东田美洋小学']){
+ for(const [a,b] of [[from,to],[to,from]])assert.equal(trips(a,b)[0][0].line.id,'东田山乡接驳')
 }
 let pairs=0
 for(const a of stopNames){
@@ -162,6 +214,7 @@ for(const a of stopNames){
   pairs++
   const direct=linesAt(a).filter(l=>l.stops.includes(b))
   assert.ok(options.length,a+' → '+b)
+  assert.ok(hops.get(b)<=(dongtian.has(a)||dongtian.has(b)?3:4),'Too many boardings '+a+' → '+b)
   for(const l of direct)assert.ok(options.some(p=>p.length===1&&p[0].line===l))
   for(const plan of options){
    assert.equal(plan.length,hops.get(b),a+' → '+b)
@@ -233,7 +286,9 @@ try{
    JSON.parse(await readFile('expansion/'+d+'/corridors.json','utf8')).map(({entry,id,town,district,name})=>({entry,id,town,district,name}))))).flat()
   // A street across a town boundary does not demonstrate a new town's access.
   // Require a walk to a street in each target town from both platforms.
+  const newStops=['山西埔边','东田美洋小学','东田街中']
   const local=new Map([
+   ...newStops.map(s=>[s,'东田镇']),
    ['玉沙湾公园','张坂镇'],['东桥镇政府','东桥镇'],['锦尚镇政府','锦尚镇'],
    ['鸿山公交站','鸿山镇'],['中国水暖城','仑苍镇'],['眉山乡政府','眉山乡'],
    ['英都中学','英都镇'],['泉港植物园','后龙镇'],['东张村委会','界山镇'],
@@ -267,14 +322,22 @@ try{
   }
   const failures=[]
   let longest=0
-  for(const stop of stops){
+  // 村道点也须在对应站台逐侧验证往返，见下方 checks。
+  const villageRoads=new Set([...villages,...ninth,...additions].filter(v=>v.access.roadId||v.alternate?.roadId).map(v=>v.stop))
+  const streetStops=stops.filter(s=>!villageRoads.has(s.name))
+  assert.equal(stops.length-streetStops.length,villageRoads.size*2)
+  for(const stop of streetStops){
    const town=local.get(stop.name)
    const walk=await approach(candidates(town?entrances.filter(e=>e.town===town):entrances,[stop]))
    if(!walk){failures.push({name:stop.name,door:stop.door});continue}
+   if(newStops.includes(stop.name)){
+    assert.ok(stop.shelter&&stop.directory,stop.name+' should have two screens')
+    console.log(stop.name,'到东田镇街段入口',walk.metres,'米')
+   }
    longest=Math.max(longest,walk.metres)
   }
   assert.deepEqual(failures,[],'No clear street approach within 800 m at '+JSON.stringify(failures))
-  console.log('Street approaches verified for '+stops.length+' new platforms, longest checked walk '+longest+' m')
+  console.log('Street approaches verified for '+streetStops.length+' street platforms, longest checked walk '+longest+' m')
   // Check the intended village/scenic entrance on both sides, not only the
   // nearest road. On divided streets keep the two parallel entrance IDs.
   for(const [name,...ids] of [
@@ -360,7 +423,23 @@ try{
   console.log('Verified 53 previous and 57 new village approaches, '+checked+' new alighting points, longest '+maxWalk+' m')
   // 上批 110 条记录固定原站及首选街段，新增 13 处只测站台到真实参考点的本地步道。
   const previous=new Map(accessRows.slice(1).map(r=>[r[0]+r[1],r]))
-  const checks=targets.map(({stop,town,village,ids})=>{
+  const checks=targets.map(({stop,town,village,ids,entrances})=>{
+   const added=current.get(town+'/'+village)
+   if(added?.access.court){
+    return {stop,town,village,ids,gate:added.access.entry,added:true,scope:'游戏村口接驳场'}
+   }
+   if(entrances){
+    const ref=added??villages.find(v=>v.town===town&&v.village===village)
+    assert.equal(ref.stop,stop)
+    const entries=[ref.access,ref.alternate].filter(Boolean)
+    assert.deepEqual(entrances,entries.map(e=>e.id??e.entry))
+    for(const e of entries){
+     assert.ok(e.metres<=650,stop)
+     if(e.id)assert.equal(byId.get(e.id)?.town,ref.mapTown??town)
+     else assert.ok(e.roadId&&e.wayId,stop)
+    }
+    return {stop,town,village,ids,added:!!added,options:entries.map(e=>({id:e.id??e.roadId,entry:e.entry})),scope:ref.access.id?'街段入口':'村道入口'}
+   }
    const node=nodes.find(n=>n.town===town&&n.name===village)
    if(ids.length){
     const original=previous.get(town+village)
@@ -379,9 +458,11 @@ try{
     const r=q.routeBetween(a,b)
     return r.ok&&!r.ferries?.length&&r.distance<=800&&q.inspectPath(r.path,.25).ok?Math.ceil(r.distance):null
    }
-   return checks.map(({stop,ids,gate})=>platforms.filter(s=>s.name===stop).map(({door})=>{
-    for(const id of ids.length?ids:['门楼']){
-     const entry=ids.length?q.getStreet(id).entry:gate
+   return checks.map(({stop,ids,gate,options})=>platforms.filter(s=>s.name===stop).map(({door})=>{
+    const dist=p=>Math.hypot(p.entry[0]-door[0],p.entry[1]-door[1])
+    const entries=options?options.slice().sort((a,b)=>dist(a)-dist(b)):
+     ids.length?ids.map(id=>({id,entry:q.getStreet(id).entry})):[{id:'门楼',entry:gate}]
+    for(const {id,entry} of entries){
      const out=walk(door,entry),back=walk(entry,door)
      if(out!==null&&back!==null)return {id,out,back}
     }
@@ -389,16 +470,40 @@ try{
    }))
   },checks)
   const reviewed=[['镇街','村落或社区','入口基准','上批站名','下车站名','停靠线路','站台一步行（米）','站台二步行（米）','检查范围','入口一','入口二','返程一（米）','返程二（米）']]
+  const batch8=[reviewed[0]],batch9=[reviewed[0]]
   const failed=[]
-  for(const [i,{stop,town,village,ids}] of checks.entries()){
+  for(const [i,{stop,town,village,ids,scope,options}] of checks.entries()){
    const sides=results[i]
    if(sides.length!==stationSites[stop].length||sides.some(s=>!s)){failed.push(town+village+' '+stop+' '+JSON.stringify(sides));continue}
    const [a,b]=sides
-   reviewed.push([town,village,ids[0]??'聚落参考点',previous.get(town+village)?.[4]??'',stop,linesAt(stop).map(l=>l.id).join('、'),
-    a.out,b?.out??'',!ids.length?'游戏村口接驳场':b?'两侧站台':'往返共用站台',a.id,b?.id??'',a.back,b?.back??''])
+   const table=checks[i].added?batch9:scope?batch8:reviewed
+   table.push([town,village,options?.[0].id??ids[0]??(checks[i].added?'村口门楼':'聚落参考点'),previous.get(town+village)?.[4]??'',stop,linesAt(stop).map(l=>l.id).join('、'),
+    a.out,b?.out??'',scope??(!ids.length?'游戏村口接驳场':b?'两侧站台':'往返共用站台'),a.id,b?.id??'',a.back,b?.back??''])
   }
   assert.deepEqual(failed,[])
-  assert.equal(results.flat().length,232)
+  assert.equal(reviewed.length,124)
+  assert.equal(batch8.length,111)
+  assert.equal(batch9.length,194)
+  assert.equal(results.flat().length,452+2*ninth.length-courtRows.length)
+  for(const {stop,access} of additions){
+   const sides=stops.filter(s=>s.name===stop)
+   assert.equal(sides.length,2)
+   for(const s of sides)assert.ok(await p.evaluate(({entry,door})=>{
+    const q=window.quanzhou
+    return [[entry,door],[door,entry]].every(([a,b])=>{
+     const r=q.routeBetween(a,b)
+     return r.ok&&!r.ferries?.length&&r.distance<=800&&q.inspectPath(r.path,.25).ok
+    })
+   },{entry:access.entry,door:s.door}),stop)
+  }
+  for(const {stop,access,town} of extras){
+   const street=byId.get(access.id)
+   assert.equal(street?.town,town)
+   const pair=stops.filter(s=>s.name===stop)
+   assert.equal(pair.length,2)
+   for(const platform of pair)assert.ok(await approach(candidates([street],[platform])),stop)
+  }
+  console.log('Checked',villageRoads.size*2,'platforms with village road entrances, including both walking directions')
   console.log('Verified',checks.length,'villages,',results.flat().length*2,'walks, longest',Math.max(...results.flat().flatMap(r=>[r.out,r.back])),'m')
   const towns=Object.groupBy(entrances,e=>e.district+e.town)
   assert.equal(Object.keys(towns).length,100)
@@ -410,7 +515,7 @@ try{
    rows.push([town,name,...door.map(n=>n.toFixed(2)),street.name,street.id,metres,'通过'])
   }
   if(process.argv.includes('--write-access')){
-   for(const [file,table] of [['镇街步行接入',rows],['南安村落步行复核',reviewed]]){
+   for(const [file,table] of [['镇街步行接入',rows],['第九批村居步行复核',batch9]]){
     const csv=table.map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n')
     await writeFile('tests/bus/'+file+'.csv','\uFEFF'+csv+'\r\n')
    }
@@ -433,7 +538,7 @@ try{
   const missing=stopNames.filter(s=>audit.names.filter(n=>n===s).length!==stationSites[s].length)
   console.log('百镇漫游',JSON.stringify({...audit,names:undefined,missing}))
   assert.deepEqual([audit.world.towns,audit.world.streets,audit.world.ferries],[100,16012,2])
-  assert.deepEqual([audit.count,audit.shelters,audit.dual],[1002,990,990])
+  assert.deepEqual([audit.count,audit.shelters,audit.dual],[1524,1512,1512])
   assert.ok(audit.worst<=800)
   assert.deepEqual(missing,[]);assert.deepEqual(audit.blocked,[])
   const slopes=await p.evaluate(names=>{
@@ -545,7 +650,7 @@ try{
  await board('钟楼')
  await choose('崇武公交站')
  await snap('to-chongwu')
- for(const [id,name] of [['旅游4路','福厦高铁泉州东站'],['惠安K19路','惠安体育馆'],['惠安K11路','崇武公交站']]){
+ for(const [id,name] of [['21路','海关大楼'],['东西快线','崇武公交站']]){
   await ok();await waitRide(.1)
   assert.equal((await bus()).current.line.id,id)
   await key('Space');await arrival(name)
@@ -563,7 +668,7 @@ try{
  assert.equal((await bus()).current.line.id,'K501路')
  await key('x');await click('[data-exit="泉州行政中心"]');await waitRide(.2)
  await key('Space');await arrival('泉州行政中心')
- await board('惠安动车站');await choose('峰尾诚峰一级渔港码头')
+ await board('惠安动车站');await choose('峰尾诚峰一级渔港码头');await choosePlan('惠安K16路')
  await ok();await waitRide(.1)
  assert.equal((await bus()).current.line.id,'惠安K16路')
  await key('Space');await arrival('泉港六中')
@@ -596,17 +701,17 @@ try{
  assert.equal((await bus()).scene.area,'hills')
  await key('Space');await arrival('眉山乡政府')
  console.log('707 transfer, early alighting and Nanan hill service passed')
- await board('福厦铁路泉州站');await choose('洪梅镇政府');await ok();await waitRide(.1)
+ await board('福厦铁路泉州站');await choose('洪梅镇政府');await choosePlan('K208路');await ok();await waitRide(.1)
  assert.equal((await bus()).current.line.id,'K208路')
- await key('Space');await arrival('洪濑汽车站')
- assert.equal((await bus()).transfer[0].line.id,'南安洪梅班线')
+ await key('Space');await arrival('素雅工业区')
+ assert.equal((await bus()).transfer[0].line.id,'虹山快线')
  await key('Enter');await ok();await waitRide(.1)
  await key('Space');await arrival('洪梅镇政府')
- await board('梅山汽车站');await choose('向阳乡政府');await choosePlan('乐峰街换乘')
+ await board('梅山汽车站');await choose('乐峰街');await choosePlan('南安乐峰班线')
  await ok();await waitRide(.1)
  assert.equal((await bus()).current.line.id,'南安乐峰班线')
  await key('Space');await arrival('乐峰街')
- await key('Enter');await ok();await waitRide(.1)
+ await key('Enter');await choose('向阳乡政府');await ok();await waitRide(.1)
  assert.equal((await bus()).current.line.id,'南安向阳班线')
  assert.equal((await bus()).scene.area,'hills')
  await key('x');await click('[data-exit="乐峰北"]');await waitRide(.1)
@@ -630,12 +735,12 @@ try{
  await p.locator('#busPanel input').fill('省新镇园内村')
  assert.equal(await p.locator('[data-bus-stop]').getAttribute('data-bus-stop'),'省新园内村路口')
  await p.locator('#busPanel input').fill('眉山乡太山村')
- await choose('太山村');await ok();await waitRide(.1)
+ await choose('太山村');await choosePlan('南安117路');await ok();await waitRide(.1)
  assert.equal((await bus()).current.line.id,'南安117路')
  await key('Space');await arrival('天山村委会')
  assert.equal((await bus()).transfer[0].line.id,'眉山接驳')
  await key('Enter');await ok();await waitRide(.1);await key('Space');await arrival('太山村')
- await board('向阳乡政府');await choose('杏田村');await ok();await waitRide(.1)
+ await board('向阳乡政府');await click('[data-bus-tab=lines]');await click('[data-bus-line="向阳接驳"]');await click('[data-bus-node="杏田村"]');await ok();await waitRide(.1)
  await key('x');await click('[data-exit="马迹村"]');await waitRide(.1)
  await key('Space');await arrival('马迹村')
  assert.deepEqual((await bus()).transfer,[])
@@ -653,14 +758,14 @@ try{
  await board('钟楼')
  await p.locator('#busPanel input').fill('五店市')
  await choose('五店市东（石鼓庙）')
- await choosePlan('关帝庙、晋江酒厂换乘')
+ await choosePlan('关帝庙、华洲换乘')
  await snap('wudian')
  assert.ok(await p.evaluate(()=>document.querySelector('.bp-arrival').getBoundingClientRect().bottom<=document.querySelector('.bp-detail').getBoundingClientRect().bottom))
- for(const [id,name] of [['21路','关帝庙'],['K608路','晋江酒厂'],['晋江3路','五店市东（石鼓庙）']]){
+ for(const [id,name] of [['21路','关帝庙'],['K603路','华洲'],['青阳快线','五店市东（石鼓庙）']]){
   await ok();await waitRide(.1)
   assert.equal((await bus()).current.line.id,id)
   await key('Space');await arrival(name)
-  if(id!=='晋江3路'){
+  if(id!=='青阳快线'){
    await key('Enter')
    assert.match(await p.locator('[data-bus-action=ride]').innerText(),/继续/)
   }
@@ -675,7 +780,7 @@ try{
  // Pause a trip with a planned transfer. A change of destination must
  // replace audio/boards and must not offer the previous connection.
  await board('钟楼');await choose('五店市东（石鼓庙）')
- await choosePlan('关帝庙、晋江酒厂换乘')
+ await choosePlan('关帝庙、华洲换乘')
  await ok();await waitRide(.2)
  await key('x');await p.waitForSelector('#brSelect[open]')
  const paused=await bus()
@@ -703,7 +808,35 @@ try{
  await key('x');await click('[data-exit="源和堂1916"]');await waitRide(.2)
  await key('Space');await arrival('源和堂1916')
  console.log('Early alighting, pause, local stops, express return and loop passed')
- for(const line of lines){
+ await board('惠安动车站');await choose('霞峰村')
+ await snap('express-transfer')
+ await ok();await waitRide(.1)
+ assert.equal((await bus()).current.line.id,'惠南快线')
+ await key('Space');await arrival('罗东镇区')
+ assert.equal((await bus()).transfer[0].line.id,'洪梅接驳')
+ await key('Enter');await ok();await waitRide(.1);await key('Space');await arrival('霞峰村')
+ await board('石井客运站');await choose('泉港行政中心');await ok();await waitRide(.1)
+ assert.equal((await bus()).current.line.id,'环湾快线')
+ await key('x');await click('[data-exit="惠安汽车南站"]');await waitRide(.1)
+ await key('Space');await arrival('惠安汽车南站')
+ assert.deepEqual((await bus()).transfer,[])
+ console.log('Express transfers, mid-trip alighting and new interchange passed')
+ await board('格头村');await choose('晋江博物馆');await snap('dongtian-plan')
+ await ok();await waitRide(.1)
+ assert.equal((await bus()).current.line.id,'东田山乡接驳')
+ await key('Space');await arrival('南安客运中心站')
+ assert.equal((await bus()).transfer[0].line.id,'青阳快线')
+ await key('Enter');await ok();await waitRide(.1);await key('Space');await arrival('晋江博物馆')
+ await board('西坑村');await choose('南安客运中心站');await ok();await waitRide(.1)
+ await key('x');await click('[data-exit="东田美洋小学"]');await waitRide(.1)
+ await key('Space');await arrival('东田美洋小学')
+ assert.deepEqual((await bus()).transfer,[])
+ await key('Enter');await choose('雪峰村');await ok();await waitRide(.1)
+ await key('Space');await arrival('雪峰村')
+ console.log('Dongtian villages, school alighting and direct return passed')
+ for(const [index,line] of lines.entries()){
+  // Refresh the WebGL context periodically during the full network sweep.
+  if(index%48===0){await p.goto('about:blank');await start()}
   const from=line.loop?line.stops.at(-1):line.stops[0],to=line.loop?line.stops[0]:line.stops.at(-1)
   await board(from)
   await click('[data-bus-tab=lines]')
