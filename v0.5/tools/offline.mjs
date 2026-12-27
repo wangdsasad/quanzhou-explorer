@@ -7,12 +7,16 @@ import {auditFootage,footageDigest} from './check-footage.mjs'
 import {checkTransport} from './check-transport.mjs'
 import {verifyTowns} from './check-towns.mjs'
 import {readFile,writeFile,rename,unlink,readdir} from 'node:fs/promises'
-import {resolve} from 'node:path'
+import {resolve,basename,dirname} from 'node:path'
 
 const root=process.cwd()
 const sample=process.argv.includes('--west100')
 if(candidate&&sample)throw Error('Candidate target is the main game only')
-const outputPath=resolve(root,sample?'tests/integration/west100-v05.html':game)
+const target=sample?'tests/integration/west100-v05.html':game
+// Stage a standalone preview on another volume when space is tight. Keep
+// candidate builds and normal release locations unchanged by default.
+const previewDir=!candidate&&process.env.QZ_OFFLINE_PREVIEW
+const outputPath=previewDir?resolve(previewDir,basename(target)):resolve(root,target)
 let footage
 if(!sample){
  footage=await auditFootage({allowSourceIndex:!candidate})
@@ -75,7 +79,7 @@ if(!sample)await checkBuildScene('offline')
 if(!check){
  // Publish only a fully written, verified file. Leave an existing playable
  // release intact if validation or writing the replacement fails.
- const pending=resolve(root,'tests/integration/.offline-'+process.pid+'.tmp')
+ const pending=resolve(previewDir?dirname(outputPath):resolve(root,'tests/integration'),'.offline-'+process.pid+'.tmp')
  try{
   await writeFile(pending,html,{encoding:'utf8',flag:'wx'})
   const sha=createHash('sha256').update(html).digest('hex')
