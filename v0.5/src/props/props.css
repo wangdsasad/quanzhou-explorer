@@ -26,6 +26,12 @@
 #props #propStow{padding:4px;color:#e4eadc}
 #propHint{color:#b1dbcf;font-size:12px;margin:2px 3px 9px;line-height:19px;white-space:nowrap}
 #propHint.hit{color:#ffdb89}
+#propPlace:not([hidden]){display:flex;gap:4px;margin-top:5px}
+#props #propPlace button{flex:1;padding:6px 0;background-color:#ffffff0e;color:#c6ede1}
+#props #propPlace button:hover{background-color:#ffffff22}
+#props #propSnapshot{padding:7px;width:100%;color:#ffdc9e}
+#props [hidden]{display:none}
+body:has(#propDetails:not([hidden]) #propMode:not([hidden])) #terrainMeter kbd{display:none}
 #props .propActions button{padding:0 9px;height:34px;background:#ffffff12;flex:1;font-weight:600;touch-action:none}
 #props .propActions button:hover{background:#ffffff25}
 #props #propUse{position:relative;background:#ffdb9e;color:#143c35;overflow:hidden;isolation:isolate}

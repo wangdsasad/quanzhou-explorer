@@ -35,7 +35,7 @@ function reach(upper:T.Group,lower:T.Group,end:T.Vector3,pole:T.Vector3,a:number
 }
 const forward=new T.Vector3(0,0,1)
 // The model origin is the main grip. Optional second grip is model-local.
-export interface CarryPose {model:T.Group,lift:number,support?:T.Vector3,turn:number}
+export interface CarryPose {model:T.Group,lift:number,grip?:T.Vector3,support?:T.Vector3,turn:number,crouch?:number}
 const portraitPoses=[
   {turn:-.1,tilt:0,spread:.135,toe:.055,wrist:[[-.166,.352,.128],null]},
   {turn:.14,tilt:.062,spread:.095,toe:-.082,wrist:[[-.057,.057,.171],[.032,.026,.195]]},
@@ -399,11 +399,13 @@ export function traveler(outfit=0x28675e,hero=true,hat=0xffcc6b,style=0,id=0,exp
     hip=Math.min(hip,fy+Math.sqrt(Math.max(.24,.821**2-u*u-v*v)))
    }
   }
-  const hipZ=-.214*seat
+  const crouch=(carry?.crouch??0)*(1-air)*(1-seat)
+  const hipZ=-.214*seat-.125*crouch
+  hip-=.32*crouch
   hips.position.set(hipX,hip,hipZ)
   hips.rotation.set(.016,yaw,(.032-.063*run)*sway+.018*idleShift,'YXZ')
   body.position.copy(hips.position)
-  body.rotation.set(forwardLean,shoulderYaw,lean-.09*midway*mountSide,'YXZ')
+  body.rotation.set(forwardLean+.55*crouch,shoulderYaw,lean-.09*midway*mountSide,'YXZ')
   head.rotation.set(-forwardLean*.72-.026*air+.013*breath*idle,
    m.glance*.76+.15*m.avoid+.16*idle*sin(time*.68+id)*sin(time*.38)-shoulderYaw*.43,-lean*.48,'YXZ')
   // Aim only the upper body. This preserves planted feet while looking
@@ -430,8 +432,9 @@ export function traveler(outfit=0x28675e,hero=true,hat=0xffcc6b,style=0,id=0,exp
    if(carry&&(i===-1||carry.support)){
     const {model,turn}=carry
     hand.visible=false;fist.visible=true
-    if(i===-1)fist.position.copy(model.position)
-    else fist.position.copy(carry.support!).applyQuaternion(model.quaternion).add(model.position)
+    const hold=i===-1?carry.grip:carry.support
+    if(hold)fist.position.copy(hold).applyQuaternion(model.quaternion).add(model.position)
+    else fist.position.copy(model.position)
     fist.rotation.set(0,turn,0)
     wrist.copy(fist.position).addScaledVector(axis.subVectors(arm.position,fist.position).normalize(),.038)
     outward.set(i*.66,-1,-.25).applyAxisAngle(T.Object3D.DEFAULT_UP,turn)

@@ -3,7 +3,7 @@ import {pathToFileURL} from 'node:url'
 import {resolve} from 'node:path'
 import {mkdir,writeFile} from 'node:fs/promises'
 import assert from 'node:assert/strict'
-const dir='tests/props'
+const dir=process.env.PROPS_SHOTS||'tests/props'
 await mkdir(dir,{recursive:true})
 const browser=await chromium.launch({channel:process.env.BROWSER||'chrome',args:['--enable-gpu','--ignore-gpu-blocklist','--enable-unsafe-swiftshader']})
 const errors=[],results={}

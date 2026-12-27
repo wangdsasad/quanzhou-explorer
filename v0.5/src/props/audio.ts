@@ -1,13 +1,13 @@
 import {random} from '../geometry'
 
-type Cue='pop'|'splash'|'light'|'lift'|'bloom'|'crackle'
+type Cue='pop'|'splash'|'light'|'lift'|'bloom'|'crackle'|'sizzle'|'pulse'
 // Share the existing unlocked game context. Generate short one-shots once,
 // so the offline build needs neither audio downloads nor a second mixer.
 export function propSounds(context:()=>AudioContext|undefined){
  const buffers=new Map<Cue,AudioBuffer>()
  const rng=random(22878)
- const times={pop:.19,splash:.44,light:.22,lift:1.12,bloom:1.65,crackle:.09}
- const gains={pop:.24,splash:.26,light:.15,lift:.13,bloom:.4,crackle:.079}
+ const times={pop:.19,splash:.44,light:.22,lift:1.12,bloom:1.65,crackle:.09,sizzle:.46,pulse:.15}
+ const gains={pop:.24,splash:.26,light:.15,lift:.13,bloom:.4,crackle:.079,sizzle:.106,pulse:.145}
  function create(ctx:AudioContext,cue:Cue){
   const duration=times[cue],rate=ctx.sampleRate
   const buffer=ctx.createBuffer(1,Math.floor(duration*rate),rate)
@@ -20,7 +20,14 @@ export function propSounds(context:()=>AudioContext|undefined){
    if(rng()<.00054)crack=rng()
    crack*=.990
    let v=0
-   if(cue==='pop'){
+   if(cue==='sizzle'){
+    v=(.68*r+.65*mid+2.2*low+crack*1.54*(r-mid))*sin(PI*u)**2
+   }else if(cue==='pulse'){
+    phase+=2*PI*(112+142*exp(-65*t))/rate
+    const snaps=exp(-220*abs(t-.019))+.72*exp(-205*abs(t-.044))
+    v=(.37*sin(phase)+4*low+mid)*exp(-29*t)+.49*r*exp(-120*t)
+      +(.54*r+mid+2.1*low)*snaps+.25*(r+2*mid)*exp(-17*t)
+   }else if(cue==='pop'){
     phase+=2*PI*(103+536*exp(-42*t))/rate
     v=(sin(phase)*.82+mid)*exp(-20*t)
    }else if(cue==='splash'){

@@ -2,10 +2,15 @@ import './props.css'
 import * as T from 'three'
 import type {CarryPose} from '../actors'
 import {sin,cos,clamp} from '../geometry'
-import {dispenser,fireTube,sparkler} from './models'
+import {dispenser,fireTube,paletteFor,skinID,sparkler,type SkinID} from './models'
 import {makeSoup,type Surface} from './soup'
 import {makeSparks} from './sparks'
 import {propSounds} from './audio'
+import {festival} from './festival'
+import {festivalMenu} from './festivalMenu'
+import {pieces} from './festivalCatalog'
+import {isHand,isLandscape} from './festivalTypes'
+import {showPlan,type ShowTicket} from './show'
 
 const names=['','四果汤发射器','手持仙女棒','升空烟花']
 const flowers=['金丝垂柳','刺桐花开','海丝星环']
@@ -16,12 +21,18 @@ const shell=()=>({origin:new T.Vector3(),path:new T.Vector3(),p:new T.Vector3(),
 type Rocket=ReturnType<typeof shell>
 const flightTime=1.32
 export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCanvasElement,world:Surface,
- audio:{unlock:()=>void,context?:AudioContext},notify:(s:string)=>void){
+ audio:{unlock:()=>void,context?:AudioContext},notify:(s:string)=>void,pause:()=>void){
  const panel=$('props'),details=$('propDetails'),use=$('propUse'),mode=$('propMode'),hint=$('propHint')
  const slots=Array.from(panel.querySelectorAll<HTMLButtonElement>('[data-prop]'))
  const power=use.querySelector('i')!,act=use.querySelector('span')!,variant=mode.querySelector('span')!
  const sound=propSounds(()=>audio.context)
+ const fest=festival(scene,cam,canvas,world,sound,notify)
+ const book=festivalMenu(n=>equip(4,n),pause)
+ const place=$('propPlace'),snapshot=$('propSnapshot'),photoFire=$('photoFire')
+ let festivalView=0
  const tip=new T.Vector3(),offset=new T.Vector3(),skyPoint=new T.Vector3()
+ let skin:SkinID='plain'
+ const guns=new Map<SkinID,ReturnType<typeof dispenser>>()
  let gun:ReturnType<typeof dispenser>|undefined,wand:ReturnType<typeof sparkler>|undefined,tube:ReturnType<typeof fireTube>|undefined
  let soup:ReturnType<typeof makeSoup>|undefined,sparks:ReturnType<typeof makeSparks>|undefined
  let carry:CarryPose|undefined,available=false,id=0,rapid=false,flower=0
@@ -30,16 +41,24 @@ export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCan
  let launched=0,bursts=0,lastFlower='',now=0,rocketWait=0
  const rockets=Array.from({length:3},shell)
  function cancel(){held=pending=false;charge=0}
- function equip(next:number){
+ function title(){
+  if(id===4)return fest.showName||pieces[fest.selected-1][0]
+  return id===1&&skin!=='plain'?paletteFor(skin).name+'·发射器':names[id]
+ }
+ function equip(next:number,choice:number=fest.selected,ticket?:ShowTicket){
   if(next&&!available)return
+  if(id===4)fest.stow()
   cancel();carry?.model.removeFromParent();carry=undefined
   id=next;wait=kick=fuse=burning=wave=sparksDue=0
   soup?.hideSight()
   if(id){
    audio.unlock()
-   if(id===1){
-    gun??=dispenser()
+   if(id===4)fest.select(choice,ticket)
+   else if(id===1){
+    gun=guns.get(skin)
+    if(!gun){gun=dispenser(skin);guns.set(skin,gun)}
     soup??=makeSoup(scene,world,sound)
+    soup.setSkin(skin)
     carry={model:gun.model,lift:0,support:gun.support,turn:0}
    }else{
     sparks??=makeSparks(scene,canvas,cam)
@@ -47,19 +66,33 @@ export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCan
     if(id===3)tube??=fireTube()
     carry={model:id===2?wand!.model:tube!.model,lift:0,turn:0}
    }
-   carry.model.name=names[id]
+   if(carry)carry.model.name=title()
   }
   for(const b of slots)b.setAttribute('aria-pressed',String(Number(b.dataset.prop)===id))
-  set($('propName'),names[id]);details.hidden=!id;mode.hidden=id===2
+  set($('propName'),title());details.hidden=!id;mode.hidden=id===2
+  place.hidden=true;set(photoFire,'放烟花　J')
   if(id)display()
+ }
+ function setSkin(value:string){
+  const next=skinID(value)
+  if(next===skin)return
+  skin=next
+  if(id===1)equip(1)
+ }
+ function prepareShow(value:string,onStart:()=>boolean,onFinish:()=>void){
+  const plan=showPlan(value)
+  if(!available||fest.activeShow||!plan)return false
+  equip(4,plan.members[0][0],{plan,onStart,onFinish})
+  return true
  }
  function reset(){
   equip(0)
   for(const r of rockets)r.age=-1
-  soup?.clear();sparks?.clear();shoulder=sky=rocketWait=0
+  soup?.clear();sparks?.clear();fest.reset();shoulder=sky=rocketWait=festivalView=0
  }
  function change(){
   if(id===2||!id)return
+  if(id===4){if(!fest.showName)equip(4,fest.selected%pieces.length+1);return}
   cancel()
   if(id===1)rapid=!rapid
   if(id===3)flower=(flower+1)%flowers.length
@@ -68,7 +101,8 @@ export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCan
  function down(){
   if(!available||!id||held)return
   audio.unlock()
-  if(id===1){
+  if(id===4)fest.use()
+  else if(id===1){
    held=true
    if(rapid)pending=true
   }else if(id===2){
@@ -86,6 +120,13 @@ export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCan
   const shooting=id===1,firing=id===3
   const hit=shooting&&!!soup?.lastHit&&now-soup.hitTime<.86
   hint.classList.toggle('hit',hit)
+  if(id===4){
+   const h=fest.hud()
+   set($('propName'),title());mode.hidden=!!fest.showName
+   set(hint,h.note);set(act,h.label);set(variant,'下一款');set(photoFire,h.label+'　J')
+   power.style.transform='scaleX('+h.progress+')';place.hidden=!fest.placing
+   return
+  }
   set(hint,shooting?(held&&!rapid?'预计落点 · '+soup!.target+' '+soup!.distance.toFixed(1)+' 米':hit?'命中'+soup!.lastHit+' · '+(rapid?'按住连续发射':'按住蓄力，松开发射'):
    rapid?'拖动瞄准，按住连续发射':'拖动瞄准，按住蓄力后松开'):
    firing?(fuse?'引线已点燃':rocketWait?'烟花升空中…':'拖动选方向，按 P 可合影'):
@@ -96,17 +137,28 @@ export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCan
  }
  function key(k:string,photo:boolean){
   if(photo){
-   if(k==='KeyJ'&&id===3)down()
+   if(k==='KeyJ'&&(id===3||id===4))down()
    return
   }
-  if(['Digit1','Digit2','Digit3'].includes(k)){
+  if(k==='Digit4')openBook()
+  else if(id===4&&k==='KeyI')fest.adjust(0)
+  else if(id===4&&(k==='BracketLeft'||k==='BracketRight'))fest.adjust(k==='BracketLeft'?-.5:.5)
+  else if(['Digit1','Digit2','Digit3'].includes(k)){
    if(!available)notify('按 E 下车，站稳后即可使用道具')
    else equip(Number(k.at(-1)))
   }else if(k==='KeyX')equip(0)
   else if(k==='KeyL')change()
   else if(k==='KeyJ')down()
  }
- slots.forEach(b=>b.onclick=()=>equip(Number(b.dataset.prop)))
+ function openBook(){
+  if(available)book.open(fest.selected)
+  else notify('按 E 下车，站稳后即可使用道具')
+ }
+ slots.forEach(b=>b.onclick=()=>b.dataset.prop==='4'?openBook():equip(Number(b.dataset.prop)))
+ $('propNear').onclick=()=>fest.adjust(-.5)
+ $('propFar').onclick=()=>fest.adjust(.5)
+ $('propTurn').onclick=()=>fest.adjust(0)
+ snapshot.onclick=fest.save
  $('propStow').onclick=()=>equip(0)
  $('photoFire').onclick=down
  mode.onclick=change
@@ -128,6 +180,11 @@ export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCan
   now=t
   wait=Math.max(0,wait-dt);rocketWait=Math.max(0,rocketWait-dt)
   kick*=Math.exp(-dt*13)
+  if(id===4){
+   const turn=clamp(Math.atan2(sin(yaw-heading),cos(yaw-heading)),-.55,.55)
+   root.rotation.y=yaw-turn
+   return fest.pose(dt,t,root,yaw,pitch,turn)
+  }
   if(!carry)return
   aimYaw=id===2?heading:yaw
   const delta=Math.atan2(sin(aimYaw-heading),cos(aimYaw-heading))
@@ -164,11 +221,15 @@ export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCan
   const blend=1-Math.exp(-dt*9)
   sky+=((id===3?1:0)-sky)*blend
   shoulder+=((id===1?1:0)-shoulder)*blend
-  if(sky<.001&&shoulder<.001)return
+  festivalView+=((id===4?1:0)-festivalView)*blend
+  if(sky<.001&&shoulder<.001&&festivalView<.001)return
+  // On narrow screens move the camera behind the diagonal plume while
+  // keeping the avatar and all in-flight stars on the original bearing.
+  const align=fest.selected===21?clamp((1.24-cam.aspect)/.78,0,1):0
   // Look past the overhanging canopy from a low, off-centre angle. The
   // first obstruction shortens the entire sideways camera movement.
   if(back>1.4){
-   const shift=Math.min(1.48,back*.23)*shoulder+Math.min(3.27,back*.47)*sky
+   const shift=Math.min(1.48,back*.23)*shoulder+Math.min(3.27,back*.47)*sky+Math.min(2,back*.36)*(1-1.56*align)*festivalView
    const height=Math.min(1.1,back*.17)*shoulder-Math.min(1.37,back*.19)*sky
    let fraction=0
    for(let j=1;j<=18;j++){
@@ -179,12 +240,25 @@ export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCan
     fraction=k
    }
    cam.translateX(shift*fraction);cam.translateY(height*fraction)
-   cam.rotateY(Math.atan2(shift*fraction,back+4+6*sky))
+   cam.rotateY(Math.atan2(shift*fraction,back+4+6*sky-(isHand(fest.selected)?3:1)*festivalView)-.172*align*festivalView)
    cam.rotateX(-Math.atan2(1.1*shoulder*fraction,back+.6))
   }
   if(sky>=.001){
    cam.rotateX(sky*(.15-.64*clamp(pitch,-.22,.18)))
    cam.fov+=sky*9;cam.updateProjectionMatrix()
+  }
+  if(festivalView>=.001){
+   const n=fest.selected,wide=isLandscape(n)
+   // Favour the moving detail above the hands, with room for the full
+   // canopy on large pieces. Avoid further magnification at near walls.
+   const hand=isHand(n)
+   const aim=fest.showName?.11:n===21?.235:n===26?.295:n===23||n===24||n===32||n===33?-.169:wide?.078:hand?-.076:-.07
+   cam.rotateX(festivalView*(aim-.55*clamp(pitch,-.23,.18)))
+   const narrow=clamp((1.3-cam.aspect)/.8,0,1)
+   const close=n>=28&&n<=30?-22:n===27||n===32||n===33?-17:hand?-13:-9
+   const extra=fest.showName?6:n===21?5:n===26?9:wide?2:close*clamp((back-2)/2,0,1)
+   cam.fov+=festivalView*(extra*(1-narrow)+narrow*9)
+   cam.updateProjectionMatrix()
   }
   cam.updateMatrixWorld()
  }
@@ -234,6 +308,10 @@ export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCan
  }
  function tick(dt:number,t:number,root:T.Group,photo:boolean,clean:boolean){
   now=t;sparks?.setTime(t)
+  fest.tick(dt,root,photo,clean)
+  if(id===4)display()
+  if(snapshot.hidden===fest.snapshot)snapshot.hidden=!fest.snapshot
+  if(fest.snapshot)set(snapshot,'保存'+(fest.shotName||'拍立得')+'快照')
   if(soup&&(id===1||soup.active))soup.tick(dt,t)
   if(carry){
    tip.copy(id===1?gun!.tip:id===2?wand!.tip:tube!.tip)
@@ -265,7 +343,10 @@ export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCan
   fireworks(dt)
   sparks?.flush()
  }
- return {key,release,cancel,enable,reset,pose,camera,tick,get id(){return id},
-  get state(){return {id,name:names[id],held,rapid,charge,burning,fuse,flower:flowers[flower],launched,bursts,lastFlower,
+ return {key,release,cancel,enable,reset,pose,camera,tick,setSkin,prepareShow,get id(){return id},
+  get showActive(){return !!fest.activeShow},
+  menuFrame:book.frame,capture:fest.capture,interact:fest.interact,
+  get state(){return {id,name:title(),skin,preparingShow:fest.preparingShow,activeShow:fest.activeShow,
+   festival:fest.state,held,rapid,charge,burning,fuse,flower:flowers[flower],launched,bursts,lastFlower,
    rockets:rockets.filter(r=>r.age>=0).length,sparks:!!sparks?.active,tip:tip.toArray(),soup:soup?.state}}}
 }

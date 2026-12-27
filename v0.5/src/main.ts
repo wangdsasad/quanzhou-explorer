@@ -73,7 +73,7 @@ function notify(msg:string){
 function shortcuts(items:string[][]){return items.map(([k,v])=>'<span><kbd>'+k+'</kbd>'+v+'</span>').join('')}
 const info=[['W A S D','移动'],['Shift','奔跑'],['空格','跳跃'],['E','骑车 / 下车'],['拖动','环顾'],['滚轮','拉近 / 拉远'],['W / S','加速 / 刹车倒车'],['A / D','转向'],['F','沿西街巡航'],['空格','手刹'],['M','地图 / 快速前往'],['N','切换时段'],['P','拍照 / 退出拍照'],['R','复位到钟楼'],['H','打开操作指南'],['V','上帝飞行 / 返回原位'],['Enter','飞行时安全落地'],['空格','飞行时慢速精检'],['U','隐藏 / 恢复界面'],['B','切换晴雨'],['Esc','关闭面板'],['Q / E','拍照时升降'],['Enter','拍照时保存'],['双击','镜头回正'],['C','选择角色']]
 $('keys').innerHTML=shortcuts([...info,['O','公交线路和站点'],['Enter','站旁乘车 / 继续换乘'],['X','乘车时选择中途站'],['空格','跳过车程 / 下一站'],['B','码头登船 / 靠岸下船'],['空格','切换渡运倍速'],['R','航行中返航'],['Y','四果汤店接单'],['G','航拍 / 落地'],['1 / 2 / 3','航拍近、中、远景'],['Z / Q','按住缓步 / 慢跑'],['T','切换跟随距离'],['K','游戏音效开关'],
- ['1','步行 · 四果汤发射器'],['2','步行 · 手持仙女棒'],['3','步行 · 升空烟花'],['J','使用 / 按住蓄力后松开'],['L','切换发射模式或烟花花型'],['X','收起道具'],['P → J','装备烟花后取景燃放'],['C','持道具拍照时显隐人物']])
+ ['1','步行 · 四果汤发射器'],['2','步行 · 手持仙女棒'],['3','步行 · 升空烟花'],['4','步行 · 烟花工坊（34 款）'],['[ / ]','调整摆放距离'],['I','旋转地面烟花'],['J','使用 / 按住蓄力后松开'],['L','切换发射模式或烟花花型'],['X','收起道具'],['P → J','装备烟花后取景燃放'],['C','持道具拍照时显隐人物']])
 function hints(ride:boolean){
  const tips=$('tips')
  tips.innerHTML=shortcuts(ride?[['W S','加减速'],['A D','转向'],['空格','手刹']]:[info[0],info[1],info[2]])
@@ -250,7 +250,7 @@ async function start(){
  const steps=makeFootsteps(scene,data,area)
  const props=createProps(scene,cam,world,{
   walls:{obstructed:(x,z,y,r)=>walls.obstructed(x,z,y-terrainY(x,z),r)},floor:groundAt,structure:(x,z,y)=>region.cameraWall(x,z,y-terrainY(x,z)),
-  bike,people:pedestrians.people,splash:pedestrians.splash},steps,notify)
+  bike,people:pedestrians.people,splash:pedestrians.splash},steps,notify,pauseInput)
  const wharf=expansionPlaces.find(p=>p.id==='fz-donghai-wharf')
  const motion=new Locomotion((x,z)=>surfaceAt(x,z,localLevel()),(x,y,z,strength,side)=>{
   const deck=wharf!==undefined&&abs(y-terrainY(x,z)-.06)<.001&&hypot(x-wharf.x,z-wharf.z)<36
@@ -273,7 +273,7 @@ async function start(){
  function clearBike(x:number,z:number,a:number){
   return [-.56,0,.56].every(d=>!walls.obstructed(x+d*sin(a),z+d*cos(a),0,.34)&&region.floor(x+d*sin(a),z+d*cos(a))!==null)
  }
- function spawn(i=0,landmark=-1,landing?:{x:number,z:number,a:number}){
+ function spawn(i=0,landmark=-1,landing?:{x:number,z:number,a:number},parkLeft=false){
   ridge.stop()
   props.reset();life.clear()
   const [,u,v,b]=places[i]
@@ -284,7 +284,7 @@ async function start(){
   brakeToPark=false;transfer=undefined;motion.reset(x,z,floor,a)
   hudTime=-1;drag=false;$('notice').style.opacity='0'
   bike.visible=false
-  for(const offset of [1.47,-1.47,2.1,-2.1]){
+  for(const offset of parkLeft?[-2.8,-2.1,-1.47,2.1]:[1.47,-1.47,2.1,-2.1]){
    const u=x-cos(a)*offset,v=z+sin(a)*offset
    if(clearBike(u,v,a+.88)){
     bike.position.set(u,(groundAt(u,v)??floor)+.009,v);bike.rotation.set(-Math.atan(grade(u,v,a+.88)),a+.88,0,'YXZ');bike.visible=true
@@ -306,6 +306,10 @@ async function start(){
   follow.streetLift=.239
   follow.wheel(365)
   tracking=false
+ }else if(location.hash==='#fireworks'&&!previewCast){
+  // Use the existing open forecourt so passing traffic and pedestrians
+  // won't obscure the low jets. Ordinary street starts stay unchanged.
+  spawn(0,0,undefined,true)
  }else spawn(previewCast?1:0)
  let rideHintTime=-8,blockedTime=0
  function setRidingUI(){
@@ -1575,7 +1579,7 @@ async function start(){
    yaw=oldYaw;cam.fov=60;cam.updateProjectionMatrix()
   }
   $('hud').hidden=photo;$('photo').hidden=!photo
-  $('photoPerson').hidden=!props.id;$('photoFire').hidden=props.id!==3
+  $('photoPerson').hidden=!props.id;$('photoFire').hidden=props.id!==3&&props.id!==4
   showPhotographer(!photo||!!props.id)
   if(ride)bike.visible=!photo
   $('notice').style.opacity='0'
@@ -1599,10 +1603,11 @@ async function start(){
  }
  $('shoot').onclick=shoot
  const pickRay=new T.Raycaster(),pickAt=new T.Vector2()
- let busPointer:Pair|undefined
+ let busPointer:Pair|undefined,propPointer:Pair|undefined
  world.addEventListener('pointerup',e=>{
-  const start=busPointer
-  busPointer=undefined
+  const start=busPointer,click=propPointer
+  busPointer=propPointer=undefined
+  if(click&&!sailing&&!god.active&&!air.active&&hypot(e.clientX-click[0],e.clientY-click[1])<=5&&props.interact(e.clientX,e.clientY))return
   if(!start||sailing||photo||god.active||air.active||hypot(e.clientX-start[0],e.clientY-start[1])>5)return
   const p=transit.nearby()
   if(!p)return
@@ -1611,12 +1616,13 @@ async function start(){
   if(stations.onDisplay(p,pickRay))$('busNearby').click()
  })
  world.addEventListener('pointerdown',e=>{
+  propPointer=e.button===0?[e.clientX,e.clientY]:undefined
   busPointer=e.button===0&&transit.nearby()?[e.clientX,e.clientY]:undefined
   steps.unlock()
   lastPointer=e.pointerId
   if(!air.active&&!god.active&&!explorer.isOpen()){world.setPointerCapture(e.pointerId);drag=true}
  })
- world.addEventListener('lostpointercapture',()=>{drag=false;busPointer=undefined})
+ world.addEventListener('lostpointercapture',()=>{drag=false;busPointer=propPointer=undefined})
  world.addEventListener('pointermove',e=>{
   if(drag&&sailing){ferryOrbit-=e.movementX*.004;ferryLift=clamp(ferryLift+e.movementY*.018,-2.5,10);return}
   if(drag){yaw-=e.movementX*.0041;if(photo)pitch=clamp(pitch-e.movementY*.0034,-1.55,1.55);else follow.tilt(-e.movementY*.0034);lastDrag=time}
@@ -1693,7 +1699,7 @@ async function start(){
   keys.add(k)
   if(e.repeat)return
   if(!god.active&&!air.active&&!photo){
-   if(k==='KeyL'){hill.open();return}
+   if(k==='KeyL'&&![1,3,4].includes(props.id)){hill.open();return}
    if(['KeyW','KeyS','KeyA','KeyD','Space','ArrowUp','ArrowDown','ArrowRight','ArrowLeft','Escape'].includes(k))ridge.stop()
    if(k==='KeyO'){transit.open();return}
    if(k==='Enter'&&transit.nearby()){
@@ -2059,6 +2065,7 @@ async function start(){
  let lastSun=-1,lastSize='',wasAir=false
  function frame(now:number){
   requestAnimationFrame(frame)
+  if(props.menuFrame(max(0,(now-last)/1000))){last=now;return}
   if(hill.active){last=now;return}
   if(shop.active){last=now;shop.frame(now);return}
   if(transit.frame(now)){last=now;return}
@@ -2122,6 +2129,7 @@ async function start(){
   uplight.intensity=clamp((abs(hour-12)-5.6)*1.5,0,1)*145;ui()
   if(!bootTimes.firstFrame)markBoot('draw')
   draw()
+  props.capture()
   if(air.active){
    if(relief){eye.copy(orbitEye);cam.quaternion.copy(orbitRotation);cam.updateMatrixWorld()}
    air.readout(region.levels[air.current])
@@ -2207,7 +2215,8 @@ async function start(){
  }
  const streetStart=location.hash.startsWith('#street=')||location.hash.startsWith('#footage=')
  if(!previewCast&&!streetStart){
-  if(relief&&location.hash==='#qingyuan')walkRidge(ridge.stops[3],1)
+  if(location.hash==='#fireworks'){hour=20;tracking=false}
+  else if(relief&&location.hash==='#qingyuan')walkRidge(ridge.stops[3],1)
   else if(relief&&location.hash==='#downhill')walkRidge(ridge.end,-1)
   else if(relief&&location.hash==='#xihu')lakeLook()
   else if(location.hash==='#bus'){
@@ -2221,6 +2230,7 @@ async function start(){
  markBoot('firstFrame')
  if(previewCast)choosePlayer()
  else{addEventListener('hashchange',openStreetHash);if(streetStart)openStreetHash()}
+ if(location.hash==='#fireworks')props.key('Digit4',false)
  $('loading').remove()
 }
 start().catch(e=>{console.error(e);$('loading').querySelector('p')!.textContent='场景载入失败，请确认浏览器已启用 WebGL 2 并刷新。'})

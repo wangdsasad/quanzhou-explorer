@@ -17,6 +17,7 @@
     "test:paving": "node tools/check-storefronts.mjs --paving --west100 && node tools/check-storefronts.mjs --paving",
     "bench:west100": "node tools/bench-west.mjs",
     "test:props": "node tools/check-props.mjs",
+    "test:festival": "node tools/check-festival.mjs",
     "test:crowd": "node tools/check-crowd-flow.mjs && node tools/bench-crowd.mjs && node tools/check-crowd.mjs",
     "audit:crowd": "node --max-old-space-size=6500 tools/audit-crowd.mjs",
     "test:dessert": "node tools/check-dessert.mjs",

@@ -1,6 +1,6 @@
 import * as T from 'three'
 import {Bounds,PI,sin,cos,random,clamp} from '../geometry'
-import {fruit,melon,scoop} from './models'
+import {paletteFor,melon,scoop,type SkinID} from './models'
 
 export type Surface={
  walls:Pick<Bounds,'obstructed'>
@@ -61,7 +61,9 @@ export function makeSoup(scene:T.Scene,world:Surface,sound:(type:'splash'|'pop')
  const ringGeo=new T.RingGeometry(.89,1,36)
  const ring=batch(scene,ringGeo,new T.MeshBasicMaterial({transparent:true,opacity:.78,depthWrite:false,side:T.DoubleSide}),16)
  const {pool,rim}=splashGeometry()
- const syrup=batch(scene,pool,new T.MeshBasicMaterial({color:0x7bdcda,transparent:true,opacity:.43,depthWrite:false}),8)
+ let palette=paletteFor('plain')
+ const glaze=new T.MeshBasicMaterial({color:palette.pool,transparent:true,opacity:.43,depthWrite:false})
+ const syrup=batch(scene,pool,glaze,8)
  const crown=batch(scene,rim,new T.MeshBasicMaterial({vertexColors:true,transparent:true,opacity:.74,
   side:T.DoubleSide,depthWrite:false,forceSinglePass:true}),8)
  const bead=batch(scene,new T.IcosahedronGeometry(1,0),new T.MeshBasicMaterial(),25)
@@ -72,7 +74,18 @@ export function makeSoup(scene:T.Scene,world:Surface,sound:(type:'splash'|'pop')
  let next=0,chunk=0,spot=0,hits=0,shots=0,lastHit:Contact|''='',hitTime=-10
  let person:T.Group|undefined,ground=0,hit:Contact|undefined
  let target:Contact|''='',distance=0
- const aimColor=0xffe298
+ function setSkin(id:SkinID){
+  const next=paletteFor(id)
+  if(next===palette)return
+  palette=next
+  cores.geometry.dispose();cores.geometry=scoop(id)
+  glaze.color.setHex(palette.pool)
+  const colors=rim.getAttribute('color')
+  if(id==='plain')mark.setRGB(.11,.74,.89)
+  else mark.setHex(palette.drop)
+  for(let j=0;j<colors.count;j+=2)colors.setXYZ(j,mark.r,mark.g,mark.b)
+  colors.needsUpdate=true
+ }
  function contact(p:T.Vector3,r:number):Contact|undefined{
   const {x,y,z}=p
   if(walls.obstructed(x,z,y-r,r)||structure(x,z,y))return '墙面'
@@ -138,7 +151,7 @@ export function makeSoup(scene:T.Scene,world:Surface,sound:(type:'splash'|'pop')
    b.age=b.bounces=0;b.h=h+.06;b.spin=(rng()-.5)*20
    const drop=i%3===1||water
    b.kind=drop?0:i%5===0?2:i%2
-   b.c=drop?(i%2?0x83e8ee:0xe9ffff):fruit[i%fruit.length]
+   b.c=drop?(i%2?palette.drop:0xe9ffff):palette.fruit[i%palette.fruit.length]
    b.size=(drop?.037+rng()*.035:b.kind===2?.165:.067+rng()*.042)*Math.sqrt(s)
    b.duration=drop?.33+rng()*.32:1.07+rng()*.94
   }
@@ -153,7 +166,7 @@ export function makeSoup(scene:T.Scene,world:Surface,sound:(type:'splash'|'pop')
   setup(probe,tip,root,yaw,elev,charge)
   if(!hit)trace(probe,3.6)
   target=hit??'';distance=probe.p.distanceTo(tip)
-  const tint=hit==='行人'||hit==='电动车'?0xff8761:hit==='墙面'?0xffb364:aimColor
+  const tint=hit==='行人'||hit==='电动车'?0xff8761:hit==='墙面'?0xffb364:palette.aim
   const steps=clamp(Math.ceil(distance/.52),3,24)
   drawing.rotation.set(0,0,0)
   for(let i=1;i<steps;i++){
@@ -230,7 +243,7 @@ export function makeSoup(scene:T.Scene,world:Surface,sound:(type:'splash'|'pop')
     if(v<=0||v>=1)continue
     drawing.scale.setScalar(q.size*(.18+1.33*v));drawing.updateMatrix()
     ring.setMatrixAt(ring.count,drawing.matrix)
-    ring.setColorAt(ring.count++,mark.setHex(j?0xfffadc:0x89faff))
+    ring.setColorAt(ring.count++,mark.setHex(j?0xfffadc:palette.ripple))
    }
   }
   commit(ring);commit(syrup);commit(crown)
@@ -243,7 +256,7 @@ export function makeSoup(scene:T.Scene,world:Surface,sound:(type:'splash'|'pop')
   for(const m of [cores,ring,syrup,crown,...pieces]){m.visible=false;m.count=0}
   hitTime=-10;lastHit=''
  }
- return {launch,tick,sight,hideSight,clear,
+ return {launch,tick,sight,hideSight,clear,setSkin,
   get target(){return target},get distance(){return distance},get hitTime(){return hitTime},get lastHit(){return lastHit},
   get active(){return flights.some(f=>f.active)||bits.some(b=>b.size>0)||cores.visible||ring.visible||syrup.visible||pieces.some(m=>m.visible)},
   get state(){return {shots,hits,lastHit,target,range:distance,airborne:cores.count,debris:pieces.reduce((n,m)=>n+m.count,0),pools:syrup.count}}}
