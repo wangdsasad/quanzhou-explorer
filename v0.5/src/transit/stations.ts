@@ -184,6 +184,7 @@ export function createStations(scene:T.Scene,walls:Bounds,floor:Ground,data:Regi
     for(const mesh of root.group.children)(mesh as T.Mesh).geometry.dispose()
     for(const display of root.displays)if(--display.users===0){
      display.material.map!.dispose();display.material.dispose()
+     display.g.canvas.width=display.g.canvas.height=0
      panels.delete(display.key)
     }
    }else if(root){

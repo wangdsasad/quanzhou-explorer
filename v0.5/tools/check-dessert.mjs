@@ -1,13 +1,15 @@
 // Run from v0.5 with Node 24. Both distributable files must work with no server.
 import {chromium} from 'playwright'
 import {pathToFileURL} from 'node:url'
-import {resolve} from 'node:path'
-import {mkdir,writeFile} from 'node:fs/promises'
+import {basename,resolve} from 'node:path'
+import {mkdir,readFile,writeFile} from 'node:fs/promises'
+import {createHash} from 'node:crypto'
 import assert from 'node:assert/strict'
 import {ingredients,snacks,advance,newDish,startSnack,orderFor,evaluate,capacity,nextStep,prices,bowlPrices,cookState,heatRate,frySeconds} from '../src/dessert/game.ts'
 
 const preview=process.env.QZ_OFFLINE_PREVIEW
-const dir=preview?resolve(preview,'验收','四果汤'):'tests/dessert'
+// The screenshots and pre-conversion results in tests/dessert are historical.
+const dir=process.env.SHOTS||(preview?resolve(preview,'验收','四果汤'):'dist/test-dessert')
 await mkdir(dir,{recursive:true})
 const expected='马蹄爆珠 哈密瓜 西米 小丸子 石花膏 布丁 葡萄干 西瓜 带馅芋圆 珍珠 椰果 烧仙草 菠萝 木瓜 芋圆 花生阿达子 薏米 小麦 芒果 火龙果丁 彩色椰果 芋泥 绿豆 红豆'.split(' ')
 assert.deepEqual(ingredients,expected)
@@ -57,20 +59,23 @@ dish.plate[0]=true;assert.equal(nextStep(dish),'')
 advance(dish,300);assert.equal(evaluate(first,dish).score,100)
 
 const browser=await chromium.launch({channel:process.env.BROWSER||'chrome',args:['--enable-gpu','--ignore-gpu-blocklist','--enable-unsafe-swiftshader']})
-const errors=[],results={orders:500,heatSettings:3}
-async function play(sample){
+const errors=[],results={orders:500,heatSettings:3,payments:[]}
+async function play(sample,perfect){
  const p=await browser.newPage({offline:true,viewport:{width:1440,height:810}})
  p.on('pageerror',e=>{errors.push(String(e));console.log(e)})
+ p.on('console',m=>{if(m.type()==='error')errors.push(m.text())})
  p.on('request',r=>{if(/^https?:/.test(r.url()))errors.push('Network: '+r.url())})
  const file=preview?resolve(preview,sample?'west100-v05.html':'网上泉州·百镇漫游.html'):
   sample?'tests/integration/west100-v05.html':'../网上泉州·百镇漫游.html'
  const url=pathToFileURL(resolve(file)).href
+ const digest=async()=>createHash('sha256').update(await readFile(file)).digest('hex')
+ const sha256=await digest()
  const loaded=()=>p.waitForFunction(()=>!!window.quanzhou&&document.querySelector('#loading')===null,null,{timeout:45000})
  await p.clock.install()
  await p.goto(url);await loaded()
  const text=id=>p.locator('#'+id).innerText()
  const key=code=>p.keyboard.press(code)
- const shot=async name=>{await p.waitForTimeout(280);await p.screenshot({path:dir+'/'+name+'.jpg',quality:94})}
+ const shot=async name=>{await p.waitForTimeout(280);await p.screenshot({path:dir+'/'+(sample?'west-':'towns-')+name+'.jpg',quality:94})}
  const size=(width=1440,height=810)=>p.setViewportSize({width,height})
  const btn=(action,num)=>p.locator('[data-do="'+action+'"]'+(num===undefined?'':'[data-val="'+num+'"]')).first()
  const click=(action,num)=>btn(action,num).click({timeout:4500})
@@ -80,8 +85,10 @@ async function play(sample){
  const location=()=>p.evaluate(()=>{const {x,z,stage,look,ride,street}=window.quanzhou.state;return {x,z,stage,look,ride,street}})
  const before=await location()
  if(sample)await shot('street')
- await p.locator('#openDessert').click()
+ if(!sample&&perfect)await key('y')
+ else await p.locator('#openDessert').click()
  await p.locator('#soupShop[open]').waitFor()
+ assert.equal(await text('cashValue'),'0')
  await p.waitForTimeout(350)
  assert.equal(await station(),'prep')
  assert.deepEqual(await p.locator('.food-pan b').allTextContents(),expected)
@@ -113,7 +120,7 @@ async function play(sample){
   await p.mouse.down();await p.mouse.move(end.x+end.width*x,end.y+end.height/2,{steps:8})
   await p.mouse.up();await p.waitForTimeout(340)
  }
- if(!sample){
+ if(!perfect){
   await key('2');await waitStation('cook')
   await click('water');assert.match(await text('shopToast'),/蜂蜜/)
   await click('honey');await click('honey');assert.match(await text('qs-pumphint'),/半糖/)
@@ -135,6 +142,8 @@ async function play(sample){
   await key('Escape');await click('leave')
   assert.deepEqual(await location(),before)
   results.ridePreserved=before.ride
+  assert.equal(results.ridePreserved,true)
+  assert.equal(await digest(),sha256)
   await p.close();return
  }
  await p.waitForTimeout(1300);await shot('prep')
@@ -174,6 +183,14 @@ async function play(sample){
  await p.waitForTimeout(440);await shot('paying')
  await p.waitForTimeout(930);await shot('result')
  assert.equal(await text('dailySales'),'140');assert.equal(await text('cashValue'),'140')
+ const payment=await p.evaluate(()=>{
+  const {wallet,history}=window.quanzhou.market
+  return {score:parseInt(document.querySelector('.bill-grade').textContent),
+   receipt:Number(document.querySelector('.receipt-total strong').textContent),
+   dailySales:Number(document.querySelector('#dailySales').textContent),wallet,
+   records:history.map(({label,amount})=>({label,amount}))}
+ })
+ assert.deepEqual(payment,{score:100,receipt:140,dailySales:140,wallet:140,records:[{label:'天后路四果汤',amount:140}]})
  await size(390,844);await shot('phone-result');await size()
  await click('primary');assert.equal(await station(),'prep')
  assert.match(await text('ticketGuest'),/02/)
@@ -194,18 +211,23 @@ async function play(sample){
  await key('Escape');await click('leave')
  assert.deepEqual(await location(),before)
  results.dragAndReturn=true;results.noTimeLimit=true
- await key('1')
- await p.waitForFunction(()=>window.quanzhou.props.id===1,null,{timeout:5000})
- await key('x')
+ if(sample){
+  await key('1')
+  await p.waitForFunction(()=>window.quanzhou.props.id===1,null,{timeout:5000})
+  await key('x')
+ }
  await p.reload();await loaded();await key('y')
  assert.equal(await text('cashValue'),'140');assert.equal(await text('dailySales'),'0')
+ results.savedWallet=Number(await text('cashValue'))
+ assert.deepEqual(await p.evaluate(()=>window.quanzhou.market.history.map(({label,amount})=>({label,amount}))),payment.records)
  await key('Escape');await key('Escape')
  assert.equal(await p.locator('#soupShop').isVisible(),false)
- results.savedWallet=140
+ assert.equal(await digest(),sha256)
+ results.payments.push({file:basename(file),sha256,...payment,savedWallet:results.savedWallet})
  await p.close()
 }
 try{
- await play(true);await play(false);assert.deepEqual(errors,[])
+ await play(true,true);await play(false,false);await play(false,true);assert.deepEqual(errors,[])
  await writeFile(dir+'/results.json',JSON.stringify({results,errors},null,2)+'\n')
  console.log('Offline dessert shop OK',results)
 }finally{await browser.close()}

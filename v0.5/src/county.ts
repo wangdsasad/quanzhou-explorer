@@ -1,4 +1,11 @@
+import type {TreeSite,TreeBatch} from './treeSites'
 import {granite,vergeIndex} from '../expansion/world/verge5'
+import {inXinhua,roadsInCell} from './infillRoads'
+import {roadTags} from './roads/catalog'
+import {section} from './roads/section'
+import {openings,type Deck} from './roads/layout'
+import {markings} from './roads/markings'
+import {districtFor} from './districtPlan'
 import {districtFacade,frontage as districtFrontage} from '../expansion/world/frontage5'
 import {footageBuildings,footageForBuilding} from '../expansion/footage'
 import retainedLots from './footageLots.json'
@@ -9,6 +16,8 @@ import {waterLayerFloor} from '../expansion/world/layers5'
 import {entranceParts} from '../expansion/world/entranceFootprints'
 import arcade13 from '../expansion/world/arcade13.json'
 import {landmarkForFootprint} from './landmarkFootprints'
+import {shopCourts,foodAt,inEastBay} from './foodSites'
+import {openEastBay} from './foodArcade'
 import {coastalBands,trimProxy,pavementGaps} from '../expansion/world/surfaces'
 import * as T from 'three'
 import {Pen,Bounds,type Pair,type V,type House,PI,sin,cos,hypot,abs,atan2,random,surface} from './geometry'
@@ -16,12 +25,16 @@ import {ShopPicker,districtChoices,mixSeed,type Shop} from './shopPlan'
 import {shopWindow} from './storefront'
 import {upperWindow,windowType} from './streetscape/facade'
 import {foliage} from '../../v0.3/src/foliage'
+import {inKaiyuan,kaiyuan} from './clockreal/kaiyuanArea'
 import {northFront} from '../../v0.3/src/rideNorth'
 import {oldFront} from '../../v0.3/src/rideOld'
 import * as reserveRoutes from '../../v0.3/src/rideSurvey'
 import type {Corridor,GeoFootprint,GeoStreet,StreetBuilding} from '../expansion/world/streets'
 
+declare const __QZ_STREET_PLACEMENTS__:string
+
 export type Area={
+ terrainEnabled?:boolean,
  terrainCampus?:{id:string,lot:number[],ring:Pair[]}|null,
  sites:V[], water:Pair[][][], parks:Pair[][][], lots:House[], trees:V[],
  roads:[number,number,number,Pair[]][]
@@ -61,7 +74,13 @@ export type StreamStats={cells:number,visited:number,active:number,built:number,
 const CELL=192
 const PLACE_CELL=512
 const FOOTPRINT_CELL=64
-const keyOf=(i:number,j:number)=>`${i},${j}`
+// All spatial grids use integral cell coordinates. A 16-bit signed pair
+// covers this region even for the 12 m infill grid. Keep fractional road
+// endpoints and out-of-range coordinates exact, without masked wraparound.
+type CellKey=number|string
+const keyOf=(i:number,j:number):CellKey=>
+ i>=-32768&&i<=32767&&j>=-32768&&j<=32767&&Number.isInteger(i)&&Number.isInteger(j)
+ ?i*65536+j:`${i},${j}`
 
 /** Convert a world point to a place/model's local x,z plane. */
 export function local(p:V,x:number,z:number):Pair{
@@ -196,17 +215,17 @@ function textureWater(isRiver:boolean){
  }
  return mat
 }
-type RoadCell=[number,number,number,number,number,number,number]
+type RoadCell=[number,number,number,number,number,number,number,roadId?:number,from?:number]
 type InfillLot={house:House,kind:'modern'|'minnan'|'residential'|'industrial'}
 type WalkCell=[number,number,number,number,number,number]
 type StreetWalk=[number,number,number,number,number,number,boolean?]
 type CorridorWalkLine={id:string,roadId:string,a:Pair,b:Pair,width:number}
-type Cell={i:number,j:number,x:number,z:number,lots:House[],trees:V[],rd:RoadCell[],places:WorldPlace[],streetBuildings:StreetBuilding[],streetWalks:StreetWalk[],walkCandidates:CorridorWalkLine[],footprintCandidates:GeoFootprint[],footprintBuildings:GeoFootprint[],infillLots:InfillLot[],infillTrees:V[],infillWalks:WalkCell[],infillGenerated:boolean,mode:number,obj?:T.Group,infillObj?:T.Group}
+type Cell={i:number,j:number,x:number,z:number,lots:House[],trees:V[],rd:RoadCell[],places:WorldPlace[],streetBuildings:StreetBuilding[],pendingFronts?:[number,Corridor][],streetWalks:StreetWalk[],walkCandidates:CorridorWalkLine[],footprintCandidates:GeoFootprint[],footprintBuildings:GeoFootprint[],infillLots:InfillLot[],infillTrees:V[],infillWalks:WalkCell[],infillGenerated:boolean,mode:number,obj?:T.Group,infillObj?:T.Group}
 type InfillBlock={kind:'building',box:Box,h:number}|{kind:'tree',x:number,z:number,r:number,h:number}
 type BridgeSpan=[number,number,number,number,number,number,number]
 type BoundaryEdge={a:Pair,b:Pair,minX:number,maxX:number,minZ:number,maxZ:number}
 type WaterRingIndex={byZ:Map<number,BoundaryEdge[]>,longEdges:BoundaryEdge[]}
-type WaterField={rings:Pair[][],x1:number,x2:number,z1:number,z2:number,ringIndexes:WaterRingIndex[],edgeGrid:Map<string,BoundaryEdge[]>,longEdges:BoundaryEdge[]}
+type WaterField={rings:Pair[][],x1:number,x2:number,z1:number,z2:number,ringIndexes:WaterRingIndex[],edgeGrid:Map<CellKey,BoundaryEdge[]>,longEdges:BoundaryEdge[]}
 type RoadLine={a:Pair,b:Pair,width:number,k:number,bridge:number,roadId:number,from:number,to:number,step:number,phase:number,geoRoadId?:string}
 type Box={x:number,z:number,w:number,d:number,a:number}
 const groupOf=(id:string):GroupId|null=>{
@@ -249,7 +268,7 @@ function waterFields(water:Pair[][][]):WaterField[]{
   if(!outer||outer.length<3)continue
   let x1=Infinity,z1=Infinity,x2=-Infinity,z2=-Infinity
   for(const [x,z] of outer){x1=Math.min(x1,x);z1=Math.min(z1,z);x2=Math.max(x2,x);z2=Math.max(z2,z)}
-  const ringIndexes:WaterRingIndex[]=[],edgeGrid=new Map<string,BoundaryEdge[]>(),longEdges:BoundaryEdge[]=[]
+  const ringIndexes:WaterRingIndex[]=[],edgeGrid=new Map<CellKey,BoundaryEdge[]>(),longEdges:BoundaryEdge[]=[]
   for(const ring of rings){
    const byZ=new Map<number,BoundaryEdge[]>(),ringLongEdges:BoundaryEdge[]=[]
    for(let i=0;i<ring.length;i++){
@@ -386,23 +405,27 @@ export function county(scene:T.Scene,walls:Bounds,data:Area,options:CountyOption
  const group=new T.Group()
  group.name='泉州 · 百镇漫游'
  scene.add(group)
- const [x1,z1,x2,z2]=extents(data,options.bounds),landRing:Pair[]=[[x1,z1],[x2,z1],[x2,z2],[x1,z2],[x1,z1]]
  const mainWater=data.water[0]?.[0]
  const lawn=surface(new T.MeshLambertMaterial({color:0x99a77b}))
  const districtLand=options.boundaries?.filter(b=>['丰泽区','鲤城区','晋江市'].includes(b.name))??[]
- const legacyRing:Pair[]=[[-4500,-8300],[15800,-8300],[15800,4550],[-4500,4550],[-4500,-8300]]
- const legacyLand=sheet(mainWater?.length?[legacyRing,mainWater]:[legacyRing],lawn,-.073)
- if(districtLand.length){
-  if(legacyLand)group.add(legacyLand)
-  // The full base bounds include long coastal and river extents. Ground only the
-  // submitted district components rather than stretching a rectangle to those bounds.
-  for(const district of [...districtLand,...options.newLand??[]])for(const ring of district.rings){
-   const mesh=sheet([ring],lawn,-.070)
-   if(mesh)group.add(mesh)
+ // alignWorld hides these flat, original ground sheets when relief is
+ // enabled. The water polygons, park meshes and all masks are independent.
+ if(!data.terrainEnabled){
+  const legacyRing:Pair[]=[[-4500,-8300],[15800,-8300],[15800,4550],[-4500,4550],[-4500,-8300]]
+  const legacyLand=sheet(mainWater?.length?[legacyRing,mainWater]:[legacyRing],lawn,-.073)
+  if(districtLand.length){
+   if(legacyLand)group.add(legacyLand)
+   // The full base bounds include long coastal and river extents. Ground only the
+   // submitted district components rather than stretching a rectangle to those bounds.
+   for(const district of [...districtLand,...options.newLand??[]])for(const ring of district.rings){
+    const mesh=sheet([ring],lawn,-.070)
+    if(mesh)group.add(mesh)
+   }
+  }else{
+   const [x1,z1,x2,z2]=extents(data,options.bounds),landRing:Pair[]=[[x1,z1],[x2,z1],[x2,z2],[x1,z2],[x1,z1]]
+   const land=sheet(mainWater?.length?[landRing,mainWater]:[landRing],lawn,-.073)
+   if(land)group.add(land)
   }
- }else{
-  const land=sheet(mainWater?.length?[landRing,mainWater]:[landRing],lawn,-.073)
-  if(land)group.add(land)
  }
  const water=textureWater(false),tide=textureWater(true)
  data.water.forEach((body,i)=>{
@@ -434,7 +457,7 @@ export function county(scene:T.Scene,walls:Bounds,data:Area,options:CountyOption
 
  const rawWaterFields=waterFields(data.water),fields=[...rawWaterFields,...shorelineFields]
  const fieldGrid=(rows:WaterField[])=>{
-  const grid=new Map<string,WaterField[]>(),size=512
+  const grid=new Map<CellKey,WaterField[]>(),size=512
   for(const field of rows){
    const i1=Math.floor(field.x1/size),i2=Math.floor(field.x2/size),j1=Math.floor(field.z1/size),j2=Math.floor(field.z2/size)
    for(let i=i1;i<=i2;i++)for(let j=j1;j<=j2;j++){
@@ -478,15 +501,18 @@ export function county(scene:T.Scene,walls:Bounds,data:Area,options:CountyOption
  const bankGroup=bank.finish();if(options.bankSegments?.length)group.add(bankGroup)
  markInit('surfaceAndWaterIndex')
 
- const cells=new Map<string,Cell>()
+ const cells=new Map<CellKey,Cell>()
  const surveys=new Map<string,SurveyFacade>()
  function cell(x:number,z:number){
   const i=Math.floor(x/CELL),j=Math.floor(z/CELL),key=keyOf(i,j)
-  if(!cells.has(key))cells.set(key,{i,j,x:i*CELL+CELL/2,z:j*CELL+CELL/2,mode:-1,lots:[],trees:[],rd:[],places:[],streetBuildings:[],streetWalks:[],walkCandidates:[],footprintCandidates:[],footprintBuildings:[],infillLots:[],infillTrees:[],infillWalks:[],infillGenerated:false})
-  return cells.get(key)!
+  const cached=cells.get(key)
+  if(cached)return cached
+  const created:Cell={i,j,x:i*CELL+CELL/2,z:j*CELL+CELL/2,mode:-1,lots:[],trees:[],rd:[],places:[],streetBuildings:[],streetWalks:[],walkCandidates:[],footprintCandidates:[],footprintBuildings:[],infillLots:[],infillTrees:[],infillWalks:[],infillGenerated:false}
+  cells.set(key,created)
+  return created
  }
  const placeList=options.places??[]
- const placeGrid=new Map<string,WorldPlace[]>()
+ const placeGrid=new Map<CellKey,WorldPlace[]>()
  for(const place of placeList){
   const reach=place.radius+12
   for(let i=Math.floor((place.x-reach)/PLACE_CELL);i<=Math.floor((place.x+reach)/PLACE_CELL);i++)
@@ -505,7 +531,7 @@ export function county(scene:T.Scene,walls:Bounds,data:Area,options:CountyOption
  }
  const geoFootprints=options.footprints??[]
  const footprintById=new Map(geoFootprints.map(f=>[f.buildingId,f]))
- const footprintGrid=new Map<string,GeoFootprint[]>()
+ const footprintGrid=new Map<CellKey,GeoFootprint[]>()
  function indexFootprints(added:boolean){
   for(const footprint of geoFootprints){
    if(footprint.buildingId.startsWith("q5-")!==added)continue
@@ -551,8 +577,11 @@ export function county(scene:T.Scene,walls:Bounds,data:Area,options:CountyOption
   sitePlots.push({x:center.x,z:center.z,w:halfWidth*2,d:front-back,a:-p[2]})
  }
  function ownedByPlace(x:number,z:number,w:number,d:number,a:number){
-  for(const plot of sitePlots)if(boxesOverlap(plot,{x,z,w,d,a},.4))return true
   const reach=hypot(w,d)/2+3
+  for(const plot of sitePlots){
+   const radius=reach+(plot.w+plot.d)/2
+   if(abs(plot.x-x)<=radius&&abs(plot.z-z)<=radius&&boxesOverlap(plot,{x,z,w,d,a},.4))return true
+  }
   for(const place of nearbyPlaces(x,z,reach))if(overlapsPlace(x,z,w,d,a,place))return true
   return false
  }
@@ -588,7 +617,7 @@ export function county(scene:T.Scene,walls:Bounds,data:Area,options:CountyOption
  }
  for(const tree of data.trees){
   const [x,z]=tree
-  if(protectedForInfill(x,z,0,0)||ownedByPlace(x,z,0,0,0))continue
+  if(protectedForInfill(x,z,0,0)||ownedByPlace(x,z,0,0,0)||foodAt(x,z,7.5,.28))continue
   cell(x,z).trees.push(tree)
  }
  markInit('baseLotsAndTrees')
@@ -602,7 +631,7 @@ export function county(scene:T.Scene,walls:Bounds,data:Area,options:CountyOption
  // Continue an existing span only over a short bank seam, along the exact
  // shared road node. There must be dry land less than six metres ahead.
  const approaches:Area['roads']=[]
- const continuations=new Map<string,{a:Pair,b:Pair,w:number}[]>()
+ const continuations=new Map<CellKey,{a:Pair,b:Pair,w:number}[]>()
  for(const [w,,bridge,line] of roads)if(!bridge&&line.length>1){
   for(const [a,b] of [[line[0],line[1]],[line.at(-1)!,line.at(-2)!]]){
    const key=keyOf(...a),list=continuations.get(key)??[]
@@ -626,6 +655,9 @@ export function county(scene:T.Scene,walls:Bounds,data:Area,options:CountyOption
   }
  }
  roads.push(...approaches)
+ const sections=roads.map(([width,k],i)=>section(width,k,roadTags(i)))
+ const raised=(i:number)=>sections[i]?.separated
+ markInit('roadApproaches')
  const bridges=roadSpans(roads,data.roads.length)
  const slices=options.baseRoadOffset===undefined?undefined:roadSlices(roads,options.baseRoadOffset,!!options.newLand?.length)
  // Split existing pavement at surveyed stations. Keep dry pieces with
@@ -636,17 +668,18 @@ export function county(scene:T.Scene,walls:Bounds,data:Area,options:CountyOption
   if(b>=2)bridges.push([x,z,c,s,n,w/2-(b===3?.32:.12),.00001])
   for(let q=0;q<count;q++){
    const f=(q+.5)/count,cx=x+n*c*f,cz=z+n*s*f
-   cell(cx,cz).rd.push([cx,cz,a,n/count,w,k,b])
+   cell(cx,cz).rd.push([cx,cz,a,n/count,w,k,b,roadId,route+q*n/count])
    if(!b&&w<=4.5&&alleys.has(roadId))pavedAlleys.add(cell(cx,cz).rd.at(-1)!)
   }
  }
- const roadGrid=new Map<string,RoadLine[]>(),ROAD_CELL=64
+ const roadGrid=new Map<CellKey,RoadLine[]>(),ROAD_CELL=64
  function indexRoad(line:RoadLine){
   const pad=line.width/2+1
   for(let i=Math.floor((Math.min(line.a[0],line.b[0])-pad)/ROAD_CELL);i<=Math.floor((Math.max(line.a[0],line.b[0])+pad)/ROAD_CELL);i++)
    for(let j=Math.floor((Math.min(line.a[1],line.b[1])-pad)/ROAD_CELL);j<=Math.floor((Math.max(line.a[1],line.b[1])+pad)/ROAD_CELL);j++){
-    const key=keyOf(i,j),rows=roadGrid.get(key)??[]
-    rows.push(line);roadGrid.set(key,rows)
+    const key=keyOf(i,j),rows=roadGrid.get(key)
+    if(rows)rows.push(line)
+    else roadGrid.set(key,[line])
    }
  }
  for(let roadId=0;roadId<roads.length;roadId++){
@@ -675,6 +708,7 @@ export function county(scene:T.Scene,walls:Bounds,data:Area,options:CountyOption
    route+=n
   }
  }
+ markInit('roadGrid')
 const corridorRowsByRoadId=new Map<string,Corridor[]>()
 for(const corridor of options.corridors??[]){const rows=corridorRowsByRoadId.get(corridor.roadId)??[];rows.push(corridor);corridorRowsByRoadId.set(corridor.roadId,rows)}
 function geoStreetIsSurface(roadId:string){
@@ -708,7 +742,7 @@ let geoRoadSerial=0
  }
  indexSurveyRoads(false)
  markInit('roadSpatialIndex')
- const coverageGrid=new Map<string,WorldPlace[]>()
+ const coverageGrid=new Map<CellKey,WorldPlace[]>()
  for(const place of placeList){
   const reach=Math.min(420,Math.max(180,place.radius+180))
   for(let i=Math.floor((place.x-reach)/PLACE_CELL);i<=Math.floor((place.x+reach)/PLACE_CELL);i++)
@@ -946,15 +980,18 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
   const w=Math.max(2,b.w),d=Math.max(2,b.d),h=Math.max(2,b.h),floors=Math.max(1,Math.min(100,Math.round(b.floors))),bays=Math.max(1,Math.min(120,Math.round(b.bays)))
   const survey=surveys.get(b.id),body=survey&&!survey.row.span&&!survey.partial?survey:undefined
   const oldWall=colorHex(String(b.wall??''),0xd7c8b6),oldRoof=colorHex(String(b.roof??''),0xa55d47)
-  const wall=b.id.startsWith('fz-r2-b-')?oldWall:body?.color('wall',oldWall)??oldWall,roof=body?.color('roof',oldRoof)??oldRoof,style=String(b.style??'').toLowerCase(),kind=String(b.kind??'').toLowerCase()
+  const design=!survey&&!exact&&b.basis==='inferred'&&!b.observedFacade&&!b.facadeProfile&&!b.sourceIds?.length?
+   districtFor(b.id,b.x,b.z):undefined
+  const wall=design?.wall??(b.id.startsWith('fz-r2-b-')?oldWall:body?.color('wall',oldWall)??oldWall)
+  const roof=design?.roof??body?.color('roof',oldRoof)??oldRoof,style=String(b.style??'').toLowerCase(),kind=String(b.kind??'').toLowerCase()
   if(b.id.startsWith('q5-')&&Array.isArray(b.door)){
    if(exact){extrudedFootprint(p,exact,h,wall);footprintRoof(p,exact,h,roof)}
-   districtFacade(p,b,lod,exact,wall,roof,survey)
+   districtFacade(p,b,lod,exact,wall,roof,survey,design)
    return
   }
   const group=String(b.group??''),profile=b.facadeProfile,customFacade=!!profile,curvedCulture=profile==='js-dongpu-cultural'&&!exact
   const cornerRadius=curvedCulture?Math.min(2.4,w*.12,d*.24):0
-  const trim=group==='lc'?0x914e3e:group==='fz'?0x727d7d:group==='js'?0x526e77:0x8b6654
+  const trim=design?.trim??(group==='lc'?0x914e3e:group==='fz'?0x727d7d:group==='js'?0x526e77:0x8b6654)
   const glass=group==='fz'?0x718c91:0x56777c,industrial=/industrial|factory|warehouse|factory|工业|厂房|仓储|织造/.test(`${kind} ${style}`)
   const arcade=b.roofType==='minnan'||/arcade|veranda|廊|骑楼|檐廊|柱廊/.test(style)
   const balconies=/balcony|阳台/.test(style)||(/residential|apartment|住区/.test(kind)&&group==='fz')
@@ -1272,13 +1309,36 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
  }
  function build(c:Cell,lod:Level){
   const p=new Pen(),r=random(c.x*1951+c.z*1181)
+  const decks:Deck[]=[]
   for(const row of c.rd){
-   const [x,z,a,n,w,k,b]=row
+   const [x,z,a,n,w,k,b,roadId=-1,from=0]=row
+   const spec=sections[roadId]??section(w,k)
+   const axis={x,z,c:cos(a),s:sin(a),length:n,half:w/2,roadId,from}
+   // Record the source quad when it is stamped, before either terrain
+   // subdivision or material swaps. Granite uses a separate textured batch.
+   function surface(top:number,tint:number,span:number,custom=false){
+    const detail=lod===0&&k>=0&&!b&&!spec.walk&&!protectedForInfill(x,z,n,w)
+    const open=detail&&(w>=6.4||spec.lamps)?openings(axis,nearbyRoadLines(x,z,n*.5+w*.5+3),raised):[[from,from+n] as Pair]
+    const deck:Deck={...axis,top,section:spec,open,vertex:custom?-1:p.vertexCount()}
+    if(custom)granite(p,span,w,top,0xeadfca)
+    else p.primitive(flat,0,top,0,span,w,1,tint,-PI/2)
+    if(import.meta.env.VITE_REAL_WORLD==='on'){
+     if(!detail)deck.open=[]
+     decks.push(deck)
+    }
+    if(detail)markings(p,deck)
+    else if(k===2&&lod===0&&b>=2){
+     p.primitive(flat,0,top+.004,0,n,.122,1,0xf0d391,-PI/2)
+    }else if(k===2&&lod===0&&(b||!spec.walk)){
+     if(!spec.direction)p.primitive(flat,0,top+.012,0,n,.122,1,0xf0d391,-PI/2)
+     for(const s of [-1,1])p.primitive(flat,0,top+.012,s*w*.44,n,.106,1,0xf5f0e5,-PI/2)
+    }
+   }
    if(k===-1){
     // Fill only gaps left by the original street surface, below the existing
     // road markings and above the grass. A surface never grants permission to walk.
     p.at(x,z,a)
-    p.primitive(flat,0,.0005,0,n,w,1,w<=2.5?0xd4c9b2:w<7?0xa7a398:0x7e8485,-PI/2)
+    surface(.0005,w<=2.5?0xd4c9b2:w<7?0xa7a398:0x7e8485,n)
     continue
    }
    if(b>=2){
@@ -1287,7 +1347,7 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
     p.at(x,z,a)
     const top=.064
     p.box(0,top-.037,0,n,.074,w,0x898a80)
-    p.primitive(flat,0,top+.001,0,n,w,1,k===0?0xc7bda8:0x929697,-PI/2)
+    surface(top+.001,k===0?0xc7bda8:0x929697,n)
     for(const side of [-1,1]){
      const edge=side*(w/2-.085)
      p.box(0,top+.035,edge,n,.07,.17,0xc2b9a5)
@@ -1297,18 +1357,12 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
       for(let i=-n/2+.2;i<n/2;i+=2.6)p.box(i,.51,edge,.12,.89,.12,0x999b93)
      }
     }
-    if(k===2&&lod===0)p.primitive(flat,0,top+.005,0,n,.122,1,0xf0d391,-PI/2)
     continue
    }
    const top=b?.079:.002+k*.006
    p.at(x,z,a)
    if(b)p.box(0,top-.26,0,n+.23,.5,w+.26,0xa59c8a)
-   if(lod<2&&pavedAlleys.has(row))granite(p,n+Math.min(w*.52,.95),w,top,0xeadfca)
-   else p.primitive(flat,0,top,0,n+Math.min(w*.52,.95),w,1,k===2?0x7e8485:k===1?0xa7a398:0xd4c9b2,-PI/2)
-   if(k===2&&lod===0){
-    p.primitive(flat,0,top+.012,0,n,.122,1,0xf0d391,-PI/2)
-    for(const s of [-1,1])p.primitive(flat,0,top+.012,s*w*.44,n,.106,1,0xf5f0e5,-PI/2)
-   }
+   surface(top,spec.tint,n+Math.min(w*.52,.95),lod<2&&spec.kind===2&&pavedAlleys.has(row))
    if(b&&lod<2)for(const s of [-1,1]){
     p.box(0,top+.81,s*w*.48,n+.11,.13,.17,0xd1c3a3)
     p.box(0,top+.25,s*w*.48,n+.11,.41,.24,0xad9e85)
@@ -1375,9 +1429,20 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
     }
    }
   }
+  const continuous=p
+  const nursery:TreeBatch|undefined=lod===0?scene.userData.treeBatch:undefined
+  const sites:TreeSite[]=[]
   for(const [x,z,h] of c.trees){
+   // Isolate only the trial trees. Retain their normal fallback at distance
+   // and when realism is off, consuming the same RNG sequence in every LOD.
+   const p=kaiyuan&&lod<2&&inKaiyuan(x,z,11)?new Pen():continuous
    const k=Math.floor(r()*leaves.length),s=h*(.46+r()*.21)
    p.at(x,z,r()*PI)
+   if(nursery&&p===continuous){
+    sites.push({x,z,h,source:'map'})
+    p.shade(0,0,s*1.68,s*1.49,.025)
+    continue
+   }
    const n=lod===0?5:lod===1?3:1
    for(let j=0;j<n;j++){
     const tilt=(j%2?-1:1)*(j===2?1.21:.31+j*.117)
@@ -1390,8 +1455,16 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
     p.primitive(flat,s*.51,h*.52,s*.15,s*1.14,h*.49,1,leaves[(k+1)%7],-.5,.35,0,crown)
     p.shade(0,0,s*2.4,s*2.3,.025)
    }
+   if(p!==continuous){
+    const tree=p.finish()
+    tree.userData.kaiyuanTree=[x,z,h]
+    details.push(tree)
+   }
   }
-  const decor=verges.draw(p,c,lod,crown,shrub)
+  const decor=verges.draw(p,c,lod,crown,shrub,!!nursery)
+  if(nursery&&decor)for(const t of decor)if(!t.light&&t.scale>0)sites.push({
+   x:t.x,z:t.z,h:t.scale*(4.5+t.seed%129*.01),source:'verge',axis:t.a,coast:t.coast,base:.034
+  })
   for(const [x,z,a,length,,side,regional] of c.streetWalks){
    // x,z already include the signed normal offset used by walkReason.
    p.at(x,z,a)
@@ -1409,6 +1482,10 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
    model.name='实拍立面 · '+id
    model.userData.footageId=id
    details.push(model)
+  }
+  if(c.pendingFronts){
+   for(const [slot,street] of c.pendingFronts)c.streetBuildings[slot]=withFrontage(c.streetBuildings[slot],street)
+   c.pendingFronts=undefined
   }
   for(const building of c.streetBuildings){
    const exact=building.footprintId?footprintById.get(building.footprintId):undefined
@@ -1429,7 +1506,13 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
    if(survey)addSurvey(footprint.buildingId,wall,{upper:true,ground:true,roof:true})
   }
   const result=p.finish()
+  if(sites.length&&nursery){
+   nursery(result,sites)
+   result.userData.plantedVerge=true
+  }
+  if(decks.length)result.userData.roadDecks=decks
   if(details.length)result.add(...details)
+  if(c.streetBuildings.some(b=>b.id==='lc-bld-osm-way-1509435149-p01-lc'))openEastBay(result)
   if(decor?.length)result.userData.roadside=decor
   result.userData.streetBuildings=c.streetBuildings.map(b=>({id:b.id,basis:b.basis,sourceIds:b.sourceIds,footprintId:b.footprintId??null,
    facadeProfile:b.facadeProfile??null,facadeStyleScope:b.facadeStyleScope??null,observedFacade:b.observedFacade?{...b.observedFacade,sourceIds:[...b.observedFacade.sourceIds]}:null}))
@@ -1487,20 +1570,24 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
    }
   }
   const leaves=[0x709847,0x648a41,0x558444,0x88ad4c,0x6c994f]
+  const nursery:TreeBatch|undefined=lod===0?scene.userData.treeBatch:undefined
+  const sites:TreeSite[]=[]
   for(const [x,z,h] of c.infillTrees){
    const crownSize=h*(.46+r()*.16),color=leaves[Math.floor(r()*leaves.length)]
    p.at(x,z,r()*PI)
+   if(nursery){sites.push({x,z,h,source:'infill'});continue}
    const count=lod===0?4:lod===1?2:1
    for(let i=0;i<count;i++)p.primitive(flat,0,h*.64,0,crownSize*2,h*.82,1,color,(i%2?-.34:.34)+i*.08,i*PI/count,0,lod===0?crown:shrub)
    if(lod<2)p.cyl(0,h*.28,0,h*.02,h*.04,h*.6,0x705640,5)
   }
   const result=p.finish()
   result.name=`示意补景 · ${['近','中','远'][lod]}`
+  if(sites.length)nursery?.(result,sites)
   result.userData.isSyntheticInfill=true
   return result
  }
 
- const bridgeIndex=new Map<string,BridgeSpan[]>()
+ const bridgeIndex=new Map<CellKey,BridgeSpan[]>()
  for(const span of bridges){
   const [x,z,c,s,n,w,cap]=span,u=x+c*n,v=z+s*n,r=w+cap
   for(let i=Math.floor((Math.min(x,u)-r)/128);i<=Math.floor((Math.max(x,u)+r)/128);i++)
@@ -1550,24 +1637,24 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
  let infillVisible=options.infill!==false
  infillRoot.visible=infillVisible
  const HOUSE_CELL=64
- function indexHouse(grid:Map<string,House[]>,house:House){
+ function indexHouse(grid:Map<CellKey,House[]>,house:House){
   const [x,z,w,d]=house,r=hypot(w,d)/2
   for(let i=Math.floor((x-r)/HOUSE_CELL);i<=Math.floor((x+r)/HOUSE_CELL);i++)
    for(let j=Math.floor((z-r)/HOUSE_CELL);j<=Math.floor((z+r)/HOUSE_CELL);j++){
     const key=keyOf(i,j),list=grid.get(key)??[];list.push(house);grid.set(key,list)
    }
  }
- const houseGrid=(houses:House[])=>{const grid=new Map<string,House[]>();for(const house of houses)indexHouse(grid,house);return grid}
+ const houseGrid=(houses:House[])=>{const grid=new Map<CellKey,House[]>();for(const house of houses)indexHouse(grid,house);return grid}
  const collisionRings=new Map<House,Pair[]>()
- const realHouseGrid=houseGrid(renderLots),infillHouseGrid=new Map<string,House[]>(),streetBuildingGrid=new Map<string,House[]>()
+ const realHouseGrid=houseGrid(renderLots),infillHouseGrid=new Map<CellKey,House[]>(),streetBuildingGrid=new Map<CellKey,House[]>()
  for(const lot of options.reservedLots??[])indexHouse(realHouseGrid,lot)
- const treeGrid=new Map<string,V[]>(),infillTreeGrid=new Map<string,V[]>()
- function insertPoint<T extends V>(grid:Map<string,T[]>,point:T,size=HOUSE_CELL){
+ const treeGrid=new Map<CellKey,V[]>(),infillTreeGrid=new Map<CellKey,V[]>()
+ function insertPoint<T extends V>(grid:Map<CellKey,T[]>,point:T,size=HOUSE_CELL){
   const key=keyOf(Math.floor(point[0]/size),Math.floor(point[1]/size)),list=grid.get(key)??[]
   list.push(point);grid.set(key,list)
  }
  for(const tree of data.trees)insertPoint(treeGrid,tree)
- function nearbyHouses(grid:Map<string,House[]>,box:Box){
+ function nearbyHouses(grid:Map<CellKey,House[]>,box:Box){
   const reach=hypot(box.w,box.d)/2+8,found=new Set<House>()
   for(let i=Math.floor((box.x-reach)/HOUSE_CELL);i<=Math.floor((box.x+reach)/HOUSE_CELL);i++)
    for(let j=Math.floor((box.z-reach)/HOUSE_CELL);j<=Math.floor((box.z+reach)/HOUSE_CELL);j++)
@@ -1614,8 +1701,9 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
   const axes=[...nearbyRoadLines(x,z,hypot(w,d)/2+2)].filter(line=>
    line.geoRoadId&&corridorRowsByRoadId.has(line.geoRoadId)&&segmentHitsBox(line.a,line.b,box,.75))
   const adjusted=actualLots.get(lot)
-  const parts=adjusted?.parts??(lot===passageLot?arcade13.parts as Pair[][]:entranceParts(lot)??(axes.length?(trimProxy(boxCorners(box),axes)??
+  const original=adjusted?.parts??(lot===passageLot?arcade13.parts as Pair[][]:entranceParts(lot)??(axes.length?(trimProxy(boxCorners(box),axes)??
    trimProxy(boxCorners(box),axes.map(line=>({...line,width:2})))):undefined))
+  const parts=shopCourts(lot,original,()=>boxCorners(box))
   const shotId=filmedLots.get(lot)
   if(shotId&&adjusted){
    const shots=adjusted.fronts.map(({part,edge},i)=>prepareFootage({id:shotId,x,z,w,d,h,yaw:-a},adjusted.parts[part],undefined,{part,edge,i}))
@@ -1642,8 +1730,36 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
   const reach=hypot(box.w,box.d)/2+18
   for(const line of nearbyRoadLines(box.x,box.z,reach)){
    if(ignoreGeoRoadId&&line.geoRoadId===ignoreGeoRoadId)continue
+   // A rotated padded rectangle is inside this conservative square.
+   const r=(box.w+box.d)/2+line.width+2*pad
+   if((line.a[0]<box.x-r&&line.b[0]<box.x-r)||(line.a[0]>box.x+r&&line.b[0]>box.x+r)||
+      (line.a[1]<box.z-r&&line.b[1]<box.z-r)||(line.a[1]>box.z+r&&line.b[1]>box.z+r))continue
    if(segmentHitsBox(line.a,line.b,box,line.width/2+pad))return false
   }
+  return true
+ }
+ // Cache only the nearby 192 m cells. Each query spans all underlying
+ // 64 m road buckets, including both neighbours on a cell boundary.
+ const courtRoads=new Map<CellKey,Set<RoadLine>>()
+ function districtClear(x:number,z:number,w:number,d:number,a:number){
+  const box={x,z,w,d,a},r=hypot(w,d)/2+.4
+  if(protectedForInfill(x,z,w,d)||ownedByPlace(x,z,w,d,a)||featureIntersects(waterIndex,box)||
+   featureIntersects(parkIndex,box)||modelBlockedAt(x,z,r))return false
+  for(let i=Math.floor((x-r)/CELL);i<=Math.floor((x+r)/CELL);i++)
+   for(let j=Math.floor((z-r)/CELL);j<=Math.floor((z+r)/CELL);j++){
+    const id=keyOf(i,j)
+    let lines=courtRoads.get(id)
+    if(!lines){
+     if(courtRoads.size>=24)courtRoads.delete(courtRoads.keys().next().value!)
+     lines=roadsInCell(roadGrid,keyOf,i,j,CELL,ROAD_CELL);courtRoads.set(id,lines)
+    }
+    for(const line of lines){
+     const pad=line.width/2+.24,reach=r+pad
+     if(Math.min(line.a[0],line.b[0])>x+reach||Math.max(line.a[0],line.b[0])<x-reach||
+       Math.min(line.a[1],line.b[1])>z+reach||Math.max(line.a[1],line.b[1])<z-reach)continue
+     if(segmentHitsBox(line.a,line.b,box,pad))return false
+    }
+   }
   return true
  }
  function roadClearFootprint(footprint:GeoFootprint,pad:number){
@@ -1665,6 +1781,12 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
   }
   return false
  }
+ // Only the locked standalone build has a placement index. It is derived
+ // from the exact, hash-checked geometry exported by this same function.
+ // SSR, development and preview exports always run the full spatial tests.
+ // Unknown or excluded ids still run those tests for the original reason.
+ const verified=typeof __QZ_STREET_PLACEMENTS__==='string'?__QZ_STREET_PLACEMENTS__:undefined
+ const placements=verified?new Set(verified.split('\n')):undefined
  const streetBuildIds=new Set<string>(),linkedFootprintIds=new Set<string>(),streetWalkKeys=new Set<string>()
  const geoRoadById=new Map((options.geoStreets??[]).map(row=>[row.roadId,row.originalPoints?{...row,points:row.originalPoints}:row]))
  function mappedApproachOffset(source:StreetBuilding,building:{x:number,z:number,w:number,d:number,yaw:number}){
@@ -1702,6 +1824,16 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
  }
  const processedFootprintIds=new Set<string>()
  function safeStreetBox(b:{x:number,z:number,w:number,d:number,yaw:number}):Box{return {x:b.x,z:b.z,w:b.w,d:b.d,a:-b.yaw}}
+ function withFrontage(source:StreetBuilding,corridor:Corridor,footprint?:GeoFootprint){
+  const sourceApproach=(source as Record<string,unknown>).approach as {connectorRoadIds?:unknown}|undefined
+  const connectorRoadIds=Array.isArray(sourceApproach?.connectorRoadIds)?sourceApproach.connectorRoadIds.filter((id):id is string=>typeof id==='string'):[]
+  return {...source,
+   x:footprint?.x??source.x,z:footprint?.z??source.z,w:footprint?.w??source.w,d:footprint?.d??source.d,yaw:footprint?.yaw??source.yaw,
+   h:Math.max(source.h,footprint?.h??0),floors:Math.max(1,source.floors),bays:Math.max(1,source.bays),group:corridor.id.split('-',1)[0],district:corridor.district,corridorId:corridor.id,
+   frontageRoadIds:[...new Set([...connectorRoadIds,...(typeof source.streetId==='string'?[source.streetId]:[]),corridor.roadId])],
+   observedFacade:source.observedFacade?{...source.observedFacade,frontageOffsetX:mappedApproachOffset(source,{x:footprint?.x??source.x,z:footprint?.z??source.z,w:footprint?.w??source.w,d:footprint?.d??source.d,yaw:footprint?.yaw??source.yaw}),frontagePositionBasis:'closest external point on mapped connector road'}:undefined
+  } as StreetBuilding
+ }
  function addStreetBuilding(source:StreetBuilding,corridor:Corridor){
   if(!source||typeof source.id!=='string'||streetBuildIds.has(source.id)){skipStreetItem(String(source?.id??corridor.id),'duplicate or invalid id',corridor.id);return}
   streetBuildIds.add(source.id)
@@ -1711,34 +1843,34 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
   if(referencedRoad&&referencedRoad.town!==corridor.town){skipStreetItem(source.id,'corridor town differs from referenced geo road',corridor.id);return}
   const footprint=source.footprintId?footprintById.get(source.footprintId):undefined
   if(source.footprintId&&!footprint){skipStreetItem(source.id,'missing referenced footprint',corridor.id);return}
-  const sourceApproach=(source as Record<string,unknown>).approach as {connectorRoadIds?:unknown}|undefined
-  const connectorRoadIds=Array.isArray(sourceApproach?.connectorRoadIds)?sourceApproach.connectorRoadIds.filter((id):id is string=>typeof id==='string'):[]
-  const building={...source,
-   x:footprint?.x??source.x,z:footprint?.z??source.z,w:footprint?.w??source.w,d:footprint?.d??source.d,yaw:footprint?.yaw??source.yaw,
-   h:Math.max(source.h,footprint?.h??0),floors:Math.max(1,source.floors),bays:Math.max(1,source.bays),group:corridor.id.split('-',1)[0],district:corridor.district,corridorId:corridor.id,
-   frontageRoadIds:[...new Set([...connectorRoadIds,...(typeof source.streetId==='string'?[source.streetId]:[]),corridor.roadId])],
-   observedFacade:source.observedFacade?{...source.observedFacade,frontageOffsetX:mappedApproachOffset(source,{x:footprint?.x??source.x,z:footprint?.z??source.z,w:footprint?.w??source.w,d:footprint?.d??source.d,yaw:footprint?.yaw??source.yaw}),frontagePositionBasis:'closest external point on mapped connector road'}:undefined
-  } as StreetBuilding
+  // Generic extension buildings use neither surveyed frontages nor
+  // the stateful original-town shop picker. Register both wall grids
+  // now, preserving order, and attach display fields on the first visit.
+  const deferred=placements&&source.id.startsWith('q5-')&&!footprint&&!source.observedFacade&&!footageForBuilding(source.id)
+  const building=deferred?source:withFrontage(source,corridor,footprint)
   if(![building.x,building.z,building.w,building.d,building.yaw,building.h].every(Number.isFinite)||building.w<1.2||building.d<1.2||building.h<1.8){skipStreetItem(source.id,'invalid physical dimensions',corridor.id);return}
-  const box=safeStreetBox(building)
-  let skipReason:string|undefined
-  if(protectedForInfill(box.x,box.z,box.w,box.d))skipReason='protected legacy or ride area'
-  else if(waterBlocked(box.x,box.z)||featureIntersects(waterIndex,box))skipReason='overlaps mapped water'
-  else if(featureIntersects(parkIndex,box))skipReason='overlaps mapped park'
-  else if(geoFootprintConflict(box,source.footprintId))skipReason='overlaps another mapped footprint'
-  else if(ownedByPlace(box.x,box.z,box.w,box.d,box.a))skipReason='overlaps landmark exclusion area'
-  else if(modelBlockedAt(box.x,box.z,hypot(box.w,box.d)/2))skipReason='overlaps landmark model'
-  else if(houseConflict(box,.08))skipReason='overlaps existing mapped building'
-  else if(treeConflict(box))skipReason='overlaps recorded tree'
-  else if(!(footprint?roadClearFootprint(footprint,.18):roadClear(box,.18)))skipReason='overlaps mapped road'
-  if(skipReason){skipStreetItem(source.id,skipReason,corridor.id);return}
+  if(!placements?.has(source.id)){
+   const box=safeStreetBox(building)
+   let skipReason:string|undefined
+   if(protectedForInfill(box.x,box.z,box.w,box.d))skipReason='protected legacy or ride area'
+   else if(waterBlocked(box.x,box.z)||featureIntersects(waterIndex,box))skipReason='overlaps mapped water'
+   else if(featureIntersects(parkIndex,box))skipReason='overlaps mapped park'
+   else if(geoFootprintConflict(box,source.footprintId))skipReason='overlaps another mapped footprint'
+   else if(ownedByPlace(box.x,box.z,box.w,box.d,box.a))skipReason='overlaps landmark exclusion area'
+   else if(modelBlockedAt(box.x,box.z,hypot(box.w,box.d)/2))skipReason='overlaps landmark model'
+   else if(houseConflict(box,.08))skipReason='overlaps existing mapped building'
+   else if(treeConflict(box))skipReason='overlaps recorded tree'
+   else if(!(footprint?roadClearFootprint(footprint,.18):roadClear(box,.18)))skipReason='overlaps mapped road'
+   if(skipReason){skipStreetItem(source.id,skipReason,corridor.id);return}
+  }
   // Box tests use the XZ-plane angle while building.yaw follows Three.js.
   // Keep collision and point-query grids in their own conventions.
   const collisionHouse:House=[building.x,building.z,building.w,building.d,-building.yaw,building.h]
   const lookupHouse:House=[building.x,building.z,building.w,building.d,building.yaw,building.h]
   if(footprint)collisionRings.set(lookupHouse,footprint.ring)
   const target=cell(building.x,building.z);target.streetBuildings.push(building)
-  if(footageForBuilding(building.id)){
+  if(deferred)(target.pendingFronts??=[]).push([target.streetBuildings.length-1,corridor])
+  else if(footageForBuilding(building.id)){
    const main=footprint?footprintFrontageEdge(footprint,building.frontageRoadIds as string[],geoRoadById):undefined
    const survey=prepareFootage(building,footprint?.ring,main?.index)
    if(survey)surveys.set(building.id,survey)
@@ -1800,11 +1932,15 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
  for(const target of cells.values())prepareGeoFootprintsForCell(target)
  // Register the extension against the complete original scene. New street
  // reservations and parcel claims must not displace an existing building.
+ markInit('originalParcels')
  indexFootprints(true)
  indexSurveyRoads(true)
+ markInit('extensionRoads')
  registerStreetBuildings(true)
+ markInit('extensionBuildings')
  registerParcels(true)
  for(const target of cells.values())prepareGeoFootprintsForCell(target)
+ if(placements&&streetBuildingCount!==placements.size)throw Error('The validated street placement registry no longer matches the scene')
  markInit('independentFootprintRegistry')
  const processedCorridorWalkLines=new Set<CorridorWalkLine>(),walkLinesRemaining=new Map<string,number>()
  for(const corridor of options.corridors??[]){
@@ -1950,7 +2086,7 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
   for(const place of placeList){const d=hypot(x-place.x,z-place.z);if(d<distance){best=place;distance=d}}
   return best
  }
- const infillBlocks=new Map<string,InfillBlock[]>(),BLOCK_CELL=12
+ const infillBlocks=new Map<CellKey,InfillBlock[]>(),BLOCK_CELL=12
  function indexBlock(block:InfillBlock){
   const r=block.kind==='building'?hypot(block.box.w,block.box.d)/2+1:block.r+1
   const x=block.kind==='building'?block.box.x:block.x,z=block.kind==='building'?block.box.z:block.z
@@ -1979,7 +2115,14 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
  const byTown:Record<string,{buildings:number,trees:number}>={}
  const walkKeys=new Set<string>()
  const pendingInfillCells:Cell[]=[],pendingInfillSet=new Set<Cell>()
- function queueInfillCell(target:Cell){if(options.infill!==false&&!target.infillGenerated&&!pendingInfillSet.has(target)){pendingInfillSet.add(target);pendingInfillCells.push(target)}}
+ // The fixed index can expose previously dormant placements. Admit only
+ // the reviewed pilot corridor, including when invoked by the scene exporter.
+ const pilotInfill=import.meta.env.VITE_XINHUA==='on'&&options.infill!==false
+ function queueInfillCell(target:Cell){
+  if(!pilotInfill||target.infillGenerated||pendingInfillSet.has(target))return
+  if(Math.abs(target.x+1134)>CELL/2+88||Math.abs(target.z+2380)>CELL/2+160)return
+  pendingInfillSet.add(target);pendingInfillCells.push(target)
+ }
  function processPendingInfillCell(){
   const target=pendingInfillCells.shift();if(!target)return
   pendingInfillSet.delete(target);generateInfillForCell(target)
@@ -1991,9 +2134,9 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
   stats={...stats,infillBuildings,infillTrees:infillTreesCount,infillSidewalks}
  }
  function generateInfillForCell(target:Cell){
-  if(options.infill===false||target.infillGenerated)return
+  if(!pilotInfill||target.infillGenerated)return
   target.infillGenerated=true
-  const roads=new Set(roadGrid.get(keyOf(target.i,target.j))??[])
+  const roads=roadsInCell(roadGrid,keyOf,target.i,target.j,CELL,ROAD_CELL)
   for(const line of roads){
    if(line.bridge||line.k>1||line.width>13)continue
    const first=Math.ceil((line.from-line.phase)/line.step),last=Math.ceil((line.to-line.phase)/line.step)
@@ -2002,6 +2145,7 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
     if(station<line.from-.001||station>=line.to-.001)continue
     const f=(station-line.from)/(line.to-line.from),cx=line.a[0]+(line.b[0]-line.a[0])*f,cz=line.a[1]+(line.b[1]-line.a[1])*f
     if(Math.floor(cx/CELL)!==target.i||Math.floor(cz/CELL)!==target.j)continue
+    if(!inXinhua(cx,cz))continue
     const a=atan2(line.b[1]-line.a[1],line.b[0]-line.a[0]),width=line.width,spacing=line.step
     const place=coveragePlace(cx,cz),cluster=!place&&roadClusterCount(cx,cz)>=3
     if(!(place||cluster)||waterBlocked(cx,cz))continue
@@ -2015,7 +2159,7 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
      const wx=cx+nx*side*curb,wz=cz+nz*side*curb
      const walkBox:Box={x:wx,z:wz,w:spacing*.9,d:1.35,a}
      const walkKey=`${Math.round(wx/16)},${Math.round(wz/16)},${side}`
-     if(!walkKeys.has(walkKey)&&!waterBlocked(wx,wz)&&!featureIntersects(parkIndex,walkBox)&&!houseConflict(walkBox,.6)&&roadClear(walkBox,.18)&&!ownedByPlace(wx,wz,walkBox.w,walkBox.d,a)){
+     if(inXinhua(wx,wz,hypot(walkBox.w,walkBox.d)/2)&&!walkKeys.has(walkKey)&&!waterBlocked(wx,wz)&&!featureIntersects(parkIndex,walkBox)&&!houseConflict(walkBox,.6)&&roadClear(walkBox,.18)&&!ownedByPlace(wx,wz,walkBox.w,walkBox.d,a)){
       walkKeys.add(walkKey);cell(wx,wz).infillWalks.push([wx,wz,a,spacing*.9,curb,side]);infillSidewalks++
      }
      const rng=random(Math.floor(abs(cx*151+cz*383+roadId*719+side*31)))
@@ -2032,7 +2176,7 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
      const depth=bd,offset=width/2+2.4+depth/2+rng()*1.1
      const hx=cx+nx*side*offset,hz=cz+nz*side*offset,ha=a+(side>0?PI:0)
      const box:Box={x:hx,z:hz,w:bw,d:depth,a:ha},house:House=[hx,hz,bw,depth,ha,bh]
-     if(protectedForInfill(hx,hz,bw,depth)||ownedByPlace(hx,hz,bw,depth,ha)||
+     if(!inXinhua(hx,hz,hypot(bw,depth)/2)||protectedForInfill(hx,hz,bw,depth)||ownedByPlace(hx,hz,bw,depth,ha)||
       featureIntersects(waterIndex,box)||featureIntersects(parkIndex,box)||houseConflict(box)||treeConflict(box)||
       !roadClear(box,.9)||modelBlockedAt(hx,hz,hypot(bw,depth)/2))continue
      cell(hx,hz).infillLots.push({house,kind});indexHouse(infillHouseGrid,house)
@@ -2046,7 +2190,7 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
      for(const side of [-1,1]){
       const nx=-sin(a),nz=cos(a),offset=width/2+2.05,tx=cx+nx*side*offset,tz=cz+nz*side*offset
       const treeBox:Box={x:tx,z:tz,w:1.3,d:1.3,a}
-      if(protectedForInfill(tx,tz,0,0)||ownedByPlace(tx,tz,1.3,1.3,a)||waterBlocked(tx,tz)||
+      if(!inXinhua(tx,tz,1)||protectedForInfill(tx,tz,0,0)||ownedByPlace(tx,tz,1.3,1.3,a)||waterBlocked(tx,tz)||
        featureIntersects(waterIndex,treeBox)||featureIntersects(parkIndex,treeBox)||treeConflict(treeBox)||houseConflict(treeBox,.8)||
        !roadClear(treeBox,.22)||modelBlockedAt(tx,tz,1.5))continue
       const height=5.2+treeRandom()*3.8,tree:V=[tx,tz,height]
@@ -2081,6 +2225,7 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
   if(infillButton)setInfillVisible(infillVisible)
  }
  function streetBuildingBlockedAt(x:number,z:number,r=0,y=0){
+  if(y<5.12&&inEastBay(x,z))return false
   // Independent footprints are registered before the first probe.
   const reach=Math.max(r,8)
   for(let i=Math.floor((x-reach)/HOUSE_CELL);i<=Math.floor((x+reach)/HOUSE_CELL);i++)
@@ -2130,7 +2275,7 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
  // link reservations exist. None of the placements are passed to Bounds.
  const verges=vergeIndex(options.corridors??[],CELL,({box,scale,light})=>{
   const {x,z,w,d,a}=box
-  if(protectedForInfill(x,z,w,d)||ownedByPlace(x,z,w,d,a)||treeConflict(box)||walls.obstructed(x,z,0,.87))return false
+  if(protectedForInfill(x,z,w,d)||ownedByPlace(x,z,w,d,a)||treeConflict(box)||walls.obstructed(x,z,0,.87)||foodAt(x,z,7.5,.12))return false
   if(waterBlocked(x,z)||featureIntersects(waterIndex,box)||featureIntersects(parkIndex,box))return false
   const r=light?.58:2.28*scale
   const canopy={x,z,w:Math.max(w,2*r),d:Math.max(d,2*r),a}
@@ -2142,6 +2287,10 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
   }
   return true
  },segmentHitsBox)
+ function roadClearance(x:number,z:number,r:number){
+  return !protectedForInfill(x,z,r*2,r*2)&&!ownedByPlace(x,z,r*2,r*2,0)&&!foodAt(x,z,7.5,.14)&&
+   verges.clearAccess({x,z,w:r*2,d:r*2,a:0})
+ }
  markInit('countyReady')
 
  let lastX=Infinity,lastZ=Infinity,lastRange=-1,lastI=Infinity,lastJ=Infinity
@@ -2222,6 +2371,7 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
  }
  return {
   stream,blocked,stats:()=>({...stats}),bankSegments:bankSegments.length,setInfillVisible,
+  districtClear,roadClearance,
   infill:()=>({buildings:infillBuildings,trees:infillTreesCount,sidewalks:infillSidewalks,roadKm:+(infillRoadMeters/1000).toFixed(2),byTown:{...byTown},sampleHouses:infillSampleHouses.slice()}),
   streetStats:()=>{
    const byCorridor=[...corridorRuntime.values()].map(row=>({...row,skipReasons:{...row.skipReasons},skippedItems:row.skippedItems.map(item=>({...item}))})).sort((a,b)=>a.corridorId.localeCompare(b.corridorId))

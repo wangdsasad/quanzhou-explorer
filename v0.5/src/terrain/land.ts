@@ -51,6 +51,8 @@ export function mountains(scene:T.Scene){
  const field=relief
  if(!field)return ()=>{}
  const group=new T.Group(),material=new T.MeshLambertMaterial({color:0xffffff,fog:false})
+ // Optional neighbourhood paint shares the DEM surface and its existing depth.
+ if(import.meta.env.VITE_REAL_WORLD==='on')scene.userData.landSurface=material
  group.name='泉州山地 · GLO-30';scene.add(group)
  const haze={value:scene.fog!.color},rain={value:0}
  // Distant land has its own aerial perspective. Buildings still use the

@@ -169,7 +169,7 @@ export function festivalMenu(choose:(n:number)=>void,pause:()=>void){
  menu.oncancel=e=>{e.preventDefault();close()}
  menu.onclick=e=>{if(e.target===menu&&!(e.clientX>=menu.offsetLeft&&e.clientX<=menu.offsetLeft+menu.offsetWidth&&e.clientY>=menu.offsetTop&&e.clientY<=menu.offsetTop+menu.offsetHeight))close()}
  menu.onkeydown=e=>{
-  if(e.ctrlKey||e.metaKey||e.altKey)return
+  if(!menu.open||e.ctrlKey||e.metaKey||e.altKey)return
   const key=e.code
   if(key==='Enter'&&!(e.target instanceof HTMLElement&&e.target.matches('[data-group],[data-close],[data-replay]'))){
    e.preventDefault();if(!e.repeat)confirm.click()

@@ -99,6 +99,7 @@ export function sky(scene:T.Scene,camera:T.PerspectiveCamera,localLight?:(x:numb
   uniforms.wet.value=rain;uniforms.day.value=day;uniforms.time.value=elapsed;dome.position.copy(camera.position)
   const x=Math.round((focus||camera.position).x/2)*2,z=Math.round((focus||camera.position).z/2)*2
   const radius=focus?162:wide?86:35
+  sun.userData.skyRadius=radius
   if(radius!==lastRadius){
    Object.assign(sun.shadow.camera,{left:-radius,right:radius,top:radius,bottom:-radius,near:3,far:wide?660:205})
    sun.shadow.camera.updateProjectionMatrix()

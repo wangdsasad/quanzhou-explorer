@@ -4,6 +4,7 @@ import {mixSeed,planShops,type Shop} from './shopPlan'
 import {upperWindow,windowType} from './streetscape/facade'
 import {windowBay} from './junction/upper'
 import {panel} from './junction/materials'
+import type {TreeBatch,TreeSite} from './treeSites'
 import {avenue,type Tree} from './streetscape/trees'
 import {bed,cascading,pot as planter} from './streetscape/gardens'
 import {shopWindow} from './storefront'
@@ -13,6 +14,7 @@ import {rideReserve} from './ridePath'
 import {Pen,Region,Bounds,House,Pair,V,random,lit,PI,cos,sin,hypot,atan2,max,min,abs} from './geometry'
 import {paving,accents} from './art'
 import {fitOldCity} from './oldCityFit'
+import {reserveOldShops,foodAt} from './foodSites'
 import {westEntrance} from './clockJunction'
 import {pavingLayers,westStreetId,westBoundary} from './westPaving'
 const ivory=0xddd2bf,iron=0x354545,wood=0x753b2a,tile=0xad4328
@@ -316,6 +318,7 @@ type Cell={x:number,z:number, ids:number[],trees:Pair[],lod:number,group?:T.Grou
 export function city(scene:T.Scene,data:Region,walls:Bounds,kit?:typeof import('./west100/index')){
  const survey=data as Survey
  const fit=fitOldCity(survey)
+ reserveOldShops(survey)
  const rows=arcadePlans(survey),ordinary=new Map<House,number>()
  const westRoad=data.roads.find(s=>s.id===westStreetId)!
  const fromBoundary=westBoundary(westRoad)
@@ -344,7 +347,7 @@ export function city(scene:T.Scene,data:Region,walls:Bounds,kit?:typeof import('
  })
  const shops=planShops(rows,ordinary)
  data.trees.forEach(t=>{
-  if(oldFront(...t,0,0)||rideReserve(...t))return
+  if(oldFront(...t,0,0)||rideReserve(...t)||foodAt(...t,1.7,.3))return
   cell(...t).trees.push(t);walls.add(...t,.4,.4,0,4)
  })
  const p=new Pen()
@@ -585,9 +588,19 @@ export function city(scene:T.Scene,data:Region,walls:Bounds,kit?:typeof import('
    }
    const rng=random(56)
    pen.at()
-   for(const [u,v] of c.trees)tree(pen,u,v,.75+rng()*.64,rng,lod===2)
+   const nursery:TreeBatch|undefined=lod>=1?scene.userData.treeBatch:undefined
+   const sites:TreeSite[]=[]
+   for(const [u,v] of c.trees){
+    const s=.75+rng()*.64
+    if(nursery){
+     rng() // Preserve the seed consumed by tree() for all later plantings.
+     sites.push({x:u,z:v,h:s*7.15,source:'old'})
+     pen.shade(u,v,s*6,s*5)
+    }else tree(pen,u,v,s,rng,lod===2)
+   }
    if(c.plantings)for(const t of c.plantings)avenue(pen,t,lod)
    c.group=pen.finish()
+   if(sites.length)nursery?.(c.group,sites)
    scene.add(c.group)
   }
  }

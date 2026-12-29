@@ -99,10 +99,21 @@ for(const c of cuts)for(const {a,b,start,end} of c.parts){
     assert.ok(Math.min(end,Math.max(l,h))-Math.max(start,Math.min(l,h))<.002,'Paving crosses the water cut on '+c.roadId)
   }
 }
+// An arcade can be cut into two disjoint bays by a new shop. Treat the
+// pieces like trimmed lots, but only when the original survey seed agrees.
+const oldBays=new Map()
 for(const [seed,h,row] of plates.old){
-  if(!row){box('old','west-house:'+seed,h,h[5]===2?1.35:0);continue}
+  const id=row?'front:'+row.front.code:'west-house:'+seed
+  const prior=oldBays.get(id)
+  if(prior){
+    assert.equal(prior.seed,seed,'Unrelated old buildings share '+id)
+    const [x,z,w,d,a]=h,[u,v,b,depth,angle]=prior.house
+    assert.ok(!pieces[id]&&a===angle&&d===depth&&Math.hypot(x-u,z-v)>(w+b)/2,'Invalid arcade split '+id)
+    pieces[id]=2
+  }else oldBays.set(id,{seed,house:h})
+  if(!row){box('old',id,h,h[5]===2?1.35:0);continue}
   const [x,z,,d,a]=h,wall=scene.innerWall(row)
-  box('old','front:'+row.front.code,[x+Math.cos(a)*wall.x,z+Math.sin(a)*wall.x,wall.width,d,a],row.front.inset)
+  box('old',id,[x+Math.cos(a)*wall.x,z+Math.sin(a)*wall.x,wall.width,d,a],row.front.inset)
 }
 for(const [seed,...h] of plates.arcades)box('arcade','ride-old:'+seed,h)
 plates.north.forEach((lot,i)=>box('north','ride-north:'+i,lot))

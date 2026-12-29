@@ -60,7 +60,7 @@ def road_profile(h, ds, cap):
     return blur(y,7/ds)
 
 
-def refine(walk, files, repo, grid, x0, z0, wet,scene,water_checks):
+def refine(walk, files, repo, grid, x0, z0, wet,scene,water_checks,raw):
     ids = {'q5-c-cf3a84e3dadb04d1','q5-c-0af7d1cb7d806091'}
     # Profiles for review sites are scene targets, never surveyed grades.
     review = {969871980:('jn-r2-road-f7d22059fffc51bb',.275),
@@ -282,6 +282,8 @@ def refine(walk, files, repo, grid, x0, z0, wet,scene,water_checks):
             y = base(X,Z)+old*.001
             edits[x,z] = np.rint(old+w*(terrace-y)*1000).astype('<i2')
     benches=fit_benches(edits,scene,base,lines,repo,wet,x0,z0)
+    from terrain_spurs import restore_spurs
+    restore_spurs(edits,base,repo/'v0.5',scene,raw,wet,x0,z0,lines)
     from terrain_banks import refine_edges
     refine_edges(edits,base,repo/'v0.5',scene,lines,water_checks,benches)
     from terrain_sheets import build as build_water

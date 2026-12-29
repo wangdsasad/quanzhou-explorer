@@ -2,11 +2,11 @@
 import {chromium} from 'playwright'
 import assert from 'node:assert/strict'
 import {mkdir} from 'node:fs/promises'
-import {fileURLToPath} from 'node:url'
-import {join} from 'node:path'
+import {fileURLToPath,pathToFileURL} from 'node:url'
+import {join,resolve} from 'node:path'
 
-const file=new URL('../../网上泉州·百镇漫游.html',import.meta.url)
-const dir=fileURLToPath(new URL('../tests/crowd/',import.meta.url))
+const file=process.env.QZ_TEST_APP?pathToFileURL(resolve(process.env.QZ_TEST_APP)):new URL('../../网上泉州·百镇漫游.html',import.meta.url)
+const dir=process.env.SHOTS||fileURLToPath(new URL('../tests/crowd/',import.meta.url))
 const sites=[
  ['城东街道·通源街','fz-r2-de192b820bb704'],
  ['永宁镇·石永二路','q5-c-84203c00eacdbc34'],
@@ -77,17 +77,22 @@ try{
   if(aim){
    const [cx,cy,cz]=view.cam,[dx,dy,dz]=view.camDirection
    const people=view.samples.at(-1).people.map(p=>({
-    d:Math.hypot(p.x-cx,p.z-cz),a:Math.atan2(p.x-cx,p.z-cz)-Math.atan2(dx,dz)
+    d:Math.hypot(p.x-cx,p.z-cz),a:Math.atan2(p.x-cx,p.z-cz)-Math.atan2(dx,dz),y:p.y
    })).filter(p=>p.d>3&&p.d<55)
-   let best=0,turn=0
+   let best=0,turn=0,pitch=Math.asin(dy)
    for(let i=-36;i<=36;i++){
     const angle=i*Math.PI/36
-    let score=0
-    for(const p of people)score+=Math.max(0,Math.cos(p.a-angle)-.83)/(1+Math.abs(p.d-9)*.16)
-    score*=.7+.3*Math.abs(Math.cos(angle))
-    if(score>best){turn=angle;best=score}
+    let weight=0,elevation=0
+    for(const p of people){
+     const w=Math.max(0,Math.cos(p.a-angle)-.83)/(1+Math.abs(p.d-9)*.16)
+     // Aim at chest height above each walker's own pavement on slopes.
+     elevation+=w*Math.atan2(p.y+1.25-cy,p.d)
+     weight+=w
+    }
+    const score=weight*(.7+.3*Math.abs(Math.cos(angle)))
+    if(score>best){turn=angle;best=score;pitch=elevation/weight}
    }
-   const pitch=Math.atan2(1.25-cy,11)
+   console.log(name,'相机高度',cy,'俯仰角',pitch)
    await page.mouse.move(640,384)
    await page.mouse.down()
    await page.evaluate(({x,y,zoom})=>{

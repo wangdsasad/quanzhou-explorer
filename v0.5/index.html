@@ -57,6 +57,7 @@
  <footer><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL</a></footer>
 </section>
 <div id="hud">
+ <div id="playerTitle" class="nameplate" hidden></div>
  <header class="glass">
   <span class="seal">泉</span>
   <div id="location"><small>鲤城</small><i></i><span id="location-name">泉州钟楼</span></div>
@@ -161,8 +162,12 @@
   <span id="drive"></span>
   <div id="prompt"></div>
  </div>
+ <button id="nearHost" class="fistOffer" title="收起划拳招呼 (Esc)" hidden></button>
  <div id="tools">
+  <button class="glass" hidden id="stopPose" title="结束动作 (X)"></button>
   <div id="streetActivities">
+   <button id="openDelivery" class="glass" aria-haspopup="dialog" title="附近外卖 · 老店取餐，送到景点 (0)">外卖</button>
+   <button id="openPlay" class="glass" popovertarget="playMenu" aria-label="街头玩法" title="自由造型、动作轮盘、闽南划拳、免费试驾"><svg viewBox="0 0 24 24"><path d="M4 6Q4 4 7 4H17Q20 4 20 6L22 17Q21 22 16 16H8Q3 22 2 17Z M6 10H11 M8.5 7.5V12.5M16 9h.2M18 11h.2"/></svg>玩法</button>
    <button id="fromClock" class="glass" hidden><svg><use href="#i-bike"/></svg>骑往闽台缘博物馆</button>
    <button id="openDessert" class="glass" title="天后路四果汤 · 到店接单 (Y)" aria-haspopup="dialog"><svg><use href="#i-soup"/></svg>四果汤店<kbd>Y</kbd></button>
   </div>
@@ -173,7 +178,7 @@
    <button id="map" title="地图和导航 (M)"><svg><use href="#i-map"/></svg>地图<kbd>M</kbd></button>
    <button id="busOpen" title="公交线路与站点 (O)">公交<kbd>O</kbd></button>
    <button id="help" title="操作指南 (H)"><svg><use href="#i-help"/></svg>指南<kbd>H</kbd></button>
-   <button id="cast" title="选择角色 (C)" aria-label="选择角色"><svg><use href="#i-person"/></svg>角色<kbd>C</kbd></button>
+   <button id="cast" title="角色设计、模型与称号 (C)" aria-label="角色设计"><svg><use href="#i-person"/></svg>角色设计<kbd>C</kbd></button>
    <button id="camera" title="拍照 (P)" aria-label="拍照"><svg><use href="#i-camera"/></svg></button>
    <button id="weather" title="切换晴雨 (B)" aria-label="切换晴雨" aria-pressed="false"><svg><use href="#i-rain"/></svg></button>
   </nav>
@@ -181,7 +186,88 @@
  <footer><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL</a></footer>
 </div>
 <div id="notice" class="glass" role="status"></div>
-<section id="photo" class="glass" hidden><div>拖动环顾　滚轮变焦　WASD 移动　Q / E 升降</div><button id="photoPerson" hidden></button><button id="photoFire" hidden>放烟花　J</button><button id="shoot">保存照片　↵</button><button id="quit">退出　P</button></section>
+<div id="playMenu" popover aria-label="街头玩法">
+ <h2>街头玩法</h2>
+ <button id="looks"><svg><use href="#i-person"/></svg>角色设计<kbd>C</kbd></button>
+   <button id="emote" title="动作轮盘 (7)" aria-label="动作轮盘"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2.2"/><path d="M3 6l8 4 5-1 5-5m-10 6 1 5-6 6m6-6 5 1 1 5"/></svg><span>动作轮盘</span><kbd>7</kbd></button>
+   <button id="duelRide" title="闽南划拳 (I)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12V6a1.5 1.5 0 0 1 3 0v4-6a1.5 1.5 0 0 1 3 0v6-7a1.5 1.5 0 0 1 3 0v7-5a1.5 1.5 0 0 1 3 0v8l2-2a1.6 1.6 0 0 1 2 2l-5 8H8l-3-5z"/></svg>闽南划拳<kbd>I</kbd></button>
+ <button id="tryCar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="2"/><path d="M2 10h8m4 0h8m-10 4v8"/></svg>免费试驾<kbd>8</kbd></button>
+</div>
+<dialog id="carMenu" aria-labelledby="trialTitle">
+ <div><h2 id="trialTitle">免费试驾</h2><button id="closeTrial" aria-label="取消试驾选点">×</button></div>
+ <p>清源 S1 临时借用，零金币，不入库。选择出发点后直接上车。</p>
+ <div id="carPlaces"></div>
+ <p>W / S 前进倒车　A / D 转向　空格刹车　T 切换镜头　F 换起点　E 停车下车</p>
+ <p>Z 慢行　Shift 加速　R 脱困　B 晴雨　N 时段　P 拍照　K 音效　M 地图</p>
+ <button id="resumeTrial" hidden>回到停车处</button>
+ <button id="returnTrial" hidden>归还试驾车</button>
+</dialog>
+<section id="photo" class="glass" hidden><div id="photoPose" hidden>
+  <button id="playPose">播放</button>
+  <input type="range" id="poseTime" min="0" step=".01" aria-label="动作时间">
+  <output id="poseClock"></output>
+  <label>转向 <input type="range" id="poseYaw" min="-180" max="180" step="1" aria-label="人物朝向"></label>
+  <button id="faceLens">看镜头</button>
+ </div><div>拖动环顾　滚轮变焦　WASD 移动　Q / E 升降</div><button id="choosePose" hidden>人物姿势　7</button><button id="photoPerson" hidden></button><button id="photoFire" hidden>放烟花　J</button><button id="shoot">保存照片　↵</button><button id="quit">退出　P</button></section>
+<dialog id="actionDialog" aria-label="动作轮盘">
+ <section id="wheelPage">
+  <div class="wheelTabs">
+   <button id="wheelFav">我的常用</button><button id="wheelJia">嘉豪系列</button><kbd>J</kbd>
+  </div>
+  <div id="actionWheel">
+   <svg id="wheelRing" viewBox="0 0 500 500" aria-hidden="true"></svg>
+   <div id="wheelSlots"></div>
+   <button class="wheelHub" id="wheelPlay">
+    <small id="wheelMode"></small><strong id="wheelTitle"></strong>
+    <span><kbd>空格</kbd> <span id="wheelVerb">确认</span></span>
+   </button>
+  </div>
+  <div class="wheelTools">
+   <button id="editSlot"><kbd>F</kbd> 换动作</button>
+   <button id="allPoses"><kbd>L</kbd> 全部动作</button>
+   <button id="duelOpen" title="在头顶挂出划拳招呼">招呼划拳</button>
+  </div>
+ </section>
+ <section id="poseLibrary" hidden>
+  <div class="poseHeading"><button id="toWheel">‹ 轮盘</button><h2 id="libraryHeading">动作库</h2><button id="closePoses" aria-label="关闭动作库">×</button></div>
+  <div id="poseList"></div>
+ </section>
+ <div id="wheelHint" role="status"></div>
+</dialog>
+<div id="duelHud" hidden aria-label="闽南划拳">
+ <small id="duelCredit">© OpenStreetMap contributors · ODbL</small>
+ <div class="duelPrefs">
+  <label><kbd>M</kbd><select id="duelMode" aria-label="玩法"><option value="solo">挑战电脑</option><option value="pair">本地双人</option></select></label>
+  <label><kbd>R</kbd><select id="duelRival" aria-label="对方造型"></select></label>
+  <label><kbd>T</kbd><select id="duelLimit" aria-label="选拳倒计时"><option value="15">15 秒</option><option value="30">30 秒</option><option value="0">不限时</option><option value="10">10 秒</option></select></label>
+  <button id="duelExit" title="结束划拳 (Esc)"><kbd>Esc</kbd> 结束</button>
+ </div>
+ <div id="duelLeft" class="duelTag"><span id="duelP1"></span><b id="duelScore1"></b></div>
+ <div id="duelRight" class="duelTag"><span id="duelP2"></span><b id="duelScore2"></b></div>
+ <div id="duelCount" hidden><b></b></div>
+ <div id="duelWords" hidden><strong></strong><strong></strong></div>
+ <div id="duelPick">
+  <div class="duelLine"><span id="duelRound"></span><strong id="duelTurn"></strong><span id="duelGuide" role="status"></span><span id="duelTime"></span></div>
+  <div class="duelKeys">
+   <div id="duelHand" role="group" aria-label="出几指"></div>
+   <button id="duelChange" hidden title="重新出指 (Backspace)"></button>
+   <div id="duelCall" role="group" aria-label="喊总数" hidden></div>
+   <button id="duelLock"></button>
+  </div>
+ </div>
+ <div id="duelHandoff" hidden>
+  <strong>左方已锁定</strong>　请把屏幕交给右方
+  <button id="duelPass"><kbd>空格</kbd> 右方出拳</button>
+ </div>
+ <div id="duelVerdict" hidden>
+  <div class="duelLine" aria-live="polite"><strong id="duelResult"></strong><span id="duelSum"></span></div>
+  <div class="duelKeys">
+   <button id="duelSkip"><kbd>Enter</kbd> 跳过</button>
+   <button id="duelReplay"><kbd>R</kbd> 重播</button>
+   <button id="duelAgain"><kbd>空格</kbd> 再来一拳</button>
+  </div>
+ </div>
+</div>
 <dialog id="panel" aria-labelledby="panelTitle">
  <div class="bar">
   <span class="seal">泉</span><h2 id="panelTitle">网上泉州</h2>
@@ -233,7 +319,10 @@
   <p><kbd>L</kbd> 打开山地漫游，选择西湖望山、泉山路、环岛、清朋路或清源山步道。带路时按 WASD 接管。山地面板可以重载同版平地图。</p>
   <div class="intro"><svg><use href="#i-bike"/></svg><div><h3>从钟楼骑往闽台缘博物馆</h3><p>沿绿色箭头前进。W 加速，A / D 转向，S 刹车，F 开关巡航。导航中按 M 查看整条路线。结束导航后可沿西街送信。</p></div></div>
   <div id="keys"></div>
+  <p>点「玩法」可直接进入角色设计、动作、划拳和试驾。C 设计角色、导入模型和佩戴称号，7 打开动作轮盘，1–8 选位，空格确认，X 结束。拍照时可定格、转身和看镜头。</p>
+  <p>I 闽南划拳，M 切换单人和本地双人。轮盘里可招呼附近玩家，空格加入，9 换人。手持烟花工坊时 I 仍调烟花，先按 X 收起或点击划拳。8 免费试驾，F 换试驾点，E 停车下车。</p>
   <p>按 5 打开刺桐商行，按 6 从背包使用。烟花券绿圈时按 J 点燃，X 收回。汽车可购买并开走，或从背包的汽车分类到东街提车。按 E 上下车，南风敞篷停稳后按 B 开合软顶。</p>
+  <p>按 0 看附近外卖。到指定老店柜台按 F 取餐，步行或按 E 骑车，送到景点的金色圆环后下车按 F 交餐。点「沿线跑」自动跟路，方向键可接管。报酬按接单时的两段路线计算。</p>
   <p>按 Y 到天后路接单，四果汤不限时，出餐即得金币，Esc 回到原地。也可以在商行的“赚金币”页接西街跑腿，按 F 巡航，到达后按 F 交货。</p>
   <p>航拍时拖动旋转，右键拖动平移，滚轮缩放。用 WASD 飞行，Q / E 降低或升高，按住 Shift 加速。按 1、2、3、4 依次查看近景、中景、远景和平视，按 R 复位。按 V 进入上帝飞行，滚轮调速，Shift 加速，Enter 就近落地，V 或 Esc 回到原位。按 M 查看全城地图，右键或长按设置路标。</p>
   <p>石井、南埔离岛导航会先带你去渡口。下车后按 B 登船，空格调速，Shift 加速，R 返航，靠岸按 B 下船接着走。也可用屏幕按钮操作。步桥和渡运均为游戏推估，现实通行与班次待核。</p>
@@ -254,24 +343,90 @@
   <div class="source">© OpenStreetMap contributors · ODbL 1.0<span>街区示意图　·　北向上</span></div>
  </section>
 </dialog>
-<dialog id="wardrobe" aria-labelledby="castTitle">
+<dialog id="wardrobe" aria-labelledby="castTitle" class="single">
  <div class="castTop">
-  <span class="seal">泉</span><h2 id="castTitle">西街见 <span>选择角色</span></h2>
-  <div id="poses" role="group" aria-label="查看角色">
-   <button data-view="front">正面</button><button data-view="back">背面</button><button data-view="detail">近看</button><button data-view="walk">步行</button><button data-view="run">奔跑</button><button data-view="ride">骑行</button>
+  <div class="castLogo"><span class="seal">泉</span><h2 id="castTitle">创建角色</h2></div>
+  <div class="designNav">
+   <button id="customize" aria-controls="dress">角色设计</button>
+   <button id="importLook" aria-controls="modelPanel" aria-pressed="false">本地模型</button>
+   <button id="manageTitles" aria-controls="titlePanel" aria-pressed="false">我的称号</button>
   </div>
-  <button id="cancelCast" aria-label="取消选择" title="关闭 (Esc)">×</button>
+  <button id="cancelCast" aria-label="取消修改" title="取消修改 (Esc)">×</button>
  </div>
- <div class="castShelf">
-  <div id="castLine">
-   <canvas id="castCanvas" aria-label="五位可选角色，按住拖动查看不同角度"></canvas>
-   <div id="characters"></div>
+ <div class="castWorkspace">
+  <div class="castShelf">
+   <div id="castLine">
+    <div id="harborPrint" aria-hidden="true"></div>
+    <div id="pedestal" aria-hidden="true"></div>
+    <canvas id="castCanvas" aria-label="角色实时预览，拖动旋转，滚轮调整远近" tabindex="0"></canvas>
+    <div id="titlePreview" class="nameplate" hidden></div>
+    <div id="designTools">
+     <button id="randomLook" title="随机生成完整角色"></button>
+     <button id="undoLook" aria-label="撤销" title="撤销 (Ctrl Z)"><svg viewBox="0 0 24 24"><path d="M9 4 3 10l6 6M4 10h9a7 7 0 0 1 7 7v2"/></svg></button>
+     <button id="redoLook" aria-label="重做" title="重做 (Ctrl Y)"><svg viewBox="0 0 24 24"><path d="m15 4 6 6-6 6m5-6h-9a7 7 0 0 0-7 7v2"/></svg></button>
+     <button id="resetLook" title="恢复初始人物">重置</button>
+    </div>
+    <div id="homePanel">
+     <div class="homeKicker"><span class="seal">泉</span>鲤城 · 西街</div>
+     <h1>网上泉州</h1><p id="homeCaption"></p>
+     <button id="enterWorld"><span></span><svg><use href="#i-arrow"/></svg></button>
+     <button id="homeEdit">编辑角色</button>
+     <small>本机存档　·　无需注册</small>
+    </div>
+   </div>
+   <div id="poses" role="group" aria-label="预览视角与动作">
+    <button data-view="front">全身</button><button data-view="detail">近看</button><button data-view="back">背面</button>
+    <button data-view="walk">步行</button><button data-view="run">奔跑</button><button data-view="ride">骑行</button><button data-view="action">动作展示</button>
+   </div>
   </div>
+ <aside id="dress" hidden></aside>
+ <aside id="modelPanel" aria-labelledby="modelHeading" hidden>
+  <div class="modelHead"><h2 id="modelHeading">本地模型</h2><span>双足母骨架 v2</span></div>
+  <p class="modelHint">文件仅保存在本机。确认出发后，模型才会替换当前造型。</p>
+  <input id="modelFile" type="file" accept=".glb" hidden>
+  <label class="rigCheck"><input id="lockProportions" type="checkbox">下次导入仅接受母骨架原比例</label>
+  <button id="chooseModel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/></svg><span><b id="modelName">选择或拖入 GLB 文件</b><small id="modelSize">单个文件不超过 15 MB</small></span></button>
+  <p id="modelMessage" role="status" aria-live="polite" hidden></p>
+  <div id="modelInfo" hidden>
+   <div id="modelStats"></div>
+   <div class="modelControls"><button id="inspectBones" aria-pressed="false">骨架</button><button id="inspectBounds" aria-pressed="false">尺寸边界</button><button id="fixedFrame" aria-pressed="false" title="同一视图下换模型时保持相同比例和镜头高度">固定取景</button><button id="modelJump" aria-pressed="false">跳跃</button></div>
+   <p id="modelLegend" hidden>绿色为躯干半径 0.55 米，橙色为步行碰撞半径 0.31 米。灰框表示静态外观上限。</p>
+   <p id="modelWarnings" hidden></p>
+   <button id="removeModel">换回原造型</button>
+  </div>
+  <div class="modelKit">
+   <h3>从同一份骨架开始</h3>
+   <div><a id="masterKit" download="QZ-master.blend">下载 Blender 母骨架 ↓</a></div>
+   <details><summary>建模与导出要求</summary>
+    <p>保留模板的 22 个关节与定位点。替换示例网格、重新刷权重，每个顶点最多由 4 根骨骼控制。</p>
+    <p>锁定原比例时仅改外观和权重。允许调比例时，在编辑模式下左右对称移动关节，保留层级、原点和 A 字站姿，勿缩放骨架对象。</p>
+    <p>各段臂长 70%–130%，腿长 60%–135%，髋高 60%–135%，肩宽 65%–200%，髋宽 65%–300%，脚踝间距 70%–340%。比例以母骨架为准。</p>
+    <p>单位为米，面朝 −Y，双脚贴地。高 1.2–2.2 米，宽 ≤ 1.8 米，深 ≤ 1.5 米，躯干半径 ≤ 0.55 米，头宽 ≤ 0.8 米。</p>
+    <p>建议 3 万三角面以内，上限 8 万。最多 8 种材质、100 根骨骼，贴图单边不超过 2048 像素。</p>
+    <p>选择 glTF 2.0 二进制，嵌入贴图。保留蒙皮，关闭动画、形态键、摄像机、灯光与压缩。</p>
+   </details>
+  </div>
+ </aside>
+ <aside id="titlePanel" aria-labelledby="titleHeading" hidden>
+  <div class="titleHeading"><h3 id="titleHeading">称号收藏</h3><span id="titleCount"></span></div>
+  <div id="titleList" role="group" aria-label="选择头顶称号"></div>
+  <p>可切换步行、奔跑或骑行预览。</p>
+ </aside>
+ <aside id="keyframes" hidden></aside>
+ </div>
+ <div id="previewBar" hidden>
+  <select id="previewClip" aria-label="预览动作"></select>
+  <button id="previewPlay">暂停</button>
+  <input type="range" min="0" step=".01" id="previewTime" aria-label="预览进度">
+  <output id="previewClock"></output>
+  <select id="previewSpeed" aria-label="播放速度"><option value=".25">0.25 倍</option><option value=".5">0.5 倍</option><option value="1" selected>原速</option></select>
+  <button id="editClip">编辑动作</button>
  </div>
  <div class="castBottom">
-  <div id="stepCast"><button id="prevCast" aria-label="上一位">‹</button><span id="castCount"></span><button id="nextCast" aria-label="下一位">›</button></div>
-  <span><svg><use href="#i-eaves"/></svg>拖动人物旋转<span>　·　数字 1–5 选角　·　按 C 返回</span></span>
-  <button id="applyCast">选好出发</button>
+  <button id="leaveDesign">返回首页</button>
+  <label class="nameEntry" for="residentName">角色名<input id="residentName" type="text" maxlength="12" autocomplete="off" placeholder="请输入角色名" spellcheck="false"></label>
+  <span id="designHint">拖动旋转　·　滚轮缩放</span>
+  <button id="applyCast">创建并进入游戏</button>
  </div>
 </dialog>
 <div id="loading"><div><span class="seal">泉</span>网上泉州</div><p>正在铺开山水与街巷…</p></div>

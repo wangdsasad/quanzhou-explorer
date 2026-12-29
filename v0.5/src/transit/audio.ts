@@ -1,22 +1,17 @@
-import spoken from './voice.json?raw'
-import {announcement} from './samples'
 import type {RideOptions} from './ride'
 
 type Atmosphere=Pick<RideOptions,'area'|'rain'|'night'|'retro'|'variant'>
 type Curve=[number,number][]
 
-// Keep announcements in the offline file. Decode just the chosen clip, so a
-// browser without a Mandarin speech engine sounds the same as a desktop PC.
-let clips:Record<string,string>|undefined
-export function busAudio(ctx:BaseAudioContext,stop:string,offset:number,scene?:Atmosphere){
+// Station names stay on the display. All ride sounds are synthesized locally.
+export function busAudio(ctx:BaseAudioContext,offset:number,scene?:Atmosphere){
  const nodes:AudioScheduledSourceNode[]=[]
- const master=ctx.createGain(),bed=ctx.createGain()
- bed.connect(master)
+ const master=ctx.createGain()
  master.connect(ctx.destination)
  const start=ctx.currentTime
  master.gain.setValueAtTime(offset>0?0:.8,start).linearRampToValueAtTime(.8,start+.012)
  // On resume, start partway through the ramp instead of replaying the
- // previous keyframe. Use one clock for the road, weather and voice.
+ // previous keyframe. Use one clock for the road, weather and door sounds.
  function curve(param:AudioParam,keys:Curve){
   let [last,value]=keys[0]
   for(const [time,next] of keys.slice(1)){
@@ -36,14 +31,14 @@ export function busAudio(ctx:BaseAudioContext,stop:string,offset:number,scene?:A
   else node.start(t)
   node.stop(start+at+length-offset)
  }
- function tone(at:number,hz:number,level:number,length:number,end=hz,out:AudioNode=master){
+ function tone(at:number,hz:number,level:number,length:number,end=hz){
   if(at<offset)return
   const osc=ctx.createOscillator(),gain=ctx.createGain()
   const t=start+at-offset
   gain.gain.setValueAtTime(0,t).linearRampToValueAtTime(level,t+.012)
    .exponentialRampToValueAtTime(.0001,t+length)
   osc.frequency.setValueAtTime(hz,t).exponentialRampToValueAtTime(end,t+length)
-  osc.connect(gain).connect(out)
+  osc.connect(gain).connect(master)
   play(osc,at,length)
  }
  // A repeatable, non-looping noise bed keeps rain and passing vehicles
@@ -58,7 +53,7 @@ export function busAudio(ctx:BaseAudioContext,stop:string,offset:number,scene?:A
   const source=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),gain=ctx.createGain()
   source.buffer=buffer;filter.type='bandpass';filter.frequency.value=hz;filter.Q.value=q
   curve(gain.gain,levels)
-  source.connect(filter).connect(gain).connect(bed)
+  source.connect(filter).connect(gain).connect(master)
   play(source,0,7)
  }
  function hiss(at:number){
@@ -76,10 +71,12 @@ export function busAudio(ctx:BaseAudioContext,stop:string,offset:number,scene?:A
   // Short, inharmonic metal strike on the heritage bus.
   tone(.34,814,.073,.76,810);tone(.34,1737,.033,.39);tone(.34,2892,.014,.14)
  }else tone(.34,1290,.085,.25)
+ // The two-note chime coincides with the approaching-stop caption.
+ tone(4.6,880,.065,.32);tone(4.77,660,.052,.35)
  hiss(.52);hiss(5.86)
  const motor=ctx.createOscillator(),road=ctx.createBufferSource(),bass=ctx.createBiquadFilter(),vol=ctx.createGain()
  road.buffer=noise;bass.type='lowpass';bass.frequency.value=300
- motor.connect(vol);road.connect(bass).connect(vol);vol.connect(bed)
+ motor.connect(vol);road.connect(bass).connect(vol);vol.connect(master)
  curve(motor.frequency,[[0,43],[1.25,48],[2.85,96],[4.33,90],[5.8,43]])
  curve(vol.gain,[[0,0],[1.25,.016],[2.85,.045],[4.33,.028],[5.8,.016],[6.6,0]])
  play(motor,0,6.7);play(road,0,6.7)
@@ -98,7 +95,7 @@ export function busAudio(ctx:BaseAudioContext,stop:string,offset:number,scene?:A
   }
   // Two soft axle impacts as the bus crosses a bridge joint or a raised seam.
   const joint=1.85+variant*.26
-  for(const time of [joint,joint+.34])tone(time,128,.034,.125,53,bed)
+  for(const time of [joint,joint+.34])tone(time,128,.034,.125,53)
   if(scene.rain){
    wash(1510,.7,[[0,0],[.13,.052],[1.1,.025],[3.5,.035],[5.9,.025],[6.51,.052],[7,0]])
    const drops=ctx.createBuffer(1,pcm.length,noise.sampleRate),taps=drops.getChannelData(0)
@@ -110,17 +107,6 @@ export function busAudio(ctx:BaseAudioContext,stop:string,offset:number,scene?:A
    wash(910,2.4,[[0,0],[.13,.21],[6.65,.21],[7,0]],drops)
   }
  }
- clips??=JSON.parse(spoken) as Record<string,string>
- const pcm16=announcement(clips[stop]),buf=ctx.createBuffer(1,pcm16.length,16000)
- const data=buf.getChannelData(0)
- for(let i=0;i<data.length;i++)data[i]=pcm16[i]/32768
- const call=ctx.createBufferSource(),gain=ctx.createGain()
- call.buffer=buf;gain.gain.value=.96
- call.connect(gain).connect(master)
- const at=6.36-buf.duration
- curve(bed.gain,[[0,1],[at-.45,1],[at-.15,.37],[6.27,.37],[6.52,1]])
- tone(at-.31,880,.065,.32);tone(at-.14,660,.052,.35)
- play(call,at,buf.duration)
  let stopped=false
  return ()=>{
   if(stopped)return

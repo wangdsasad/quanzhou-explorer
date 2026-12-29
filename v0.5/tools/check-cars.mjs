@@ -4,7 +4,7 @@ import {resolve} from 'node:path'
 import {pathToFileURL} from 'node:url'
 import {chromium} from 'playwright'
 import {cars,savingMinutes} from '../src/market/garage.ts'
-import {SedanMotion,idle} from '../../v0.4/src/car/motion.ts'
+import {SedanMotion,idle} from '../src/car/motion.ts'
 
 // Reference manoeuvres on an empty, level road. Extra cost must never
 // create a higher speed limit. See 商场与背包.md for the comparison table.

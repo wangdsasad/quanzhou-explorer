@@ -5,8 +5,8 @@ const loader=registerHooks({
   return next(name.startsWith('.')&&!/\.\w+$/.test(name)?name+'.ts':name,context)
  }
 })
-const {trafficFlow}=await import('../../v0.4/src/traffic/flow.ts')
-const {townLanes}=await import('../../v0.4/src/traffic/towns.ts')
+const {trafficFlow}=await import('../src/traffic/flow.ts')
+const {townLanes}=await import('../src/traffic/towns.ts')
 const {footpaths}=await import('../src/crowd/paths.ts')
 const {crowdFlow,density}=await import('../src/crowd/flow.ts')
 loader.deregister()

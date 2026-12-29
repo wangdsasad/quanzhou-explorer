@@ -269,7 +269,7 @@ for x,z in walk['patches']['origins']:
 # Reconstruct the exact packed surface, including the centimetre window.
 surface = dm.astype(np.float64)*.1
 surface[j:j+161,i:i+129] = cm*.01
-patches,path,stops,branch,benches = refine(walk,files,repo,surface,x0,z0,wet,scene,water_checks)
+patches,path,stops,branch,benches = refine(walk,files,repo,surface,x0,z0,wet,scene,water_checks,raw)
 # A corrected proxy still needs a rigid roof and a downhill plinth.
 matched={key for key,_ in benches}
 benches.extend([r['id'],r['ring']] for r in scene['buildings']

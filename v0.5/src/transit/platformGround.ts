@@ -1,4 +1,5 @@
 import type {Platform} from './stations'
+import type {GroundEdit} from '../terrain/height'
 import {closestStreet,streetDistanceAt} from '../streets'
 import {villageStops} from './villageStops'
 
@@ -7,6 +8,7 @@ type Surface={
  sample:(x:number,z:number)=>number
  patch:(x:number,z:number)=>Float32Array|undefined
  setPatch:(x:number,z:number,heights:Float32Array)=>void
+ deferPatch?:(x:number,z:number,edit:GroundEdit)=>void
 }
 
 const courtDistance=(u:number,v:number)=>Math.max(0,-u-22,u-33,-v-19,v-33)
@@ -30,7 +32,8 @@ function overlapsCourt(x:number,z:number,c:number,s:number,left:number,right:num
 // heights against the original surface before installing any adjacent pads.
 export function fitPlatforms(platforms:Platform[],surface:Surface){
  const {sample,setPatch}=surface
- const edits=new Map<number,{x:number,z:number,grid:Float32Array}>()
+ type Paint=(a:number,b:number,sample:Surface['sample'],grid?:Float32Array)=>Float32Array|undefined
+ const edits=new Map<number,{x:number,z:number,paints:Paint[]}>()
  const tile=(x:number)=>Math.floor(x/25)*25
  for(const stop of platforms){
   const {x,z,heading,span,directory}=stop
@@ -55,9 +58,7 @@ export function fitPlatforms(platforms:Platform[],surface:Surface){
   // On a bend the curb normal is only valid at the stop itself. Keep
   // a margin for the floor triangles across the actual street centreline.
   const road=court?undefined:closestStreet(x,z,radius)?.street
-  for(let a=left;a<=right;a+=25)for(let b=top;b<=bottom;b+=25){
-   const key=a+b*131072
-   let edit=edits.get(key)
+  const paint:Paint=(a,b,sample,grid)=>{
    for(let j=0;j<=25;j++)for(let i=0;i<=25;i++){
     const dx=a+i-x,dz=b+j-z,u=dx*c+dz*s,v=dz*c-dx*s
     // Taper across the curb before reaching the opposite shelter. Blend
@@ -76,16 +77,36 @@ export function fitPlatforms(platforms:Platform[],surface:Surface){
      const curb=Math.max(0,(distance-1.45)/1.55)
      weight*=1-reach*(1-curb*curb*(3-2*curb))
     }
-    if(!edit){
-     const grid=new Float32Array(676)
+    if(!grid){
+     grid=new Float32Array(676)
      for(let k=0;k<676;k++)grid[k]=sample(a+k%26,b+Math.floor(k/26))
-     edit={x:a,z:b,grid}
-     edits.set(key,edit)
     }
     const k=i+j*26
-    edit.grid[k]+=(level-sample(a+i,b+j))*weight
+    grid[k]+=(level-sample(a+i,b+j))*weight
    }
+   return grid
+  }
+  for(let a=left;a<=right;a+=25)for(let b=top;b<=bottom;b+=25){
+   const key=a+b*131072
+   const edit=edits.get(key)
+   if(edit)edit.paints.push(paint)
+   else edits.set(key,{x:a,z:b,paints:[paint]})
   }
  }
- for(const {x,z,grid} of edits.values())setPatch(x,z,grid)
+ // Keep the original order and Float32 rounding at overlapping stops. Only
+ // build the metre grid when that part of the world is visited or probed.
+ const ready:{x:number,z:number,grid:Float32Array}[]=[]
+ for(const {x,z,paints} of edits.values()){
+  const build:GroundEdit=source=>{
+   let grid:Float32Array|undefined
+   for(const paint of paints)grid=paint(x,z,source,grid)
+   return grid
+  }
+  if(surface.deferPatch)surface.deferPatch(x,z,build)
+  else{
+   const grid=build(sample)
+   if(grid)ready.push({x,z,grid})
+  }
+ }
+ for(const {x,z,grid} of ready)setPatch(x,z,grid)
 }

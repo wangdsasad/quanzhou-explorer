@@ -1,6 +1,9 @@
 import * as T from 'three'
 import type {Locomotion} from './locomotion'
 import {cast,costume,sleeve,forearm,type Expression} from './costumes'
+import {traveler as streetWalker} from './performer'
+import {carImpacts} from './car/pedestrians'
+import type {SedanMotion} from './car/motion'
 import {westEntrance} from './clockJunction'
 import {Pen,PI,sin,cos,random,Region,lit,solid,atan2,hypot,Bounds,clamp} from './geometry'
 const cream=0xfff1d3,iron=0x344449
@@ -626,13 +629,14 @@ export function letterBox(scene:T.Scene,walls:Bounds){
  walls.add(x,z,.53,.4,-.48,1.33)
 }
 export function streetLife(scene:T.Scene,data:Region,walls?:Bounds,parked?:T.Group){
+ const impacts=carImpacts(walls)
  const rng=random(92173),west=data.roads.find(v=>v.id==='166164157')!
  const path=west.p,entry=westEntrance(west)
  const passers:((x:number,z:number,t:number)=>void)[]=[]
  const reactions=new Map<T.Group,(t:number)=>void>(),splashes=new Map<T.Group,number>()
  // Keep the original 45 schedules and bollard turns. Only nearby walkers
  // need articulated models. Return them to the pool outside the street.
- type Actor=ReturnType<typeof traveler>
+ type Actor=ReturnType<typeof streetWalker>
  const available:Actor[]=[]
  let lightweight=false
  for(let i=0;i<45;i++){
@@ -645,7 +649,7 @@ export function streetLife(scene:T.Scene,data:Region,walls?:Bounds,parked?:T.Gro
    const u=-14-(((k+t*speed)%690+690)%690)
    if(hypot(x-u,z-u*.155)>(lightweight?36:52)||neighbors.length>=(lightweight?3:8)){
     if(actor){
-     actor.root.visible=false;splashes.delete(actor.root)
+     actor.root.visible=false;splashes.delete(actor.root);impacts.release(actor.root)
      available.push(actor);actor=undefined
     }
     return
@@ -653,7 +657,8 @@ export function streetLife(scene:T.Scene,data:Region,walls?:Bounds,parked?:T.Gro
    if(!actor){
     actor=available.pop()
     if(!actor){
-     actor=traveler(outfit,false,i%5?0:i%2?0xeac07c:0x38524c,i%6)
+     actor=streetWalker(outfit,false,i%5?0:i%2?0xeac07c:0x38524c,i%6)
+     impacts.register(actor)
      reactions.set(actor.root,actor.surprised);scene.add(actor.root)
     }
     actor.root.scale.set(height*width,height,height)
@@ -675,18 +680,28 @@ export function streetLife(scene:T.Scene,data:Region,walls?:Bounds,parked?:T.Gro
  }
  const gathering=[entry.point(4.53,-4.7),entry.point(4.92,-6.08),[4.75,12.1],[5.85,12.7],[6.6,-8.2],[-10.3,-10]]
  for(let j=0;j<gathering.length;j++){
-  const {root,pose,surprised}=traveler([0x9e5b39,0xcebe9d,0x627276,0xe2e0ce,0x50645f,0x854b36][j],false,j===1||j===2?0xc69954:0,(j+1)%6)
+  const walker=streetWalker([0x9e5b39,0xcebe9d,0x627276,0xe2e0ce,0x50645f,0x854b36][j],false,j===1||j===2?0xc69954:0,(j+1)%6)
+  impacts.register(walker)
+  const {root,pose,surprised}=walker
   reactions.set(root,surprised)
   root.scale.setScalar(.91+rng()*.1);scene.add(root)
   const [u,v]=gathering[j]
-  root.position.set(u,0,v);root.rotation.y=[-.54,2.69,-1.65,-1.4,-1.18,-.4][j]
+  const facing=[-.54,2.69,-1.65,-1.4,-1.18,-.4][j]
+  root.position.set(u,0,v);root.rotation.y=facing
   passers.push((x,z,t)=>{
    root.visible=hypot(x-u,z-v)<(lightweight?48:67)
    if(!root.visible)return
    root.position.set(u,0,v)
-   if(j!==2&&j!==3&&j!==4)pose(0,0,0)
+   if(j!==2&&j!==3&&j!==4){root.rotation.y=facing;pose(0,0,0)}
    if(j===4){
     root.position.z=v+3.85*sin(t*.26);root.rotation.y=atan2(-.03,cos(t*.26))
+    // Use the north crossing when cars are present. Its tangent follows
+    // the painted stripes, clear of the turn beside the tower.
+    if(carMode){
+     const f=7.65*sin(t*.16)
+     root.position.set(3.97+.969*f,0,-15.58+.247*f)
+     root.rotation.y=atan2(.969*cos(t*.16),.247*cos(t*.16))
+    }
     pose(5.4*t,.51*Math.abs(cos(t*.26)),0)
    }
    if(j===2||j===3){
@@ -697,6 +712,26 @@ export function streetLife(scene:T.Scene,data:Region,walls?:Bounds,parked?:T.Gro
    }
    neighbors.push(root)
   })
+ }
+ let carMode=false,crossings=false
+ function addCrossings(){
+  crossings=true
+  // Walk along the painted east and south zebra crossings at the clock.
+  for(const [u,v,a,offset,color] of [[17,6.55,.23,-.71,0xf8af36],[-4.3,16.6,1.82,1.33,0x5682ac]]){
+   const walker=streetWalker(color,false,0,1)
+   const {root,pose,surprised}=walker
+   impacts.register(walker);reactions.set(root,surprised)
+   scene.add(root)
+   passers.push((x,z,t)=>{
+    root.visible=carMode&&hypot(x-u,z-v)<76
+    if(!root.visible)return
+    const q=.19*t+offset,d=6.9*sin(q),k=cos(q)
+    root.position.set(u-sin(a)*d,0,v+cos(a)*d)
+    root.rotation.y=-a+(k<0?PI:0)
+    pose(6.8*t,.56*Math.abs(k),0)
+    neighbors.push(root)
+   })
+  }
  }
  const bikes=new T.Group()
  // Keep the southwest pair on the apron beside the arcade. Their former
@@ -720,16 +755,21 @@ export function streetLife(scene:T.Scene,data:Region,walls?:Bounds,parked?:T.Gro
   }
   neighbors.push(root)
  }
- function update(x:number,z:number,t:number,heading:number,low=false){
+ function update(x:number,z:number,t:number,heading:number,low=false,car?:SedanMotion,playing=false){
+  carMode=!!car
+  if(car&&!crossings)addCrossings()
+  const clearanceRadius=playing?1.57:car?0:1.12
   lightweight=low
   neighbors.length=0
   passers.forEach(f=>f(x,z,t))
+  impacts.prune()
   for(const [person,at] of splashes){
    if(t-at>1.15||!person.visible)splashes.delete(person)
    else reactions.get(person)?.(t-at)
   }
   let clearance=0
   for(const n of neighbors){
+   if(impacts.update(n,t))continue
    const p=n.position
    if(parked?.visible&&hypot(parked.position.x-x,parked.position.z-z)>.55){
     const dx=p.x-parked.position.x,dz=p.z-parked.position.z,d=hypot(dx,dz)
@@ -741,15 +781,27 @@ export function streetLife(scene:T.Scene,data:Region,walls?:Bounds,parked?:T.Gro
     const side=(p.x-x)*cos(heading)-(p.z-z)*sin(heading)
     if(amount>Math.abs(clearance))clearance=(side<0?-1:1)*amount
    }
-   if(dist<1.12){
+   if(dist<clearanceRadius){
     const sign=p.z>=z?1:-1
-    const dodge=sign*(1.12-dist)
+    const dodge=sign*(clearanceRadius-dist)
     if(!walls?.obstructed(p.x,p.z+dodge,0,.28))p.z+=dodge
     else p.x+=Math.sign(p.x-x||1)*(.9-dist)
+   }
+   if(car){
+    const u=p.x-car.x,v=p.z-car.z,c=cos(car.a),s=sin(car.a)
+    const front=u*s+v*c,side=u*c-v*s
+    if(Math.abs(front)<2.69&&Math.abs(side)<1.285&&(Math.abs(car.speed)<=.55||Math.sign(car.speed)*front<1.25)){
+     if(2.69-Math.abs(front)<1.285-Math.abs(side)){
+      const k=Math.sign(front)*2.69-front;p.x+=k*s;p.z+=k*c
+     }else{
+      const k=(Math.sign(side)||1)*1.285-side;p.x+=k*c;p.z-=k*s
+     }
+    }
    }
    walls?.solve(p,.25,0)
   }
   return clearance
  }
- return Object.assign(update,{neighbors,splash:(person:T.Group,t:number)=>splashes.set(person,t),clear:()=>splashes.clear()})
+ return Object.assign(update,{neighbors,bump:(car:SedanMotion)=>impacts.bump(car,neighbors),impacts:impacts.snapshot,
+  splash:(person:T.Group,t:number)=>splashes.set(person,t),clear:()=>{splashes.clear();impacts.clear()}})
 }

@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict'
 import {chromium} from 'playwright'
+import {observePage} from './browser-probes.mjs'
+import {createHash} from 'node:crypto'
 import {mkdir,readFile,writeFile} from 'node:fs/promises'
 import {resolve} from 'node:path'
 import {pathToFileURL} from 'node:url'
@@ -17,7 +19,6 @@ import {checkVillageDirectory} from './check-village-directory.mjs'
 import {villageEntries} from './bus-nanan-villages.mjs'
 import {nananVillageHints} from '../src/transit/nananVillageRoutes.ts'
 
-const voices=JSON.parse(await readFile('src/transit/voice.json','utf8'))
 const places=(await Promise.all(['fz','lc','jn','js'].map(async d=>JSON.parse(await readFile('expansion/'+d+'/places.json','utf8'))))).flat().map(({id,name})=>({id,name}))
 assert.equal(places.length,43)
 assert.equal(lines.length,201)
@@ -190,7 +191,6 @@ for(const [name,expected] of [
  ['泉港行政中心',['E5路','泉港6路','泉港9路','山海快线','环湾快线']]
 ])assert.deepEqual(linesAt(name).map(l=>l.id).sort(),expected.sort(),name)
 assert.ok(schematicOnly('翔山村','沙溪村')&&schematicOnly('沙溪村','翔山村'))
-assert.deepEqual(Object.keys(voices).sort(),stopNames.slice().sort())
 for(const line of lines)for(const [i,b] of routeStops(line).entries()){
  if(!i)continue
  const a=line.stops[i-1],via=viaPoints(a,b)
@@ -204,8 +204,6 @@ for(const from of dongtian)for(const to of ['南安客运中心站','东田镇�
 }
 let pairs=0
 for(const a of stopNames){
- const bytes=Buffer.from(voices[a],'base64')
- assert.ok(bytes.length>16000&&bytes.length<=4.26*32000&&bytes.some(c=>c!==0),a)
  const hops=new Map([[a,0]])
  for(const [s,n] of hops)for(const l of linesAt(s))for(const t of l.stops)if(!hops.has(t))hops.set(t,n+1)
  for(const b of stopNames){
@@ -244,7 +242,8 @@ for(const a of stopNames){
   }
  }
 }
-console.log('Verified '+pairs+' pairs of stops including all direct services and '+Object.keys(voices).length+' announcements')
+assert.equal(pairs,650442)
+console.log('Verified '+pairs+' pairs across '+stopNames.length+' stops and '+lines.length+' lines, including all direct services')
 if(process.argv.includes('--data'))process.exit(0)
 const out=resolve(process.env.SHOTS||'dist/test-bus')
 await mkdir(out,{recursive:true})
@@ -253,9 +252,7 @@ const errors=[]
 try{
  const p=await browser.newPage({offline:true,viewport:{width:1366,height:768}})
  p.setDefaultTimeout(60000)
- p.on('pageerror',e=>{errors.push(e.stack);console.error(e.stack)})
- p.on('console',m=>{if(m.type()==='error'){console.error(m.text());errors.push(m.text())}})
- p.on('request',r=>{if(/^https?:/.test(r.url()))errors.push(r.url())})
+ const probe=await observePage(p,out,errors,{resources:true})
  const key=k=>p.keyboard.press(k),click=s=>p.locator(s).click(),snap=async file=>{
   await p.screenshot({path:resolve(out,file+'.jpg'),quality:90,timeout:15000})
  }
@@ -280,7 +277,20 @@ try{
   await key('Enter')
   await p.waitForSelector('#busPanel[open]')
  }
- const game=pathToFileURL(resolve('../网上泉州·百镇漫游.html')).href
+ const root=resolve(process.env.QZ_OFFLINE_PREVIEW||'..')
+ const file=resolve(root,'网上泉州·百镇漫游.html'),game=pathToFileURL(file).href
+ const shortcut=resolve(root,'v0.5/从钟楼坐公交.html')
+ const continuous=process.argv.includes('--continuous')
+ const browserSession=await browser.newBrowserCDPSession()
+ const gpuPid=async()=>(await browserSession.send('SystemInfo.getProcessInfo')).processInfo.find(p=>p.type.toLowerCase()==='gpu')?.id
+ probe.write('run',{file,sha256:createHash('sha256').update(await readFile(file)).digest('hex'),
+  browser:browser.version(),continuous,pairs,stops:stopNames.length,nodePid:process.pid,gpuPid:await gpuPid()})
+ if(process.env.QZ_OFFLINE_PREVIEW){
+  await mkdir(resolve(root,'v0.5'),{recursive:true})
+  const original=await readFile('从钟楼坐公交.html')
+  try{await writeFile(shortcut,original,{flag:'wx'})}catch(e){if(e.code!=='EEXIST')throw e}
+  assert.deepEqual(await readFile(shortcut),original)
+ }
  async function verifyWalks(){
   const entrances=(await Promise.all(['fz','lc','jn','js','region5'].map(async d=>
    JSON.parse(await readFile('expansion/'+d+'/corridors.json','utf8')).map(({entry,id,town,district,name})=>({entry,id,town,district,name}))))).flat()
@@ -522,7 +532,9 @@ try{
   }
   console.log('Verified town access for '+(rows.length-1)+' towns')
  }
+ let starts=0
  const start=async (hash='')=>{
+  probe.stage('start '+(++starts))
   await p.goto(game+hash,{waitUntil:'domcontentloaded'})
   await p.waitForFunction(()=>window.quanzhou&&document.querySelector('#loading')===null)
   const audit=await p.evaluate(ids=>{
@@ -554,6 +566,8 @@ try{
    })
   },[...villageStops.keys()])
   assert.deepEqual(slopes,[])
+  await probe.sample('ready '+starts)
+  probe.write('gpu',{gpuPid:await gpuPid()})
  }
  await start()
  await verifyWalks()
@@ -778,7 +792,7 @@ try{
  assert.equal((await bus()).current.line.id,'21路')
  await key('Space');await arrival('关帝庙')
  // Pause a trip with a planned transfer. A change of destination must
- // replace audio/boards and must not offer the previous connection.
+ // replace the boards and must not offer the previous connection.
  await board('钟楼');await choose('五店市东（石鼓庙）')
  await choosePlan('关帝庙、华洲换乘')
  await ok();await waitRide(.2)
@@ -834,9 +848,16 @@ try{
  await key('Enter');await choose('雪峰村');await ok();await waitRide(.1)
  await key('Space');await arrival('雪峰村')
  console.log('Dongtian villages, school alighting and direct return passed')
+ let completed=0
  for(const [index,line] of lines.entries()){
   // Refresh the WebGL context periodically during the full network sweep.
-  if(index%48===0){await p.goto('about:blank');await start()}
+  if(index===0||(!continuous&&index%48===0)){
+   probe.stage('reload after '+index)
+   await p.goto('about:blank')
+   await start()
+  }
+  const label=(index+1)+' '+line.id
+  probe.stage(label)
   const from=line.loop?line.stops.at(-1):line.stops[0],to=line.loop?line.stops[0]:line.stops.at(-1)
   await board(from)
   await click('[data-bus-tab=lines]')
@@ -845,9 +866,15 @@ try{
   await click('[data-bus-node="'+to+'"]')
   await ok();await waitRide(.1)
   assert.equal((await bus()).current.line.id,line.id)
+  await probe.sample(label+' ride')
   await key('Space');await arrival(to)
+  await probe.sample(label+' arrived')
+  completed++
   console.log('Verified line',line.id,from,to)
  }
+ assert.equal(completed,201)
+ assert.equal(starts,continuous?2:6)
+ probe.stage('return trips')
  for(const [from,to,id] of [['钟楼','蟳埔菜市','旅游1路'],['钟楼','洛阳桥（桥南）','旅游4路'],['福厦铁路泉州站','华侨大学','203路'],['关帝庙','安平桥公园','K608路']]){
   await board(from);await choose(to);await ok();await waitRide(.2)
   assert.equal((await bus()).current.line.id,id)
@@ -868,6 +895,7 @@ try{
  await key('o')
  await p.waitForSelector('#busPanel[open]')
  await p.setViewportSize({width:390,height:844})
+ probe.stage('390x844')
  await p.locator('#busPanel input').fill('西街')
  await choose('钟楼')
  await snap('mobile')
@@ -888,9 +916,10 @@ try{
  await click('[data-ride-stops]');await snap('mobile-pick')
  await click('[data-exit="华侨大学"]');await waitRide(.1);await click('[data-skip]')
  await arrival('华侨大学')
+ await probe.sample('mobile return')
  await p.setViewportSize({width:1280,height:720})
  await p.goto('about:blank')
- await p.goto(pathToFileURL(resolve('从钟楼坐公交.html')).href,{waitUntil:'commit'})
+ await p.goto(pathToFileURL(shortcut).href,{waitUntil:'commit'})
  await p.waitForFunction(()=>window.quanzhou?.bus.nearby==='钟楼')
  await p.mouse.click(200,373)
  await p.waitForSelector('#busPanel[open]')
@@ -905,6 +934,8 @@ try{
  await click('[data-group="公交"]')
  await snap('network')
  await key('Escape')
+ await probe.sample('shortcut')
  assert.deepEqual(errors,[])
+ probe.write('passed',{completed,continuous,starts,errors})
  console.log('Offline transit passed on desktop and mobile')
 }finally{await browser.close()}

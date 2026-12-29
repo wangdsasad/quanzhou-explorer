@@ -41,7 +41,7 @@ export function createExplorer(options:ExplorerOptions){
   const busGroups=['全网',...lineGroups]
   const records=points.map(p=>{
     const crossing=p.kind==='street'&&p.streetId?crossingsFor(p.streetId):undefined
-    const words=normalize([p.district,p.town,p.name,shortDistrict(p.district),p.category,category(p),p.streetId??'',p.id,
+    const words=normalize([p.district,p.town,p.name,p.searchTerms??'',shortDistrict(p.district),p.category,category(p),p.streetId??'',p.id,
       p.streetId&&islandStreet(p.streetId)?'离岛 渡运 游戏渡船 '+(transport.routeFor(p.streetId)?.name??''):'',crossing?.waterName??'',crossing?.notice??'',crossing?.spans.map(s=>[s.id,s.roadId,s.water,s.road].join(' ')).join(' ')??''].join(' '))
     return {p,words,town:places.byKey.get(townKey(p))}
   })
@@ -833,6 +833,8 @@ export function createExplorer(options:ExplorerOptions){
   select.onchange=()=>{if(filming()){browseFootage();return}if(checking()){reviewTargets();return}cluster=undefined;group='全部';inspect(undefined);expand(true);filter()}
   modal.oncancel=e=>{e.preventDefault();close()}
   modal.onkeydown=e=>{
+    // The next key may still target an outgoing map button in Chromium.
+    if(!modal.open)return
     e.stopPropagation()
     if(e.isComposing)return
     if(e.target===search){

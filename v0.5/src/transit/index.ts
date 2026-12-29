@@ -6,7 +6,7 @@ import {icon} from '../explorerIcons'
 import {createBusPanel} from './panel'
 import {createRideControls} from './rideControls'
 import {busAudio} from './audio'
-import {createBusRide,type RideOptions} from './ride'
+import {createBusRide,RideMaterials,type RideOptions} from './ride'
 import {afterNextStop,alightAt,linesAt,stopNames,type Leg,type Trip} from './planner'
 import {villageAccess} from './villageAccess'
 import {nearby as stopHints} from './stationInfo'
@@ -83,6 +83,7 @@ function scenery({from,to,line,via}:Leg):RideOptions['area']{
 }
 
 export function createTransit(o:Options){
+ const materials=new RideMaterials()
  const trigger=document.createElement('button')
  trigger.id='busNearby';trigger.hidden=true
  trigger.innerHTML=icon('bus')+'<span><small></small><strong></strong></span><kbd>Enter</kbd>'
@@ -160,10 +161,9 @@ export function createTransit(o:Options){
   const opt:RideOptions={line:line.id,color:line.color,retro:line.retro,area:scenery(leg),from,to,
    variant:retarget&&old?old.opt.variant:variant++%3,
    night:p.hour>=19||p.hour<6,sunset:p.hour>=17.6&&p.hour<19,rain:p.rain}
-  // A new destination needs matching boards, scenery, door, and speech.
-  // Leave enough time for even the longest recorded station name.
+  // Show the new boards and scenery before the approach and door sequences.
   const time=retarget&&old?Math.min(2.1,old.time):0
-  const shot=createBusRide(opt)
+  const shot=createBusRide(opt,materials)
   if(old){old.off?.();old.shot.dispose()}
   else{close();o.pause()}
   journey={trip,leg,local,...target,opt,shot,time,status:'moving'}
@@ -228,7 +228,7 @@ export function createTransit(o:Options){
   if(j.local&&sec>=6.62){skip();return true}
   if(sec>=7){finish();return false}
   const {trip,shot,leg}=j
-  if(!j.off&&o.sound.enabled&&o.sound.context)j.off=busAudio(o.sound.context,leg.to,sec,j.opt)
+  if(!j.off&&o.sound.enabled&&o.sound.context)j.off=busAudio(o.sound.context,sec,j.opt)
   o.renderer.info.reset()
   shot.render(o.renderer,sec)
   const label=j.local?'逐站停靠 · '+(sec<5.65?'下一站 ':'已到 ')+leg.to:
@@ -271,7 +271,25 @@ export function createTransit(o:Options){
   if(opened)panel.key(e)
   else controls.key(e)
  },true)
- return {open,frame,update,points,nearby,get active(){return opened||!!journey},
+ function suspend(){
+  if(!journey)return
+  journey.off?.();journey.off=undefined
+  journey.start=undefined
+ }
+ function dispose(){
+  suspend()
+  journey?.shot.dispose()
+  journey=undefined
+  materials.dispose()
+ }
+ function redraw(){
+  if(journey)journey.shot.render(o.renderer,journey.time)
+ }
+ function releaseGPU(){
+  journey?.shot.releaseGPU()
+  materials.dispose()
+ }
+ return {open,frame,update,points,nearby,suspend,dispose,redraw,releaseGPU,get active(){return opened||!!journey},
   get state(){return structuredClone({platforms:o.platforms,opened,nearest:nearest()?.name,nearby:nearby()?.name,
    current:journey?.leg,status:journey?.status,destination:journey?.trip[0].to,scene:journey?.opt,
    time:journey?.time,transfer:remainder,sound:!!journey?.off})}}

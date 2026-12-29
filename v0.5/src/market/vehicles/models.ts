@@ -6,7 +6,10 @@ import {sedan} from './sedan.js'
 import {roadster} from './roadster.js'
 import {taohai} from './taohai.js'
 import type {CarSpec} from '../garage'
-import {cast} from '../../costumes'
+import type {Avatar} from '../../avatar'
+import {skeleton} from '../../rig'
+import {protagonist} from '../../performer'
+import {localModel} from '../../models/asset'
 
 type CarBody=ReturnType<typeof sedan>&{setRoof?:(closed:boolean)=>void}
 export function buildCar(spec:CarSpec):CarBody{
@@ -84,12 +87,22 @@ export function bikeRack(bike:T.Group){
 
 // Use the current character's own head and clothes. The torso, steering grip
 // and seated legs have to follow the specific dashboard and seat positions.
-function occupant(spec:CarSpec,look:number,head:T.Object3D){
- const p=new Pen(),{shirt,skin,denim,shoulder}=cast[look]
+function occupant(spec:CarSpec,avatar:Avatar,head:T.Object3D){
+ const p=new Pen(),{shirt,skin,denim}=avatar,{shoulder}=skeleton(avatar)
  const open=spec.id==='nanfeng',tall=spec.id==='taohai'
  const chest=open?.89:.977,back=open?-.56:.107
  const handsY=open?.827:.924,handsZ=open?-.069:.485
  const hip=open?.43:.50,seat=open?-.47:.095
+ const fit=localModel(avatar.model)?.stats
+ if(fit){
+  const actor=protagonist(avatar.template,avatar)
+  actor.pose(0,0,0,true)
+  const body=actor.root
+  const scale=Math.min(1,.34/fit.radius,.95/(fit.height-fit.hips))
+  body.scale.setScalar(scale)
+  body.position.set(.36+(tall?.035:0),hip+(tall?.23:0)-fit.seat*scale,seat+.214*scale-(tall?.05:0))
+  return {body,release:actor.dispose}
+ }
  p.ball(.36,(hip+chest)/2,(seat+back)/2,shoulder,.296,.125,shirt,2)
  p.line([.36,chest,back],[.36,chest+.14,back+.02],.06,skin,12)
  p.line([.54,chest+.02,back],[.235,hip+.05,seat+.13],.02,0x282932,8)
@@ -108,17 +121,30 @@ function occupant(spec:CarSpec,look:number,head:T.Object3D){
  // Only the face mesh is needed. Keep bike helmets and tall accessories
  // out of both the open and closed roof.
  for(const child of face.children)child.visible=child===face.children[0]
+ // The driver is a still pose. Never freeze a blink from the boarding frame.
+ const eyes=face.getObjectByName('eyes-open'),lids=face.getObjectByName('eyes-shut')
+ if(eyes&&lids){eyes.visible=true;lids.visible=false}
  driver.add(face)
  if(tall)driver.position.set(.035,.23,-.05)
- return driver
+ // The cloned head shares geometry with the live character. Only the
+ // seat pose belongs to this car and can be disposed when changing clothes.
+ return {body:driver,release(){
+  driver.remove(face)
+  driver.traverse(obj=>{if(obj instanceof T.Mesh)obj.geometry.dispose()})
+ }}
 }
 
 export function roadCar(spec:CarSpec){
  const model=buildCar(spec)
- const driver=new T.Group(),drivers=new Map<number,T.Group>()
- function sit(look:number,head:T.Object3D){
-  if(!drivers.has(look))drivers.set(look,occupant(spec,look,head))
-  driver.clear().add(drivers.get(look)!)
+ const driver=new T.Group()
+ let seated:ReturnType<typeof occupant>|undefined
+ function clearDriver(){
+  seated?.release();seated=undefined;driver.clear()
+ }
+ function sit(avatar:Avatar,head:T.Object3D){
+  if(seated)return
+  seated=occupant(spec,avatar,head)
+  driver.add(seated.body)
  }
  const p=new Pen()
  p.shade(0,0,3.4,spec.halfLength*2.85,.012)
@@ -127,5 +153,5 @@ export function roadCar(spec:CarSpec){
  const beam=p.finish()
  model.root.add(driver,shadow,beam)
  if(spec.id==='s1')model.glass.opacity=.69
- return {...model,beam,driver,sit}
+ return {...model,beam,driver,sit,clearDriver}
 }

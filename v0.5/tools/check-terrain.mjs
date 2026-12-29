@@ -10,7 +10,9 @@ import {terrainStatus} from './terrain-gate.mjs'
 const args=process.argv.slice(2),web=args.includes('--web'),full=args.includes('--full')
 const out=args.find(s=>s.startsWith('--out='))?.slice(6)
 const name=web?'web':'offline'
-const file=resolve('../网上泉州·百镇漫游.html')
+const file=resolve(process.env.QZ_TEST_APP||'../网上泉州·百镇漫游.html')
+const review=args.includes('--review')
+if(review)assert.ok(out&&full&&args.includes('--survey'),'--review requires --full --survey --out=<directory>')
 const base=web?'http://127.0.0.1:18891/':pathToFileURL(file).href
 if(out)await mkdir(out,{recursive:true})
 assert.equal(terrainStatus(),'')
@@ -180,6 +182,15 @@ async function run(on){
    assert.equal(audit.summary.vertical,0)
    assert.deepEqual(audit.bad.filter(c=>!['footway','path','steps'].includes(c.type)).map(c=>c.id),[],'Check road and footway junctions')
    assert.ok(audit.coast.every(v=>v.up.ok&&v.down.ok))
+   if(review){
+    const {reviewRoads}=await import('./terrain-road-review.mjs')
+    await reviewRoads(page,out)
+    const original=JSON.parse(await readFile('验收/山地地形/七期/交付/web-survey.json','utf8'))
+    assert.equal(audit.summary.streets,original.summary.streets)
+    assert.equal(audit.summary.samples,original.summary.samples)
+    const previous=new Set(original.bad.map(v=>v.id))
+    assert.deepEqual(audit.bad.filter(v=>!previous.has(v.id)),[],'New road grade warning')
+   }
   }
   r.roads=await page.evaluate(()=>{
    const q=window.quanzhou
@@ -319,6 +330,21 @@ try{
  }
  console.log('new failures',Object.entries(report.newFailures).map(([k,v])=>[k,v.length]))
  assert.ok(Object.values(report.newFailures).every(v=>!v.length))
+ if(review){
+  // A failure in both modes would escape a relative comparison.
+  const old=JSON.parse(await readFile('验收/山地地形/七期/交付/offline-full.json','utf8'))
+  for(const mode of ['flat','terrain']){
+   const before=old[mode],after=report[mode]
+   assert.deepEqual(after.towns.map(v=>[v.id,v.ok]),before.towns.map(v=>[v.id,v.ok]))
+   assert.deepEqual(after.decks.map(v=>v.id),before.decks.map(v=>v.id))
+   assert.ok(after.decks.every(v=>v.peak<=.54&&v.error<.001))
+   assert.deepEqual(after.ferries.map(v=>v.id),before.ferries.map(v=>v.id))
+   for(const k of ['streets','doors',...(args.includes('--axes')?['axes']:[])]){
+    assert.equal(after[k].total,before[k].total)
+    assert.deepEqual(after[k].failed,[],mode+' '+k)
+   }
+  }
+ }
  assert.deepEqual(errors,[])
  console.log('PASS',name)
 }finally{await save();await browser.close()}

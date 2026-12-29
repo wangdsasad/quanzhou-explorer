@@ -1,0 +1,22 @@
+{
+ "bingzhengtang": {"street":"bingzhengtang-street","exterior":"bingzhengtang-exterior","interior":"bingzhengtang-interior"},
+ "zhengquanmao": {"street":"zhengquanmao-street","exterior":"zhengquanmao-exterior","interior":"qz-hall-gifts"},
+ "guoji": {"street":"guoji-street","exterior":"guoji-exterior","interior":"qz-hall-gifts"},
+ "wena": {"street":"wena-street","exterior":"wena-exterior","interior":"qz-hall-snack"},
+ "yafo": {"street":"yafo-street","exterior":"yafo-exterior","interior":"qz-hall-steam"},
+ "haochengcai": {"street":"haochengcai-street","exterior":"haochengcai-exterior","interior":"qz-hall-braise"},
+ "yuanhetang": {"street":"yuanhetang-street","exterior":"yuanhetang-exterior","interior":"qz-hall-gifts"},
+ "houapo": {"street":"houapo-street","exterior":"houapo-exterior","interior":"qz-hall-steam"},
+ "jianlaifa": {"street":"jianlaifa-street","exterior":"jianlaifa-exterior","interior":"qz-hall-banquet"},
+ "yuelai": {"street":"yuelai-street","exterior":"yuelai-exterior","interior":"qz-hall-banquet"},
+ "guozai": {"street":"guozai-street","exterior":"guozai-exterior","interior":"qz-hall-snack"},
+ "yuanfang": {"street":"yuanfang-street","exterior":"yuanfang-exterior","interior":"qz-hall-steam"},
+ "lanshi": {"street":"lanshi-street","exterior":"lanshi-exterior","interior":"qz-hall-steam"},
+ "ashan": {"street":"ashan-street","exterior":"ashan-exterior","interior":"qz-hall-braise"},
+ "jinfeng": {"street":"jinfeng-street","exterior":"jinfeng-exterior","interior":"qz-hall-snack"},
+ "aqiu": {"street":"aqiu-street","exterior":"aqiu-exterior","interior":"qz-hall-braise"},
+ "laoji": {"street":"laoji-street","exterior":"laoji-exterior","interior":"qz-hall-snack"},
+ "xunpu": {"street":"xunpu-street","exterior":"xunpu-exterior","interior":"qz-hall-seafood"},
+ "qingyouyu": {"street":"qingyouyu-street","exterior":"qingyouyu-exterior","interior":"qz-hall-seafood"},
+ "pangong": {"street":"pangong-street","exterior":"pangong-exterior","interior":"qz-hall-snack"}
+}

@@ -12,6 +12,7 @@ type Hook={
  use:(p:Product,venue:boolean)=>void
  dessert:()=>void
  run:()=>void
+ delivery:()=>void
  workshop:()=>void
 }
 const tabs={store:'商场',bag:'背包',earn:'赚金币',history:'账本'}
@@ -220,6 +221,7 @@ export function createMarket(book:ReturnType<typeof ledger>,hook:Hook){
   other.innerHTML=`<div class="qz-heading"><h3>街坊委托</h3><span>免费开工 · 收入按完成结果结算</span></div>
    ${goal?'<div class="qz-summary"><strong>正在攒 · '+goal.name+'</strong>'+goalLine(goal)+'</div>':''}
    <div class="qz-jobs">
+    <article class="dl-job">${icon('bike')}<h3>丰鲤外卖</h3><p>在附近老店取餐，送到主城景点。按路程付金币，不限时。</p><button class="qz-primary" data-act="delivery">看附近订单 ${icon('go')}</button></article>
     <article>${icon('soup')}<h3>天后路四果汤</h3><strong>约 45 秒 · 满分 110–180 金币</strong><p>照着订单选料调汤，在金黄区起锅。出餐马上收钱，收摊回到原处。</p><button class="qz-primary" data-act="dessert">去店里接单 ${icon('go')}</button></article>
     <article>${icon('bike')}<h3>西街跑腿</h3><strong>约 1 分钟 · 每次 160 金币</strong><p>在茶铺和开元寺街口间骑车送货。接单即出发，按 F 暂停巡航，到达后按 F 交货。出发将结束当前导航。</p><button class="qz-primary" data-act="run">前往西街接单 ${icon('go')}</button></article>
    </div>
@@ -294,6 +296,7 @@ export function createMarket(book:ReturnType<typeof ledger>,hook:Hook){
  }
  dialog.oncancel=e=>{e.preventDefault();close()}
  dialog.onkeydown=e=>{
+  if(!dialog.open)return
   e.stopPropagation()
   if(e.repeat&&['Enter','Space'].includes(e.code))e.preventDefault()
   if(main.hidden||confirmation||e.target===sort||e.altKey||e.ctrlKey||e.metaKey)return
@@ -335,6 +338,7 @@ export function createMarket(book:ReturnType<typeof ledger>,hook:Hook){
     if(selected.kind!=='show'&&selected.kind!=='car'&&!book.equip(selected.id)){message(book.error);return}
     close();hook.use(selected,act==='venue');break
    }
+   case 'delivery':close();hook.delivery();break
    case 'run':close();hook.run();break
    case 'dessert':close();hook.dessert();break
    case 'workshop':close();hook.workshop();break

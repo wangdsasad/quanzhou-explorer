@@ -70,7 +70,9 @@ export function viewPass(renderer:T.WebGLRenderer,scene:T.Scene,cam:T.Perspectiv
    #include <colorspace_fragment>
   }`
  })
- screen.add(new T.Mesh(new T.PlaneGeometry(2,2),mat))
+ if(import.meta.env.VITE_CLOCKREAL==='on')scene.userData.streetPass=mat
+ const quad=new T.PlaneGeometry(2,2)
+ screen.add(new T.Mesh(quad,mat))
  // WebGL programs depend on the output colour space. Link both passes
  // against their real targets while the county is being indexed.
  renderer.compile(screen,ortho)
@@ -78,6 +80,13 @@ export function viewPass(renderer:T.WebGLRenderer,scene:T.Scene,cam:T.Perspectiv
   const previous=renderer.getRenderTarget()
   renderer.setRenderTarget(target)
   try{renderer.compile(scene,cam)}finally{renderer.setRenderTarget(previous)}
+  renderer.getContext().flush()
+ }
+ // Three normally performs its link diagnostics and uniform reflection at
+ // the first draw of each program. Do this together after CPU scene work
+ // so those reads do not flush a partially submitted frame for each mesh.
+ function finishPrograms(){
+  for(const program of renderer.info.programs??[])program.getUniforms()
  }
  function draw(){
   renderer.info.autoReset=false;renderer.info.reset()
@@ -88,5 +97,6 @@ export function viewPass(renderer:T.WebGLRenderer,scene:T.Scene,cam:T.Perspectiv
   renderer.setRenderTarget(target);renderer.render(scene,cam)
   renderer.setRenderTarget(null);renderer.render(screen,ortho)
  }
- return Object.assign(draw,{prepare})
+ function dispose(){target.dispose();quad.dispose();mat.dispose()}
+ return Object.assign(draw,{prepare,finishPrograms,dispose})
 }

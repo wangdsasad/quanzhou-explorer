@@ -1,19 +1,24 @@
 import * as T from 'three'
-import {protagonist,scooter} from './actors'
-import {cast} from './costumes'
+import {protagonist} from './performer'
+import {scooter} from './actors'
+import {initialAvatar,type Avatar} from './avatar'
+import type {nameplate} from './titles'
+import type {Sample} from './actions/motion'
 import {Locomotion,gaitSpeeds} from './locomotion'
-const $=<A extends HTMLElement=HTMLElement>(id:string)=>document.getElementById(id) as A
-type View='front'|'back'|'detail'|'ride'|'walk'|'run'
-const directions:Record<View,number>={front:.14,back:Math.PI+.16,detail:.1,ride:-.95,walk:-.7,run:-1.04}
+import {localModel} from './models/asset'
+import {modelGuides} from './models/guides'
+export type View='front'|'back'|'detail'|'ride'|'walk'|'run'|'action'|'jump'
+export const directions:Record<View,number>={front:.14,back:Math.PI+.16,detail:.1,ride:-.95,walk:-.7,run:-1.04,action:.09,jump:-.39}
 
 // Show the same geometry and inverse kinematics as in the street. The small
 // studio is only allocated on first use and sleeps while the dialog is closed.
-function studio(canvas:HTMLCanvasElement){
- const renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:false,preserveDrawingBuffer:true})
- renderer.setClearColor(0xf3f0e8)
+export function studio(canvas:HTMLCanvasElement){
+ const renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:true,preserveDrawingBuffer:true})
+ renderer.setClearColor(0xf3f0e8,0)
  renderer.shadowMap.enabled=true
  renderer.shadowMap.type=T.PCFSoftShadowMap
  const scene=new T.Scene(),camera=new T.OrthographicCamera(-1,1,1,-1,.1,50)
+ const guides=modelGuides(scene)
  const key=new T.DirectionalLight(0xfff3da,2.08),rim=new T.DirectionalLight(0xffedcc,1.58)
  key.position.set(-3,6,5);key.castShadow=true;rim.position.set(1,3,-4)
  Object.assign(key.shadow.camera,{left:-6,right:6,top:5,bottom:-5,near:.1,far:20})
@@ -24,18 +29,28 @@ function studio(canvas:HTMLCanvasElement){
  // In the game, actor alpha is reserved for the outline pass. In the
  // transparent browser compositor the preview needs opaque vertex colours.
  const cloth=new T.MeshLambertMaterial({vertexColors:true})
- const figures=cast.map((_,i)=>{
-  const actor=protagonist(i),base=new T.Group(),bike=scooter(0x68a89e)
+ function create(avatar:Avatar){
+  const actor=protagonist(avatar.template,avatar),base=new T.Group(),bike=scooter(0x68a89e)
   bike.userData.mounted(true);bike.position.y=.009
   base.add(actor.root,bike)
   base.traverse(m=>{if(m instanceof T.Mesh&&m.material instanceof T.MeshLambertMaterial)m.material=cloth})
   scene.add(base)
   const movement=new Locomotion(()=>0)
-  movement.setStyle(i)
-  return {actor,base,bike,movement,distance:0}
- })
+  movement.setStyle(avatar.gait);movement.reset(0,0,0,0)
+  return {actor,base,bike,movement,distance:0,avatar:{...avatar}}
+ }
+ const fig=create(initialAvatar())
+ function update(a:Avatar){
+  if(JSON.stringify(fig.avatar)===JSON.stringify(a))return
+  const {actor,base,movement}=fig
+  base.remove(actor.root);actor.dispose()
+  fig.avatar={...a};fig.actor=protagonist(a.template,a)
+  fig.actor.root.traverse(m=>{if(m instanceof T.Mesh&&m.material instanceof T.MeshLambertMaterial)m.material=cloth})
+  base.add(fig.actor.root);movement.setStyle(a.gait)
+  movement.reset(0,0,0,0);fig.distance=0
+ }
  let w=0,h=0,previous=0,lastView:View|undefined
- function draw(view:View,angle:number,t:number){
+ function draw(view:View,angle:number,t:number,magnify:number,sample?:Sample,plate?:ReturnType<typeof nameplate>,closeup=false,guide?:{bones:boolean,bounds:boolean,fixed:boolean}){
   const width=canvas.clientWidth,height=canvas.clientHeight
   if(!height||!width)return
   if(w!==width||h!==height){
@@ -44,108 +59,69 @@ function studio(canvas:HTMLCanvasElement){
    renderer.setSize(w,h,false)
   }
   const riding=view==='ride',walking=view==='walk'||view==='run',detail=view==='detail'
-  const span=Math.max(detail?.93:2.05,(riding?1.94:detail?.72:walking?1.28:.94)*figures.length*h/w)
-  const column=span*w/(figures.length*h),y=detail?1.873-span/2:riding?.86:.91
+  const action=view==='action',jump=view==='jump'
+  const a=fig.avatar,fit=localModel(a.model)?.stats
+  const extra=.815*(a.legs/100-1)*(riding?0:1)+.581*(a.torso/100-1)
+  const wide=a.cut===5?1.04+Math.max(0,a.hairSpread-92)*.008+(a.hairLayers>=3?.18:0)*a.hairVolume/100:1.03
+  const reserved=plate?(h<300?59:76):0
+  const close=detail&&closeup&&!fit
+  let span=Math.max((close?.51:detail?.87:(action?2.55:riding?2.29:2.08)+extra)*h/(h-reserved),
+   (riding?1.97:close?.44:detail?.72:walking?Math.max(1.28,wide):action?1.84:wide)*h/w)
+  let y=detail?(close?1.585:plate?1.51:1.43)+extra:(riding?.91:action?1.1:.91)+extra*.5
+  if(fit){
+   const height=fit.height+(riding?fit.seat-fit.hips:0)+(jump?1.05:action?.53:0)
+   const limits=guide?.bounds&&!detail
+   y=detail?fit.head.y+(fit.height-fit.head.y)*.35:Math.max(limits?1.1:0,height*.5+.02)
+   span=Math.max((detail?Math.max(.68,fit.headWidth*1.95):Math.max(limits?2.55:0,height+(riding?.47:.33)))*h/(h-reserved),
+    (detail?fit.headWidth*1.75+.26:limits?2.59:action?2.28:riding?2.12:fit.width+.34)*h/w)
+   if(guide?.fixed){
+    y=detail?1.54:jump?1.55:riding?1.24:action||limits?1.09:1
+    span=Math.max((detail?1:jump?3.51:riding?2.85:action?2.63:limits?2.55:2.35)*h/(h-reserved),
+     (detail?1.07:limits?2.59:2.28)*h/w)
+   }
+  }
+  if(!guide?.fixed){
+   if(magnify>1&&!detail)y+=Math.min(.69,(magnify-1)*.44)
+   span/=magnify
+  }
   camera.left=-span*w/h/2;camera.right=-camera.left
-  camera.top=span/2;camera.bottom=-camera.top
-  camera.position.set(0,y+(detail?.37:riding?1.9:1.21),10);camera.lookAt(0,y,0)
+  camera.top=span/2*(1+reserved/h);camera.bottom=camera.top-span
+  camera.position.set(0,y+(detail?.37:riding?1.9:fit?.46:.68),10);camera.lookAt(0,y,0)
   camera.updateProjectionMatrix()
   const reset=lastView!==view||t<previous
-  for(const [i,{actor,base,bike,movement}] of figures.entries()){
-   base.position.x=(i-(figures.length-1)/2)*column
+  {
+   const {actor,base,bike,movement}=fig
+   if(action&&reset){movement.reset(0,0,0,0);movement.time=0}
+   actor.root.rotation.y=0
    base.rotation.y=angle
-   if(walking){
-    const speed=view==='walk'?gaitSpeeds.walk:gaitSpeeds.run
-    if(reset){movement.reset(0,0,0,0);movement.time=0;figures[i].distance=0}
-    const end=movement.time+(reset?.54:Math.min(.125,t-previous))
+   if(walking||jump){
+    const speed=jump?0:view==='walk'?gaitSpeeds.walk:gaitSpeeds.run
+    if(reset){movement.reset(0,0,0,0);movement.time=0;fig.distance=0}
+    if(jump&&(reset||movement.time>1.62)){movement.time=0;movement.requestJump()}
+    const end=movement.time+(reset?(jump?.06:.54):Math.min(.125,t-previous))
     while(end-movement.time>1e-7){
      const dt=Math.min(end-movement.time,1/120)
-     movement.plan(dt,0,0,1,speed,0)
+     movement.plan(dt,0,0,jump?0:1,speed,0)
      const dz=movement.vz*dt
-     figures[i].distance+=dz
-     movement.commit(dt,0,figures[i].distance,0,0,dz)
+     fig.distance+=dz
+     movement.commit(dt,0,fig.distance,0,0,dz)
     }
     actor.perform(movement)
+   }else if(action){
+    actor.perform(movement,undefined,sample)
    }else actor.pose(0,0,0,riding,!riding&&!detail)
    bike.visible=riding
   }
   lastView=view;previous=t
+  guides(fig.actor.root,fig.base,guide)
   renderer.render(scene,camera)
- }
- return draw
-}
-export function wardrobe(apply:(id:number)=>void){
- const dialog=$<HTMLDialogElement>('wardrobe'),canvas=$<HTMLCanvasElement>('castCanvas')
- const poses=[...dialog.querySelectorAll<HTMLButtonElement>('[data-view]')]
- let id=0,view:View='front',angle=0,start=0,frame=0,draw:ReturnType<typeof studio>|undefined
- let x0=0,angle0=0,dragging=false,moved=false
- const choices=cast.map(({name,role},i)=>{
-  const b=document.createElement('button')
-  b.innerHTML='<b><i>'+(i+1)+'</i>'+name+'</b><small>'+role+'</small>'
-  b.onclick=()=>select(i);$('characters').appendChild(b)
-  return b
- })
- function select(i:number){
-  id=i
-  choices.forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)))
-  choices[i].scrollIntoView({block:'nearest',inline:'center'})
-  $('castCount').textContent=(i+1)+' / '+cast.length
-  $('applyCast').textContent='以'+cast[i].name+'的身份出发'
- }
- function render(){
-  if(dialog.open)draw?.(view,angle,(performance.now()-start)*.001)
- }
- function animate(){
-  if(!dialog.open||view!=='walk'&&view!=='run')return
-  render();frame=requestAnimationFrame(animate)
- }
- function change(v:View){
-  cancelAnimationFrame(frame)
-  view=v;angle=directions[v];start=performance.now()
-  poses.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===v)))
-  if(view==='walk'||view==='run')animate()
-  else render()
- }
- function open(i:number){
-  dialog.showModal()
-  draw??=studio(canvas)
-  select(i);change('front')
-  choices[i].focus({preventScroll:true})
- }
- for(const b of poses)b.onclick=()=>change(b.dataset.view as View)
- $('applyCast').onclick=()=>{apply(id);dialog.close()}
- $('cancelCast').onclick=()=>dialog.close()
- $('prevCast').onclick=()=>select((id+cast.length-1)%cast.length)
- $('nextCast').onclick=()=>select((id+1)%cast.length)
- dialog.onclose=()=>{cancelAnimationFrame(frame);dragging=false}
- dialog.onkeydown=e=>{
-  if(e.ctrlKey||e.altKey||e.metaKey)return
-  if(e.code==='KeyC'&&!e.repeat)dialog.close()
-  else if(/^Digit[1-5]$/.test(e.code))select(Number(e.code.at(-1))-1)
-  else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
-   e.preventDefault()
-   select((id+(e.key==='ArrowRight'?1:-1)+cast.length)%cast.length)
-   choices[id].focus({preventScroll:true})
-  }else if(e.key==='Enter'&&!e.repeat&&(e.target===dialog||choices.includes(e.target as HTMLButtonElement))){
-   e.preventDefault();$('applyCast').click()
+  if(plate){
+   plate.place(camera,w,h,fig.base.position,fig.avatar,detail?.04:0,riding?1:0,sample)
   }
  }
- canvas.onpointerdown=e=>{
-  canvas.setPointerCapture(e.pointerId);x0=e.clientX;angle0=angle;dragging=true;moved=false
+ function clearModels(){
+  guides()
+  if(fig.avatar.model)update(initialAvatar())
  }
- canvas.onpointermove=e=>{
-  if(!dragging)return
-  moved=moved||Math.abs(e.clientX-x0)>4
-  if(moved){angle=angle0+(e.clientX-x0)*.018;render()}
- }
- canvas.onpointerup=e=>{
-  if(dragging&&!moved){
-   const i=Math.floor((e.clientX-canvas.getBoundingClientRect().left)*cast.length/canvas.clientWidth)
-   if(i>=0&&i<cast.length)select(i)
-  }
-  dragging=false
- }
- canvas.onlostpointercapture=()=>{dragging=false}
- new ResizeObserver(render).observe(canvas)
- return {open,get active(){return dialog.open}}
+ return {draw,update,clearModels}
 }

@@ -156,7 +156,7 @@ export function stationScreen(name:string,style:ScreenStyle){
   }
   material.map!.needsUpdate=true
  }
- return {material,refresh}
+ return {g,material,refresh}
 }
 
 export function canopyLetters(){

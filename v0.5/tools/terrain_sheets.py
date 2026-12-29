@@ -227,6 +227,10 @@ def build(root,base,edits,rows):
             else:
                 patches[key]=delta
         row['sheet']={'bridges':ids,'source':ref,'tiles':len(changes)}
+    # A passing percentile can still hide an isolated bridge edge or an
+    # interior hollow. Resolve these against the finished, merged water mesh.
+    from terrain_sections import correct
+    correct(water,rows,by_way,base,edits,patches,bridges)
     combined={**edits}
     for key,delta in patches.items():
         combined[key]=edits.get(key,0)+delta.astype('i4')

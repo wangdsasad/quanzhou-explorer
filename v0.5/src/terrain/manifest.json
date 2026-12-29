@@ -22,7 +22,7 @@
     "v0.5/expansion/world/estuary5.json": "af91a76fdfee5456e71b2bf72b2048b5ae05b67e7eaf462052faa7793456ff1a",
     "v0.5/expansion/world/index.ts": "1dd8d48f79705317025ab6b7fec84c691d6c6a8b5f0c2ed5662e6e3aa7d68835",
     "v0.5/expansion/world/layers5.json": "0e177f7b6c65642bd7ed447a9deafd30f824d773d14d2c163a3b066212868830",
-    "v0.5/expansion/world/sceneGeometry.json": "695a0f535beaed37a96853f479628d70e860af0ff92928e09d72a08bd91f6ff2",
+    "v0.5/expansion/world/sceneGeometry.json": "eac6e7f1ac88acc080f2f9d30ef1fec0b9441532b9587a66f4475b9ecf7fc5b9",
     "v0.5/expansion/world/siteDetours.json": "6e07d0b9fac83c5aa2c9cc97bf68ffd2ab08de1bd16d13520bafc7584df7aaac",
     "v0.5/expansion/world/streets.ts": "23e1ae0316b6d5dcc1620860b229b6239e292dd50d1c491f7ad0549ba30811cb",
     "v0.5/expansion/world/surfaceWater.json": "89508bee3b1990775a9d022edce9af61623898e9e658efcef7314bcbc5fe6b65",
@@ -37,5 +37,5 @@
     "v0.5/src/roadRouterTowns.json": "e6e193eee708668f09c1c11fa914f4f8d5da74c9e0652b13ab54ff7cada61a1a",
     "v0.5/src/sceneLinks5.json": "af7af43d569be7b9a944416605553939bf0026eb5c77eecf6de4e802f86b6604"
   },
-  "sha256": "faacd415ddd5d55ab5851ee13a998d0748d41b81a872f4091eacbd519cfe7375"
+  "sha256": "4dedc4ac6380ef7e78f7e95412c9a5d065ec691f05386d848e6773fd26391285"
 }

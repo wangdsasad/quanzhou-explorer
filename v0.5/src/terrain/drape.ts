@@ -8,7 +8,8 @@ import {rigidHeights} from './foundation'
 // Each resulting triangle is in one plane of the foot solver's triangulation.
 type Point={x:number,z:number,y:number,id:number}
 type Poly=Point[]
-function drape(mesh:T.Mesh,all=false){
+export function drape(mesh:T.Mesh,all=false){
+ if(mesh.userData.rigidDatum)return // Individual floor datums already baked in world space.
  const wet=mesh.userData.waterBody===true||mesh.userData.groundCover===true
  const elevation=wet?waterY:terrainY
  const detail=wet?waterCell:fineCell
@@ -161,7 +162,7 @@ function sheetTiles(source:T.Mesh){
  return parts
 }
 
-export function alignWorld(scene:T.Scene,links:WeakSet<T.Object3D>){
+export function alignWorld(scene:T.Scene,links:WeakSet<T.Object3D>,prepared?:WeakMap<T.BufferGeometry,()=>T.BufferGeometry|undefined>){
  if(!relief)return ()=>{}
  // The map team owns the streaming / LOD lifecycle. Rebuilt cells and
  // reloaded landmarks get processed once, without retaining disposed meshes.
@@ -169,10 +170,10 @@ export function alignWorld(scene:T.Scene,links:WeakSet<T.Object3D>){
  if(!region)throw Error('Missing county ground')
  const extras=region.getObjectByName('程序化示意补景 · 未计入 OSM')
  const done=new WeakSet<T.Object3D>()
- const sheets:{mesh:T.Mesh,box:T.Box3}[]=[]
+ const sheets:{mesh:T.Mesh,box:T.Box3,source:T.BufferGeometry}[]=[]
  function defer(mesh:T.Mesh){
   mesh.geometry.computeBoundingBox()
-  sheets.push({mesh,box:mesh.geometry.boundingBox!})
+  sheets.push({mesh,box:mesh.geometry.boundingBox!,source:mesh.geometry})
   mesh.visible=false;done.add(mesh)
  }
  for(const item of [...region.children]){
@@ -199,7 +200,13 @@ export function alignWorld(scene:T.Scene,links:WeakSet<T.Object3D>){
  for(const item of scene.children)if(links.has(item))item.traverse(o=>{
   // The alignment inspector casts rays across town boundaries even when the
   // camera is still in the old city. Keep the original static link coverage.
-  if(o instanceof T.Mesh&&o.userData.linkIds)drape(o,true)
+  if(o instanceof T.Mesh&&o.userData.linkIds){
+   // Fall back to the original local geometry whenever a newly installed
+   // platform touches the survey cells used for this particular slab.
+   const fitted=prepared?.get(o.geometry)?.()
+   if(fitted)o.geometry=fitted
+   else drape(o,true)
+  }
   if(o instanceof T.Group&&o.userData.layerId){
    // Passage slabs are defined relative to their first point, with their
    // own ramps and vertical clearance. Bake the translation exactly once.
@@ -220,15 +227,43 @@ export function alignWorld(scene:T.Scene,links:WeakSet<T.Object3D>){
   }else if(item instanceof T.Mesh)drape(item)
   else for(const child of item.children)align(child)
  }
- let x=Infinity,z=Infinity,lastRange=0
- return (eye:T.Vector3,range:number)=>{
-  if(range!==lastRange||Math.abs(x-eye.x)+Math.abs(z-eye.z)>120){
-   x=eye.x;z=eye.z;lastRange=range
-   for(const {mesh,box} of sheets){
+ let x=Infinity,z=Infinity,lastRange=0,staged=false
+ type Sheet=typeof sheets[number]
+ const pending:{s:Sheet,d:number}[]=[]
+ function fitSheet({mesh,source}:Sheet){
+  mesh.geometry=new T.BufferGeometry().copy(source)
+  drape(mesh,true);mesh.userData.fitted=true;mesh.visible=true
+ }
+ return (eye:T.Vector3,range:number,stageFar=false)=>{
+  if(range!==lastRange||staged!==stageFar||Math.abs(x-eye.x)+Math.abs(z-eye.z)>120){
+   x=eye.x;z=eye.z;lastRange=range;staged=stageFar
+   pending.length=0
+   for(const s of sheets){
+    const {mesh,box,source}=s
     const near=box.max.x>x-range&&box.min.x<x+range&&box.max.z>z-range&&box.min.z<z+range
-    if(near&&!mesh.userData.fitted){drape(mesh,true);mesh.userData.fitted=true}
+    // Keep the compact, unmodified triangulation for the return journey.
+    // Dispose distant metre meshes and their GPU bindings. Two movement
+    // thresholds of slack avoid recreating a sheet at the visibility edge.
+    if(near&&!mesh.userData.fitted){
+     if(stageFar){
+      // Distance to the nearest point, including sheets spanning the eye.
+      // Close sheets are always ready for the very first frame.
+      const d=Math.max(x-box.max.x,box.min.x-x,z-box.max.z,box.min.z-z)
+      if(d>790){mesh.visible=false;pending.push({s,d});continue}
+     }
+     fitSheet(s)
+    }else if(mesh.userData.fitted&&!near&&(box.max.x<x-range-240||box.min.x>x+range+240||
+     box.max.z<z-range-240||box.min.z>z+range+240)){
+     mesh.geometry.dispose()
+     mesh.geometry=source
+     delete mesh.userData.fitted
+    }
     mesh.visible=near
    }
+   if(pending.length)pending.sort((a,b)=>b.d-a.d)
+  }else if(pending.length){
+   const end=performance.now()+1.05
+   do{fitSheet(pending.pop()!.s)}while(pending.length&&performance.now()<end)
   }
   for(const item of region.children)align(item)
   if(extras)for(const item of extras.children)align(item)

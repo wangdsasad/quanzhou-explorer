@@ -1,5 +1,6 @@
 import * as T from 'three'
 import {relief,terrainY} from './height'
+import type {TreeBatch,TreeSite} from '../treeSites'
 import {foliage} from '../foliage'
 
 // Decorative woodland only. Tile seeds do not depend on traversal order.
@@ -95,6 +96,13 @@ export function woodland(scene:T.Scene,clearings:Clearing[]=[]){
   }
   const n=coords.length/3
   if(!n)return tile
+  const nursery:TreeBatch|undefined=near?scene.userData.treeBatch:undefined
+  if(nursery){
+   const sites:TreeSite[]=[]
+   for(let k=0;k<coords.length;k+=3)sites.push({x:coords[k],z:coords[k+1],h:coords[k+2],source:'grove'})
+   nursery(tile,sites)
+   return tile
+  }
   const pos:number[]=[],rgb:number[]=[],span:number[]=[]
   const trunks=near?new T.InstancedMesh(trunk,bark,n):null
   const crowns=near?new T.InstancedMesh(crown,leaves,n*4):null
@@ -116,6 +124,7 @@ export function woodland(scene:T.Scene,clearings:Clearing[]=[]){
   }
   if(trunks&&crowns){
    trunks.receiveShadow=crowns.receiveShadow=crowns.castShadow=true
+   scene.userData.streetFoliage?.(crowns)
    tile.add(trunks,crowns)
   }else{
    const g=new T.BufferGeometry()
@@ -142,7 +151,7 @@ export function woodland(scene:T.Scene,clearings:Clearing[]=[]){
     if(live.has(key))continue
     const tile=create(i,j,near)
     live.set(key,tile)
-    if(tile.children.length)group.add(tile)
+    if(tile.children.length||tile.userData.treeOwner)group.add(tile)
    }
   for(const [key,tile] of live)if(!next.has(key)){
    for(const obj of tile.children){

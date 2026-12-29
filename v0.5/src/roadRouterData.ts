@@ -2,6 +2,7 @@ import type {Pair} from './geometry'
 import type {StreetCorridor} from './streets'
 import {roadSlices} from '../expansion/world/crossings'
 import type {Area} from './area'
+import {roadTags} from './roads/catalog'
 export {buildingLinks,sceneGeometry} from './streets'
 
 export type AccessLink={id:string,path:Pair[],roadId:string}
@@ -35,6 +36,7 @@ export function roadAccess(count:number){
  if(access?.length===count)return access
  const flags=new Uint8Array(count)
  directions=new Int8Array(count)
+ for(let i=legacy.start;i<legacy.end;i++)directions[i]=roadTags(i)?.direction??0
  for(const k of legacy.ban)flags[k]|=FORBIDDEN
  for(const k of legacy.trunk)flags[k]|=FORBIDDEN
  for(const k of legacy.raised)flags[k]|=SEPARATE

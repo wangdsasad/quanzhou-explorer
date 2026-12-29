@@ -12,7 +12,7 @@ const code=`
  import {crowdFlow} from '../src/crowd/flow'
  import {footpaths} from '../src/crowd/paths'
  import {crowdRenderer} from '../src/crowd/render'
- import {roadIndex} from '../../v0.4/src/traffic/routes'
+ import {roadIndex} from '../src/traffic/routes'
 
  window.measureCrowd=()=>{
   let seed=92173

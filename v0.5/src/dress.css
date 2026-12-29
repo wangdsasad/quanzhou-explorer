@@ -1,0 +1,50 @@
+#wardrobe.single #dress{
+ display:flex;flex-direction:column;min-height:0;overflow:hidden;padding:0;
+ background:#fffdf6;color:#234c43;scrollbar-color:#a4b6a7 transparent
+}
+#dress .featureTabs{display:grid;grid-template-columns:repeat(5,1fr);padding:0 14px;background:#f4f3eb;border-bottom:1px solid #dedfd2}
+#dress .featureTabs button{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;padding:18px 0 15px;font-size:14px;position:relative;font-weight:550;color:#627970}
+#dress .featureTabs svg{width:24px;height:24px;stroke-width:1.5}
+#dress .featureTabs button[aria-pressed=true]{color:#1a5c50}
+#dress .featureTabs button[aria-pressed=true]:after{position:absolute;content:"";height:3px;left:14%;right:14%;bottom:-1px;background:#206455;border-radius:4px}
+#dress .featureTabs button:hover,#dress .tiles button:hover{background:#e7eee6}
+#dress .features{flex:1;overflow:auto;scrollbar-width:thin;padding:clamp(18px,3.6vh,38px) clamp(18px,2.4vw,44px) 18px;overscroll-behavior:contain}
+#dress .featureHead,#dress .pick{display:flex;align-items:center;justify-content:space-between}
+#dress .featureHead h2{margin:0;padding:0;color:#1b453d;font:700 clamp(23px,1.9vw,32px)/1.35 "STSong",SimSun,serif;letter-spacing:.07em}
+#dress .featureHead .rollSection{background:transparent;font-size:13px;color:#256254;display:flex;align-items:center;gap:6px;padding:6px 0 6px 10px}
+#dress .rollSection:hover,#dress .resetSection:hover{color:#ab412a;text-decoration:underline}
+#dress .rollSection svg{width:17px;height:17px}
+#dress .features h3{margin:clamp(17px,3vh,33px) 0 13px;color:#33534a;font:650 15px/1.4 "Microsoft YaHei UI",sans-serif}
+#dress .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+#dress .tiles.face{grid-template-columns:repeat(5,minmax(0,1fr))}
+#dress .tiles button{display:grid;justify-items:center;gap:7px;font-size:13px;line-height:1.2;border-radius:10px;background:#f5f3eb;border:1px solid #e6e3d8;color:#49615a;padding:12px 0;white-space:nowrap}
+#dress .tiles button[aria-pressed=true]{background:#e2eee4;border-color:#41816e;color:#174f42;box-shadow:inset 0 0 0 1px #41816e}
+#dress .tiles svg{width:clamp(29px,3vw,47px);height:clamp(29px,3vw,47px);stroke-width:1.55}
+#dress .tones{display:grid;grid-template-columns:repeat(8,1fr);justify-items:center;align-items:center;margin:1px -3px 4px;gap:5px}
+#dress .tones button,#dress .customTone{position:relative;background:var(--tone);width:min(78%,41px);aspect-ratio:1;border-radius:50%;box-shadow:inset 0 0 0 1px #48332218;transition:transform .15s}
+#dress .tones button:hover{transform:translateY(-2px)}
+#dress .tones button[aria-pressed=true],#dress .customTone.customized{outline:2px solid #286254;outline-offset:3px}
+#dress .customTone{background:var(--custom);display:grid;place-items:center;border:1px dashed #799c8b;overflow:hidden;color:#42685e;box-shadow:none}
+#dress .customTone.customized{border:0;color:white;text-shadow:0 1px 3px #000}
+#wardrobe #dress .customTone input{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+#dress .customTone:focus-within{outline:2px solid #b3442c;outline-offset:3px}
+#dress .adjust{min-height:clamp(39px,5.3vh,56px);display:grid;grid-template-columns:4.35em minmax(0,1fr) 4.2em;align-items:center;gap:14px;color:#445e53;font-size:14px}
+#dress .adjust output{text-align:right;color:#285d50;font-variant-numeric:tabular-nums;white-space:nowrap}
+#wardrobe #dress .adjust input{appearance:none;width:100%;height:24px;background:linear-gradient(90deg,#327365 var(--fill),#dfe4d9 var(--fill)) center / 100% 4px no-repeat}
+#dress .adjust input::-webkit-slider-thumb{appearance:none;background:#fffdf7;border:3px solid #2f6c5e;width:16px;height:16px;border-radius:50%;box-shadow:0 1px 4px #27483930}
+#dress .adjust input::-moz-range-thumb{background:#fffdf7;border:3px solid #2f6c5e;width:11px;height:11px;border-radius:50%}
+#dress .pick{margin-top:13px;font-size:14px;color:#3b5b50;min-height:36px}
+#wardrobe #dress .pick select{font:inherit;text-align:center;background:#f5f4ec;color:#284e42;border:1px solid #d9dfd2;border-radius:7px;min-width:48%;padding:7px 12px}
+#wardrobe #dress input[type=checkbox]{width:18px;height:18px}
+#dress button.resetSection{display:block;margin:21px auto 0;padding:8px 18px;font-size:13px;color:#647a70;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px),(max-height:650px){
+ #dress .featureTabs button{padding:11px 0;font-size:13px;flex-direction:row;gap:4px}
+ #dress .featureTabs svg{width:17px;height:17px}
+ #dress .featureTabs{padding:0 5px}
+ #dress .features{padding:14px 20px 22px}
+ #dress .featureHead h2{font-size:21px}
+ #dress .features h3{font-size:14px;margin:15px 0 10px}
+ #dress .tiles button{padding:7px 0;gap:4px;font-size:12px}
+ #dress .tones button,#dress .customTone{width:min(77%,32px)}
+ #dress .adjust{min-height:37px;gap:8px}
+}

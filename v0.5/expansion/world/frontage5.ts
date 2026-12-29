@@ -5,6 +5,7 @@ import {upperWindow,windowType} from '../../src/streetscape/facade'
 import {mixSeed} from '../../src/shopPlan'
 import type {GeoFootprint,StreetBuilding} from './streets'
 import type {SurveyFacade} from '../../src/footageFacade'
+import type {District} from '../../src/districtPlan'
 
 type Face={x:number,z:number,yaw:number,width:number,center:number,gap:number}
 type Level=0|1|2
@@ -72,12 +73,14 @@ const leaves=[0,1].map(k=>{
 })
 const stone=0xd4c6ad,slate=0x524d44,brass=0xc89c5e,iron=0x273734
 const colors=[0x345851,0x794032,0x465660,0x674731,0x32555c]
-export function districtFacade(p:Pen,b:StreetBuilding,lod:Level,fp:GeoFootprint|undefined,wall:number,roof:number,survey?:SurveyFacade){
+export function districtFacade(p:Pen,b:StreetBuilding,lod:Level,fp:GeoFootprint|undefined,wall:number,roof:number,survey?:SurveyFacade,design?:District){
  const {main:f,others}=frontage(b,fp)
  const seed=mixSeed(Math.round(b.x*100)*31+Math.round(b.z*100))
  const shop=b.kind==='retail'||b.kind==='commercial',mill=b.kind==='industrial',flat=b.kind==='apartments'
- const timber=b.roofType==='minnan'||(!flat&&!mill&&!shop&&seed%3===0)
- const trim=mill?0x415962:timber?0x6b3324:colors[seed%colors.length]
+ const zone=design?.kind??0,variant=design?.variant??seed
+ const timber=design?zone===1||zone===7||zone===4&&b.roofType==='minnan':b.roofType==='minnan'||(!flat&&!mill&&!shop&&seed%3===0)
+ const trim=design?.trim??(mill?0x415962:timber?0x6b3324:colors[seed%colors.length])
+ const masonry=design?.stone??stone
  const frame=shop?trim:flat?iron:mill?0x384550:timber?0x532b1c:0x49362a
  const floorH=b.h/b.floors,h=min(mill?5.3:3.8,floorH),detail=lod===0
  const left=-f.width/2-f.center,right=f.width/2-f.center
@@ -109,6 +112,23 @@ export function districtFacade(p:Pen,b:StreetBuilding,lod:Level,fp:GeoFootprint|
   }
  }
  if(lod===2)return
+ if(design){
+  const cx=-f.center
+  if(zone===1||zone===4||zone===7){
+   const deep=zone===7?.69:zone===1?.46:.28
+   p.box(cx,b.h-.21,deep*.43,b.w+.21,.19,deep,zone===4?roof:trim)
+   p.box(cx,b.h-.36,.086,b.w,.114,.19,masonry)
+   if(detail&&zone!==4){
+    const n=min(14,Math.floor(b.w/1.55))
+    for(let i=0;i<n;i++)p.box(cx+((i+.5)/n-.5)*b.w,b.h-.45,.16,.118,.29,deep*.85,trim,.28)
+   }
+  }
+  if(zone===5||zone===6||zone===2){
+   const inset=zone===5?.203:zone===6?.095:.34
+   for(const side of [-1,1])p.box(cx+side*(b.w/2-inset),b.h*.5,.042,inset*1.81,b.h,.136,zone===5?masonry:trim)
+   p.box(cx,b.h-.22,.057,b.w,.263,.19,zone===2?masonry:trim)
+  }
+ }
  const doorWidth=half*2,base=mill?.06:.093
  p.box(0,(height+base)/2,reveal-.013,doorWidth,height-base,.068,frame)
  p.box(0,base*.5,.08,doorWidth+.27,base,.69,0x887e6b)
@@ -175,9 +195,13 @@ export function districtFacade(p:Pen,b:StreetBuilding,lod:Level,fp:GeoFootprint|
     const w=step-.285,low=.427,top=height-.025,mid=(top+low)/2
     p.box(u,mid,.026,w+.157,top-low+.126,.126,frame)
     const index=(seed+(side>0?1:0)+Math.floor(i/2))%3
-    if(bays%2&&i===bays-1)panel(p,[12,14,15][index],u,mid,.101,w,top-low,0xfff7ea,0,0,true)
+    const shutter=zone===3&&i===bays-1&&(variant+(side>0?2:0))%5===1
+    if(shutter){
+     p.box(u,mid,.103,w,top-low,.061,0x899694)
+     if(detail)for(let j=1;j<=6;j++)p.box(u,low+j*(top-low)/7,.14,w,.031,.024,0x667373)
+    }else if(bays%2&&i===bays-1)panel(p,[12,14,15][index],u,mid,.101,w,top-low,0xfff7ea,0,0,true)
     else p.primitive(shelves[index][side<0?1-i%2:i%2],u,mid,.101,w,top-low,1,0xfff7ea,0,0,0,windows)
-    if(detail){
+    if(detail&&!shutter){
      p.box(u,low-.043,.116,w+.226,.119,.26,stone)
      p.box(u,top-.348,.137,w,.064,.077,frame)
      p.box(u,mid,.136,.056,top-low,.072,frame)
@@ -200,6 +224,10 @@ export function districtFacade(p:Pen,b:StreetBuilding,lod:Level,fp:GeoFootprint|
   p.box(cx,awning,.29,cap,.142,overhang,trim)
   p.box(cx,awning-.085,.26+overhang/2,cap+.025,.102,.087,shop?brass:stone)
   if(shop){
+   if(zone===3&&variant%3===0){
+    const n=min(27,Math.ceil(f.width/.62))
+    for(let i=0;i<n;i++)p.box(cx+((i+.5)/n-.5)*f.width,awning-.058,.793,f.width/n,.082,.57,i%2?trim:0xeadcba,.24)
+   }
    p.box(cx,awning-.166,.24,f.width-.02,.118,.53,frame)
    for(const side of [-1,1]){
     const u=side*(side<0?-left:right)-side*.148
@@ -212,12 +240,28 @@ export function districtFacade(p:Pen,b:StreetBuilding,lod:Level,fp:GeoFootprint|
   }else for(const side of [-1,1])p.line([side*cap*.39,awning-.31,.067],[side*cap*.39,awning-.065,.474],.04,frame,5)
  }
  function upper(width:number,mid:number,start:number,rich:boolean){
-  const n=min(16,max(1,Math.floor(width/3.18))),step=width/n
+  const pitch=design?[0,2.82,3.83,3.52,3.26,2.67,5.82,3.66,4.35][zone]+(variant%4)*.148:3.18
+  const n=min(16,max(1,Math.floor(width/pitch))),step=width/n
+  const ww=min(step*[.49,.427,.64,.586,.51,.39,.762,.465,.64][zone],zone===6?4.1:zone===2?2.36:zone===5?1.24:1.61)
+  const wh=min(zone===6?1.07:zone===1?1.78:1.54,floorH*(zone===6?.32:zone===5?.402:.473))
   for(let i=start;i<min(b.floors,rich?16:10);i++){
-   if(rich)p.box(mid,i*floorH,.002,width,.092,.151,stone)
+   if(rich||start&&zone===2)p.box(mid,i*floorH,.002,width,zone===2?.215:.092,zone===2?.33:.151,zone===1?trim:masonry)
    for(let j=0;j<n;j++){
     const u=mid-width/2+(j+.5)*step
-    upperWindow(p,u,(i+.544)*floorH,.005,min(step*.49,1.61),min(1.54,floorH*.473),window,stone,seed+i*31+j,rich&&i<5)
+    const y=(i+(zone===6?.669:.544))*floorH
+    upperWindow(p,u,y,.005,ww,wh,window,masonry,seed+i*31+j,rich&&i<5)
+    if(!start||!design||i>6)continue
+    if(zone===5||zone===1||zone===7){
+     p.box(u,y+wh*.5+.135,.093,ww+.39,zone===5?.22:.134,zone===7?.46:.213,zone===5?masonry:trim)
+     if(rich&&zone===1)for(const s of [-1,1])p.box(u+s*(ww*.5+.145),y,.066,.16,wh+.225,.17,masonry)
+    }else if(zone===2&&(j+variant)%3===1){
+     const ledge=ww+.39
+     p.box(u,i*floorH+.11,.32,ledge,.167,.75,masonry)
+     p.box(u,i*floorH+.645,.665,ledge,.79,.082,trim)
+     p.box(u,i*floorH+1.068,.665,ledge+.055,.065,.115,masonry)
+     for(const s of [-1,1])p.box(u+s*(ledge*.5-.052),i*floorH+.635,.34,.098,.94,.66,masonry)
+    }else if(zone===6&&j>0)p.box(u-step/2,(i+.5)*floorH,.082,.124,floorH,.225,trim)
+    else if(rich&&zone===4)p.box(u,y-wh*.5-.085,.094,ww+.27,.112,.27,trim)
    }
   }
  }

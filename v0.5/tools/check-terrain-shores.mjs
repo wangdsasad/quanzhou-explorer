@@ -84,7 +84,7 @@ try {
    const interior=Array.from({length:21},(_,j)=>{
      const x=x0+(x1-x0)*j/20,z=z0+(z1-z0)*j/20,expected=t.waterAt(x,z)-.016
      const hits=q.inspectGround(x,z)
-     const near=hits.filter(h=>h.flags.waterBody).sort((a,b)=>Math.abs(a.y-expected)-Math.abs(b.y-expected))[0]
+     const near=hits.filter(h=>h.flags.waterBody).sort((a,b)=>b.y-a.y)[0]
      const covers=hits.filter(h=>h.flags.groundCover||h.kind==='grass')
      const above=covers.filter(h=>h.y>expected-.001).map(h=>[h.kind,h.color,h.y-expected])
      return {x,z,expected,greens:covers.length,above,y:near?.y,error:near?Math.abs(near.y-expected):null}
@@ -161,4 +161,10 @@ try {
  assert.ok(crossings.every(c=>c.geometry.visible&&c.geometry.deck.length))
  assert.ok(Number.isFinite(gameDeck.low)&&gameDeck.low>0&&gameDeck.error<.001)
  assert.deepEqual(errors,[])
+ const probes=process.argv.find(v=>v.startsWith('--probes='))?.slice(9)
+ if(probes){
+  const {inspectSections}=await import('./terrain-section-rays.mjs')
+  await inspectSections(page,probes,out)
+  assert.deepEqual(errors,[])
+ }
 } finally {await browser.close()}

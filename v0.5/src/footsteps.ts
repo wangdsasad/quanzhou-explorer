@@ -55,6 +55,16 @@ export function makeFootsteps(scene:T.Scene,data:Region,area:Area){
  try{enabled=localStorage.getItem('qz-steps')!=='off'}catch{}
  const materialAt=surfaces(area,data)
  const clips=new Map<string,AudioBuffer>()
+ // Creating the browser's output device can block the first camera drag.
+ // Prepare only for the sample that starts in flight, with no playback.
+ // The normal gesture handler still owns resume and any required retry.
+ function prepare(){
+  if(audio||!enabled||!window.AudioContext||document.hidden)return
+  try{
+   audio=new AudioContext({latencyHint:'interactive'})
+   void audio.suspend().catch(()=>{})
+  }catch{ /* Some browsers require a gesture even for construction. */ }
+ }
  function unlock(){
   if(!enabled||!window.AudioContext)return
   try{
@@ -119,6 +129,6 @@ export function makeFootsteps(scene:T.Scene,data:Region,area:Area){
    r.ring.material.opacity=.55*(1-r.age/.26)
   }
  }
- return {unlock,toggle,contact,tick,get enabled(){return enabled},get surface(){return last},get active(){return audio?.state==='running'&&enabled},
+ return {prepare,unlock,toggle,contact,tick,get enabled(){return enabled},get surface(){return last},get active(){return audio?.state==='running'&&enabled},
   get context(){return enabled&&audio?.state==='running'?audio:undefined}}
 }

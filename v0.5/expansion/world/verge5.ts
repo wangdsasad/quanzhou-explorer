@@ -115,6 +115,10 @@ export function vergeIndex(rows:Corridor[],size:number,clear:Test,hits:(a:Pair,b
  }
  for(const r of JSON.parse(oldLinks))add(r.path,1.52)
  for(const r of JSON.parse(connecting))add(r.points,r.width/2+.93)
+ function clearAccess(box:Box){
+  const links=access.get(regionKey(floor(box.x/size),floor(box.z/size)))
+  return !links?.some(l=>hits(l.a,l.b,box,l.pad))
+ }
  const plans=new WeakMap<Cell,Decor[]>()
  function plan(cell:Cell){
   const cached=plans.get(cell)
@@ -156,8 +160,7 @@ export function vergeIndex(rows:Corridor[],size:number,clear:Test,hits:(a:Pair,b
      const scale=light?1:short?0:trial?.656:(.887+(seed%89)*.003)*(coast?.94:1)*(line.width<4?.82:1)
      const bed=light?0:trial?1.82:built&&seed%5?min(4.27,n*.31):1.22
      const box={x:px,z:pz,w:light?.7:bed+.35,d:light?.72:1.29,a}
-     const links=access.get(regionKey(floor(px/size),floor(pz/size)))
-     if(links?.some(l=>hits(l.a,l.b,box,l.pad)))continue
+     if(!clearAccess(box))continue
      if(out.some(r=>(r.x-px)**2+(r.z-pz)**2<24))continue
      if(!clear({box,scale,light}))continue
      out.push({x:px,z:pz,seed,side,light,scale,a,bed,coast})
@@ -168,18 +171,18 @@ export function vergeIndex(rows:Corridor[],size:number,clear:Test,hits:(a:Pair,b
   plans.set(cell,out)
   return out
  }
- function draw(p:Pen,cell:Cell,lod:number,leaf:T.Material,distant:T.Material){
+ function draw(p:Pen,cell:Cell,lod:number,leaf:T.Material,distant:T.Material,planted=false){
   if(lod>=2||!corridors.size)return
   const plants=plan(cell),near=lod===0
   for(const item of plants){
    p.at(item.x,item.z,item.a)
    if(item.light)lamp(p,item,near)
    else{
-    if(item.scale>0)crown(p,item,near,near?leaf:distant)
+    if(item.scale>0&&!planted)crown(p,item,near,near?leaf:distant)
     if(near)bed(p,item,leaf)
    }
   }
   return near?plants:plants.filter(item=>item.scale>0)
  }
- return {draw}
+ return {draw,clearAccess}
 }

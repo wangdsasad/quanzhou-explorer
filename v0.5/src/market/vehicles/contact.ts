@@ -42,10 +42,22 @@ function carriageways(data:Region){
 export function createContact(walls:Bounds,floor:(x:number,z:number)=>number|null,bounds:number[],data:Region,vehicle:()=>CarSpec){
  const paved=carriageways(data)
  const west=new Bounds(),road=data.roads.find(r=>r.id==='166164157')
- if(road){
-  const {crossing,point}=westEntrance(road)
+ const entrance=road&&westEntrance(road)
+ const westLimit=7.45,westHint='西街步行区，请停车步行'
+ if(entrance){
+  const {crossing,point}=entrance
   // Leave the entire zebra crossing and the pedestrian gate clear.
-  west.add(...point(7.45,0),.18,road.w+4.8,crossing.angle,1)
+  west.add(...point(westLimit,0),.18,2*crossing.half+4.8,crossing.angle,1)
+ }
+ // The front tyres can leave the paved apron before the bumper reaches
+ // the zebra crossing. Explain that stop without changing the road mask.
+ function roadHint(x:number,z:number){
+  if(entrance){
+   const {angle,half}=entrance.crossing,[ox,oz]=entrance.point(0,0)
+   const u=x-ox,v=z-oz,along=u*cos(angle)+v*sin(angle)
+   if(along>=0&&along<=westLimit&&abs(v*cos(angle)-u*sin(angle))<=half)return westHint
+  }
+  return '请沿机动车道行驶'
  }
  const normal={x:0,z:0}
  const [minX,minZ,maxX,maxZ]=bounds
@@ -87,7 +99,7 @@ export function createContact(walls:Bounds,floor:(x:number,z:number)=>number|nul
   const c=cos(a),s=sin(a),w=halfWidth+pad,l=halfLength+pad
   const dx=abs(c)*w+abs(s)*l,dz=abs(s)*w+abs(c)*l
   if(x-dx<minX||x+dx>maxX||z-dz<minZ||z+dz>maxZ)return '漫游边界'
-  if(intersects(west,x,z,c,s,w,l))return '西街步行区，请停车步行'
+  if(intersects(west,x,z,c,s,w,l))return westHint
   // Distance from the roundabout centre to the nearest point on the car.
   const rx=x-91.85,rz=z+1076.4
   if(abs(rx)<22+pad&&abs(rz)<22+pad){
@@ -101,7 +113,7 @@ export function createContact(walls:Bounds,floor:(x:number,z:number)=>number|nul
    }
   }
   if(intersects(walls,x,z,c,s,w,l))return '墙体或路边设施'
-  if(!paved(x,z))return '请沿机动车道行驶'
+  if(!paved(x,z))return roadHint(x,z)
 
   // The terrain provider also handles streamed building polygons, water,
   // bridge decks and hand-authored parapet cutouts. Check centre, tyres and
@@ -112,7 +124,8 @@ export function createContact(walls:Bounds,floor:(x:number,z:number)=>number|nul
    const end=floor(x+side*l*s,z+side*l*c)
    if(end===null||!(abs(end-y)<=.32))return '建筑或路面边缘'
    const tx=x+side*track*c,tz=z-side*track*s
-   if(!paved(tx+front*s,tz+front*c)||!paved(tx+rear*s,tz+rear*c))return '请沿机动车道行驶'
+   if(!paved(tx+front*s,tz+front*c))return roadHint(tx+front*s,tz+front*c)
+   if(!paved(tx+rear*s,tz+rear*c))return roadHint(tx+rear*s,tz+rear*c)
    const f=floor(tx+front*s,tz+front*c),b=floor(tx+rear*s,tz+rear*c)
    if(f===null||b===null||!(abs(f-y)<=.22&&abs(b-y)<=.22))return '路面落差或水边'
    const bx=x+side*w*c,bz=z-side*w*s

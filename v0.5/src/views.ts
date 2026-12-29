@@ -121,7 +121,7 @@ export function regionWorld(scene:T.Scene,walls:Bounds,area:Area,reservedLots:Ho
   const [u,v]=getLocal(x,z,0)
   return y<18&&abs(v)<64&&abs(u)<69&&mintaiSurface(u,v)===null
  }
- return {floor,spawn,update,levels,nearest,distance,cameraWall,bounds,streetStats:terrain.streetStats}
+ return {floor,spawn,update,levels,nearest,distance,cameraWall,bounds,streetStats:terrain.streetStats,districtClear:terrain.districtClear,roadClearance:terrain.roadClearance}
 }
 
 export function views(cam:T.PerspectiveCamera,canvas:HTMLCanvasElement,area:Area){

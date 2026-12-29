@@ -1,10 +1,11 @@
-import type {SedanMotion} from '../../../../v0.4/src/car/motion'
+import type {SedanMotion} from '../../car/motion'
 import './driving.css'
 
-export function cockpit(onExit:()=>void,onRoof:()=>void){
+export function cockpit(onExit:()=>void,onRoof:()=>void,onSites:()=>void){
  const root=document.createElement('section')
  root.id='s1-cockpit'
  root.innerHTML=`
+  <button type="button" id="driveSites" hidden>切换试驾点　F</button>
   <div class="s1-meter">
    <strong></strong>
    <b class="s1-transmission">D</b>
@@ -22,6 +23,8 @@ export function cockpit(onExit:()=>void,onRoof:()=>void){
    <button type="button" data-key="Space">刹车</button>
    <button type="button" data-key="KeyW">前进</button>
   </div>`
+ const sites=root.querySelector<HTMLButtonElement>('#driveSites')!
+ sites.onclick=()=>{sites.blur();onSites()}
  const exit=root.querySelector<HTMLButtonElement>('.s1-exit')!
  const top=root.querySelector<HTMLButtonElement>('.s1-roof')!
  top.onclick=()=>{top.blur();onRoof()}
@@ -50,7 +53,8 @@ export function cockpit(onExit:()=>void,onRoof:()=>void){
   held.clear()
   for(const button of root.querySelectorAll('.pressed'))button.classList.remove('pressed')
  }
- function show(active:boolean,name='',canOpen=false){
+ function show(active:boolean,name='',canOpen=false,trial=false){
+  sites.hidden=!trial
   clear()
   root.setAttribute('aria-label',name+' 驾驶')
   root.querySelector('strong')!.textContent=name
@@ -60,11 +64,11 @@ export function cockpit(onExit:()=>void,onRoof:()=>void){
   else root.remove()
  }
  function set(el:HTMLElement,msg:string){if(el.textContent!==msg)el.textContent=msg}
- function update(car:SedanMotion){
+ function update(car:SedanMotion,gap=Infinity){
   set(speed,String(Math.round(Math.abs(car.speed)*3.6)))
   set(gear,car.gear)
   set(exit,car.parking?'取消停车':touch.matches?'停车下车':'停车下车  E')
-  set(hint,car.jam||(car.parking?'正在减速，请稍候':touch.matches?'':'W 前进　S 倒车　A D 转向　空格 刹车　Z 慢行'))
+  set(hint,car.jam||(car.parking?'正在减速，请稍候':Number.isFinite(gap)?'注意障碍 · 约 '+gap.toFixed(1)+' 米':touch.matches?'':'W 前进　S 倒车　A D 转向　空格 刹车　Z 慢行'))
  }
  function pressed(code:string){
   for(const key of held.values())if(key===code)return true

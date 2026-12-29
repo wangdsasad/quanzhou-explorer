@@ -60,7 +60,7 @@ export class FollowCamera {
   this.zoom=[.68,1,1.53][this.rangeIndex]
   return ['近景','标准','远景'][this.rangeIndex]
  }
- follow(x:number,z:number,yaw:number,jump:number,ride:boolean,dt:number,motion:Locomotion,ground:number,manual:boolean){
+ follow(x:number,z:number,yaw:number,jump:number,ride:boolean,dt:number,motion:Locomotion,ground:number,manual:boolean,indoor=0,shopLift=0,indoorArm=2.84){
   const cam=this.camera,a=sin(yaw),b=cos(yaw),range=hypot(x,z)
   const ahead=-a*x-b*z,across=Math.abs(x*b-z*a)
   const view=(1-smooth(22,46,range))*smooth(-9,-.9,ahead)*(1-smooth(7,16,across))
@@ -119,7 +119,8 @@ export class FollowCamera {
   this.gradeAngle=blend(this.gradeAngle,grade*smooth(.055,.27,Math.abs(rise))*(1-frame),damp(5.2))
   const incline=this.gradeAngle*(this.gradeAngle>0?.66:.86)
   const orbit=clamp(slope-this.offset-incline,-.95,1.24)
-  const arm=hypot(distance,height-1.24)*this.scale
+  const fullArm=hypot(distance,height-1.24)*this.scale
+  const arm=blend(fullArm,min(fullArm,indoorArm),indoor)
   const back=arm*cos(orbit)
   const end=max(.34,1.24+arm*sin(orbit))+this.up
   const focus=1.36+jump
@@ -148,7 +149,7 @@ export class FollowCamera {
   const top=Math.atan2(spireHeight-eye,max(.01,ahead+armZ))-extent
   const bottom=extent-Math.atan2(eye,armZ)
   const framed=blend(elevation,min(max(top,elevation),bottom),this.facingTower*(1-near))
-  const ideal=framed+incline+this.offset+this.temple*(.54+.46*m)+this.streetLift*(1-t)*(1-m)
+  const ideal=framed+incline+this.offset+this.temple*(.54+.46*m)+(this.streetLift+shopLift)*(1-t)*(1-m)
   const center=Math.atan2(1.02+jump-y,this.back)
   const shift=1-smooth(.62,1.4,this.back)
   this.pitch=blend(blend(ideal,center,near),clamp(ideal,-.85,.7),shift)

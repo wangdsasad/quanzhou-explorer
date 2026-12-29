@@ -253,6 +253,8 @@ export function createDessertShop(audio:GameAudio){
  }
  root.oncancel=e=>{e.preventDefault();exit()}
  root.onkeydown=e=>{
+  // A key immediately after Esc can still target the closed dialog in Chromium.
+  if(!root.open)return
   e.stopPropagation()
   if(e.repeat||e.metaKey||e.ctrlKey||e.altKey||sheet)return
   const shortcut:Record<string,string>={Digit1:'prep',Digit2:'cook',KeyK:'sound'}

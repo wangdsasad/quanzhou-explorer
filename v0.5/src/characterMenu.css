@@ -1,0 +1,134 @@
+#wardrobe.single{
+ --pine:#184b42;--porcelain:#fbf9ef;--line:#d8dbce;--vermilion:#ad412b;
+ width:100vw;max-width:none;height:100dvh;max-height:none;overflow:hidden;margin:0;
+ padding:0;border:0;border-radius:0;box-shadow:none;background:var(--porcelain);color:var(--pine)
+}
+#wardrobe.single[open]{display:flex;flex-direction:column}
+#wardrobe.single::backdrop{background:#f4efe2}
+#wardrobe .castTop,#wardrobe .castBottom,#wardrobe .castLogo,#wardrobe .designNav,#wardrobe #designTools,#wardrobe #poses{
+ display:flex;align-items:center;gap:12px
+}
+#wardrobe.single .castTop,#wardrobe.single .castTop:has(#importLook){
+ flex:none;flex-wrap:nowrap;padding:13px clamp(16px,3.7vw,64px);border-bottom:1px solid var(--line);display:flex;
+ min-height:72px;background:#fffdf6;justify-content:space-between
+}
+#wardrobe.single .castTop .castLogo{display:flex;margin-right:auto;flex-shrink:0}
+#wardrobe.single .castTop .seal,#homePanel .seal{display:inline-grid;place-items:center;background:#a8402b;color:#fff2d9;font:700 25px/1 KaiTi,serif;width:38px;height:39px;outline:1px solid #ffebc0bc;outline-offset:-4px;border-radius:6px 3px}
+#wardrobe.single #castTitle{display:block;font:700 26px/1.25 "STSong",SimSun,serif;letter-spacing:.09em;margin:0;color:#1b4a40}
+#wardrobe.single .designNav{gap:4px}
+#wardrobe.single .designNav button{border-radius:7px;padding:10px 17px;font-size:14px;background:transparent;color:#426358}
+#wardrobe.single .designNav button:hover,#wardrobe.single .designNav button[aria-pressed=true]{background:#e0ece2;color:#195546}
+#wardrobe.single #cancelCast{color:#426358;font:300 30px/1 Arial;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;margin:0}
+#wardrobe.single #cancelCast:hover{background:#ebeee6}
+#wardrobe.single.creating .designNav,#wardrobe.single.creating #editClip{display:none}
+#wardrobe.single .castWorkspace{flex:1;min-height:0;display:flex;flex-direction:row;background:var(--porcelain);overflow:hidden}
+#wardrobe.single .castShelf{position:relative;display:flex;flex-direction:column;flex:1;min-width:0;min-height:0;overflow:hidden;background:#f2f1e5}
+#wardrobe.single #castLine{flex:1;position:relative;min-height:0;min-width:0;isolation:isolate;overflow:hidden}
+#wardrobe.single #castLine #castCanvas{
+ position:absolute;display:block;width:100%;height:100%;min-height:0;inset:0;cursor:grab;touch-action:none;outline-offset:-4px
+}
+#wardrobe.single #castCanvas:focus{outline:0}
+#wardrobe.single #castCanvas:active{cursor:grabbing}
+#wardrobe.single #harborPrint,#wardrobe.single #harborPrint:after,#wardrobe.single #harborPrint svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#harborPrint svg{display:block;stroke:none;fill:none}
+#wardrobe.single:not(.welcome) #harborPrint svg{opacity:.31;filter:saturate(.72)}
+#wardrobe.single:not(.welcome) #harborPrint:after{content:"";background:radial-gradient(ellipse 47% 65% at 50% 48%,#fffcf2f5 12%,#f6f4eabe 54%,transparent 100%),linear-gradient(0deg,#f0efe4 1%,transparent 28%,transparent 68%,#f0f2e68c)}
+#pedestal{position:absolute;left:50%;bottom:2%;width:min(65%,62vh);height:10%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,#e3e0ce 0%,#ebe9db 90%,#d9ddcb 98%,transparent);box-shadow:0 6px 0 #d3d7c48a,0 18px 35px #37554b12}
+#wardrobe:has([data-view]:is([data-view=detail],[data-view=ride],[data-view=action])[aria-pressed=true]) #pedestal,#wardrobe[data-page=model] #pedestal{display:none}
+#wardrobe.single #designTools{position:absolute;top:clamp(13px,3vh,36px);left:clamp(15px,2.3vw,38px);gap:6px}
+#wardrobe.single #designTools button{height:40px;padding:0 13px;background:#fffdf5ed;border-radius:8px;box-shadow:0 1px 5px #27413712;display:flex;align-items:center;justify-content:center;font-size:14px;gap:7px;color:#26594d}
+#wardrobe.single #designTools button:hover:not(:disabled){background:#d9e9de}
+#wardrobe.single #designTools button:disabled{opacity:.5;cursor:default}
+#wardrobe.single #designTools #randomLook{background:#215b50;color:#fffdf6;font-weight:600;padding-inline:16px}
+#wardrobe.single #designTools #randomLook:hover{background:#17473d}
+#designTools svg{width:18px;height:18px}
+#wardrobe.single .castShelf #poses{background:transparent;border-radius:0;gap:4px;flex:none;justify-content:center;overflow-x:auto;padding:10px 8px 19px;scrollbar-width:thin;max-width:100%}
+#wardrobe.single .castShelf #poses button{flex:none;font-size:14px;padding:9px clamp(8px,1.3vw,22px);white-space:nowrap;border-radius:8px;color:#445e52}
+#wardrobe.single #poses button:hover{background:#dfe6da}
+#wardrobe.single .castShelf #poses button[aria-pressed=true]{background:#22574c;color:white}
+#wardrobe.single .castWorkspace>aside{width:clamp(386px,34vw,560px);max-width:48%;min-width:0;max-height:none;height:100%;padding:24px;border:0;border-left:1px solid var(--line);box-shadow:-4px 0 20px #42574505;overflow:auto;background:#fffdf6}
+#wardrobe.single .castWorkspace>#dress{padding:0;overflow:hidden}
+#wardrobe.single .castWorkspace>#keyframes{width:clamp(420px,39vw,656px)}
+#wardrobe.single .castBottom{display:flex;gap:clamp(15px,2vw,36px);padding:15px clamp(16px,3.7vw,64px);background:#fffdf6;border-top:1px solid var(--line);flex:none}
+#wardrobe #leaveDesign{font-size:15px;color:#38594e;white-space:nowrap;padding:10px 0}
+#wardrobe #leaveDesign:before{content:"‹";display:inline-block;font:20px/1 Arial;vertical-align:-1px;margin-right:9px}
+#wardrobe #leaveDesign:hover{color:var(--vermilion)}
+#wardrobe .nameEntry{display:flex;align-items:center;gap:13px;font-size:14px;white-space:nowrap}
+#wardrobe #residentName{width:clamp(155px,16vw,270px);height:42px;padding:0 14px;border:1px solid #cad4c9;background:#f8f8f0;color:var(--pine);font:500 16px "Microsoft YaHei UI",sans-serif;border-radius:7px;cursor:text;user-select:text}
+#wardrobe #residentName:focus{outline:2px solid #548779}
+#wardrobe #designHint{color:#657c70;font-size:13px}
+#wardrobe #applyCast,#homePanel #enterWorld{margin-left:auto;padding:0 28px;background:var(--vermilion);color:#fff9e8;height:48px;border-radius:9px;font-size:16px;font-weight:600;letter-spacing:.08em;box-shadow:0 3px 6px #8636221c;white-space:nowrap}
+#wardrobe #applyCast:hover,#homePanel #enterWorld:hover{background:#92351f}
+#wardrobe #applyCast:disabled{opacity:.55}
+#wardrobe #homePanel,#wardrobe.single.welcome .castTop:has(#importLook),#wardrobe.single.welcome .castBottom,#wardrobe.single.welcome .castShelf #poses{display:none}
+#wardrobe.welcome #homePanel{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;position:absolute;left:10%;top:0;height:100%;pointer-events:none}
+#homePanel>*{pointer-events:auto}
+#wardrobe.welcome #harborPrint:after{content:"";background:linear-gradient(90deg,#fff7e3d1,#fff8e6cc 23%,#fff4de8c 40%,transparent 68%)}
+#wardrobe.welcome #castLine #castCanvas{width:44%;height:85%;inset:auto 8% 4% auto;filter:drop-shadow(0 12px 18px #3d423233)}
+#wardrobe.welcome #pedestal{left:70%;bottom:6%;width:38%;height:11%;background:radial-gradient(closest-side,#f0ddbd,#e8d6ab 94%,#fff2cd 96%,#dfbc8e 99%);box-shadow:0 10px 0 #c7a078,0 23px 45px #254e46a1}
+.homeKicker{display:flex;align-items:center;gap:14px;font-size:18px;font-weight:600;letter-spacing:.24em}
+#homePanel h1{color:#123f37;font:700 clamp(66px,7.5vw,136px)/1.2 KaiTi,STKaiti,serif;letter-spacing:.03em;margin:25px 0 8px;text-shadow:0 2px #fff9e7}
+#homePanel p{margin:0 0 clamp(34px,7vh,86px);color:#284b40;font:500 clamp(17px,1.6vw,28px)/1.55 "STSong",SimSun,serif;letter-spacing:.1em}
+#homePanel #enterWorld{margin:0;display:flex;align-items:center;gap:46px;height:58px;font-size:19px;letter-spacing:.15em;box-shadow:0 5px 14px #8a392630}
+#homePanel #homeEdit{position:absolute;top:calc(50% + 145px);left:240px;font-size:16px;color:#193e35;font-weight:600;white-space:nowrap;text-decoration:underline;text-underline-offset:5px}
+#homePanel #enterWorld:not([hidden])+#homeEdit:not([hidden]){position:static;margin:17px 0 0}
+#homePanel small{display:block;color:#36564b;font-size:13px;margin-top:21px;letter-spacing:.07em}
+@media(max-width:1020px){
+ #wardrobe #designHint{display:none}
+ #wardrobe.single .castShelf #poses button{padding:8px 7px;font-size:13px}
+ #wardrobe.single #designTools button{font-size:13px;height:35px;padding:0 10px}
+}
+@media(max-height:680px){
+ #wardrobe.single .castTop:has(#importLook){min-height:48px;padding-block:6px}
+ #wardrobe.single .castBottom{padding-block:8px}
+ #wardrobe #applyCast,#wardrobe #residentName{height:38px}
+ #wardrobe.single .castShelf #poses{padding:6px 6px 9px}
+ #wardrobe.single .castWorkspace>aside{padding:14px}
+}
+@media(max-width:760px) and (orientation:portrait){
+ #wardrobe.single .castTop:has(#importLook){gap:5px;padding:8px 12px;min-height:50px}
+ #wardrobe.single .castTop .seal{width:30px;height:31px;font-size:20px}
+ #wardrobe.single #castTitle{font-size:20px}
+ #wardrobe.single:not(.creating) #castTitle{display:none}
+ #wardrobe.single .castLogo{gap:9px}
+ #wardrobe.single .designNav{gap:0}
+ #wardrobe.single .designNav button{font-size:12px;padding:7px 6px}
+ #wardrobe.single #cancelCast{width:26px;height:28px;font-size:25px}
+ #wardrobe.single .castWorkspace{flex-direction:column}
+ #wardrobe.single:not(.welcome) .castShelf{flex:0 0 46%}
+ #wardrobe.single .castWorkspace>aside,#wardrobe.single .castWorkspace>#keyframes{width:100%;max-width:none;flex:1;height:auto;padding:14px 18px;border-left:none;border-top:1px solid var(--line)}
+ #wardrobe.single .castShelf #poses{padding:4px 5px 7px;gap:0}
+ #wardrobe.single .castShelf #poses button{flex:auto;padding:6px 3px;font-size:12px}
+ #wardrobe.single #designTools{top:10px;left:11px;flex-direction:column;gap:5px;align-items:flex-start}
+ #wardrobe.single #designTools button{width:34px;padding:0;height:31px;font-size:12px}
+ #wardrobe.single #designTools #randomLook{width:auto;gap:5px;padding-inline:8px;font-size:12px}
+ #wardrobe.single .castBottom{padding:9px 12px;gap:9px}
+ #wardrobe.single #leaveDesign{display:none}
+ #wardrobe .nameEntry{flex:1;gap:8px;font-size:13px}
+ #wardrobe #residentName{min-width:0;flex:1;width:75px;height:38px;font-size:14px;padding-inline:9px}
+ #wardrobe #applyCast{font-size:14px;height:40px;padding-inline:13px;letter-spacing:0}
+ #wardrobe #previewBar{font-size:12px;padding:5px;gap:4px}
+ #wardrobe.welcome #homePanel{top:0;left:0;right:0;height:100%;align-items:center;justify-content:flex-start;padding-top:5vh}
+ #wardrobe.welcome #homePanel .homeKicker{font-size:13px}
+ #wardrobe.welcome #homePanel .seal{width:28px;height:29px;font-size:19px}
+ #wardrobe.welcome #castLine #castCanvas{inset:23% 0 auto;width:100%;height:54%}
+ #wardrobe.welcome #pedestal{left:50%;bottom:24.5%;height:6%;width:60%}
+ #wardrobe.welcome #harborPrint:after{background:linear-gradient(#fff5dfbd,transparent 49%,#23483b4a 80%,#12372bcd)}
+ #homePanel h1{font-size:clamp(40px,11vw,72px);margin:9px 0 2px}
+ #homePanel p{font-size:14px;margin:2px 0 0}
+ #homePanel #enterWorld{position:absolute;bottom:12%;height:46px;font-size:16px}
+ #homePanel small{position:absolute;bottom:3%;color:white;font-size:12px}
+ #homePanel #enterWorld:not([hidden])+#homeEdit:not([hidden]){position:absolute;bottom:7%;left:auto;top:auto;color:#fff;font-size:13px}
+}
+@media(orientation:landscape) and (max-width:870px){
+ #wardrobe.single .castWorkspace>aside{width:45%}
+ #wardrobe.single .castShelf #poses{justify-content:start}
+ #wardrobe.single .castShelf #poses button{font-size:12px;padding:6px}
+ #wardrobe.single #designTools{flex-direction:column;top:7px;left:7px;align-items:start}
+ #wardrobe.single #designTools button{height:28px;font-size:11px;padding:0 6px}
+ #wardrobe.single #designTools #randomLook{padding:0 6px}
+ #wardrobe.single .castBottom{gap:12px}
+ #homePanel h1{font-size:52px;margin:12px 0}
+ #homePanel p{margin:0 0 23px;font-size:15px}
+ #homePanel #enterWorld{height:43px;font-size:16px}
+}

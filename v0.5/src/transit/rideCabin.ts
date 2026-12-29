@@ -230,7 +230,8 @@ export function cabin(scene:T.Scene,o:RideOptions,ink:RideInk,reduced=false){
  p.cyl(-1.285,1.163,.612,.036,.036,.017,seam,24,PI/2)
  p.cyl(-1.285,1.163,.625,.031,.031,.015,0xd93c28,24,PI/2)
  // Matching pilot lamps on the stop button and above the exit door.
- const ring=ink.keep(new T.MeshBasicMaterial({color:0x8b281d}))
+ const ring=ink.paint(true)
+ ring.color.setHex(0x8b281d)
  p.primitive(new T.TorusGeometry(.027,.0038,6,24),-1.285,1.163,.634,1,1,1,0xffffff,0,0,0,ring)
  for(const sign of [-1,1]){
   p.box(doorX+sign*.5,2.006,.166,.28,.03,.02,seam)

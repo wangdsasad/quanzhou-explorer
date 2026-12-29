@@ -4,6 +4,8 @@ import {installPassages} from './sceneLinksLayers'
 import {createArcade} from './sceneLinksArcade'
 import raw from './sceneLinksData.json?raw'
 
+export type LinkTile={key:string,geometry:T.BufferGeometry,ids:string[],tiled:boolean}
+type Court={id:string,path:[number,number][],sill?:[number,number]}|null
 type Strip=[id:string,x:number,z:number,u:number,v:number,width:number,kind:'building'|'router'|'street',top?:number]
 type Tile={positions:number[],colors:number[],indices:number[],ids:Set<string>,uv?:number[]}
 
@@ -29,9 +31,30 @@ function approachMaterial(){
 
 /** The exporter has already clipped each strip against pavement, ground, water
  * and obstacles. No collider, walk mask, terrain height or road graph is added. */
-export function installSceneLinks(scene:T.Scene,courtyard?:{id:string,path:[number,number][],sill?:[number,number]}|null):void{
+export function installSceneLinks(scene:T.Scene,courtyard?:Court,prepared?:{tiles:LinkTile[],count:number}):void{
   installPassages(scene)
   scene.add(createArcade())
+  const {tiles,count}=prepared??createLinkTiles(courtyard)
+  if(!count)return
+  const material=surface(new T.MeshLambertMaterial({vertexColors:true,depthFunc:T.LessDepth}))
+  let approach:T.MeshLambertMaterial|undefined
+  material.name='浅色石板与收边'
+  const group=new T.Group()
+  group.name='楼前步道与接路铺装'
+  for(const {key,geometry,ids,tiled} of tiles){
+    const mesh=new T.Mesh(geometry,tiled?(approach??=approachMaterial()):material)
+    mesh.name='接路石板 · '+key
+    mesh.userData.linkIds=ids
+    mesh.receiveShadow=true
+    group.add(mesh)
+  }
+  group.userData.stripCount=count
+  scene.add(group)
+}
+
+// No WebGL objects or materials leave the rendering thread. Both paths use
+// the very same stone strips, corner bevels, normal and index calculations.
+export function createLinkTiles(courtyard?:Court){
   const strips=JSON.parse(raw) as Strip[]
   // Only the new, pack-checked part of the approach needs paving. The
   // original road and network slabs remain in the shared flat export.
@@ -40,14 +63,9 @@ export function installSceneLinks(scene:T.Scene,courtyard?:{id:string,path:[numb
     const [x,z]=courtyard.sill??courtyard.path[0],[u,v]=courtyard.path[1]
     strips.push([courtyard.id,x,z,u,v,1.5,'building'])
   }
-  if(!strips.length)return
+  const result:LinkTile[]=[]
   const tiles=new Map<string,Tile>()
-  const material=surface(new T.MeshLambertMaterial({vertexColors:true,depthFunc:T.LessDepth}))
-  let approach:T.MeshLambertMaterial|undefined
-  material.name='浅色石板与收边'
   const edge=new T.Color(0xa79480),stone=[0xd2be9e,0xd7c6ab,0xdacbb4,0xd6c5ad].map(v=>new T.Color(v))
-  const group=new T.Group()
-  group.name='楼前步道与接路铺装'
   let prev:{id:string,u:number,v:number,y:number,c:number,s:number,r:number}|undefined
   for(const [id,x,z,u,v,width,kind,y=-.009] of strips){
     const n=Math.hypot(u-x,v-z)
@@ -97,12 +115,7 @@ export function installSceneLinks(scene:T.Scene,courtyard?:{id:string,path:[numb
     geometry.setIndex(tile.indices)
     geometry.computeVertexNormals()
     geometry.computeBoundingSphere()
-    const mesh=new T.Mesh(geometry,tile.uv?(approach??=approachMaterial()):material)
-    mesh.name='接路石板 · '+key
-    mesh.userData.linkIds=[...tile.ids]
-    mesh.receiveShadow=true
-    group.add(mesh)
+    result.push({key,geometry,ids:[...tile.ids],tiled:!!tile.uv})
   }
-  group.userData.stripCount=strips.length
-  scene.add(group)
+  return {tiles:result,count:strips.length}
 }

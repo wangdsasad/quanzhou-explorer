@@ -1,8 +1,10 @@
 import {Group} from 'three'
 import type {Bounds} from '../geometry'
-import {locate,pose} from '../../../v0.4/src/traffic/routes'
+import {locate,pose} from '../traffic/routes'
 import type {CrowdContext,Person,Place,Point,Walk} from './types'
 import type {Walks} from './paths'
+import {attraction,period} from '../traffic/destinations'
+import {crossingPace} from '../traffic/lights'
 
 const {sin,cos,atan2,abs,min,max,PI}=Math
 const budgets:Record<Place,number>={scenic:32,shops:24,city:16,centre:10,town:6,country:3}
@@ -20,6 +22,9 @@ export function crowdFlow(paths:(x:number,z:number)=>Walks,walls:Pick<Bounds,'ob
  const here=pose(),test=pose()
  let lastX=Infinity,lastZ=Infinity,anchorX=Infinity,anchorZ=Infinity
  let ctx:CrowdContext,routes:Walks,target=0,serial=0,scan=0,radius=75,clearance=0
+ let revision:number|undefined
+ const visits={home:0,shop:0,station:0,work:0}
+ let profiles=0,shops=0
  let moving:Walk[]=[],cross:Walk|undefined,stops:Walk[]=[]
  function remove(i:number){
   const a=people[i],other=people.pop()!
@@ -31,6 +36,7 @@ export function crowdFlow(paths:(x:number,z:number)=>Walks,walls:Pick<Bounds,'ob
   while(people.length)remove(people.length-1)
   lastX=lastZ=anchorX=anchorZ=Infinity
   target=clearance=scan=0
+  visits.home=visits.shop=visits.station=visits.work=0
  }
  function safe(x:number,z:number,y:number){
   if(walls.obstructed(x,z,y,.29))return false
@@ -53,8 +59,39 @@ export function crowdFlow(paths:(x:number,z:number)=>Walks,walls:Pick<Bounds,'ob
   const n=random(),scenic=routes.place==='scenic',rural=routes.place==='town'||routes.place==='country'
   return n<.30?0:n<.50?1:n<(scenic?.56:rural?.58:.65)?2:n<(scenic?.67:rural?.87:.80)?3:n<.90?4:5
  }
+ // A visible destination must be on this pavement or reachable through
+ // one already tested corner. Do not infer a shortcut across the road.
+ function choose(a:Person,keep=false){
+  a.trip=undefined
+  if(!a.route.path.foot||!profiles||a.partner||a.act!=='walk')return
+  let best=0,direction=a.sign
+  function consider(r:Walk,s:number,dir=0,via?:Walk,extra=0,origin=0){
+   for(const goal of r.path.goals??[]){
+    const d=goal.s-s,walk=abs(d)+extra,sign=origin||Math.sign(d)
+    if(walk<4||walk>73||d*dir<0||keep&&sign!==a.sign||goal.id===a.lastStop)continue
+    if(people.some(p=>p!==a&&p.trip?.goal.id===goal.id))continue
+    const score=attraction(goal.kind,ctx.hour)*(.35+random())/(1+walk*.045)
+    if(score>best){a.trip={route:r,goal,via};direction=sign;best=score}
+   }
+  }
+  const r=a.route
+  consider(r,a.s)
+  for(const b of r.bends??[]){
+   const delta=(b.at-a.s)*b.sign
+   if(delta<1||delta>48)continue
+   const exit=b.route.bends?.find(next=>next.sign===b.dir)
+   if(exit)consider(exit.route,exit.s,exit.dir,b.route,delta+b.route.end,b.sign)
+  }
+  a.sign=direction
+ }
  function spawn(route:Walk,s:number,sign:number,offset:number,act:Person['act'],near:number,far:number){
   if(s<route.start||s>route.end)return
+  if(route.path.gates?.some(g=>s>=g.enter-.72&&s<=g.leave+.72))return
+  if(route.maxPeople!==undefined){
+   let remaining=route.maxPeople
+   for(const p of people)if(p.route.path===route.path)remaining--
+   if(remaining<=0)return
+  }
   const p=point(route,s,offset),d=distance(ctx.player,p)
   if(d<near*near||d>far*far||occupied(p)||!safe(p.x,p.z,p.y))return
   const reused=pool.pop()
@@ -65,11 +102,13 @@ export function crowdFlow(paths:(x:number,z:number)=>Walks,walls:Pick<Bounds,'ob
   const yaw=atan2(p.dx*sign,p.dz*sign)
   const idle=act!=='walk'&&act!=='pair'
   root.position.set(p.x,p.y,p.z)
-  Object.assign(a,{id:++serial,root,position:root.position,style:look,seed:random(),phase:random()*PI*2,
+  Object.assign(a,{id:++serial,root,position:root.position,level:p.y,style:look,seed:random(),phase:random()*PI*2,
    yaw:act==='shop'?yaw-sign*PI/2:act==='stop'?yaw+PI/2:yaw,speed:idle?0:base,act,dist2:d,
    route,s,sign,base,pace:idle?0:base,offset,side:offset,think:random()*.14,
-   timer:idle?6+random()*13:0,wait:0,partner:0,reaction:0})
+   timer:idle?6+random()*13:0,wait:0,partner:0,reaction:0,request:undefined,permit:undefined,trip:undefined,lastStop:undefined})
   people.push(a)
+  choose(a,!!route.path.gates?.some(g=>abs(g.enter-s)<3||abs(g.leave-s)<3))
+  if(!idle)a.yaw=atan2(p.dx*a.sign,p.dz*a.sign)
   return a
  }
  function fill(cold:boolean,count:number){
@@ -81,19 +120,45 @@ export function crowdFlow(paths:(x:number,z:number)=>Walks,walls:Pick<Bounds,'ob
    const sign=random()<.5?1:-1
    spawn(cross,sign>0?0:cross.end,sign,0,'walk',near,radius)
   }
-  if(stops.length&&count>=2&&!people.some(a=>a.act==='stop')){
-   const p=stops[Math.floor(random()*stops.length)]
-   spawn(p,p.end*.5,1,0,'stop',near,radius)
+  if(stops.length&&count>=2&&period(ctx.hour)!=='night'&&!people.some(a=>a.act==='stop')){
+   const n=period(ctx.hour)==='morning'||period(ctx.hour)==='evening'?2:1
+   const start=Math.floor(random()*stops.length)
+   for(let i=0;i<min(n,stops.length)&&people.length<end;i++){
+    const p=stops[(start+i)%stops.length]
+    spawn(p,p.end*.5,1,0,'stop',near,radius)
+   }
   }
   if(!moving.length)return
+  // Start on a pavement, never in a live crossing. On arrival prefer the
+  // nearest usable junction, then use ordinary peripheral replenishment.
+  if(cold&&people.length<end){
+   let best=Infinity,choice:Walk|undefined,at=0,dir=1
+   for(const r of moving)for(const g of r.path.gates??[]){
+    if(g.kind!=='crossing')continue
+    for(const sign of [1,-1]){
+     const s=sign>0?g.enter-2.15:g.leave+2.15
+     if(s<r.start||s>r.end)continue
+     const d=distance(point(r,s,r.offset),ctx.player)
+     const score=g.phase!==undefined&&d<36**2?d*.08:d
+     if(score<best&&d>=near*near&&d<radius*radius){best=score;choice=r;at=s;dir=sign}
+    }
+   }
+   if(choice)spawn(choice,at,dir,choice.offset,'walk',near,radius)
+  }
   const first=people.length,look=ctx.heading
   for(let k=0;k<count*(cold?21:9)+(cold?36:0)&&people.length<end;k++){
    const route=moving[Math.floor(random()*moving.length)]
-   const s=route.start+random()*(route.end-route.start),sign=random()<.5?-1:1
+   let s=route.start+random()*(route.end-route.start)
+   const sign=random()<.5?-1:1
+   if(cold&&route.path.goals?.length&&k%3===1){
+    const sources=route.path.goals
+    const source=sources.find(g=>g.kind===(period(ctx.hour)==='morning'?'home':'shop'))??sources[k%sources.length]
+    s=source.s
+   }
    const offset=route.offset+(random()-.5)*min(.44,route.room*.45)
    const roll=random(),duo=people.length+1<end&&roll<.13
    const act=people.length===first?'walk':duo?(roll<.036?'talk':'pair'):roll<.25?'phone':
-    roll<.36&&route.kind==='sidewalk'&&routes.place!=='country'?'shop':'walk'
+    roll<.36&&(!route.path.foot||!profiles&&routes.place==='shops')&&route.kind==='sidewalk'&&routes.place!=='country'?'shop':'walk'
    // At a fresh landing, prefer a few walkers along the street ahead.
    // If the player is facing a wall, fall back to every clear direction.
    if(cold&&look!==undefined&&k<36&&people.length-first<3){
@@ -167,10 +232,15 @@ export function crowdFlow(paths:(x:number,z:number)=>Walks,walls:Pick<Bounds,'ob
      if(walk>0&&walk<r.end&&car> -v.half&&car<max(v.half+.6,v.speed*2.6)&&
         abs(walk/a.base-car/max(.4,v.speed))<2.2)pace=0
     }
-   }else if(!v.car&&u*u+w*w<28&&abs(u*dz-w*dx)<1.4){
+   }else if(!a.permit&&!v.car&&u*u+w*w<28&&abs(u*dz-w*dx)<1.4){
     side=r.room
     if((u*v.dx+w*v.dz)>0&&u*u+w*w<5)pace*=.55
    }
+  }
+  if(a.trip?.route===r&&abs(a.trip.goal.s-a.s)<2.8)side=r.room
+  if(a.request){
+   side=a.request.side??r.offset
+   if(a.permit===a.request)pace=max(crossingPace(a.request),a.base)
   }
   const to=a.s+sign*max(.34,pace*(a.think+.13))
   const probe=point(r,to,side)
@@ -188,19 +258,26 @@ export function crowdFlow(paths:(x:number,z:number)=>Walks,walls:Pick<Bounds,'ob
   if(cold)clear()
   lastX=x;lastZ=z;clearance=0
   radius=ctx.low?51:75
-  if((x-anchorX)**2+(z-anchorZ)**2>26**2){
+  if(ctx.revision!==revision||(x-anchorX)**2+(z-anchorZ)**2>26**2){
+   revision=ctx.revision
    routes=paths(x,z);anchorX=x;anchorZ=z
    moving=routes.filter(r=>r.kind!=='crossing'&&r.kind!=='stop')
    stops=routes.filter(r=>r.kind==='stop')
+   profiles=shops=0
+   for(const r of moving)for(const g of r.path.goals??[]){
+    profiles++;if(g.kind==='shop')shops++
+   }
    cross=routes.find(r=>r.kind==='crossing')
    scan=0
   }
   target=density(routes.place,ctx.hour,ctx.low)
+  if(profiles&&period(ctx.hour)==='lunch'&&shops>=2)
+   target=min(density(routes.place,17,ctx.low),target+min(3,shops))
   const cap=max(0,target-ctx.legacy.length)
   for(let i=people.length-1;i>=0;i--){
    const a=people[i]
    a.dist2=distance(ctx.player,a.position)
-   if(a.dist2>radius*radius||a.wait>10&&a.dist2>18**2)remove(i)
+   if(a.dist2>radius*radius||!a.request&&a.wait>10&&a.dist2>18**2)remove(i)
   }
   if(people.length>cap){
    people.sort((a,b)=>a.dist2-b.dist2)
@@ -213,29 +290,69 @@ export function crowdFlow(paths:(x:number,z:number)=>Walks,walls:Pick<Bounds,'ob
   for(let i=people.length-1;i>=0;i--){
    const a=people[i],{route:r,position:p}=a
    if(a.timer>0&&(a.timer-=dt)<=0){
-    if(a.act==='stop'){
+    if(a.act==='stop'&&r.kind==='stop'){
      if(a.dist2>18**2){remove(i);continue}
      a.timer=5
-    }else{a.act='walk';a.partner=0;a.think=0}
+    }else{a.act='walk';a.partner=0;a.think=0;choose(a)}
    }
    if(a.reaction>0)a.reaction=max(0,a.reaction-dt)
    locate(r.path,a.s,here)
+   const previous=a.request
+   if(r.path.gates?.length){
+    a.request=undefined
+    for(const g of r.path.gates)if(a.sign>0?a.s>=g.enter-1.55&&a.s<=g.leave:a.s>=g.enter&&a.s<=g.leave+1.55){
+     a.request=g;break
+    }
+    if(a.request!==previous){a.permit=undefined;a.think=0}
+    // Standalone pedestrian audits have no traffic controller.
+    if(!ctx.vehicles.length&&a.request?.phase===undefined)a.permit=a.request
+   }
    if((a.think-=dt)<=0)plan(a)
+   if(a.request&&a.permit!==a.request){
+    const gap=a.sign>0?a.request.enter-a.s:a.s-a.request.leave
+    // Keep the waiting position behind the kerb. A turning rider's
+    // front wheel must clear the queue before the crossing can open.
+    a.pace=min(a.pace,max(0,(gap-.76)*2.6))
+    if(gap<.78)a.speed=0
+   }
    a.speed=approach(a.speed,a.pace,dt*4.8)
    a.wait=a.speed<.06&&a.timer<=0?a.wait+dt:0
    const next=a.s+a.speed*a.sign*dt
-   if(next<.02&&a.sign<0||next>r.path.length-.02&&a.sign>0||a.wait>2.8&&r.kind!=='crossing'){
+   if(a.trip?.route===r&&!a.request&&abs(a.trip.goal.s-next)<.24){
+    const g=a.trip.goal
+    visits[g.kind]++;a.lastStop=g.id;a.trip=undefined
+    a.act=g.kind==='shop'?'shop':g.kind==='station'?'stop':'phone'
+    a.timer=(g.kind==='station'?7:2.1)+random()*3.8
+    a.speed=a.pace=0;a.wait=0;a.think=0
+    if(a.act==='shop')a.yaw=atan2(-here.dz,here.dx)
+    continue
+   }
+   if(r.bends&&a.speed>0&&!a.permit){
+    const turn=r.bends.find(b=>b.sign===a.sign&&(b.at-a.s)*a.sign>=0&&
+     (next-b.at)*a.sign>=0&&(!b.optional||(a.trip?a.trip.via===b.route:a.id%4===0)))
+    if(turn){
+     const {route,s,dir}=turn
+     const at=s+dir*abs(next-turn.at),q=point(route,at,route.offset)
+     if(safe(q.x,q.z,q.y)){
+      a.route=route;a.sign=dir;a.s=at;a.offset=a.side=route.offset
+      a.request=undefined;a.think=0;a.wait=0;a.level=q.y
+      p.set(q.x,q.y,q.z)
+      continue
+     }
+    }
+   }
+   if(next<.02&&a.sign<0||next>r.path.length-.02&&a.sign>0||a.wait>2.8&&!a.request&&r.kind!=='crossing'){
     if(a.dist2>26**2){remove(i);continue}
-    a.sign*=-1;a.wait=0;a.think=0;a.speed=0
+    a.sign*=-1;a.wait=0;a.think=0;a.speed=0;choose(a,true)
     if(r.kind==='crossing')a.timer=3+random()*5
    }else if(a.speed>0||a.offset!==a.side){
     const offset=approach(a.offset,a.side,dt*1.14)
     const q=point(r,next,offset)
-    if(walls.obstructed(q.x,q.z,q.y,.25)){
-     a.speed=0;a.pace=0;a.side=a.offset;a.sign*=-1;a.think=0
+    if(!safe(q.x,q.z,q.y)){
+     a.speed=0;a.pace=0;a.side=a.offset;a.sign*=-1;a.think=0;choose(a,true)
     }else{
      a.phase+=a.speed*dt*5.1
-     a.s=next;a.offset=offset;p.set(q.x,q.y,q.z)
+     a.s=next;a.offset=offset;a.level=q.y;p.set(q.x,q.y,q.z)
      const turn=atan2(q.dx*a.sign,q.dz*a.sign)-a.yaw
      a.yaw+=atan2(sin(turn),cos(turn))*min(1,dt*8)
     }
@@ -249,5 +366,5 @@ export function crowdFlow(paths:(x:number,z:number)=>Walks,walls:Pick<Bounds,'ob
   }
   return people
  }
- return {tick,clear,get target(){return target},get clearance(){return clearance},get place(){return routes?.place}}
+ return {tick,clear,visits,get target(){return target},get clearance(){return clearance},get place(){return routes?.place}}
 }

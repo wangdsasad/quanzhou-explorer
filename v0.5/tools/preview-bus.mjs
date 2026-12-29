@@ -1,5 +1,5 @@
 // Deterministic tour using actual input and the offline game's frame loop.
-// Mix the same Web Audio effects and station announcements on a virtual clock.
+// Mix the same ride effects on a virtual clock.
 import {chromium} from 'playwright'
 import {build} from 'vite'
 import {once} from 'node:events'
@@ -35,10 +35,10 @@ try{
  await p.addScriptTag({content:mix})
  const data=await p.evaluate(async({destinations,rate,fps,intro,plan,ride,end,stops,pickAfter,freeze})=>{
   const samples=new Float32Array(((intro+plan+ride+end)*destinations.length+(stops?freeze*2:0))*rate/fps)
-  for(const [i,name] of destinations.entries()){
+  for(const i of destinations.keys()){
    const audio=new OfflineAudioContext(1,rate*7,rate)
    const area=destinations.length===3?['old','river','old'][i]:i?'coast':'lake'
-   window.busMix.busAudio(audio,name,0,{area,retro:destinations.length===3?i===2:i===1,
+   window.busMix.busAudio(audio,0,{area,retro:destinations.length===3?i===2:i===1,
     variant:destinations.length===3?i:0,rain:stops&&i===2,night:i===2})
    const buf=await audio.startRendering()
    const offset=(i*(intro+plan+ride+end)+intro+plan+(stops&&i?freeze:0))*rate/fps

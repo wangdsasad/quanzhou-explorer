@@ -49,8 +49,8 @@ globalThis.document={createElement(){
 try{
  const load=name=>vite.ssrLoadModule('/v0.5/'+name+'.ts')
  const {footpaths}=await load('src/crowd/paths')
- const {townLanes}=await vite.ssrLoadModule('/v0.4/src/traffic/towns.ts')
- const {roadIndex}=await vite.ssrLoadModule('/v0.4/src/traffic/routes.ts')
+ const {townLanes}=await vite.ssrLoadModule('/v0.5/src/traffic/towns.ts')
+ const {roadIndex}=await vite.ssrLoadModule('/v0.5/src/traffic/routes.ts')
  const {closestStreet}=await load('src/streets')
  const {crowdFlow}=await load('src/crowd/flow')
  const start=now()
@@ -78,7 +78,8 @@ try{
  }
  const {platforms}=createStations(scene,walls,region.floor,data,merged)
  const byId=new Map(corridors.map(c=>[c.id,c]))
- const map={roads,offset,corridors,cuts:roadSlices(roads,offset,true),
+ const {roadTags}=await load('src/roads/catalog')
+ const map={roads,offset,corridors,stops:platforms,tags:roadTags,cuts:roadSlices(roads,offset,true),
   access:roadAccess(roads.length),directions:roadDirections(roads.length),floor:region.floor}
  const terrainMs=ms(now()-start)
  const building=now()
@@ -86,6 +87,13 @@ try{
  let local
  const paths=footpaths({streets:(x,z)=>local(x,z,92),platforms,alleys:data.roads,floor:region.floor,streetAt:closestStreet},walls)
  const indexMs=ms(now()-building)
+ if(process.argv.includes('--mixed')||process.argv.includes('--city-signals')){
+  const {trafficFlow}=await load('src/traffic/flow')
+  const {conflict}=await load('src/traffic/priority')
+  const {auditMobility}=await import('./audit-mobility.mjs')
+  await auditMobility({load,generate,trafficFlow,crowdFlow,footpaths,conflict,walls,platforms,data,region,closestStreet,
+   towns:entries.map(([name,id])=>[name,...byId.get(id).entry]),timing})
+ }else{
  const rows=[],queries=[],ticks=[]
  const styles0={},styles3={},acts0={},acts3={},townsByIssue={}
  for(const [name,id] of entries){
@@ -175,4 +183,5 @@ try{
   if(issues.length)console.table(issues.map(({name,id,x,z,issues})=>({name,id,x,z,issues})))
  }
  if(summary.invalidTowns)process.exitCode=1
+ }
 }finally{await vite.close()}

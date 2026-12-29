@@ -1,5 +1,5 @@
 import type {Bounds,Pair,Region} from '../geometry'
-import {locate,pose,roadIndex,type Path} from '../../../v0.4/src/traffic/routes'
+import {locate,pose,roadIndex,type Path} from '../traffic/routes'
 import type {Place,Walk} from './types'
 
 type Street={district:string,town:string,name:string,width:number,buildings?:unknown[]}
@@ -35,20 +35,66 @@ function shortPath(x:number,z:number,dx:number,dz:number,y:number):Path{
 }
 const crossing=shortPath(17,6.55,-sin(.23)*6.85,cos(.23)*6.85,.022)
 
+// Connect the mouth of a side street to the matching kerb of the SAME
+// crossing. The arc is traversable in either direction, never a spawn site.
+function corners(paths:Walk[],walls:Pick<Bounds,'obstructed'>,floor:WalkMap['floor']){
+ const p=pose()
+ function centre(r:Walk,s:number):Pair{
+  locate(r.path,s,p)
+  return [p.x-p.dz*r.offset,p.z+p.dx*r.offset]
+ }
+ for(const r of paths){
+  if(r.path.foot!=='sidewalk'||r.path.length<4)continue
+  for(const sign of [-1,1]){
+   const zone=sign>0?r.path.tail:r.path.head
+   if(!zone)continue
+   const end=sign>0?r.path.length:0,at=end-sign*1.16
+   const [ax,az]=centre(r,at),[x,z]=centre(r,end)
+   for(const main of paths){
+    const g=main.path.gates?.find(g=>g.zone===zone&&g.exit===r.path.road)
+    if(!g)continue
+    for(const dir of [-1,1]){
+     const lip=dir>0?g.leave:g.enter,exit=lip+dir*1.49
+     if(exit<0||exit>main.path.length)continue
+     const [u,v]=centre(main,lip+dir*.33)
+     if((u-x)**2+(v-z)**2>1.44)continue
+     const [bx,bz]=centre(main,exit),points:Pair[]=[],ticks=7
+     const dist=new Float32Array(ticks+1)
+     for(let i=0;i<=ticks;i++){
+      const t=i/ticks,h=1-t
+      const px=h*h*ax+h*t*(x+u)+t*t*bx,pz=h*h*az+h*t*(z+v)+t*t*bz
+      if(floor(px,pz)!==0||walls.obstructed(px,pz,.078,.32))break
+      if(i)dist[i]=dist[i-1]+Math.hypot(px-points[i-1][0],pz-points[i-1][1])
+      points.push([px,pz])
+     }
+     if(points.length<=ticks)continue
+     const length=dist[ticks]
+     const bend:Walk={kind:'sidewalk',start:0,end:length,offset:0,room:0,
+      path:{kind:'walk',foot:'sidewalk',points,length,at:dist,y:.078,speed:1,road:r.path.road},
+      bends:[{at:length,sign:1,route:main,s:exit,dir},{at:0,sign:-1,route:r,s:at,dir:-sign}]}
+     ;(r.bends??=[]).push({at,sign,route:bend,s:0,dir:1})
+     ;(main.bends??=[]).push({at:exit,sign:-dir,route:bend,s:length,dir:-1,optional:true})
+    }
+   }
+  }
+ }
+}
+
 export function footpaths(map:WalkMap,walls:Pick<Bounds,'obstructed'>){
  // The historic quarter also has foot alleys too narrow for vehicle routes.
  const alleys=roadIndex(map.alleys.filter(r=>r.w>=2&&r.w<=4&&r.p.length>1)
   .map(r=>({kind:'walk',points:r.p,y:.015,speed:1})))
  const p=pose(),q=pose()
  return (x:number,z:number):Walks=>{
-  const {walk,edge,car}=map.streets(x,z)
+  const {walk,edge,car,foot}=map.streets(x,z)
   const paths:Walk[]=[]
   // Vehicle paths already carry cumulative distances and heights. Copy only
   // the local interval, never the geometry or the index's mutable span list.
   const seen=new Map<Path,Walk>()
   const lanes=alleys(x,z,75).walk
-  for(const spans of [walk,edge,lanes])for(const span of spans){
+  for(const spans of [foot,walk,edge,lanes])for(const span of spans){
    const {path,start,end}=span
+   if(path.road!==undefined&&!path.foot)continue
    if((span.x-x)**2+(span.z-z)**2>102*102)continue
    const verge=path.kind==='edge'
    if(spans===lanes&&walk.some(w=>(span.x-w.x)**2+(span.z-w.z)**2<28*28))continue
@@ -57,8 +103,9 @@ export function footpaths(map:WalkMap,walls:Pick<Bounds,'obstructed'>){
    if(existing){existing.start=min(existing.start,start);existing.end=max(existing.end,end);continue}
    const west=span.x< -16&&span.x> -717&&abs(span.z-span.x*.166)<20
    const broad=west||!!path.ys||path.park
-   const entry:Walk={path,start,end,kind:verge?'verge':'sidewalk',
+   const entry:Walk={path:path.footGates?{...path,gates:path.footGates}:path,start,end,kind:verge?'verge':'sidewalk',
     offset:verge?1.14:broad?1.04:.72,room:verge?1.62:broad?1.83:.84}
+   if(path.foot){entry.kind=path.foot;entry.room=path.room??0;entry.offset=entry.room*.5}
    if(spans===lanes){entry.kind='alley';entry.offset=.48;entry.room=.85}
    seen.set(path,entry);paths.push(entry)
   }
@@ -66,7 +113,7 @@ export function footpaths(map:WalkMap,walls:Pick<Bounds,'obstructed'>){
   // median. Skip the strip when a parallel motor lane runs on either side.
   for(let i=paths.length-1;i>=0;i--){
    const r=paths[i]
-   if(r.path.ys||r.path.park||r.kind==='alley')continue
+   if(r.path.foot||r.path.ys||r.path.park||r.kind==='alley')continue
    locate(r.path,(r.start+r.end)*.5,p)
    let left=false,right=false
    for(const s of car){
@@ -81,6 +128,7 @@ export function footpaths(map:WalkMap,walls:Pick<Bounds,'obstructed'>){
    }
    if(left&&right)paths.splice(i,1)
   }
+  if(foot.length)corners(paths,walls,map.floor)
   if((x-17)**2+(z-6.55)**2<60*60)
    paths.push({kind:'crossing',path:crossing,start:0,end:crossing.length,offset:0,room:.33})
   let stop=false
@@ -92,7 +140,7 @@ export function footpaths(map:WalkMap,walls:Pick<Bounds,'obstructed'>){
    paths.push({kind:'stop',path,start:0,end:path.length,offset:0,room:0})
    stop=true
   }
-  const place=district(x,z,map.streetAt?.(x,z,54)?.street,!!walk.length,stop)
+  const place=district(x,z,map.streetAt?.(x,z,54)?.street,!!(walk.length||foot.length),stop)
   return Object.assign(paths,{place,floor:map.floor})
  }
 }

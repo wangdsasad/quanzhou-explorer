@@ -1,0 +1,21 @@
+[
+ {"id":"zhengquanmao","name":"林记正泉茂绿豆饼","district":"鲤城区","town":"临江街道","address":"天后路2幢10号","dish":"绿豆饼","hall":"gifts","x":-197.8,"z":1958,"a":0.08,"width":5.3,"entry":-0.52,"alias":"正泉茂糕点 林记正泉茂糕点 天后宫店"},
+ {"id":"guoji","name":"郭记涂门贡糖","district":"鲤城区","town":"海滨街道","address":"百源路23号","dish":"花生贡糖","hall":"gifts","x":63,"z":825,"a":2.1573,"width":5.92,"entry":-0.48,"alias":"郭記塗門貢糖 花生卷 麦芽贡糖"},
+ {"id":"wena","name":"车桥头文阿水丸","district":"鲤城区","town":"鲤中街道","address":"打锡街9号","dish":"水丸汤","hall":"snack","x":-139.6,"z":600.4,"a":0.11,"width":6.48,"entry":-0.55,"alias":"文阿水丸 鱼丸 炸鸡卷 中山路店"},
+ {"id":"yafo","name":"亚佛润饼皮","district":"鲤城区","town":"开元街道","address":"西街165号","dish":"润饼菜","hall":"steam","x":-372.06,"z":-47.9,"a":-2.9822,"width":5.32,"entry":0.56,"alias":"亚佛春饼皮 润饼卷 薄饼"},
+ {"id":"haochengcai","name":"好成财牛排馆","district":"鲤城区","town":"鲤中街道","address":"涂门街221号","dish":"红烧牛排","hall":"braise","x":66.4,"z":1163.7,"a":-2.533,"width":7.05,"entry":0,"alias":"好成财牛肉馆 牛肉羹 涂门总店"},
+ {"id":"yuanhetang","name":"源和堂蜜饯","district":"鲤城区","town":"鲤中街道","address":"庄府巷10号","dish":"七珍梅","hall":"gifts","x":-224.52,"z":595.65,"a":0.29,"width":8.1,"entry":0.6,"alias":"源和堂 庄府巷店 咸金枣 甘草榄"},
+ {"id":"houapo","name":"侯阿婆肉粽","district":"鲤城区","town":"鲤中街道","address":"东街59号","dish":"烧肉粽","hall":"steam","x":114.52,"z":40.98,"a":-2.9307,"width":6.45,"entry":0,"alias":"侯阿婆烧肉粽 钟楼店 东街总店"},
+ {"id":"jianlaifa","name":"建来发饭店","district":"鲤城区","town":"开元街道","address":"南俊北路104–106号","dish":"盐烧鸭","hall":"banquet","x":548.04,"z":-143.15,"a":1.882,"width":10.22,"entry":-0.48,"alias":"建来发 南俊路店 椒盐老蛏"},
+ {"id":"yuelai","name":"悦来酒家","district":"鲤城区","town":"海滨街道","address":"新华南路118号","dish":"七彩汤","hall":"banquet","x":-842.52,"z":493.16,"a":1.8107,"width":16.25,"entry":0,"alias":"悦来酒家宴会厅 闽菜 炸咸蛋黄"},
+ {"id":"guozai","name":"水门国仔面线糊","district":"鲤城区","town":"海滨街道","address":"水门巷21号","dish":"面线糊","hall":"snack","x":-393.9,"z":1025.7,"a":2.786,"width":9.78,"entry":0,"alias":"水门国仔老店 猪血汤 水門巷"},
+ {"id":"yuanfang","name":"远芳小笼包","district":"鲤城区","town":"临江街道","address":"中山南路381号","dish":"小笼包","hall":"steam","x":-323.2,"z":1319.3,"a":-1.7005,"width":8.15,"entry":0.76,"alias":"远芳饭店 清汤牛肉羹 侨光"},
+ {"id":"lanshi","name":"蓝氏钟楼肉粽","district":"鲤城区","town":"鲤中街道","address":"东街19–21号","dish":"烧肉粽","hall":"steam","x":41.15,"z":26.92,"a":-2.9157,"width":8.6,"entry":0,"alias":"蓝氏钟楼肉粽总店 东街店 藍氏"},
+ {"id":"ashan","name":"张林阿山姜母鸭","district":"鲤城区","town":"开元街道","address":"新华北路65-7号","dish":"姜母鸭","hall":"braise","x":-789.7,"z":113.52,"a":-1.3505,"width":11.5,"entry":0.35,"alias":"阿山姜母鸭 糯米血糕"},
+ {"id":"jinfeng","name":"海丝金凤元宵圆","district":"鲤城区","town":"海滨街道","address":"金鱼巷5号","dish":"元宵圆","hall":"snack","x":-244.35,"z":780.74,"a":-2.5576,"width":5.94,"entry":-0.28,"alias":"海丝金凤 元宵丸 汤圆"},
+ {"id":"aqiu","name":"阿秋牛排","district":"丰泽区","town":"东湖街道","address":"湖心街500号","dish":"牛肋排","hall":"braise","x":1448.8,"z":664.08,"a":0.0853,"width":8.95,"entry":0.15,"alias":"阿秋牛排湖心街店 牛尾汤"},
+ {"id":"laoji","name":"西街老记面线糊","district":"丰泽区","town":"泉秀街道","address":"六灌路先德大厦101–102号","dish":"海鲜面线糊","hall":"snack","x":968,"z":1898,"a":-2.6198,"width":7.4,"entry":0,"alias":"曾氏老记 迎津街 六灌路分店"},
+ {"id":"xunpu","name":"新浔埔海鲜酒楼","district":"丰泽区","town":"东海街道","address":"真武庙美食城20号楼","dish":"海蛎煎","hall":"seafood","x":2987.78,"z":3556.63,"a":1.6882,"width":16.5,"entry":0,"alias":"浔埔量贩海鲜广场 蟳埔 真武庙店 泉秀路"},
+ {"id":"qingyouyu","name":"庆有余","district":"丰泽区","town":"泉秀街道","address":"淮福路535号2楼","dish":"冻花蟹","hall":"seafood","x":245.53,"z":3099.16,"a":2.5985,"width":10.7,"entry":0,"alias":"浦西央街店 血鳝 535号二楼"},
+ {"id":"pangong","name":"原泮宫卤面","district":"丰泽区","town":"丰泽街道","address":"兰台路115号","dish":"海鲜卤面","hall":"snack","x":1975.69,"z":688.51,"a":1.568,"width":6.85,"entry":0,"alias":"泮宫卤面 兰台路店"}
+]

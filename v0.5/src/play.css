@@ -1,0 +1,62 @@
+:root{
+ --sunset:linear-gradient(115deg,#ffc37d,#ff8e89 52%,#ff6eaa);
+ --night:#19152c;--display:Arial,"Microsoft YaHei UI","PingFang SC",sans-serif
+}
+#openPlay{
+ display:flex;align-items:center;gap:7px;padding:10px 14px;
+ font-size:14px;font-weight:600;color:var(--mint);white-space:nowrap
+}
+#openPlay:hover,body:has(#playMenu:popover-open) #openPlay{background:#28564c}
+#playMenu{
+ position:fixed;inset:auto var(--edge) calc(var(--bottom) + 116px) auto;
+ margin:0;width:216px;max-height:calc(100dvh - 165px);padding:10px;
+ border:1px solid #ffffff42;border-radius:16px;
+ background:#103631f5;color:var(--paper);box-shadow:0 8px 40px #06221d55
+}
+#playMenu h2{font:600 12px "Microsoft YaHei UI",sans-serif;letter-spacing:.16em;padding:6px 10px 9px;color:var(--mint)}
+#playMenu button{display:flex;width:100%;align-items:center;gap:12px;border-radius:9px;padding:11px 10px;font-size:15px;font-weight:600}
+#playMenu button:is(:hover,:focus-visible){background:#356258}
+#playMenu svg{color:var(--gold)}
+#playMenu kbd{margin-left:auto;font-size:12px;min-width:24px;color:var(--mint);text-align:center}
+#driveSites{position:absolute;right:var(--edge);top:var(--edge);background:var(--glass);color:var(--paper);border:1px solid #ffffff45;padding:12px 17px;border-radius:15px}
+#driveSites:hover{background:#28564c}
+body:has(#photo:not([hidden])) #s1-cockpit{display:none}
+#carMenu{width:min(94vw,640px);padding:clamp(14px,3vw,28px);text-align:left}
+#carMenu>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#carMenu h2{font:700 26px KaiTi,serif;letter-spacing:.06em}
+#carMenu p{margin:10px 0;font-size:13px}
+#closeTrial{font:24px Arial;width:34px;height:34px;border-radius:8px}
+#carPlaces{display:grid;gap:9px;grid-template-columns:repeat(2,minmax(0,1fr));margin:18px 0}
+#carPlaces button{display:flex;gap:10px;align-items:baseline;padding:15px 12px;color:var(--ink);text-align:left;border:1px solid #ced8ce;background:#fffdf7;border-radius:12px}
+#carPlaces b{font:700 13px Arial;color:#a74534}
+#carPlaces span{font-weight:600;line-height:1.45}
+#carPlaces small{display:block;font-size:12px;color:#556b64;font-weight:400;margin-top:6px}
+#carPlaces button:is(:hover,[aria-current=true]),#closeTrial:hover{background:#deebdf;border-color:#76a18b}
+#carPlaces button:focus-visible{outline:2px solid #276d5e}
+#resumeTrial,#returnTrial{padding:10px 15px;background:var(--ink);border-radius:9px;color:#fff;font-weight:600}
+#photo #photoPose{margin:4px 4px 10px;flex-wrap:wrap}
+#photo #photoPose button{color:var(--night);margin:0}
+#photo:has(#photoPose:not([hidden])){width:max-content;max-width:95vw;white-space:normal;max-height:90dvh;overflow:auto}
+@media(max-width:1180px){
+ #hud.cycling #tools #streetActivities{margin-bottom:86px}
+}
+@media(max-width:470px){
+ #hud.cycling #props{top:180px}
+}
+@media(max-width:600px){
+ #openPlay{padding:9px 11px}
+ #openPlay svg{display:none}
+ #carPlaces{grid-template-columns:1fr;margin:10px 0;gap:6px}
+ #carPlaces button{padding:10px}
+ #carPlaces small{margin-top:2px}
+ #playMenu{max-height:calc(100dvh - 40px);inset:auto var(--edge) max(12px,env(safe-area-inset-bottom)) auto}
+ #photo:has(#photoPose:not([hidden])){font-size:12px;padding:10px}
+ #photo:has(#photoPose:not([hidden])) button{padding:7px 9px}
+}
+
+#resumeTrial{margin-right:8px}
+#returnTrial{background:transparent;border:1px solid #a8b7ae;color:var(--ink)}
+@media(max-width:540px){
+ #hud:not(.cycling) #tools #streetActivities{max-width:calc((100vw - 146px) / .8)}
+ #hud:not(.cycling) #context{bottom:calc(var(--bottom) + 132px)}
+}

@@ -61,6 +61,7 @@ const plane=new T.PlaneGeometry()
 /** Stamp local primitives into a shared, indexed mesh per material. Local front = +Z. */
 export class Pen {
  private batches=new Map<T.Material,Batch>()
+ vertexCount(mat:T.Material=solid){return (this.batches.get(mat)?.p.length??0)/3}
  private root=new T.Matrix4()
  private world=new T.Matrix4()
  at(x=0,z=0,angle=0,h=0){

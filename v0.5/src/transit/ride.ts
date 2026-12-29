@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {releaseSceneGPU} from '../contextLoss'
 import {clamp,sin,PI} from '../geometry'
 import {cabin,doorX} from './rideCabin'
 import {streets,travel} from './rideScenery'
@@ -9,28 +10,68 @@ export type RideOptions={
  night:boolean; rain:boolean; sunset:boolean; variant:number
 }
 
-/** Own just the materials created for this shot. Geometry helpers also use the
- * main world's materials (and their atlases), which must survive a bus trip. */
+type Paint=T.MeshLambertMaterial|T.MeshBasicMaterial
+
+// Retain a bounded set of material slots for this renderer. Disposing the
+// last user of each bus program after every stop forces a new driver link on
+// the very next trip. Never retain a scene, geometry, map or station name.
+export class RideMaterials {
+ private free:Paint[]=[]
+ take(unlit:boolean){
+  const index=this.free.findIndex(m=>(m instanceof T.MeshBasicMaterial)===unlit)
+  const m=index<0?(unlit?new T.MeshBasicMaterial():new T.MeshLambertMaterial()):this.free.splice(index,1)[0]
+  m.color.setHex(0xffffff);m.fog=true;m.transparent=false;m.depthWrite=true
+  m.needsUpdate=true
+  return m
+ }
+ release(m:Paint){
+  m.map=null
+  if(this.free.length<16)this.free.push(m)
+  else m.dispose()
+ }
+ dispose(){
+  for(const m of this.free)m.dispose()
+  this.free.length=0
+ }
+}
+
+/** Geometry helpers also use the main world's materials and atlases. */
 export class RideInk {
- private own=new Set<T.Material>()
- keep<M extends T.Material>(m:M){this.own.add(m);return m}
+ private own=new Set<Paint>()
+ constructor(private materials:RideMaterials){}
+ paint(unlit:boolean){
+  const m=this.materials.take(unlit)
+  this.own.add(m)
+  return m
+ }
  art(w:number,h:number,paint:(c:CanvasRenderingContext2D)=>void,unlit=false){
   const el=document.createElement('canvas')
   el.width=w;el.height=h;paint(el.getContext('2d')!)
   const map=new T.CanvasTexture(el)
   map.colorSpace=T.SRGBColorSpace;map.anisotropy=4
-  return this.keep(unlit?new T.MeshBasicMaterial({map}):new T.MeshLambertMaterial({map}))
+  const m=this.paint(unlit)
+  m.map=map
+  return m
  }
  dispose(){
-  this.own.forEach(m=>{if('map' in m && m.map instanceof T.Texture)m.map.dispose();m.dispose()})
+  for(const m of this.own){
+   if(m.map){
+    m.map.dispose()
+    // All these canvases belong to this shot. Release their backing stores
+    // now instead of waiting for the browser to collect the old scene.
+    const canvas=m.map.image
+    if(canvas instanceof HTMLCanvasElement)canvas.width=canvas.height=0
+   }
+   this.materials.release(m)
+  }
   this.own.clear()
  }
 }
 
 const ease=(a:number,b:number,t:number)=>T.MathUtils.smootherstep(t,a,b)
 
-export function createBusRide(opt:RideOptions){
- const scene=new T.Scene(),eye=new T.PerspectiveCamera(60,1,.025,220),ink=new RideInk()
+export function createBusRide(opt:RideOptions,materials:RideMaterials){
+ const scene=new T.Scene(),eye=new T.PerspectiveCamera(60,1,.025,220),ink=new RideInk(materials)
  const {night,rain,sunset}=opt
  const haze=night?0x253650:rain?0xacbfc1:sunset?0xffcea0:0xfff5dc
  scene.background=new T.Color(haze)
@@ -78,8 +119,11 @@ export function createBusRide(opt:RideOptions){
    }
    renderer.render(scene,eye)
   },
+  releaseGPU(){releaseSceneGPU(scene)},
   dispose(){
-   scene.traverse(n=>{if(n instanceof T.Mesh)n.geometry.dispose()})
+   const geometries=new Set<T.BufferGeometry>()
+   scene.traverse(n=>{if(n instanceof T.Mesh)geometries.add(n.geometry)})
+   for(const geometry of geometries)geometry.dispose()
    scene.clear()
    ink.dispose()
   }

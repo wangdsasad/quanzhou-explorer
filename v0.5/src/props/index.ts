@@ -343,7 +343,7 @@ export function createProps(scene:T.Scene,cam:T.PerspectiveCamera,canvas:HTMLCan
   fireworks(dt)
   sparks?.flush()
  }
- return {key,release,cancel,enable,reset,pose,camera,tick,setSkin,prepareShow,get id(){return id},
+ return {key,release,cancel,enable,reset,pose,camera,tick,setSkin,prepareShow,detach:()=>{carry?.model.removeFromParent();soup?.hideSight()},get id(){return id},
   get showActive(){return !!fest.activeShow},
   menuFrame:book.frame,capture:fest.capture,interact:fest.interact,
   get state(){return {id,name:title(),skin,preparingShow:fest.preparingShow,activeShow:fest.activeShow,

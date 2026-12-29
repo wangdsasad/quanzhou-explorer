@@ -1,6 +1,18 @@
 {
   "name":"quanzhou-west-street","version":"0.1.0","private":true,"type":"module",
-  "scripts":{"dev":"vite --host 127.0.0.1","build":"tsc --noEmit && vite build && node tools/offline.mjs","preview":"vite preview --host 127.0.0.1","map":"python tools/map.py","test":"node tools/test.mjs"},
+  "scripts":{
+    "dev": "npm --prefix v0.5 run dev --",
+    "build": "npm --prefix v0.5 run build --",
+    "preview": "npm --prefix v0.5 run preview --",
+    "test": "npm --prefix v0.5 run test --",
+    "test:play": "npm --prefix v0.5 run test:play",
+    "check:release": "node tools/check-release.mjs --browser",
+    "map": "python tools/map.py",
+    "dev:legacy": "vite --host 127.0.0.1",
+    "build:legacy": "tsc --noEmit && vite build && node tools/offline.mjs",
+    "preview:legacy": "vite preview --host 127.0.0.1",
+    "test:legacy": "node tools/test.mjs"
+  },
   "dependencies":{"three":"0.180.0"},
   "devDependencies":{"typescript":"~5.9.3","@types/three":"0.180.0","vite":"^7.2.2","playwright":"^1.60.0"}
 }

@@ -57,7 +57,7 @@ export function symbol(p:POI):Icon {
   if(/医院|卫生服务/.test(subject))return 'hospital'
   if(/学校|小学|校园/.test(subject))return 'school'
   if(/车站/.test(subject))return 'train'
-  if(/商圈|市场|夜市|食宿/.test(subject))return 'shop'
+  if(/商圈|市场|夜市|食宿|美食/.test(subject))return 'shop'
   if(/钟楼/.test(subject))return 'clock'
   if(/桥|码头|港口/.test(subject))return 'bridge'
   if(/博物|展馆|纪念馆|文化馆|学校/.test(subject))return 'museum'
