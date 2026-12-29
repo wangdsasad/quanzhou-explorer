@@ -1,4 +1,4 @@
-import {playFile} from './play-files.mjs'
+import {enterGame,playFile} from './play-files.mjs'
 import assert from 'node:assert/strict'
 import {mkdir} from 'node:fs/promises'
 import {resolve} from 'node:path'
@@ -39,6 +39,7 @@ try{
   assert.ok(text.includes(name),text)
  }
  async function street(){
+  await enterGame(page)
   await page.waitForFunction(()=>window.quanzhou&&!document.getElementById('loading'),null,{polling:100,timeout:60000})
   await page.evaluate(()=>window.quanzhou.spawn(1))
   assert.equal(await step(300),'idle')
@@ -55,13 +56,13 @@ try{
  }
  await page.goto(pathToFileURL(file).href)
  await street()
- await title(live,'阿远')
+ await title(live,'泉州旅人')
  await snap('street')
  await choose('none')
  assert.equal(await page.locator('#titlePanel [data-title]').count(),2)
  assert.ok(await preview.isHidden())
  await finish(false)
- await title(live,'阿远')
+ await title(live,'泉州旅人')
  await choose('none');await finish(true)
  assert.ok(await live.isHidden())
  await page.reload();await street()
@@ -69,16 +70,16 @@ try{
  await choose('soup')
  await click('[data-view="run"]')
  await page.evaluate(()=>Promise.all(document.querySelector('#wardrobe').getAnimations({subtree:true}).map(a=>a.finished.catch(()=>{}))))
- await title(preview,'阿远')
+ await title(preview,'泉州旅人')
  await snap('wardrobe-run')
  await finish(true)
- await title(live,'阿远')
+ await title(live,'泉州旅人')
 
  // A straight, level stretch on West Street. Let FOV and follow distance
  // settle before checking for step-synchronous bob over a full running stride.
  await key.down('w')
  assert.equal(await step(950),'walk')
- await title(live,'阿远')
+ await title(live,'泉州旅人')
  await snap('walk')
  await key.down('Shift')
  assert.equal(await step(1200),'run')
@@ -97,19 +98,19 @@ try{
  await key.press('p');await step(200)
  assert.ok(await live.isHidden(),'title visible in photo mode')
  await key.press('p');await step(200)
- await title(live,'阿远')
+ await title(live,'泉州旅人')
  await key.press('1');await step(200)
  assert.ok(await live.isHidden(),'title covers the four-fruit soup sight')
  await key.press('x');await step(600)
- await title(live,'阿远')
+ await title(live,'泉州旅人')
  await key.press('u');await step(100)
  assert.ok(await live.isHidden(),'title visible with HUD hidden')
  await key.press('u');await step(100)
- await title(live,'阿远')
- await key.press('c');await key.press('Digit2');await finish(true)
- await title(live,'阿蕊')
+ await title(live,'泉州旅人')
+ await key.press('c');await page.locator('#residentName').fill('新旅人');await finish(true)
+ await title(live,'新旅人')
  await page.reload();await street()
- await title(live,'阿蕊')
+ await title(live,'新旅人')
  await snap('changed-character')
  await choose('soup')
  for(const [width,height] of [[390,844],[844,390]]){
@@ -122,5 +123,5 @@ try{
   await snap('wardrobe-'+width)
  }
  assert.deepEqual(errors,[])
- console.log('Title preview, cancel, equip, unequip, persistence, character switch, movement and photo mode OK')
+ console.log('Title preview, cancel, equip, unequip, persistence, resident rename, movement and photo mode OK')
 }finally{await browser.close()}

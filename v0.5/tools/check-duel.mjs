@@ -1,4 +1,4 @@
-import {playURL} from './play-files.mjs'
+import {playURL,enterGame} from './play-files.mjs'
 // Exercise the two shipped HTML files offline, with real rendering and input.
 import assert from 'node:assert/strict'
 import {mkdir} from 'node:fs/promises'
@@ -69,6 +69,7 @@ try{
  const ready=()=>p.waitForFunction(()=>window.quanzhou.motion.mode==='idle'&&!window.quanzhou.motion.ride)
  async function load(name){
   await p.goto(playURL(name==='西街100米样板'))
+  await enterGame(p)
   await p.waitForFunction(()=>!!window.quanzhou?.duel,null,{polling:100,timeout:50000})
   assert.equal(await p.locator('#duelHud').count(),1)
   assert.equal(await p.locator('#duelDialog,#duelCanvas').count(),0,'Remove the separate duel scene')
@@ -222,6 +223,7 @@ try{
   assert.deepEqual(again.score,result.score)
   await key('Escape');await closed()
   await p.reload()
+  await enterGame(p)
   await p.waitForFunction(()=>!!window.quanzhou?.duel,null,{polling:100,timeout:50000})
   await ready();await key('i')
   const restored=await phase('pick')

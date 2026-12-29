@@ -1,4 +1,4 @@
-import {playURL} from './play-files.mjs'
+import {playURL,enterGame} from './play-files.mjs'
 import {chromium} from 'playwright'
 import {mkdir} from 'node:fs/promises'
 import assert from 'node:assert/strict'
@@ -34,6 +34,7 @@ try{
  const select=(s,value)=>page.locator(s).selectOption(String(value))
  async function load(file){
   await page.goto(playURL(file==='西街100米样板'))
+  await enterGame(page)
   await page.waitForFunction(()=>!!window.quanzhou,null,{polling:100,timeout:50000})
   return step()
  }
@@ -53,6 +54,7 @@ try{
  }
  async function reload(){
   await page.reload()
+  await enterGame(page)
   await page.waitForFunction(()=>!!window.quanzhou,null,{polling:100,timeout:50000})
   await step()
  }
@@ -116,11 +118,10 @@ try{
  for(const [id,t] of [['wave',1.25],['clap',.24],['squat',.95],['sit',1.7],['puppet',.5],['cheer',.82]]){
   await select('#previewClip',id);await range('#previewTime',t);await snap(id)
  }
- await click('#customize')
- await select('#look-jacket',1);await select('#look-face',3);await select('#look-hat',4)
- await select('#look-trousers',2);await select('#look-gait',4)
+ await click('#look-face button:nth-child(3)')
+ await click('#lookPage4');await select('#look-gait',4)
  await range('#look-width',108);await range('#look-legs',96)
- await range('#look-shirt','#3683bc');await click('#look-glasses');await click('#look-bag')
+ await click('[data-view="action"]')
  await snap('dress')
  await click('#editClip');await click('#newClip');await range('#axes label:nth-child(2) input',.78)
  await click('#mirror');await snap('editor')
@@ -131,7 +132,7 @@ try{
  await page.waitForFunction(()=>document.querySelectorAll('#marks button').length===3)
  await click('#saveClip');await click('#applyCast');await step()
  const avatar=await page.evaluate(()=>window.quanzhou.avatar)
- assert.ok(avatar.glasses&&!avatar.bag&&avatar.width===108&&avatar.jacket===1&&avatar.shirt===0x3683bc)
+ assert.ok(avatar.resident&&!avatar.bag&&avatar.width===108&&avatar.face===2&&avatar.gait===4)
  await reload()
  assert.deepEqual(await page.evaluate(()=>window.quanzhou.avatar),avatar)
  await open();assert.deepEqual(await wheel(),personalized)

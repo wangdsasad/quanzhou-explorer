@@ -1,7 +1,6 @@
-import {displayName} from '../avatar'
 import './nearby.css'
 import * as T from 'three'
-import {cast,parseAvatar,type Avatar} from '../avatar'
+import {displayName,parseAvatar,type Avatar} from '../avatar'
 import {protagonist} from '../performer'
 import {icon} from '../actions/icons'
 import {openChannel} from './channel'

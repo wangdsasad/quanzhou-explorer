@@ -1,6 +1,5 @@
-import {displayName} from '../avatar'
 import './style.css'
-import {cast,template,isCustom,readLocal,saveLocal,type Avatar} from '../avatar'
+import {cast,template,isCustom,readLocal,saveLocal,displayName,type Avatar} from '../avatar'
 import type {LiveRound} from './nearby'
 import type {streetDuel} from './street'
 import {handDrawing} from './props'
@@ -96,7 +95,7 @@ export function createDuel(audio:AudioBus,resume:()=>void,street:ReturnType<type
    $('duelP1').textContent=(!seat?'我 · ':'')+names[0]
    $('duelP2').textContent=(seat?'我 · ':'')+names[1]
   }else{
-   $('duelP1').textContent=(pair()?'左方':'我')+' · '+(displayName(me))
+   $('duelP1').textContent=(pair()?'左方':'我')+' · '+displayName(me)
    $('duelP2').textContent=(pair()?'右方 · ':'电脑 · ')+cast[+rival.value].name
   }
   $('duelScore1').textContent=String(score[0]);$('duelScore2').textContent=String(score[1])

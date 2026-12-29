@@ -102,7 +102,10 @@ export function asResident(a:Avatar):Avatar{
  result.nickname=cleanName(a.nickname)||'泉州旅人'
  return result
 }
-export function hasResident(){
+export function hasResident(avatar:Avatar){
+ // A validated model from an older local save is already a playable character.
+ // Entering the new creation flow must never silently unload that file.
+ if(avatar.model)return true
  const stored=readLocal('avatar.v1')
  return !!stored&&typeof stored==='object'&&Reflect.get(stored,'resident')===true&&
   Reflect.get(stored,'template')===0&&!!cleanName(Reflect.get(stored,'nickname'))

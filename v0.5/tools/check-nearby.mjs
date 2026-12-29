@@ -1,4 +1,4 @@
-import {playURL} from './play-files.mjs'
+import {playURL,enterGame} from './play-files.mjs'
 // Run from v0.5. Optionally pass the full West Street page URL to test a local server.
 import assert from 'node:assert/strict'
 import {mkdir} from 'node:fs/promises'
@@ -113,6 +113,7 @@ try{
   page.on('console',m=>{if(m.type()==='error')errors.push(label+' '+m.text())})
   if(offline)page.on('request',r=>{if(/^https?:/.test(r.url()))errors.push('Network: '+r.url())})
   await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000})
+  await enterGame(page)
   await page.waitForFunction(()=>window.quanzhou?.nearby&&window.quanzhou.motion.mode==='idle',null,
    {polling:100,timeout:60000})
   await expect(page,'idle')

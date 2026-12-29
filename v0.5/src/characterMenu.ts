@@ -131,9 +131,10 @@ export function wardrobe(apply:(avatar:Avatar,title:Title)=>Promise<void>){
   $('castTitle').textContent=home?'网上泉州':creating?'创建角色':'我的角色'
   $('leaveDesign').textContent=fromHome||creating?'返回首页':'取消修改'
   $('cancelCast').setAttribute('aria-label',$('leaveDesign').textContent!)
-  $('homeCaption').textContent=hasResident()?'欢迎回来，'+displayName(original):'登录后创建你的第一位泉州旅人。'
-  $('enterWorld').querySelector('span')!.textContent=hasResident()?'继续游戏':'登录游戏'
-  $('homeEdit').hidden=!hasResident()
+  const returning=hasResident(original)
+  $('homeCaption').textContent=returning?'欢迎回来，'+displayName(original):'登录后创建你的第一位泉州旅人。'
+  $('enterWorld').querySelector('span')!.textContent=returning?'继续游戏':'登录游戏'
+  $('homeEdit').hidden=!returning
   populate(library[0]);scene!.update(draft)
   panels(mode==='model'||draft.model?'model':'dress');change('front')
   if(home){angle=-.22;render()}
@@ -146,7 +147,7 @@ export function wardrobe(apply:(avatar:Avatar,title:Title)=>Promise<void>){
   dialog.showModal();scene??=studio(canvas)
   begin(entry)
  }
- $('enterWorld').onclick=()=>{if(hasResident())dialog.close();else begin('create')}
+ $('enterWorld').onclick=()=>{if(hasResident(original))dialog.close();else begin('create')}
  $('homeEdit').onclick=()=>begin('edit')
  for(const b of views)b.onclick=()=>change(b.dataset.view as View)
  $('customize').onclick=()=>{
@@ -191,7 +192,8 @@ export function wardrobe(apply:(avatar:Avatar,title:Title)=>Promise<void>){
   models.cancel();scene?.clearModels();draft=initialAvatar();sweep()
  }
  dialog.onkeydown=e=>{
-  if(saving||e.target instanceof HTMLInputElement||e.target instanceof HTMLSelectElement)return
+  // Chromium may still target a button of the previous dialog before paint.
+  if(!dialog.open||saving||e.target instanceof HTMLInputElement||e.target instanceof HTMLSelectElement)return
   if((e.ctrlKey||e.metaKey)&&page==='dress'&&!home&&['KeyZ','KeyY'].includes(e.code)){
    e.preventDefault();(e.code==='KeyY'||e.shiftKey?redo:undo).click();return
   }

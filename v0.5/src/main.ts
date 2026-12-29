@@ -2943,7 +2943,7 @@ async function start(){
  // Normal entry uses the local title screen. Explicit activity links still
  // land on the requested activity, including offline model testing.
  const homeEntry=['','#west','#ride','#home'].includes(location.hash)&&!streetTrial&&!kaiyuanBoot&&!terrainTest
- if(previewLooks||previewCast)closet.open(avatar,equipped,previewModel?'model':hasResident()?'edit':'create')
+ if(previewLooks||previewCast)closet.open(avatar,equipped,previewModel?'model':hasResident(avatar)?'edit':'create')
  else if(homeEntry){pauseInput();closet.open(avatar,equipped,'home')}
  else if(location.hash==='#actions')actions.open()
  else if(location.hash==='#duel')openDuel()

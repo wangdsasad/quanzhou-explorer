@@ -36,6 +36,10 @@ async function run(west){
  try{
   await p.goto(playURL(west,west?'#west':''),{timeout:115000})
   await wait();await tick();await snap('home')
+  assert.equal(await el('#wardrobe .castTop').isVisible(),false)
+  await p.setViewportSize({width:390,height:844});await tick();await snap('phone-home')
+  assert.ok(await el('#enterWorld').isVisible())
+  await p.setViewportSize(viewport);await tick()
   assert.equal(await get(),null)
   assert.equal(await el('#tryPeach,#tryBird,#characters,#stepCast,#lookPresets,#look-hat,#look-jacket').count(),0)
   await click('#enterWorld');await tick()
@@ -51,8 +55,33 @@ async function run(west){
   assert.ok(difference(await canvas(),old)<.1,'undo preview')
   await click('#redoLook');await tick();assert.deepEqual(await settings(),after)
   assert.ok(difference(await canvas(),rolled)<.1,'redo preview')
+  if(west){
+   // Each portrait comes directly from a click in the running editor.
+   // Put the four WebGL captures on one proof sheet, outside the game UI.
+   const shots=[]
+   for(let i=0;i<4;i++){
+    await click('#randomLook');await tick()
+    shots.push(await el('#castCanvas').evaluate(c=>c.toDataURL()))
+   }
+   const sheet=await browser.newPage({offline:true})
+   await sheet.setViewportSize({width:1480,height:740})
+   await sheet.setContent(`<html lang="zh-CN"><style>
+    body{background:#f8f5e9;color:#194e44;margin:0;padding:0 28px;font:18px "Microsoft YaHei UI",sans-serif}
+    header{display:flex;align-items:center;padding:0 16px;height:94px;justify-content:space-between}
+    h1{letter-spacing:3px;font:700 36px KaiTi,serif}
+    main{display:flex;overflow:hidden;border-radius:12px}
+    figure{width:25%;margin:0;background:linear-gradient(#deede4,#eff1dc);overflow:hidden}
+    figure:nth-child(even){background:linear-gradient(#efe3cf,#f6eed9)}
+    img{object-fit:cover;width:100%;height:600px}
+    </style><header><h1>网上泉州 · 随机角色</h1><span>同一套母骨架　/　连续四次随机生成</span></header>
+    <main>${shots.map(src=>'<figure><img src="'+src+'"></figure>').join('')}</main></html>`)
+   await sheet.evaluate(()=>Promise.all([...document.images].map(i=>i.decode())))
+   await sheet.screenshot({path:resolve(root,'random.png')});await sheet.close()
+  }
   await click('#resetLook');await tick()
   await page(1);await snap('eyes')
+  await click('.rollSection');await tick();await click('#undoLook');await tick()
+  assert.equal(await el('#look-eyeSize').inputValue(),'128')
   await input('eyeSize',147);await input('eyeSpacing',96)
   await page(2);await snap('hair')
   await click('#look-cut button:nth-child(5)');await input('hairLength',61);await tick()
@@ -70,6 +99,9 @@ async function run(west){
   await el('#residentName').fill('  ');await click('#applyCast')
   assert.equal(await get(),null)
   await el('#residentName').fill('阿桐')
+  await p.setViewportSize({width:844,height:390});await tick();await snap('landscape')
+  const submit=await el('#applyCast').boundingBox()
+  assert.ok(submit&&submit.x+submit.width<=845&&submit.y+submit.height<=391)
   await p.setViewportSize(viewport);await click('#applyCast')
   await el('#wardrobe').waitFor({state:'hidden'})
   const saved=await get()
@@ -93,6 +125,19 @@ async function run(west){
   assert.match(await el('#modelMessage').innerText(),/已调比例/)
   await click('#removeModel');await click('#customize');await click('#manageTitles');await click('#cancelCast')
   assert.deepEqual(await get(),saved)
+  if(west){
+   const old={template:1,bag:true,hat:1,jacket:1,expression:5,eyeSize:109}
+   await p.evaluate(o=>localStorage.setItem('quanzhou.avatar.v1',JSON.stringify(o)),old)
+   await p.reload({timeout:100000});await wait();await click('#enterWorld')
+   await page(1)
+   assert.equal(await el('#look-eyeSize').inputValue(),'109')
+   await click('#cancelCast');await wait()
+   assert.deepEqual(await get(),old)
+   await click('#enterWorld');await click('#applyCast')
+   await el('#wardrobe').waitFor({state:'hidden'})
+   const updated=await get()
+   assert.ok(updated.resident&&updated.eyeSize===109&&updated.jacket===0&&updated.hat===0&&!updated.bag)
+  }
   assert.deepEqual(errors,[])
   console.log(west?'West':'Towns','login, editor, undo, mobile, save, discard, restore and GLB passed')
  }catch(e){await snap('error');throw e}

@@ -1,6 +1,5 @@
-import {displayName} from '../avatar'
 import {Vector3, type Camera} from 'three'
-import {cast,readLocal,saveLocal,type Avatar} from '../avatar'
+import {displayName,readLocal,saveLocal,type Avatar} from '../avatar'
 import {localModel} from '../models/asset'
 import type {Sample} from '../actions/motion'
 import soup from './soup.svg?inline'
