@@ -71,7 +71,14 @@ function baseCut(p:Pen,shell:Shell,a:Avatar){
   if(!a.fringe)p.ball(0,.757,.082,.095,.041,.038,hair,2)
  }else if(a.cut===2){
   // The low bob and loose locks stay clear of the open-face helmet.
-  shell([[.535,.064,.038],[.55,.122,.071],[.589,.119,.078],[.666,.109,.076],[.728,.101,.069]],hair,0,-.073)
+  if(a.resident){
+   shell([[.542,.036,.036],[.548,.075,.051],[.564,.099,.063],[.594,.113,.074],
+    [.648,.113,.079],[.711,.105,.076],[.776,.086,.056],[.805,.036,.035]],hair,0,-.066,32)
+   for(const s of [-1,1])for(let j=0;j<3;j++){
+    const x=s*(.098-j*.014)
+    p.primitive(petal,x,.633+j*.004,-.047-j*.019,.019,.092+j*.006,.043,hair,-.21,0,-s*(.05+j*.045))
+   }
+  }else shell([[.535,.064,.038],[.55,.122,.071],[.589,.119,.078],[.666,.109,.076],[.728,.101,.069]],hair,0,-.073)
   if(!a.sidelocks)for(const s of [-1,1]){
    p.primitive(petal,s*.092,.624,.001,.026,.106,.06,hair,0,0,-s*.12)
    p.primitive(petal,s*.089,.647,.042,.013,.083,.031,hair,0,0,s*.02)

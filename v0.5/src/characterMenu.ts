@@ -131,7 +131,7 @@ export function wardrobe(apply:(avatar:Avatar,title:Title)=>Promise<void>){
   $('castTitle').textContent=home?'网上泉州':creating?'创建角色':'我的角色'
   $('leaveDesign').textContent=fromHome||creating?'返回首页':'取消修改'
   $('cancelCast').setAttribute('aria-label',$('leaveDesign').textContent!)
-  $('homeCaption').textContent=hasResident()?'欢迎回来，'+displayName(original):'从西街出发，走进泉州的街巷。'
+  $('homeCaption').textContent=hasResident()?'欢迎回来，'+displayName(original):'登录后创建你的第一位泉州旅人。'
   $('enterWorld').querySelector('span')!.textContent=hasResident()?'继续游戏':'登录游戏'
   $('homeEdit').hidden=!hasResident()
   populate(library[0]);scene!.update(draft)

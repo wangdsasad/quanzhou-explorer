@@ -94,9 +94,12 @@ function wardrobeParts(outfit:number,hero:boolean,hat:number,style:number,avatar
  shell([[-.109,.025,.04],[-.062,.162,.116],[.06,.17,.107],[.12,.148,.095]],denim)
  shell([[-.01,hero?.195:.185,.13],[.031,hero?.196:.189,.129],[.06,.178,.125],[.073,.188,.122],[.126,.17,.117],[.16,.175,.119],[.207,.165,.108],[.38,.189,.13],[.455,.211,.12],[.487,.205,.104],[.53,.105,.091],[.546,.071,.07]],outfit)
  if(!hero||!customFace(avatar))p.cyl(0,.571,0,.066,.074,.153,face,14)
- p.cyl(0,.533,0,.087,.099,.028,avatar.resident?denim:hero&&!(avatar.neckwear&&customFace(avatar))?0x1e4542:outfit,18)
+ if(avatar.resident){
+  shell([[.524,.114,.097],[.535,.102,.093],[.549,.082,.079],[.549,.065,.061]],denim,0,0,36)
+ }else p.cyl(0,.533,0,.087,.099,.028,hero&&!(avatar.neckwear&&customFace(avatar))?0x1e4542:outfit,18)
  if(hero){
-  p.cyl(0,.547,0,.077,.085,.009,trim,18)
+  if(avatar.resident)shell([[.545,.09,.085],[.55,.082,.079],[.55,.059,.06]],trim,0,0,36)
+  else p.cyl(0,.547,0,.077,.085,.009,trim,18)
   if(avatar.resident){
    // A small swallowtail roof stitched onto the everyday shirt.
    for(const s of [-1,1]){
@@ -277,10 +280,17 @@ function wardrobeParts(outfit:number,hero:boolean,hat:number,style:number,avatar
   if(style)customUpper(p,avatar,style)
   else if(variant)sleeve(p,avatar,i)
   else{
-  p.ball(0,-.023,0,.078,.081,.088,outfit,2)
-  p.cyl(0,-.098,0,.077,.072,.164,outfit,14)
-  p.cyl(0,-.173,0,.073,.073,.016,outfit,14)
-  p.cyl(0,-.161,0,.074,.074,.008,hero?trim:outfit,14)
+  if(avatar.resident){
+   shell([[-.182,.054,.055],[-.181,.078,.078],[-.171,.078,.077],[-.163,.076,.076],
+    [-.088,.073,.079],[-.037,.074,.088],[-.012,.071,.084],[.009,.062,.075],
+    [.028,.046,.061],[.042,.025,.038],[.047,0,0]],outfit,0,0,26)
+   shell([[-.166,.078,.078],[-.157,.077,.077]],trim,0,0,26)
+  }else{
+   p.ball(0,-.023,0,.078,.081,.088,outfit,2)
+   p.cyl(0,-.098,0,.077,.072,.164,outfit,14)
+   p.cyl(0,-.173,0,.073,.073,.016,outfit,14)
+   p.cyl(0,-.161,0,.074,.074,.008,hero?trim:outfit,14)
+  }
   p.line([0,-.16,0],[0,-.293,0],.051,face,12,.79)
   p.ball(0,-.292,0,.043,.046,.044,face,1)
   }

@@ -24,7 +24,7 @@ export function sculpt(p:Pen,shell:Shell,a:Avatar){
  p.cyl(0,.564,0,radius,radius+.006,.126,skin,20)
  shell(rows,skin,0,0,48)
  // Deepen the crown at the temples without stretching the ears or the face.
- p.ball(0,.759,-.021,cheek+.012,.104,.112,hair,3)
+ p.ball(0,.759,-.021,cheek+.012,.104,.112,hair,a.resident?6:3)
  p.ball(0,.704,-.059,cheek+.006,.095,.077,hair,2)
  const ear=a.earrings||(face===1?3:face===3?2:1),beard=a.beard||(face===4?3:1)
  for(const s of [-1,1]){

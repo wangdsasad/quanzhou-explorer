@@ -70,7 +70,7 @@ export type Avatar=Record<typeof paletteKeys[number] | keyof typeof sizes,number
 export function template(id:number):Avatar{
  const {skin,hair,shirt,accent,denim,boot,helmet}=cast[id]
  return {template:id,face:id,cut:id===3?2:id===1?1:id===0?0:3,
-  hat:[0,1,2,3,4][id],glasses:id===2||id===4,jacket:id,trousers:id,bag:true,gait:id,
+  hat:[0,0,2,3,4][id],glasses:id===2||id===4,jacket:id,trousers:id,bag:true,gait:id,
   skin,hair,shirt,accent,denim,boot,helmet,...defaultBody,...extras,hairLength:70,skirtLength:48,
   ...portraitDefaults,...hairDefaults}
 }
