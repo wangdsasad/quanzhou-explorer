@@ -189,7 +189,6 @@ export function institution(p:Pen,walls:Bounds,l:Layer,kind:'hospital'|'school'|
    return
  }
  const wide=hospital?57:43
- const back=hospital?-23:-17
  if(l===0){
    for(const s of signs){
      const length=(wide-11)*.5
@@ -222,10 +221,16 @@ export function institution(p:Pen,walls:Bounds,l:Layer,kind:'hospital'|'school'|
    for(const s of signs)for(let i=6.47;i<wide/2;i+=.283)p.box(s*i,1.451,-.12,.046,1.214,.061,iron)
    for(const s of signs)planter(p,s*5.181,-.18,1.22)
  }
- corridor(p,walls,l,a,hospital?33.74:36.72,back,hospital?3:4,12,hospital)
- if(hospital){
-   p.at(109,-143.6,a)
-   corridor(p,walls,l,a,44,-1,7,15)
+}
+
+// Each frontage, main building and rear block retains its original ground
+// dimensions and can independently receive an architectural detail layer.
+export function institutionBody(p:Pen,walls:Bounds,l:Layer,kind:'hospital'|'school'|'ward',x:number,z:number,a:number){
+ p.at(x,z,a)
+ if(kind==='ward')corridor(p,walls,l,a,44,-1,7,15)
+ else{
+   const hospital=kind==='hospital'
+   corridor(p,walls,l,a,hospital?33.74:36.72,hospital?-23:-17,hospital?3:4,12,hospital)
  }
 }
 
@@ -255,7 +260,7 @@ export function greenEdge(p:Pen,walls:Bounds,l:Layer,x:number,z:number,a:number,
  }
 }
 
-function lion(p:Pen,walls:Bounds,x:number,z:number,s:number,l:Layer){
+export function lion(p:Pen,walls:Bounds,x:number,z:number,s:number,l:Layer){
  p.at(x,z,s*.16)
  if(l===0){
    p.box(0,.58,0,1.87,1.16,1.88,0x9f998c)
@@ -288,13 +293,13 @@ export function forecourt(p:Pen,walls:Bounds,l:Layer){
      }
    }
  }
- for(const s of signs)lion(p,walls,58.2+s*6.2,-246.3+s*1.58,s,l)
 }
 
-export function villas(p:Pen,walls:Bounds,l:Layer){
+export function villas(p:Pen,walls:Bounds,l:Layer,part:number){
  // Aiguo Road runs NW–SE with a small deflection. Three separate red-brick
  // villas face the lane. The gate writes the neighbourhood name on the wall.
- for(let j=0;j<3;j++){
+ if(part<3){
+   const j=part
    const x=62+j*17.1,z=-603.6-.64*j
    p.at(x,z,-.035)
    if(l===0){
@@ -315,6 +320,7 @@ export function villas(p:Pen,walls:Bounds,l:Layer){
      p.box(0,5.326,7.64,14.517,.148,.259,pale)
      p.box(0,8.27,7.18,15.07,.376,1.96,pale)
    }else for(const s of signs)planter(p,s*5.38,7.847,1.162)
+   return
  }
  p.at(115.7,-594.8,-.035)
  if(l===0){

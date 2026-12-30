@@ -263,7 +263,8 @@ function kiosk(p:Pen,w:number,d:number){
  p.box(0,.245,-d/2,w+.16,.489,d+.155,0x9f9c91)
  p.shade(0,-d*.5,w*1.7,d*2.2)
 }
-export function frontage(p:Pen,row:ArcadePlan,shops:Shop[],detail:number,kit?:typeof import('./west100/index')){
+export function frontage(p:Pen,row:ArcadePlan,shops:Shop[],detail:number,kit?:typeof import('./west100/index'),upper?:Pen){
+ const ground=p
  const {house,front:f,bays}=row,wall=innerWall(row)
  const [x,z,w,d,a,id]=house
  const {style,h,inset,signs}=f,n=signs.length,span=w/n,rich=detail===2,H=ceiling(f)
@@ -294,12 +295,14 @@ export function frontage(p:Pen,row:ArcadePlan,shops:Shop[],detail:number,kit?:ty
  // Small offsets prevent coplanar triangle noise where the rear masses of bevels meet.
  const top=h+(id%10)*.004
  p.box(wall.x,H/2,-(d+inset+recess)/2,wall.width,H,d-inset-recess,0x685441)
+ if(upper)p=upper.at(...pose,a)
  const sample=kit?.upperStoreys(p,row,detail,H)
  if(!sample){
   p.box(0,(top+H)/2,-d/2,w,top-H,d,color)
   p.box(0,top,-d/2,w+.045,.158,d+.085,flat?0x837a6d:0xb46145)
   if(!flat)eaves(p,w,d,h,detail)
  }
+ p=ground
  if(posts(f))columns(row,(xx,angle)=>{
   p.at(...p.point(xx,0),angle)
   const stonePier=!!sample&&f.code!=='S05'&&f.code!=='N07'
@@ -321,6 +324,7 @@ export function frontage(p:Pen,row:ArcadePlan,shops:Shop[],detail:number,kit?:ty
   p.at(...pose,a)
  })
  if(!detail)return
+ if(upper)p=upper
  if(shot){
   if((f.code==='S05'||f.code==='S06')&&!sample){
    const red=footageColor(shot,'wall',brick)
@@ -351,22 +355,24 @@ export function frontage(p:Pen,row:ArcadePlan,shops:Shop[],detail:number,kit?:ty
   record(['S05','S06','N06'].includes(f.code)?['floors','ground','wall','eave','roofType']:
    ['E01','E02','E05','E06'].includes(f.code)?['floors','windowColumns','ground','eave']:['wall','trim','panes','windowColumns','ground'])
  }
- slab(p,row,H+.03,.137,.115,large?plaster:0xb4a08d)
- slab(p,row,.073,.138,.115,0x998c7f)
- slab(p,row,.091,.116,.061,0xb5a38c)
+ slab(ground,row,H+.03,.137,.115,large?plaster:0xb4a08d)
+ slab(ground,row,.073,.138,.115,0x998c7f)
+ slab(ground,row,.091,.116,.061,0xb5a38c)
  if(near&&!sample&&!large)rearRoof(p,f.code,top,w,d,rich,kit)
  if(large)department(p,f,w,rich)
  for(let j=0;j<n;j++){
   const outer=-w/2+(j+.5)*span,{x:u,width}=bays[j]
+  if(upper)p=upper
   if(near){
    if(!large&&!sample){
     if(f.code==='S05')arcadeTop(p,f,outer,j,span,rich)
     else junctionBay(p,f,outer,j,span,rich,kit)
    }
-   shopBay(p,row,j,shops[j],H,rich,kit)
+   shopBay(ground,row,j,shops[j],H,rich,kit)
    continue
   }
   if(!large&&!sample)arcadeTop(p,f,outer,j,span,rich)
+  p=ground
   const z0=-inset
   p.box(u,1.587,z0+.025,width-.113,2.881,.091,iron)
   {
@@ -416,6 +422,7 @@ export function frontage(p:Pen,row:ArcadePlan,shops:Shop[],detail:number,kit?:ty
    if(j%2===0)p.lightPool(u,-.546,span*1.89,6.37)
   }
  }
+ if(upper)p=upper
  if(style==='tea'||style==='sugar'){
   const tea=style==='tea',width=tea?5.758:w-1.055
   p.box(0,4.33,.311,width+.146,.873,.147,tea?0x793529:0x635448)

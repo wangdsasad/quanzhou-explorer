@@ -108,6 +108,7 @@ function addLaojun(group: THREE.Group, lod: Lod) {
 }
 
 function addStation(group: THREE.Group, lod: Lod) {
+  const first = group.children.length
   box(group, 0, 12, -2, 154, 24, 34, 0xc9c8bf)
   box(group, 0, 17, 16, 126, 14, 0.5, 0x6c8387)
   box(group, 0, 25, -2, 164, 2.2, 39, 0x778189)
@@ -120,10 +121,11 @@ function addStation(group: THREE.Group, lod: Lod) {
     box(group, 0, 6.5, 15.8, 142, 1.2, 0.8, 0xd8d4c9)
     box(group, -40, 2.5, 20.5, 18, 0.35, 7, 0x807e75)
     box(group, 42, 2.5, 20.5, 18, 0.35, 7, 0x807e75)
-    for (const x of [-70, -35, 35, 70]) tree(group, x, 30, 5.8, Math.abs(x / 35))
     // Broad translucent-feeling bays and repeated roof ribs give the station a measured long-span rhythm.
     for (let x = -67; x <= 67; x += 11) box(group, x, 25.1, -2, 0.22, 1.6, 31, 0x9ca4a2)
   }
+  for (const child of group.children.slice(first)) child.userData.heritagePart = 'quanzhou-station'
+  if (lod === 0) for (const x of [-70, -35, 35, 70]) tree(group, x, 30, 5.8, Math.abs(x / 35))
 }
 
 function addPavilion(group: THREE.Group, lod: Lod) {
@@ -150,6 +152,7 @@ function addDonghu(group: THREE.Group, lod: Lod) {
   const pavilionSite = new THREE.Group()
   pavilionSite.position.set(10.5, 0, -10.1)
   group.add(pavilionSite)
+  pavilionSite.userData.heritagePart = 'donghu-pavilion'
   addPavilion(pavilionSite, lod)
   const connector = paving(group, 5.2, -5.0, 3.2, 17.0, 0xb0a891)
   connector.rotation.y = Math.PI * 0.75
@@ -418,11 +421,20 @@ function addTempleFront(group: THREE.Group, lod: Lod) {
 
 function addXunpu(group: THREE.Group, lod: Lod) {
   // The local origin is the OSM temple building. Its southern gate opens to a mapped village lane.
+  let start = group.children.length
+  function part(id:string) {
+    for (; start < group.children.length; start++) group.children[start].userData.heritagePart = id
+  }
   addShellHouse(group, -27, -16, 8.8, 8.2, 6.5, lod, 0)
+  part('xunpu-nw')
   addShellHouse(group, -27, 16, 8.6, 8.8, 7.1, lod, 1)
+  part('xunpu-sw')
   addShellHouse(group, 27, -16, 8.8, 8.2, 6.2, lod, 2)
+  part('xunpu-ne')
   addShellHouse(group, 27, 16, 8.9, 8.7, 6.8, lod, 0)
+  part('xunpu-se')
   addTempleFront(group, lod)
+  part('xunpu-shunji')
   paving(group, 0, 18, 34, 17, 0x918b7f)
   paving(group, -0.5, 29, 4.2, 24, 0x77766e)
   paving(group, 0, -17, 4.2, 15, 0x918b7f)
@@ -596,7 +608,12 @@ export function build(id: string, lod: Lod): THREE.Group {
   group.name = `fz-${id}-lod${lod}`
   switch (id) {
     case 'fz-qingyuan':
-      addLaojun(group, lod)
+      {
+        const carving = new THREE.Group()
+        carving.userData.heritagePart = 'laojun'
+        addLaojun(carving, lod)
+        group.add(carving)
+      }
       paving(group, 0, 10, 10, 26, 0x938d7e)
       for (const x of [-24, -18, 18, 24]) tree(group, x, -1 + Math.abs(x) * 0.3, 6.3 + (Math.abs(x) % 3), Math.abs(x) % 4)
       if (lod === 0) {

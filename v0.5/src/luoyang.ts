@@ -183,7 +183,7 @@ function stoneBridge(p:Pen,level:Detail){
 }
 
 /** Seven historically distinct silhouettes, from octagonal pagodas to the conical 镇风塔. */
-function pagodas(p:Pen,level:Detail){
+function pagodas(p:Pen,level:Detail,split:(id:string)=>void){
  const near=level===0,far=level===2
  const block=(y:number,w:number,h:number,color=granite)=>p.box(0,y+h/2,0,w,h,w,color)
  const ring=(y:number,t:number,b:number,h:number,n:number,c=granite)=>p.cyl(0,y+h/2,0,t,b,h,c,n,0,PI/n)
@@ -216,9 +216,11 @@ function pagodas(p:Pen,level:Detail){
  for(const side of [-1,1]){
   plinth(-353.8,side*3.39,2.65)
   rooflets(8,5,5.85)
+  split(side<0?'luoyang-nw':'luoyang-ne')
  }
  plinth(283.7,-4.38,2.8)
  rooflets(6,3,5.2)
+ split('luoyang-six')
  plinth(283.7,4.38,2.8)
  block(0,2.56,.42,darkStone)
  ring(.42,1.02,1.22,.44,8)
@@ -234,12 +236,14 @@ function pagodas(p:Pen,level:Detail){
  ring(3.43,.24,.34,1.04,8)
  for(let j=0;j<3;j++)ring(3.53+j*.293,.56-.086*j,.585-.086*j,.12,8,lightStone)
  p.ball(0,4.66,0,.29,.34,.29,granite,near?1:0)
+ split('luoyang-round')
  p.at(-9.4,194,0,H)
  block(0,2.1,.38,darkStone);ring(.38,.06,1.015,2.62,near?18:8,0xadab9f)
  if(near){
   p.box(.69,.615,-1.02,.25,1.23,.48,granite)
   inscription(p,'洛陽橋鎮風塔',.824,.652,-1.02,.226,1.053,PI/2)
  }
+ split('luoyang-wind')
  // Moonlight Bodhisattva scripture pillar on its own upstream pier extension.
  const moon=-END+(A+END)*21/40
  for(const [x,z] of [[pathX(moon)-3.32,moon],[-19.8,100.6]]){
@@ -254,6 +258,7 @@ function pagodas(p:Pen,level:Detail){
   }
   ring(2.6,.062,.425,1.04,6,darkStone)
   if(near&&z===moon)inscription(p,'己亥歲造',.648,1.64,0,.29,1.07,PI/2,'#56493a')
+  split(z===moon?'luoyang-moon':'luoyang-islet')
  }
  p.at()
 }
@@ -297,7 +302,7 @@ function pavilionRoof(p:Pen,level:Detail,eave:number,rise:number,half:number,red
  p.cyl(0,eave+rise+.13,0,.13,.35,.42,edge,8)
  p.ball(0,eave+rise+.436,0,.202,.31,.202,granite,level===0?1:0)
 }
-function pavilionsAndTablets(p:Pen,level:Detail){
+function pavilionsAndTablets(p:Pen,level:Detail,split:(id:string)=>void){
  for(const [i,[x,z]] of pavilions.entries()){
   p.at(x,z,-PI/2,H)
   if(level!==2)p.shade(0,0,7.56,7.56,.028)
@@ -331,6 +336,7 @@ function pavilionsAndTablets(p:Pen,level:Detail){
    inscription(p,i?'天下第一橋':'中亭',0,3.034,2.321,i?2.33:1.01,.448,0,'#f1e8ca')
   }
   pavilionRoof(p,level,3.43,1.794,3.235,i===0)
+  split(i?'luoyang-stele':'luoyang-ting')
  }
  if(level<2)for(const [i,[x,z]] of steles.entries()){
   p.at(x,z,-PI/2,H)
@@ -532,12 +538,20 @@ function islet(p:Pen,level:Detail){
 /** 0 = close, 1 = middle, 2 = skyline. Pen batches all masonry, roofs and foliage by material. */
 export function luoyang(level:Detail):T.Group {
  const p=new Pen()
+ const g=new T.Group()
+ function split(id:string){
+  const source=p.finish()
+  source.userData.heritagePart=id
+  g.add(source)
+ }
  stoneBridge(p,level)
+ split('luoyang-bridge')
+ pagodas(p,level,split)
+ pavilionsAndTablets(p,level,split)
  islet(p,level)
- pagodas(p,level)
- pavilionsAndTablets(p,level)
+ g.add(p.finish())
  sanctuary(p,level)
- const g=p.finish()
+ split('luoyang-zhaohui')
  g.name='洛阳桥 · 中洲 · 昭惠庙'
  return g
 }

@@ -2,7 +2,7 @@ import * as T from 'three'
 import {Pen, Bounds, PI, hypot, sin, type Region, type Pair} from './geometry.ts'
 import type {Area} from './area'
 import {zhongshan as zhong,beimen,beimenBack,entry} from './rideSurvey.ts'
-import {streetRow, trades, plaque, type Layer, type Row, heritage, institution, greenEdge, forecourt, villas,parkInterior} from './rideOldArt.ts'
+import {streetRow, trades, plaque, type Layer, type Row, heritage, institution, institutionBody, greenEdge, forecourt, lion, villas,parkInterior} from './rideOldArt.ts'
 import {ShopPicker} from './shopPlan.ts'
 
 // OpenStreetMap contributors, local snapshot data/source/quanzhou-old-town.osm.
@@ -40,7 +40,13 @@ export function rideOld(data:Region,area:Area,walls:Bounds,scene:T.Scene):(x:num
  const south=street?.p.length===zhong.length?[...street.p].sort((a,b)=>b[1]-a[1]):zhong
  const mainWidth=Math.max(street?.w??13,13)
  const cells=new Map<number,Slice>()
- function add(x:number,z:number,draw:Draw){
+ // Keep the original draw functions as fallbacks. They still register each
+ // obstruction once, even when only one landmark in a cell gets a GLB.
+ const separate:ReadonlyMap<string,string>|undefined=scene.userData.heritageStreets
+ const landmarkDraws=new Map<Draw,string>()
+ function add(x:number,z:number,draw:Draw,source?:string){
+   const slot=source&&separate?.get(source)
+   if(slot)landmarkDraws.set(draw,slot)
    const i=Math.floor(-z/62),j=Math.floor(x/80),key=i*100+j
    if(!cells.has(key))cells.set(key,{x:(j+.5)*80,z:-(i+.5)*62,forms:[]})
    cells.get(key)!.forms.push(draw)
@@ -84,7 +90,9 @@ export function rideOld(data:Region,area:Area,walls:Bounds,scene:T.Scene):(x:num
    [398,470.4,10],[483.7,527,11],[527.1,579.5,10],[596,656.5,10],[672.3,761,11],[761.4,806,10],
    [826.4,862.2,10],[878,915,9],[916,973,8.5],[990,1023.2,9]])houses(1,a,b,d)
  function place(kind:'hospital'|'school'|'annex',x:number,z:number,angle:number){
-   add(x,z,(p,l)=>institution(p,walls,l,kind,x,z,angle))
+   add(x,z,(p,l)=>institution(p,walls,l,kind,x,z,angle),'ride:'+kind)
+   if(kind!=='annex')add(x,z,(p,l)=>institutionBody(p,walls,l,kind,x,z,angle),kind==='hospital'?'ride:huishi':'ride:newschool')
+   if(kind==='hospital')add(x,z,(p,l)=>institutionBody(p,walls,l,'ward',109,-143.6,angle),'ride:ward')
  }
  const med=pose(132.3,1,5.05),school=pose(342,1,1.65)
  place('hospital',med.x,med.z,med.angle)
@@ -92,12 +100,13 @@ export function rideOld(data:Region,area:Area,walls:Bounds,scene:T.Scene):(x:num
  place('annex',185.7,-397.42,PI/2+.112)
  // Surveyed Weiyuan footprint and U-shaped Quanshan wall, respectively
  // OSM ways 1508872238 and 1108941779. Neither crosses Zhongshan North Rd.
- add(64.3,-276.06,(p,l)=>heritage(p,walls,l,true))
- add(97.3,-521.6,(p,l)=>heritage(p,walls,l,false))
+ add(64.3,-276.06,(p,l)=>heritage(p,walls,l,true),'ride:weiyuan')
+ add(97.3,-521.6,(p,l)=>heritage(p,walls,l,false),'ride:quanshan')
  add(64,-235,(p,l)=>forecourt(p,walls,l))
- add(78,-618,(p,l)=>villas(p,walls,l))
+ for(const s of [-1,1])add(64,-235,(p,l)=>lion(p,walls,58.2+s*6.2,-246.3+s*1.58,s,l),s>0?'ride:lion-east':'ride:lion-west')
+ for(let i=0;i<4;i++)add(78,-618,(p,l)=>villas(p,walls,l,i),'ride:huaqiao-'+i)
  const covered=area.parks.some(rings=>rings[0]?.some(([x,z])=>x>35&&x<123&&z<-290&&z>-471))
- for(const t of [341,453,570])add(71,-t,(p,l)=>parkInterior(p,walls,l,t,!covered))
+ for(const t of [341,453,570])add(71,-t,(p,l)=>parkInterior(p,walls,l,t,!covered),t===570?'ride:earth':undefined)
  // The old west.json omits parks. Supply only this street-facing strip,
  // leaving the park's central round path, its gate and radial walks open.
  for(const [start,end] of [[297,324],[324,353],[353,379],[405.5,428],[428,453],[453,482],[532,559]]){
@@ -122,8 +131,19 @@ export function rideOld(data:Region,area:Area,walls:Bounds,scene:T.Scene):(x:num
  // and joinery without re-creating the shell or changing any ground collision.
  function layer(c:Slice,l:Layer){
    const p=new Pen()
-   for(const draw of c.forms)draw(p,l)
+   const landmarks:T.Object3D[]=[]
+   for(const draw of c.forms){
+     const slot=landmarkDraws.get(draw)
+     if(!slot){draw(p,l);continue}
+     const part=new Pen()
+     draw(part,l)
+     for(const mesh of part.finish().children){
+       mesh.userData.heritagePart=slot
+       landmarks.push(mesh)
+     }
+   }
    const g=p.finish()
+   for(const mesh of landmarks)g.add(mesh)
    g.name='中山北路与北门街 / '+['轮廓','立面','细部'][l]
    if(l===2)g.traverse(o=>{if(o instanceof T.Mesh)o.castShadow=false})
    scene.add(g)

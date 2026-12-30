@@ -1,6 +1,6 @@
 import {entrance} from './kaiyuan'
 import * as T from 'three'
-import {Pen,Region,Bounds,random,lit,PI,cos,sin,hypot,atan2,abs} from './geometry'
+import {Pen,Region,Bounds,random,lit,soft,glow,PI,cos,sin,hypot,atan2,abs} from './geometry'
 import {tree,lantern,ridge,lamp} from './city'
 const shell=0xeeeae0,trim=0xc9c4b8,iron=0x263539,shale=0x4b5350,stone=0xb4a797,red=0xb13922,wood=0x613323,gold=0xe8b45c
 export {clockTower} from './belfry'
@@ -164,14 +164,30 @@ function censer(p:Pen,walls:Bounds,x:number,z:number){
  p.ball(0,4.24,0,.21,.26,.21,gold,1)
  walls.add(x,z,3.45,2.7,0,4.1)
 }
-export function monastery(scene:T.Scene,data:Region,bounds:Bounds){
+export function monastery(scene:T.Scene,data:Region,bounds:Bounds,slots?:Map<string,T.Mesh[]>){
  const p=new Pen(),r=random(92)
  // The streamed OSM shells are replaced even at distance. Retain silhouettes
  // when walking out of the old town, and register each collider only once.
- function buildings(pen:Pen,collisions?:Bounds){
-  for(const [x,z,t] of [[-470.925,-125.29,1],[-679.315,-157.665,0]])pagoda(pen,x,z,!!t,collisions)
-  hall(pen,-564,-207.4,43,34,10.56,33,collisions)
-  hall(pen,-564,-251.5,23.5,27,8.7,34,collisions)
+ function buildings(collisions?:Bounds){
+  const layer=new T.Group()
+  function draw(id:string,build:(pen:Pen)=>void){
+   const meshes=slots?.get(id)
+   if(!meshes){build(p);return}
+   const pen=new Pen()
+   build(pen)
+   for(const mesh of [...pen.finish().children] as T.Mesh[]){
+    // Contact shading and pools of lantern light belong to the courtyard.
+    if(mesh.material!==soft&&mesh.material!==glow)meshes.push(mesh)
+    layer.add(mesh)
+   }
+  }
+  draw('zhenguo',pen=>pagoda(pen,-470.925,-125.29,true,collisions))
+  draw('renshou',pen=>pagoda(pen,-679.315,-157.665,false,collisions))
+  draw('daxiong',pen=>hall(pen,-564,-207.4,43,34,10.56,33,collisions))
+  draw('ganlu',pen=>hall(pen,-564,-251.5,23.5,27,8.7,34,collisions))
+  draw('shanmen',pen=>entrance(pen,collisions))
+  for(const mesh of [...p.finish().children])layer.add(mesh)
+  return layer
  }
  for(let i=1;i<data.temple.length;i++){
   const [x,z]=data.temple[i-1],[u,v]=data.temple[i]
@@ -211,21 +227,28 @@ export function monastery(scene:T.Scene,data:Region,bounds:Bounds){
    }
   }
  }
+ // Keep the original grove and its random sequence outside the two
+ // museum roofs. The inner garden has its own planted courtyard.
+ const museumLots=[
+  [-481.27,-246.37,.168305301,15.16,28.08],
+  [-446.91,-249.24,.183080611,12.10,16.17]
+ ]
  for(let i=0;i<73;i++){
   const x=-662+r()*210,z=-184-r()*109
   if(abs(x+564)<32)continue
-  tree(p,x,z,1+r()*1.4,r,false)
+  const scale=1+r()*1.4
+  if(museumLots.some(([cx,cz,a,u,v])=>{
+   const dx=x-cx,dz=z-cz
+   return abs(dx*cos(a)+dz*sin(a))<u+1.7*scale&&abs(dz*cos(a)-dx*sin(a))<v+1.7*scale
+  })){r();continue}
+  tree(p,x,z,scale,r,false)
   bounds.add(x,z,.7,.7,0,5)
  }
  for(const [i,[x,z,w,d]] of [[-537,-125,15,12],[-517,-112,16,13],[-490,-102,14,13],[-459,-103,10,10],[-504,-165,18,12],[-539,-166,12,12],[-594,-125,16,11],[-619,-124,16,11],[-651,-131,15,10],[-651,-176,17,14],[-624,-169,14,16],[-600,-174,12,14],[-446,-153,11,15],[-460,-176,11,13]].entries())garden(p,bounds,x,z,w,d,155+i*38)
  censer(p,bounds,-564,-174)
  const grounds=p.finish()
- buildings(p,bounds)
- entrance(p,bounds)
- const group=p.finish()
- buildings(p)
- entrance(p)
- const distant=p.finish()
+ const group=buildings(bounds)
+ const distant=buildings()
  const lod=new T.LOD()
  lod.name='开元寺'
  lod.position.set(-558,0,-164)

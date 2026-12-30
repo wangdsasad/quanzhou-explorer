@@ -291,9 +291,14 @@ function spire(p:Pen,l:Detail){
 export function lakePavilion(level:Detail):T.Group{
  const p=new Pen()
  terrace(p,level)
+ const base=finish(p,'西湖公园 · 刺桐阁',level)
  levels.forEach((t,i)=>storey(p,level,t,i))
  spire(p,level)
- return finish(p,'西湖公园 · 刺桐阁',level)
+ const tower=finish(p,'刺桐阁阁身',level)
+ tower.userData.heritagePart='citong'
+ base.add(tower)
+ base.userData.triangles+=tower.userData.triangles
+ return base
 }
 
 export function pavilionSurface(x:number,z:number):number|null{

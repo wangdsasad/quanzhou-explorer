@@ -97,7 +97,7 @@ export function courtBlocked(x:number,z:number):boolean{
  if(Math.abs(z-temple.z)<50&&Math.abs(x-temple.x)<55){
   const a=x-temple.x,b=z-temple.z,u=a*temple.c+b*temple.s,v=b*temple.c-a*temple.s,w=Math.abs(u)
   if(w<19.15&&v>=-30.15&&v<=25.2){
-   return poolWater(u,v-5)||Math.hypot(u,v-5)<.97||
+   return poolWater(u,v-5)||Math.hypot(u,v-5)<.97||Math.hypot(u/1.06,(v+15.599)/.765)<1||
     (w>18.14||v< -29.38)||(w<12.2&&v<=-17.3&&v> -28.2)||
     (w>6.2&&v<24.3&&v>22.6)||(w>1.6&&w<2.18&&v<24.1&&v>21.5)||
     (v< -7.8&&v> -13.5&&w>6.5&&w<14)||
@@ -364,6 +364,9 @@ function pool(m:Work,e:Work){
    }
   }
  }
+}
+function imageOnBridge(m:Work,e:Work){
+ const h=court
  // White figure in the middle of the crossing, lotus base, drapery and halo.
  m.box(0,h+.16,5,1.56,.32,1.56,rock)
  m.turn(0,h+.32,5,[[0,.71],[.16,.59],[.34,.65],[.45,.5],[.62,.35],[.78,.42]],marble,12)
@@ -423,9 +426,7 @@ function chambers(m:Work,e:Work){
   for(let j=0;j<4;j++)groundCover(e,9.78*s,29.31+j*1.26,j+3*s)
   for(let i=0;i<9;i++)m.box(s*13.8,court-.22-i*.48,25.035,10.42,.075,.125,rock)
   m.box(s*13.8,court-.1,25,10.42,.205,.35,limestone)
-  m.box(s*12.62,court+1.48,23.64,11.45,2.96,.56,ochre)
-  m.box(s*12.62,court+.34,23.64,11.45,.68,.62,rock)
-  roof(m,s*12.4,court+3.04,23.58,11.7,1.98,.86,clay)
+
  }
  // Transitional split stair at the shrine, one central and two narrow side flights.
  for(const x of [-16.46,0,16.46])m.stairs(x,altar,-13.45,x===0?13.8:4.98,.32,18,(altar-court)/18)
@@ -435,20 +436,7 @@ function chambers(m:Work,e:Work){
  }
  m.box(0,altar-1.92,-21.725,37.9,3.74,16.55,rock)
  floorTiles(e,-18.95,18.95,-30,-13.45,altar)
- courtyardHall(m,e,0,-22.6,altar,30.5,17.52,6.23,grey)
- courtyardHall(m,e,0,21.72,court,15.18,9.1,4.6,grey,true)
  for(const s of [-1,1]){
-  const u=s*16.83
-  m.box(s*18.62,court+2,5.92,.41,4,34.18,ochre)
-  m.box(s*18.62,court+.49,5.52,.54,.98,35.2,rock)
-  m.box(s*15.13,court+3.19,5.5,.27,.35,34.8,wood)
-  roof(m,u,court+3.54,5.5,36.18,5.45,1.74,clay,true)
-  roof(m,u,court+3.62,21.61,6.21,6.10,2.21,clay)
-  for(let j=0;j<=8;j++){
-   const z=-7.4+3.64*j
-   post(m,s*15.13,court,z,3.6,.148)
-   if(j<8)lantern(e,s*15.13,court+2.73,z+1.82,.205)
-  }
   for(const j of [-1,1]){
    const x=s*9.75,z=5+j*8
    m.box(x,court+.21,z,3.66,.42,3.47,rock)
@@ -461,7 +449,22 @@ function chambers(m:Work,e:Work){
    }
   }
  }
- pool(m,e)
+}
+function gallery(m:Work,e:Work,s:number){
+  m.box(s*12.62,court+1.48,23.64,11.45,2.96,.56,ochre)
+  m.box(s*12.62,court+.34,23.64,11.45,.68,.62,rock)
+  roof(m,s*12.4,court+3.04,23.58,11.7,1.98,.86,clay)
+  const u=s*16.83
+  m.box(s*18.62,court+2,5.92,.41,4,34.18,ochre)
+  m.box(s*18.62,court+.49,5.52,.54,.98,35.2,rock)
+  m.box(s*15.13,court+3.19,5.5,.27,.35,34.8,wood)
+  roof(m,u,court+3.54,5.5,36.18,5.45,1.74,clay,true)
+  roof(m,u,court+3.62,21.61,6.21,6.10,2.21,clay)
+  for(let j=0;j<=8;j++){
+   const z=-7.4+3.64*j
+   post(m,s*15.13,court,z,3.6,.148)
+   if(j<8)lantern(e,s*15.13,court+2.73,z+1.82,.205)
+  }
 }
 
 function towerPavilion(m:Work,e:Work){
@@ -470,6 +473,9 @@ function towerPavilion(m:Work,e:Work){
  m.box(x,h-1.68,z+.98,14,3.28,14.2,rock)
  floorTiles(e,24,38,11,25.2,h)
  m.stairs(x,h,25.2,6,.35,9,.181)
+}
+function kuixing(m:Work,e:Work){
+ const x=31,z=17.12,h=terrace
  m.box(x,h+2.08,z,9.9,4.16,9.2,0x928d84)
  for(let i=0;i<9;i++)e.box(x,h+.12+i*.449,z,9.95,.036,9.25,0x6f6d68)
  m.box(x,h+1.17,z+4.632,1.86,2.34,.11,dark)
@@ -568,6 +574,8 @@ function overlook(m:Work,e:Work){
  }
  m.box(12,412,-6.39,7,2.82,2.82,rock)
  m.stairs(12,413.41,-4.98,5.28,.32,9,.183)
+}
+function rest(m:Work){
  for(const x of [9.66,14.34])for(const z of [-7.1,-5.27])post(m,x,413.41,z,2.55,.12,true)
  roof(m,12,415.96,-6.07,6.18,4.76,1.52,clay)
 }
@@ -575,6 +583,26 @@ function archway(m:Work,e:Work){
  const h=gate,z=-4.87
  m.box(0,h-.55,z,4.70,1.10,2.36,rock)
  m.stairs(0,h,-3.65,4.70,.3,4,.158)
+ for(const s of [-1,1]){
+  boulder(m,8.91*s,-5.28,2.23+.46*s,1.98,1.78,0x797268,s+.5)
+  boulder(m,10.56*s,-5.42,1.20-.25*s,1.31,1.69,0x786f60,2*s)
+  for(let i=0;i<5;i++){
+   const x=(3.71+i*1.51)*s
+   boulder(m,x,-3.89,.44+.37*Math.cos(i*1.33+s),.71,.58,0x827a6f,i+s)
+   groundCover(e,x,-3.59+.13*Math.sin(i*3.81+s),i*1.41+s)
+  }
+ }
+ m.stairs(0,sky-1.58,-18.2,4.7,12.2/38,38,(sky-1.58-gate)/38)
+ m.stairs(0,sky,-21.4,4.7,.32,10,.158)
+ m.box(0,sky-2.55,-26.2,16,5.1,9.60,rock)
+
+ for(let i=0;i<5;i++){
+  const s=i%2?1:-1
+  boulder(m,s*(5.78+1.3*Math.sin(i)),-7.65-i*3.34,3.44+i*.2,2.28,3.2,0x767567,i)
+ }
+}
+function skyGate(m:Work,e:Work){
+ const h=gate,z=-4.87
  // Open semicircular portal, moss darkened ashlar and voussoirs with a
  // visible inner reveal. The climbing flight is visible through the arch.
  for(const s of [-1,1]){
@@ -588,13 +616,6 @@ function archway(m:Work,e:Work){
     [0x77705e,0x746d5c,0x6d6d56,0x686956][(i+j*3)%4])
   }
   m.box(5.67*s,h-.491,z,4.98,.105,1.49,0x847e68)
-  boulder(m,8.91*s,-5.28,2.23+.46*s,1.98,1.78,0x797268,s+.5)
-  boulder(m,10.56*s,-5.42,1.20-.25*s,1.31,1.69,0x786f60,2*s)
-  for(let i=0;i<5;i++){
-   const x=(3.71+i*1.51)*s
-   boulder(m,x,-3.89,.44+.37*Math.cos(i*1.33+s),.71,.58,0x827a6f,i+s)
-   groundCover(e,x,-3.59+.13*Math.sin(i*3.81+s),i*1.41+s)
-  }
   for(let i=0;i<7;i++){
    const w=2.13+(i%2)*.07
    e.box(s*(1.15+w*.5),h-.33+i*.395,z,w,.38,1.46,i%2?0x827e68:0x888675)
@@ -611,14 +632,6 @@ function archway(m:Work,e:Work){
  m.box(0,h+4,z,6.65,1.13,1.55,0x87816a)
  m.box(0,h+4.62,z,6.98,.24,1.7,0x716f57)
  for(const s of [-1,1])m.beam([s*3,h+4.67,z+.68],[s*3.61,h+5.05,z+.68],.145,0x62634b)
- m.stairs(0,sky-1.58,-18.2,4.7,12.2/38,38,(sky-1.58-gate)/38)
- m.stairs(0,sky,-21.4,4.7,.32,10,.158)
- m.box(0,sky-2.55,-26.2,16,5.1,9.60,rock)
- courtyardHall(m,e,0,-26.5,sky,12.8,8.6,4.03,clay)
- for(let i=0;i<5;i++){
-  const s=i%2?1:-1
-  boulder(m,s*(5.78+1.3*Math.sin(i)),-7.65-i*3.34,3.44+i*.2,2.28,3.2,0x767567,i)
- }
 }
 function skyline(m:Work,e:Work){
  const top=level(crest,0,0)+.72
@@ -706,14 +719,39 @@ export function hikeCourts():T.Group{
   build(m,e)
   m.emit(root,stone,title);e.emit(root,stone,title+' · 近景',true)
  }
- pair(temple,'南台寺 · 石桥水院',chambers)
- pair(temple,'魁星阁 · 重檐石台',towerPavilion)
+ // Keep the terrain-contact parts and trees in place while each building
+ // streams on its own. Work emits world vertices, so cancel the anchor
+ // translation on the fallback group before handing it to the LOD manager.
+ function slot(s:Site,key:string,title:string,y:number,build:(m:Work,e:Work)=>void,mark?:(group:T.Group)=>void){
+  const anchor=new T.Group(),stock=new T.Group()
+  const id='nantai-'+key
+  anchor.position.y=y;stock.position.y=-y
+  anchor.name=title;stock.name=title+' · 原景'
+  anchor.userData.placeId='qingyuan:'+id;stock.userData.heritagePart=id
+  const m=new Work(s),e=new Work(s)
+  build(m,e)
+  m.emit(stock,stone,title);e.emit(stock,stone,title+' · 近景',true)
+  mark?.(stock)
+  anchor.add(stock);root.add(anchor)
+ }
+ pair(temple,'南台寺 · 院坪与山阶',chambers)
+ slot(temple,'gate','南台寺 · 山门',court,(m,e)=>courtyardHall(m,e,0,21.72,court,15.18,9.1,4.6,grey,true),
+  g=>lettering(g,temple,'巖 臺 南',0,court+3.99,24.75,3.09,.96,'#f8d589','#68431c'))
+ slot(temple,'main','南台寺 · 大雄宝殿',altar,(m,e)=>courtyardHall(m,e,0,-22.6,altar,30.5,17.52,6.23,grey))
+ slot(temple,'west','南台寺 · 西廊',court,(m,e)=>gallery(m,e,-1))
+ slot(temple,'east','南台寺 · 东廊',court,(m,e)=>gallery(m,e,1))
+ slot(temple,'pool','南台寺 · 放生池与四方桥',court,pool)
+ slot(temple,'image','南台寺 · 观音石像',court,imageOnBridge)
+ pair(temple,'魁星阁 · 台基',towerPavilion)
+ slot(temple,'kuixing','南台寺 · 魁星阁',terrace,kuixing)
  pair(cliff,'南台岩 · 崖坪',overlook)
- pair(cave,'清源洞 · 石门与祠院',archway)
+ slot(cliff,'rest','南台岩 · 石亭',413.41,rest)
+ pair(cave,'清源洞 · 山阶',archway)
+ slot(cave,'sky','清源洞 · 第一洞天',gate,skyGate,
+  g=>lettering(g,cave,'天 洞 一 第',0,gate+4,-4.076,3.32,.91,'#9b281c',''))
+ slot(cave,'immortal','清源洞 · 裴仙洞府',sky,(m,e)=>courtyardHall(m,e,0,-26.5,sky,12.8,8.6,4.03,clay),
+  g=>lettering(g,cave,'府 洞 仙 裴',0,sky+3.45,-23.64,2.44,.69,'#f4c55e','#39251b'))
  pair(crest,'清源山 · 塔群',skyline)
- lettering(root,temple,'巖 臺 南',0,court+3.99,24.75,3.09,.96,'#f8d589','#68431c')
  lettering(root,cliff,'南山有臺',0,418.58,-4.77,1.94,6.9,'#ac3c27','',true)
- lettering(root,cave,'天 洞 一',0,gate+4,-4.076,3.32,.91,'#9b281c','')
- lettering(root,cave,'府 洞 仙 裴',0,sky+3.45,-23.64,2.44,.69,'#f4c55e','#39251b')
  return root
 }

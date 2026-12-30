@@ -93,5 +93,6 @@ export function carvedStone(root:T.Object3D){
  const relief=new T.Mesh(geo,new T.MeshLambertMaterial({vertexColors:true}))
  relief.castShadow=relief.receiveShadow=true
  relief.name='老君岩 · 石雕示意'
- root.add(relief)
+ const original=root.children.find(child=>child.userData.heritagePart==='laojun')
+ ;(original??root).add(relief)
 }

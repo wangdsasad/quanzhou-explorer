@@ -382,7 +382,7 @@ function masterAndStele(b:Carver,master:boolean){
 }
 
 // Stone chamber with a true semicircular opening, recessed niche and gate.
-function chamber(b:Carver,p:Plot){
+function chamber(b:Carver,p:Plot,setting:Carver){
  const hong=p.id==='pagoda',rui=p.id==='ruixiang'
  const w=p.w-.31,d=p.d-.14,wall=hong?ivory:rui?0xb3ae9e:0xc8b79c
  const h=hong?3.31:rui?4.86:5.34
@@ -476,8 +476,8 @@ function chamber(b:Carver,p:Plot){
   // A pair of conifers frame the short stairs in F09.
   for(const k of [-1,1])for(let j=0;j<2;j++){
    const x=k*(2.76+.46*j),z=3.13+1.83*j,y=p.ground(x,z)-p.y,h=4.05+.66*j
-   b.rod([x,y-.3,z],[x,y+h,z],.135,umber,7,.039)
-   for(let l=0;l<4;l++)b.round(x+.118*sin(l*3),y+h*(.41+.16*l),z,.96-.147*l,.93,.941-.13*l,[0x314e32,0x436739,0x405b36,0x507038][l],10,.32)
+   setting.rod([x,y-.3,z],[x,y+h,z],.135,umber,7,.039)
+   for(let l=0;l<4;l++)setting.round(x+.118*sin(l*3),y+h*(.41+.16*l),z,.96-.147*l,.93,.941-.13*l,[0x314e32,0x436739,0x405b36,0x507038][l],10,.32)
   }
  }else{
   b.box(0,h+.26,d+.399,1.79,.434,.68,umber)
@@ -509,8 +509,8 @@ function chamber(b:Carver,p:Plot){
   // Uncut granite rises behind the stone room. It stays behind the gate.
   for(const side of [-1,1]){
    const x=side*(p.w*.8),z=-d-1.46
-   b.round(x,.32,z,2.367,rui?7.8:6.5,1.866,0x776f61,14,.21)
-   b.round(x*.57,2.23,z-1.412,2.904,rui?6.653:4.306,1.776,0x837b6f,12,.137)
+   setting.round(x,.32,z,2.367,rui?7.8:6.5,1.866,0x776f61,14,.21)
+   setting.round(x*.57,2.23,z-1.412,2.904,rui?6.653:4.306,1.776,0x837b6f,12,.137)
   }
  }
 }
@@ -633,6 +633,9 @@ function bixiao(b:Carver,p:Plot){
  for(const x of [left+.049,right-.074])for(const h of [.462,.817]){
   b.rod([x,y+h,turn],[x,y-n*rise+h,end],.055,stone,6)
  }
+}
+function upperCourt(b:Carver,setting:Carver){
+ const y=upper
  b.box(0,y/2,-.36,6.298,y,5.236,0x784732)
  b.box(0,1.043,2.28,1.179,2.13,.097,dark)
  b.box(0,2.431,2.265,6.39,.23,.23,grey)
@@ -656,7 +659,7 @@ function bixiao(b:Carver,p:Plot){
   }
   b.box(side*3.49,y+3.932,.25,.344,.271,4.76,wood)
   b.rod([side*3.49,y+3.059,2.131],[side*2.76,y+3.757,2.131],.085,wood)
-  b.round(side*2.5,.714,-3.98,2.32,5.57,1.591,mortar,12,.25)
+  setting.round(side*2.5,.714,-3.98,2.32,5.57,1.591,mortar,12,.25)
   b.box(side*2.648,y+1.751,-1.114,.172,3.501,.29,red)
   lantern(b,side*.927,y+3.092,-.346)
   lantern(b,side*2.654,y+3.215,2.166)
@@ -772,22 +775,25 @@ export function hikeShrines(){
  group.name='清源山 · 山腰与东线'
  const material=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide,map:stoneAtlas()})
  for(const p of getSites()){
-  const b=new Carver()
-  if(p.apron)terrace(b,p)
+  const b=new Carver(),setting=new Carver()
+  if(p.apron)terrace(setting,p)
   switch(p.id){
    case 'master':case 'first':masterAndStele(b,p.id==='master');break
    case 'zhenyi':case 'wangzhou':pavilion(b,p);break
    case 'qianshou':brickGate(b,p);break
-   case 'bixiao':bixiao(b,p);break
-   default:chamber(b,p)
+   case 'bixiao':bixiao(setting,p);upperCourt(b,setting);break
+   default:chamber(b,p,setting)
   }
-  approach(b,p)
-  for(const rock of cliffs[p.id])outcrop(b,p,rock)
+  approach(setting,p)
+  for(const rock of cliffs[p.id])outcrop(setting,p,rock)
   const node=new T.Group()
   node.name=p.name
   node.position.set(p.x,p.y,p.z);node.rotation.y=p.yaw
   const mesh=b.mesh(material);mesh.name=p.name+' · 实景参照'
-  node.add(mesh);group.add(node)
+  const ground=setting.mesh(material);ground.name=p.name+' · 崖石与踏道'
+  node.userData.placeId='qingyuan:'+p.id
+  mesh.userData.heritagePart='qingyuan-'+p.id
+  node.add(mesh,ground);group.add(node)
  }
  return group
 }

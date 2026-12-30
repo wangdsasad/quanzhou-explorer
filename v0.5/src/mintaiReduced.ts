@@ -372,7 +372,8 @@ function grounds(g:Batch,mid:boolean){
 
 export function reducedMuseum(root:T.Group,level:1|2){
   const mid=level===1
-  const g=new Batch(root,palette(),'主体及广场',false,false)
+  const materials=palette()
+  const g=new Batch(root,materials,'主体',false,false)
   core(g,mid)
   for(const k of signs){
     entrance(g,k,mid)
@@ -381,7 +382,10 @@ export function reducedMuseum(root:T.Group,level:1|2){
       corner(g,s,k,mid)
     }
   }
-  grounds(g,mid)
-  g.flush()
+  const building=g.flush()
+  building.userData.heritagePart='mintai-body'
+  const garden=new Batch(root,materials,'广场',false,false)
+  grounds(garden,mid)
+  garden.flush()
   reflectingBasin(root)
 }

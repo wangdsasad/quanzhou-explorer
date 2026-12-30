@@ -349,6 +349,10 @@ function buildYuanhe(lod: Lod) {
   const g = new THREE.Group()
   addPlane(g, 0, 0, 56, 48, 0xaaa598)
   addPlane(g, 0, 16, 48, 11, 0xc8c0b0, 0.04)
+  let built = g.children.length
+  function unit(id:string) {
+    for (;built<g.children.length;built++)g.children[built].userData.heritagePart=id
+  }
   // Former factory hall with a sawtooth clerestory rhythm.
   addBox(g, 0, 0, -5, 31, 8.2, 22, 0x918b82)
   addBox(g, 0, 0, 6.25, 30, 2.2, 0.34, C.darkBrick)
@@ -363,6 +367,7 @@ function buildYuanhe(lod: Lod) {
       addBox(g, -15.75, 4.0, z, 0.28, 7.7, 0.32, C.darkBrick)
     }
   }
+  unit('yuanhe-mill')
   // Two narrower converted workshops frame a small public yard.
   for (const side of [-1, 1]) {
     const x = side * 20
@@ -371,19 +376,29 @@ function buildYuanhe(lod: Lod) {
     if (lod < 2) {
       for (const z of [-11, -6, -1, 4]) addBox(g, x, 2.2, z, 8.0, 2.1, 0.15, C.darkGlass)
     }
+    unit(side < 0 ? 'yuanhe-west' : 'yuanhe-east')
   }
   // Brick chimney and capped remnant silo are strong vertical industrial forms.
   addBox(g, -13.4, 0, -10, 3.1, 17.0, 3.1, C.darkBrick)
   addBox(g, -13.4, 15.7, -10, 4.3, 0.85, 4.3, C.redBrick)
   if (lod === 0) {
     for (let y = 3.2; y < 15; y += 3.0) addBox(g, -13.4, y, -8.37, 3.2, 0.28, 0.2, C.paleStone)
+  }
+  unit('yuanhe-stack')
+  if (lod === 0) {
     const silo = new THREE.Mesh(new THREE.CylinderGeometry(3.0, 3.2, 9, 16), material(0xaaa59b))
     silo.position.set(13.5, 4.5, -13)
     g.add(silo)
     const cap = new THREE.Mesh(new THREE.CylinderGeometry(3.1, 3.1, 0.45, 16), material(C.roofGray))
     cap.position.set(13.5, 9.15, -13)
     g.add(cap)
+    unit('yuanhe-silo')
     addTree(g, 16, 15, 0.72, lod)
+  } else {
+    const silo = new THREE.Mesh(new THREE.CylinderGeometry(3.0, 3.2, 9, 8), material(0xaaa59b))
+    silo.position.set(13.5, 4.5, -13)
+    g.add(silo)
+    unit('yuanhe-silo')
   }
   return g
 }
@@ -490,33 +505,51 @@ function buildTianhou(lod: Lod) {
   addBox(g, 0, 0, -33, 51, 2.3, 1.0, C.paleStone)
   addBox(g, -15.5, 0, 12, 20, 2.4, 0.9, C.paleStone)
   addBox(g, 15.5, 0, 12, 20, 2.4, 0.9, C.paleStone)
+  // Keep paths, paving, landscaping and the collision survey independent.
+  // Tag the original renderables so one building can stream in at a time.
+  let start = g.children.length
+  function part(id:string) {
+    for (; start < g.children.length; start++) g.children[start].userData.heritagePart = id
+  }
   // Entrance gate, open between the two red piers.
   addBox(g, -8.2, 0, 12, 0.7, 4.6, 0.7, C.shrineRed)
   addBox(g, 8.2, 0, 12, 0.7, 4.6, 0.7, C.shrineRed)
   addBox(g, 0, 4.35, 12, 18.0, 0.7, 2.0, C.shrineRed)
   addHipRoof(g, 0, 4.9, 12, 20.5, 5.0, 2.2, C.roofTile, 0.7)
   addSign(g, '天后宫', 0, 4.9, 13.16, 6.7, 1.45)
+  part('tianhou-gate')
   addBox(g, 0, 0, 15.0, 15.5, 0.28, 4.0, C.paleStone)
   addBox(g, 0, 0.28, 13.7, 13.5, 0.24, 2.2, 0xe2d8c4)
   addStoneRail(g, -8.8, 16.9, -8.8, 12.2, 4)
   addStoneRail(g, 8.8, 16.9, 8.8, 12.2, 4)
+  start = g.children.length
   addTempleHall(g, 0, -3.8, 31, 19, 8.1, 4.7, lod, 2)
+  part('tianhou-main')
   addTempleHall(g, 0, -22.0, 27, 15, 7.2, 3.8, lod, 1)
+  part('tianhou-rear')
   if (lod < 2) {
     for (const x of [-10, 10]) addRoundLantern(g, x, 7.7, 6.45, 0.82)
+    part('tianhou-main')
     for (const side of [-1, 1]) {
+      start = g.children.length
+      const wing = side < 0 ? 'tianhou-west' : 'tianhou-east'
       addTempleHall(g, side * 18.5, -9, 10, 25, 5.5, 2.8, lod, 1)
+      part(wing)
       addBox(g, side * 12.5, 0, 17.5, 0.7, 1.0, 7.8, C.paleStone)
       addBox(g, side * 12.5, 1.0, 17.5, 0.3, 1.2, 0.32, C.shrineRed)
+      start = g.children.length
       addRoundLantern(g, side * 18.5, 5.05, 3.65, 0.65)
+      part(wing)
     }
     // A small stone incense vessel and lotus-shaped base make the court readable at walking scale.
+    start = g.children.length
     const burner = new THREE.Mesh(new THREE.CylinderGeometry(0.78, 1.0, 1.15, 10), material(0x82776a))
     burner.position.set(0, 0.62, 9.2)
     g.add(burner)
     const burnerCap = new THREE.Mesh(new THREE.CylinderGeometry(0.92, 0.72, 0.3, 10), material(C.paleStone))
     burnerCap.position.set(0, 1.35, 9.2)
     g.add(burnerCap)
+    part('tianhou-burner')
     if (lod === 0) {
       for (const x of [-21, 21]) addTree(g, x, 20, 0.78, lod)
       for (const x of [-19, 19]) {
@@ -542,6 +575,7 @@ function buildDeji(lod: Lod) {
   const g = new THREE.Group()
   addPlane(g, 0, 0, 50, 44, 0xb9b8b1)
   addStonePaving(g, 0, 17.1, 34, 8, lod, 0xb2b1aa)
+  const archaeology = g.children.length
   // Excavated enclosure traces. The passage stays clear from the south landing.
   addPlane(g, -3, -1, 30, 15, 0x9a927f, 0.055)
   addPlane(g, -3, -1, 23, 8, 0x766f63, 0.082)
@@ -567,11 +601,13 @@ function buildDeji(lod: Lod) {
       addBox(g, x, 2.8, -1.0, 0.8, 0.18, 0.8, C.stone)
     }
     addBox(g, 0, 0.65, 15.5, 9, 1.3, 0.24, 0xaaa18f)
+    for (const child of g.children.slice(archaeology)) child.userData.heritagePart = 'deji'
     if (lod === 0) {
       for (const x of [-20, 20]) addTree(g, x, 18, 0.7, lod)
       for (const x of [-4, 0, 4]) addBox(g, x, 0.2, 8.0, 0.18, 0.12, 5.3, 0xb9ae97)
+      for (const child of g.children.slice(-3)) child.userData.heritagePart = 'deji'
     }
-  }
+  } else for (const child of g.children.slice(archaeology)) child.userData.heritagePart = 'deji'
   return g
 }
 

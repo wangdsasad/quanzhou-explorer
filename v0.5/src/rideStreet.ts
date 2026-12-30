@@ -131,7 +131,7 @@ function turnLines(p:Pen){
    dash(p,trace[i-1],trace[i],0,0,.124,.061,0xd5d2c4)
  }
 }
-function roundabout(p:Pen,walls:Bounds){
+function roundabout(p:Pen,walls:Bounds,tower:Pen){
  for(let i=0;i<arms.length;i++)transport(p,arms[i],i<2?8.56:i>=6?9.64:10.25,.042+i*.0006,false)
  p.at(cx,cz)
  p.cyl(0,-.012,0,34.15,34.15,.127,asphalt,96)
@@ -173,7 +173,7 @@ function roundabout(p:Pen,walls:Bounds){
   p.ball(0,.57,0,.85,.51,1.75,[0x557a43,0x597944,0x6f8443][i%3])
   if(i%3===0)p.ball(0,.91,0,.58,.294,.83,i%2?0xcc5f62:0xd99c54)
  }
- gate(p,walls)
+ gate(tower,walls)
 }
 
 function entry(p:Pen,area:Area){
@@ -191,7 +191,7 @@ function entry(p:Pen,area:Area){
 }
 type Prop={x:number,z:number,angle:number,which:0|1,side:number,seed:number,scale:number,classic:boolean}
 type Block={x:number,z:number,items:Prop[],level:number,models:(T.Group|undefined)[]}
-function streets(p:Pen,walls:Bounds,area:Area){
+function streets(p:Pen,walls:Bounds,area:Area,tower:Pen){
  const blocks=new Map<string,Block>()
  const prng=random(720932)
  function station(s:Sample,side:number,kind:0|1,classic:boolean){
@@ -317,14 +317,23 @@ function streets(p:Pen,walls:Bounds,area:Area){
   const s=nearest(id,x,z)
   signpost(p,walls,s.x,s.z,s.a,s.half,index)
  }
- roundabout(p,walls)
+ roundabout(p,walls,tower)
  entry(p,area)
  return blocks
 }
 /** The route's pavement is continuous. Tree and lamp details stream in 150 m cells. */
 export function rideStreet(_data:Region,area:Area,walls:Bounds,scene:T.Scene):(x:number,z:number)=>void{
- const p=new Pen(),cells=streets(p,walls,area)
+ const slot=scene.userData.heritageStreets?.get('ride:chaotian')
+ const p=new Pen(),tower=slot?new Pen():p
+ const cells=streets(p,walls,area,tower)
  const base=p.finish()
+ if(slot){
+  // The island, roadway, markings and planting always stay visible.
+  for(const mesh of [...tower.finish().children]){
+   mesh.userData.heritagePart=slot
+   base.add(mesh)
+  }
+ }
  base.name='钟楼至闽台缘 · 街道与朝天门'
  scene.add(base)
  let px=Infinity,pz=Infinity

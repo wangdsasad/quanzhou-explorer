@@ -124,6 +124,8 @@ function halls(p:Pen,l:Detail){
  roof(p,l,2.05,-37.23,57.6,43.3,10.25,4.05,28.6,.55,.93,0xdc7147)
  p.box(0,.033,-6.04,65.6,.055,21.8,0xc4bca6)
 
+}
+function frontRange(p:Pen,l:Detail){
  // Front range and three diminishing red-tile crowns.
  p.box(.18,plate*.5,24.8,113.66,plate,41,ash)
  gallery(p,l,.18,22.63,112.67,36.35,plate,9.34,19)
@@ -508,14 +510,21 @@ function plaza(p:Pen,l:Detail){
   }
  }else p.ball(0,4.39,105,2.31,2.31,2.31,0x947246,1)
  frontage(p,l)
- gate(p,l)
 }
 
 export function quanzhouMuseum(level:Detail):T.Group{
  const p=new Pen()
- halls(p,level)
  plaza(p,level)
- return finish(p,'泉州博物馆',level)
+ const root=finish(p,'泉州博物馆',level)
+ for(const [id,draw] of [['qzm-main',frontRange],['qzm-rear',halls],['qzm-gate',gate]] as const){
+  const part=new Pen()
+  draw(part,level)
+  const original=finish(part,id,level)
+  original.userData.heritagePart=id
+  root.add(original)
+  root.userData.triangles+=original.userData.triangles
+ }
+ return root
 }
 
 export function quanzhouSurface(x:number,z:number):number|null{

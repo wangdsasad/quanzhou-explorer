@@ -5,7 +5,7 @@ import {hikeTrail,type MountainRoad} from './hikeTrail'
 import {hikeCourts,courtClearings,courtFloor,courtBlocked} from './hikeCourts'
 import {hikeShrines,shrineClearings,shrineFloor,shrineBlocked} from './hikeShrines'
 import {gorgeClearings,gorgeBlocked,hikeValley} from './hikeValley'
-import {lakes} from './hikeLakes'
+import {lakes,mountainLake} from './hikeLakes'
 import type {Gap,XZ} from './hikeBatch'
 
 const inMountain=(x:number,z:number)=>x>=200&&x<=2320&&z>=-5130&&z<=-2530
@@ -41,6 +41,27 @@ export function hikeQingyuan(scene:T.Scene,roads:()=>MountainRoad[],water:XZ[][]
   {x:1223,z:-3528,radius:8.4},{x:1051,z:-3765,radius:6.5}]
  const trail=hikeTrail(paths,gaps),lake=lakes(paths,water,trail.occupied)
  clearings.push(...gaps,...trail.clearings,...lake.clearings)
+ // Reuse the two original shoreline polygons. The reservoir levels are
+ // already absolute, so keep them outside the regional terrain draper.
+ const region=scene.children.find(g=>g.name==='泉州 · 百镇漫游')
+ if(region)for(const i of [22,23]){
+  const body=water[i]
+  if(!body?.[0]?.length)continue
+  const [a,b]=body[0][0]
+  const original=region.children.find(m=>{
+   if(!(m instanceof T.Mesh)||!m.userData.waterBody||!(m.geometry instanceof T.ShapeGeometry))return false
+   const shape=m.geometry.parameters.shapes
+   if(Array.isArray(shape)||!shape.curves.length)return false
+   const first=shape.curves[0].getPoint(0)
+   return first.x===a&&first.y===-b
+  })
+  if(!(original instanceof T.Mesh))continue
+  const sheet=mountainLake(body)
+  if(sheet){
+   original.removeFromParent();original.geometry.dispose()
+   sheet.userData.waterBody=true;root.add(sheet)
+  }
+ }
  root.add(trail.group);scene.add(root)
  function attach(g:T.Group,range:number){
   root.add(g);g.updateMatrixWorld(true)

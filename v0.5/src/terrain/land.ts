@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {reservoirBed} from './hikeLakes'
 import {waterY,relief,waterCell as fineCell} from './height'
 
 // One draw per kilometre, with shared boundary samples. A coarse tile fans
@@ -13,7 +14,7 @@ function tile(X:number,Z:number,near:boolean){
  for(let j=0;j<n;j++)for(let i=0;i<n;i++){
   const a=i+j*(n+1),b=a+1,c=a+n+1,d=c+1
   const x=X+i*stride,z=Z+j*stride
-  const fine=near&&fineCell(x,z)
+  const fine=near&&reservoirBed(x,z,fineCell(x,z))
   if(fine){
    let k=p.length/3
    for(let v=0;v<26;v++)for(let u=0;u<26;u++)p.push(x+u,fine[u+26*v]-.073,z+v)

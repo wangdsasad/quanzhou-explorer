@@ -232,6 +232,7 @@ function kiln(root: THREE.Group, lod: LOD): void {
   slopeGeo.setIndex([0, 1, 2, 0, 2, 3])
   slopeGeo.computeVertexNormals()
   addMesh(root, slopeGeo, mat(0x897957))
+  const kilnStart = root.children.length
   const runs = lod === 0 ? 4 : lod === 1 ? 3 : 2
   for (let r = 0; r < runs; r++) {
     const x = -22 + r * 14.5
@@ -253,6 +254,8 @@ function kiln(root: THREE.Group, lod: LOD): void {
         0.12, 0.2, 0.22, C.tile, 6, Math.PI / 2)
     }
   }
+  for (const child of root.children.slice(kilnStart)) child.userData.heritagePart = 'cizao-kilns'
+  const galleryStart = root.children.length
   const canopyCount = lod === 0 ? 9 : lod === 1 ? 5 : 3
   for (let i = 0; i < canopyCount; i++) {
     const z = 20 - i * (39 / Math.max(1, canopyCount - 1))
@@ -261,6 +264,7 @@ function kiln(root: THREE.Group, lod: LOD): void {
     box(root, -31.45, y + 1.2, z, 0.24, 2.4, 0.24, C.timber)
     box(root, -28.55, y + 1.2, z, 0.24, 2.4, 0.24, C.timber)
   }
+  for (const child of root.children.slice(galleryStart)) child.userData.heritagePart = 'cizao-gallery'
   box(root, 0, 0.22, 27, 13, 0.38, 6, C.paving)
   if (lod === 0) {
     for (const [x, z] of [[-29, -25], [-26, 17], [28, 21], [30, -14]] as Array<[number, number]>) tree(root, x, z, 0.75)
@@ -283,10 +287,13 @@ function station(root: THREE.Group, lod: LOD): void {
       0.28, 0.12, 1.0, C.roofGrey)
   }
   box(root, 0, 0.36, 7, 45, 0.72, 13, C.paving)
+  const stationStart = root.children.length
   box(root, 0, 5.4, 1, 42, 9.2, 8, C.glass)
   box(root, 0, 9.95, 1, 46, 0.75, 13, C.steel)
   box(root, 0, 10.4, 1, 48, 0.25, 14, C.white)
   for (const x of [-18, -9, 0, 9, 18]) box(root, x, 5.1, 5.25, 0.32, 8.5, 0.28, C.whiteStone)
+  for (const child of root.children.slice(stationStart)) child.userData.heritagePart = 'jinjiang-station'
+  const canopyStart = root.children.length
   const canopies = lod === 0 ? 7 : lod === 1 ? 4 : 2
   for (let i = 0; i < canopies; i++) {
     const z = -23 + i * (9 / Math.max(1, canopies - 1))
@@ -294,6 +301,7 @@ function station(root: THREE.Group, lod: LOD): void {
     for (const x of [-29, -15, 0, 15, 29]) box(root, x, 3.4, z, 0.25, 6.8, 0.25, C.whiteStone)
     if (lod === 0) box(root, 0, 7.13, z, 53, 0.12, 4.1, C.glass)
   }
+  for (const child of root.children.slice(canopyStart)) child.userData.heritagePart = 'jinjiang-platform'
   const stationForecourt = box(root, 0, 0.025, 24, 36, 0.05, 7, C.paving)
   stationForecourt.name = 'neikeng-station-door-forecourt'
   for (const x of [-25, -18, -11, 11, 18, 25]) tree(root, x, 24, 0.7)
@@ -308,6 +316,7 @@ function bridge(root: THREE.Group, lod: LOD): void {
   const bridgeWater = mat(0x687f80, 0.68)
   const bridgeDeck = mat(0xb9bab4, 0.98)
   plane(root, 0, 0, 15, 82, bridgeWater, 0)
+  const firstSlab = root.children.length
   const slabBody = box(root, 0, 1.15, 0, 6.5, 0.62, 68, C.stone)
   slabBody.name = 'bridge-slab-body'
   const slabTop = box(root, 0, 1.55, 0, 4.4, 0.14, 68, bridgeDeck)
@@ -332,6 +341,7 @@ function bridge(root: THREE.Group, lod: LOD): void {
       post.name = 'bridge-square-railing-post'
     }
   }
+  for (const child of root.children.slice(firstSlab)) child.userData.heritagePart = 'anping-east'
   // Flat 4.4 m aprons meet the narrower stone deck and both approach slopes at ground level.
   plane(root, 0, 44, 4.4, 4, C.paving, 0.012)
   plane(root, 0, -44, 4.4, 4, C.paving, 0.012)
@@ -382,10 +392,12 @@ function oldStreet(root: THREE.Group, lod: LOD): void {
   ]
   houses.forEach(([x, z, w, d, h], i) => gableHouse(root, x, z, w, d, h, h * 0.43,
     i % 2 ? C.paleWall : C.redBrick, i % 2 ? C.tile : C.oldTile, lod === 0, i % 2 ? 0.04 : -0.03))
+  const hallStart = root.children.length
   // Small ancestral hall terminates the lane with a taller roofline and paired entry wings.
   gableHouse(root, 0, -19, 16, 9, 6.3, 4.3, C.redBrick, C.oldTile, lod === 0)
   box(root, 0, 3.4, -14.2, 4.2, 5.3, 0.8, C.timber)
   box(root, 0, 6.2, -14.2, 6.4, 0.44, 1.1, C.whiteStone)
+  for (const child of root.children.slice(hallStart)) child.userData.heritagePart = 'dongshi-hall'
   const laneForecourt = box(root, 0, 0.025, 23, 13, 0.05, 7, C.stone)
   laneForecourt.name = 'dongshi-street-door-forecourt'
   if (lod === 0) {

@@ -3,6 +3,7 @@ import {terrainGate,terrainStatus} from './terrain-gate.mjs'
 import {offlineData,linkProgram} from './offline-data.mjs'
 import {offlineOutput} from '../../tools/offline-output.mjs'
 import {build} from 'vite'
+import heritage from '../src/heritage.json' with {type:'json'}
 import detailCatalog from '../src/detailCatalog.json' with {type:'json'}
 import {auditFootage,footageDigest} from './check-footage.mjs'
 import {checkTransport} from './check-transport.mjs'
@@ -39,8 +40,12 @@ if(xinhua&&(!worldReal||!previewDir||resolve(previewDir)===resolve(root,'..')))
  throw Error('Use --xinhua only with a dedicated QZ_OFFLINE_PREVIEW directory')
 const pack=process.argv.includes('--detail-pack')
 if(pack&&(!worldReal||previewDir))throw Error('Use --detail-pack by itself for the main game')
-const packDir=resolve(root,'离线分包')
-if(pack)await mkdir(resolve(packDir,'landmarks'),{recursive:true})
+const alongside=process.argv.includes('--with-detail-pack')
+if(alongside&&(!previewDir||!worldReal||pack||resolve(previewDir)===resolve(root,'..')))
+ throw Error('Use --with-detail-pack with a dedicated main game preview directory')
+const packDir=alongside?resolve(previewDir,'按需加载'):resolve(root,'离线分包')
+if(pack||alongside)await mkdir(resolve(packDir,'landmarks'),{recursive:true})
+const emitCompact=alongside?await offlineOutput(resolve(packDir,basename(target))):null
 const outputPath=pack?resolve(packDir,basename(target)):previewDir?resolve(previewDir,basename(target)):resolve(root,target)
 const emit=await offlineOutput(outputPath)
 // Both editions contain the complete transport, footage and scene datasets.
@@ -133,20 +138,36 @@ const [west,region,license,template]=await Promise.all([
 if(!css.includes('.fp-review')||!css.includes('.ex-proof'))throw Error('Missing styles for footage cards')
 if(!css.includes('#ferryConsole'))throw Error('Missing styles for offline ferry controls')
 // Keep the asset outside the main script and decode it only on approach.
-const models=[]
+const models=[],compact=[]
 const detailFiles=Object.values(detailCatalog).flatMap(entry=>Object.values(entry))
-for(const name of new Set(['belfry',...detailFiles])){
+const monuments=heritage.flatMap(({id})=>[id,id+'-mid',id+'-far'])
+for(const name of new Set(['belfry',...detailFiles,...monuments])){
  if(!/^[a-z0-9-]+$/.test(name))throw Error('Invalid landmark name '+name)
  const model=await readFile(resolve(root,'public/landmarks/'+name+'.glb'))
  if(model.toString('ascii',0,4)!=='glTF'||model.readUInt32LE(8)!==model.length)throw Error('Invalid '+name+'.glb')
  const header='<script id="qz-'+name+'" type="application/octet-stream"'
- if(pack&&name!=='belfry'){
-  const save=await offlineOutput(resolve(packDir,'landmarks',name+'.js'))
-  await save('document.currentScript.qzModel="'+model.toString('base64')+'";\n')
-  models.push(header+' data-pack></script>')
- }else models.push(header+'>'+model.toString('base64')+'</script>')
+ const base64=model.toString('base64')
+ const block=header+'>'+base64+'</script>'
+ const ref=header+' data-pack></script>'
+ if((pack||alongside)&&name!=='belfry'){
+  const path=resolve(packDir,'landmarks',name+'.js')
+  const contents='document.currentScript.qzModel="'+base64+'";\n'
+  const same=alongside&&await readFile(path,'utf8').then(data=>data===contents,error=>{
+   if(error.code==='ENOENT')return false
+   throw error
+  })
+  if(!same){
+   const save=await offlineOutput(path)
+   await save(contents)
+  }
+ }
+ if(alongside)compact.push(name==='belfry'?block:ref)
+ models.push(Buffer.from((pack&&name!=='belfry'?ref:block)+'\n','ascii'))
 }
-let html=template.replace('<script type="module"',()=>models.join('\n')+'\n<script type="module"')
+// Insert the model blocks as bytes at the very end. Keeping them out of
+// the string substitutions lets a single-file map outgrow V8's string limit.
+const landmarkMarker='<!--qz:landmark-models-->'
+let html=template.replace('<script type="module"',()=>landmarkMarker+'<script type="module"')
 if(clockPilot)html=html.replace(/<title>.*?<\/title>/,'<title>网上泉州 · 东西街 100 米光影试验</title>')
 if(useReal){
  const directory=resolve(root,'src/clockreal/art')
@@ -181,7 +202,17 @@ async function validate(){
  if(footage.fingerprint!==await footageDigest())throw Error('The footage dataset changed during packaging')
 }
 await validate()
-await emit(html,validate)
+const mark=html.indexOf(landmarkMarker)
+if(mark<0)throw Error('Missing landmark insertion point')
+const before=Buffer.from(html.slice(0,mark)),after=Buffer.from(html.slice(mark+landmarkMarker.length))
+if(emitCompact){
+ const small=Buffer.concat([before,Buffer.from(compact.join('\n')+'\n','ascii'),after])
+ await emitCompact(small,validate)
+}
+const payload=Buffer.concat([before,...models,after])
+models.length=0
+html=''
+await emit(payload,validate)
 if(pack)for(const entry of ['网上泉州·秉正堂取餐.html','网上泉州·外卖配送.html']){
  const save=await offlineOutput(resolve(packDir,entry))
  await save(await read('../'+entry))

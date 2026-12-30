@@ -314,8 +314,8 @@ function ground(data:Region,scene:T.Scene,west:Region['roads'][number]){
   mesh.receiveShadow=true;scene.add(mesh)
  })
 }
-type Cell={x:number,z:number, ids:number[],trees:Pair[],lod:number,group?:T.Group,plantings?:Tree[]}
-export function city(scene:T.Scene,data:Region,walls:Bounds,kit?:typeof import('./west100/index')){
+type Cell={x:number,z:number, ids:number[],trees:Pair[],lod:number,group?:T.Group,plantings?:Tree[],storeys?:T.Mesh[][]}
+export function city(scene:T.Scene,data:Region,walls:Bounds,kit?:typeof import('./west100/index'),slots?:Map<string,T.Mesh[]>){
  const survey=data as Survey
  const fit=fitOldCity(survey)
  reserveOldShops(survey)
@@ -325,6 +325,7 @@ export function city(scene:T.Scene,data:Region,walls:Bounds,kit?:typeof import('
  ground(data,scene,westRoad)
  const addStreet=streetBounds(walls,kit)
  const oldID=(i:number)=>survey.seedIds?.[i]??i
+ const distinct:ReadonlyMap<string,string>|undefined=scene.parent?.userData.heritageStreets
  const cells=new Map<number,Cell>()
  function cell(x:number,z:number){
   const i=Math.floor(x/46),j=Math.floor(z/46),key=i*10000+j
@@ -554,6 +555,8 @@ export function city(scene:T.Scene,data:Region,walls:Bounds,kit?:typeof import('
    prev=next
   }
  }
+ const wallSlot=slots?.get('xiaoxicheng')
+ if(wallSlot)scene.add(p.finish())
  p.at(-229,-99.35,.21);p.box(0,1.96,0,9,4,.4,0xa94431);p.sign(0,2.07,-.22,6.2,3.14,85,PI);p.box(0,4.13,0,9.4,.28,.87,iron)
  walls.add(-229,-99.35,9,.4,.21,4.3)
  for(const s of [-1,1]){
@@ -563,6 +566,11 @@ export function city(scene:T.Scene,data:Region,walls:Bounds,kit?:typeof import('
   for(let j=0;j<4;j++)pot(p,s*(2.05+j*.45),-.92,.72+.23*j,r)
  }
  for(let k=0;k<25;k++)p.line([k*.38-4.55,4.28,-.56],[k*.38-4.55,4.38,.46],.083,0x536360)
+ if(wallSlot){
+  const wall=p.finish()
+  wallSlot.push(...wall.children as T.Mesh[])
+  scene.add(wall)
+ }
  p.at(-235,-102);tree(p,0,0,.96,r);walls.add(-235,-102,.51,.51,0,5.7)
  scene.add(p.finish())
  let lastX=Infinity,lastZ=Infinity,wasAerial=false
@@ -575,16 +583,38 @@ export function city(scene:T.Scene,data:Region,walls:Bounds,kit?:typeof import('
    if(lod===c.lod)continue
    if(c.group){
     scene.remove(c.group)
+    for(const slot of c.storeys??[])slot.length=0
+    c.storeys=undefined
     for(const mesh of c.group.children)(mesh as T.Mesh).geometry.dispose()
     c.group=undefined
    }
    c.lod=lod
    if(lod<0)continue
-   const pen=new Pen()
+   const pen=new Pen(),storeys:T.Mesh[][]=[],landmarkHouses:T.Mesh[]=[]
    for(const i of c.ids){
     const h=data.houses[i],row=rows.get(h),bays=shops.get(h)!
-    if(row)frontage(pen,row,bays,lod,kit)
-    else house(pen,h,oldID(i),lod,bays)
+    if(row){
+     const slot=!kit&&slots?.get('front-'+row.front.code.toLowerCase())
+     const upper=slot?new Pen():undefined
+     frontage(pen,row,bays,lod,kit,upper)
+     if(slot&&upper){
+      slot.push(...upper.finish().children as T.Mesh[])
+      storeys.push(slot)
+     }
+    }
+    else {
+     // Keep the original facade in its streaming cell until the replacement loads.
+     const seed=oldID(i),slot=distinct?.get('west-house:'+seed)
+     if(!slot)house(pen,h,seed,lod,bays)
+     else{
+      const separate=new Pen()
+      house(separate,h,seed,lod,bays)
+      for(const mesh of separate.finish().children as T.Mesh[]){
+       mesh.userData.heritagePart=slot
+       landmarkHouses.push(mesh)
+      }
+     }
+    }
    }
    const rng=random(56)
    pen.at()
@@ -600,6 +630,9 @@ export function city(scene:T.Scene,data:Region,walls:Bounds,kit?:typeof import('
    }
    if(c.plantings)for(const t of c.plantings)avenue(pen,t,lod)
    c.group=pen.finish()
+   for(const mesh of landmarkHouses)c.group.add(mesh)
+   c.storeys=storeys
+   for(const meshes of storeys)for(const mesh of meshes)c.group.add(mesh)
    if(sites.length)nursery?.(c.group,sites)
    scene.add(c.group)
   }

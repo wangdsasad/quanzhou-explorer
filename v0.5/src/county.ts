@@ -502,6 +502,9 @@ export function county(scene:T.Scene,walls:Bounds,data:Area,options:CountyOption
  markInit('surfaceAndWaterIndex')
 
  const cells=new Map<CellKey,Cell>()
+ // Split only surveyed addresses with a published replacement from the
+ // batched street. Geometry, floor masks and footage remain as the fallback.
+ const separate:ReadonlyMap<string,string>=scene.userData.heritageStreets??new Map<string,string>()
  const surveys=new Map<string,SurveyFacade>()
  function cell(x:number,z:number){
   const i=Math.floor(x/CELL),j=Math.floor(z/CELL),key=keyOf(i,j)
@@ -586,6 +589,16 @@ export function county(scene:T.Scene,walls:Bounds,data:Area,options:CountyOption
   return false
  }
  const filmedLots=new Map<House,string>()
+ // Model replacements may also refer to parcels that have no street footage.
+ // Keep these separate from the survey index so the original collision rings
+ // and camera measurements stay independent of the loaded landmark.
+ const landmarkLots=new Map<House,string>()
+ for(const [id,slot] of separate){
+  const match=/^(region|base)-lot:(\d+)$/.exec(id)
+  if(!match||match[1]==='base'&&options.baseLotOffset===undefined)continue
+  const lot=data.lots[Number(match[2])+(match[1]==='base'?options.baseLotOffset!:0)]
+  if(lot)landmarkLots.set(lot,slot)
+ }
  type Correction={id:string,parts:Pair[][],fronts:{part:number,edge:number}[]}
  const actualLots=new Map<House,Correction>(),additionalFronts=new Map<string,SurveyFacade[]>()
  if(options.baseLotOffset!==undefined)for(const correction of retainedLots as unknown as Correction[]){
@@ -1370,11 +1383,19 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
    }
   }
   const details:T.Group[]=[]
+  const lotBatch=p
+  function addOriginal(pen:Pen,slot:string){
+   const original=pen.finish()
+   original.userData.heritagePart=slot
+   details.push(original)
+  }
   for(const lot of c.lots){
+   const id=filmedLots.get(lot),survey=id?surveys.get(id):undefined
+   const slot=landmarkLots.get(lot)
+   const p=slot?new Pen():lotBatch
    const [x,z,w,d,a,h]=lot
    p.at(x,z,a)
    const inferred=palette[Math.floor(r()*palette.length)],baseRoof=roofs[Math.floor(r()*roofs.length)]
-   const id=filmedLots.get(lot),survey=id?surveys.get(id):undefined
    const col=survey?.profile.startsWith('hall')?survey.color('wall',inferred):inferred
    const roof=survey&&!survey.row.span?survey.color('roof',baseRoof):baseRoof
    if(survey){
@@ -1411,6 +1432,7 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
      }
      if(lot!==passageLot)extrudedFootprint(p,part,.22,survey?.profile.startsWith('hall')?0xb8b5b1:roof,crown)
     }
+    if(slot)addOriginal(p,slot)
     continue
    }
    p.box(0,h*.5-.06,0,w,h+.13,d,col,0,0,0,facade)
@@ -1428,6 +1450,7 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
      for(let i=4.2;i<h;i+=3.2)p.box(0,i,0,w+.32,.14,d+.32,col)
     }
    }
+   if(slot)addOriginal(p,slot)
   }
   const continuous=p
   const nursery:TreeBatch|undefined=lod===0?scene.userData.treeBatch:undefined
@@ -1481,6 +1504,7 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
    if(!model.children.length)return
    model.name='实拍立面 · '+id
    model.userData.footageId=id
+   if(separate.has(id))model.userData.heritagePart=separate.get(id)
    details.push(model)
   }
   if(c.pendingFronts){
@@ -1489,7 +1513,14 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
   }
   for(const building of c.streetBuildings){
    const exact=building.footprintId?footprintById.get(building.footprintId):undefined
-   detailedStreetBuilding(p,building,lod,exact,geoRoadById)
+   const slot=separate.get(building.id)
+   const batch=slot?new Pen():p
+   detailedStreetBuilding(batch,building,lod,exact,geoRoadById)
+   if(slot){
+    const original=batch.finish()
+    original.userData.heritagePart=slot
+    details.push(original)
+   }
    const survey=surveys.get(building.id)
    if(!survey||building.observedFacade)continue
    const f=building.id.startsWith('q5-')&&Array.isArray(building.door)?districtFrontage(building,exact).main:undefined
@@ -1500,9 +1531,16 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
   for(const footprint of c.footprintBuildings){
    const survey=surveys.get(footprint.buildingId),body=survey&&!survey.row.span?survey:undefined
    const h=Math.max(2,Math.min(500,footprint.h)),wall=body?.color('wall',0xcac5bc)??0xcac5bc,roof=body?.color('roof',0x837b71)??0x837b71
-   p.at(footprint.x,footprint.z,-footprint.yaw)
-   extrudedFootprint(p,footprint,h,wall)
-   footprintRoof(p,footprint,h,roof)
+   const slot=separate.get(footprint.buildingId)
+   const batch=slot?new Pen():p
+   batch.at(footprint.x,footprint.z,-footprint.yaw)
+   extrudedFootprint(batch,footprint,h,wall)
+   footprintRoof(batch,footprint,h,roof)
+   if(slot){
+    const original=batch.finish()
+    original.userData.heritagePart=slot
+    details.push(original)
+   }
    if(survey)addSurvey(footprint.buildingId,wall,{upper:true,ground:true,roof:true})
   }
   const result=p.finish()
@@ -1532,6 +1570,8 @@ function extrudedFootprint(p:Pen,footprint:Pick<GeoFootprint,'x'|'z'|'yaw'|'ring
     const detail=q.finish()
     detail.position.y=model.position.y
     detail.userData.footageId=place.id
+    const slot=separate.get(place.id)
+    if(slot)detail.userData.heritagePart=slot
     result.add(detail)
    }
    model.name=`${place.name} · ${['近','中','远'][lod]}`

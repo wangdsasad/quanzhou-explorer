@@ -206,7 +206,15 @@ export function lakes(roads:MountainRoad[],bodies:XZ[][][],protectedRoad:(x:numb
    if(!ring?.length||i===1&&Math.abs(ring[0][0]-1542.1)>.2)continue
    const b=new HikeBatch(),green=i===1
    if(!green){
-    parapet(b,dam,9,20,true);parapet(b,dam,0,8,false);lodge(b)
+    parapet(b,dam,9,20,true);parapet(b,dam,0,8,false)
+    const stock=new HikeBatch(),base=new T.Group()
+    lodge(stock)
+    base.name='清源天湖 · 水榭';base.position.y=372.7
+    base.userData.placeId='qingyuan:nantai-lodge'
+    const timber=stock.mesh('水榭 · 原景')
+    timber.position.y=-372.7
+    timber.userData.heritagePart='nantai-lodge'
+    base.add(timber);g.add(base)
    }else if(shoal.length>=6)parapet(b,shoal,2,5,false)
    // Retain the existing shore polygon, with scree and humid vegetation
    // hugging the irregular edge away from engineered parts of the shore.
@@ -221,7 +229,7 @@ export function lakes(roads:MountainRoad[],bodies:XZ[][][],protectedRoad:(x:numb
      if(rnd()<.45)b.rock(X,h+.24,Z,r*.86,r*.56,r,green?0x537039:0x606d42,0,0,true)
     }
    }
-   const mesh=b.mesh(green?'紫翠湖 · 石岸与木栏':'清源天湖 · 弧坝与水榭')
+   const mesh=b.mesh(green?'紫翠湖 · 石岸与木栏':'清源天湖 · 弧坝')
    g.add(mesh)
   }
   return g

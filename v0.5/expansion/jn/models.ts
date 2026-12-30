@@ -212,11 +212,19 @@ function walkway(group: THREE.Group, x: number, z: number, w: number, d: number,
 function addWudian(group: THREE.Group, lod: Lod) {
   walkway(group, 0, 3.8, 40, 3.6, 0xaaa492)
   walkway(group, 0, -16.5, 42, 2.8, 0x8e887c)
+  let start = group.children.length
+  function part(id:string) {
+    for (; start < group.children.length; start++) group.children[start].userData.heritagePart = id
+  }
   oldHouse(group, lod, 0, -8, 18, 11, 5.8, 0x9f493b, 2.6, 0x704036)
+  part('wudian-main')
   oldHouse(group, lod, -14, -8, 9.5, 10, 5.2, 0x954438, 2.1, 0x704036)
+  part('wudian-west')
   oldHouse(group, lod, 14, -8, 9, 11, 5.4, 0xa24c3e, 2.3, 0x704036)
+  part('wudian-east')
   modernBlock(group, lod, 0, -28, 25, 13, 24, 0xd3d1c8)
   modernBlock(group, lod, 18, -26, 13, 12, 29, 0xc9c8c1)
+  start = group.children.length
   if (lod < 2) {
     box(group, 0, 0.12, -0.05, 16.8, 0.2, 5.0, 0xa99e8b)
     box(group, 0, 5.18, -0.15, 16.9, 0.34, 5.1, 0x79483b)
@@ -243,7 +251,9 @@ function addWudian(group: THREE.Group, lod: Lod) {
       for (const sx of [-0.74, 0.74]) box(group, x + sx, windowY, front + 0.25, 0.14, 1.96, 0.16, 0x77766f)
       for (const sx of [-0.42, 0, 0.42]) box(group, x + sx, windowY, front + 0.36, 0.065, 1.55, 0.12, 0x595a56)
     }
+    part('wudian-main')
     box(group, -14, 4.22, front - 0.06, 5.55, 0.7, 0.16, 0x625747)
+    part('wudian-west')
     for (const x of [-4.4, 4.4]) box(group, x, 2.35, front + 0.2, 0.82, 2.9, 0.16, 0x8f302c)
     for (const x of [-1.92, 1.92]) box(group, x, 2.43, front + 0.46, 0.24, 3.7, 0.2, 0x77766f)
     box(group, 0, 4.2, front + 0.46, 4.08, 0.24, 0.2, 0x77766f)
@@ -263,6 +273,7 @@ function addWudian(group: THREE.Group, lod: Lod) {
     }
     sphere(group, 0, 5.38, front + 0.32, 0.42, 0.42, 0.12, 0x9c805d, 0)
     sphere(group, 0, 5.38, front + 0.4, 0.16, 0.16, 0.08, 0x5c4938, 0)
+    part('wudian-main')
     for (const x of [-13, -6, 6, 13]) {
       box(group, x, 0.34, 3.45, 1.35, 0.62, 0.88, 0x8c8375)
       box(group, x, 0.7, 3.45, 1.1, 0.16, 0.64, 0x514b3e)
@@ -271,6 +282,7 @@ function addWudian(group: THREE.Group, lod: Lod) {
     tree(group, -23, 6.5, 8, 1)
     tree(group, 22, 6.5, 7, 2)
   } else {
+    part('wudian-main')
     tree(group, -22, 6.5, 7, 1)
     tree(group, 22, 6.5, 7, 2)
   }

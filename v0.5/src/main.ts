@@ -1,3 +1,5 @@
+import {eastStationFoundation} from './terrain/stationCut'
+import {hikeQingyuan} from './terrain/hikeQingyuan'
 import {mountainRoute} from './terrain/route'
 import {inXinhua,xinhuaPoint} from './infillRoads'
 import {densityNav} from './densityNav'
@@ -48,6 +50,7 @@ import {city} from './city'
 import {createCrowd} from './crowd'
 import {arcadeLots} from './arcadePlan'
 import {monastery} from './landmarks'
+import {heritage,heritageSlots,reserveMonuments,withMonumentFloors,eastStationSite} from './heritage'
 import {belfryLOD} from './belfryLOD'
 import {bingzhengPoint,bingzhengStart,bingzhengCounter,shopVisual} from './bingzhengtang'
 import {createDelivery} from './delivery'
@@ -85,7 +88,8 @@ import {icon} from './explorerIcons'
 import {createStations} from './transit/stations'
 import {villageStops} from './transit/villageStops'
 import {createTransit} from './transit'
-import {expansionPlaces,landingFor,mergeExpansionBase,expansionBase,placeSurface,legacySources,type ExpansionPlace,type Evidence,type LegacySourceRecord} from './expansion'
+import {heritagePlaces,heritageLanding} from './heritageStops'
+import {expansionPlaces as originalPlaces,landingFor,mergeExpansionBase,expansionBase,placeSurface,legacySources,type ExpansionPlace,type Evidence,type LegacySourceRecord} from './expansion'
 import {installSceneLinks} from './sceneLinks'
 import {inferredCrossings,roadSlices} from '../expansion/world/crossings'
 const $=<A extends HTMLElement=HTMLElement>(id:string)=>document.getElementById(id) as A
@@ -117,6 +121,7 @@ async function start(){
  const artwork=prepareArt()
  // The standalone sample already knows the first view. Decode the embedded
  // JPEG/GLB resources in parallel with the street atlas and city indexing.
+ const expansionPlaces=[...originalPlaces,...heritagePlaces]
  const kaiyuanBoot=import.meta.env.VITE_KAIYUAN100==='on'&&!location.hash&&!new URLSearchParams(location.search).has('terrainTest')
  const earlyArt=import.meta.env.VITE_KAIYUAN100==='on'?import('./clockreal/assets').then(a=>a.loadArt()):undefined
  if(earlyArt)earlyArt.catch(()=>{}) // install() awaits the same promise and reports errors.
@@ -186,8 +191,10 @@ async function start(){
  const quarter=new T.Scene()
  scene.add(quarter)
  let wasAir=false
- const walls=new Bounds(),stream=city(quarter,data,walls,west100)
- const clock=belfryLOD(quarter,walls,()=>{wasAir=false}),temple=monastery(quarter,data,walls)
+ const stationGround=eastStationFoundation(eastStationSite)
+ const heritageParts=heritageSlots(scene)
+ const walls=new Bounds(),stream=city(quarter,data,walls,west100,heritageParts)
+ const clock=belfryLOD(quarter,walls,()=>{wasAir=false}),temple=monastery(quarter,data,walls,heritageParts)
  const daylight=sky(scene,cam,west100?.sunPatch)
  const streetTrial=import.meta.env.VITE_CLOCK100==='on'
   ?(await import('./clock100/index')).install(scene,quarter,cam,data,renderer):undefined
@@ -207,7 +214,11 @@ async function start(){
  renderer.getContext().flush()
  markBoot('city')
  let townMap:ReturnType<typeof drawMaps>|undefined
- const region=regionWorld(scene,walls,{...baseArea,terrainEnabled:!!relief,terrainCampus:relief?.campus},arcadeLots(data)),air=views(cam,world,baseArea)
+ const reserved=reserveMonuments(scene,heritageParts,walls)
+ const region=regionWorld(scene,walls,{...baseArea,terrainEnabled:!!relief,terrainCampus:relief?.campus},[...arcadeLots(data),...reserved]),air=views(cam,world,baseArea)
+ region.floor=withMonumentFloors(region.floor)
+ const mountain=hikeQingyuan(scene,()=>sceneGeometry().roads,baseArea.water)
+ const monuments=heritage(scene,quarter,heritageParts,()=>{wasAir=false})
  draw.finishPrograms()
  markBoot('county')
  const god=createGodFlight(cam,world,region.bounds,{exit:()=>exitFlight(),land:landFlight,map:openExplorer,shoot})
@@ -236,7 +247,7 @@ async function start(){
   const near=closestStreet(x,z)
   return !near||near.distance>Math.max(2.25,near.street.width*.5+.8)
  })
- const lift=(x:number,z:number,level:number|null)=>stone.surface(x,z,liftLevel(x,z,level))
+ const lift=(x:number,z:number,level:number|null)=>mountain.surface(x,z,stone.surface(x,z,liftLevel(x,z,level)))
  const outside=(x:number,z:number)=>lift(x,z,region.floor(x,z))
  const details=detailBuildings(scene,()=>{wasAir=false}),feetAt=new T.Vector3()
  const isolateShop=new URLSearchParams(location.search).has('terrainTest')&&new URLSearchParams(location.search).has('singleDetail')
@@ -279,7 +290,7 @@ async function start(){
  const stations=createStations(scene,walls,region.floor,data,area)
  streetReal?.connect({area,floor:region.floor,platforms:stations.platforms,districtClear:region.districtClear,roadClearance:region.roadClearance})
  markBoot('stations')
- const drawWoods=woodland(scene,stations.clearings)
+ const drawWoods=woodland(scene,[...stations.clearings,...mountain.clearings,...stationGround])
  const fitWorld=alignWorld(scene,sceneLinkRoots,pavement?.prepared)
  markBoot('alignment')
  const markers=new T.Scene()
@@ -565,7 +576,7 @@ async function start(){
   if(hour<7||hour>17.5)hour=14
  }
  function walkToPlace(place:ExpansionPlace){
-  const preferred=landingFor(place.id)
+  const preferred=place.id.startsWith('heritage-')?heritageLanding(place):landingFor(place.id)
   if(!preferred){notify('这个地点还没有可验证的落地点');return}
   const candidates=[preferred]
   for(let radius=3;radius<=96;radius+=3)for(let j=0;j<16;j++){
@@ -761,6 +772,8 @@ async function start(){
   const {x,z}=pos
   if(dessertShop.nearby(x,z))return dessertShop.current(x,z)?.name??'秉正堂 · 天后宫店'
   if(trip.active&&trip.away<49)return trip.street
+  const summit=mountain.nameAt(x,z)
+  if(summit)return summit
   if(sailing)return sailing.route.name
   const platform=transit.nearby()
   if(platform)return platform.name
@@ -1098,7 +1111,7 @@ async function start(){
   if(!(x>=minX&&x<=maxX&&z>=minZ&&z<=maxZ)||walls.obstructed(x,z,0,r))return false
   const h=region.floor(x,z)
   if(h===null||!Number.isFinite(h))return false
-  return h===0&&placeSurface(x,z)===undefined||!touchesBlockedPlaceSurface(x,z,r)
+  return !mountain.blocked(x,z)&&(h===0&&placeSurface(x,z)===undefined||!touchesBlockedPlaceSurface(x,z,r))
  }
  // Validate the whole approach against the actual world, including the same
  // maximum floor change enforced by the walking loop. Never smooth across a bend.
@@ -1116,7 +1129,7 @@ async function start(){
     samples++
     if(!passable(a,b))return result('地面或墙体受阻',[a,b])
     previousLevel=layerFloor(a,b,previousLevel)??region.floor(a,b)!
-    const h=stone.surface(a,b,previousLevel+terrainY(a,b))!
+    const h=lift(a,b,previousLevel)!
     if(previous!==undefined&&abs(previous-h)>.54)return result('地面高差超出步行范围',[a,b])
     previous=h
    }
@@ -2273,7 +2286,7 @@ async function start(){
  addEventListener('blur',()=>{pauseInput();cruise=0;speed=0})
  function touchesBlockedPlaceSurface(x:number,z:number,radius:number){
   const samples:[[number,number],...[number,number][]]=[[0,0],...[0,1,2,3,4,5,6,7].map(i=>[cos(i*PI/4)*radius,sin(i*PI/4)*radius] as [number,number])]
-  return samples.some(([dx,dz])=>placeSurface(x+dx,z+dz)===null)
+  return samples.some(([dx,dz])=>mountain.blocked(x+dx,z+dz)||placeSurface(x+dx,z+dz)===null)
  }
  function update(dt:number){
   let f=held('KeyW','ArrowUp')-held('KeyS','ArrowDown'),s=held('KeyD','ArrowRight')-held('KeyA','ArrowLeft')
@@ -2636,7 +2649,7 @@ async function start(){
   if(event.persisted||closed)return
   closed=true
   removeEventListener('resize',resize)
-  dessertShop.putAway();details.dispose()
+  dessertShop.putAway();details.dispose();monuments.dispose();mountain.dispose()
   transit.dispose()
   draw.dispose()
   renderer.dispose()
@@ -2727,6 +2740,8 @@ async function start(){
    stripEye.y=groundEye.y
   }
   region.update(stripActive&&stripEye?stripEye:groundEye,wide,flying)
+  mountain.update(eye.x,eye.z)
+  monuments.update(eye,hour)
   details.update(eye,hour,flying||photo||playing?undefined:feetAt.set(pos.x,floor+1.4,pos.z))
   if(!bootTimes.firstFrame)markBoot('cells')
   const avoid=pedestrians.update(dt,elapsed,hour,time,center,heading,ride&&!playing,flying||!!sailing,vehicles.obstacle,playing)
@@ -2879,7 +2894,13 @@ async function start(){
    if(fly){startFlight();god.inspect(site.air,site.aim,site.name+' · 样区俯瞰')}
    else notify(site.name+' · 补密样区　按 V 自由飞行，回车落地')
   })
+  const monumentStart=location.hash.startsWith('#visit=')?expansionPlaces.find(p=>p.id===location.hash.slice(7)):undefined
   if(trial){/* The preview supplies its own landing. */}
+  else if(monumentStart)walkToPlace(monumentStart)
+  else if(location.hash==='#heritage-xixi')toTown(2)
+  else if(location.hash==='#heritage-kaiyuan')toTown(3)
+  else if(location.hash==='#heritage-east')toTown(4)
+  else if(location.hash==='#heritage-west')toTown(5)
   else if(kaiyuanBoot){
    // Match the actual camera that supplied the Kaiyuan material reference.
    const x=-191.7628,z=-1280.7556,dx=-.9919744618924877,dy=.1226900041481833,dz=.030558629472352772

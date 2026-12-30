@@ -54,7 +54,8 @@ export function mintai(level:0|1|2):T.Group{
   root.userData.lod=level
   if(level===0){
     const mats=makeMaterials()
-    buildMuseum(root,mats)
+    const building=buildMuseum(root,mats)
+    building.userData.heritagePart='mintai-body'
     // Only bring over the courtyard. Terrain, trees outside the plot,
     // lighting and camera all belong to the surrounding city.
     const court=gardens(root,mats,true)
